@@ -65,10 +65,12 @@ def design(data, local=False):
             o1, o2, o3 = (bisect_right(on, t - h*u) for h in (1, 2, 3))
             history = math.log1p(o2 - bisect_right(on, t - 60*u))
             w = math.log1p(bisect_left(self_ends, t) - bisect_right(self_ends, t - 60*u))
+            # Record ties/future clicks only for the retrospective information audit.
+            later = [s[-1] for s in fresh if check is not None and check in s]
             rows.append((q, history, w, bisect_left(on, t) > o1, active,
-                         o1 > o2, o2 > o3, oracle))
+                         o1 > o2, o2 > o3, oracle, t in later, any(z > t for z in later)))
     x, at, dates = np.asarray(rows, float), np.array(at), np.array(dates)
-    assert len(at) == (234 if "stem" in iv[0] else 959)
+    assert len(at) == sum(v["event"] for v in iv)
     return x, at, dates
 
 
@@ -123,12 +125,14 @@ if __name__ == "__main__":
     self_test()
     args = list(map(Path, sys.argv[1:]))
     s19 = design(origin["input465"](*args[:3]))
+    assert len(s19[1]) == 959
     support(s19)
     locks = [train(s19, extra) for extra in (False, True)]
     inputs = may["may"](*args[3:])[1:]
     for local in (False, True):
         print("May local", local)
         sample = design(inputs, local)
+        assert len(sample[1]) == 234
         support(sample)
         for extra, params in zip((False, True), locks):
             print("extra onset bands", extra)
