@@ -98,3 +98,51 @@ export OPENBLAS_NUM_THREADS=1
 python -I experiments/scheduled_click.py P929 P738 P465 EARLY MAY
 python -I experiments/projected_click.py P929 P738 P465 EARLY MAY
 ```
+
+## What changes if we remove every interior click on held-out calls?
+
+[Follow-up plan 0310c609](interior-clock-plan.md) · [script](interior_clock.py).
+After the primary comparison failed, I challenged the small secondary
+gain of the combined model over the projected model. Freeze all training
+and every decision. Keep the first and last listed pulse of each
+nonwearer row on the test date. Either remove everything in between or
+reverse the gap order while preserving duration. These edits require
+knowing the endpoints. They diagnose a fitted model and cannot be used
+to issue a forecast.
+
+| Gain over projected only | Original | Delete interior | Reverse gaps |
+| --- | ---: | ---: | ---: |
+| All decisions | .00012893 | .00010821 | .00015536 |
+| Dates weighted equally | .00004770 | .00000985 | .00010183 |
+| S19A | .00012209 | .00009102 | .00015959 |
+| S04 | .00015725 | .00017937 | .00013786 |
+| Train S19A, test S04 | .00024216 | .00025429 | .00022463 |
+
+**The positive pooled and transfer scores do not require test-time
+interior clicks.** On deletion their lower gains over unknown follow-up
+are .00010309 and .00025429. Only 8/16 dates improve on the observed
+tally and the equal-date lower gain is −.00000948. Both original scores
+reproduced to within 0.0000001. The deletion changes the click-age code
+on 453/10,273 decisions, reversal on 198. In transfer these counts are
+64 and 30 out of 1,999.
+
+For a broader limit, allow any interior timing or deletion within each
+original train with three or more pulses. Each decision can keep the
+latest available endpoint or add an interior pulse later than that endpoint
+but before cutoff. Intersect those possible times with the age bins.
+For 9,674 of 10,273 decisions the input code **cannot change**. For each
+other decision give the edit and any missing outcome their most favorable
+or unfavorable values independently. This can allow incompatible choices
+across decisions, so the range is conservative. The code checks small
+exhaustive examples and inclusion of both coherent edits.
+
+The pooled gain is bounded by −.00001727 to .00028408. In transfer,
+only 98 decisions can change and even this wider range is positive,
+.00008790 to .00041995. This says little about an individual whale's
+response. The fitted weights still reflect real training clicks, and
+the endpoints preserve timing and activity. The main result remains
+unstable across dates.
+
+```sh
+python -I experiments/interior_clock.py P929 P738 P465 EARLY MAY
+```
