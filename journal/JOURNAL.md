@@ -27,7 +27,8 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
 
 **Split fixed before any detection was run (2026-12-21):** the 2018-2019 ADEON deployments are for
 development. The 2019-2020 deployments (BLE 705, HAT 378, WIL 532, SAV 679, CHB 706, VAC adeon_vac_amar510,
-JAX 495) stay unopened until a plan is frozen.
+JAX 495) stayed unopened until the E007 plan was frozen. They are now spent for tests of neighbour timing, pace,
+pauses and approach. Any other question on them must say what had been seen.
 
 ## Experiments
 
@@ -70,10 +71,37 @@ Nulls shift one whale's record against the other's inside the same file.
 | Pause starts 0 to 10 s after a distant coda | 68 | 65.6, sd 8.7 |
 
 Every test is compatible with no reaction. The working hypothesis is now **independence**, to be tested with
-bounds fixed in advance on the 2019-2020 deployments.
+bounds fixed in advance on the 2019-2020 deployments. Superseded by the tighter run in E007.
+
+### E005 Lead rejected: "whales start clicking earlier in the dive when a neighbour is already clicking" (2026-12-21)
+
+- First look: 94 m with an active neighbour against 143 m without, n = 137 starts, 41 days, p = 0.0007, within-day p = 0.009.
+  It survived SNR, range and date splits, and planting or deleting neighbours at click level did not move the measured depth.
+- A depth-clock hazard model that switches the neighbour on and off during the silent descent gave only 1.31 (0.93 to 1.84).
+  That disagreement led to plotting the raw detections before each deep start.
+- **Artefact.** The noise step at 340 to 416 s (E002) silences every whale. All of them "start" together when it ends, deep and with no active neighbour.
+  With a truly quiet minute required in the raw detections, 20 of 137 starts remain, and rho is 0.01.
+- Lesson: a start or an end needs raw silence and a normal noise floor. Matching on SNR does not reveal a shared mask.
+
+### E006 Two click paces on the way down (2026-12-21, exploratory, BLE development, open)
+
+- 3,079 windows of 15 s from 945 trains. Near the lander the interval follows the two-way travel time to the seafloor from 100 to about 400 m,
+  then stays near 0.55 s. Other descents use 0.55 to 0.60 s from the start.
+- Seafloor-paced descents are known for single whales. Whether there are two distinct modes, and what selects them, is open.
+  The same relation should shift at sites with another seafloor depth (WIL 460 m, CHB 401 m, JAX 317 m, HAT 291 m).
+- Neighbours explain little of the choice: rho 0.14 before and about zero after SNR, depth and descent speed.
+
+### E007 Independence, tightened, then frozen (2026-12-21)
+
+- Development, BLE 2018-2019: 185,890 forecasts of the next interval, 2,456 pairs, 38 days. No bin moves by more than 0.25% (sd 0.11).
+- A delay-free phase test first showed 10 sd. All of it came from 52 pairs that were two echo paths of one whale. Without them 1.155 against 1.151 (sd 0.023).
+- Planted couplings are recovered. Plan and code frozen on branch `claude/adeon-neighbour-independence`, commit 5186b5a1. The 2019-2020 deployments were opened after that commit.
 
 ## Unresolved methodological concerns
 
+- Files repeat a noise step near 340 to 416 s. Gate starts, ends and pauses on the per-second noise floor.
+- One whale can appear twice through different echo paths. Drop pairs with a constant click-to-click lag.
+- The vertical is known to about 4 degrees, so ranges beyond 2 km are uncertain by some 10 to 20%.
 - A missing detection is not silence: received level swings as a whale turns.
 - Whales closer than about 3 degrees in azimuth merge into one track.
 - Files are 9 or 5 minutes long with gaps between them (duty cycle).
