@@ -67,7 +67,7 @@ class Study:
         g = self.own[k]
         return overlaps(g[:n])+overlaps(g[n:])
 
-    def design(self,choice,mode):
+    def design(self,choice,mode,details=False):
         dates,starts,rows = {},{},[]
         for tag,n in sorted(choice.items()):
             g = self.own[tag]
@@ -98,7 +98,7 @@ class Study:
         assert all(iv[i]["tag"]==iv[h]["tag"] for i,R,t in risk for h in R)
         D = self.oc.design(iv,risk,others,own)
         assert abs(float(deficit(D))-(self.oc.e_own(D)-self.oc.observed(D)))<1e-10
-        return D
+        return (D,iv,ctx,own) if details else D
 
     def report(self,choice,mode,label,points=None):
         D = self.design(choice,mode)
