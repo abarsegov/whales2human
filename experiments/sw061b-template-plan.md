@@ -1,0 +1,16 @@
+# Does the 41-point visibility gap depend on the detector?
+
+@abarsegov with Codex · 21 December 2026. Exploratory follow-up after [the sw061b plan](sw061b-visibility-plan.md) yielded 91.62% versus 50.40% recovery in channel 1. In [#908](https://github.com/DenisSergeevitch/whales2human/pull/908) the strongest slope of a 50 ms band has to land on the inserted pulse. That requirement favors a quiet background. An alternative is to search locally for a known waveform, even if a neighboring click is louder. #834 and #919 ask about matching different emissions or different receivers. This test uses known insertions at known sites on one tag. No template scores evaluated here yet.
+
+## Same pulses, two levels of information
+
+Keep the four pairs of offsets, event and donor rules, clipping, original gain and first channel of the previous plan. Require an isolated second mark of the same donor call, more than 25 ms from all other marks, in the source clip. Use the same three groups of donor-event combinations for all comparisons (all eligible, within 25 ms of a wearer mark at either placement, and remaining placements). Recount #908 on this subset as the reference.
+
+* Oracle control. The detector knows the exact first pulse we insert. This deliberately unrealistic advantage tests whether the information is still in the mixture.
+* Cross-pulse control. The detector has only that donor's **second** marked pulse as its template. This is a retrospective aid to recovering a possible opening. It cannot be used to predict that opening in real time.
+
+Use the same tapered 10 ms snippets as #908, rounded to signed PCM counts. Score the largest absolute normalized dot product of the first differences of a template and a sliding 10 ms mixture window. Search ±1 ms in single-sample steps around the injection point. Set zero-norm scores to zero. For each template method set a common cutoff to the 95th percentile (higher order statistic, strict exceedance) on the unmodified backgrounds of all other REC groups, pooling both sides and all their placements. No calibration on a target REC. A donor might occur in both folds. This estimates specificity for these known donors. Do not tune after testing.
+
+For each method and side, report threshold hits on inserted and unmodified windows and their difference (net detection). Contrast net detection before minus after at equal weight per event as in the original plan. To check calibration require unmodified hits at most 10% per side and net detection at least 40% per side. Require ≥20 events from ≥3 RECs. Otherwise treat that method as inconclusive. If the same-subset #908 difference is at least 5 percentage points, call the gap detector-sensitive for a qualifying method when the absolute net gap is less than half that reference and remains so after omitting any one target REC from the scored contrasts (fixed predictions). If only the oracle passes, the conclusion concerns information in the samples alone. If a method fails, inspect performance without changing the rule. There is no test of human annotation error, identification or hearing.
+
+Check optimized waveform scores against direct sliding dot products on a deterministic subset, recompute the fold thresholds and averages independently, and retain failures. Use the same source pins and credits. No distribution of clips or donor traces.
