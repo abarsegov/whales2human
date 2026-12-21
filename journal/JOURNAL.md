@@ -96,6 +96,27 @@ bounds fixed in advance on the 2019-2020 deployments. Superseded by the tighter 
 - Development, BLE 2018-2019: 185,890 forecasts of the next interval, 2,456 pairs, 38 days. No bin moves by more than 0.25% (sd 0.11).
 - A delay-free phase test first showed 10 sd. All of it came from 52 pairs that were two echo paths of one whale. Without them 1.155 against 1.151 (sd 0.023).
 - Planted couplings are recovered. Plan and code frozen on branch `claude/adeon-neighbour-independence`, commit 5186b5a1. The 2019-2020 deployments were opened after that commit.
+- 2026-12-21, after the freeze: the first screen of the test deployment failed on 9,607 of 9,617 hours because its files last 297 s, not 540 s.
+  The length is now read from the file header. No click table existed.
+- 2026-12-21, after the freeze: found that #1060 (@rskvazh) had already scored 26 ADEON files for bends after a neighbour's transition, 15 of them inside this
+  test. It found no reliable bend. Disclosed in the plan before any score. Results will also be given without those 15 files.
+- The parallel Codex branch `codex/adeon-rate` reanalysed the same 26 files. A neighbour's transition did not improve a click-count forecast. No duplicate work here.
+
+### E008 Short click chains are not yet codas (2026-12-21, development, parked)
+
+- A chain finder gives 8,354, 1,202 and 4,883 chains of five or more short intervals at BLE, SAV and WIL. The densest files show ordinary fast trains cut into pieces.
+- Some look like real codas, such as five clicks slowing from 0.156 to 0.279 s, repeated every 4 s from one bearing (BLE 2018-11-29 09:06).
+- A coda exchange study needs a check on the waveform or a catalogue of types first. Parked.
+
+### E009 Lead: whales that forage together travel the same way at depth (2026-12-21, exploratory, then frozen)
+
+- Range is too noisy for speed. Bearing rate times range is not: 30 s windows have a median error of 0.09 m/s.
+- Whales on the same side of the lander drift the same way round (+0.128 m2/s2), on opposite sides opposite ways (-0.268), at right angles not at all (-0.012).
+  That is the signature of a common velocity of about 0.58 m/s rms. Positive on 30 of 39 station-days.
+- It fades over about two to four hours and leaves no mean over the deployment. It is stronger below 300 m than above. A regional current should do the opposite on both counts.
+- The neighbours' movement improves the forecast of a whale's next two minutes over its own last four: squared error down by 5.1% (0.7 to 9.1).
+- Changes of heading within a recording are uncorrelated at 0 to 2 minutes. **The whales share a course. They do not copy each other's turns.**
+- Plan, code and coefficients frozen on `claude/adeon-shared-heading`, commit bd52843d, before any test track existed.
 
 ## Unresolved methodological concerns
 
