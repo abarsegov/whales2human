@@ -1,216 +1,148 @@
-"""All focal-credit patterns for sw091a/b. Inputs and interpretation in two-tags-plan.md."""
-from collections import Counter
-from dataclasses import dataclass
-from fractions import Fraction
+"""T-95 / #164. How much does an overlapping clock reveal on double deployments?"""
+import argparse
 import hashlib
-from itertools import product
-from math import isclose, isfinite
+import random
+from collections import Counter
 from pathlib import Path
-import runpy
-import sys
 
-from scipy.io import loadmat
+import numpy as np
+import rdata
 
-A,B = "sw091a","sw091b"
-PINS = {
-    "own_tag_reply.py":"58b29e2ff3e620d9575bed9127aa7b03d831d6d451f297f8c2369e7351fe0f52",
-    "own-tag-reply-run.sha256":"06d12a081b1df2ab71bd6d104c2a3772b89862f566c5b2bc4931b76c3cdc1326"
-}
-CREDITS = {"A":(1,0),"B":(0,1),"N":(0,0),"X":(1,1)}
+SHA = "aba021b76f73f759ac98bc435e85faaca4320812a3526502917365b6cbdbd7b8"
+SAME = [("248a", "248b"), ("250a", "250b")]
+OTHER = [("241a", "241b"), ("244a", "245a"), ("255b", "255c"), ("259a", "259b")]
+MINUTE = 60000
 
 
-def verify(path,h):
-    with path.open("rb") as f:
-        if hashlib.file_digest(f,"sha256").hexdigest()!=h:
-            raise ValueError(path.name)
+def load(path):
+    if hashlib.sha256(path.read_bytes()).hexdigest() != SHA:
+        raise ValueError("Check release")
+    raw = rdata.read_rda(path)
+    m = raw["mtab"]
+    m["row"] = np.arange(1, len(m)+1)
+    m["base"] = raw["fitBool_baseline"]
+    m["used"] = raw["fitBool_exposures"]
+    out = {}
+    for pair in SAME+OTHER:
+        for k in pair:
+            g = m[m.ind == "sw19_"+k].sort_values("datetime")
+            t = np.rint(g.datetime.to_numpy()*1000).astype(np.int64)
+            assert np.all(np.diff(t) == MINUTE)
+            d = g.depth_first.to_numpy()
+            y = g.BUZZ_pres.to_numpy()
+            valid = np.isfinite(d) & np.isin(y, [0, 1])
+            print(k, "all / baseline / exposure analysis / invalid",
+                  len(g), g.base.sum(), g.used.sum(), (~valid).sum())
+            out[k] = (t, g.row.to_numpy(), valid, y, d, g.base.to_numpy())
+    return out
 
 
-def inputs(code,early,sensors):
-    for name,h in PINS.items():
-        verify(code/name,h)
-    api = runpy.run_path(str(code/"own_tag_reply.py"))
-    manifest = (code/"own-tag-reply-run.sha256").read_text().splitlines()
-    hashes = {file:h for h,file in (line.split() for line in manifest if line.strip())}
-    s = "S19A/dswp-2014-2016-retagged-maor-2025.csv"
-    verify(early/s,hashes[s])
-    raw = api["load_s19a"](early)
-    def depth(tag):
-        name = api["S06"][tag]
-        verify(sensors/name,hashes["S06/"+name])
-        m = loadmat(sensors/name,variable_names=["p","fs"])
-        return m["p"].ravel(),float(m["fs"].ravel()[0])
-    return api,{tag:raw[tag] for tag in (A,B)},(depth(A),depth(B))
-
-
-def build(api,rows,depth):
-    pair = api["build_pair"](rows[A],rows[B],*depth)
-    pair.update(date="2015-04-01",A=A,B=B,pair=A+"/"+B)
-    return pair
-
-
-def ids(pair):
-    return [(a["id"],b["id"]) for a,b,_ in pair["matches"]]
-
-
-def assign(raw,conflicts,state):
-    flags = {ix:CREDITS[c][k] for m,c in zip(conflicts,state,strict=True)
-             for k,ix in enumerate(m)}
-    assert len(flags)==12
-    return {tag:[dict(row,focal=flags[row["id"]]) if row["id"] in flags else row
-                 for row in seq] for tag,seq in raw.items()}
-
-
-@dataclass(frozen=True)
-class Score:
-    state: str
-    O: int
-    E: float
-    ratio: float
-    n: int
-
-
-def direct(calls,rows):
-    # Independent comparison-2 window counts given the upstream arrival times.
-    observed = eligible = 0
-    expected = Fraction()
-    for c in calls:
-        group = rows[c["direction"].split("->")[1]]
-        own = [r["start"] for r in group if r["focal"]==1]
-        def clock(t):
-            return min((t-u for u in own if u<=t and t-u<=30),default=None)
-        def hit(t):
-            return int(any(t+.25<u<=t+2 for u in own))
-        t = c["arrival"]
-        recs = {r["rec"] for r in group}
-        times = [(min(r["start"] for r in group if r["rec"]==rec),
-                  max(r["end"] for r in group if r["rec"]==rec)) for rec in recs]
-        l,r = min((a,b) for a,b in times if a<=t and t+5<=b)
-        age = clock(t)
-        shifted = []
-        for tick in range(-120,121):
-            v = t+tick/4
-            if abs(tick)<20 or v<l or v+5>r:
-                continue
-            z = clock(v)
-            if z is None or age is None:
-                keep = z is age
-            else:
-                keep = abs(age-z)<=.5
-            if keep:
-                shifted.append(hit(v))
-        info = c["res"]
-        assert len(shifted)==info["n2"] and hit(t)==info["obs"][1]
-        if len(shifted)<5:
-            assert info["e2"] is None
+def align(data, a, b, details):
+    at, ar, av, ay, ad, _ = data[a]
+    bt, br, bv, by, bd, base = data[b]
+    counts = Counter()
+    rows = []
+    for i, t in enumerate(bt):
+        if i == 0:
+            counts["no_previous_B"] += 1
             continue
-        part = Fraction(sum(shifted),len(shifted))
-        assert float(part)==info["e2"][1]
-        expected += part
-        observed += hit(t)
-        eligible += 1
-    return observed,float(expected),eligible
-
-
-def score(api,pair,rows,state,check=False):
-    assert "failed" not in pair
-    calls = [call for way in (True,False) for call in api["calls_for"](pair,rows,way,"own")]
-    o,e,r,n = api["oe"](calls,2,1)
-    if check:
-        oo,ee,nn = direct(calls,rows)
-        assert (o,n)==(oo,nn) and abs(ee-e)<1e-10
-    return Score(state,o,e,r,n)
-
-
-def print_ranges(seq,label):
-    print(label,"valid",len(seq),"undefined",sum(not isfinite(a.ratio) for a in seq))
-    known = [a for a in seq if isfinite(a.ratio)]
-    if not known:
-        return set()
-    low = [a for a in known if a.ratio<1]
-    high = [a for a in known if a.ratio>=1]
-    print("below / at least 1",len(low),len(high),"E >= 15",sum(a.E>=15 for a in known))
-    witnesses = set()
-    for name in ["n","O","E","ratio"]:
-        bounds = []
-        for f in (min,max):
-            x = f(known,key=lambda a:getattr(a,name))
-            witnesses.add(x.state)
-            bounds.append(round(getattr(x,name),9))
-            if name in ("E","ratio"):
-                print(name,f.__name__,x)
-        print(name,bounds)
-    if high and low:
-        def hamming(x,y):
-            return sum(u!=v for u,v in zip(x.state,y.state))
-        # Find and verify one-flip neighbours first.
-        by_state = {x.state:x for x in high}
-        found = None
-        for x in low:
-            for k in range(6):
-                for letter in CREDITS:
-                    y = by_state.get(x.state[:k]+letter+x.state[k+1:])
-                    if y is not None:
-                        found = x,y
-                        break
-                if found:
-                    break
-            if found:
-                break
-        if not found:
-            found = min(product(low,high),key=lambda xy:hamming(*xy))
-        x,y = found
-        witnesses.update([x.state,y.state])
-        print("nearest opposite sides",hamming(x,y),x,y)
-    return witnesses
-
-
-def run(code,early,sensors):
-    api,raw,depth = inputs(code,early,sensors)
-    fixed = build(api,raw,depth)
-    assert len(fixed["matches"])==57 and len(fixed["anchors"])==23
-    assert fixed["order"]==1 and fixed["depth_passed"]==fixed["depth_checked"]==49
-    conflicts = [(a["id"],b["id"]) for a,b,l in fixed["matches"] if l=="conflict"]
-    assert len(conflicts)==6
-    print("matches 57, anchors 23, conflicts 6, order 23/23, depth 49/49")
-    for state,n,e in [("XXXXXX",39,9.497565),("NNNNNN",37,8.497565)]:
-        s = score(api,fixed,assign(raw,conflicts,state),state,True)
-        print("reference",s)
-        assert s.n==n and s.O==9 and isclose(s.E,e,abs_tol=5.1e-7)
-    observed,fresh,fail,anchors = {},{},{},{}
-    for letters in product("ABNX",repeat=6):
-        state = "".join(letters)
-        rows = assign(raw,conflicts,state)
-        observed[state] = score(api,fixed,rows,state)
-        trial = build(api,rows,depth)
-        assert ids(trial)==ids(fixed)
-        anchors[state] = len(trial["anchors"])
-        if "failed" in trial:
-            fail[state] = trial["failed"]
+        # The nearest start can lie ahead. Ties go to the earlier minute.
+        n = (t-at[0]+MINUTE//2-1)//MINUTE
+        c = (t-at[0])//MINUTE-1
+        g = c-1
+        if n < 0 or n >= len(at):
+            counts["no_nearest"] += 1
+        elif g < 0:
+            counts["no_guarded"] += 1
+        elif not (bv[i-1:i+1].all() and av[[n, c, g]].all()):
+            counts["missing"] += 1
         else:
-            fresh[state] = score(api,trial,rows,state)
-        if len(observed)%512==0:
-            print("processed",len(observed),flush=True)
-    assert len(observed)==4096==len(fail)+len(fresh)
-    assert fresh["XXXXXX"]==observed["XXXXXX"] and fresh["NNNNNN"]==observed["NNNNNN"]
-    for alphabet in ("AB","ABN","ABNX"):
-        states = sorted(k for k in observed if set(k)<=set(alphabet))
-        assert len(states)==len(alphabet)**6
-        accepted = [k for k in states if k in fresh]
-        print("alphabet",alphabet,"total",len(states),"rebuild failures",
-              dict(Counter(fail[k] for k in states if k in fail)))
-        print("anchor range",min(anchors[k] for k in states),max(anchors[k] for k in states))
-        for label,results in [("fixed",observed),("rebuilt",fresh)]:
-            subset = [results[k] for k in states if k in results]
-            witnesses = print_ranges(subset,label)
-            for k in sorted(witnesses):
-                rows = assign(raw,conflicts,k)
-                pair = fixed if label=="fixed" else build(api,rows,depth)
-                assert score(api,pair,rows,k,True)==results[k]
-        good = [k for k in accepted if isfinite(fresh[k].ratio) and isfinite(observed[k].ratio)]
-        changed = [k for k in good if (observed[k].ratio<1)!=(fresh[k].ratio<1)]
-        print("changed side",len(changed),"of",len(good))
-    print("all endpoint counts checked")
+            assert abs(at[n]-t) <= MINUTE//2
+            assert 0 <= t-at[c]-MINUTE < MINUTE <= t-at[g]-MINUTE < 2*MINUTE
+            delta = (at[n]-t)/1000
+            depth = abs(bd[i]-ad[n])
+            rows.append((i, delta, depth, base[i], by[i], by[i-1], ay[n], ay[c], ay[g]))
+            if details:
+                print("case", a, b, br[i], br[i-1], ar[n], ar[c], ar[g], delta,
+                      f"{depth:.6f}", int(base[i]), *map(int, rows[-1][-5:]))
+    print(a, b, dict(counts), "included", len(rows))
+    return np.array(rows, dtype=float).reshape(-1, 9)
 
 
-if __name__=="__main__":
-    run(*map(Path,sys.argv[1:]))
+def common_starts(data, a, b):
+    at, _, _, ay, _, _ = data[a]
+    bt, br, _, by, _, _ = data[b]
+    possible, conflicts = 0, []
+    for i in np.flatnonzero(by == 1):
+        # A bins sharing any time with [t, t + 60 s).
+        t = bt[i]
+        if t < at[0] or t > at[-1]:
+            continue
+        overlap = ay[(at < t+MINUTE) & (at+MINUTE > t)]
+        if np.isin(overlap, [0, 1]).all():
+            possible += 1
+            if not overlap.any():
+                conflicts.append(br[i])
+    print("B positive / covered / contradictions / example",
+          int((by == 1).sum()), possible, len(conflicts),
+          conflicts[0] if conflicts else "-")
+
+
+def compare(label, rows):
+    if not len(rows):
+        print(label, "no cases")
+        return
+    y = rows[:, 4]
+    miss = rows[:, 5:] != y[:, None]
+    print(label, "n", len(y), "offset / overlap", rows[0, 1], 60-abs(rows[0, 1]),
+          "median depth", round(np.median(rows[:, 2]), 4), "B positives", int(y.sum()),
+          "errors", *miss.sum(0), "positive errors", *miss[y == 1].sum(0),
+          "rates", *np.round(miss.mean(0), 6))
+    return miss.mean(0)
+
+
+def rotate(rows, rng):
+    n = len(rows)
+    draws = np.zeros(999)
+    movable = 0
+    for run in np.split(rows, np.flatnonzero(np.diff(rows[:, 0]) != 1)+1):
+        m = len(run)
+        if m > 1:
+            movable += m
+        errors = [np.count_nonzero(np.roll(run[:, 6], j) != run[:, 4]) for j in range(1, m)]
+        if errors:
+            draws += [rng.choice(errors) for _ in draws]
+        else:
+            draws += int(run[0, 6] != run[0, 4])
+    tail = (1+sum(draws <= np.sum(rows[:, 6] != rows[:, 4])))/1000
+    print("movable", movable, "rotation errors", *np.quantile(draws/n, [.025, .5, .975]),
+          "tail", tail)
+
+
+def report(data, pairs, details, rng):
+    rates = {}
+    for a, b in pairs:
+        rows = align(data, a, b, details)
+        common_starts(data, a, b)
+        v = compare(a+" to "+b, rows)
+        compare("B baseline only", rows[rows[:, 3] == 1])
+        if v is not None:
+            rates[a] = v
+            rotate(rows, rng)
+    for skip in [None, *rates]:
+        retained = [v for k, v in rates.items() if k != skip]
+        if retained:
+            print("omit", skip, *np.round(np.mean(retained, axis=0), 6))
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("archive", type=Path)
+    parser.add_argument("--details", action="store_true")
+    args = parser.parse_args()
+    data = load(args.archive)
+    rng = random.Random(164)
+    print("order own / nearest / completed / guarded")
+    for group in [SAME, OTHER]:
+        report(data, group, args.details, rng)
+        report(data, [(b, a) for a, b in group], args.details, rng)

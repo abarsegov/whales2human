@@ -8,8 +8,8 @@ identify who made a coda, establish hearing or promote a discovery.
 
 ## Exactly nine observed windows on 1 April 2015
 
-[Plan 5f709d31](two-tags-plan.md) · [full search](two_tags.py) ·
-[independent primary counter](check_single.py).
+[Plan 5f709d31](credited-calls-plan.md) · [full search](credited_calls.py) ·
+[independent primary counter](check_credits.py).
 
 The 57 shared calls on sw091a/b include six credited to both wearers.
 The original 23 anchors passed the order check, and all 49 checked
@@ -70,7 +70,7 @@ It does not use the separate search-click clock.
 
 ## Resolving every disputed credit still cannot supply two development dates
 
-[Plan 78e5f69a](development-plan.md) · [code](development.py).
+[Plan 78e5f69a](credit-support-plan.md) · [code](credit_support.py).
 Step 1 only. Here a timing anchor pairs two matched calls of opposite
 credits within ten seconds. Each call chooses its nearest opposite,
 with ties going to the earlier call. A call can serve more than once.
@@ -136,13 +136,13 @@ the input files they use. See [#979 input instructions](https://github.com/lemon
   Use the original files. No sensor data or input tables are included.
 
 ```sh
-python -I experiments/two_tags.py P979 EARLY S06
-python -I experiments/check_single.py P979 EARLY S06
-python -I experiments/development.py P979 EARLY S06
+python -I experiments/credited_calls.py P979 EARLY S06
+python -I experiments/check_credits.py P979 EARLY S06
+python -I experiments/credit_support.py P979 EARLY S06
 ```
 
 The checker encodes A as 0 and B as 1. The two main scripts rebuild
 the instrument from source for each pattern and may take several
-minutes. Run the development script alongside two_tags.py in the same
+minutes. Run the development script alongside credited_calls.py in the same
 directory. The latter provides hash checking and credit constants.
 These are calculation checks on the existing recordings.

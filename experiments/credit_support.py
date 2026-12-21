@@ -8,7 +8,7 @@ import sys
 
 from scipy.io import loadmat
 
-helper = runpy.run_path(str(Path(__file__).with_name("two_tags.py")))
+helper = runpy.run_path(str(Path(__file__).with_name("credited_calls.py")))
 verify = helper["verify"]
 
 
