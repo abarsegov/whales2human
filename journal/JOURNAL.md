@@ -47,6 +47,31 @@ JAX 495) stay unopened until a plan is frozen.
 - **Artefact.** The noise floor in the 2-7.6 kHz band stepped up by 20 dB at 340 s and back at 416 s,
   uncorrelated between hydrophones. The clicks were masked. Any test of silence must gate on the noise floor.
 
+### E003 Whales in three dimensions from one lander (2026-12-21, development, BLE)
+
+- A direct click and its surface echo share an azimuth and differ in elevation and arrival time. The pair gives
+  range and depth from a single lander. Echoes are recognised by a lag that drifts slowly and is shared by many clicks.
+- One 9-minute file resolves up to ten diving whales. Descents run at 0.6 to 2 m/s, foraging depths at 300 to 850 m.
+- 91 dive-click onsets caught in the act, at a depth near 50 to 120 m.
+- **Rejected on the way:** "the inter-click interval grows with depth". It was the surface echo's lag. A fixed-lag
+  echo filter fails when a whale descends; the lag must be allowed to drift.
+
+### E004 Do foraging whales react to a neighbour's clicks? (2026-12-21, exploratory, BLE development, 12 to 17 dates)
+
+Nulls shift one whale's record against the other's inside the same file.
+
+| Question | Observed | Null |
+| --- | ---: | ---: |
+| Next interval against the time a neighbour's click reached the whale, 85,241 clicks, 1,007 ordered pairs | flat within about 0.4% of the interval | sd 0.12 to 0.29% |
+| Correlation of slow interval changes, 700 pairs, lag 0 | -0.004 | sd 0.011 |
+| Pause starts 0 to 10 s after a neighbour's pause starts | 403 | 420 expected |
+| Net approach in 60 s to where a neighbour paused, 400 to 1,000 m, 445 events | -9 m | -6 m, sd 5 |
+| Interval change when a neighbour begins its dive clicking, 55 events | -1.0% | -3.6%, sd 2.2 |
+| Pause starts 0 to 10 s after a distant coda | 68 | 65.6, sd 8.7 |
+
+Every test is compatible with no reaction. The working hypothesis is now **independence**, to be tested with
+bounds fixed in advance on the 2019-2020 deployments.
+
 ## Unresolved methodological concerns
 
 - A missing detection is not silence: received level swings as a whale turns.
