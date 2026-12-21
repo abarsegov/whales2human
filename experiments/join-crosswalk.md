@@ -42,7 +42,7 @@ All point estimates are below 1.5, and every interval includes both 1 and 1.5. T
 
 ## Replay
 
-Use the [pinned J1 inputs and software](join-recovery.md#reproduce) with openpyxl installed. Include [remote_shortage_posthoc.py](https://github.com/lemonleks/whales2human/blob/a29dc3ebe67561c5bbd9c3da31354bdaf3eaa917/experiments/remote_shortage_posthoc.py) and remote_shortage_check.py from the same commit in P1056. The [script](join_crosswalk.py) prints shared sample indices, membership and fitted estimates.
+Use the [pinned J1 inputs and software](join-recovery.md#reproduce) with openpyxl installed. Include [remote_shortage_posthoc.py](https://github.com/lemonleks/whales2human/blob/e3657821a4b37e73501f808c552018f490ae49ba/experiments/remote_shortage_posthoc.py) and remote_shortage_check.py from the same commit in P1056. The [script](join_crosswalk.py) prints shared sample indices, membership and fitted estimates.
 
 ```sh
 python -I experiments/join_crosswalk.py P1068 P737 P1056 DATA
