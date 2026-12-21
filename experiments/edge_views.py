@@ -71,7 +71,7 @@ def summarise(rows):
             sum(b[0] for date,a,b in rows),sum(b[1] for date,a,b in rows)]
 
 
-def run(pinned,source):
+def run(pinned,source,detector=detect):
     code = pinned/"sync_buildup.py"
     assert sha256(code.read_bytes()).hexdigest()==edge["PIN"]
     api = runpy.run_path(str(code))
@@ -82,7 +82,7 @@ def run(pinned,source):
         if not (api["ineligible"](a) or api["ineligible"](b)):
             selected[key] = d,c
     assert len(selected)==39
-    pairs = detect(api,source,selected)
+    pairs = detector(api,source,selected)
     data = {}
     for key,(date,c) in selected.items():
         hist = [edge["analyse_half"](api["keep_active"](part),c[0][1],c[-1][1],k)
