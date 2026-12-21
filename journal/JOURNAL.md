@@ -1,0 +1,54 @@
+# Research journal
+
+Persistent state for the autonomous research program run by @abarsegov with Claude Code.
+Read this first when resuming. Times are UTC. Raw audio never enters the repository.
+
+A second agent (Codex) works in parallel on `codex/*` branches as a reviewer and re-analyst of
+existing pull requests. This program looks for **new findings on recordings the project has not used**.
+Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
+
+## Current scientific understanding
+
+- Upstream `main` at 9fd51e07 (2026-12-21) plus about 1,050 pull requests rework essentially the same
+  Dominica recordings (S01, S19A, S04). Standing pattern there: voices start within 0.5 s of each other
+  about twice as often as their rhythms explain, then fewer starts at 1-3 s and more at 3-4 s
+  (#902, #1002, #1027, #929). Caller labels come from human annotation, so an assignment made
+  independently of timing is the missing ingredient.
+- No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
+
+## Datasets
+
+| Dataset | Reachable from the cloud container | Status |
+| --- | --- | --- |
+| ADEON bottom landers, NOAA NCEI (`gs://noaa-passive-bioacoustic/adeon`) | yes, about 70 MB/s | **new to the project**. Tetrahedral 4-hydrophone arrays, 16 kHz, 7 sites, Nov 2018 to Dec 2020 |
+| S01, S19A (GitHub) | yes | heavily reused |
+| S05 workbook (PMC S3) | yes | one encounter |
+| OSF, Hugging Face, Zenodo, Figshare, Google Drive, Mendeley | no, blocked by network policy | unblock by allowing the hosts |
+
+**Split fixed before any detection was run (2026-12-21):** the 2018-2019 ADEON deployments are for
+development. The 2019-2020 deployments (BLE 705, HAT 378, WIL 532, SAV 679, CHB 706, VAC adeon_vac_amar510,
+JAX 495) stay unopened until a plan is frozen.
+
+## Experiments
+
+### E001 ADEON feasibility (2026-12-21, development)
+
+- Direction of every click from time differences on four hydrophones. The array geometry is self-calibrated:
+  all plane waves must lie on one ellipsoid in delay space. At BLE 99.6% of loud clicks lie on it, spread 1.3%.
+- The vertical is recovered twice, from the horizon (all sources are above a bottom lander) and from
+  direct/echo pairs (they share a vertical plane). The two estimates agree within about 3 degrees.
+- Several sperm whales clicking at once separate by direction. Surface echoes appear as a second track with
+  the same rhythm at a constant lag.
+- Isolated codas are rare in the first few hundred files, and delphinid click bursts imitate them at HAT and WIL.
+
+### E002 "The whole group falls silent" (rejected the same hour)
+
+- BLE, 2019-02-08 09:46 UTC: about six click tracks all vanished from 340 s to 416 s of the file.
+- **Artefact.** The noise floor in the 2-7.6 kHz band stepped up by 20 dB at 340 s and back at 416 s,
+  uncorrelated between hydrophones. The clicks were masked. Any test of silence must gate on the noise floor.
+
+## Unresolved methodological concerns
+
+- A missing detection is not silence: received level swings as a whale turns.
+- Whales closer than about 3 degrees in azimuth merge into one track.
+- Files are 9 or 5 minutes long with gaps between them (duty cycle).
