@@ -179,7 +179,11 @@ def summarize(w,D,name):
         pos = full.index(target)
         est = b[pos]
         if name=="S19A" and label=="pooled":
-            assert (round(exp(b[0]),2),round(exp(b[1]),2))==(2.74,2.14)
+            # #737 prints four decimals. 2.134990... displays as 2.1350
+            # and only matches the prose 2.14 after a second rounding.
+            assert f"{exp(b[0]):.4f}"=="2.7410" and f"{exp(b[1]):.4f}"=="2.1350"
+            assert (w.observed(D,1),w.observed(D,2))==(108,160)
+            assert (round(w.e_own(D,1),2),round(w.e_own(D,2),2))==(48.25,90.57)
         if name=="S04" and label in ("all","single"):
             assert round(exp(est),3)==(2.102 if label=="all" else 1.078)
         omit = np.array([fits[d][0][pos] for d in dates])
