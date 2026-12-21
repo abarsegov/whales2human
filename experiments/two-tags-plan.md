@@ -1,80 +1,55 @@
-# Two tags, one animal
+# Could resolving six double credits change the paired-tag comparison?
 
-@vezmenov · [T-95](../theories/failed/shared-foraging.md) source and
-time check for [#160](https://github.com/DenisSergeevitch/whales2human/pull/160)
-and [#163](https://github.com/DenisSergeevitch/whales2human/pull/163).
-Exploratory. No new biological encounter. I have seen calendar ranges,
-mask counts, 248b and 250a training summaries and the four ordinary
-pairs' results in #160. No agreement or paired scores for the two
-double deployments yet.
+21 December 2026 UTC. Exploratory sensitivity on the single F04 pair
+sw091a/b of 1 April 2015 in #979. Its owner reports O/E .95 under both
+credits and 1.06 dropping both copies. Neither specifies what happens
+when each shared call is assigned to only one of the two wearers.
+#747 separates pulse intervals among the opposite credits. That result
+does not supply independent labels for these six conflicts.
 
-## Independent assignment
+## Fixed question and data
 
-The [2019 cruise report](https://www.ffi.no/en/publications-archive/studying-the-effect-of-source-proximity-in-sperm-whales-and-continous-sonar-in-pilot-whales-using-operational-sonars-the-3s-2019-ops-cruise-report)
-Table 3.1 note 1 and Figures 3.8–9 identify the simultaneous 248a/b
-and 250a/b devices as **two tags on one whale per experiment**.
-They cannot be two new donor-recipient pairs. The
-[2019 archive](https://github.com/PaulWens/sperm-whale-RL-v-Distance/tree/0a36e4c7cccc514bf19796b3ae5f087bda9d4904)
-in [Wensveen et al.](https://doi.org/10.1016/j.marpolbul.2025.117742)
-contains both channels. Check the original file hash from #160,
-`aba021b76f73f759ac98bc435e85faaca4320812a3526502917365b6cbdbd7b8`.
-Verify which rows the authors excluded. For comparison only, apply
-the identical screen to four distinct-whale groups (241a/b, 244a/245a,
-255b/c and 259a/b). No winner chosen by matching behavior. Exclude
-other tags including sequential retagging and a depth sensor failure.
+Use @lemonleks' #979 implementation aba961f2 of @ifgolubev's #208.
+Verify its SHA and those of the relevant S19A and two S06 inputs.
+Replicate its 57 matches, 23 anchors, six conflicts, depth and direction
+checks and own-tag comparison 2, 0.25–2 s. Keep all other credits,
+times, matches, file boundaries, travel rules and eligibility cutoffs
+as specified there. Use the coda to sensor alignment of #979 and
+#429. No search-click clock enters this check.
 
-## Freeze the check
+The primary challenge is whether all possible **single wearer**
+resolutions give O/E on the same side of one. The second question is
+whether any assignment lifts the expected count to 15. That threshold
+is only a scale comparison from the development rule. This single,
+already examined F04 date cannot pass the two-date requirement or
+change the failed development instrument.
 
-- A is the first suffix in each pair and B the second. Also check
-  the reverse, report directions separately, no doubling of evidence.
-  Include all available one-minute bins regardless of exposure masks
-  for this **measurement** check. Keep each experiment together.
-  A secondary comparison uses the mask on B alone to expose what
-  happens if a filter is applied to only one side.
-- At B minute start forecast its binary BUZZ_pres. Repeat B's previous
-  measured flag. Contrast copying A's nearest start (absolute offset
-  ≤30 s, ties earlier), the latest A minute entirely completed by B's
-  start, and the latest ending at least 60 s earlier. Require all
-  windows for the comparison, on consecutive clocks. Require finite
-  depths, valid binary flags, no substituting for missing rows.
-  Count non-overlaps, unavailable rows and errors. The nearest-start
-  comparison deliberately leaks B's outcome window. Count overlap
-  seconds and direction. It is not a forecast.
-- Compare absolute first-depth differences at nearest starts and
-  misclassification rates against B. Show individual misses, results
-  dropping each group, and shift A's nearest flags by nonzero offsets
-  within each contiguous scored run (999 draws, seed 164, one shift
-  per run). Include conditional agreement on B-positive windows so
-  common zeros alone cannot count as success. The tags can share
-  annotation rules as well as an animal. No direct pulse comparison.
-- Expect both double deployments to have lower median depth discrepancy
-  than any of the four distinct pairs, and lower binary error for
-  nearest than for completed A. Require at least 100 complete cases
-  per direction and ≥10 B positives or call that comparison inconclusive.
-  An apparent advantage over B's previous flag of ≥5 percentage points
-  which disappears with the 60 s guard on both double deployments would
-  demonstrate a false lead. Otherwise report exactly which parts fail.
-  A mismatch never overrides physical source identity. The experiment
-  cannot establish interaction or reception.
-- Rebuild from source timestamps with an independent join. Replay
-  `python3 -I experiments/two_tags.py "$D/Supplementary_data.Rdata" --details`.
-  Document exact commands, IDs, credits and effects on previous claims.
+## Exhaustive sensitivity
 
-## After the primary comparison
-
-At 03261ce, nearest flags agreed 558/558 at zero offset on 248,
-but disagreed on 133/1,144 for 250 with A starting 24.8 s later.
-Completed and guarded comparisons lost most of the apparent gain.
-The guarded rate still beats own by 2.15 points for 248. Do not
-claim literal disappearance of every advantage.
-
-Check whether offsets alone could explain the 250 mismatches. For
-each full B bin with a positive flag, require valid binary flags for
-all A bins it overlaps and full temporal coverage. Count a contradiction
-if all those A flags are zero. Repeat both ways on all six pairs
-without the previous-history requirement. For a common set of starts
-with perfect annotation this is necessary, and sufficient for binary
-flags if one allows arbitrary starts in each positive intersection.
-Test only logical compatibility. Flag one contradictory row if present.
-Do not infer independent detection from compatibility. No change to
-the forecast rule, selection or field assignment.
+1. Assign each shared conflict A-only, B-only, neither or leave both.
+   Keep both tag observations. Only change their focal flags. The 64
+   single-wearer assignments are primary. Also report 729 with no
+   both (third whale allowed), and all 4,096 including unresolved
+   conflicts. Assignments are hypothetical and need not be equally
+   likely, biologically independent, or even plausible.
+2. Hold #979's clock, travel interpolation and anchors fixed, as in its
+   review check. Recompute all listener starts, previous-start ages,
+   eligible shifts and caller records in both directions. Verify both
+   and neither against #979. Then separately **rebuild** the instrument
+   for every assignment, including nearest anchors, time mapping,
+   direction and depth checks. Report failures by reason. Score only
+   passing assignments. Recheck the original matched identities. Reject
+   reinterpretation as new calibration or independent evidence of credit.
+3. Give ranges of observed, expected, eligible counts and O/E with
+   joint endpoints. Count below versus at or above one, undefined and
+   expected at least 15. Check how often a sign differs between the two
+   analyses on common valid assignments. Record endpoint witnesses by
+   state string in chronological sw091a order, no source rows.
+4. Cross-check all endpoint witnesses with independent direct counting
+   of observed and shifted calls instead of the upstream window methods.
+   Verify original and both-removed counts, all combinatorial totals,
+   closest assignment changes and exact eligible denominators. No
+   bootstrap or p-values for a list of hypotheses. These are finite
+   sensitivity ranges conditional on the annotations, with shared
+   bouts, uncertain travel, missing calls and possible earlier errors.
+   Do not infer who actually made the calls.
