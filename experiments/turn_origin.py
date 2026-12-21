@@ -24,6 +24,8 @@ def input465(source, dates, calls):
     intervals, why, ctx = a["build"](rows, days, flagged)
     assert len(intervals) == 996 and len(flagged) == 457
     print("interval exclusions and retentions", sorted(why.items()))
+    a["series"] = {tag: [r["clicks"] for r in c["group"]
+                         if r["focal"] == 0 and r["complete"]] for tag, c in ctx.items()}
     other = {}
     own = {}
     for tag, c in ctx.items():

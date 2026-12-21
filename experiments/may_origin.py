@@ -53,6 +53,8 @@ def may(source, root):
 
     api = dict(U=Fraction(1), quarter=Fraction(1, 4), risk_sets=risk,
                covariates=m["covariates"])
+    api["series"] = {stem: [r["times"] for r in m["cov_rows"](c["sheet"])[0]]
+                     for stem, c in ctx.items()}
     return m, api, ivs, other, own
 
 
