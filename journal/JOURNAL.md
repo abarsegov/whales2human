@@ -126,6 +126,36 @@ bounds fixed in advance on the 2019-2020 deployments. Superseded by the tighter 
 - Ranks are known from the surface (Whitehead 1989). I found no measurement at depth, after two searches only.
 - Frozen on `claude/adeon-abreast` before any test track existed.
 
+### E011 The three frozen ADEON tests, first three deployments (2026-12-21, confirmatory, interim)
+
+BLE AMAR705, SAV AMAR679 and WIL AMAR532 passed the entry rule (98.9, 98 and 94.9% of loud clicks on the calibration ellipsoid, echo-delay errors 19, 28 and 17 ms). HAT, JAX, VAC and CHB are still being read.
+
+| Test | Result | Status |
+| --- | --- | --- |
+| E009 shared course | +0.165 m2/s2 (0.045 to 0.250), opposite sides -0.259 (-0.341 to -0.098), forecast gain 7.0% (2.9 to 9.4), decoys -3.5%, turn copying +0.001 (-0.007 to 0.014) | all four parts met |
+| E010 side by side | -0.504 (-0.614 to -0.272), random courses -0.014 sd 0.137 | criterion met |
+| E007 neighbour clicks | five effects inside their limits, 108,238 forecasts | void by the letter of the plan, see below |
+
+- **Flaw in the E007 plan.** A planted effect had to push every test beyond its limit. For approach I planted 20 m against a limit of 25 m, which cannot work. The other rows responded. With 30 m planted the test passes its limit, checked afterwards.
+- **Two changes after the freeze**, both disclosed in the plans. A bound at the end of a file in the click detector, before any score. The old and new landers of a site overlapped for days, seen after BLE AMAR705 had been scored. I dropped those dates. Before that BLE alone gave +0.218, 6.6%, -0.371 and no reaction.
+- **Weakness of E009.** With pairs at least 15 degrees apart the value is +0.101 (-0.034 to 0.188) and the gain 3.6% (-2.1 to 6.8). E010 does not weaken (-0.574). Close pairs do not share click times more often than distant ones, so they are not echoes.
+- WIL AMAR532 adds almost nothing: three pair-windows.
+
+Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), `claude/adeon-neighbour-independence`. Pull request texts are in [pull-requests](pull-requests/).
+
+### E012 Another ocean, another method: Bahamas 2002 (2026-12-21, predictions frozen in ed5bbdc8 before the audio was opened)
+
+- Data set 1 of the 2005 Monaco workshop, six hydrophones 4 km apart, 20 minutes, public in the NOAA archive. Clicks are placed by arrival times. Slid recordings give chains with a score of 8 at most, real ones 48 to 286.
+- **Shared course: agrees.** Three whales 1.3 to 4.9 km apart at 1.03, 1.02 and 0.96 m/s within 13 degrees for 16 to 17 minutes, p = 0.004. Under the strict joining rule only two whales qualify and the plan says void.
+- **Side by side: unresolved.** -0.185, p = 0.43.
+- **A tempting result I rejected.** One joining rule gave the predicted rank (-0.627, p = 0.05). It had glued two whales together.
+- The near-bottom current there peaks at about 0.26 m/s according to a search engine's extract of a 1969 report. I have not read the report.
+
+### E013 Lead: spacing within the rank (2026-12-21, development only, open)
+
+- Speed of approach to a neighbour by distance: -0.12 m/s (-0.41 to 0.04) below 200 m, +0.09 (-0.04 to 0.24) at 2.5 to 4 km. A line in log distance has slope +0.033 (-0.023 to 0.104). Not established.
+- If whales keep their distance, this is the first candidate for a movement response to a neighbour at depth. It needs its own plan and the four unread deployments.
+
 ## Unresolved methodological concerns
 
 - Files repeat a noise step near 340 to 416 s. Gate starts, ends and pauses on the per-second noise floor.
