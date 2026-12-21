@@ -1,6 +1,5 @@
 """Partition the #465 end cue by the previous wearer end. See turn-origin-plan.md."""
 from bisect import bisect_right
-from collections import Counter
 import hashlib
 from pathlib import Path
 import runpy
@@ -35,7 +34,7 @@ def input465(source, dates, calls):
     return a, intervals, other, own
 
 
-def flags(origin, end, records):
+def flags(origin, records):
     """Fresh, bridging, past. One or more can be true before precedence."""
     return (any(start > origin for start, _ in records),
             any(start <= origin < last for start, last in records),
@@ -50,21 +49,21 @@ def matrix(a, intervals, other, own, local=False):
     rs = a["risk_sets"](intervals, local=local)
     dates, at, flat = [], [], []
     for i, risk, elapsed in rs:
-        tag = intervals[i]["tag"]
         dates.append(intervals[i]["date"])
         at.append(len(flat))
         # The first row in each set is the observed event.
         for j in [i] + [q for q in risk if q != i]:
+            tag = intervals[j].get("stem", intervals[j]["tag"])
             e = intervals[j]["E"]
             t = e + elapsed
             ends = stops[tag]
             lo = bisect_right(ends, t - 2 * U)
             near = cues[tag][lo:bisect_right(ends, t)]
-            lag = cues[tag][lo:bisect_right(ends, t - U // 4)]
+            lag = cues[tag][lo:bisect_right(ends, t - a.get("quarter", U // 4))]
             onset = bisect_right(starts[tag], t) > bisect_right(starts[tag], t - U)
             z, older, wearer = a["covariates"](t, ends, own[tag])
             assert z == bool(near)
-            flat.append((*flags(e, t, near), *flags(e, t, lag), older, wearer, onset,
+            flat.append((*flags(e, near), *flags(e, lag), older, wearer, onset,
                          z, any(s == e for s, _ in near), any(b == e for _, b in near),
                          any(b == t for _, b in near)))
     return np.asarray(flat, float), np.array(at), np.array(dates)
@@ -136,6 +135,7 @@ def assess(name, x, at, dates, detail=False):
           (gain < -1e-10).sum(), (abs(gain) <= 1e-10).sum(), "omit largest",
           round(np.exp(drops[np.argmax([(dates == d).sum() for d in days])][0]), 6))
     if detail:
+        print("post hoc equal-date mean gain", round(gain.mean(), 9))
         print("F support", sum(np.ptp(r) > 0 for r in np.split(x[:, 0], at[1:])),
               "varying sets. Omit ranges", np.exp(np.min(drops, axis=0)[:3]),
               np.exp(np.max(drops, axis=0)[:3]))
@@ -183,8 +183,8 @@ def check(data, primary=True):
 
 
 if __name__ == "__main__":
-    assert flags(10, 15, [(11, 15), (10, 11), (9, 10)]) == (True, True, True)
-    assert flags(10, 15, []) == (False, False, False)
+    assert flags(10, [(11, 15), (10, 11), (9, 10)]) == (True, True, True)
+    assert flags(10, []) == (False, False, False)
     assert exclusive(np.eye(3)).sum() == 3
     assert exclusive(np.array([[1, 1, 1], [0, 1, 1]])).tolist() == [[1, 0, 0], [0, 1, 0]]
     check(input465(*map(Path, sys.argv[1:])))
