@@ -22,7 +22,7 @@ PINS = {
 }
 
 
-def cohort(p929,p738,p465,early,may):
+def cohort(p929,p738,p465,early,may,return_ctx=False):
     for src,names in [(p929,["catch_up.py","catch-up.sha256"]),
                       (p738,["own_cycle_2018.py","inputs.sha256","sensor-shape.sha256"]),
                       (p465,["own_cycle.py","own-cycle.sha256"])]:
@@ -53,6 +53,8 @@ def cohort(p929,p738,p465,early,may):
         ivs.extend([dict(v,cohort=source) for v in sample])
     ctx = {**g["S19A"][4],**g["S04"][4]}
     tags = cu["tags_from"](oc,ctx,own)
+    if return_ctx:
+        return cu,oc,ivs,tags,ctx
     return cu,oc,ivs,tags
 
 
