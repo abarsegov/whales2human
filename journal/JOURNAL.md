@@ -118,6 +118,14 @@ bounds fixed in advance on the 2019-2020 deployments. Superseded by the tighter 
 - Changes of heading within a recording are uncorrelated at 0 to 2 minutes. **The whales share a course. They do not copy each other's turns.**
 - Plan, code and coefficients frozen on `claude/adeon-shared-heading`, commit bd52843d, before any test track existed.
 
+### E010 Lead: the group at depth is abreast (2026-12-21, exploratory, then frozen)
+
+- Mean cos 2(angle) between the line joining two whales and the group's course, weighted by squared group speed: -0.284 (-0.443 to -0.079),
+  1,636 pair-minutes on 39 station-days. Random courses on the same geometry give -0.009, sd 0.086.
+- The weighting was chosen after looking. Unweighted it is -0.100 (-0.27 to 0.06).
+- Ranks are known from the surface (Whitehead 1989). I found no measurement at depth, after two searches only.
+- Frozen on `claude/adeon-abreast` before any test track existed.
+
 ## Unresolved methodological concerns
 
 - Files repeat a noise step near 340 to 416 s. Gate starts, ends and pauses on the per-second noise floor.
