@@ -14,6 +14,8 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   about twice as often as their rhythms explain, then fewer starts at 1-3 s and more at 3-4 s
   (#902, #1002, #1027, #929). Caller labels come from human annotation, so an assignment made
   independently of timing is the missing ingredient.
+- This program (interim, three of seven test deployments): whales that hunt together share a course (E009), stand side by side (E010) and share a depth (E014). The others' movement forecasts a whale's next two minutes.
+  Their single clicks and pauses do not (E007). All of this can come from a shared situation.
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
 
 ## Datasets
@@ -156,8 +158,24 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - Speed of approach to a neighbour by distance: -0.12 m/s (-0.41 to 0.04) below 200 m, +0.09 (-0.04 to 0.24) at 2.5 to 4 km. A line in log distance has slope +0.033 (-0.023 to 0.104). Not established.
 - If whales keep their distance, this is the first candidate for a movement response to a neighbour at depth. It needs its own plan and the four unread deployments.
 
+### E014 Shared depth, and a whale drifts towards its neighbours' depth (2026-12-21, frozen in f7ca0487, then scored)
+
+- First version with click-by-click range: a false lead. Own history explained 1.5% of the variance, so the depth was mostly noise. With the range smoothed over the track it explains 25 to 36%.
+- Frozen test on BLE AMAR705, SAV AMAR679, WIL AMAR532: same-minute depth correlation +0.355 (0.146 to 0.798), +0.186 with range removed, gone at 2 to 4 h. **Neighbours' depth forecasts the next vertical movement, partial r +0.123 (0.054 to 0.239).**
+  Neighbours' vertical speed left its ±0.2 limit (+0.098, -0.060 to 0.310). That prediction failed.
+- **My own error, caught the same hour.** A control with the group's depth 1.5 h before *and after* seemed to explain everything. The later recordings hold the same whale after its move. With earlier recordings only the neighbours keep their effect (+0.148, 0.074 to 0.261).
+- Half of the effect survives when neighbours are swapped within a day. It shows in diving whales, not clearly in level ones. Reading: one food layer and dives that start together.
+- Branch `claude/adeon-shared-depth`.
+
+### E015 Do neighbours add to the earlier course of the group? (2026-12-21, exploratory, then frozen in 206e55a0 for the four unread deployments)
+
+- The group's course in the previous 1.5 h is a strong predictor, also for whales alone in a recording (+0.39, 0.23 to 0.54).
+- Neighbours still add: +0.183 (0.068 to 0.281) in 2019-2020, +0.147 (0.065 to 0.244) in 2018-2019. Both together remove 12.9% (8.0 to 16.9) of the squared error with coefficients from 2018-2019.
+- HAT, JAX, VAC and CHB had no track at the freeze. They will be the independent test, if they hold enough whales.
+
 ## Unresolved methodological concerns
 
+- A control built from other recordings must stop at the time of the forecast (E014, E015).
 - Files repeat a noise step near 340 to 416 s. Gate starts, ends and pauses on the per-second noise floor.
 - One whale can appear twice through different echo paths. Drop pairs with a constant click-to-click lag.
 - The vertical is known to about 4 degrees, so ranges beyond 2 km are uncertain by some 10 to 20%.
