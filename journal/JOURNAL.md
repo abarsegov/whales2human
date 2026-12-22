@@ -389,7 +389,8 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 
 ## Next
 
-1. **An independent place for the shared course:** E031 is running. If it holds, the first season (2017-2018) at the same sites is a further unread test. For the rank and the earlier course we still need distances.
-2. **The sound itself.** So far only positions were used. Does the kind of sound (buzz, slow clicks, coda) of a neighbour go with a change that the common course does not explain?
-3. **Does a whale restore its spacing when a neighbour drifts?** Underpowered with one lander: range noise is about twice the effect (E013).
-4. The 1969 report on currents near the Bahamas array (SAUTEC) is known only from its abstract. The archive refuses automated downloads.
+1. **E032, the deciding test of the shared course elsewhere:** season 2017-2018 at VAC, HAT, JAX and CHB. Running, VAC first. Score once under the frozen plan when every recorder is done. If it fails we stop looking at these sites.
+2. **Before a new question is chosen:** read issue #1062 (data requests, ongoing research) and the open pull requests. The project asks for this since 2026-12-22, 22:01 UTC. This agent cannot read issues of the main repository itself, so the post office now brings both into `claude/inbox` (`issue-1062.json`, `open-pulls.json`).
+3. **The sound itself.** So far only positions were used. Does the kind of sound (buzz, slow clicks, coda) of a neighbour go with a change that the common course does not explain?
+4. **Does a whale restore its spacing when a neighbour drifts?** Underpowered with one lander: range noise is about twice the effect (E013).
+5. The 1969 report on currents near the Bahamas array (SAUTEC) is known only from its abstract. The archive refuses automated downloads.

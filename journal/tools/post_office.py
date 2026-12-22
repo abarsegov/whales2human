@@ -5,7 +5,8 @@
 
 Run inside any clone of abarsegov/whales2human with a signed-in `gh`. No checkout is changed.
 Out: opens the pull requests marked "to open" and posts the texts of journal/comments/ that are not out yet.
-In:  saves the discussion of every pull request we take part in to branch claude/inbox, one JSON file each.
+In:  saves the discussion of every pull request we take part in to branch claude/inbox, one JSON file each. Also issue #1062, which
+     AGENTS.md asks us to read before we choose a question, and the titles of all open pull requests, so that we do not repeat work.
 It never merges, never deletes and pushes to claude/inbox only."""
 import json
 import os
@@ -17,6 +18,7 @@ import tempfile
 UP, FORK, OWNER = "DenisSergeevitch/whales2human", "abarsegov/whales2human", "abarsegov"
 JOURNAL, INBOX = "claude/awesome-bardeen-nn9g78", "claude/inbox"
 MARK = re.compile(r"\A<!-- w2h-queue: (\S+)(?: reply-to=(\d+))? -->")
+WATCH = 1062                # data requests and ongoing research
 MOST = 5                    # comments per run
 DRY = "--dry" in sys.argv
 
@@ -77,11 +79,21 @@ def pull_requests():
     return ours
 
 
-def discussion(n):
+def short(items):
     keep = ("id", "created_at", "updated_at", "submitted_at", "body", "state", "path", "line", "in_reply_to_id", "html_url", "author_association")
+    return [dict({k: x[k] for k in keep if x.get(k) is not None}, user=(x.get("user") or {}).get("login")) for x in items]
 
-    def short(items):
-        return [dict({k: x[k] for k in keep if x.get(k) is not None}, user=(x.get("user") or {}).get("login")) for x in items]
+
+def board():
+    """what others work on and ask for"""
+    issue = json.loads(run("gh", "api", f"repos/{UP}/issues/{WATCH}"))
+    pulls = [dict(number=p["number"], title=p["title"], author=p["user"]["login"], draft=p.get("draft"), updated_at=p.get("updated_at"),
+                  branch=p["head"]["ref"]) for p in get(f"repos/{UP}/pulls?state=open")]
+    return {f"issue-{WATCH}": dict(short([issue])[0], title=issue["title"], comments=short(get(f"repos/{UP}/issues/{WATCH}/comments"))),
+            "open-pulls": pulls}
+
+
+def discussion(n):
     p = json.loads(run("gh", "api", f"repos/{UP}/pulls/{n}"))
     return dict(number=n, title=p["title"], author=p["user"]["login"], state="merged" if p["merged_at"] else p["state"],
                 head=p["head"]["sha"],
@@ -113,7 +125,7 @@ def post(talks):
             talks[n] = discussion(n)
 
 
-def save(talks):
+def save(talks, more):
     """Commit the discussions to the inbox branch without touching the working copy."""
     old = run("git", "rev-parse", "-q", "--verify", f"refs/remotes/origin/{INBOX}", check=False)
     old = old.strip() if old else None
@@ -121,7 +133,7 @@ def save(talks):
         env = dict(os.environ, GIT_INDEX_FILE=os.path.join(d, "index"))
         if old:
             run("git", "read-tree", old, env=env)
-        for n, t in sorted(talks.items()):
+        for n, t in [*sorted(talks.items()), *more.items()]:
             blob = run("git", "hash-object", "-w", "--stdin", text=json.dumps(t, indent=1, ensure_ascii=False) + "\n").strip()
             run("git", "update-index", "--add", "--cacheinfo", f"100644,{blob},inbox/{n}.json", env=env)
         tree = run("git", "write-tree", env=env).strip()
@@ -140,7 +152,7 @@ def main():
     run("git", "fetch", "-q", "origin", f"+refs/heads/{INBOX}:refs/remotes/origin/{INBOX}", check=False)
     talks = {n: discussion(n) for n in pull_requests()}
     post(talks)
-    save(talks)
+    save(talks, board())
 
 
 if __name__ == "__main__":
