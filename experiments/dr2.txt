@@ -1,0 +1,59 @@
+S01 ID matched / total after dropping sw133b 3621 3776
+raw strings / calendar dates / tags 17 14 22
+published roster
+selected tags per date Counter({1: 17})
+sequences / dates / calls / collapsed 41 17 3267 1047
+  roles per date distribution [(1, 3), (2, 8), (3, 2), (4, 4)]
+  onset ties / gaps >60s / sequences across REC 0 203 40
+  role 1 and focal / role 1 outside focal / focal outside role 1 1204 0 0
+sequence flips statistic / mean / plus one tail 170.67507429 156.09595649 0.03459308
+whole shuffled / block shuffled / observed / gap 2.0856093 1.5954689 1.2573727 0.8282366
+after repeats n / shuffled / observed / gap / tail 1000 2.7516734 2.5843376 0.1673358 0.0049751
+date signs only dates / statistic / mean / upper 14 170.6750743 163.4058956 1116/8192 0.1362305
+rebuild
+raw tags / rows 16 3433
+  02-03-2015 [('02-03-2015', 'sw061b', 324), ('02-מרץ-2015', 'sw061b', 946)]
+  19-03-2015 [('19-03-2015', 'sw078a', 182), ('19-מרץ-2015', 'sw078c', 58)]
+  31-03-2015 [('31-03-2015', 'sw090b', 295), ('31-מרץ-2015', 'sw090a', 333)]
+calendar tags / rows 14 3080
+  02-03-2015 [('02-03-2015', 'sw061b', 1270)]
+  19-03-2015 [('19-03-2015', 'sw078a', 182)]
+  31-03-2015 [('31-03-2015', 'sw090a', 333)]
+shared tags / rows 14 3080
+removed / added 353 0
+sequences / dates / calls / collapsed 33 14 2930 1044
+  roles per date distribution [(1, 3), (2, 6), (3, 2), (4, 3)]
+  onset ties / gaps >60s / sequences across REC 0 179 32
+  role 1 and focal / role 1 outside focal / focal outside role 1 1142 0 0
+independent statistic / mean / tail 156.1581130 141.2183382 0.0177964
+rebuilt dates / statistic / mean / upper 14 156.1581130 142.0797933 416/8192 0.0507812
+whole shuffled / block shuffled / observed / gap 2.2572941 1.8191045 1.4338780 0.8234161
+after repeats n / shuffled / observed / gap / tail 1005 2.7032964 2.4907175 0.2125789 0.0049751
+omit 01-04-2015 dates / statistic / mean / upper 13 153.7244888 141.9340518 358/4096 0.0874023
+omit 02-03-2015 dates / statistic / mean / upper 13 104.0621297 93.1043651 244/4096 0.0595703
+omit 07-04-2015 dates / statistic / mean / upper 13 157.8293505 142.1069915 121/4096 0.0295410
+omit 10-04-2015 dates / statistic / mean / upper 13 155.2113547 140.1838892 164/4096 0.0400391
+omit 12-04-2016 dates / statistic / mean / upper 13 156.3255521 140.6474700 105/4096 0.0256348
+omit 12-05-2016 dates / statistic / mean / upper 13 155.4627241 142.1164619 267/4096 0.0651855
+omit 13-05-2016 dates / statistic / mean / upper 13 155.2593298 141.0188236 205/4096 0.0500488
+omit 16-04-2014 dates / statistic / mean / upper 13 141.1775679 128.0055781 259/4096 0.0632324
+omit 19-03-2015 dates / statistic / mean / upper 13 149.4771379 139.2770780 399/4096 0.0974121
+omit 24-04-2014 dates / statistic / mean / upper 13 156.4271123 142.2384763 216/4096 0.0527344
+omit 24-04-2016 dates / statistic / mean / upper 13 155.3615318 142.0837005 275/4096 0.0671387
+omit 26-03-2015 dates / statistic / mean / upper 13 143.4486306 135.6229969 339/4096 0.0827637
+omit 29-04-2014 dates / statistic / mean / upper 13 154.5545566 142.3992414 362/4096 0.0883789
+omit 31-03-2015 dates / statistic / mean / upper 13 146.3507160 136.6636234 504/4096 0.1230469
+wearer restriction
+sequences / dates / calls / collapsed 11 11 1142 357
+  roles per date distribution [(1, 11)]
+  onset ties / gaps >60s / sequences across REC 0 71 11
+  role 1 and focal / role 1 outside focal / focal outside role 1 1142 0 0
+wearer dates / statistic / mean / upper 11 70.6538083 62.7697412 136/1024 0.1328125
+original labels on shared rows
+sequences / dates / calls / collapsed 33 14 2930 951
+  roles per date distribution [(1, 3), (2, 6), (3, 2), (4, 3)]
+  onset ties / gaps >60s / sequences across REC 0 179 32
+  role 1 and focal / role 1 outside focal / focal outside role 1 1142 0 0
+independent statistic / mean / tail 154.6021792 145.8907501 0.0925815
+old labels dates / statistic / mean / upper 14 154.6021792 147.8000753 894/8192 0.1091309
+reference, date and literal reversal checks passed

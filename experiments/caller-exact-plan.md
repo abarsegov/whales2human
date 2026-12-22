@@ -1,0 +1,11 @@
+# DR-03 · Does sampling noise explain the change of decision?
+
+22 December 2026 UTC · @abarsegov with OpenAI Codex
+
+Post-result check on [DR-02](caller-calendar-plan.md), inheriting all dates, role and tag filters, hashes, credits and letter definitions. The corrected one-tag sample gave 0.017796 with the [#1805](https://github.com/DenisSergeevitch/whales2human/pull/1805) seed for 5,000 independent sequence reversals, and 416/8192 = 0.05078125 reversing whole dates. The published raw roster gave 0.034593. The 0.025 threshold predated this check.
+
+**Prediction.** With the corrected 33 sequences and their newly fitted letters held fixed, the exact tail under independent sequence reversals is below 0.025. A value at or above 0.025 refutes this. This checks the sensitivity of the published diagnostic. It does not justify treating callers recorded together as independent or favor a null model according to the smaller tail.
+
+- Rebuild the DR-02 sample and require 33 sequences, 14 dates, 2,930 calls before collapsing and 1,044 after. For each unordered pair of letters, count signed imbalances by sequence. Verify the observed statistic within 1e−6 of 156.158113. Expand the sum of their squares divided by total occurrences into a constant and pairwise products of signs. Use a common integer denominator. Count equality in the upper tail. A global reversal makes fixing one sign harmless.
+- Count with branch and bound. Assign signs in decreasing order of total absolute incident weight, tie by sequence index. At any partial assignment bound the unassigned contribution by the sum of absolute net fields from assigned signs plus absolute weights between unassigned vertices. Stop at 3 million visited nodes and retain lower and upper counts if needed. Check the counter against literal enumeration on at most 12 sequences and the DR-02 whole-date count on all 14 days.
+- If the resulting interval straddles 0.025, also report a fresh 200,000-draw independent sequence estimate (NumPy default_rng 221805, batches of 1,000 draws with one row per draw, plus-one correction). Give a 99% exact binomial interval for Monte Carlo uncertainty only and compare it with 0.025. Distinguish such a result from an exact count. No other optimization or hypothesis search.

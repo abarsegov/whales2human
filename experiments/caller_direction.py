@@ -122,7 +122,7 @@ def exact(seqs,label,verify=False):
     total = 2**(len(days)-1)
     ge = sum(score((1,)+s)>=obs for s in product((-1,1),repeat=len(days)-1))
     print(label,'dates / statistic / mean / upper',len(days),'%.7f %.7f' % (obs/denom,const/denom),
-f'{ge}/{total}',f'{ge/total:.7f}'+(' insufficient' if len(days)<7 else ''))
+          f'{ge}/{total}',f'{ge/total:.7f}'+(' insufficient' if len(days)<7 else ''))
     return ge/total
 
 
