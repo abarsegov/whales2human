@@ -1,0 +1,18 @@
+Stretches 50, eligible links 4, shared detections excluded 0
+10 m/s + 100 m
+Reproduced 45-name depth violations: 0..5 for perfect fits, grid median 4
+Forced pairs 1, unique stretches 2, conflicts 0, unnamed 0, A/B 1/1, blocks 1
+Agreement 2/2 insufficient coverage
+Minimum violations: depth 0, change 0
+depth: 38 clocks, 18..45/45, forced 12 (12 agree), perfect 13, any point/median sign change 0
+change: 327 clocks, 28..45/45, forced 17 (17 agree), perfect 23, any point/median sign change 1
+joint: 27 clocks, 41..45/45, forced 39 (39 agree), perfect 13, any point/median sign change 0
+Joint 80% floor: True
+20 m/s + 200 m
+Forced pairs 0, unique stretches 0, conflicts 0, unnamed 0, A/B 0/0, blocks 0
+No named forced stretches insufficient coverage
+Minimum violations: depth 0, change 0
+depth: 84 clocks, 18..45/45, forced 12 (12 agree), perfect 16, any point/median sign change 1
+change: 2121 clocks, 18..45/45, forced 0 (0 agree), perfect 27, any point/median sign change 100
+joint: 84 clocks, 18..45/45, forced 12 (12 agree), perfect 16, any point/median sign change 1
+Joint 80% floor: False
