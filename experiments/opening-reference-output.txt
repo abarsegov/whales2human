@@ -1,0 +1,61 @@
+verified 238 case definitions and p/q/r to 8 decimals
+verified 195 case definitions and p/q/r to 8 decimals
+May verified 57 15 30 0.240557 0.261394 0.241813
+May verified 45 10 23 0.251300 0.291919 0.253649
+trim 0
+S01 n 238 dates 12
+  published+A, reference, sign, rotation 0.258259 0.350694 0.352380 0.352434
+  ref v .5 gain -0.100694 omit -0.114878 -0.071274 positive dates 3
+  ref v published gain -0.092435 omit -0.104556 -0.064782 positive dates 4
+  sign v ref gain -0.001687 omit -0.002511 -0.001045 positive dates 4
+  sign v rotation gain 0.000053 omit -0.000968 0.001477 positive dates 5
+S04 n 57 dates 2
+  published+A, reference, sign, rotation 0.261394 0.339199 0.357376 0.353858
+  ref v .5 gain -0.089199 omit -0.137476 -0.040923 positive dates 0
+  ref v published gain -0.077805 omit -0.125562 -0.030049 positive dates 0
+  sign v ref gain -0.018176 omit -0.028061 -0.008292 positive dates 0
+  sign v rotation gain -0.003518 omit -0.009678 0.002642 positive dates 1
+S01 to S04 n 57 dates 2
+  published+A, reference, sign, rotation 0.252037 0.339100 0.342810 0.341361
+  ref v .5 gain -0.089100 omit -0.127030 -0.051171 positive dates 0
+  ref v published gain -0.087063 omit -0.120049 -0.054077 positive dates 0
+  sign v ref gain -0.003710 omit -0.004241 -0.003179 positive dates 0
+  sign v rotation gain -0.001450 omit -0.001598 -0.001301 positive dates 0
+tol ns 100000 unique 3678 binary 3521 ambiguous S01 rows 0 unlinked 162
+B-wearer n 72 dates 11
+  published+A, reference, sign, rotation 0.254863 0.289961 0.291442 0.293972
+  ref v .5 gain -0.039961 omit -0.068377 0.005401 positive dates 5
+  ref v published gain -0.035097 omit -0.057507 0.004638 positive dates 5
+  sign v ref gain -0.001482 omit -0.002524 0.000086 positive dates 4
+  sign v rotation gain 0.002529 omit -0.000917 0.004439 positive dates 5
+all-other n 55 dates 7
+  published+A, reference, sign, rotation 0.210146 0.190790 0.190050 0.186120
+  ref v .5 gain 0.059210 omit 0.030900 0.095084 positive dates 4
+  ref v published gain 0.019355 omit -0.008735 0.057921 positive dates 4
+  sign v ref gain 0.000741 omit -0.000777 0.002096 positive dates 4
+  sign v rotation gain -0.003930 omit -0.005877 -0.001155 positive dates 2
+S01 remove sw061 n 128 dates 11
+  published+A, reference, sign, rotation 0.260973 0.341107 0.341603 0.344254
+  ref v .5 gain -0.091107 omit -0.106398 -0.058664 positive dates 3
+  ref v published gain -0.080134 omit -0.097914 -0.048981 positive dates 3
+  sign v ref gain -0.000496 omit -0.001151 0.000676 positive dates 5
+  sign v rotation gain 0.002650 omit 0.002014 0.004130 positive dates 8
+trim 1
+S01 n 195 dates 12
+  published+A, reference, sign, rotation 0.265913 0.410944 0.410994 0.417070
+  ref v .5 gain -0.160944 omit -0.179050 -0.121506 positive dates 1
+  ref v published gain -0.145031 omit -0.163672 -0.105412 positive dates 3
+  sign v ref gain -0.000051 omit -0.001832 0.001664 positive dates 7
+  sign v rotation gain 0.006075 omit 0.003872 0.007991 positive dates 8
+S04 n 45 dates 2
+  published+A, reference, sign, rotation 0.291919 0.374857 0.410573 0.391997
+  ref v .5 gain -0.124857 omit -0.173763 -0.075952 positive dates 0
+  ref v published gain -0.082938 omit -0.120472 -0.045405 positive dates 0
+  sign v ref gain -0.035715 omit -0.040273 -0.031158 positive dates 0
+  sign v rotation gain -0.018576 omit -0.023346 -0.013805 positive dates 0
+S01 to S04 n 45 dates 2
+  published+A, reference, sign, rotation 0.250904 0.355497 0.361677 0.357353
+  ref v .5 gain -0.105497 omit -0.165220 -0.045774 positive dates 0
+  ref v published gain -0.104593 omit -0.159094 -0.050092 positive dates 0
+  sign v ref gain -0.006180 omit -0.006299 -0.006061 positive dates 0
+  sign v rotation gain -0.004324 omit -0.005034 -0.003615 positive dates 0
