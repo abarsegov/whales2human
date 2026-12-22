@@ -16,13 +16,20 @@ from ongoing_clock import pulses
 MINUTE = 60*S
 
 
-def wearer(path):
+def wearer(path, fallback=False):
     by_tag = defaultdict(list)
     with path.open(encoding="utf-8-sig", newline="") as f:
         for r in csv.DictReader(f):
             if not r["Focal"] or float(r["Focal"]) != 1 or int(r["Whale"]) != 1:
                 continue
             name = "sw" + r["Date"][-2:] + "_" + r["Tag"][2:]
+            if int(r["nClicks"]) > 41:
+                # One 54-click wearer row with only 40 interval columns.
+                assert name == "sw15_061b" and int(r["nClicks"]) == 54
+                if fallback:
+                    assert ns(r["Duration"]) > 0
+                    by_tag[name].append(ns(r["TsTo"]) + ns(r["Duration"]))
+                continue
             intervals = [ns(r[f"ICI{i}"]) for i in range(1, int(r["nClicks"]))]
             if len(intervals) < 2 or min(intervals) <= 0:
                 continue
@@ -209,6 +216,9 @@ def main(path, click_path):
     compare("no-jumps", [r for r in rows if r.tag not in CUTS])
     compare("no-near", [r for r in rows if not r.shared])
     compare("no-own-control", rows, False)
+    alt = sample(marks, calls, wearer(path, fallback=True))
+    print("changed wearer flags", sum(r.own != q.own for r, q in zip(rows, alt, strict=True)))
+    compare("span-fallback", alt)
     specific = all(x is not None and x[1] for x in others)
     print("shift support", specific)
     if not primary or not primary[1] or not specific:

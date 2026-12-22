@@ -65,3 +65,8 @@ Before scoring, a code review flagged an ambiguity in the displaced
 comparisons. Conservatively require the same numerical support minima
 for each of the four displaced controls to issue a timing verdict.
 Report failures of the primary direction or effect size separately.
+
+The first command stopped in the input loader before outcomes. One
+54-click wearer annotation exceeds the 40 interval columns. Exclude it
+from the primary own-call flag because the full span cannot be checked.
+Separately add it using the supplied Duration to see if any flag changes.
