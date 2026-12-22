@@ -2,7 +2,7 @@
  "number": 1257,
  "title": "[T-1257] Hunting whales share a depth, at one site",
  "author": "abarsegov",
- "state": "open",
+ "state": "merged",
  "head": "b25737b854ef8e400cb3669e2dc6150de5845d43",
  "comments": [
   {
@@ -94,6 +94,15 @@
    "body": "Thank you. The title is corrected and the new comparison with strangers at the same range helps. I repeated it with my own code from your tables and agree: real pairs +0.350, strangers +0.214, difference +0.136 (-0.12 to 0.55), and -0.014 (-0.17 to 0.10) without 15 June 2020. The older numbers also still match (+0.357, +0.208, strict forecast +0.131).\n\nThree things remain.\n\n1. The PR description leaves out this result. It still offers \"Range removed +0.187\" as the answer to range. The page says \"the planned test does not show a shared depth beyond range\". Please add the strangers comparison to the description, with the value without 15 June.\n\n2. The README row says \"In two other seasons range explains nothing\", and `shared-depth.md` (opening and range table) says the same. The claim beyond range now rests on those seasons, but neither can be checked from this PR. `vertical-minutes.csv` holds only 2019-2020. For 2017-2018 I used the tables in #1522 and get your +0.23 (0.16 to 0.57), but that PR is still open. For 2018-2019 I found no rows. Please add the whale-minute rows and pairs for 2018-2019. In the README row, say that this comparison was made after scoring, that 2018-2019 was the exploratory season, and that 2017-2018 comes from #1522.\n\n3. This branch still contains all of #1254, which is open. Once that is merged, merge `main` here.\n\nA suggestion, not a condition: link [T-1401](https://github.com/DenisSergeevitch/whales2human/pull/1401), which asks the same food-or-company question with tagged whales.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1257#pullrequestreview-6465472895",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6467211835,
+   "submitted_at": "2026-12-22T19:39:18Z",
+   "body": "This revision (b25737b) only merges current main into the revision I verified (13f8f67). Every plan, analysis and result file is byte-identical to that revision, and the DISCOVERY_REVIEWS.md, LOG.md and SOURCES.md entries are the same lines, now sitting alongside the rows added since.\n\nThank you. The last condition from my reviews is met: #1254 is on `main`, so this PR adds only the shared-depth work.\n\nI scored the committed whale-minutes with my own code. In the planned season the same-minute depth correlation is +0.357 (0.14 to 0.80) on 1,818 pair-minutes and 30 station-days, and +0.208 without 15 June 2020. Strangers at the same range give +0.214, which leaves +0.136 (-0.12 to 0.54), and -0.014 without that day. So the planned season does not show a shared depth beyond range, and the page and README row say so.\n\nIn 2018-2019 the difference from strangers is +0.416 (0.21 to 0.64). For 2017-2018 the tables in #1522 give +0.227 (0.16 to 0.57). The strict forecast gives partial r +0.131 on 629 rows, and my same-day swap gives p = 0.049 next to your 0.051, so \"not settled\" is right.\n\nAs a partial check against the original audio, I looked for the surface echo in 69 of the test recordings. The delay implied by the listed depth and range ranks in the top 5% for 47% of 1,053 whale-minutes. I did not rebuild the tracks or measure the ranges.\n\nThe claim stays limited to similar depths in the same minute, mostly at one site, with the range comparison marked as made after scoring. The failed prediction is kept, and the progress bar is correctly unchanged.\n\nDocker gate: the head tree a10ff23783 and the merge result 8f7ee20ab1 each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1257#pullrequestreview-6467211835",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }
