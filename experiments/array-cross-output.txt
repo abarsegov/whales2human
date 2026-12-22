@@ -1,0 +1,53 @@
+upstream retained tracks, middle, total 38 31 791
+verified per-file counts and uniqueness within each window
+anchor arrivals 194 reverse on 3 {'agree': 193, 'conflict': 1}
+among agreements on 1 {'agree': 88, 'conflict': 1}
+reverse result and original peak class
+agree accepted 193
+conflict accepted 1
+expected arrivals 82 reverse on 3 {'missing': 36, 'agree': 33, 'conflict': 13}
+among agreements on 1 {'agree': 13, 'missing': 7, 'conflict': 4}
+reverse result and original peak class
+agree accepted 9
+agree no peak 10
+agree weak5 13
+agree weak5+lag 1
+conflict accepted 5
+conflict lag 1
+conflict no peak 7
+missing accepted 3
+missing no peak 9
+missing weak4 18
+missing weak4+weak5 6
+accepted by original: same path, reciprocal, fit B, count
+False False False 4
+False True False 6
+False True True 7
+early arrivals 6 reverse on 3 {'conflict': 5, 'agree': 1}
+among agreements on 1 {}
+reverse result and original peak class
+agree accepted 1
+conflict accepted 1
+conflict no peak 4
+accepted by original: same path, reciprocal, fit B, count
+False True False 2
+known anchors agreeing on 3 193 / 194
+distinct supported on both, expected early 13 0
+file expected early difference (histories with agreement on 3)
+5 0 0 0
+6 1 0 1
+7 2 0 2
+8 3 0 3
+9 1 0 1
+10 4 1 3
+11 2 0 2
+12 4 0 4
+13 1 0 1
+14 3 0 3
+15 4 0 4
+16 2 0 2
+17 3 0 3
+18 3 0 3
+expected early excess, positive minutes, omit range 33 1 32 13 28 32
+excluding accepted peaks expected early 24 0
+excess files omission joint contrast controls True True True True True True pass True
