@@ -1,0 +1,12 @@
+All N / B 2456 337 dates 14 early / B 76 14 dates early / mixed 11 11 generic only / B 60 7
+No sw061b N / B 1612 217 dates 13 early / B 40 6 dates early / mixed 10 10 generic only / B 11 0
+H Brier equal-date 0.10846407 pooled 0.11362380
+E Brier equal-date 0.10804747 pooled 0.11341772
+G Brier equal-date 0.10818464 pooled 0.11347998
+GE Brier equal-date 0.10809541 pooled 0.11349405
+H minus E equal-date +0.00041660, pooled +0.00020608
+Dates +/-/0 9/5/0, sign tail 0.211975, minimum standardized early slope -0.113290
+Worst deletion +0.00015405, no sw061b +0.00063548, unsupported
+G minus GE equal-date +0.00008923, pooled -0.00001408
+Dates +/-/0 8/6/0, sign tail 0.395264, minimum standardized early slope -0.115465
+Worst deletion -0.00003505, no sw061b -0.00003505, unsupported

@@ -1,0 +1,2 @@
+all W 2456 positives 337 early 76 early_positives 14 generic_only 60 generic_only_positives 7 dates 14 early_dates 11 mixed_dates 11
+excluding_sw061b W 1612 positives 217 early 40 early_positives 6 generic_only 11 generic_only_positives 0 dates 13 early_dates 10 mixed_dates 10
