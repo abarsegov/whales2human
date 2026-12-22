@@ -1,0 +1,24 @@
+Fixed from B onset, original matched and elapsed-time probability equivalence verified
+issued, scored, A, dates 343 334 180 11
+history,+rank,+duration,+both 0.2290470 0.2326373 0.2261940 0.2272684
+rank/duration gains -0.0035903 0.0028530 wins 5 7 min delete -0.0048288 0.0010984
+duration gain by date 0.0007890 0.0107761 0.0014890 0.0023486 0.0004700 0.0060263 -0.0015460 -0.0019819 -0.0024944 -0.0048923 0.0203983
+support True rank,duration pass (False, True)
+unknown targets bounds, rank/duration -0.0044308 0.0016316 to -0.0021468 0.0033925
+deleting one scored case, minimum -0.0048563 0.0019551
+whole-date deletion with refit, min/max -0.0095143 0.0010220 -0.0013001 0.0040595
+Fixed from B end
+issued, scored, A, dates 763 741 435 13
+history,+rank,+duration,+both 0.2138289 0.2160837 0.2145661 0.2167298
+rank/duration gains -0.0022548 -0.0007372 wins 6 7 min delete -0.0033602 -0.0011134
+duration gain by date 0.0004993 -0.0003607 -0.0005233 0.0001129 -0.0015243 0.0022626 0.0014890 0.0037782 0.0010723 -0.0001897 -0.0034444 0.0011941 -0.0139492
+support True rank,duration pass (False, False)
+common, scored both, targets changed 332 323 0
+common onset rank,duration gains -0.0036332 0.0032198
+common end rank,duration gains -0.0035378 -0.0031469
+S04 from B end with S01 parameters
+issued, scored, A, dates 50 49 31 2
+history,+rank,+duration,+both 0.2223429 0.2215750 0.2213796 0.2224880
+rank/duration gains 0.0007679 0.0009633 wins 1 2 min delete -0.0026568 0.0002401
+duration gain by date 0.0002401 0.0016865
+support True rank,duration pass (False, True)
