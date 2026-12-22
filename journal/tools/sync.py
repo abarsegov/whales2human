@@ -3,21 +3,23 @@
     python3 -I journal/tools/sync.py WORKDIR            merge, check, push
     python3 -I journal/tools/sync.py WORKDIR --dry      merge and check only
 
-LOG.md, SOURCES.md and the other shared tables grow at the end, so almost every merge conflicts there. A conflict is solved by keeping
-every line of main and adding ours below. The script stops at a branch, without pushing, if main would lose a line or if one of
+LOG.md, SOURCES.md and the other shared tables grow at the end, so almost every merge conflicted there. settle.py keeps our entries at
+quiet places instead. A conflict that is left is solved by keeping every line of main and adding ours. The script stops at a branch, without pushing, if main would lose a line or if one of
 our edits replaced a line of main, because that needs a person."""
 import re
 import subprocess
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import settle  # noqa: E402
+
 MAIN = "https://github.com/DenisSergeevitch/whales2human"
 # branch: (pull request, branch it builds on)
 BRANCHES = {
-    "claude/adeon-shared-heading": (1254, None),
     "claude/adeon-neighbour-independence": (1255, None),
-    "claude/adeon-abreast": (1256, "claude/adeon-shared-heading"),
-    "claude/adeon-shared-depth": (1257, "claude/adeon-shared-heading"),
+    "claude/adeon-abreast": (1256, None),
+    "claude/adeon-shared-depth": (1257, None),
     "claude/adeon-first-season": (1522, "claude/adeon-shared-depth"),
     "claude/adeon-dive-starts": (1523, None),
     "claude/compass-repair": (1613, None),
@@ -25,6 +27,9 @@ BRANCHES = {
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")
+# text of ours that is on main already: a branch may change it on purpose
+OUR_PAGES = ("discoveries/shared-course.md",)
+OUR_LINES = ("| [SADEON](", "- For [shared course](")
 CONFLICT = re.compile(r"<<<<<<< [^\n]*\n(.*?)\|\|\|\|\|\|\| [^\n]*\n(.*?)=======\n(.*?)>>>>>>> [^\n]*\n", re.S)
 
 
@@ -59,7 +64,7 @@ def union(where, name):
 
 def merge(where, ref, message):
     git(where, "-c", "merge.conflictStyle=diff3", "merge", "--no-commit", "--no-ff", ref, check=False)
-    trouble = [x for f in git(where, "diff", "--name-only", "--diff-filter=U").stdout.split() for x in union(where, f)]
+    trouble = [x for f in git(where, "diff", "--name-only", "--diff-filter=U").stdout.split() if not settle.rebuild(where, f, ref) for x in union(where, f)]
     git(where, "add", "-A")
     if trouble or git(where, "grep", "-nE", "^(<<<<<<<|>>>>>>>|[|]{7})( |$)", "--", "*.md", check=False).stdout:
         return trouble or ["conflict markers left"]
@@ -90,7 +95,8 @@ def main():
             continue
         ref = parent if parent and parent not in done else "upstream/main"
         trouble = merge(where, ref, f"Merge main at {head}, all rows of main kept")
-        lost = [x for x in git(where, "diff", "upstream/main", "--", "*.md").stdout.split("\n") if re.match(r"-(?!--)\s*\S", x)]
+        lost = [x for x in git(where, "diff", "upstream/main", "--", "*.md", *(f":!{f}" for f in OUR_PAGES)).stdout.split("\n")
+                if re.match(r"-(?!--)\s*\S", x) and not x[1:].startswith(OUR_LINES)]
         if trouble or lost:
             print(f"#{n} {b}: NEEDS A PERSON, not pushed", *(t[:160] for t in (trouble + lost)[:5]), sep="\n    ")
             if git(where, "rev-parse", "-q", "--verify", "MERGE_HEAD", check=False).stdout:

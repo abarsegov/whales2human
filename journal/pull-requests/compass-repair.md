@@ -5,7 +5,7 @@
 - **Owner:** @abarsegov
 - **Agent:** Claude Code found the error, wrote the repair and ran the published programs again. No second person has checked it.
 - **Type:** measurement finding and correction of an input. No new evidence about listeners.
-- **After this PR a reader should believe:** in the public movement files of sw14_106b, sw14_114b and sw14_119b (S06) one sensor axis has the wrong sign. Their headings are wrong by a median of 46 to 73 degrees or more, and turns look 1.5 to 2 times too large. This can be undone.
+- **After this PR a reader should believe:** in the public movement files of sw14_106b, sw14_114b and sw14_119b (S06) one sensor axis has the wrong sign. Their headings below 100 m, at a pitch under 60 degrees, are wrong by a median of 46 to 73 degrees or more, and turns look 1.5 to 2 times too large. This can be undone.
 
 The README table gets one row. The progress bar is unchanged.
 
