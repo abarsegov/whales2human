@@ -1,0 +1,25 @@
+T-244 all manual 206 saving -0.02023061
+hand a / kept / exclusions 110 109 {'count or index': 1}
+used by date [10, 18, 48, 33]
+primary
+2014-04-29 n / persistence / base / peak / standardized beta 10 1.5156143 0.2358009 0.2374683 -0.04343562
+2015-03-19 n / persistence / base / peak / standardized beta 18 1.1241979 19.7661111 19.0518232 -0.12270664
+2015-03-31 n / persistence / base / peak / standardized beta 48 1.3015201 1.5690544 1.6210285 -0.15842139
+2015-04-01 n / persistence / base / peak / standardized beta 33 1.8760578 1.3331624 1.3482825 0.0598398
+errors / gain / relative / dates better 5.72603220 5.56465064 0.16138156 0.02818384 1
+movable / in varying groups / rotations >= observed / plus-one tail 106 106 436 0.437
+exchanges 19 sizes by day [1, 5, 8, 5] equal exchanges then dates saving 0.11463919
+without 2014-04-29
+errors / gain / relative / dates better 8.93720214 8.74406493 0.19313721 0.02161048 2
+without 2015-03-19
+errors / gain / relative / dates better 2.15064201 2.07665139 0.07399062 0.03440397 2
+without 2015-03-31
+errors / gain / relative / dates better 10.19297562 9.20879225 0.98418337 0.09655506 1
+without 2015-04-01
+errors / gain / relative / dates better 12.11297605 11.54831289 0.56466317 0.04661639 2
+without log depth
+errors / gain / relative / dates better 5.54817659 5.58239701 -0.03422042 -0.00616787 2
+first per exchange
+errors / gain / relative / dates better 5.51353979 5.45172120 0.06181860 0.01121214 2
+support True positive training signs 1
+retire this forecast
