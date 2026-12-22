@@ -16,12 +16,13 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   independently of timing is the missing ingredient.
 - This program, three seasons of ADEON, nearly all data from one site (BLE):
   - **Held twice or more under frozen plans:** whales that click at the same time share a course (E009, E017) and, in the same minute, a depth (E014, E017).
+  - **Not confirmed elsewhere:** the shared course at VAC, HAT, JAX and CHB (E031), +0.06 (-0.12 to 0.32). Days left out by the plan give +0.54, so a third season decides (E032).
   - **Exploratory:** they stand side by side (E010). SAV does not support it as a second site.
   - **Not confirmed:** the two-minute forecast from neighbours (E011 corrected, 4.8%, -0.3 to 8.2) and a drift towards their depth (failed in E017).
   - **What a neighbour tells about a whale's next two minutes is the course that whales there had already kept** (E017, post hoc). Partial r +0.10 (0.05 to 0.16) beyond the older whales, +0.01 (-0.03 to 0.06) beyond one course pooled from them and the neighbours.
   - A current is too weak to give this course in 2017-2018 and an unlikely cause in 2019-2020 (E023).
   - Dive starts and silences: no sign that one whale's sets off another's, but the test is weak (E022, corrected in E030, inconclusive).
-  - **Pull requests merged into main on 2026-12-22:** #1254, #1255, #1256, #1257 and #1613.
+  - **Pull requests merged into main on 2026-12-22:** #1254 to #1257, #1523, #1613 and #1614. Open: #1522, and E031 waits to be opened.
   - Reactions to single clicks and pauses: none seen, but the test is blunt (E007 corrected, inconclusive).
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
 
@@ -350,8 +351,10 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 ### E032 Which was unusual, the test days or the days left out? (2026-12-22, started 22:20 UTC, screening)
 
 - E031 contradicts itself: +0.06 on the test days, +0.54 on the days left out, +0.61 in 2019-2020. Only recordings that nobody has read can settle it.
-- VAC AMAR506, HAT AMAR381 and 509, JAX AMAR494 and 504, CHB AMAR493 and 507 of 2017-2018 are unread, at 8 kHz. VAC covers June to November 2018 only.
-- Now counting clicks in the first 45 s of each hour, no directions. If too few hours hold whales, there is no test and this ends here. The plan is written before any direction is computed.
+- VAC AMAR506, HAT AMAR381 and 509, JAX AMAR494 and 504, CHB AMAR493 and 507 of 2017-2018 are unread, at 8 kHz. 
+- **Plan frozen at 22:40 UTC** in 830f7746, branch `claude/adeon-far-first-season`, [text](https://github.com/abarsegov/whales2human/blob/claude/adeon-far-first-season/experiments/adeon/far-first-plan.md). The measure is unchanged. At BLE in the same season it gives +0.30 and +0.33.
+- VAC AMAR375 (December 2017 to May 2018) was thought unusable, as channel 4 is missing. Its channel 5 is the same hydrophone slot. It enters only if the clicks fit one array shape.
+- Now counting clicks in the first 45 s of each hour, no directions yet.
 ### Housekeeping (2026-12-22)
 
 - Pull requests opened by a local session of @abarsegov on 2026-12-22: #1254 shared course, #1255 neighbour clicks, #1256 side by side, #1257 shared depth. The fifth, group keeps its course, is marked "to open".
