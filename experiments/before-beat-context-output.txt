@@ -1,0 +1,16 @@
+all
+Early n=76 observed 0.184211 predicted 0.231671 observed minus expected -3.607007
+Rest n=2380 observed 0.135714 predicted 0.128154 observed minus expected +17.994648
+Raw +0.048496, history +0.103518, residual -0.055021
+Composition -0.000261, schedule +0.112964, wearer +0.000116, nonwearers -0.009302
+Matched 57/76 exposed in 8 dates, difference +0.070593
+Residual below zero after deletions 14/14 range -0.103380..-0.036582
+without sw061b
+Early n=40 observed 0.150000 predicted 0.251894 observed minus expected -4.075772
+Rest n=1572 observed 0.134224 predicted 0.132738 observed minus expected +2.335642
+Raw +0.015776, history +0.119156, residual -0.103380
+Composition +0.000169, schedule +0.118715, wearer +0.005125, nonwearers -0.004854
+Matched 21/40 exposed in 7 dates, difference +0.096383
+Residual below zero after deletions 13/13 range -0.137071..-0.080135
+Fitted contrast exceeds raw on both: True
+Matched reversal meets criteria: False
