@@ -1,0 +1,31 @@
+panels [51, 8]
+panels [39, 7]
+published and synthetic 3.8618375 5.0
+primary prefixes 59 dates 8
+  10 eligible / >=1 / >=2 14 0 0 108 1382 3099 3300 span 4.5167000 best-fit MAE 0.000000000
+  20 eligible / >=1 / >=2 165 0 0 32 1382 3099 3300 span 15.0333000 best-fit MAE 0.000000000
+  40 eligible / >=1 / >=2 1427 0 0 1007 1382 1894 3099 span 35.2834000 best-fit MAE 0.644200000
+  any eligible / >=1 / >=2 91589 43 10 1420 1755 2584 3099 span 197.2917000 best-fit MAE 3.861837500
+  narrowest 1 23 1382 1812 3099 span 46.4000000 best-fit MAE 1.182775000
+  narrowest 2 1007 1382 1812 3099 span 57.7583000 best-fit MAE 2.189025000
+either tag prefixes 62 dates 8
+  10 eligible / >=1 / >=2 18 0 0 108 1382 3099 3300 span 4.5167000 best-fit MAE 0.000000000
+  20 eligible / >=1 / >=2 183 0 0 14 1369 3198 3363 span 19.7999000 best-fit MAE 0.000000000
+  40 eligible / >=1 / >=2 1537 0 0 1007 1382 1894 3099 span 35.2834000 best-fit MAE 0.644200000
+  any eligible / >=1 / >=2 122219 105 18 1420 1755 2584 3099 span 197.2917000 best-fit MAE 3.861837500
+  narrowest 1 23 1382 1812 3099 span 46.4000000 best-fit MAE 1.182775000
+  narrowest 2 1007 1382 1812 3099 span 57.7583000 best-fit MAE 2.189025000
+earlier prefixes 51 dates 5
+  20 eligible / >=1 / >=2 73 0 0 384 1319 1541 2032 span 19.0166000 best-fit MAE 0.000000000
+later prefixes 8 dates 3
+  20 eligible / >=1 / >=2 0 0 0 no support
+primary allowing repeated dates prefixes 59 dates 8
+  20 eligible / >=1 / >=2 2725 0 0 932 936 3198 3215 span 17.7416000 best-fit MAE 0.547843750
+LP checks / max error 89 4.44e-16
+  row / tag / pace / x / y / C 32 061b 385.641700 67.700000 113.848500 -10.000000
+  row / tag / pace / x / y / C 1382 078a 396.158300 211.400000 195.509400 3.972650
+  row / tag / pace / x / y / C 3099 103a 397.225000 324.100000 201.775600 10.000000
+  row / tag / pace / x / y / C 3300 106a 400.675000 166.700000 180.717300 -3.504325
+primary >=1 False
+  delta / guaranteed MAE floor 2 0.000000000
+  delta / guaranteed MAE floor 10 0.000000000
