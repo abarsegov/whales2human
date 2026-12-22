@@ -24,7 +24,7 @@ TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")
 # text of ours that is on main already: a branch may change it on purpose
 OUR_PAGES = ("discoveries/shared-course.md", "discoveries/shared-depth.md")
-OUR_LINES = ("| [SADEON](", "- For [shared course](")
+OUR_LINES = ("| [SADEON](", "- For [shared course](", "| [Hunting whales tend to share a course, at one site]")
 CONFLICT = re.compile(r"<<<<<<< [^\n]*\n(.*?)\|\|\|\|\|\|\| [^\n]*\n(.*?)=======\n(.*?)>>>>>>> [^\n]*\n", re.S)
 
 
