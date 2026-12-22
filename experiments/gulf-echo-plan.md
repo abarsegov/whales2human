@@ -1,0 +1,28 @@
+# GF-02 · Do the other clicks also arrive after 0.85 seconds?
+
+22 December 2026 · @abarsegov with OpenAI Codex
+
+The [July 9 example in #1765](https://github.com/ponikarovskii/whales2human/blob/14a75d40973ad43a96814f4998e194ea820411a2/theories/current/gulf-codas.md) by @ponikarovskii has three nearly equal delays but different internal rhythms. I have seen the [listed click groups](https://github.com/ponikarovskii/whales2human/blob/14a75d40973ad43a96814f4998e194ea820411a2/experiments/gulf-codas.csv) and [its echo rule](https://github.com/ponikarovskii/whales2human/blob/14a75d40973ad43a96814f4998e194ea820411a2/experiments/gulf-codas-plan.md). That rule compares listed patterns. **A second weaker copy might still be present between the later group's listed marks.** If the first arrival is part of a strong, nearly shape-preserving reflection, the delay of that first mark should also predict at least two detectable copies of clicks 2–5. I predict that this simple copy explanation fails on the selected examples.
+
+Prior knowledge includes [GF-01](https://github.com/abarsegov/whales2human/blob/807fb399ab84ba47d07fa30cd3f514de0aa8fe0e/experiments/gulf-fourth-plan.md) on this same selected stretch. A predicted ending was absent by its criterion and a possible precursor did not meet its cutoff. No testing of the present later-echo scores yet. Our [July 7 checks](https://github.com/abarsegov/whales2human/blob/5882e6cc34749232d97972831cb2c9aa9fcd8dad/experiments/rockhopper-window.md) also raised delayed arrivals as a concern. This is an acoustic control. It cannot assign a reply or disprove propagation with a different impulse response.
+
+## What to measure
+
+Use [GF-00](https://github.com/abarsegov/whales2human/blob/2fa16c6c139c6bd1e606bf17b5e59d92c927ed36/experiments/gulf-access-plan.md) only, [262,310) s on 2018-07-09 at 10:55:00 UTC, S6, 197368 Hz mono. Signed little-endian int32 SHA-256 `4d1855589d90c09c6e5d21db998d61d6a93a7b8eb9767b7ebca3f5ec7feff744`. BOEM, Cornell University and Woods Hole Oceanographic Institution, [NOAA NCEI](https://doi.org/10.25921/5zsb-7z22). No independent encounter. Use the following seconds from file start and subsequent interclick gaps in ms, from #1765. Names early and late do not imply caller.
+
+| Early | Subsequent gaps | Late | Subsequent gaps |
+| --- | --- | --- | --- |
+| 279.8733 | 96.8 149.6 87.8 79.8 | 280.7191 | 101.1 84.9 90.6 |
+| 284.6353 | 101.5 130.8 92.3 72.5 | 285.4855 | 92.6 88.1 95.4 |
+| 288.8572 | 108.7 131.4 88.3 84.2 | 289.7028 | 92.7 80.8 |
+
+- Use GF-01's full-record fourth-order Butterworth, zero phase (sosfiltfilt) 3–16 kHz, double precision samples divided by 2³¹. Recenter every listed mark within ±1.5 ms by maximum centered 0.5 ms moving power. All sample conversions rounded to nearest, ties to even. Require each anchor ≥11 dB above the median moving power in the slice. Per pair use the recentered difference of first marks as delay. **First marks do not count as evidence for the recurrence.**
+- For each subsequent early click take [−1,+9) ms around its center. For each delay slope −.01 to +.01 in steps of .001, expect this waveform at the first late mark plus (1+slope) times elapsed samples since the first early mark. The slope is a search tolerance on spacing, with no rescaling inside the 10 ms click. Search ±0.75 ms about that prediction. Avoid all candidate centers within 12 ms inclusive of any recentered listed late mark. This limits direct contamination. Require moving power ≥8 dB above the same noise reference.
+- Score each surviving center by absolute waveform dot product divided by both norms over the same 10 ms window. Take the maximum per click, zero for none. For each slope take the second largest of the four scores. Maximize this across slopes, ties by first slope. Require at least 0.60, polarity free. Print recentered delays, four individual best values at the winning slope, number of subsequent marks with any unmasked positions there, and the maximum second score.
+- Repeat with the late origin displaced in both directions by 40, 50, …, 330 ms, 60 controls per pair, same masks, power, slope and score. These are local comparisons and may contain other sounds. Treat a recurrence as supported at one pair only if the real score reaches threshold and no more than one control equals or exceeds it. Report counts without a p-value. Repeat real and displaced calculations in 5–20 kHz, recomputing all anchors. Keep the decision on the primary band.
+
+## Recovery and decision
+
+To challenge a miss, inject only copies of clicks 2–5 into the actual unmodified background at the predicted delays for slopes −.005, 0 and +.005, polarities ±1 and levels −6, −12 and −18 dB relative to each source template (amplitude factor 10^(level/20)). Add the 10 ms filtered templates. Do not move masks, references, noise level or origin. Repeat the same scan using all 21 candidate slopes. Count recoveries when the second score reaches 0.60. Also plant the −12 dB inverted copy with slope +.005 at every displaced origin.
+
+A negative is informative at the **−12 dB** benchmark only if at that pair all six −12 dB planted tests at the real delay and at least 48 of the 60 displaced injections reach threshold. Call the prediction supported if all three real scores are below 0.60 and all three meet recovery. One real recurrence meeting the control rule challenges the prediction. Otherwise inconclusive. Also report the unmasked search at the real delay without changing the decision. This directly tests a delayed replica of similar shape and level across several clicks, not a first-pulse echo in isolation.

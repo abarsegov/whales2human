@@ -1,0 +1,32 @@
+band 3000 16000
+group 1 anchor levels 40.56 38.57 35.70
+ending score 0.86015 dt_ms 89.847 dB 24.60 strongest dB 34.85
+before no center above floor strongest dB 9.00
+controls matched 0 highest 0.36367 scores >= target 0
+group 2 anchor levels 37.40 37.68 37.15
+ending score 0.88592 dt_ms 94.656 dB 27.77 strongest dB 39.31
+before score 0.32914 dt_ms -111.827 dB 11.03 strongest dB 11.47
+controls matched 0 highest 0.51737 scores >= target 0
+group 3 anchor levels 34.10 33.58 32.60
+ending score 0.36796 dt_ms 93.804 dB 20.71 strongest dB 21.91
+before score 0.57563 dt_ms -108.447 dB 11.13 strongest dB 32.81
+controls matched 0 highest 0.43641 scores >= target 2
+placed dB None recovered 0 of 90
+placed dB -6 recovered 90 of 90
+placed dB -12 recovered 89 of 90
+primary failed at -6 dB
+positive controls [True, True]
+band 5000 20000
+group 1 anchor levels 41.02 38.21 35.08
+ending score 0.86074 dt_ms 89.847 dB 20.18 strongest dB 34.32
+before no center above floor strongest dB 8.44
+controls matched 0 highest 0.33706 scores >= target 0
+group 2 anchor levels 37.40 37.61 36.76
+ending score 0.89175 dt_ms 94.681 dB 27.42 strongest dB 39.05
+before score 0.37783 dt_ms -111.806 dB 11.11 strongest dB 11.42
+controls matched 0 highest 0.52718 scores >= target 0
+group 3 anchor levels 33.83 33.50 33.26
+ending score 0.32607 dt_ms 93.622 dB 14.19 strongest dB 20.41
+before score 0.47548 dt_ms -108.630 dB 16.37 strongest dB 31.86
+controls matched 0 highest 0.44475 scores >= target 5
+positive controls [True, True]
