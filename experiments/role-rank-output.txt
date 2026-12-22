@@ -1,0 +1,40 @@
+S01 published date totals match. Disputed, complete, scored, matched 696 424 84 63
+S04 published date totals match. Disputed, complete, scored, matched 6 113 7 5
+S01 phase, matched scored, dates, rank, gain vs half, vs median, vs last, supported
+0 63 10 0.728529 0.228529 0.361765 0.180882 True
+1 76 8 0.873115 0.373115 0.204924 0.022601 True
+2 72 10 0.750676 0.250676 0.000117 -0.102517 True
+3 94 10 0.815833 0.315833 0.106667 0.009167 True
+4 76 11 0.847980 0.347980 0.194123 0.120386 True
+5 87 8 0.862853 0.362853 0.089274 0.074447 True
+all full 468 11 0.786347 0.286347 0.162314 0.035980
+drop one date, min 0.764982 0.264982 0.108545 0.018149
+drop one date, max 0.814982 0.314982 0.178545 0.059578
+segmented origins, with history, with outcome and history, added tails 771 626 495 27
+earlier role longer (1) or later (-1), missing, count [((-1, False), 192), ((-1, True), 55), ((1, False), 303), ((1, True), 76)]
+observed 11 0.799997 0.299997 0.155579 0.029650
+including unknown, dates 12 low 0.580395 0.080395 0.026808 -0.058266 high 0.861143 0.361143 0.221560 0.091405
+whole file origins, with history, with outcome and history, added tails 988 817 645 45
+earlier role longer (1) or later (-1), missing, count [((-1, False), 248), ((-1, True), 67), ((1, False), 397), ((1, True), 105)]
+observed 12 0.823706 0.323706 0.163640 0.025845
+including unknown, dates 12 low 0.640514 0.140514 0.070529 -0.009909 high 0.866441 0.366441 0.214154 0.044964
+Independent complete-block enumeration agrees on all six offsets
+S04 phase, matched scored, dates, rank, gain vs half, vs median, vs last, supported
+0 5 2 0.833333 0.333333 0.000000 0.000000 False
+1 4 2 0.333333 -0.166667 -0.166667 0.000000 False
+2 3 2 1.000000 0.500000 0.500000 0.500000 False
+3 7 2 0.791667 0.291667 0.000000 -0.083333 False
+4 4 1 0.500000 0.000000 0.000000 0.250000 False
+5 5 2 0.875000 0.375000 0.250000 0.291667 False
+all full 28 2 0.738095 0.238095 0.059524 0.107143
+drop one date, min 0.690476 0.190476 0.000000 0.071429
+drop one date, max 0.785714 0.285714 0.119048 0.142857
+segmented origins, with history, with outcome and history, added tails 51 35 29 1
+earlier role longer (1) or later (-1), missing, count [((-1, False), 10), ((-1, True), 1), ((1, False), 19), ((1, True), 5)]
+observed 2 0.745130 0.245130 0.056818 0.103896
+including unknown, dates 2 low 0.585000 0.085000 -0.020000 0.035000 high 0.795000 0.295000 0.120000 0.135000
+whole file origins, with history, with outcome and history, added tails 51 35 29 1
+earlier role longer (1) or later (-1), missing, count [((-1, False), 10), ((-1, True), 1), ((1, False), 19), ((1, True), 5)]
+observed 2 0.745130 0.245130 0.056818 0.103896
+including unknown, dates 2 low 0.585000 0.085000 -0.020000 0.035000 high 0.795000 0.295000 0.120000 0.135000
+Independent complete-block enumeration agrees on all six offsets
