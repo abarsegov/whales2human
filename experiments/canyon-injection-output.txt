@@ -1,0 +1,32 @@
+noiseless passing orders per group [3, 3] tied pairs 9 of 36
+original (1800, 4200) 5.0684 21 153
+original (1000, 3400) 4.9449 1 87
+Hz, score dB, first and second errors ms, slope error in steps, order rank,
+displaced ties or better, located, accepted
+dB 15 trial (-5.0, -22, 0.02)
+1800  14.825   +1.536   +1.536  -2  4   0 True False
+1000  10.849   +3.584   +3.584  -3 20   0 True False
+dB 15 trial (-1.5, -6, -0.04)
+1800  14.632   +1.536   +1.536  -2  4   0 True False
+1000  10.094   +2.048   +3.584  -3 10   0 True False
+dB 15 trial (2.0, 11, 0.055)
+1800  14.528   +2.048   +3.584  -3 12   0 True False
+1000  10.766   +0.512   +1.536  -2  6   0 True False
+dB 15 trial (5.5, 24, -0.01)
+1800  14.639   +1.536   +1.536  -2  8   0 True False
+1000  10.954   +1.536   +1.536  -2 18   0 True False
+15 dB located / accepted per band [[4, 0], [4, 0]] both located and accepted 0 of 4
+strong criterion False
+dB 8 trial (-5.0, -22, 0.02)
+1800   8.022   +1.536   +1.536  -2  4   0 True False
+1000   5.054   +1.536   +1.536  -2 10  55 True False
+dB 8 trial (-1.5, -6, -0.04)
+1800   7.642   +1.536   +1.536  -2  4   0 True False
+1000   4.945 +9809.543 +9931.395 +21  1  90 False False
+dB 8 trial (2.0, 11, 0.055)
+1800   7.137   +2.048   +3.072  -3 12   0 True False
+1000   5.179   -0.512   +0.512  +1 12   9 True False
+dB 8 trial (5.5, 24, -0.01)
+1800   7.754   +1.536   +1.536  -2  8   0 True False
+1000   4.946   +1.536   +2.560  -2  4  88 True False
+8 dB located / accepted per band [[4, 0], [3, 0]] both located and accepted 0 of 4
