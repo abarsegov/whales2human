@@ -1,0 +1,32 @@
+places 12 exact on .0001 s grid False
+shift 0 eligible 626 matched 56 complete lost added score 39 0 0 -1.00378
+shift -60 eligible 614 matched 52 complete lost added score 29 34 24 -0.17223
+shift 60 eligible 612 matched 54 complete lost added score 38 29 28 1.4663
+shift -300 eligible 619 matched 65 complete lost added score 34 35 30 -1.91645
+shift 300 eligible 609 matched 54 complete lost added score 36 34 31 1.07743
+shift 60 omit None old / new -1.003777 1.466298 shared / switches 42 16
+ enter exit weight switch delta residual 0.765102 1.116602 -0.493950 1.082322 2.470075 1.387753
+ identical / reversed pairs 10 4 reversal contribution 1.326571 switch fraction 0.438174
+switches account for less than half True
+shift 60 omit sw02_254 old / new -0.762077 1.850290 shared / switches 28 9
+ enter exit weight switch delta residual 0.982632 1.422378 -0.701527 0.908883 2.612367 1.703484
+ identical / reversed pairs 8 3 reversal contribution 0.890744 switch fraction 0.347916
+shift 60 omit sw03_253 old / new -0.681407 1.630956 shared / switches 17 7
+ enter exit weight switch delta residual 0.759577 1.564828 -0.726642 0.714600 2.312363 1.597763
+ identical / reversed pairs 3 1 reversal contribution 1.099112 switch fraction 0.309035
+shift 60 omit pm10_222 old / new -1.003777 1.466298 shared / switches 42 16
+ enter exit weight switch delta residual 0.765102 1.116602 -0.493950 1.082322 2.470075 1.387753
+ identical / reversed pairs 10 4 reversal contribution 1.326571 switch fraction 0.438174
+shift 60 omit pm10_228 old / new -1.567848 0.917647 shared / switches 39 16
+ enter exit weight switch delta residual 0.553096 0.362599 -0.053683 1.623483 2.485495 0.862012
+ identical / reversed pairs 9 4 reversal contribution 1.989856 switch fraction 0.653183
+shift -60 omit None old / new -1.003777 -0.172234 shared / switches 27 12
+ enter exit weight switch delta residual -0.163019 0.222162 0.000000 0.772400 0.831543 0.059143
+ identical / reversed pairs 5 4 reversal contribution 0.615108 switch fraction 0.928876
+shift -300 omit None old / new -1.003777 -1.916445 shared / switches 29 14
+ enter exit weight switch delta residual -1.497763 0.679699 0.051408 -0.146012 -0.912668 -0.766656
+ identical / reversed pairs 4 6 reversal contribution -0.146012 switch fraction 0.159983
+shift 300 omit None old / new -1.003777 1.077432 shared / switches 37 18
+ enter exit weight switch delta residual 0.926507 0.153842 0.027108 0.973752 2.081209 1.107457
+ identical / reversed pairs 5 5 reversal contribution 0.556616 switch fraction 0.467878
+original, reuse and signed accounting checks passed
