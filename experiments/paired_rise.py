@@ -82,6 +82,15 @@ def axis(tag, t, p):
     return t
 
 
+def covered(track, stamp):
+    # Sample timestamps i/10 in (stamp-121s, stamp+60s]. Include all
+    # pressure samples contributing to the first trailing median.
+    j = stamp//(S//10)
+    segment = track[j-1209:j+601]
+    assert len(segment) == 1810
+    return np.isfinite(segment).all()
+
+
 def depth(p, t):
     # Ten samples in (t-1,t]. Check via separate centisecond indexing.
     j = t//(S//10)
@@ -179,6 +188,9 @@ def enroll(clicks, p, phase=0, offset=0):
                     if not np.isfinite(pa+pb).all() or min(pa[0], pb[0]) < 100:
                         why["shallow or incomplete"] += 1
                         continue
+                    if not (covered(p[a], at) and covered(p[b], bt)):
+                        why["internal gap"] += 1
+                        continue
                     features = []
                     for z in (pa, pb):
                         features += [z[0], z[1]-z[0], z[3]-z[0], z[4]-z[0]]
@@ -225,6 +237,10 @@ def check():
     dummy = {"sw15_091a": np.empty(100000)}
     assert axis("sw15_091a", 6500*S, dummy) is None
     assert axis("sw15_091a", 7000*S, dummy) == 7000*S-1123*CS
+    record = np.zeros(2001)
+    assert covered(record, 130*S)
+    record[1347] = np.nan
+    assert not covered(record, 130*S)
 
 
 if __name__ == "__main__":
