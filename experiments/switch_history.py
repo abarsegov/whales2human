@@ -52,7 +52,7 @@ def distributions(P, h, lookup, z, check):
     return recent, past, mix
 
 
-def issue(src, rows):
+def issue(src, rows, visit=None):
     ts = ss.sample(src, rows, True)
     history = histories(src, rows, ts)
     dates = np.array([t["day"] for t in ts])
@@ -94,6 +94,8 @@ def issue(src, rows):
                 out = variant(P, h[-8:], lookup, z)
                 assert np.max(abs(actual[ii]-out)) < 1e-10
                 pcs = distributions(P, h, lookup, z, (day, k) not in checked)
+                if visit is not None:
+                    visit(t, h, P, lookup, z, y, s, out, pcs)
                 checked.add((day, k))
                 for key, p in zip(("recent", "older", "rotated"), pcs):
                     assert abs(p.sum()-1) < 1e-10 and (p > 0).all()
