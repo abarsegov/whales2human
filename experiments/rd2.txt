@@ -1,0 +1,23 @@
+cases 367 repeat/update/gain/total gain 0.24657569 0.26623155 -0.01965586 -7.21370082
+affected 9 slots B B0 A1 A0 2 1 2 4
+row 166 uses B B0 A1 A0 1 1 1 1
+row 552 uses B B0 A1 A0 0 0 0 1
+row 883 uses B B0 A1 A0 0 0 0 1
+row 1194 uses B B0 A1 A0 0 0 0 1
+row 1206 uses B B0 A1 A0 1 0 1 0
+other dates n and gain 159 -0.0022048
+both sides touched 0
+unconstrained ceiling joint / A only 0.006526092 0.006042842
+preserve time False A only False
+  keep / 166 / all omitted -0.019655861 -0.015247048 -0.008261675
+  min / max -0.022206511 -0.005564197 >=0 0 >=.02 0
+preserve time False A only True
+  keep / 166 / all omitted -0.019655861 -0.015247048 -0.008261675
+  min / max -0.022206511 -0.005564197 >=0 0 >=.02 0
+preserve time True A only False
+  keep / 166 / all omitted -0.019655861 -0.015247048 -0.008261664
+  min / max -0.022206515 -0.005711009 >=0 0 >=.02 0
+preserve time True A only True
+  keep / 166 / all omitted -0.019655861 -0.015247048 -0.008261664
+  min / max -0.022206515 -0.005711009 >=0 0 >=.02 0
+case, identity, eligibility, full-deletion, total, bound and held-date checks passed
