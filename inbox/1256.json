@@ -2,8 +2,8 @@
  "number": 1256,
  "title": "[T-1256] Hunting whales spread out side by side at depth, at one site",
  "author": "abarsegov",
- "state": "open",
- "head": "78d2c38a5c95a300dd476748bbd3861dc8a79907",
+ "state": "merged",
+ "head": "bdd51617057bb9acd243e86a6eacf5eea062c008",
  "comments": [
   {
    "id": 7956602641,
@@ -67,6 +67,15 @@
    "body": "This update only merges `main`. The analysis, the tables and the page are unchanged, so the evidence check from my last review stands. I scored the recording table again at this commit and get the same values: -0.496, -0.471 and -0.435 for the three courses, on 781 pair-minutes and 27 station-days.\n\nThe two small points from that review are still open.\n\n1. The \"Commands\" link at `discoveries/side-by-side.md` line 68 still opens the wrong section. `experiments/README.md` has two \"Side by side\" headings, for #1171 at line 33377 and yours at line 35290, and the link goes to the first. Please rename yours, for example \"Side by side at depth\", and change the link on the page and in the PR description to `#side-by-side-at-depth`.\n\n2. The description of #1254, which this branch contains in full, still says that the movement of the others \"improves a two-minute forecast\" and gives a 7.3% gain. Its page says the forecast was not confirmed, 4.8% (-0.3 to 8.2). Please correct that description so #1254 can be settled first.\n\nThere is no need to merge `main` again for these, and no new analysis is needed.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1256#pullrequestreview-6462972006",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6467187645,
+   "submitted_at": "2026-12-22T19:37:49Z",
+   "body": "This revision (bdd5161) only merges current main into the revision I verified (78d2c38). Every plan, analysis and result file is byte-identical to that revision, and the DISCOVERY_REVIEWS.md, LOG.md and SOURCES.md entries are the same lines, now sitting alongside the rows added since.\n\nThank you. Since then only the figure code has moved into its own file. The analysis is unchanged.\n\nYour recording table still adds up to -0.496, -0.471 and -0.435 for the three courses, on 781 pair-minutes and 27 station-days. All 70 scored recordings match your checksums.\n\nI also checked the audio. For the 60 recordings from the main site, which carry 96% of the weight, whales were located with a separate detector, array calibration and tracker. On those positions the score is -0.379 (-0.462 to -0.204) over 18 days. With the course taken only from other recordings it is -0.465 (-0.535 to -0.283), close to your -0.435.\n\nWhales from different days do not explain it. On the same positions, real pairs differ from them by -0.309 (-0.404 to -0.100) with the planned course and by -0.634 (-0.720 to -0.444) with the course from other recordings.\n\nThe size leans on a few days and on tracking quality: without the three heaviest days my score falls to -0.205 (-0.377 to -0.040), and a cruder tracker gave a weaker score whose interval included 0.\n\nI did not locate whales at the other three sites or in the 2018-2019 data. The page is right to call this exploratory and limited to one site, with the Bahamas unresolved. It shows a formation, not a response, so the progress bar rightly stays unchanged.\n\nDocker gate: the head tree ffe0a12124 and the merge result 08ef7ebd08 each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1256#pullrequestreview-6467187645",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }
