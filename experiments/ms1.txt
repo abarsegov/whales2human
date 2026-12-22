@@ -1,0 +1,67 @@
+synthetic matching, full grid and later-mark checks passed
+most prolific 2017-10-28 182 187
+replay 2017-07-16 1139 0 227 183
+replay 2017-09-18 1313 1 220 178
+replay 2017-10-28 4375 0 602 481
+date 2017-07-16 omit False
+original real/plant/rotated passes 0 183 0 of 227 plant by source 108 of 133 minute mean 0.804722 minutes 60
+pair failed 44 generating-map fail 0 outscored 0 tie 44 majority True
+source failed 25 generating-map fail 0 outscored 0 tie 25 majority True
+real old panel alternative uncovered 0 gained/lost/retained 0 0 0
+plant old panel alternative uncovered 0 gained/lost/retained 44 0 183
+rotation old panel alternative uncovered 0 gained/lost/retained 0 0 0
+revised panel entries 0 exits 0
+alternative on original real/plant/rotated passes 0 227 0 of 227 plant by source 133 of 133 minute mean 1.000000 minutes 60
+alternative on revised real/plant/rotated passes 0 227 0 of 227 plant by source 133 of 133 minute mean 1.000000 minutes 60
+date 2017-09-18 omit False
+original real/plant/rotated passes 0 178 0 of 220 plant by source 109 of 133 minute mean 0.851562 minutes 64
+pair failed 42 generating-map fail 0 outscored 0 tie 42 majority True
+source failed 24 generating-map fail 0 outscored 0 tie 24 majority True
+real old panel alternative uncovered 0 gained/lost/retained 0 0 0
+plant old panel alternative uncovered 0 gained/lost/retained 42 0 178
+rotation old panel alternative uncovered 0 gained/lost/retained 0 0 0
+revised panel entries 0 exits 0
+alternative on original real/plant/rotated passes 0 220 0 of 220 plant by source 133 of 133 minute mean 1.000000 minutes 64
+alternative on revised real/plant/rotated passes 0 220 0 of 220 plant by source 133 of 133 minute mean 1.000000 minutes 64
+date 2017-10-28 omit False
+original real/plant/rotated passes 0 481 0 of 602 plant by source 234 of 292 minute mean 0.789670 minutes 127
+pair failed 121 generating-map fail 0 outscored 0 tie 121 majority True
+source failed 58 generating-map fail 0 outscored 0 tie 58 majority True
+real old panel alternative uncovered 2 gained/lost/retained 0 0 0
+plant old panel alternative uncovered 0 gained/lost/retained 121 0 481
+rotation old panel alternative uncovered 0 gained/lost/retained 0 0 0
+revised panel entries 0 exits 2
+alternative on original real/plant/rotated passes 0 602 0 of 602 plant by source 292 of 292 minute mean 1.000000 minutes 127
+alternative on revised real/plant/rotated passes 0 600 0 of 600 plant by source 292 of 292 minute mean 1.000000 minutes 127
+rescue True omit False
+date 2017-07-16 omit True
+original real/plant/rotated passes 0 183 0 of 227 plant by source 108 of 133 minute mean 0.804722 minutes 60
+pair failed 44 generating-map fail 0 outscored 0 tie 44 majority True
+source failed 25 generating-map fail 0 outscored 0 tie 25 majority True
+real old panel alternative uncovered 0 gained/lost/retained 0 0 0
+plant old panel alternative uncovered 0 gained/lost/retained 44 0 183
+rotation old panel alternative uncovered 0 gained/lost/retained 0 0 0
+revised panel entries 0 exits 0
+alternative on original real/plant/rotated passes 0 227 0 of 227 plant by source 133 of 133 minute mean 1.000000 minutes 60
+alternative on revised real/plant/rotated passes 0 227 0 of 227 plant by source 133 of 133 minute mean 1.000000 minutes 60
+date 2017-09-18 omit True
+original real/plant/rotated passes 0 178 0 of 220 plant by source 109 of 133 minute mean 0.851562 minutes 64
+pair failed 42 generating-map fail 0 outscored 0 tie 42 majority True
+source failed 24 generating-map fail 0 outscored 0 tie 24 majority True
+real old panel alternative uncovered 0 gained/lost/retained 0 0 0
+plant old panel alternative uncovered 0 gained/lost/retained 42 0 178
+rotation old panel alternative uncovered 0 gained/lost/retained 0 0 0
+revised panel entries 0 exits 0
+alternative on original real/plant/rotated passes 0 220 0 of 220 plant by source 133 of 133 minute mean 1.000000 minutes 64
+alternative on revised real/plant/rotated passes 0 220 0 of 220 plant by source 133 of 133 minute mean 1.000000 minutes 64
+date 2017-10-28 omit True
+original real/plant/rotated passes 0 445 0 of 559 plant by source 225 of 282 minute mean 0.788794 minutes 126
+pair failed 114 generating-map fail 0 outscored 0 tie 114 majority True
+source failed 57 generating-map fail 0 outscored 0 tie 57 majority True
+real old panel alternative uncovered 2 gained/lost/retained 0 0 0
+plant old panel alternative uncovered 0 gained/lost/retained 114 0 445
+rotation old panel alternative uncovered 0 gained/lost/retained 0 0 0
+revised panel entries 0 exits 2
+alternative on original real/plant/rotated passes 0 559 0 of 559 plant by source 282 of 282 minute mean 1.000000 minutes 126
+alternative on revised real/plant/rotated passes 0 557 0 of 557 plant by source 282 of 282 minute mean 1.000000 minutes 126
+rescue True omit True
