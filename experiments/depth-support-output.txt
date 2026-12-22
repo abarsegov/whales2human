@@ -1,0 +1,23 @@
+Best % reduction over history. Same date weights within each panel.
+panel                  n        full      cap .5   two dates
+main                 716    0.695990    0.256569    0.358635
+minus2               731    1.128001    0.388704    0.648967
+plus2                715    0.485967    0.367642    0.386067
+strict               595    0.180833    0.179822    0.180833
+omit sw14_119        609    0.689553    0.200058    0.311059
+omit sw15_061        588    0.289303    0.216593    0.289303
+omit sw15_090        556    0.806372    0.291360    0.430681
+omit sw18_140        591    1.323767    0.525824    0.684215
+omit sw19_241        634    0.774967    0.263270    0.382123
+omit sw21_215        602    1.362861    0.803233    0.991573
+main peak sw15_061 bc 19160 2256945 2281602 2281603 2281626 signed correction -4.8328212
+main share of full gain 75.38617%
+main no peak block   714    0.171815    0.154473    0.171815
+minus2 peak sw15_061 bc 19160 2256945 2281606 2281607 2281629 signed correction -5.7925752
+minus2 share of full gain 74.81461%
+minus2 no peak block 729    0.286461    0.251777    0.286461
+common blocks directed 654 main only 62 minus2 only 77
+different order 58 different ratio or order 331 changed historical endpoints 645 changed target endpoints 321
+main shared          654    0.920717    0.388409    0.540496
+minus2 shared        654    1.276634    0.441724    0.754383
+all checks passed
