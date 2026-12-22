@@ -27,9 +27,12 @@ def online(v, rows, queries):
                     if t-s > 25:
                         del active[k]
                         continue
-                    score = max(abs(q-loc))/(.35+.03*(t-s))
-                    if score < 1:
-                        choices.append((score, k))
+                    miss = max(abs(q-loc))
+                    if hasattr(v, "SAME"):
+                        if miss < v.SAME:
+                            choices.append((-s, k))
+                    elif miss < .35+.03*(t-s):
+                        choices.append((miss/(.35+.03*(t-s)), k))
                 if choices:
                     k = min(choices)[1]
                     active[k] = t, .6*active[k][1]+.4*q
@@ -70,7 +73,8 @@ def feature(v, rows, time, info, i, period, early):
             continue
         count += 1
         d = rows[j, [v.D5, v.D4]]
-        if max(abs(d-pose[i]))/(.35+.03*(rows[j, v.T]-rows[i, v.T])) < 1:
+        limit = getattr(v, "SAME", .35+.03*(rows[j, v.T]-rows[i, v.T]))
+        if max(abs(d-pose[i]))/limit < 1:
             possible = True
         elif max(abs(np.rint(48*(d-rows[i, [v.D5, v.D4]])))) >= 48:
             distant = True
@@ -81,10 +85,11 @@ def feature(v, rows, time, info, i, period, early):
             corroborated and not possible, count)
 
 
-def decisions(v, rows):
+def decisions(v, rows, paths=None, return_keys=False):
     time = np.rint(rows[:, v.T]*FS).astype(np.int64)
     assert np.all(np.diff(time) > 0)
-    paths, _ = ar.replay(v, rows)
+    if paths is None:
+        paths, _ = ar.replay(v, rows)
     info = context(v, rows, paths)
     drop, kept, queries = Counter(), {}, []
     for k, path in paths.items():
@@ -130,6 +135,8 @@ def decisions(v, rows):
     assert verified == set(kept) and sum(drop.values())+len(kept) == sum(map(len, paths.values()))
     print("accepted marks", sum(map(len, paths.values())), "exclusions", dict(drop))
     print("landmarks checked by prefix replay", len(queries), "eligible", len(kept))
+    if return_keys:
+        return {k: kept[k] for k in sorted(kept)}
     return [kept[k] for k in sorted(kept)]
 
 

@@ -1,0 +1,84 @@
+75139fd1 reproduced both archived outputs
+upstream retained tracks, middle, total 38 31 791
+old revised shared 59 218 9
+file old revised shared
+5 4 18 0
+6 4 10 0
+7 4 17 0
+8 4 10 1
+9 7 12 1
+10 12 23 1
+11 3 19 0
+12 7 24 1
+13 1 17 0
+14 2 14 0
+15 0 9 0
+16 1 14 1
+17 4 13 3
+18 6 18 1
+median period (s) old revised 0.9985 0.493146
+common medians 0.966625 0.48
+shared same history, period, hit 2 2 6
+c9d61f81a
+accepted marks 7997 exclusions {'history': 1138, 'irregular': 4628, 'already returned': 1914, 'edge': 44}
+landmarks checked by prefix replay 2187 eligible 273
+file n hits ref split far earlyFar clearFar totalBrierSaved
+1 9 6 3 0 6 6 0 0.34
+2 10 5 2 1 7 6 0 -0.318298
+3 18 14 1 0 17 15 9 0.658519
+4 18 14 2 0 16 14 6 0.091332
+5 18 11 4 0 14 11 5 -0.070802
+6 10 7 2 0 8 7 1 -0.118021
+7 17 9 5 0 12 15 3 -0.277858
+8 10 7 3 0 7 4 2 0.017408
+9 12 5 2 0 10 10 7 -0.35153
+10 23 14 3 3 17 14 4 -0.101184
+11 19 11 4 0 15 14 5 -0.212696
+12 24 18 5 0 19 17 9 0.383782
+13 17 8 2 0 15 14 7 -0.564443
+14 14 11 2 0 12 12 5 0.157774
+15 9 3 5 0 4 4 0 -0.303579
+16 14 7 7 0 7 11 1 0.057033
+17 13 5 1 3 9 12 3 -0.683391
+18 18 15 3 1 14 15 1 0.511062
+test opportunities, hits, baseline Brier 218 131 0.24512519866475208
+reference n hit files 48 22 14
+possible split n hit files 7 6 3
+separated n hit files 163 103 14
+earlier n hit files 160 96 14
+corroborated n hit files 53 33 13
+Brier gain on all test returns: split, separated, earlier, corroborated
+pooled 0.00108459 -0.00713966 -0.01075461 -0.00275763
+equal nonempty files 0.0012408 -0.00964306 -0.01172546 -0.00318829
+omit one file separated min max -0.010337542012900651 -0.00425880852651907
+coverage files reference gain equal deletion timing corroboration True True True False False False True False pass False
+early middle late start-only measurable-on-1 confirmed-on-1
+gap uses 1090 0 0 0 3 0 0
+unique gaps 1090 0 0 0 3 0 0
+histories >=3 218 0 0 0 0 0 0
+histories same competing track >=3 0
+middle multiplicity [(0, 218)]
+file n repeated early middle late
+5 18 0 0 0
+6 10 0 0 0
+7 17 0 0 0
+8 10 0 0 0
+9 12 0 0 0
+10 23 0 0 0
+11 19 0 0 0
+12 24 0 0 0
+13 17 0 0 0
+14 14 0 0 0
+15 9 0 0 0
+16 14 0 0 0
+17 13 0 0 0
+18 18 0 0 0
+middle excess, omit range 0.0 0.0 0.0
+first similar-path mark before decision 8 / 218
+seconds min q25 median q75 max 0.460208 0.487682 0.498792 0.504938 0.511938
+periods min q25 median q75 max 0.957368 0.979203 0.987647 1.005448 1.03867
+primary n far returns 218 163 131 gain -0.00713966
+fewer than 3 n far returns 218 163 131 gain -0.00713966
+no middle n far returns 218 163 131 gain -0.00713966
+repeated midpoint criterion False
+repeated middle <10% 0 218 True

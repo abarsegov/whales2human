@@ -1,0 +1,8 @@
+detections accepted tracks 17437 7997 271
+eligible warm test 273 55 218
+quality flags test {'early_gaps': 0, 'early_histories': 0, 'middle_gaps': 0, 'middle_histories': 0, 'late_gaps': 0, 'late_histories': 0} channel1 support conflict 0 0
+main cases {(0, 1): 28, (1, 1): 103, (0, 0): 27, (1, 0): 60} baseline_brier 0.24512519866475213 gain -0.007139662568441125 equal_file_gain -0.009643062790204812
+control cases {(0, 1): 35, (1, 0): 64, (1, 1): 96, (0, 0): 23} baseline_brier 0.24512519866475213 gain -0.010754613988867748 equal_file_gain -0.011725464340509141
+main_split cases {(0, 1): 125, (0, 0): 86, (1, 1): 6, (1, 0): 1} baseline_brier 0.24512519866475213 gain 0.0010845880682376443 equal_file_gain 0.0012407953009212146
+main_ch1 cases {(0, 1): 98, (1, 1): 33, (0, 0): 67, (1, 0): 20} baseline_brier 0.24512519866475213 gain -0.0027576326475502095 equal_file_gain -0.003188288621300232
+pinned long-track middle 31 791

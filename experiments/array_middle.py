@@ -31,7 +31,8 @@ def rebuild(v, rows, time, paths):
             cue = ab.feature(v, rows, time, info, i, p, False)[0]
             eligible.append(dict(f=f, prior=prior, calm=all(10*abs(d-p) <= p for d in g),
                                  hit=int(dt <= 22*p and dt >= 18*p), far=cue == "far", p=p))
-    assert len(eligible) == 79
+    if not hasattr(v, "SAME"):
+        assert len(eligible) == 79
     test = []
     for r in eligible:
         if r["f"] <= 4:
@@ -43,8 +44,9 @@ def rebuild(v, rows, time, paths):
         mod = 3*q/(2+q) if r["far"] else q
         r["gain"] = (q-r["hit"])**2-(mod-r["hit"])**2
         test.append(r)
-    assert len(test) == 59 and sum(r["hit"] for r in test) == 21 and sum(r["far"] for r in test) == 38
-    assert abs(np.mean([r["gain"] for r in test])+.01786787) < 1e-8
+    if not hasattr(v, "SAME"):
+        assert len(test) == 59 and sum(r["hit"] for r in test) == 21 and sum(r["far"] for r in test) == 38
+        assert abs(np.mean([r["gain"] for r in test])+.01786787) < 1e-8
     return test
 
 
@@ -60,6 +62,13 @@ def main(*args):
     paths, _ = ab.ar.replay(v, rows)
     who = {i: key for key, path in paths.items() for i in path}
     cases = rebuild(v, rows, time, paths)
+    audit(v, rows, time, who, cases)
+
+
+def audit(v, rows, time, who, cases):
+    if not cases:
+        print("no test histories")
+        return
     d = np.rint(rows[:, [v.D4, v.D5]]*48).astype(int)
     x = np.rint(rows[:, v.D1]*48).astype(int)
     ok = abs(rows[:, v.R1]) >= .7
@@ -111,7 +120,7 @@ def main(*args):
     print("histories same competing track >=3", sum(r["recurrent"] for r in cases))
     print("middle multiplicity", sorted(Counter(map(int, counts[:, 1])).items()))
     diff = repeated[:, 1].astype(float)-repeated[:, [0, 2]].mean(1)
-    leave = [diff[f != j].mean() for j in sorted(set(f))]
+    leave = [diff[f != j].mean() for j in sorted(set(f)) if np.any(f != j)] or [np.nan]
     print("file n repeated early middle late")
     for j in sorted(set(f)):
         print(j, sum(f == j), *repeated[f == j, :3].sum(0))
