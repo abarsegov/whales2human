@@ -1,0 +1,98 @@
+Python 3.12.14 numpy 2.3.5
+tag (J, log SE, counts, days) (1.4247271073377807, 0.07231709841723076, 537, 3104, 14)
+no group for >=1 near/local/all 13 124 952
+one group near/local/all 0 0 0
+distinct legs near/local/all 0 0 38
+retained near/local/all 48 405 3028
+located near/local 48 405 legs 6 clusters 18 raw 0.97603 [0.74034,1.28677] tag/x 1.45971 [1.06996,1.99143] corrected 1.04055 [0.78572,1.37802] tag/x 1.36921 [0.99960,1.87549] pattern False
+fit 3.0 0.7 draws 12798
+joint 0 q025 median q975 [-0.46894  0.13198  2.49095] fraction <=0 0.39475 individual overlaps ['2/DA', '4/DA', '4/DA', '5a/DA', '5a/DA', '5b/CA', '5b/CA'] least individual q025 -0.43639
+joint 1 q025 median q975 [-0.45528  0.17446  2.53686] fraction <=0 0.37021 individual overlaps ['2/DA', '4/DA', '4/DA', '5a/DA', '5a/DA', '5b/CA'] least individual q025 -0.42909
+joint 2 q025 median q975 [-0.48683  0.09175  2.42968] fraction <=0 0.41928 individual overlaps ['2/DA', '4/DA', '4/DA', '5a/DA', '5a/DA', '5b/CA', '5b/CA'] least individual q025 -0.44447
+order 1/AC 3 least q025 +9.8165 max tail 0.00000
+order 1/AD 4 least q025 +2.0949 max tail 0.00000
+order 1/CA 4 least q025 +1.7477 max tail 0.00000
+order 2/AC 1 least q025 +10.1371 max tail 0.00000
+order 2/CA 2 least q025 +1.0106 max tail 0.00000
+order 2/CD 1 least q025 +6.9868 max tail 0.00000
+order 2/DA 3 least q025 -0.0552 max tail 0.03391
+order 2/DC 1 least q025 +13.1686 max tail 0.00000
+order 3/AC 1 least q025 +10.8577 max tail 0.00000
+order 4/AC 2 least q025 +9.7300 max tail 0.00000
+order 4/AD 3 least q025 +1.7716 max tail 0.00016
+order 4/CA 3 least q025 +0.5248 max tail 0.00047
+order 4/DA 4 least q025 -0.3210 max tail 0.10408
+order 5a/AC 4 least q025 +8.3163 max tail 0.00000
+order 5a/AD 2 least q025 +2.3991 max tail 0.00000
+order 5a/CA 1 least q025 +0.2068 max tail 0.00148
+order 5a/DA 4 least q025 -0.3311 max tail 0.09853
+order 5a/DC 2 least q025 +10.7037 max tail 0.00000
+order 5b/AC 1 least q025 +8.2003 max tail 0.00000
+order 5b/CA 2 least q025 -0.4364 max tail 0.37264
+fit 5.0 1.2 draws 12798
+joint 0 q025 median q975 [-0.50428  0.26493  3.10182] fraction <=0 0.31989 individual overlaps ['2/DA', '4/DA', '4/DA', '5a/DA', '5a/DA', '5b/CA'] least individual q025 -0.46249
+joint 1 q025 median q975 [-0.48743  0.33457  3.25539] fraction <=0 0.28411 individual overlaps ['2/DA', '4/DA', '4/DA', '5a/DA', '5a/DA', '5b/CA'] least individual q025 -0.44675
+joint 2 q025 median q975 [-0.51777  0.20623  2.89585] fraction <=0 0.35568 individual overlaps ['2/DA', '4/DA', '4/DA', '5a/DA', '5a/DA', '5b/CA', '5b/CA'] least individual q025 -0.4692
+order 1/AC 3 least q025 +5.4631 max tail 0.00000
+order 1/AD 4 least q025 +1.7824 max tail 0.00000
+order 1/CA 4 least q025 +1.9553 max tail 0.00000
+order 2/AC 1 least q025 +5.7709 max tail 0.00000
+order 2/CA 2 least q025 +1.1825 max tail 0.00000
+order 2/CD 1 least q025 +8.8512 max tail 0.00000
+order 2/DA 3 least q025 -0.0577 max tail 0.03430
+order 2/DC 1 least q025 +8.1376 max tail 0.00000
+order 3/AC 1 least q025 +6.5176 max tail 0.00000
+order 4/AC 2 least q025 +5.2364 max tail 0.00000
+order 4/AD 3 least q025 +1.4294 max tail 0.00008
+order 4/CA 3 least q025 +0.6601 max tail 0.00070
+order 4/DA 4 least q025 -0.3679 max tail 0.12408
+order 5a/AC 4 least q025 +3.3608 max tail 0.00023
+order 5a/AD 2 least q025 +2.1921 max tail 0.00000
+order 5a/CA 1 least q025 +0.2394 max tail 0.00039
+order 5a/DA 4 least q025 -0.4625 max tail 0.13572
+order 5a/DC 2 least q025 +5.4704 max tail 0.00000
+order 5b/AC 1 least q025 +2.9978 max tail 0.00063
+order 5b/CA 2 least q025 -0.4202 max tail 0.26496
+grid 1 AC 3 21 seconds 10.3658 6.0382
+grid 1 AD 4 30 seconds 2.7364 2.3926
+grid 1 CA 4 32 seconds 2.3882 2.5911
+grid 1 CD 0 0 seconds 8.3380 10.2610
+grid 1 DA 0 22 seconds 0.3543 0.3433
+grid 1 DC 0 1 seconds 12.8375 7.8668
+grid 2 AC 1 13 seconds 10.6831 6.2680
+grid 2 AD 0 22 seconds 2.5783 2.1879
+grid 2 CA 2 20 seconds 1.7103 1.8714
+grid 2 CD 1 5 seconds 7.1684 9.0031
+grid 2 DA 3 28 seconds 0.7017 0.6987
+grid 2 DC 1 10 seconds 13.3611 8.3060
+grid 3 AC 1 1 seconds 10.9030 6.5492
+grid 3 CA 0 2 seconds 1.2960 1.4436
+grid 4 AC 2 15 seconds 9.8205 5.2966
+grid 4 AD 3 31 seconds 2.6351 2.2884
+grid 4 CA 3 18 seconds 1.3049 1.4470
+grid 4 CD 0 5 seconds 6.4525 8.1689
+grid 4 DA 4 25 seconds 0.5283 0.4832
+grid 4 DC 0 11 seconds 12.1172 7.0010
+grid 5a AC 4 19 seconds 8.8777 3.9786
+grid 5a AD 2 14 seconds 3.2780 3.0177
+grid 5a CA 1 18 seconds 0.7751 0.8046
+grid 5a CD 0 8 seconds 4.9715 5.9016
+grid 5a DA 4 15 seconds 0.4895 0.4016
+grid 5a DC 2 9 seconds 10.9526 5.7915
+grid 5b AC 1 7 seconds 8.9912 3.6063
+grid 5b CA 2 3 seconds 0.2010 0.2087
+primary near/local 34 294 legs 6 clusters 17 raw 0.95238 [0.75547,1.20062] tag/x 1.49596 [1.14021,1.96271] corrected 1.01533 [0.80109,1.28686] tag/x 1.40321 [1.06462,1.84949] pattern True
+by-leg near/local 34 294 legs 6 clusters 6 raw 0.95238 [0.71670,1.26557] tag/x 1.49596 [1.08881,2.05537] corrected 1.01533 [0.76072,1.35515] tag/x 1.40321 [1.01730,1.93553] pattern True
+both near/local 20 171 legs 5 clusters 12 raw 0.96319 [0.81530,1.13791] tag/x 1.47917 [1.18848,1.84097] corrected 1.02686 [0.86280,1.22211] tag/x 1.38746 [1.10848,1.73666] pattern True
+minus-1 near/local 23 210 legs 5 clusters 14 raw 0.90196 [0.65778,1.23679] tag/x 1.57959 [1.11751,2.23273] corrected 0.96158 [0.69849,1.32376] tag/x 1.48165 [1.04444,2.10188] pattern True
+minus-2 near/local 29 224 legs 5 clusters 14 raw 1.06618 [0.86898,1.30812] tag/x 1.33630 [1.04193,1.71383] corrected 1.13665 [0.92082,1.40306] tag/x 1.25345 [0.97245,1.61563] pattern False
+minus-3 near/local 33 291 legs 5 clusters 15 raw 0.93390 [0.74095,1.17709] tag/x 1.52557 [1.16297,2.00121] corrected 0.99563 [0.78570,1.26165] tag/x 1.43098 [1.08587,1.88578] pattern True
+minus-4 near/local 26 214 legs 5 clusters 13 raw 1.00055 [0.72926,1.37276] tag/x 1.42394 [1.00687,2.01377] corrected 1.06668 [0.77440,1.46929] tag/x 1.33566 [0.94105,1.89575] pattern False
+minus-5a near/local 26 244 legs 5 clusters 13 raw 0.87753 [0.68327,1.12703] tag/x 1.62356 [1.21779,2.16454] corrected 0.93553 [0.72481,1.20752] tag/x 1.52290 [1.13734,2.03917] pattern True
+minus-5b near/local 33 287 legs 5 clusters 16 raw 0.94692 [0.74650,1.20113] tag/x 1.50460 [1.14074,1.98451] corrected 1.00950 [0.79170,1.28724] tag/x 1.41131 [1.06521,1.86987] pattern True
+minus-5c near/local 34 294 legs 6 clusters 17 raw 0.95238 [0.75547,1.20062] tag/x 1.49596 [1.14021,1.96271] corrected 1.01533 [0.80109,1.28686] tag/x 1.40321 [1.06462,1.84949] pattern True
+chain-1 near/local 34 294 legs 6 clusters 17 raw 0.95238 [0.75547,1.20062] tag/x 1.49596 [1.14021,1.96271] corrected 1.01533 [0.80109,1.28686] tag/x 1.40321 [1.06462,1.84949] pattern True
+chain-2 near/local 34 294 legs 6 clusters 17 raw 0.95238 [0.75547,1.20062] tag/x 1.49596 [1.14021,1.96271] corrected 1.01533 [0.80109,1.28686] tag/x 1.40321 [1.06462,1.84949] pattern True
+guard-0m near/local 34 294 legs 6 clusters 17 raw 0.95238 [0.75547,1.20062] tag/x 1.49596 [1.14021,1.96271] corrected 1.01533 [0.80109,1.28686] tag/x 1.40321 [1.06462,1.84949] pattern True
+guard-250m near/local 31 274 legs 6 clusters 17 raw 0.93173 [0.71659,1.21147] tag/x 1.52912 [1.13466,2.06072] corrected 0.99332 [0.76033,1.29769] tag/x 1.43431 [1.05986,1.94106] pattern True
+guard-500m near/local 26 201 legs 6 clusters 15 raw 1.06526 [0.81862,1.38622] tag/x 1.33744 [0.99172,1.80370] corrected 1.13567 [0.86861,1.48485] tag/x 1.25452 [0.92635,1.69895] pattern False
