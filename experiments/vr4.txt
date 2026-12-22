@@ -1,0 +1,30 @@
+first/last compression with exact edges and repeats passed
+places 12 exact on .0001 s grid False
+VR-03 replay 1.78883827 [-4.0495473, -0.482187]
+VR-03 replay 3.57767654 [-4.7995294, 2.4214901]
+target 0 tipping rate 2.072822155
+target 1 tipping rate 2.691251324
+other tags 139 nonmatching labels / rows 1 16025
+eligible B / unknown nodes / lack two flanks 13284 3036 69
+other dates days / masks 106 36747
+ V multiple 1 misses / dates 1192 66 equal-day fraction 0.02079290
+ V multiple 2 misses / dates 3 3 equal-day fraction 0.00011557
+ above tipping rate for 0 m, masks / days 388 46
+ above tipping rate for 1 m, masks / days 24 17
+ highest rates by day [('13_061', 4.14923203), ('03_206', 3.75433762)]
+adjacent dates excluded 2
+no adjacent dates days / masks 104 36633
+ V multiple 1 misses / dates 1192 66 equal-day fraction 0.02119276
+ V multiple 2 misses / dates 3 3 equal-day fraction 0.00011780
+ above tipping rate for 0 m, masks / days 388 46
+ above tipping rate for 1 m, masks / days 24 17
+ highest rates by day [('13_061', 4.14923203), ('03_206', 3.75433762)]
+within real gap widths days / masks 106 35894
+ V multiple 1 misses / dates 1112 66 equal-day fraction 0.02006175
+ V multiple 2 misses / dates 3 3 equal-day fraction 0.00012002
+ above tipping rate for 0 m, masks / days 363 46
+ above tipping rate for 1 m, masks / days 24 17
+ highest rates by day [('13_061', 4.14923203), ('03_206', 3.75433762)]
+cap rate 4.149232033 four dates and no singleton [-5.0580791, 3.2952554] [-3.3023277, 0.2109364]
+cap rate 3.754337620 four dates and no singleton [-4.8901467, 2.6934572] [-3.0784177, 0.1397517]
+compression, source, endpoints, inversion and outcome replay checks passed
