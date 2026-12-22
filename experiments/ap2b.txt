@@ -1,0 +1,17 @@
+retained lags, call counts, positive support and direct count checks passed
+logs per row 160
+3 accurate original yes no unknown 145 0 15 four alone 118 both 117
+fraction four seconds 0.00000 coincident 0.01756 lost 28 of 160 rate 0.17500 Wilson 0.12394 0.24130
+loss no greater than five points False
+3 independent original yes no unknown 159 0 1 four alone 156 both 156
+fraction four seconds 0.20068 coincident 0.01756 lost 3 of 160 rate 0.01875 Wilson 0.00640 0.05367
+2 accurate original yes no unknown 50 0 110 four alone 33 both 27
+fraction four seconds 0.00000 coincident 0.01746 lost 23 of 160 rate 0.14375 Wilson 0.09774 0.20647
+2 independent original yes no unknown 82 0 78 four alone 75 both 60
+fraction four seconds 0.20116 coincident 0.01746 lost 22 of 160 rate 0.13750 Wilson 0.09259 0.19941
+1 independent original yes no unknown 4 0 156 four alone 0 both 0
+fraction four seconds 0.20011 coincident 0.16324 lost 4 of 160 rate 0.02500 Wilson 0.00976 0.06251
+1 day original yes no unknown 3 0 157 four alone 0 both 0
+fraction four seconds 0.19686 coincident 0.16324 lost 3 of 160 rate 0.01875 Wilson 0.00640 0.05367
+1 coincident original yes no unknown 160 0 0 four alone 0 both 0
+fraction four seconds 0.16324 coincident 0.16324 lost 160 of 160 rate 1.00000 Wilson 0.97655 1.00000
