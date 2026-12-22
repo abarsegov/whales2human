@@ -1,0 +1,80 @@
+versions 3.12.14 2.3.5 3.0.1 1.1.0
+view 241a rows 1406 baseline 1074 first UTC minus tag-on minute (s) 111.2
+view 241b rows 1254 baseline 998 first UTC minus tag-on minute (s) 16.2
+view 244a rows 2075 baseline 1749 first UTC minus tag-on minute (s) 6.2
+view 245a rows 773 baseline 601 first UTC minus tag-on minute (s) 60.0
+view 255b rows 1059 baseline 854 first UTC minus tag-on minute (s) 43.2
+view 255c rows 492 baseline 473 first UTC minus tag-on minute (s) 60.0
+view 259a rows 363 baseline 241 first UTC minus tag-on minute (s) 23.2
+view 259b rows 1352 baseline 1115 first UTC minus tag-on minute (s) 47.2
+samples 1 241a baseline/delayed/layer/both 1074 907 380 357
+samples 1 241b baseline/delayed/layer/both 998 902 360 340
+samples 3 244a baseline/delayed/layer/both 1749 237 139 100
+samples 3 245a baseline/delayed/layer/both 601 249 131 108
+samples 8 255b baseline/delayed/layer/both 854 450 220 205
+samples 8 255c baseline/delayed/layer/both 473 463 222 221
+samples 9 259a baseline/delayed/layer/both 241 217 142 137
+samples 9 259b baseline/delayed/layer/both 1115 219 143 138
+cue end lead s 66.2 113.8 unchanged +/-5s 1606
+cells 00 01 10 11, A positive, B toward before t and before A cue
+1 [189 182 154 172] 309 321 402
+3 [77 70 37 24] 51 97 107
+8 [107 133  62 124] 185 249 235
+9 [63 45 88 79] 170 117 141
+cells overall [436 430 341 399]
+hold 1 trained logOR -0.40646 residual SD 0.42279
+hold 3 trained logOR -0.24182 residual SD 0.42519
+hold 8 trained logOR -0.15285 residual SD 0.34614
+hold 9 trained logOR -0.18904 residual SD 0.42325
+own log 0.9276173 event Brier 0.1404035 saving vs this model -0.0198801
+no_flag log 0.9443761 event Brier 0.1454452 saving vs this model -0.0031213
+constant log 0.9461356 event Brier 0.1458145 saving vs this model -0.0013618
+cue log 0.9474974 event Brier 0.1463023 saving vs this model +0.0000000
+reverse log 0.9470994 event Brier 0.1455091 saving vs this model -0.0003980
+half log 0.9470574 event Brier 0.1459546 saving vs this model -0.0004400
+sham log 0.9458761 event Brier 0.1462585 saving vs this model -0.0016213
+all n 1606 directions 8 gain -0.0013618 event -0.0004879 contribution -0.0013618
+pair-1 n 697 directions 2 gain -0.0007864 event +0.0003105 contribution -0.0001966
+omit-1 n 909 directions 6 gain -0.0015536 event -0.0007540 contribution -0.0011652
+pair-3 n 208 directions 2 gain -0.0035850 event -0.0011589 contribution -0.0008963
+omit-3 n 1398 directions 6 gain -0.0006207 event -0.0002642 contribution -0.0004655
+pair-8 n 426 directions 2 gain -0.0002334 event -0.0006620 contribution -0.0000584
+omit-8 n 1180 directions 6 gain -0.0017379 event -0.0004298 contribution -0.0013034
+pair-9 n 275 directions 2 gain -0.0008422 event -0.0004411 contribution -0.0002106
+omit-9 n 1331 directions 6 gain -0.0015349 event -0.0005035 contribution -0.0011512
+A=0 n 891 directions 8 gain -0.0024586 event -0.0006463 contribution -0.0018626
+closing-prior=0 n 822 directions 8 gain -0.0007236 event -0.0001188 contribution -0.0006090
+closing-before-cue=0 n 721 directions 8 gain +0.0019095 event -0.0001639 contribution +0.0007722
+A=1 n 715 directions 8 gain +0.0017622 event -0.0003196 contribution +0.0005008
+closing-prior=1 n 784 directions 8 gain -0.0021634 event -0.0010226 contribution -0.0007527
+closing-before-cue=1 n 885 directions 8 gain -0.0045493 event -0.0007459 contribution -0.0021340
+cell-00 n 436 directions 8 gain +0.0017695 event -0.0003086 contribution -0.0001476
+cell-01 n 430 directions 8 gain -0.0008753 event -0.0004383 contribution -0.0002401
+cell-10 n 341 directions 8 gain +0.0037686 event +0.0002314 contribution +0.0004659
+cell-11 n 399 directions 8 gain -0.0080012 event -0.0015217 contribution -0.0014400
+runs 198 movable decisions 1578
+rotation mean -0.0005118 q95 0.0014543 upper 0.754
+
+joint_shrink.py (bounds)
+columns logSlope eventSlope logWeight logBest eventWeight eventBest logFull eventFull
+everywhere
+pooled -0.000144255 -0.000392472 +0.000000000 +0.000000000 +0.000000000 +0.000000000 -0.001361762 -0.000487880
+over own model full -0.01988015 best -0.01851839
+1 +0.000554441 +0.000418279 +0.206305963 +0.000057104 +1.000000000 +0.000310463 -0.000786359 +0.000310463
+3 -0.001785077 -0.001041413 +0.000000000 +0.000000000 +0.000000000 +0.000000000 -0.003585044 -0.001158904
+8 +0.000025600 -0.000626923 +0.046759631 +0.000000598 +0.000000000 +0.000000000 -0.000233426 -0.000661997
+9 +0.000628015 -0.000319829 +0.212765148 +0.000066675 +0.000000000 +0.000000000 -0.000842218 -0.000441083
+both slopes positive [True, False, False, False] allow one deletion False
+positives
+pooled +0.001091062 -0.000026057 +0.936579799 +0.000503087 +0.000000000 +0.000000000 +0.000500822 -0.000076562
+over own model full -0.01801756 best -0.01801530
+1 +0.002254488 +0.000843136 +1.000000000 +0.001366900 +1.000000000 +0.000758910 +0.001366900 +0.000758910
+3 +0.001370411 -0.000972744 +0.891621774 +0.000599524 +0.000000000 +0.000000000 +0.000590872 -0.001034030
+8 +0.001541689 +0.000170094 +1.000000000 +0.001385077 +1.000000000 +0.000156795 +0.001385077 +0.000156795
+9 -0.000802340 -0.000144714 +0.000000000 +0.000000000 +0.000000000 +0.000000000 -0.001339560 -0.000187922
+both slopes positive [True, False, True, False] allow one deletion False
+cell 00 n 178 log +0.003273250 event -0.000283673
+cell 01 n 193 log -0.003191039 event -0.000518581
+cell 10 n 153 log -0.002732411 event -0.000383906
+cell 11 n 191 log +0.003151022 event +0.001109597
+full score by minute +0.000806611 original weights +0.000500822 positive-only normalized +0.001762162
