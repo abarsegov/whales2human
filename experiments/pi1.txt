@@ -1,0 +1,30 @@
+synthetic checks passed
+date stable B_copy near A_copy role pulse focal_only companion_only both native_before_link
+projection original
+2014-04-29 34 4 0 0 0 0 0 0 0 0
+2015-03-19 37 6 0 0 0 0 0 0 0 0
+2015-03-31 53 33 0 0 0 0 0 0 0 0
+2015-04-01 75 48 0 0 0 0 0 0 0 0
+2016-05-12 17 0 0 0 0 0 0 0 0 0
+separate Decimal enumeration agrees
+stage stable 216 dates 5 insufficient False
+stage B_copy 91 dates 4 insufficient False
+stage near 0 dates 0 insufficient True
+stage A_copy 0 dates 0 insufficient True
+stage role 0 dates 0 insufficient True
+stage pulse 0 dates 0 insufficient True
+first insufficient near
+projection free
+2014-04-29 34 4 0 0 0 0 0 0 0 0
+2015-03-19 37 6 1 0 0 0 1 0 0 4
+2015-03-31 53 33 0 0 0 0 0 0 0 1
+2015-04-01 75 48 5 2 2 2 0 3 2 3
+2016-05-12 17 0 0 0 0 0 0 0 0 1
+separate Decimal enumeration agrees
+stage stable 216 dates 5 insufficient False
+stage B_copy 91 dates 4 insufficient False
+stage near 6 dates 2 insufficient True
+stage A_copy 2 dates 1 insufficient True
+stage role 2 dates 1 insufficient True
+stage pulse 2 dates 1 insufficient True
+first insufficient near
