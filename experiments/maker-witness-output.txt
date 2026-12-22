@@ -1,0 +1,4 @@
+20 ms / 5 ppm: early, omitted, joint minima [25.0, 18.0, 41.0]
+1 ms / 0.1 ppm: early, omitted, joint minima [22.0, 18.0, 41.0]
+Early 17/17 then 22/28 o=-0.108 s, drift -7.9 ppm, minimum absolute named residual 0.033830 ms
+Omission 18/45 o=0.997 s, drift -16.7 ppm, minimum absolute named residual 120.720838 ms, minimum depth slack 0.1929 m, retained change slack 382.5471 m, omitted change violation 271.2413 m
