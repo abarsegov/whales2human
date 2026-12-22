@@ -1,0 +1,11 @@
+All 11 source SHA-256 hashes verified.
+Max SD of lag change 0.7762 s
+061bc: n=4 baseline SD=6.969 s; grid SD min/max=6.650/7.565 s; rejects=0/441; sign stable=2/4 across valid settings
+  fixed (+2.5, -2.5) m: lag-change SD=0.580 s; lag SD=6.650 s
+Max SD of lag change 0.5737 s
+090ab: n=4 baseline SD=1.726 s; grid SD min/max=1.299/2.265 s; rejects=0/441; sign stable=1/4 across valid settings
+  fixed (+2.5, -2.5) m: lag-change SD=0.419 s; lag SD=1.767 s
+Max SD of lag change 0.9539 s
+091ab: n=3 baseline SD=12.327 s; grid SD min/max=11.799/12.854 s; rejects=0/441; sign stable=3/3 across valid settings
+  fixed (+2.5, -2.5) m: lag-change SD=0.954 s; lag SD=12.779 s
+Pitch interpreted in radians; fixed pairs, no interpolation. Finite checks and gap/boundary restrictions may reject settings; stability covers accepted settings only. Small selected samples; offsets are illustrative.

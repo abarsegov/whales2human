@@ -1,0 +1,52 @@
+verified 11 S06 files
+baseline 10 m 12 median absolute lag 3.57
+baseline 2 m 12 median absolute lag 4.07
+same deep events at both thresholds
+grid 10 m; +/- 2.5 m; level False settings 441
+119 n 1 invalid 0 same sign 1 same <=3 1 max tag s 2.1 max lag change s 4.1 tag shifts >10 s 0
+061 n 4 invalid 0 same sign 2 same <=3 1 max tag s 2.5 max lag change s 4.7 tag shifts >10 s 0
+   sd 6.9692 range 6.6500 7.5654 at min +2.50 -2.50 max change sd 0.7762
+   min setting changes in s -3.60 -4.60 -3.50 -3.30
+090 n 4 invalid 0 same sign 1 same <=3 0 max tag s 2.3 max lag change s 4.2 tag shifts >10 s 0
+   sd 1.7263 range 1.2987 2.2648 at min +2.25 +1.75 max change sd 0.5737
+   min setting changes in s +0.00 -1.00 -0.80 -1.00
+091 n 3 invalid 0 same sign 3 same <=3 1 max tag s 3.2 max lag change s 5.7 tag shifts >10 s 0
+   sd 12.3273 range 11.7987 12.8539 at min -2.50 +2.50 max change sd 0.9539
+   min setting changes in s +5.00 +3.50 +3.90
+full grid n 12 constant sign 7 constant <=3 3
+grid 2 m; +/- 2.5 m; level False settings 441
+119 n 1 invalid 0 same sign 1 same <=3 1 max tag s 2.2 max lag change s 4.0 tag shifts >10 s 0
+061 n 4 invalid 0 same sign 3 same <=3 1 max tag s 2.3 max lag change s 3.8 tag shifts >10 s 0
+   sd 6.8088 range 6.6385 7.0154 at min -2.50 +2.50 max change sd 0.3403
+   min setting changes in s +3.20 +3.50 +3.80 +3.30
+090 n 4 invalid 0 same sign 0 same <=3 0 max tag s 3.5 max lag change s 5.8 tag shifts >10 s 0
+   sd 2.2869 range 1.1387 3.1447 at min +2.50 -2.50 max change sd 1.3401
+   min setting changes in s -3.20 -4.80 -5.80 -5.80
+091 n 3 invalid 0 same sign 3 same <=3 1 max tag s 3.1 max lag change s 4.5 tag shifts >10 s 0
+   sd 11.9616 range 11.0564 12.1825 at min -2.25 +2.25 max change sd 0.9713
+   min setting changes in s +4.10 +2.20 +3.50
+full grid n 12 constant sign 7 constant <=3 3
+grid 10 m; +/- 5 m; level False settings 1681
+119 n 1 invalid 0 same sign 1 same <=3 0 max tag s 4.6 max lag change s 8.5 tag shifts >10 s 0
+061 n 4 invalid 0 same sign 1 same <=3 1 max tag s 5.3 max lag change s 9.2 tag shifts >10 s 0
+   sd 6.9692 range 6.4038 7.7825 at min +4.25 -2.75 max change sd 1.1354
+   min setting changes in s -5.00 -6.40 -4.60 -4.60
+090 n 4 invalid 0 same sign 0 same <=3 0 max tag s 5.2 max lag change s 9.0 tag shifts >10 s 0
+   sd 1.7263 range 0.8995 2.5106 at min +4.25 -5.00 max change sd 0.8699
+   min setting changes in s -5.80 -6.90 -7.40 -7.80
+091 n 3 invalid 0 same sign 1 same <=3 1 max tag s 6.3 max lag change s 10.9 tag shifts >10 s 0
+   sd 12.3273 range 11.3934 13.3405 at min -2.75 +4.25 max change sd 1.9348
+   min setting changes in s +6.90 +4.30 +5.10
+full grid n 12 constant sign 3 constant <=3 2
+grid 10 m; +/- 2.5 m; level True settings 441
+119 n 1 invalid 0 same sign 1 same <=3 1 max tag s 2.2 max lag change s 4.0 tag shifts >10 s 0
+061 n 4 invalid 0 same sign 2 same <=3 1 max tag s 2.5 max lag change s 4.7 tag shifts >10 s 0
+   sd 6.9692 range 6.6596 7.5654 at min +2.50 -2.50 max change sd 0.7762
+   min setting changes in s -3.40 -4.60 -3.50 -3.40
+090 n 4 invalid 0 same sign 0 same <=3 2 max tag s 2.3 max lag change s 4.4 tag shifts >10 s 0
+   sd 1.7263 range 0.9452 2.7500 at min +2.25 +2.00 max change sd 1.3720
+   min setting changes in s +0.20 -0.50 -1.40 -2.30
+091 n 3 invalid 0 same sign 3 same <=3 1 max tag s 3.2 max lag change s 5.0 tag shifts >10 s 0
+   sd 12.3273 range 11.7411 12.7692 at min -2.50 -2.50 max change sd 0.8185
+   min setting changes in s +1.00 -0.60 -0.10
+full grid n 12 constant sign 6 constant <=3 5
