@@ -1,0 +1,28 @@
+upstream retained tracks, middle, total 38 31 791
+file test strong weak weak-scanned quality expected early injections-recovered
+5 18 999 658 96 3 0 0 2
+6 10 943 652 42 0 0 0 0
+7 17 799 828 99 4 0 0 1
+8 10 563 953 72 6 1 0 0
+9 12 943 1023 89 19 0 0 0
+10 23 1273 1150 178 42 0 0 1
+11 19 1104 1285 130 40 0 0 0
+12 24 904 1021 155 22 0 0 0
+13 17 982 933 104 13 0 0 0
+14 14 1219 1261 110 16 0 0 0
+15 9 577 1517 93 31 0 0 0
+16 14 755 947 78 6 0 0 0
+17 13 1103 1119 73 11 0 0 1
+18 18 1335 1172 137 30 0 0 0
+verified strong peak indices, anchor delays, correlations and audio restoration {'strong': 13499, 'low': 14519, 'screened': 1456, 'quality': 243}
+early histories unique repeated-uses histories-sharing 0 0 0 0
+candidate uses on 1 agree disagree missing 0 0 0 agreeing histories distinct arrivals 0 0
+expected histories unique repeated-uses histories-sharing 1 1 0 0
+candidate uses on 1 agree disagree missing 0 0 1 agreeing histories distinct arrivals 0 0
+expected only, early only, both, neither 1 0 0 217
+return label, n, expected, early 0 87 1 0
+return label, n, expected, early 1 131 0 0
+paired excess, positive files, omission range 1 1 0 1
+injections {'weak other': 137, 'no peak': 63, 'weak match': 5, 'strong other': 13} prior weak matches within 1 ms 0
+excess files omit distinct support vs earlier False False False False False pass False
+recovery >=20% 5 218 False
