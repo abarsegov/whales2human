@@ -1,0 +1,28 @@
+2017-07-16 targets 4895
+offset neither early-only expected-only both 13 750 801 810 2007
+offset neither early-only expected-only both 17 793 868 779 1911
+offset neither early-only expected-only both 21 810 767 842 1829
+offset neither early-only expected-only both 25 804 703 781 1818
+2017-09-18 targets 4462
+offset neither early-only expected-only both 13 1548 773 749 1388
+offset neither early-only expected-only both 17 1637 747 687 1387
+offset neither early-only expected-only both 21 1599 734 760 1365
+offset neither early-only expected-only both 25 1511 724 690 1533
+2017-10-28 targets 6498
+offset neither early-only expected-only both 13 1315 878 927 2512
+offset neither early-only expected-only both 17 1445 811 848 2292
+offset neither early-only expected-only both 21 1503 735 817 2238
+offset neither early-only expected-only both 25 1690 748 755 1868
+date paired expected earlier diff: miss flanks intact full loose positive negative
+2017-07-16 1219 0.03308723 0.02789171 0.02994258 0.00697293 0.00191414 0.00519552 0.00437517 0.03855619 0.03445447
+2017-09-18 1090 0.02844037 0.02140673 0.04220183 0.02125382 0.00244648 0.00703364 0.00519878 0.03211009 0.02477064
+2017-10-28 1121 0.03092477 0.02126078 0.06199822 0.0313708 0.01338091 0.00966399 0.00877193 0.03568243 0.02408564
+equal date 0.03081746 0.02351974 0.04471421 0.01986585 0.00591384 0.00729772 0.00611529 0.03544957 0.02777025
+remove: paired n by date, full difference by date and mean
+near-projected 1008 902 948 0.00248016 0.00240207 0.00615331 0.00367851
+near-actual 1021 932 941 -0.00342801 -0.00143062 -0.00301098 -0.0026232
+13 759 642 710 0.0085639 0.01479751 0.00422535 0.00919559
+17 736 684 652 0.00543478 0.00073099 0.01533742 0.00716773
+21 736 657 705 0.00407609 0.00380518 0.01134752 0.00640959
+25 786 670 731 0.0019084 0.00597015 0.00957592 0.00581816
+coverage sign size loss deletion-n deletion-sign True True False True True True pass False
