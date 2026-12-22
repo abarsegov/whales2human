@@ -1,0 +1,53 @@
+2017-07-16 marks minutes warm-up through file (1-based) dropped files 64605 117 4 []
+verified paths >=18, raw joins, multiple fits 809 58234 26660
+known regular targets 4895
+offset eligible near separated 13 4368 2496 2320
+offset eligible near separated 17 4351 2338 2201
+offset eligible near separated 21 4248 2294 2184
+offset eligible near separated 25 4106 2312 2233
+bin n lost lost-loose lost-with-flanks-and-added
+0 1918 812 810 366
+1 2161 310 308 132
+2 2755 238 236 89
+3 2104 139 139 45
+paired bin, targets, loss ref difference positive negative, loose difference
+0 577 0.4179665 0.0701906 0.3477759 0.3934142 0.0277296 0.3460427
+1 629 0.1189719 0.0683625 0.0506094 0.1128776 0.0540541 0.0490196
+2 769 0.0862592 0.0615518 0.0247074 0.0676203 0.0377113 0.023407
+2017-09-18 marks minutes warm-up through file (1-based) dropped files 87228 270 4 []
+verified paths >=18, raw joins, multiple fits 1082 74308 29624
+known regular targets 4462
+offset eligible near separated 13 4458 2073 1981
+offset eligible near separated 17 4458 2139 2048
+offset eligible near separated 21 4458 2120 2037
+offset eligible near separated 25 4458 2162 2091
+bin n lost lost-loose lost-with-flanks-and-added
+0 1718 728 724 288
+1 2007 302 297 115
+2 2508 276 271 74
+3 1924 147 143 46
+paired bin, targets, loss ref difference positive negative, loose difference
+0 497 0.4520456 0.0992622 0.3527834 0.4044266 0.028169 0.3558015
+1 557 0.1552962 0.0876721 0.0676242 0.1382406 0.0628366 0.0667265
+2 666 0.1046046 0.0958458 0.0087588 0.0765766 0.0645646 0.0087588
+2017-10-28 marks minutes warm-up through file (1-based) dropped files 165133 277 4 [42, 43, 222, 223, 227, 228]
+verified paths >=18, raw joins, multiple fits 2324 150855 72709
+known regular targets 6498
+offset eligible near separated 13 5632 3205 3065
+offset eligible near separated 17 5396 2942 2851
+offset eligible near separated 21 5293 2751 2672
+offset eligible near separated 25 5061 2428 2347
+bin n lost lost-loose lost-with-flanks-and-added
+0 2543 714 706 255
+1 2855 247 239 79
+2 3338 222 213 71
+3 2199 106 101 38
+paired bin, targets, loss ref difference positive negative, loose difference
+0 623 0.3020332 0.0540396 0.2479936 0.2873194 0.0160514 0.2495987
+1 649 0.0939908 0.059322 0.0346687 0.0770416 0.046225 0.0323575
+2 749 0.0578549 0.0487316 0.0091233 0.046729 0.0373832 0.0051179
+positive control True
+primary equal-date strict loose 0.05096744 0.04936786
+control coverage sign size loose True True True True True pass True
+residual equal-date strict loose 0.01419648 0.01242791
+control coverage sign size loose True True True False True pass False
