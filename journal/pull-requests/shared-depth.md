@@ -1,4 +1,4 @@
-<!-- Title: [NEW] Hunting whales share a depth and drift towards the depth of their neighbours -->
+<!-- Title: [T-1257] Hunting whales share a depth -->
 Builds on the shared-course PR, #1254. Please review that one first. The diff shows both until it is merged.
 
 ## One claim
@@ -6,19 +6,22 @@ Builds on the shared-course PR, #1254. Please review that one first. The diff sh
 - **ID:** T-1257. Parent: T-1254. Related: T-95.
 - **Owner:** @abarsegov
 - **Agent:** Claude Code designed the method, ran it and tried to break it. No second person has checked it.
-- **Type:** new finding, final, with one failed prediction. Four of the seven planned test deployments met the entry rule, and nearly all data come from one of them.
-- **After this PR a reader should believe:** sperm whales of one group hunt at similar depths for an hour or two, and a diving whale drifts slightly towards the depth of its neighbours.
+- **Type:** new finding, with one failed prediction and one part corrected in review. Four of the seven planned test deployments met the entry rule, and nearly all data come from one of them.
+- **After this PR a reader should believe:** sperm whales that click in the same minute hunt at similar depths. Whether a whale moves towards its neighbours' depth is **not settled**.
 
-One food layer and dives that start together would explain it. The progress bar is unchanged.
+One food layer would explain it. The progress bar is unchanged.
 
 ## Evidence
 
-- **Prediction:** the depth of the neighbours in the last minute says which way a whale moves, up or down, in the next two minutes, beyond its own depth and movement. No verdict if the 95% interval includes 0.
-- **Plan:** `experiments/adeon/vertical-plan.md`, commit f7ca0487, before any depth of the test recordings was looked at.
-- **Result:** partial r +0.130 (0.056 to 0.263), 656 forecasts on 17 station-days, error down 1.7% (0.8 to 3.0). Depths correlate +0.357 (0.152 to 0.794) in the same minute and not after two hours.
+- **Prediction 1:** depths of two whales in the same minute correlate, also after removing what range explains. Plan `experiments/adeon/vertical-plan.md`, commit f7ca0487. We knew the median depth difference of the test pairs, 121 m, and no other test depth.
+- **Result 1:** +0.357 (0.152 to 0.794), 1,818 pair-minutes on 30 station-days. Range removed +0.187 (0.042 to 0.544). One day, 15 June 2020, supplies about half. Without it +0.208 (0.131 to 0.341).
+- **Prediction 2:** the neighbours' depth says which way a whale moves in the next two minutes. Planned result: partial r +0.130 (0.056 to 0.263), gain 1.7%.
+- **Correction, 2026-12-22:** that forecast used the future through the range. With earlier clicks only: +0.131 (0.063 to 0.245), gain 1.5% (0.9 to 2.6), 629 forecasts on 16 station-days. In 2018-2019 only +0.035 (-0.080 to 0.128).
+- **Strongest rival, raised by @palsol and in review:** the depth of the day. Neighbours borrowed from another recording of the same day give +0.037 (p = 0.051). So the drift is exploratory.
 - **Failed prediction:** the neighbours' vertical speed should have been useless within ±0.2. The interval reaches 0.30.
-- **Strongest rival:** a shared food layer (open). The depth of the group in earlier recordings does not explain the effect. We checked that afterwards, and its frozen test got too little data.
-- **Counterexamples:** four of 17 station-days have the opposite sign. Whales that swim level show no clear effect.
+- **How long it lasts** we cannot say. Whales in later recordings can be the same animals.
+- **Data:** `vertical-minutes.csv` has one row per whale and minute, and `python3 vertical_tables.py replay` scores it without the audio. `vertical-recordings.csv` has one row per recording, `vertical-forecasts.csv` all 629 strict forecasts, `test-files.csv` SHA-256 of the audio files.
+- **Counterexamples:** four of 17 station-days have the opposite sign. No phase of the dive shows a clear effect.
 - **Sources:** SADEON in SOURCES.md. No audio or tracks included.
 - **Replay:** `experiments/README.md#shared-depth`. No manual step.
 

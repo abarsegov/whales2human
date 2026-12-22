@@ -14,8 +14,12 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   about twice as often as their rhythms explain, then fewer starts at 1-3 s and more at 3-4 s
   (#902, #1002, #1027, #929). Caller labels come from human annotation, so an assignment made
   independently of timing is the missing ingredient.
-- This program (final, four of seven test deployments entered, nearly all data from BLE): whales that hunt together share a course (E009), stand side by side (E010) and share a depth (E014). The others' movement forecasts a whale's next two minutes.
-  Their single clicks and pauses do not (E007). All of this can come from a shared situation.
+- This program, three seasons of ADEON, nearly all data from one site (BLE):
+  - **Held twice or more under frozen plans:** whales that click at the same time share a course (E009, E017) and, in the same minute, a depth (E014, E017).
+  - **Exploratory:** they stand side by side (E010). SAV does not support it as a second site.
+  - **Not confirmed:** the two-minute forecast from neighbours (E011 corrected, 4.8%, -0.3 to 8.2) and a drift towards their depth (failed in E017).
+  - **What a neighbour tells about a whale's next two minutes is the course that whales there had already kept** (E017, post hoc, partial r +0.01, -0.03 to 0.06 beyond it).
+  - Reactions to single clicks and pauses: none seen, but the test is blunt (E007 corrected, inconclusive).
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
 
 ## Datasets
@@ -190,7 +194,7 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - The seven-site plan sounded like seven independent tests. It is one site, BLE, in a second season, plus small samples. The pages now say so.
 - Lesson for the next plan: put the agreement of the two vertical estimates in the entry rule, and count expected whales per site before promising a pooled test.
 
-### E017 The first season, 2017-2018 (2026-12-22, plan frozen in 6d567cf6 and 289ba15d, running)
+### E017 The first season, 2017-2018 (2026-12-22, plan frozen in 6d567cf6 and 289ba15d, changed in 1c51f5f7 before scoring, final)
 
 - Found by listing the archive: every site has a first season (Nov 2017 to Nov 2018) with four hydrophones in separate files at **8 kHz**. From June 2018 the
   recorders ran 43 of 60 minutes: two files of 19 min, one of 5, then a gap of 15. Untouched so far. Six recorders are used: BLE 501 and 508, SAV 510 and 505, WIL 511 and 379.
@@ -204,15 +208,41 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - **Split for every other question on this season, fixed before any track existed (2026-12-22 10:12):** even ISO weeks are for exploration, odd ISO weeks are the test.
   Mondays of odd weeks are dropped, so that a group staying over the weekend does not sit on both sides. E017 itself uses all weeks, its plan was frozen earlier.
 
+**Scored once, 2026-12-22 12:25 UTC, after commit 1c51f5f7.** SAV AMAR510 and AMAR505 failed the entry rule (43 and 58 ms). Final.
+
+- **A passed by the letter:** +0.114 (0.045 to 0.285), 432 forecasts on 16 station-days, same-day swap p = 0.033. **B failed:** +0.045 (-0.032 to 0.265). **C held:** course +0.422 (0.348 to 0.518), depth +0.237 (0.163 to 0.588).
+- **Then I tried to break A and it did not survive as evidence of attention.** Simulated whales that ignore each other pass it in 4% of runs with a course fixed for the day, and in 40 to 64% with one that drifts within hours.
+  With the older whales and the present neighbours pooled into one course, the neighbours add +0.023 (-0.042 to 0.091), and +0.013 (-0.030 to 0.056) in all three seasons (1,297 forecasts, 54 station-days). Post hoc.
+- Lesson: a control that is itself measured with noise leaves room for any second look at the same thing. Compare with a pooled estimate, or simulate the null through the whole test, before the plan is frozen.
+- Branch `claude/adeon-first-season`, page `discoveries/group-keeps-course.md`. All tables are published, `season_tables.py replay` needs no audio.
+
+### Review round of 2026-12-22
+
+- **Leak from the future.** The maintainer found it in the depth forecast (E014), I then found one in the course forecast (E011). Smoothed bearings and ranges reached past the forecast time. Strict versions: course gain 4.8% (-0.3 to 8.2) instead of 7.3%, depth +0.131 but only +0.035 in 2018-2019.
+- **Planted effects have to go in at the raw data.** E007 added them to finished scores. Planted in the clicks with 15% range error, +3% of an interval is found as 0.4% and missed. The run is now called inconclusive.
+- **"Lasts for hours" was not shown for two whales.** Pairs from different recordings can be one animal twice. Claims about pairs are limited to one recording.
+- Only three recordings of #1060 are in our tests, not fifteen. I had counted files of the same landers without checking the names.
+- The merge script dropped short lines that also exist elsewhere in a file, such as code fences, and left blank lines inside tables. Fixed in `tools/sync.py`.
+- Every result page now has tables per whale and window and a replay without the audio.
+
 ### E018 Does one whale falling silent at depth tell when another will? (2026-12-22, question only, no data seen)
 
 - A sperm whale stops its usual clicks when it starts back to the surface. If A stops, does B stop sooner than its own time at depth predicts?
 - Rival: both began the dive together. The own clock of B (time since it was first heard, depth) must be in the comparison, and A's start as well.
 - Needs trains followed through a whole dive. The 2018 recorders give stretches of 40 min with a one-minute gap.
+- **Close to T-1229** by @gulldan (merged the same day): on tags, a companion's silence came with a dive about a minute shorter, and the gain sat in dives begun 3 to 15 min apart.
+- **Counted, then parked (12:10 UTC).** Exploration weeks of BLE AMAR508 only. Each whale is a clean band of bearing, so starts and ends can be read off. In 55 stretches
+  21 ends had eight silent minutes after them, on 7 days, and one dive had both its start and its end inside a stretch. T-1229 needs both. In 2018-2019 (9-min files) 64 clean ends in
+  19,086 whale-minutes, and only 2 pairs of ends in one recording. No test of the lead is possible here.
+- No forecast was scored. The ends of the odd weeks stay unseen.
+
+### E019 Is the shared depth a layer of prey? (2026-12-22, blocked)
+
+- Echosounders would show the layer directly. The ADEON landers carried one (AZFP) only at the shallow stations. BLE, SAV and WIL had none.
 
 ### Housekeeping (2026-12-22)
 
-- Pull requests opened by a local session of @abarsegov on 2026-12-22: #1254 shared course, #1255 neighbour clicks, #1256 side by side, #1257 shared depth.
+- Pull requests opened by a local session of @abarsegov on 2026-12-22: #1254 shared course, #1255 neighbour clicks, #1256 side by side, #1257 shared depth. The fifth, group keeps its course, is marked "to open".
 - Division of work: this program researches, merges `main` into the open branches with [`tools/sync.py`](tools/sync.py) and writes texts. The local session publishes
   [pull requests](open-pull-requests.md) and [comments](comments/README.md) with [`tools/post_office.py`](tools/post_office.py) every 30 minutes. The Codex agent reviews other people's work.
 - The same script saves what others write on these pull requests to branch `claude/inbox`, one file per pull request. **Read it at the start of every round.** It is the only
@@ -234,8 +264,7 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 
 ## Next
 
-1. **Finish E017**, then decide whether the longer recordings of June to November 2018 allow a new question (whole dives, who turns first).
-2. **An independent place for the shared course, the rank and the earlier-course question.** Needs an array or paired tags with headings. Candidates behind the network policy: S06 (Mendeley), Zenodo, Figshare.
-3. **Does a whale that swims level leave for its neighbours' depth?** On ADEON this can only be exploratory now, all deployments are spent.
-4. **Does a whale restore its spacing when a neighbour drifts?** Underpowered with one lander: range noise is about twice the effect (E013).
-5. The 1969 report on currents near the Bahamas array (SAUTEC) is known only from its abstract. The archive refuses automated downloads.
+1. **An independent place for the shared course, the rank and the earlier-course question.** Needs an array or paired tags with headings. Candidates behind the network policy: S06 (Mendeley), Zenodo, Figshare.
+2. **The sound itself.** So far only positions were used. Does the kind of sound (buzz, slow clicks, coda) of a neighbour go with a change that the common course does not explain?
+3. **Does a whale restore its spacing when a neighbour drifts?** Underpowered with one lander: range noise is about twice the effect (E013).
+4. The 1969 report on currents near the Bahamas array (SAUTEC) is known only from its abstract. The archive refuses automated downloads.

@@ -63,10 +63,11 @@ def pull_requests():
         found = get(f"repos/{UP}/pulls?head={OWNER}:{branch}&state=all")
         if found:
             ours.append(found[0]["number"])
-            if found[0]["state"] == "open" and (found[0]["body"] or "").replace("\r\n", "\n").strip() != body:
-                print(f"update the text of #{found[0]['number']}")
+            old = found[0]["title"], (found[0]["body"] or "").replace("\r\n", "\n").strip()
+            if found[0]["state"] == "open" and old != (title.group(1), body):
+                print(f"update title and text of #{found[0]['number']}")
                 if not DRY:
-                    send("PATCH", f"repos/{UP}/pulls/{found[0]['number']}", body=body)
+                    send("PATCH", f"repos/{UP}/pulls/{found[0]['number']}", title=title.group(1), body=body)
         elif row.startswith("| to open"):
             print(f"open {branch}: {title.group(1)}")
             if not DRY:

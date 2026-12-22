@@ -18,6 +18,7 @@ BRANCHES = {
     "claude/adeon-neighbour-independence": (1255, None),
     "claude/adeon-abreast": (1256, "claude/adeon-shared-heading"),
     "claude/adeon-shared-depth": (1257, "claude/adeon-shared-heading"),
+    "claude/adeon-first-season": (None, "claude/adeon-shared-depth"),
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")
@@ -38,10 +39,13 @@ def union(where, name):
         ours, base, main = (m.group(k).split("\n")[:-1] for k in (1, 2, 3))
         gone = [x for x in base if x.strip() and x not in ours]
         both = [x for x in gone if x not in main]                           # changed on both sides, fine only if the change is the same
-        same = [x for x in ours if x.strip() and x in main and x not in base]
+        same = [x for x in ours if len(x) > 60 and x in main and x not in base]     # short lines such as code fences may repeat
         trouble.extend([x for x in gone if x in main] + (both if len(both) > len(same) else []))
-        blank = "" in ours or name == "DISCOVERY_REVIEWS.md"
-        keep = [x for x in ours if x not in base and x not in main or (blank and x == "")]
+        rows = all(x.startswith("|") for x in ours + main if x)                     # inside a table there must be no blank line
+        blank = not rows and ("" in ours or name == "DISCOVERY_REVIEWS.md")
+        keep = [x for x in ours if x not in base and x not in same or (blank and x == "")]
+        keep = [x for x in keep if x or blank]
+        main = [x for x in main if x or not rows]
         while keep and keep[0] == "":
             keep.pop(0)
         return "\n".join(main + ([""] if blank and keep and main and main[-1] else []) + keep) + "\n"
@@ -67,7 +71,7 @@ def main():
     git(here, "fetch", "-q", MAIN, "main:refs/remotes/upstream/main", "--force")
     git(here, "fetch", "-q", "origin")
     head = git(here, "rev-parse", "--short=8", "upstream/main").stdout.strip()
-    numbers = git(here, "ls-remote", MAIN, *(f"refs/pull/{n}/head" for n, _ in BRANCHES.values())).stdout
+    numbers = git(here, "ls-remote", MAIN, *(f"refs/pull/{n}/head" for n, _ in BRANCHES.values() if n)).stdout
     done = set()
     for b, (n, parent) in BRANCHES.items():
         where = work / b.split("/")[-1]
