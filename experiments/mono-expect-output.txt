@@ -1,0 +1,28 @@
+sample gaps pairs dates | ms B/older/actual/predicted/residual/opposite | A repeat/predicted
+later 189 104 7 27.614 28.307 27.517 28.556 27.019 29.902 36.727 22.063 actual gain vs predicted/B 1.040 0.098
+  same update 72 of 189 older minus predicted loss -0.2488
+  date gains over predicted/B sw091=+0.2764/+1.3792 sw097=+1.5434/-0.7433 sw100=+0.0208/-0.1887 sw103=+3.2024/+7.8504 sw115=-1.2309/-0.1393 sw133=+0.6149/-3.8836 sw134=+2.8499/-3.5913
+  predicted omit 0.67909..1.41797 signs 9/128
+  B omit -1.19451..0.76115 signs 60/128
+  first 104 104 7 26.845 27.042 26.658 27.496 26.283 29.067 27.649 20.268 actual gain vs predicted/B 0.838 0.186
+  long 117 64 6 31.044 33.420 30.807 33.292 29.688 34.533 71.594 33.652 actual gain vs predicted/B 2.485 0.236
+  large 71 47 6 35.990 37.827 35.417 37.842 35.004 40.169 67.066 44.386 actual gain vs predicted/B 2.426 0.573
+  clean 115 71 7 24.765 25.687 24.804 26.084 24.514 26.839 39.853 23.352 actual gain vs predicted/B 1.280 -0.039
+early 595 357 7 27.273 29.876 27.552 27.931 27.519 27.650 101.546 25.405 actual gain vs predicted/B 0.379 -0.279
+  same update 347 of 595 older minus predicted loss 1.9450
+  date gains over predicted/B sw061=+0.6747/-2.0449 sw078=-1.1821/-0.6958 sw085=-0.6549/-2.9376 sw090=-0.6744/-1.9077 sw106=+0.2808/-0.3866 sw114=+3.3931/-0.2389 sw119=+0.8132/+6.2561
+  predicted omit -0.12379..0.63873 signs 41/128
+  B omit -1.36858..0.16371 signs 73/128
+  first 357 357 7 28.254 31.161 29.203 29.505 28.723 28.315 82.180 26.186 actual gain vs predicted/B 0.302 -0.948
+  long 278 221 7 30.153 33.725 29.504 30.513 29.365 31.625 172.928 37.484 actual gain vs predicted/B 1.009 0.649
+  large 220 154 7 27.097 29.825 26.046 27.405 26.938 28.775 142.785 58.392 actual gain vs predicted/B 1.359 1.051
+  clean 436 272 7 26.478 29.091 26.710 27.135 26.638 26.992 104.485 24.916 actual gain vs predicted/B 0.425 -0.232
+mono 43 31 5 13.153 16.839 13.937 14.290 13.936 15.151 70.160 23.541 actual gain vs predicted/B 0.354 -0.783
+  same update 25 of 43 older minus predicted loss 2.5490
+  date gains over predicted/B 2005-01-23=+0.4342/-1.5268 2005-02-01=+0.6756/-0.1076 2005-02-03=-0.3067/-1.2979 2005-02-07=-2.8341/-1.8204 2005-02-17=+3.8004/+0.8366
+  predicted omit -0.50774..1.15087 signs 10/32
+  B omit -1.18819..-0.52393 signs 30/32
+  first 31 31 5 12.993 14.874 12.742 14.310 13.393 16.375 44.942 30.818 actual gain vs predicted/B 1.568 0.250
+  long 19 19 5 15.475 19.966 15.189 14.778 16.145 15.955 123.282 14.046 actual gain vs predicted/B -0.410 0.286
+  large 19 15 4 12.668 14.897 13.751 14.814 15.197 16.608 56.473 42.665 actual gain vs predicted/B 1.064 -1.083
+  clean 30 20 5 15.626 19.878 16.272 16.784 15.606 18.228 83.943 22.667 actual gain vs predicted/B 0.511 -0.646
