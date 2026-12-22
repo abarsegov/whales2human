@@ -1,0 +1,24 @@
+date counts [14, 14, 19, 10] listener counts [5, 5, 4, 6, 8, 11, 8, 5, 5] cap 2 median 14.2474 spread 1.40426
+published shuffle first rejection 0.075 (-7.226%) tail 0.044500
+omit None n 57 pause change -0.47289%
+listener  10560000 lower0 0.4645444 upper075 0.0445073 upper10pct 0.0153182 first 0.075 (7.226%)
+date          8640 lower0 0.4283712 upper075 0.0256771 upper10pct 0.0114867 first 0.060 (5.824%)
+  independent regression check 5 tails, error < 1e-7 True
+BP-01 both exclude 0.075 True
+omit 0 n 43 pause change -1.23557%
+listener    105600 lower0 0.4085511 upper075 0.1037121 upper10pct 0.0436742 first 0.105 (9.968%)
+date          1080 lower0 0.3689394 upper075 0.0664773 upper10pct 0.0350379 first 0.090 (8.607%)
+  independent regression check 5 tails, error < 1e-7 True
+omit 1 n 43 pause change +1.17701%
+listener    220000 lower0 0.6371000 upper075 0.0319773 upper10pct 0.0117409 first 0.065 (6.293%)
+date           720 lower0 0.6484091 upper075 0.0109091 upper10pct 0.0072727 first 0.045 (4.400%)
+  independent regression check 5 tails, error < 1e-7 True
+omit 2 n 38 pause change -1.98662%
+listener    120000 lower0 0.4123833 upper075 0.2013750 upper10pct 0.1010583 first 0.135 (12.628%)
+date           480 lower0 0.3379167 upper075 0.1616667 upper10pct 0.0708333 first 0.120 (11.308%)
+  independent regression check 5 tails, error < 1e-7 True
+omit 3 n 47 pause change -1.33016%
+listener    422400 lower0 0.3184186 upper075 0.0396259 upper10pct 0.0183428 first 0.070 (6.761%)
+date          1728 lower0 0.3304214 upper075 0.0488400 upper10pct 0.0247633 first 0.075 (7.226%)
+  independent regression check 4 tails, error < 1e-7 True
+exclude 10% after every date omission, listener and date [False False]
