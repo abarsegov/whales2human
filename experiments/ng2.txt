@@ -1,0 +1,66 @@
+directed counts and labels verified on all nine dates
+one eligible A n cue gap joint 355149 20348 2454 152
+two eligible A n cue gap joint 48511 7267 411 61
+any A band 0 strata 21 variable 21
+clicks warnings gaps joint 403660 27615 2865 213 expected 210.4659 excess 2.5341
+sd 13.8072 threshold 234 size 0.049296
+theta 1.00 power 0.049296 signs 9/8 0.21959 0.11687
+theta 1.10 power 0.383134
+theta 1.25 power 0.942267 signs 9/8 0.93026 0.82650
+theta 1.50 power 0.999993 signs 9/8 0.99872 0.98661
+theta 2.00 power 1.000000
+theta 4.00 power 1.000000
+80 percent theta 1.189607
+any A band 600 strata 593 variable 513
+clicks warnings gaps joint 403660 27615 2865 213 expected 215.6347 excess -2.6347
+sd 13.6025 threshold 239 size 0.047952
+theta 1.00 power 0.047952 signs 9/8 0.23122 0.13587
+theta 1.10 power 0.369535
+theta 1.25 power 0.933570 signs 9/8 0.93093 0.83956
+theta 1.50 power 0.999988 signs 9/8 0.99866 0.98756
+theta 2.00 power 1.000000
+theta 4.00 power 1.000000
+80 percent theta 1.194298
+any A band 60 strata 4298 variable 1703
+clicks warnings gaps joint 403660 27615 2865 213 expected 220.6172 excess -7.6172
+sd 12.8042 threshold 243 size 0.045123
+theta 1.00 power 0.045123 signs 9/8 0.15542 0.08231
+theta 1.10 power 0.328388
+theta 1.25 power 0.898040 signs 9/8 0.85671 0.71215
+theta 1.50 power 0.999926 signs 9/8 0.99372 0.95864
+theta 2.00 power 1.000000
+theta 4.00 power 1.000000
+80 percent theta 1.211046
+log threshold ratio exact 1.102873 at least 10% rise True
+one A band 0 strata 21 variable 21
+clicks warnings gaps joint 355149 20348 2454 152 expected 148.6170 excess 3.3830
+sd 11.7452 threshold 169 size 0.047290
+theta 1.00 power 0.047290 signs 9/8 0.19890 0.10261
+theta 1.10 power 0.303548
+theta 1.25 power 0.861585 signs 9/8 0.86883 0.71711
+theta 1.50 power 0.999743 signs 9/8 0.99450 0.96229
+theta 2.00 power 1.000000
+theta 4.00 power 1.000000
+80 percent theta 1.226073
+one A band 600 strata 561 variable 476
+clicks warnings gaps joint 355149 20348 2454 152 expected 152.5242 excess -0.5242
+sd 11.5279 threshold 173 size 0.043497
+theta 1.00 power 0.043497 signs 9/8 0.24894 0.14949
+theta 1.10 power 0.281833
+theta 1.25 power 0.838415 signs 9/8 0.89386 0.77278
+theta 1.50 power 0.999536 signs 9/8 0.99599 0.97205
+theta 2.00 power 1.000000
+theta 4.00 power 1.000000
+80 percent theta 1.235368
+one A band 60 strata 3864 variable 1363
+clicks warnings gaps joint 355149 20348 2454 152 expected 157.3835 excess -5.3835
+sd 10.7867 threshold 176 size 0.048273
+theta 1.00 power 0.048273 signs 9/8 0.14115 0.07285
+theta 1.10 power 0.272641
+theta 1.25 power 0.801706 signs 9/8 0.76372 0.58013
+theta 1.50 power 0.998604 signs 9/8 0.97823 0.90122
+theta 2.00 power 1.000000
+theta 4.00 power 1.000000
+80 percent theta 1.249337
+log threshold ratio exact 1.092223 at least 10% rise False
+exhaustive tiny counts, moments and direct tilted convolutions passed
