@@ -1,0 +1,21 @@
+Original panel and gains reproduced. Positive early slopes in held-date fits:
+E 0 of 14
+GE 1 of 14
+A only p=0.20, mean added 12.38
+H-E median -0.00021109, at least .001 0, pass 0/100 Wilson [0.000, 0.037]
+G-GE median -0.00003570, at least .001 0, pass 0/100 Wilson [0.000, 0.037]
+Any p=0.20, mean added 22.95
+H-E median -0.00020370, at least .001 0, pass 0/100 Wilson [0.000, 0.037]
+G-GE median +0.00001404, at least .001 1, pass 0/100 Wilson [0.000, 0.037]
+A only p=0.50, mean added 30.91
+H-E median +0.00216589, at least .001 82, pass 82/100 Wilson [0.733, 0.883]
+G-GE median +0.00069684, at least .001 24, pass 24/100 Wilson [0.167, 0.332]
+Any p=0.50, mean added 57.16
+H-E median +0.00195854, at least .001 77, pass 77/100 Wilson [0.678, 0.842]
+G-GE median +0.00007737, at least .001 6, pass 0/100 Wilson [0.000, 0.037]
+A only p=1.00, mean added 62.00
+H-E median +0.01201358, at least .001 1, pass 1/1
+G-GE median +0.00409729, at least .001 1, pass 1/1
+Any p=1.00, mean added 115.00
+H-E median +0.01152270, at least .001 1, pass 1/1
+G-GE median +0.00000126, at least .001 0, pass 0/1
