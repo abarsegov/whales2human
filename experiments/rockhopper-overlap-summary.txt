@@ -1,0 +1,32 @@
+independent peak positions match 11
+band threshold suppression 3000 16000 8 8
+runs F L 8 10 one shared timing 34
+disjoint timing spread median both 26 0 18 0
+timing max separation 16.117 min worst gap difference 18.286 min fixed error 17.201 ms
+independent peak positions match 32
+band threshold suppression 3000 16000 8 2
+runs F L 375 901 one shared timing 87623
+disjoint timing spread median both 238908 83362 19173 677
+timing max separation 18.422 min worst gap difference 10.985 min fixed error 8.408 ms
+full max separation 17.242 min worst gap difference 20.013 min fixed error 14.516 ms
+band threshold suppression 5000 20000 8 8
+runs F L 0 1 one shared timing 0
+disjoint timing spread median both 0 0 0 0
+band threshold suppression 5000 20000 8 2
+runs F L 0 45 one shared timing 0
+disjoint timing spread median both 0 0 0 0
+band threshold suppression 2000 12000 8 8
+runs F L 8 10 one shared timing 34
+disjoint timing spread median both 26 0 20 0
+timing max separation 16.122 min worst gap difference 18.286 min fixed error 17.204 ms
+band threshold suppression 2000 12000 8 2
+runs F L 477 1333 one shared timing 146928
+disjoint timing spread median both 472262 198137 42031 929
+timing max separation 21.913 min worst gap difference 5.082 min fixed error 4.537 ms
+full max separation 19.269 min worst gap difference 18.934 min fixed error 14.511 ms
+band threshold suppression 3000 16000 10 8
+runs F L 0 4 one shared timing 0
+disjoint timing spread median both 0 0 0 0
+band threshold suppression 3000 16000 10 2
+runs F L 0 108 one shared timing 0
+disjoint timing spread median both 0 0 0 0
