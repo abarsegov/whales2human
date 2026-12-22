@@ -201,6 +201,15 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
   E014 and E015, because it also uses the older part of the same recording. With it the used seasons give A +0.153 and +0.060, B +0.042 and +0.116.
 - Expected power is only about one half for each. A failure will bound the effect and not refute it.
 
+- **Split for every other question on this season, fixed before any track existed (2026-12-22 10:12):** even ISO weeks are for exploration, odd ISO weeks are the test.
+  Mondays of odd weeks are dropped, so that a group staying over the weekend does not sit on both sides. E017 itself uses all weeks, its plan was frozen earlier.
+
+### E018 Does one whale falling silent at depth tell when another will? (2026-12-22, question only, no data seen)
+
+- A sperm whale stops its usual clicks when it starts back to the surface. If A stops, does B stop sooner than its own time at depth predicts?
+- Rival: both began the dive together. The own clock of B (time since it was first heard, depth) must be in the comparison, and A's start as well.
+- Needs trains followed through a whole dive. The 2018 recorders give stretches of 40 min with a one-minute gap.
+
 ### Housekeeping (2026-12-22)
 
 - Main grew by some 7,500 commits overnight. #1060 is merged (T-1060) with its own ADEON source entry. Our four result branches now contain main at b20c1b9a, use that entry and merge without conflicts.
