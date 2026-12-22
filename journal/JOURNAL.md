@@ -33,7 +33,8 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
 | Bahamas 2002, AUTEC range (Monaco workshop data set 1) | yes, NOAA archive | one encounter, used once (E012) |
 | S01, S19A (GitHub) | yes | heavily reused |
 | S05 workbook (PMC S3) | yes | one encounter |
-| OSF, Hugging Face, Zenodo, Figshare, Google Drive, Mendeley | no, blocked by network policy | unblock by allowing the hosts |
+| S06 movement files (Mendeley, host allowed on 2026-12-22) | yes, by its official archive | spent for responses, course (E024) and compass (E025). Three files need a repair |
+| OSF, Hugging Face, Zenodo, Figshare, Google Drive | no, blocked by network policy | unblock by allowing the hosts |
 
 **Split fixed before any detection was run (2026-12-21):** the 2018-2019 ADEON deployments are for
 development. The 2019-2020 deployments (BLE 705, HAT 378, WIL 532, SAV 679, CHB 706, VAC adeon_vac_amar510,
@@ -267,7 +268,7 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 
 - 215 starts and 201 ends for development, 297 and 273 for the test (2019-2020 and odd weeks of 2017-2018).
 - **No.** Start then start 14 pairs within two minutes against 14.0 by chance. Silent then start 9 against 13.8. Silent then silent 11 against 13.3, too weak for a verdict. All data: 0.95, 0.94, 1.02.
-- A habit of 20% would have shown for starts. T-373 could exclude 30%.
+- A habit of 25% would have shown for starts (corrected in E026, first written as 20%). T-373 could exclude 30%.
 - Artefact on the way: the noise step near 340 to 416 s makes several whales "start" together. A rule on the noise removes it.
 - Together with E014 to E017: whales on these recorders share the hour, the course and the depth, but not the moment.
 - Branch `claude/adeon-dive-starts`, page `theories/failed/dive-follow.md`.
@@ -280,6 +281,30 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - **Correction to E009:** the argument "stronger below 300 m than above" is withdrawn. In 2017-2018 the pairs above 300 m share +0.548.
 - Limits: a model, not a measurement, it ends before our recordings and misses eddies below 9 km.
 - Part of branch `claude/adeon-first-season`, section "Could the water carry them?".
+
+### E024 Do two tagged whales that hunt together swim the same way? (2026-12-22, plan frozen before the files were opened, scored once, inconclusive)
+
+- An independent check of E009 with compass tags off Dominica (S06). Six pairs on four dates, three more dates without a checkable clock left out after a blind run with strangers.
+- **Planned score +0.185 (-0.31 to 0.55), +0.278 needed, p .17.** Turning together within a dive -0.03. Companion's course for the next two minutes +0.06, p .13.
+- The main sample holds one tag with a sign error (E025). Its two repairs give +0.250 (p .09) and +0.485 (p .0008). Seen after the score, so the verdict stays.
+- Not to do: choose the repair by this result and then count it as support. That would be a circle.
+- Branch `claude/tagged-course`, page `theories/current/tagged-course.md`.
+
+### E025 Three Dominica tags have a sign error (2026-12-22, found on the way, then planned)
+
+- The angle between gravity and the magnetic field must be constant (about -38 degrees). It is on 23 of 27 tags. On 106b, 114b and 119b (2014) it scatters by 53 to 66 degrees, and by 1.1 to 1.4 after turning the first axis of one sensor.
+- Headings wrong by a median of 46 to 73 degrees, turns 1.5 to 2 times too large. Depth and pitch are fine.
+- **Which sensor?** Rule by the placement of the tag committed first (6b1a304b): on sound tags the long axis points to the head on 23 of 23. The three disagree (-0.48, -0.62, +0.95), so undecided. No behavior can decide it, because the two repairs are mirror images of each other. Only placement, calibration or an outside bearing can.
+- 14 published programs run again. Prediction 1 of T-429 falls from held to inconclusive under its full rule, the rest keep their verdict. My plan had quoted that rule only in part.
+- Branch `claude/compass-repair`, page `discoveries/compass-repair.md`.
+
+### E026 Controls asked for in review (2026-12-22, after the scores)
+
+- **Side by side (E010):** strangers placed relative to their own group's course give -0.12 in 2019-2020, real pairs -0.50. The difference is -0.37 (-0.50 to -0.09), so about a quarter is geometry. With a course from other recordings only it is -0.55.
+- **Same range (E014):** strangers from other days at the same ranges share +0.21 of depth in 2019-2020, so that season does not show more than range (+0.14, -0.13 to 0.55). The other two seasons do (+0.42 and +0.23).
+- **Copied pauses (E007):** one stray click hides a pause. With pauses planted in the clicks themselves 5% copied would be missed, 10% found.
+- **Following into a dive (E022):** the 20% limit came from 40 planted runs. With 1,000 it is 88%, so the limit is 25%. Lesson: a limit near 90% needs a thousand runs.
+- **Files:** all 25,894 files read for E022 now have a SHA-256 in the branch.
 
 ### Housekeeping (2026-12-22)
 
