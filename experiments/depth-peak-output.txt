@@ -1,0 +1,49 @@
+S06 and S429C hashes agree
+bin 0 count 22 median 0.459225
+bin 10 count 13 median 0.806029
+second tag clock shift 0 s
+rows 2256945 2281602 2281603 2281626 axis -1 history 8.697658 target 3.864837 residual -4.832821 fixed change -0.500000
+history b mark 429.1994 pressure 429.1052 delta -0.0942
+history c mark 567.7091 pressure 567.4097 delta -0.2994
+at scored times pressure 3.806312 delta -0.058524
+c bins at -20 -10 0 10 20 30
+floor ends -14.9027 -13.9149 -8.4880 -0.5787 +6.0244 +3.8961
+  pressure residual -4.80154 same sign and >= half True
+floor slope -14.9055 -13.9142 -8.7692 -0.6463 +6.2589 +4.0604
+  pressure residual -4.63726 same sign and >= half True
+ceiling ends -14.8420 -13.9361 -8.4555 -0.4416 +6.0479 +3.8603
+  pressure residual -4.83741 same sign and >= half True
+ceiling slope -14.8930 -13.8899 -8.7061 -0.5567 +6.2905 +4.0122
+  pressure residual -4.68545 same sign and >= half True
+
+second tag clock shift -2 s
+rows 2256945 2281606 2281607 2281629 axis -1 history 8.802092 target 3.009517 residual -5.792575 fixed change -0.500000
+history b mark 429.1994 pressure 429.1052 delta -0.0942
+history c mark 566.8851 pressure 566.5611 delta -0.3240
+at scored times pressure 2.924393 delta -0.085124
+c bins at -20 -10 0 10 20 30
+floor ends -14.7993 -12.8796 -7.2155 +1.0478 +6.2243 +2.6898
+  pressure residual -6.11225 same sign and >= half True
+floor slope -14.7094 -13.1548 -7.2311 +1.1633 +6.5516 +2.7966
+  pressure residual -6.00548 same sign and >= half True
+ceiling ends -14.8179 -12.8378 -7.1753 +1.1286 +6.2520 +2.5960
+  pressure residual -6.20609 same sign and >= half True
+ceiling slope -14.7083 -13.1116 -7.1448 +1.2515 +6.5522 +2.7252
+  pressure residual -6.07690 same sign and >= half True
+
+second tag clock shift 2 s
+rows 2256945 2281597 2281598 2281621 axis -1 history 7.523877 target 4.850786 residual -2.673091 fixed change -0.500000
+history b mark 429.1994 pressure 429.1052 delta -0.0942
+history c mark 569.1287 pressure 568.8429 delta -0.2858
+at scored times pressure 4.764376 delta -0.086410
+c bins at -20 -10 0 10 20 30
+floor ends -15.0857 -14.0970 -10.0385 -2.2485 +5.3226 +4.8569
+  pressure residual -2.66694 same sign and >= half True
+floor slope -15.0695 -14.2806 -9.9817 -2.2799 +5.3668 +4.8734
+  pressure residual -2.65050 same sign and >= half True
+ceiling ends -15.1291 -14.0643 -9.9965 -2.1128 +5.3736 +4.8366
+  pressure residual -2.68730 same sign and >= half True
+ceiling slope -15.0675 -14.2675 -9.9221 -2.1966 +5.4241 +4.8343
+  pressure residual -2.68961 same sign and >= half True
+
+all checks passed
