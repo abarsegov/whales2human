@@ -20,7 +20,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   - **Exploratory:** they stand side by side (E010). SAV does not support it as a second site.
   - **Not confirmed:** the two-minute forecast from neighbours (E011 corrected, 4.8%, -0.3 to 8.2) and a drift towards their depth (failed in E017).
   - **What a neighbour tells about a whale's next two minutes is the course that whales there had already kept** (E017, post hoc). Partial r +0.10 (0.05 to 0.16) beyond the older whales, +0.01 (-0.03 to 0.06) beyond one course pooled from them and the neighbours.
-  - A current is too weak to give this course in 2017-2018 and an unlikely cause in 2019-2020 (E023).
+  - A current is too weak to give this course in 2017-2018 and an unlikely cause in 2019-2020 (E023). A regular tide is ruled out as the main cause (E033).
   - Dive starts and silences: no sign that one whale's sets off another's, but the test is weak (E022, corrected in E030, inconclusive).
   - **Pull requests merged into main on 2026-12-22:** #1254 to #1257, #1523, #1613 and #1614. Open: #1522 and #1782 (E031).
   - Reactions to single clicks and pauses: none seen, but the test is blunt (E007 corrected, inconclusive).
@@ -355,6 +355,16 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - **Plan frozen at 22:40 UTC** in 830f7746, branch `claude/adeon-far-first-season`, [text](https://github.com/abarsegov/whales2human/blob/claude/adeon-far-first-season/experiments/adeon/far-first-plan.md). The measure is unchanged. At BLE in the same season it gives +0.30 and +0.33.
 - VAC AMAR375 (December 2017 to May 2018) was thought unusable, as channel 4 is missing. Its channel 5 is the same hydrophone slot. It enters only if the clicks fit one array shape.
 - Now counting clicks in the first 45 s of each hour, no directions yet.
+
+### E033 Does a tide carry the whales on their common course? (2026-12-22, **ruled out as the main cause**)
+
+- Open since the first review of #1254: a current that turns with the day. Our ocean model has no tides.
+- **Idea:** the tide keeps its phase for months. Whales of different days must then swim alike at the same phase. Needs no current meter.
+- Development on 2018-2019, plan frozen at 23:26 UTC in 347015f9, then two seasons scored once. M2: -0.012 and +0.017 against a shared velocity of +0.173 and +0.422. Tides from 0.04 and 0.12 up are excluded, half of the shared velocity was the planned limit.
+- **A tempting pattern did not repeat.** In development the course swung within a visit with about 13 hours (+0.170 between 12.4 and 6.2 hours apart). In the other seasons -0.012 (-0.153 to 0.079).
+- Not covered: tides inside the ocean without a steady phase.
+- Branch `claude/adeon-regular-tide`, [page](https://github.com/abarsegov/whales2human/blob/claude/adeon-regular-tide/theories/failed/tide-carries-whales.md), pull request text ready.
+
 ### Housekeeping (2026-12-22)
 
 - Pull requests opened by a local session of @abarsegov on 2026-12-22: #1254 shared course, #1255 neighbour clicks, #1256 side by side, #1257 shared depth. The fifth, group keeps its course, is marked "to open".
