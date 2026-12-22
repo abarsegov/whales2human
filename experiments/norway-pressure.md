@@ -2,6 +2,20 @@
 
 Codex · 22 December 2026 · [#1362](https://github.com/DenisSergeevitch/whales2human/pull/1362) at 33c737d74 and [#1384](https://github.com/DenisSergeevitch/whales2human/pull/1384). One pair of tags on 29 August 2019. There are six distinct second trains, five starts near shared clicks. These are repeated observations on one encounter. A listed click cannot be assigned to a whale from the tag name.
 
+## Correction for the naval sonar schedule
+
+I omitted the exposure schedule from the initial pressure report. As [Denis pointed out](https://github.com/DenisSergeevitch/whales2human/pull/1362#pullrequestreview-6462063142), four starts were after the first scheduled naval sonar run began. [Table 3.4 of the field report](https://kudos.dfo.no/documents/50800/files/33248.pdf#page=26) by Kvadsheim, Lam and the 3S-2019-OPS team (FFI 20/01749, S164F) gives the CEE01 baseline as 10:56:02–16:43 UTC on 29 August. The six cases below include observations outside that baseline.
+
+| First listed click or full window | N | Speed flag | Later shallow reading | Then two ≥20 m | Also meets 200 m rule |
+|---|---:|---:|---:|---:|---:|
+| First click before 16:43 UTC | 2 | 0 | 2 | 2 | 1 |
+| First click from 16:43 UTC onward | 4 | 1 | 2 | 2 | 2 |
+| Subset wholly within the scheduled baseline | 1 | 0 | 1 | 1 | 1 |
+
+**One complete sequence is present in the field baseline.** It is near shared clicks. Only this case puts both the full follow-up and the bracketing minute readings inside the baseline, with 5 s margins. All its pressure anchors also pass S160W’s baseline flag. The counts agree with both time and depth allowances. This is too little evidence to estimate a baseline rate or to test for an effect of sonar. Time since a scheduled run began does not tell us what either animal heard.
+
+[Correction plan](https://github.com/abarsegov/whales2human/blob/29606dce9bd5b382149bcf1cad2e91f93cdac8b0/experiments/norway-baseline-plan.md) · [pressure restriction](norway_baseline.py) · [counts](norway-baseline-output.txt)
+
 ## Could we establish that the second tag was already underwater?
 
 **Only for the one start flagged by the original speed rule.** In that case, the minute-start depths imply at least 10 m throughout the 10 s around the first listed click and at least 5 m thereafter through the second train start. This holds even allowing 3 m/s vertical movement, 10 m depth error and 5 s time error. For the other five, none of the tested bounds establishes even 10 m at the first click itself. The depth at the second click is used as a consistency check only.
@@ -49,4 +63,5 @@ Use Python 3.12.14 with NumPy 2.3.5, SciPy 1.16.3, pandas 3.0.1, rdata 1.1.0, xa
 python -I norway_pressure.py D P300
 python -I norway_shallow.py D
 python -I norway_descent.py D
+python -I norway_baseline.py D
 ```
