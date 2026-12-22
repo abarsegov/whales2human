@@ -1,0 +1,46 @@
+42 tables, 26 calendar dates, 101428 clicks, all hashes match
+order: eight regular intervals / any post click / nearby raw click in 3s
+primary control assignments 71 unique track-times 69 unique control tracks 51
+2017-09-04-98 1697.62126 3514 case 0 1 1 controls 5 2 4 4 distances 1.55/1.74/1.84/2.37/2.62
+2017-09-04-98 2652.68996 7193 case 0 0 1 controls 4 0 1 4 distances 3.65/3.85/4.30/4.34
+2017-09-04-98 2652.68996 7208 case 0 1 1 controls 5 1 4 5 distances 1.57/1.96/1.99/2.40/2.41
+2017-09-04-98 3967.08244 12048 case 0 1 1 controls 5 2 4 5 distances 3.19/3.24/3.77/4.77/5.01
+2017-09-04-98 4350.417 15190 case 0 0 0 controls 0 - - - distances -
+2017-09-04-98 4539.92402 16050 case 0 0 1 controls 5 0 5 5 distances 1.26/3.14/3.59/3.62/4.21
+2017-09-04-98 4996.92068 18472 case 0 1 1 controls 5 2 5 4 distances 2.35/2.66/3.14/3.56/3.64
+2017-09-04-98 4996.92068 18790 case 0 1 1 controls 5 2 5 5 distances 1.63/2.04/2.44/2.52/3.03
+2017-09-04-98 5143.67736 19913 case 0 1 1 controls 5 0 4 5 distances 1.95/2.52/2.57/2.73/2.82
+2017-09-04-98 5581.62976 22391 case 0 1 1 controls 5 1 5 4 distances 3.76/4.58/4.63/5.28/5.32
+2017-09-04-98 5747.96998 23473 case 0 0 0 controls 1 0 0 0 distances 5.41
+2017-09-04-98 6395.84676 26340 case 0 1 1 controls 5 0 4 2 distances 3.76/4.42/4.70/4.85/5.05
+2017-09-04-98 6395.84676 26422 case 1 1 1 controls 5 1 5 5 distances 1.51/2.73/2.88/3.17/3.86
+2017-09-04-98 6807.91766 28128 case 0 1 1 controls 3 2 3 3 distances 2.66/3.11/5.99
+2017-09-04-98 6965.45292 28928 case 0 1 0 controls 5 0 3 2 distances 3.97/4.67/5.16/5.64/5.74
+2017-09-04-98 6965.45292 28970 case 0 0 0 controls 3 0 0 2 distances 1.34/2.61/3.77
+2017-10-02-196 1101.21862 1335 case 0 1 1 controls 5 0 3 4 distances 4.02/4.18/4.40/4.47/4.61
+cases 16 tracks 12 bouts 0.042/0.750/0.833
+controls 16 tracks 12 bouts 0.189/0.727/0.794
+difference 16 tracks 12 bouts -0.147/0.023/0.039
+2017-09-04-98 11 bouts -0.161/-0.011/0.024
+2017-10-02-196 1 bouts 0.000/0.400/0.200
+drop one bout, min/max -0.197/-0.011/0.015 -0.100/0.116/0.091
+all low 17 tracks 13 bouts -0.213/-0.056/-0.041
+all high 17 tracks 13 bouts -0.136/0.021/0.036
+earlier control assignments 50 unique track-times 48 unique control tracks 40
+cases 15 tracks 11 bouts 0.045/0.818/0.909
+controls 15 tracks 11 bouts 0.173/0.785/0.854
+difference 15 tracks 11 bouts -0.127/0.033/0.055
+2017-09-04-98 10 bouts -0.140/-0.003/0.041
+2017-10-02-196 1 bouts 0.000/0.400/0.200
+drop one bout, min/max -0.190/-0.003/0.011 -0.090/0.137/0.119
+all low 17 tracks 13 bouts -0.262/-0.126/-0.107
+all high 17 tracks 13 bouts -0.108/0.028/0.047
+closer control assignments 47 unique track-times 45 unique control tracks 40
+cases 14 tracks 10 bouts 0.050/0.800/0.900
+controls 14 tracks 10 bouts 0.183/0.875/0.903
+difference 14 tracks 10 bouts -0.133/-0.075/-0.003
+2017-09-04-98 10 bouts -0.133/-0.075/-0.003
+2017-10-02-196 0 bouts no support
+drop one bout, min/max -0.193/-0.106/-0.059 -0.093/0.028/0.089
+all low 17 tracks 13 bouts -0.333/-0.212/-0.156
+all high 17 tracks 13 bouts -0.103/0.019/0.074
