@@ -1,0 +1,5 @@
+# 9752a6cb · Before scoring, additional check following the upstream revision
+
+22 December 2026. After [the fixed plan](array-witness-plan.md) and [both scorers](https://github.com/abarsegov/whales2human/tree/b21a8651f1a26922539334a295e93691dd7ae87a/experiments) were public, but before computing any scores from the real recordings, [#1218 at 75139fd1](https://github.com/lemonleks/whales2human/blob/75139fd15208fa00ad53d653a9c041fed6ac9177/theories/current/vertical-line.md) changed its summary and identified a ticking sound after minute 18. The click detector and sources function are unchanged. Keep every part of the original test and report it first.
+
+Separately truncate the original detections to [0,1080) seconds **before** forming chains, as in the revised code. Recheck the revised source summary (median 5, 10th to 90th percentiles rounding to 3 and 6, max 7). Repeat the identical previous-versus-rival calculation, hit threshold, quality and alternate-rival checks on those chains. Any disagreement is a sensitivity finding. No change to the primary decision. The number of paths need not be the number of animals.
