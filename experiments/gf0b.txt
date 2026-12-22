@@ -1,0 +1,7 @@
+generation 1677779739290458 rate channels bits samples 197368 1 24 710516698
+located frame 44879 at byte 90796164
+located frame 53120 at byte 107454496
+verified consecutive frames 8241 bytes 16658332 sha256 bab4d8ba59759ade1013151d131a250436863a5901303d82a505e7d064fb8147
+sequential libsndfile 9493632
+decoded lengths 9493632 9487872
+aligned samples 51710416 61184080 9473664 PCM s32le sha256 4d1855589d90c09c6e5d21db998d61d6a93a7b8eb9767b7ebca3f5ec7feff744
