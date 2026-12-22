@@ -240,6 +240,17 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 
 - Echosounders would show the layer directly. The ADEON landers carried one (AZFP) only at the shallow stations. BLE, SAV and WIL had none.
 
+### E020 A second ocean: drifting recorders off California and Mexico (2026-12-22, started 14:20 UTC, exploration)
+
+- NOAA Southwest Fisheries put drifting buoys with **two hydrophones, 100 and 105 m deep,** in the same public archive: PASCAL (2016, 20 drifts) and CCES (2018, 15 drifts).
+  No page in this project has used them. A direct click and its surface echo give angle, range and depth of a whale, but no compass direction. So course and rank cannot be tested here. Depth and dive times can.
+- Screened 20 s of every hour or half hour for slow, regular clicks from one angle. The continuous drifts of 2016 hold almost no sperm whales. **CCES 17** (off Baja California, 31 October to
+  24 November 2018, two minutes on, two off) heard them in 132 of 581 hours. CCES 18 (two on, four off) in 28 of 379.
+- **Split fixed at 15:10 UTC, before any whale was followed.** Encounters are runs of hours with whales, separated by more than 6 h without.
+  - Exploration: CCES 17 on 6-7 November (two hours already plotted), 12-13 and 14 November.
+  - Test: CCES 17 on 9-12, 15-17 and 18-19 November, CCES 18 on 1-2 November. Every other drift is for the test as well.
+- Candidate questions: (a) does the shared depth of T-1257 hold in another ocean, (b) T-1229 of @gulldan: does one whale's end of a dive tell when another will end its own.
+
 ### Housekeeping (2026-12-22)
 
 - Pull requests opened by a local session of @abarsegov on 2026-12-22: #1254 shared course, #1255 neighbour clicks, #1256 side by side, #1257 shared depth. The fifth, group keeps its course, is marked "to open".
