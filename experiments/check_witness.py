@@ -76,4 +76,3 @@ if __name__ == "__main__":
     p.add_argument("cache", type=Path)
     args = p.parse_args()
     verify(args.reader, args.cache)
-
