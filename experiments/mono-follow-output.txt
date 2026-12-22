@@ -1,0 +1,23 @@
+gaps pairs dates, errors B/older/latest/last-B ms then gains vs B/older
+S19A {'issued': 1977, 'scored': 784, 'B ends': 502, 'no cue': 1188, 'A ended': 691, 'third': 136}
+early 595 357 7 27.273 29.876 27.552 104.131 gain -0.279 2.324
+later 189 104 7 27.614 28.307 27.517 36.522 gain 0.098 0.791
+mono 362 readable 348 supported 328 perfect 305
+mono pairs 114 unique offsets 114 components 80
+mono counts {'adjacent overlap': 68, 'distinct supported': 58, 'issued': 124, 'scored': 43, 'B ends': 37, 'A ended': 44, 'no cue': 55, 'third': 4} overlap components 56
+scored components 31
+primary 43 31 5 13.153 16.839 13.937 91.951 gain -0.783 2.903
+2005-01-23 21.226 22.935 22.753 98.203 gain -1.527 0.182
+2005-02-01 23.840 30.855 23.947 164.300 gain -0.108 6.908
+2005-02-03 8.998 12.089 10.296 70.425 gain -1.298 1.793
+2005-02-07 7.703 9.805 9.523 94.275 gain -1.820 0.282
+2005-02-17 4.000 8.513 3.163 32.550 gain 0.837 5.350
+drop a date: gain ranges -1.188 1.902 to -0.524 3.583
+coverage inconclusive
+allow ended A 87 51 6 10.497 12.305 11.184 84.013 gain -0.687 1.121
+clean 30 20 5 15.626 19.878 16.272 95.128 gain -0.646 3.606
+unique 14 10 3 31.457 31.472 30.232 92.275 gain 1.225 1.240
+detected 42 30 5 13.228 17.109 14.035 91.529 gain -0.807 3.074
+all screens 8 6 3 32.378 33.739 32.992 91.047 gain -0.614 0.747
+B -5 ms 44 31 5 13.178 16.790 13.377 86.043 gain -0.199 3.413
+B +5 ms 42 31 5 13.161 16.742 13.905 91.945 gain -0.743 2.838
