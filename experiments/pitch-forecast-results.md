@@ -58,9 +58,23 @@ Among the 227 cases without a recorded wearer start, the absence label for 48 ex
 | Late gain | +.01710 | +.01943 | +.00113 | +.04243 | None feasible |
 | Late minus original | +.02197 | +.01600 | −.01183 | +.05553 | **8** |
 
-Both endpoint contrasts are positive, but selectively dropping eight cases can make the contrast nonpositive. The late gain reaches its minimum with 27 removed, the contrast with 29. The two worst subsets can differ. Leaving one date out gives a negative lower bound for late gain in three of eight runs and for the contrast in all eight. Pooled lower bounds are −.00540 and −.00502. The prespecified requirement that both lower bounds stay positive fails.
+Both endpoint contrasts are positive, but selectively dropping eight cases can make the contrast nonpositive. A separate recount puts the worst contrast after seven removals at +.00078285 and after eight at −.00039340. The late gain reaches its minimum with 27 removed, the contrast with 29. The two worst subsets can differ. Leaving one date out gives a negative lower bound for late gain in three of eight runs and for the contrast in all eight. Pooled lower bounds are −.00540 and −.00502. The prespecified requirement that both lower bounds stay positive fails.
 
 At each possible retained count per tag, sort optional scores to find the two extremes. Combine count choices inside a date, allowing a tag to disappear, then optimize over dates by total removals. The script checks small tags by enumeration and reconstructs the selected set for every extremum at every count. Treat these as sensitivity bounds under the stated membership model. Shared intervals may constrain actual omissions. Missing labels within a span and incorrect roles remain open.
+
+## Do other annotations document the missing calls?
+
+I [froze this audit](https://github.com/abarsegov/whales2human/blob/abc856c484cda1cdcf53bcce6c6edffca950c108/experiments/pitch-annotations-plan.md) after the bounds above. The 48 cases here come from this analysis, separate from the earlier recording-window request in #26. I compared Gero and the Dominica Sperm Whale Project's [S81A workbook](../SOURCES.md#s81a-april-annotations) with [S01 dialogues](../SOURCES.md#s01-dominica-dialogues) from Sharma et al. and S19A. The workbook and S19A have 3,948 and 3,933 distinct keys respectively, with 15 only in the workbook, agreeing with [#711](https://github.com/DenisSergeevitch/whales2human/pull/711).
+
+Anchor the original opening on the same tag with five absolute click times each within 2 ms and a unique match in both directions. Require matching role numbers and, in the workbook, matching coda keys. No anchors survived shifting the opening by either +1 or −1 s. The follow-up search used the entire tag across recording keys and included short entries.
+
+| Original windows | n | Workbook anchors | S01 anchors | Workbook role 1 on support | S01 role 1 on support |
+|---|---:|---:|---:|---:|---:|
+| Known wearer onset | 260 | 260 | 238 | 260 | 238 |
+| None, within marked span | 179 | 179 | 165 | 0 | 0 |
+| None, beyond last mark | 48 | 48 | 39 | 0 | 0 |
+
+**Neither export supplied an additional wearer label**, even expanding the windows by 2 ms. Requiring a 2 ms interior margin gave identical counts. All workbook anchors share the original recording key. S01 does so for 142, 43 and 36 in table order. Without requiring an anchor S01 has a role-1 onset in 243 known windows. In three known windows a wearer mark in each export comes within 2 ms of another S19A role. Within the 48 uncertain intervals the workbook has other-role starts in 28 and S01 in 24. The no-wearer subset therefore stays at 227 with the same scores. Shared source annotations can omit the same sounds. This checks documentary support, without identifying a caller or establishing silence.
 
 ## Inventory and replay
 
@@ -85,12 +99,13 @@ Exclusions for other-role openings are fewer than four usable gaps / fifth mark 
 
 First replay stopped at two text representations of March 2 on 061b. I normalized the Hebrew month name and validated each date against sensor year and ordinal day, keeping all rows of the deployment together. A second calculation initially used the wrong reference for historical labels, six to four seconds before the decision. Correcting that index to four to two seconds reproduced all eight daily gains and +.0013529351 overall. Dropping later coda fields preserves eligibility, and truncating pitch at the decision preserves neighbor identities and probabilities.
 
-Use Python 3.12.14, NumPy 2.3.5 and SciPy 1.16.3. Set CSV to the S19A retagged file and S06 to the directory containing the 12 original sensors. Additional sensor directories may follow it. The code verifies all hashes. From this experiments directory run
+Use Python 3.12.14, NumPy 2.3.5, SciPy 1.16.3 and openpyxl 3.1.5. Set CSV to the S19A retagged file and S06 to the directory containing the 12 original sensors. Additional sensor directories may follow it. BOOK and DIALOGUES are the original Shane_Annotations.xlsx and sperm-whale-dialogues.csv files. The code verifies all hashes. From this experiments directory run
 
 ```sh
 python pitch_forecast.py "$CSV" "$S06"
 python pitch_late.py "$CSV" "$S06"
 python pitch_span.py "$CSV" "$S06"
+python pitch_annotations.py "$CSV" "$BOOK" "$DIALOGUES" "$S06"
 ```
 
-The last two scripts depend on the preceding ones. The first prints tag counts and date scores, the second prints contributions and controls, the third prints coverage weights, bounds and date deletions. No recordings or row-level data included.
+Keep all scripts together. The first prints tag counts and date scores, the second prints contributions and controls, the third prints coverage weights, bounds and date deletions, and the fourth compares the annotation tables. No recordings or row-level data included.
