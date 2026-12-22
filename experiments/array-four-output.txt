@@ -1,0 +1,30 @@
+upstream retained tracks, middle, total 38 31 791
+file peaks n anchors expected early expected+1 early+1
+file 5 independent reference replay 1007
+5 1007 18 17 1 0 0 0
+6 945 10 8 1 0 1 0
+7 798 17 12 5 0 1 0
+8 629 10 9 6 0 1 0
+9 988 12 12 5 1 3 0
+10 1218 23 21 8 1 5 0
+11 1075 19 19 9 0 2 0
+12 936 24 21 9 0 3 0
+13 978 17 16 4 0 0 0
+14 1143 14 13 6 0 4 0
+15 607 9 8 7 0 0 0
+16 782 14 13 5 0 3 0
+17 1102 13 11 4 2 1 0
+18 1261 18 14 8 2 0 0
+anchor coverage, all, additional support, usable on 1 194 218 89 115
+anchor histories, unique, reused, extra uses 194 194 0 0
+on 1 agree disagree missing, agreeing histories, unique supported 89 0 105 89 89
+expected histories, unique, reused, extra uses 78 82 0 0
+on 1 agree disagree missing, agreeing histories, unique supported 24 1 57 24 24
+early histories, unique, reused, extra uses 6 6 0 0
+on 1 agree disagree missing, agreeing histories, unique supported 0 1 5 0 0
+expected only, early only, both, neither 74 2 4 138
+prior label n, expected early, with 1 0 87 26 1 9 0
+prior label n, expected early, with 1 1 131 52 5 15 0
+difference, unique difference, positive minutes, omission range 72 76 14 63 71
+excess minutes omission confirmed contrast unique True True True True True True pass True
+recover >=50% True
