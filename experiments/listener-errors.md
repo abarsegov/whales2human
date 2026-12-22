@@ -6,6 +6,15 @@ The estimates and selection checks there were known. **Both parent
 verdicts remain undetermined.** This analysis asks what moves the
 estimates on the tags. It cannot determine who called in the remote recordings.
 
+These are reconstructions from the source tables and audio, with no
+reserved sample. All views of a date leave together. The 13 cluster
+dates are April 16, 24 and 29 in 2014, March 2, 19, 26 and 31 and
+April 1, 7 and 10 in 2015, and April 12 and May 12 and 13 in 2016.
+The S07 clips revisit March 2, 2015. The role counts are assignments
+within listeners. No independent verification of attachment, direct
+paths, echoes or acoustic travel times is available in this check.
+The role labels and timing models retain the parent assumptions.
+
 ## Same listeners, different roles
 
 [Role plan](listener-errors-plan.md) 4f8b24cd · [code](listener_errors.py)
@@ -126,7 +135,7 @@ python -IB "$P/listener_audio.py" "$L" "$D" "$D" estimates.csv
 
 Credit Shane Gero, the Dominica Sperm Whale Project and field teams,
 Sharma et al. (S01), Assayag, Gero, Paradise and Diamant (S19A) and
-the [WhAM S07 contributors](https://github.com/DenisSergeevitch/whales2human/blob/main/SOURCES.md).
+Paradise et al. ([WhAM S07](https://huggingface.co/datasets/orrp/DSWP), CC BY 4.0).
 Methods from [#465](https://github.com/DenisSergeevitch/whales2human/pull/465),
 [#737](https://github.com/DenisSergeevitch/whales2human/pull/737),
 [#748](https://github.com/DenisSergeevitch/whales2human/pull/748),
