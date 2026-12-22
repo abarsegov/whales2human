@@ -1,0 +1,65 @@
+loud times 9.866498 9.967406 10.072084 10.142460
+band 3000 16000
+overlap width 1 median 0.8633 rank 1/64 max control 0.7642 at 7.3 coherent False passes False same wins 2
+  1 r -0.8620 lag 12.37789 gain -0.08807 other 0.9223
+  2 r -0.6341 lag 12.39309 gain -0.08002 other 0.6200
+  3 r +0.8646 lag 12.26643 gain +0.09035 other 0.8736
+  4 r +0.8840 lag 12.27656 gain +0.11094 other 0.8727
+earlier width 1 median 0.7219 rank 1/64 max control 0.6876 at 9.3 coherent False passes False same wins 1
+  1 r +0.7137 lag 12.29176 gain +0.07128 other 0.7183
+  2 r +0.7070 lag 12.51976 gain +0.07320 other 0.7386
+  3 r -0.7300 lag 12.41336 gain -0.07356 other 0.6742
+  4 r -0.8126 lag 12.40323 gain -0.09104 other 0.8471
+  best lag minus secondary energy peaks (ms) +0.09089 -0.11157 +0.00056
+  F 1 no prior loud anchor
+  F2 from loud 1 gap 12.2867 r -0.8620 lag 12.37789 gain -0.08807
+  F3 from loud 2 gap 16.1171 r +0.2778 lag 15.97017 gain +0.03836
+  F4 from loud 3 gap 12.3779 r +0.8646 lag 12.26643 gain +0.09035
+band 3000 16000
+overlap width 2 median 0.5930 rank 1/64 max control 0.5084 at 7.3 coherent False passes False same wins 0
+  1 r -0.7496 lag 12.38296 gain -0.08205 other 0.7703
+  2 r -0.4955 lag 12.39816 gain -0.07078 other 0.5131
+  3 r -0.6351 lag 12.37789 gain -0.06917 other 0.7083
+  4 r +0.5510 lag 12.28163 gain +0.07578 other 0.6840
+earlier width 2 median 0.6445 rank 1/64 max control 0.5094 at 9.3 coherent False passes False same wins 3
+  1 r +0.6407 lag 12.29683 gain +0.06870 other 0.6332
+  2 r +0.5964 lag 12.51976 gain +0.06697 other 0.6230
+  3 r -0.6483 lag 12.41336 gain -0.07049 other 0.5931
+  4 r -0.7355 lag 12.40323 gain -0.09117 other 0.7314
+  best lag minus secondary energy peaks (ms) +0.09596 -0.00011 +0.00563
+  F 1 no prior loud anchor
+  F2 from loud 1 gap 12.2867 r -0.7496 lag 12.38296 gain -0.08205
+  F3 from loud 2 gap 16.1171 r +0.2047 lag 15.96003 gain +0.03372
+  F4 from loud 3 gap 12.3779 r -0.6351 lag 12.37789 gain -0.06917
+band 5000 20000
+overlap width 1 median 0.6161 rank 3/64 max control 0.7541 at 7.3 coherent False passes False same wins 0
+  1 r +0.6378 lag 12.46909 gain +0.05146 other 0.6646
+  2 r +0.2393 lag 12.01816 gain +0.05653 other 0.2524
+  3 r -0.6307 lag 12.36269 gain -0.10350 other 0.6499
+  4 r +0.6015 lag 12.28163 gain +0.11082 other 0.6476
+earlier width 1 median 0.5176 rank 6/64 max control 0.5863 at 5.3 coherent False passes False same wins 2
+  1 r +0.5426 lag 12.29683 gain +0.04474 other 0.4774
+  2 r +0.4925 lag 12.51469 gain +0.04060 other 0.4976
+  3 r -0.4903 lag 12.04349 gain -0.04152 other 0.5257
+  4 r -0.6001 lag 12.38803 gain -0.05610 other 0.5963
+  best lag minus secondary energy peaks (ms) +0.18209 -0.01531 +0.00563
+  F 1 no prior loud anchor
+  F2 from loud 1 gap 12.2867 r +0.6378 lag 12.46909 gain +0.05146
+  F3 from loud 2 gap 16.1171 r -0.3386 lag 16.04617 gain -0.11762
+  F4 from loud 3 gap 12.3779 r -0.6307 lag 12.36269 gain -0.10350
+band 5000 20000
+overlap width 2 median 0.3303 rank 18/64 max control 0.5214 at 7.3 coherent False passes False same wins 1
+  1 r +0.4691 lag 12.47416 gain +0.05214 other 0.4457
+  2 r +0.1918 lag 12.01816 gain +0.05833 other 0.3176
+  3 r +0.4254 lag 12.48429 gain +0.08125 other 0.4296
+  4 r +0.2353 lag 12.28669 gain +0.05397 other 0.3970
+earlier width 2 median 0.4041 rank 3/64 max control 0.4394 at 6.3 coherent False passes False same wins 2
+  1 r +0.4560 lag 12.29683 gain +0.04726 other 0.3480
+  2 r +0.2903 lag 12.51469 gain +0.02892 other 0.3077
+  3 r +0.3521 lag 12.32216 gain +0.03263 other 0.4170
+  4 r +0.5311 lag 12.30189 gain +0.06818 other 0.4790
+  best lag minus secondary energy peaks (ms) +0.18716 +0.10629 +0.01069
+  F 1 no prior loud anchor
+  F2 from loud 1 gap 12.2867 r +0.4691 lag 12.47416 gain +0.05214
+  F3 from loud 2 gap 16.1171 r -0.2016 lag 16.05123 gain -0.08119
+  F4 from loud 3 gap 12.3779 r +0.4254 lag 12.48429 gain +0.08125
