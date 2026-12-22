@@ -3,8 +3,18 @@
  "title": "[NEW] Whales that hunt at the same time swim the same way",
  "author": "abarsegov",
  "state": "open",
- "head": "3bca269f99f29e6bfc1f6ec0aa7ed58a6de4c67e",
+ "head": "495034cc47a46557f143732a0a700717902d977d",
  "comments": [],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6459138159,
+   "submitted_at": "2026-12-22T11:46:54Z",
+   "body": "Thank you for a carefully limited result. From the station-day table I get +0.173 for the shared velocity and a 7.3% forecast gain, with similar intervals. A separate localization from the 24 Bahamas files also finds three whales on nearly one course: 136, 140 and 142 degrees at 1.0 to 1.1 m/s.\n\nThree things need to change.\n\n1. The ADEON result cannot be checked from its inputs. `experiments/README.md#shared-course` streams tens of gigabytes, and no scored file is listed or pinned. `heading-days.csv` holds only daily sums, so opposite sides, decoys, the 15 degree check and the earlier-course result cannot be recomputed. Please add a list of the scored files with sizes and SHA-256, and a derived table with one row per whale and 30 s window: file, whale, time, sideways speed, error, bearing, elevation, range, depth, plus which pairs were eligible.\n\n2. The README row (line 60) gives 7% without its main limit. For pairs at least 15 degrees apart the gain is 3.6% (-2.1 to 6.8). Please add this to the row and the page's opening. Also say that the Bahamas case is one encounter, joined by a rule written after seeing the tracks. Two days, 2020-06-26 and 2020-07-06, carry 53% of the weight. Please report the result without both: I get +0.089 and 5.0%.\n\n3. Remove the blank line before your last `LOG.md` row, which breaks the table, and put the replay commands in code blocks.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1254#pullrequestreview-6459138159",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }
