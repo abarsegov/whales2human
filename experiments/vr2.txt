@@ -1,0 +1,39 @@
+synthetic flat, bridge, reversal and nonzero endpoint checks passed
+places 12 exact on .0001 s grid False
+matched 56 complete 39, 112 sides, distinct minutes 105 incomplete 18 missing nodes 19
+C 35.776765430 metres per step
+cap multiple 1
+all dates 56 low / no extra turns / high -5.887234 -3.343856 7.835154
+  sw02_254 total width / largest minute 1.776551 0.372675
+  sw03_253 total width / largest minute 1.977663 0.325177
+  pm10_222 total width / largest minute 7.732126 7.732126
+  pm10_228 total width / largest minute 2.236048 2.236048
+can span zero and +1 m True
+sw02_254 24 low / no extra turns / high -6.029442 -2.501876 1.076764
+without sw02_254 32 low / no extra turns / high -5.839831 -3.624515 10.087951
+sw03_253 27 low / no extra turns / high -8.383102 -1.737154 -0.472451
+without sw03_253 29 low / no extra turns / high -5.055278 -3.879423 10.604356
+pm10_222 1 low / no extra turns / high -10.325334 -10.325334 20.603171
+without pm10_222 55 low / no extra turns / high -4.407867 -1.016696 3.579148
+pm10_228 4 low / no extra turns / high 1.188941 1.188941 10.133133
+without pm10_228 52 low / no extra turns / high -8.245959 -4.854788 7.069161
+match weighted 56 low / no extra turns / high -6.725356 -2.009246 1.325390
+two dates with 10+ pairs 51 low / no extra turns / high -7.206272 -2.119515 0.302156
+cap multiple 2
+all dates 56 low / no extra turns / high -8.288915 -3.343856 10.891093
+  sw02_254 total width / largest minute 3.982282 0.745349
+  sw03_253 total width / largest minute 3.965261 0.656443
+  pm10_222 total width / largest minute 7.732126 7.732126
+  pm10_228 total width / largest minute 3.500340 3.500340
+can span zero and +1 m True
+sw02_254 24 low / no extra turns / high -9.010839 -2.501876 6.918288
+without sw02_254 32 low / no extra turns / high -8.048274 -3.624515 12.215362
+sw03_253 27 low / no extra turns / high -15.008429 -1.737154 0.852614
+without sw03_253 29 low / no extra turns / high -6.049077 -3.879423 14.237253
+pm10_222 1 low / no extra turns / high -10.325334 -10.325334 20.603171
+without pm10_222 55 low / no extra turns / high -7.610109 -1.016696 7.653734
+pm10_228 4 low / no extra turns / high 1.188941 1.188941 15.190300
+without pm10_228 52 low / no extra turns / high -11.448200 -4.854788 9.458024
+match weighted 56 low / no extra turns / high -11.197451 -2.009246 4.828998
+two dates with 10+ pairs 51 low / no extra turns / high -12.009634 -2.119515 3.885451
+matching, coverage, interpolation, feasibility, nesting and witness checks passed
