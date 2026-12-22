@@ -1,0 +1,36 @@
+unchanged author program
+groups 297, neighbors differ by 48.1 ms, shuffled 62.9 ms, p 0.0050
+early catalogue/linked workbook rows 4388 4388 repeated keys 0 0 joined 4388
+different date/unit/count/duration (>1 us) 0 0 0 0
+type vs workbook final token disagreements 1403
+missing rows by group field {'Date': 0, 'Unit': 0, 'REC': 0, 'nClicks': 0, 'CodaType': 0}
+design / groups / edges / equal-group observed and exact null / edge-weighted observed and null (ms)
+author fields, first key         297 3316 48.095 62.830 57.300 83.986
+unambiguous key                  297 3316 48.095 62.830 57.300 83.986
+nonblank recording               297 3316 48.095 62.830 57.300 83.986
+parse calendar date              297 3316 48.095 62.830 57.300 83.986
+minus Jan 23 and Feb 3 2005      286 3127 48.048 62.051 56.692 81.818
+S01 CodaType dropNA all          297 3316 48.095 62.830 57.300 83.986
+S01 CodaType dropNA clean        279 3175 42.997 57.060 52.594 79.051
+S01 CodaType keepNA all          297 3316 48.095 62.830 57.300 83.986
+S01 CodaType keepNA clean        279 3175 42.997 57.060 52.594 79.051
+S01 ELKI2name dropNA all         294 3329 48.433 64.165 57.946 88.450
+S01 ELKI2name dropNA clean       286 3281 45.989 61.516 56.504 87.204
+S01 ELKI2name keepNA all         294 3329 48.433 64.165 57.946 88.450
+S01 ELKI2name keepNA clean       286 3281 45.989 61.516 56.504 87.204
+S01 ELKI2 dropNA all             294 3330 48.832 64.560 58.154 88.676
+S01 ELKI2 dropNA clean           286 3280 46.083 61.563 56.521 87.217
+S01 ELKI2 keepNA all             294 3330 48.832 64.560 58.154 88.676
+S01 ELKI2 keepNA clean           286 3280 46.083 61.563 56.521 87.217
+S01 token dropNA all             294 3329 48.433 64.165 57.946 88.450
+S01 token dropNA clean           286 3281 45.989 61.516 56.504 87.204
+S01 token keepNA all             294 3329 48.433 64.165 57.946 88.450
+S01 token keepNA clean           286 3281 45.989 61.516 56.504 87.204
+S82R ELKI2name dropNA all        294 3329 48.433 64.165 57.946 88.450
+S82R ELKI2name dropNA clean      286 3281 45.989 61.516 56.504 87.204
+S82R ELKI2name keepNA all        294 3329 48.433 64.165 57.946 88.450
+S82R ELKI2name keepNA clean      286 3281 45.989 61.516 56.504 87.204
+S82R ELKI2 dropNA all            294 3330 48.832 64.560 58.154 88.676
+S82R ELKI2 dropNA clean          286 3280 46.083 61.563 56.521 87.217
+S82R ELKI2 keepNA all            294 3330 48.832 64.560 58.154 88.676
+S82R ELKI2 keepNA clean          286 3280 46.083 61.563 56.521 87.217
