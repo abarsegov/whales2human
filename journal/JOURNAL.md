@@ -251,6 +251,25 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
   - Test: CCES 17 on 9-12, 15-17 and 18-19 November, CCES 18 on 1-2 November. Every other drift is for the test as well.
 - Candidate questions: (a) does the shared depth of T-1257 hold in another ocean, (b) T-1229 of @gulldan: does one whale's end of a dive tell when another will end its own.
 
+- **Parked, 14:55 UTC.** The echo delays of CCES 17 fit hydrophones near 20 m and not 100 m, and the depth sensor of that buoy gives impossible values. Without a sure depth of the
+  array there is no range. Whales also crowd within 20 degrees of the horizontal, so single whales cannot be followed over the two-minute gaps. The test encounters stay unopened.
+  CCES 18 heard whales in 28 hours and may still serve for depth.
+
+### E021 Codas with callers told apart by place (2026-12-22, looked for, not found)
+
+- If ADEON held codas, each would have a caller assigned by position and not by rhythm, which this project lacks.
+- Searched the stored clicks of four BLE deployments for isolated groups of 3 to 14 clicks from one direction. The regular groups of 5 to 10 clicks at 50 to 150 ms (1,334 in 613 files) come from the
+  directions of hunting whales, at low level, mostly one per file and rarely two whales within seconds. They look like ends of feeding buzzes, not codas. No audio was checked. Closed.
+
+### E022 Does a dive start or a silence set off another whale's? (2026-12-22, plan frozen in 965b08f8, scored once at 14:57 UTC, final)
+
+- 215 starts and 201 ends for development, 297 and 273 for the test (2019-2020 and odd weeks of 2017-2018).
+- **No.** Start then start 14 pairs within two minutes against 14.0 by chance. Silent then start 9 against 13.8. Silent then silent 11 against 13.3, too weak for a verdict. All data: 0.95, 0.94, 1.02.
+- A habit of 20% would have shown for starts. T-373 could exclude 30%.
+- Artefact on the way: the noise step near 340 to 416 s makes several whales "start" together. A rule on the noise removes it.
+- Together with E014 to E017: whales on these recorders share the hour, the course and the depth, but not the moment.
+- Branch `claude/adeon-dive-starts`, page `theories/failed/dive-follow.md`.
+
 ### Housekeeping (2026-12-22)
 
 - Pull requests opened by a local session of @abarsegov on 2026-12-22: #1254 shared course, #1255 neighbour clicks, #1256 side by side, #1257 shared depth. The fifth, group keeps its course, is marked "to open".

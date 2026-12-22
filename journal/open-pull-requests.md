@@ -11,3 +11,4 @@ When a text file differs from the pull request, [`tools/post_office.py`](tools/p
 | [#1256](https://github.com/DenisSergeevitch/whales2human/pull/1256) | Hunting whales spread out side by side at depth | `claude/adeon-abreast` | [side-by-side.md](pull-requests/side-by-side.md) | open, builds on #1254 |
 | [#1257](https://github.com/DenisSergeevitch/whales2human/pull/1257) | Hunting whales share a depth | `claude/adeon-shared-depth` | [shared-depth.md](pull-requests/shared-depth.md) | open, builds on #1254 |
 | to open | Neighbours tell where a whale goes next because the group keeps its course | `claude/adeon-first-season` | [group-keeps-course.md](pull-requests/group-keeps-course.md) | builds on #1254 and #1257 |
+| to open | A sperm whale's dive start is not followed by another's within two minutes | `claude/adeon-dive-starts` | [dive-follow.md](pull-requests/dive-follow.md) | stands alone |

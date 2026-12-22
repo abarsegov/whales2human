@@ -19,6 +19,7 @@ BRANCHES = {
     "claude/adeon-abreast": (1256, "claude/adeon-shared-heading"),
     "claude/adeon-shared-depth": (1257, "claude/adeon-shared-heading"),
     "claude/adeon-first-season": (None, "claude/adeon-shared-depth"),
+    "claude/adeon-dive-starts": (None, None),
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")
