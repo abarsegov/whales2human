@@ -1,0 +1,22 @@
+# 1fbe54a8 · Does another role predict a switch or which coda follows it?
+
+Exploratory check by @abarsegov with OpenAI Codex. [#1111](https://github.com/DenisSergeevitch/whales2human/pull/1111) specifically flags a +.170 bit gain on codas that changed on nine dates, vs +.033 on all dates and +.042 removing a later-partner requirement. These scores and the unusual sw103a gain are known. [#135](https://github.com/DenisSergeevitch/whales2human/pull/135) tested whether one change predicts another. Here we separate the probabilities already implicit in #1111's full forecasts. No choice of new model based on the outcomes.
+
+## Data and timing
+
+Use the [source](https://github.com/crimeacs/whales2human/blob/db9245c698ce1e8c66fce07ba2955698aeb8d855/experiments/coda_context.py) and [plan](https://github.com/crimeacs/whales2human/blob/db9245c698ce1e8c66fce07ba2955698aeb8d855/experiments/coda-context-plan.md). S19A Assayag, Gero, Paradise and Diamant and DSWP, retagged table SHA-256 17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856. Preserve one tag per date with the most retained codas, at most ten clicks, positive duration, role, onset and type required. Use REC, 30-second break and published five duration bins learned on training dates. Log the dates, tags, start-to-last-end envelope (not continuous coverage), recording counts and exclusions. These 14 dates have all been used, including in overlapping S01 and S04 work. No training across folds from the held date, no external validation, no source rows redistributed.
+
+Forecast the joint type and duration bin at the start of the target knowing its role. Use the original local labels and completion oracle, with a maximum of eight own and eight partner codas. No claim about audibility, who heard whom or whether the role is recognized in advance. Reproduce both the original sample B, which requires another role after the target ends, and the **primary** expanded 2,399 targets requiring only completed own and partner history. Fit separately as #1111 does. Keep its task conditional on an eligible, annotated target. The ten-click cut and role assignment can use information unavailable at onset.
+
+## Score before looking at the decomposition
+
+For the previous own token s, let r be the forecast probability of s, and y the actual next token. Score two components of each fitted distribution.
+
+1. Repeat vs switch. Score r if y=s, otherwise 1−r. Give every target a binary log score and Brier score. A large gain on switches alone can come from assigning more probability to change and losing on repeats.
+2. Which token given a switch. If y differs, score p(y)/(1−r), else add zero bits to the joint loss. Report the gain per change as well. The event is observed after forecasting. This conditional score does not measure an ability to anticipate switches.
+
+Use log base two. Positive gain means own history plus partner has smaller loss than own history alone. Verify the two gains add to the original full gain target by target and on each date. Check probabilities from training-only counts including smoothing, forecast normalizations, the reported gains to .001 bits and the changed-only sensitivity. Make substitutions of the scored token without changing fitted counts, weights or prior predictions. Withhold interpretation if probabilities cannot be normalized.
+
+Use the original equal-date average and 10,000 date resamples, seed 1. Require ≥10 eligible targets per date for all-target results and ≥10 switches per date for conditional results. Also show repeats, the binary and conditional pieces on the exact changed-only subset, target-weighted results, date ranges and deletion of each scored date. Refit after removing the largest date completely including its counts and duration bins. Check type alone with no duration bins as a distinct endpoint. No causal or independent reading of date resampling.
+
+To credit predicting change require positive binary log and Brier gains, positive lower date interval for log gain and improvement on ≥70% of dates. To credit the destination require ≥.05 bits per change, positive lower date interval and ≥70% improved dates. Require the corresponding sign after omitting the largest date. Keep the original overall benchmark separately. The two components are exploratory diagnostics. Even a positive conditional result can reflect shared repertoire, repeated individuals, recording conditions or an ordinary shrinkage effect. Do not use the withdrawn future control.
