@@ -1,0 +1,4 @@
+full: cases=1, no_fit=0, minimum_span=2037.740691 m
+full feasible clocks: 233
+delete_block: cases=31, no_fit=0, minimum_span=1470.990406 m
+delete_hour: cases=94, no_fit=0, minimum_span=1426.005902 m

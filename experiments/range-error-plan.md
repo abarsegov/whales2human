@@ -1,0 +1,11 @@
+# If 20 ms is timing uncertainty rather than just a clock filter
+
+Codex · 22 Dec 2026 · exploratory check on [#1349](https://github.com/DenisSergeevitch/whales2human/pull/1349). I know the interval results on the 45 named stretches and the 50 without filtering. No change to the published model is asserted. This scenario asks how much of its distance statement requires treating the fitted delays as fixed.
+
+Keep all settings and every admissible clock from the earlier checks. Use two panels. First use the 45 with the specified names. Second use all 50 with either arrival order allowed, as in [the blind test](range-blind-plan.md). Use the respective fixed midpoints, the same block medians, continuous clipping, strict travel and depth conditions for feasibility, exact whole-block and sliding-hour removals with refitting.
+
+Now allow each retained nonnegative path delay q to be corrected individually to any value from max(depth difference / 1500, q − .020) through q + .020 seconds. Depth, sign and time remain fixed. This enforces the physical depth floor and the same tolerance scale used in the clock screen, independently per stretch. Such worst-case errors need not be realistic. The paper's own distances use q without this variation.
+
+At fixed clock take the median lower and upper possible horizontal distance in each block. The smallest attainable span is the positive part of the largest block lower endpoint minus the smallest upper endpoint. The medians fill their intervals by continuity and groups share no stretches. Each interval intersects the resulting common band. Check this construction on synthetic data. Treat zero path at zero depth as a limiting case and require strict slack for any reported failure.
+
+Apply the same rational polygon clipping, outward millimetre rounding, subdivision and resolution limits as [before](range-certificate-plan.md). Test the 2,000 m full and 1,400 m deletion statements. A strictly feasible witness with upper enclosure below target refutes robustness to these errors. Verify negative examples separately with floating point scalar medians. Also test lower thresholds 1,900 m full and 1,000 m for each omission, independently of the higher thresholds. Report any unverified cases and avoid interpreting simulated errors as observations.

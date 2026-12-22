@@ -1,0 +1,7 @@
+50 stretches, 31 blocks, 94 hour masks
+Full cases 1 {'covered': 1, 'witness': 0, 'infeasible': 0, 'unresolved': 0}
+  grid cases 1 minimum lines 233 minimum span m 2037.740691 feasible sign polygons 14
+Block cases 31 {'covered': 31, 'witness': 0, 'infeasible': 0, 'unresolved': 0}
+  grid cases 31 minimum lines 233 minimum span m 1470.990406 feasible sign polygons 460
+Hour cases 94 {'covered': 94, 'witness': 0, 'infeasible': 0, 'unresolved': 0}
+  grid cases 94 minimum lines 233 minimum span m 1426.005902 feasible sign polygons 1506
