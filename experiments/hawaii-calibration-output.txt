@@ -1,0 +1,50 @@
+2017-07-16
+history probability, updated, observed
+all all 1216 0.4479868 0.5103442 0.4514803
+all separated 766 0.4535808 0.5525712 0.462141
+wider all 216 0.3126091 0.3723375 0.3101852
+wider separated 139 0.3133475 0.4061628 0.3381295
+regular all 1000 0.4772283 0.5401537 0.482
+regular separated 627 0.4846692 0.5850286 0.4896332
+reference alone, including ambiguous 348 450
+reconciled history and all gains 0.245276937 -0.005180545 -0.00684179 -0.003444864
+main L Q best bound break-even (0 if no gain) 0.000998617 0.006179162 0.080805186 4.0347e-05 0.161610372
+cells n within remainder 124 1069 0.001282048 -0.000283431
+drop ambiguous cells n within 110 891 0.000416302
+early L Q best bound break-even (0 if no gain) -0.000643728 0.006198063 0.0 -0.0 0.0
+cells n within remainder 116 1054 -0.00071743 7.3702e-05
+2017-09-18
+history probability, updated, observed
+all all 1257 0.4533084 0.5124669 0.4574383
+all separated 745 0.4582066 0.5580217 0.4778523
+wider all 438 0.4012181 0.4575236 0.4269406
+wider separated 250 0.404547 0.5031943 0.44
+regular all 819 0.4811662 0.5418506 0.4737485
+regular separated 495 0.4853074 0.5857123 0.4969697
+reference alone, including ambiguous 472 512
+reconciled history and all gains 0.250326809 -0.003619779 -0.004326139 -0.004658384
+main L Q best bound break-even (0 if no gain) 0.002295094 0.005914872 0.194010411 0.000222636 0.388020821
+cells n within remainder 151 1055 0.001325833 0.000969261
+drop ambiguous cells n within 146 989 0.000843579
+early L Q best bound break-even (0 if no gain) 0.001740349 0.006066488 0.143439568 0.000124817 0.286879136
+cells n within remainder 155 1051 0.001036721 0.000703628
+2017-10-28
+history probability, updated, observed
+all all 2336 0.3494732 0.4125084 0.3574486
+all separated 1525 0.3511842 0.4477416 0.3855738
+wider all 1225 0.3620043 0.4265768 0.3542857
+wider separated 811 0.3618658 0.4594013 0.3810111
+regular all 1111 0.3356564 0.3969963 0.3609361
+regular separated 714 0.3390514 0.4344977 0.3907563
+reference alone, including ambiguous 663 811
+reconciled history and all gains 0.230884311 -0.001807543 -0.004049666 -0.002595521
+main L Q best bound break-even (0 if no gain) 0.004283846 0.006091389 0.35163128 0.000753167 0.70326256
+cells n within remainder 285 1869 0.00160597 0.002677875
+drop ambiguous cells n within 251 1537 0.001873223
+early L Q best bound break-even (0 if no gain) 0.002231067 0.006280733 0.177611955 0.000198132 0.35522391
+cells n within remainder 261 1751 0.000145868 0.002085199
+held date, fraction main earlier, gains main earlier 2017-07-16 0.273979518 0.160822235 -0.000190237 -0.000263831
+held date, fraction main earlier, gains main earlier 2017-09-18 0.215249602 0.06360144 0.000219968 8.6149e-05
+held date, fraction main earlier, gains main earlier 2017-10-28 0.136170868 0.044706943 0.000470385 8.7191e-05
+held mean 0.000166705 -3.0164e-05
+direction local earlier held mean timing timing-dates True True True False False True True pass False
