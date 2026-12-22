@@ -1,0 +1,21 @@
+sw140b_Coda_27 global inversion unchanged, flipped rows 84 complete replay 2
+sw143a_Coda_8 global inversion unchanged, flipped rows 32 complete replay 2
+date 140 original / minimum / maximum (score,row,changes,eligible) (-0.00599608, 0, 127, 285) (-0.01469196, 10, 130, 291) (0.09167525, 54, 126, 285)
+date 143 original / minimum / maximum (score,row,changes,eligible) (0.04261402, 0, 45, 123) (-0.0020163, 7, 44, 123) (0.13528934, 20, 46, 123)
+all 2805 range for mean and worst omission -0.0083541 -0.0454537 +0.1134823 +0.1023434
+passes n threshold both pooled own undisputed gap250 omissions entire 2805 666 1696 2749 2805 2805 2805 1692 599
+one total 116 range for mean and worst omission -0.0040062 -0.0398728 +0.0671446 +0.0434781
+passes n threshold both pooled own undisputed gap250 omissions entire 116 11 53 114 116 116 116 43 10
+one each 2688 range for mean and worst omission -0.0083541 -0.0454537 +0.1134823 +0.1023434
+passes n threshold both pooled own undisputed gap250 omissions entire 2688 655 1643 2634 2688 2688 2688 1649 589
+most favorable single flips 54 20
+140a calls 88 (clicks, matches) frequencies [((3, 0), 2), ((4, 0), 5), ((5, 0), 48), ((5, 1), 1), ((6, 0), 5), ((7, 0), 22), ((9, 0), 1)]
+143a has no second recorder
+sw140b_Coda_27 clean False clicks 464 / 464 rows 58 26 median0 median1 separation +989.6875000 +3323.8625000 +0.9409814
+row role ratio below tied total 54 0 1195.0 39 1 84
+sw140b_Coda_27 clean True clicks 460 / 464 rows 58 26 median0 median1 separation +989.6875000 +3323.8625000 +0.9409814
+row role ratio below tied total 54 0 1195.0 39 1 84
+sw143a_Coda_8 clean False clicks 159 / 159 rows 12 20 median0 median1 separation +4228.0000000 +9301.7500000 +1.0000000
+row role ratio below tied total 20 0 4640.375 7 1 32
+sw143a_Coda_8 clean True clicks 159 / 159 rows 12 20 median0 median1 separation +4228.0000000 +9301.7500000 +1.0000000
+row role ratio below tied total 20 0 4640.375 7 1 32
