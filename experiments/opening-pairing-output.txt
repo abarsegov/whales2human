@@ -1,0 +1,30 @@
+S01
+n 238 days 12 loss 0.350694 V 0.102310 D 0.001616 hit 0.511536
+D positive dates 6 D omission range -0.015993 0.020129
+day all 238 cases 12 dates
+  loss actual 0.350694 alternative 0.261085 mean change ms 27.044 alternative 105.645
+  days lower loss 12 days larger change 12
+rec all 238 cases 12 dates
+  loss actual 0.350694 alternative 0.310756 mean change ms 27.044 alternative 60.443
+  days lower loss 9 days larger change 12
+day disjoint 238 cases 12 dates
+  loss actual 0.350694 alternative 0.248430 mean change ms 27.044 alternative 120.445
+  days lower loss 11 days larger change 12
+rec disjoint 166 cases 8 dates
+  loss actual 0.335314 alternative 0.300022 mean change ms 29.118 alternative 77.194
+  days lower loss 6 days larger change 8
+S04
+n 57 days 2 loss 0.339199 V 0.095171 D 0.005971 hit 0.484416
+D positive dates 2 D omission range 0.001229 0.010714
+day all 57 cases 2 dates
+  loss actual 0.339199 alternative 0.237352 mean change ms 26.549 alternative 157.981
+  days lower loss 2 days larger change 2
+rec all 57 cases 2 dates
+  loss actual 0.339199 alternative 0.299483 mean change ms 26.549 alternative 79.485
+  days lower loss 2 days larger change 2
+day disjoint 57 cases 2 dates
+  loss actual 0.339199 alternative 0.223079 mean change ms 26.549 alternative 170.876
+  days lower loss 2 days larger change 2
+rec disjoint 44 cases 2 dates
+  loss actual 0.395630 alternative 0.278719 mean change ms 25.988 alternative 98.650
+  days lower loss 2 days larger change 2
