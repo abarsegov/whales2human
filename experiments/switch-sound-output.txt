@@ -1,0 +1,22 @@
+sw140b_Coda_27 device level train 161 / 161 test 84 / 84 rank 0.97281 correct wrong unsure missing 63 1 20 0
+sw140b_Coda_27 device shape train 130 / 161 test 69 / 84 rank 0.67041 correct wrong unsure missing 5 4 60 15
+sw140b_Coda_27 opposite level train 118 / 118 test 84 / 84 rank 0.97281 correct wrong unsure missing 66 1 17 0
+sw140b_Coda_27 opposite shape train 89 / 118 test 69 / 84 rank 0.65204 correct wrong unsure missing 29 30 10 15
+sw143a_Coda_8 device level train 118 / 118 test 32 / 32 rank 0.99583 correct wrong unsure missing 23 6 3 0
+sw143a_Coda_8 device shape train 89 / 118 test 24 / 32 rank 0.55000 correct wrong unsure missing 7 4 13 8
+sw143a_Coda_8 opposite level train 249 / 249 test 32 / 32 rank 0.99583 correct wrong unsure missing 23 4 5 0
+sw143a_Coda_8 opposite shape train 212 / 249 test 24 / 32 rank 0.60714 correct wrong unsure missing 0 0 24 8
+role sensitivity replay identical
+order device-level device-shape opposite-level opposite-shape
+sw140b_Coda_27 44 label 0 p1 0.1237 0.6919 0.1679 0.9733 other rank 0.9730 0.6813 0.9730 0.6656 same abstain same opposite flag False
+sw140b_Coda_27 45 label 0 p1 0.1611 0.7626 0.2184 0.9683 other rank 0.9730 0.6833 0.9730 0.6656 same abstain abstain opposite flag False
+sw140b_Coda_27 46 label 0 p1 0.0010 0.5684 0.0011 0.9065 other rank 0.9723 0.6687 0.9723 0.6656 same abstain same opposite flag False
+sw140b_Coda_27 47 label 0 p1 0.0018 0.6434 0.0020 0.8860 other rank 0.9723 0.6792 0.9723 0.6583 same abstain same opposite flag False
+sw140b_Coda_27 48 label 0 p1 0.0016 0.5725 0.0018 0.9283 other rank 0.9723 0.6687 0.9723 0.6656 same abstain same opposite flag False
+sw140b_Coda_27 49 label 0 p1 0.0097 0.6295 0.0118 0.9626 other rank 0.9723 0.6760 0.9723 0.6656 same abstain same opposite flag False
+sw140b_Coda_27 50 label 0 p1 0.0123 0.4986 0.0152 0.8482 other rank 0.9723 0.6635 0.9723 0.6479 same abstain same opposite flag False
+sw140b_Coda_27 52 label 0 p1 0.0092 0.3471 0.0112 0.8018 other rank 0.9723 0.6635 0.9723 0.6448 same abstain same opposite flag False
+sw140b_Coda_27 53 label 0 p1 0.0199 0.1420 0.0253 0.1258 other rank 0.9723 0.6635 0.9723 0.6448 same same same same flag False
+sw140b_Coda_27 54 label 0 p1 0.0064 0.2156 0.0077 0.1904 other rank 0.9723 0.6635 0.9723 0.6448 same abstain same same flag False
+{'robust': 0, 'any opposed': 8, 'any missing': 0, 'all agree': 1}
+single gap match sw140b_Coda_27 58 sw140a_Coda_16 21 one of ten False neighbor support before after 0 0
