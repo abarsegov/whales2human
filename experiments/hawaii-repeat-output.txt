@@ -1,0 +1,16 @@
+2017-09-18 marks minutes dropped files (1-based) 87228 270 []
+154 1706_FLAC/1706_20170918_214020_615.flac 22d2a4b272f68b1955963a8118154a49 500000 30000000 6 PCM_16
+155 1706_FLAC/1706_20170918_214120_615.flac 6c2356e1a2eac087c30132549709996d 500000 30000000 6 PCM_16
+original changes, original numerator, denominator 15 6.0868248 0.0242722
+tie seconds local-ms r0 r1 remote-ms hit gate-replayed direction-error-ms clearance-ms
+7.59228 3.1 0.5647 0.6419 3.1 1 1 4.4e-05 1.8357
+8.1851 3.1 0.5545 0.4659 3.1 0 1 3.7e-05 2.6757
+14.9809 3.28 0.4315 0.5506 3.28 0 1 3.6e-05 2.1693
+15.63456 3.28 0.6366 0.6083 3.3 1 1 1.7e-05 1.4159
+16.28076 3.28 0.5526 0.6242 3.28 1 1 4.6e-05 2.6562
+16.86026 3.3 0.5371 0.5416 3.28 1 1 2.5e-05 1.7597
+group n local-ms(min,median,max) local-pass hits control-minus/plus replay max-error centers overlaps min-clearance
+B-tied 6 3.1 3.28 3.3 4 4 0 0 6 4.6e-05 0 0 1.4159
+local repeat supported False all ties reproducible True
+B-other 15 1.72 3.08 3.28 3 2 0 0 15 4.3e-05 0 0 1.6161
+A 18 1.64 2.88 5.98 1 0 0 0 18 4.6e-05 0 0 1.7172
