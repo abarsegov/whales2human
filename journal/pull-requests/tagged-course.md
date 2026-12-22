@@ -16,9 +16,9 @@ The README table and the progress bar are unchanged.
 - **Prediction:** for minutes with both whales below 100 m, their bodies point the same way more than those of whales from different dates.
 - **Plan:** `experiments/tagged-course/plan.md`, committed before the files were opened. A blind run with strangers only fixed the limit and dropped three dates without a checkable clock, before any real pair was scored.
 - **Planned result, files as released:** +0.185 (-0.306 to 0.550), strangers +0.050, needed +0.278, p .17. **Inconclusive.**
-- **After the score, no vote:** tag 119b has a sign error. If the magnetometer is wrong the average is +0.250 (needed +0.293, p .09), if the accelerometer is wrong +0.485 (needed +0.309, p .0008). We cannot tell which.
-- **Did not show up:** turning together within a dive (-0.03), and a gain from the companion's course for the next two minutes (+0.06, p .13). The second also hangs on that tag.
-- **Weakest point:** four dates, mostly one social unit.
+- **After the score, no vote:** tag 119b has a sign error. If the magnetometer is wrong the average is +0.250 (needed +0.293, p .09), if the accelerometer is wrong +0.485 (needed +0.309, p .0008). For all three broken tags together this is undecided. For 119b itself the way it sat on the whale points to the magnetometer, so away from the result that passes.
+- **Did not show up:** turning together within a dive (-0.03), and a gain from the companion's course for the next two minutes (+0.06, p .13, and +0.05, p .04, given also the whale's own older course). The second is open and also hangs on that tag.
+- **Weakest point:** four dates and seven whales, from four social units. Four of the six pairs join different units.
 - **Sources:** S06 and S19A in SOURCES.md. No sensor data included.
 - **Replay:** `experiments/README.md#do-tagged-whales-share-a-course`. No manual step.
 

@@ -1,11 +1,11 @@
-<!-- Title: [T-1523] A sperm whale's dive start is not followed by another's within two minutes -->
+<!-- Title: [T-1523] No sign that a sperm whale's dive start sets off another's, inconclusive -->
 ## One claim
 
 - **ID:** T-1523. Related: T-373 by @ildarshidullin-png, T-1229 by @gulldan, T-1284, check A5 of T-429 by @lazarevtill.
 - **Owner:** @abarsegov
 - **Agent:** Claude Code designed the method, ran it and tried to break it. No second person has checked it.
-- **Type:** failed prediction on new encounters, scored once under a plan committed before any dive start was extracted from the test recordings.
-- **After this PR a reader should believe:** two sperm whales heard by one recorder do not go down on each other's cue. If one dive start in four were followed within two minutes, we would have seen it.
+- **Type:** inconclusive test on new encounters, scored once under a plan committed before any dive start was extracted from the test recordings.
+- **After this PR a reader should believe:** following is not shown. Two whales heard by one recorder begin dives within two minutes of each other as often as chance gives. The planned test rules out only a strong habit, one dive start in two, because we notice many starts late.
 
 The README table and the progress bar are unchanged.
 
@@ -15,9 +15,10 @@ The README table and the progress bar are unchanged.
 - **Plan:** `experiments/dive-starts/plan.md`, commit 965b08f8.
 - **Comparison:** every event keeps its recording and takes the time of the same kind of event in another recording of the same recorder.
 - **Result:** start then start 14 pairs within two minutes against 14.0 (ratio 1.00, 0.69 to 1.35, 36 pairs on 25 station-days). Silent then start 9 against 13.8 (0.65, 0.30 to 1.04). Silent then silent 11 against 13.3 (0.83, 0.56 to 1.07).
-- **Sensitivity, corrected in review:** in 1,000 runs each a planted habit of 20% is found in 88, 82 and 19%, one of 25% in 98, 99 and 50%, one of 30% in 100, 100 and 77%. So 25% is excluded for the first two, and the third row gets no verdict on the plan's list of habits. The first version had 40 runs, as planned, and wrongly called 20% excluded. This assumes that we notice half of the followers.
+- **Sensitivity, corrected twice in review:** 42% of 297 held-out starts have clicks from the same direction over 30 s earlier (empty directions 1%). With followers noticed that late, 90% of 1,000 runs find a habit of 50% of dive starts if we notice half of the followers, 60% if a third. The two other rows exclude nothing up to 60%. The plan lists habits up to 30%, so all three are inconclusive. The limits of 20% and 25% in earlier versions assumed followers noticed at once.
+- **After the score, events moved to the first or last faint click:** 12 pairs against 12.9, 8 against 8.2, 6 against 7.6. Then a habit of 25% of dive starts is excluded if half of the followers are noticed, 40% if a third, 50% if a quarter.
 - **All seasons together, description only:** ratios 0.95, 0.94 and 1.02 in 85, 147 and 66 pairs.
-- **Weakest point:** close companions, nearer than 8 degrees, are left out. Most data come from one site.
+- **Weakest point:** the share of followers we notice. It is about half at BLE and unknown at WIL, which gives half of the pairs. Close companions, nearer than 8 degrees, are left out.
 - **Data:** `events.csv`, 1,272 starts and ends with file names. `starts.py --replay` scores it without the audio. `recordings.csv` lists all 12,478 recordings searched (25,894 files, 1,752 hours) with size and SHA-256, also those without a whale.
 - **Sources:** SADEON in SOURCES.md. No audio included.
 - **Replay:** `experiments/README.md#following-into-a-dive`. No manual step.

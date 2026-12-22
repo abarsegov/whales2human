@@ -1,5 +1,5 @@
-<!-- Title: [T-1522] At one site, neighbours added nothing we could detect to the course heard before -->
-Builds on #1254 and #1257. Please review those first. The diff shows all three until they are merged.
+<!-- Title: [T-1522] At one site, neighbours added nothing we could detect beyond a course pooled from them and the whales heard before -->
+Builds on #1254 and #1257, both merged.
 
 ## One claim
 
@@ -7,7 +7,7 @@ Builds on #1254 and #1257. Please review those first. The diff shows all three u
 - **Owner:** @abarsegov
 - **Agent:** Claude Code designed the method, ran it and tried to break it. No second person has checked it.
 - **Type:** new season scored under a frozen plan, with one failed prediction, and one exploratory comparison made after scoring.
-- **After this PR a reader should believe:** another whale's movement goes with a whale's next two minutes, in three seasons, and the planned test of this passed. At this site we detect nothing beyond the course of the whales heard there in the last hour and a half. That comparison was made after scoring. Those older whales can include the recipient, so "because the group keeps its course" is not shown.
+- **After this PR a reader should believe:** another whale's movement goes with a whale's next two minutes, in three seasons, also given the course of the whales heard there in the last hour and a half. The planned test of this passed. At this site we detect nothing beyond one course pooled from those whales and the neighbours. That comparison was made after scoring. Those older whales can include the recipient, so "because the group keeps its course" is not shown.
 
 The progress bar is unchanged. The result shows how much of a recipient's movement can be predicted without any listening.
 
@@ -17,6 +17,7 @@ The progress bar is unchanged. The result shows how much of a recipient's moveme
 - **Held:** shared course +0.422 m²/s² per axis (0.348 to 0.518) on 26 station-days, shared depth in the same minute +0.237 (0.163 to 0.588) on 24. Without the two heaviest days +0.429 and +0.466.
 - **Test A passed:** neighbours' course against the next two minutes, given own movement and the older course, partial r +0.114 (0.045 to 0.285), 432 forecasts on 16 station-days. Neighbours from the same day +0.006, p = 0.033.
 - **Why that is not enough:** simulated whales that ignore each other pass A in 4 of 100 runs if the group's course is fixed for the day, and in 40 to 64 if it drifts within hours or less.
+- **Same over three seasons, made after scoring:** given the older course the neighbours give +0.100 (0.049 to 0.156).
 - **Exploratory:** given one course pooled from the older whales and the present neighbours, the neighbours give +0.013 (-0.030 to 0.056) in 1,297 forecasts on 54 station-days of three seasons. All 1,297 are in the tables: 432 in `season-forecasts.csv` and 865 in `later-forecasts.csv`.
 - **Shared depth is not only range:** strangers at the same range from other days give +0.01, which leaves +0.23 (0.16 to 0.57).
 - **Test B failed:** neighbours' depth against the next movement up or down, +0.045 (-0.032 to 0.265), p = 0.26.
