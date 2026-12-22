@@ -1,0 +1,13 @@
+# 61d290cd · Could a local repeat predict the later peak?
+
+22 December 2026 · @abarsegov with OpenAI Codex. The [previous diagnostic](hawaii-sensors.md) showed six B threshold ties on 2→5, all about 3.3 ms **later** than the original arrival. This exploratory mechanism check is motivated by those results. The six cases are selected and the receivers observe the same acoustic events. No physiological interpretation of a repeat.
+
+## Local waveform test
+
+* Use the same minute, same 39 unique marks, same filtering and source checks. Keep the six B ties fixed by time before opening the 0/1 waveforms. Analyze all 21 B marks. Use the other 15 B marks as a comparison. Also report the 18 A marks. The local lag estimate must not use the published long delay, rival, or the waveforms on 2, 3, 4 or 5.
+* Take 1.6 ms snippets around the original pick on 0 and its aligned neighbor on 1 from the original ±38 sample correlation search. Compute normalized within-channel correlations with shifted snippets for every whole-sample shift from +1.60 through +6.00 ms. Choose the earliest maximum of the **mean** correlation across channels. Require ≥0.5 on both at this lag. This deliberately asks for a prominent recurrent waveform. Weaker multipulses can be missed.
+* Separately find the two peaks on 2→5 in the own and rival windows as in the previous check. Measure their lag separation. A local hit requires both local correlations to pass and the local lag to predict the separation within 0.20 ms. Controls ask whether the same local estimate matches the separation plus or minus 0.80 ms, with the same tolerance. Call the local repeat explanation supported for these cases if ≥5 of the six tied marks hit and ≤1 hits in either shifted control. Below that leave unresolved. Report hits and local-lag distributions on other marks. Presence on untied B marks would show a local repeat alone need not yield a second accepted arrival. Local correlation cannot distinguish anatomy from reflections.
+
+## Original direction safeguard
+
+Reconstruct the [#1090](https://github.com/DenisSergeevitch/whales2human/pull/1090) delay search on 0/1/3 at the published S08K pick. Use the same interpolated positive correlation maximum on 1, ratio 44.79 and ±1 ms gate for 3. Require r ≥0.60 on 1, ≥0.50 on 3 and agreement with the recorded delay to 0.05 ms to count as reproduced. For every mark measure whether the rival center or even its ±0.20 ms search intersects the actual gate on 3. If any ties fail to replay, leave direction exposure unresolved for them. This is a check conditional on the original pick. A different trigger time, another propagation path or a missed click could still change assignment. No new detector or new behavior score.
