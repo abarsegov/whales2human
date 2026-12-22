@@ -1,0 +1,9 @@
+Discordances on post-skip 091a 2 of 2
+Raw-depth agreement on comparable post-skip 091a 2 of 2
+Off-window bins 241, raw within 5 m 241, medians raw/minus/plus in m 0.0542 7.7141 7.9788 pass True
+Separate reassessment permitted: True
+Original unresolved total comparable 5 classes {'robust': 1, 'surface': 4} speed changes 0
+  Added by raw annotation check {'surface': 1}
+Original flagged total comparable 8 classes {'robust': 8} speed changes 0
+  Added by raw annotation check {'robust': 1}
+Primary extra cases 1 eligible wider 1 wide pass 1 deepening pass 1
