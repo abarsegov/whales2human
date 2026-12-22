@@ -1,0 +1,30 @@
+mono 362 readable 348 supported 328 perfect 305
+mono pairs 114 unique offsets 114 components 80
+mapped nonzero 66 / 112 reversed 46 dates 8 components 78
+separated 66 / 112 reversed 46 dates 8 components 78
+same recording/date/unit 66 / 112 reversed 46 dates 8 components 78
+same count before support 48 / 79 reversed 31 dates 7 components 62
+different counts supported 16 / 28 reversed 12 dates 4 components 18
+primary 45 / 73 reversed 28 dates 7 components 59
+date matches/total 2005-01-23=15/27 2005-02-01=11/12 2005-02-02=1/2 2005-02-03=17/27 2005-02-07=0/2 2005-02-17=1/2 2005-02-18=0/1
+component matches/total 18=1/1 19=1/1 20=1/1 21=1/1 22=1/1 23=0/1 24=1/1 25=1/1 48=0/1 49=0/1 50=1/1 59=0/1 64=0/1 71=0/1 91=1/1 93=2/3 94=0/3 97=1/1 98=2/2 99=1/1 103=0/1 115=0/1 169=1/1 172=0/1 173=1/1 174=1/1 175=1/1 176=1/1 178=1/1 179=1/1 180=1/1 181=1/1 182=1/1 183=1/1 197=1/1 200=0/1 209=1/1 210=2/3 211=1/1 212=1/1 213=1/1 214=1/1 217=1/1 218=1/1 219=1/1 225=0/1 226=5/8 230=0/1 232=0/1 235=0/1 237=0/1 239=0/1 240=1/1 241=1/1 276=0/1 277=0/1 303=1/1 304=0/1 347=0/1
+component equal 0.6264
+drop a date 0.5574..0.6522
+all clicks 44 / 70 reversed 26 dates 7 components 56
+unique duration 17 / 32 reversed 15 dates 6 components 25
+both 16 / 31 reversed 15 dates 6 components 24
+no supported alternative 43 / 71 reversed 28 dates 7 components 59
+five clicks 44 / 71 reversed 27 dates 6 components 58
+same type 28 / 43 reversed 15 dates 7 components 39
+same type neighbors 3 / 4 reversed 1 dates 3 components 3
+same type groups >=4 28 / 43 reversed 15 dates 7 components 39
+neighbors in groups >=4 3 / 4 reversed 1 dates 3 components 3
+examples: clip IDs, second minus first in ms, ordered, perfect, unique, alternative
+49 60 -1491.156 0 True True False
+227 250 -1320.726 0 True True False
+94 147 -1314.943 0 True True False
+347 348 -1082.449 0 True True False
+50 69 +1601.406 1 True True False
+250 251 +1389.320 1 True True False
+226 251 +1366.009 1 True True False
+226 227 +1297.415 1 True True False
