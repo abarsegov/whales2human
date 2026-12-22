@@ -1,0 +1,63 @@
+panel original starts 959 exposed 262 b 0.931412 HR 2.53809
+date 14 SE 0.062694 t interval 2.21659 2.90622 deletion HR extremes 2.48211 2.66109
+normal date interval 2.24461 2.86994
+wearer 15 SE 0.098205 t interval 2.05604 3.13315 deletion HR extremes 2.45580 2.77270
+connected 9 SE 0.094202 t interval 2.04251 3.15391 deletion HR extremes 2.46404 2.77306
+component 0 starts 378 exposed 135 dates 2015-03-02 IDs 1 incl unknown False omit b 0.926212
+component 1 starts 303 exposed 56 dates 2015-03-19,2015-03-26,2015-03-31 IDs 4 incl unknown False omit b 1.019950
+component 2 starts 34 exposed 18 dates 2015-04-01,2015-04-07 IDs 2 incl unknown False omit b 0.903570
+component 3 starts 82 exposed 23 dates 2015-04-10,2016-05-13 IDs 2 incl unknown False omit b 0.901804
+component 4 starts 40 exposed 10 dates 2016-04-12 IDs 1 incl unknown True omit b 0.921350
+component 5 starts 73 exposed 14 dates 2014-04-16 IDs 2 incl unknown False omit b 0.914096
+component 6 starts 41 exposed 5 dates 2014-04-24,2016-05-12 IDs 1 incl unknown False omit b 0.939605
+component 7 starts 6 exposed 1 dates 2016-04-24 IDs 1 incl unknown False omit b 0.930511
+component 8 starts 2 exposed 0 dates 2014-04-29 IDs 1 incl unknown False omit b 0.931373
+largest 0.3942 descriptive flag False
+connected over wearer log width 1.03134 wider True
+second fit max abs error 5.38e-08
+panel no 2 March starts 581 exposed 127 b 0.926212 HR 2.52493
+date 13 SE 0.151210 t interval 1.81621 3.51019 deletion HR extremes 2.39158 2.85365
+wearer 14 SE 0.261168 t interval 1.43619 4.43901 deletion HR extremes 2.36176 3.24701
+connected 8 SE 0.291083 t interval 1.26860 5.02544 deletion HR extremes 2.34582 3.39726
+component 0 starts 303 exposed 56 dates 2015-03-19,2015-03-26,2015-03-31 IDs 4 incl unknown False omit b 1.222969
+component 1 starts 34 exposed 18 dates 2015-04-01,2015-04-07 IDs 2 incl unknown False omit b 0.870356
+component 2 starts 82 exposed 23 dates 2015-04-10,2016-05-13 IDs 2 incl unknown False omit b 0.852637
+component 3 starts 40 exposed 10 dates 2016-04-12 IDs 1 incl unknown True omit b 0.905926
+component 4 starts 73 exposed 14 dates 2014-04-16 IDs 2 incl unknown False omit b 0.887988
+component 5 starts 41 exposed 5 dates 2014-04-24,2016-05-12 IDs 1 incl unknown False omit b 0.943178
+component 6 starts 6 exposed 1 dates 2016-04-24 IDs 1 incl unknown False omit b 0.924701
+component 7 starts 2 exposed 0 dates 2014-04-29 IDs 1 incl unknown False omit b 0.926110
+largest 0.5215 descriptive flag True
+connected over wearer log width 1.21992 wider True
+second fit max abs error 1.15e-09
+panel no unknown starts 919 exposed 252 b 0.921350 HR 2.51268
+date 13 SE 0.064705 t interval 2.18228 2.89310 deletion HR extremes 2.45383 2.63471
+wearer 14 SE 0.100867 t interval 2.02069 3.12446 deletion HR extremes 2.42607 2.74858
+connected 8 SE 0.095689 t interval 2.00387 3.15068 deletion HR extremes 2.43462 2.74665
+component 0 starts 378 exposed 135 dates 2015-03-02 IDs 1 incl unknown False omit b 0.905926
+component 1 starts 303 exposed 56 dates 2015-03-19,2015-03-26,2015-03-31 IDs 4 incl unknown False omit b 1.010381
+component 2 starts 34 exposed 18 dates 2015-04-01,2015-04-07 IDs 2 incl unknown False omit b 0.891553
+component 3 starts 82 exposed 23 dates 2015-04-10,2016-05-13 IDs 2 incl unknown False omit b 0.889789
+component 4 starts 73 exposed 14 dates 2014-04-16 IDs 2 incl unknown False omit b 0.902733
+component 5 starts 41 exposed 5 dates 2014-04-24,2016-05-12 IDs 1 incl unknown False omit b 0.929634
+component 6 starts 6 exposed 1 dates 2016-04-24 IDs 1 incl unknown False omit b 0.920375
+component 7 starts 2 exposed 0 dates 2014-04-29 IDs 1 incl unknown False omit b 0.921308
+largest 0.4113 descriptive flag False
+connected over wearer log width 1.03836 wider True
+second fit max abs error 1.48e-08
+panel no two most frequent starts 344 exposed 80 b 1.177736 HR 3.24701
+date 12 SE 0.108076 t interval 2.55963 4.11899 deletion HR extremes 3.06784 3.46921
+wearer 13 SE 0.157427 t interval 2.30419 4.57561 deletion HR extremes 2.97596 3.46921
+connected 9 SE 0.122101 t interval 2.45020 4.30295 deletion HR extremes 3.02306 3.46921
+component 0 starts 19 exposed 2 dates 2015-03-19 IDs 2 incl unknown False omit b 1.158928
+component 1 starts 47 exposed 7 dates 2015-03-31 IDs 1 incl unknown False omit b 1.243926
+component 2 starts 34 exposed 18 dates 2015-04-01,2015-04-07 IDs 2 incl unknown False omit b 1.115066
+component 3 starts 82 exposed 23 dates 2015-04-10,2016-05-13 IDs 2 incl unknown False omit b 1.106269
+component 4 starts 40 exposed 10 dates 2016-04-12 IDs 1 incl unknown True omit b 1.180103
+component 5 starts 73 exposed 14 dates 2014-04-16 IDs 2 incl unknown False omit b 1.159659
+component 6 starts 41 exposed 5 dates 2014-04-24,2016-05-12 IDs 1 incl unknown False omit b 1.232008
+component 7 starts 6 exposed 1 dates 2016-04-24 IDs 1 incl unknown False omit b 1.176362
+component 8 starts 2 exposed 0 dates 2014-04-29 IDs 1 incl unknown False omit b 1.177322
+largest 0.2384 descriptive flag False
+connected over wearer log width 0.82088 wider False
+second fit max abs error 5.14e-09
