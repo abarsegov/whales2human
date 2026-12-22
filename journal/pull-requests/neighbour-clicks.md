@@ -1,7 +1,7 @@
 <!-- Title: [NEW] A neighbour's clicks do not change a hunting whale's next click -->
 ## One claim
 
-- **ID:** new track, takes the PR number. Related: #1060 by @rskvazh, which came first on these landers and agrees, and T-95.
+- **ID:** T-1255. Related: #1060 by @rskvazh, which came first on these landers and agrees, and T-95.
 - **Owner:** @abarsegov
 - **Agent:** Claude Code designed the method, ran it and planted effects to test it. No second person has checked it.
 - **Type:** failed prediction, final. Four of the seven planned test deployments met the entry rule.
@@ -20,8 +20,8 @@
 
 ## Before requesting review
 
-- [ ] I linked this PR and its owner in LOG.md and updated the open track. (Rows are in place. They need the PR number.)
-- [ ] I added a dated entry in DISCOVERY_REVIEWS.md with this PR link. (Entry is in place. It needs the PR number.)
+- [x] I linked this PR and its owner in LOG.md and updated the open track.
+- [x] I added a dated entry in DISCOVERY_REVIEWS.md with this PR link.
 - [x] I checked the README discovery table and edited it only if a finding changed.
 - [x] I updated the SOURCES.md use log and checked researcher credit, even for reused inputs.
 - [x] I kept earlier results and linked any correction or failed theory.

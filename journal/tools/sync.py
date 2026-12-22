@@ -1,0 +1,100 @@
+"""Merge the project's main into our open pull request branches.
+
+    python3 -I journal/tools/sync.py WORKDIR            merge, check, push
+    python3 -I journal/tools/sync.py WORKDIR --dry      merge and check only
+
+LOG.md, SOURCES.md and the other shared tables grow at the end, so almost every merge conflicts there. A conflict is solved by keeping
+every line of main and adding ours below. The script stops at a branch, without pushing, if main would lose a line or if one of
+our edits replaced a line of main, because that needs a person."""
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+MAIN = "https://github.com/DenisSergeevitch/whales2human"
+# branch: (pull request, branch it builds on)
+BRANCHES = {
+    "claude/adeon-shared-heading": (1254, None),
+    "claude/adeon-neighbour-independence": (1255, None),
+    "claude/adeon-abreast": (1256, "claude/adeon-shared-heading"),
+    "claude/adeon-shared-depth": (1257, "claude/adeon-shared-heading"),
+}
+TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
+           "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")
+CONFLICT = re.compile(r"<<<<<<< [^\n]*\n(.*?)\|\|\|\|\|\|\| [^\n]*\n(.*?)=======\n(.*?)>>>>>>> [^\n]*\n", re.S)
+
+
+def git(where, *a, check=True):
+    r = subprocess.run(["git", "-C", str(where), *a], capture_output=True, text=True)
+    if check and r.returncode:
+        raise SystemExit(f"git {' '.join(a)}\n{r.stdout}{r.stderr}")
+    return r
+
+
+def union(where, name):
+    trouble = []
+
+    def solve(m):
+        ours, base, main = (m.group(k).split("\n")[:-1] for k in (1, 2, 3))
+        gone = [x for x in base if x.strip() and x not in ours]
+        both = [x for x in gone if x not in main]                           # changed on both sides, fine only if the change is the same
+        same = [x for x in ours if x.strip() and x in main and x not in base]
+        trouble.extend([x for x in gone if x in main] + (both if len(both) > len(same) else []))
+        blank = "" in ours or name == "DISCOVERY_REVIEWS.md"
+        keep = [x for x in ours if x not in base and x not in main or (blank and x == "")]
+        while keep and keep[0] == "":
+            keep.pop(0)
+        return "\n".join(main + ([""] if blank and keep and main and main[-1] else []) + keep) + "\n"
+    p = Path(where) / name
+    p.write_text(CONFLICT.sub(solve, p.read_text()))
+    return trouble
+
+
+def merge(where, ref, message):
+    git(where, "-c", "merge.conflictStyle=diff3", "merge", "--no-commit", "--no-ff", ref, check=False)
+    trouble = [x for f in git(where, "diff", "--name-only", "--diff-filter=U").stdout.split() for x in union(where, f)]
+    git(where, "add", "-A")
+    if trouble or git(where, "grep", "-nE", "^(<<<<<<<|>>>>>>>|[|]{7})( |$)", "--", "*.md", check=False).stdout:
+        return trouble or ["conflict markers left"]
+    if git(where, "status", "--porcelain").stdout or git(where, "rev-parse", "-q", "--verify", "MERGE_HEAD", check=False).stdout:
+        git(where, "commit", "-qm", message + TRAILER)
+    return []
+
+
+def main():
+    work, dry = Path(sys.argv[1]).resolve(), "--dry" in sys.argv
+    here = git(".", "rev-parse", "--show-toplevel").stdout.strip()
+    git(here, "fetch", "-q", MAIN, "main:refs/remotes/upstream/main", "--force")
+    git(here, "fetch", "-q", "origin")
+    head = git(here, "rev-parse", "--short=8", "upstream/main").stdout.strip()
+    numbers = git(here, "ls-remote", MAIN, *(f"refs/pull/{n}/head" for n, _ in BRANCHES.values())).stdout
+    done = set()
+    for b, (n, parent) in BRANCHES.items():
+        where = work / b.split("/")[-1]
+        if not where.exists():
+            git(here, "worktree", "add", "-q", str(where), b)
+        if git(where, "status", "--porcelain").stdout:
+            print(f"#{n} {b}: uncommitted changes, skipped")
+            continue
+        git(where, "merge", "-q", "--ff-only", f"origin/{b}", check=False)
+        if git(where, "merge-base", "--is-ancestor", b, "upstream/main", check=False).returncode == 0:
+            print(f"#{n} {b}: merged into main, nothing to do")
+            done.add(b)
+            continue
+        ref = parent if parent and parent not in done else "upstream/main"
+        trouble = merge(where, ref, f"Merge main at {head}, all rows of main kept")
+        lost = [x for x in git(where, "diff", "upstream/main", "--", "*.md").stdout.split("\n") if re.match(r"-(?!--)\s*\S", x)]
+        if trouble or lost:
+            print(f"#{n} {b}: NEEDS A PERSON, not pushed", *(t[:160] for t in (trouble + lost)[:5]), sep="\n    ")
+            if git(where, "rev-parse", "-q", "--verify", "MERGE_HEAD", check=False).stdout:
+                git(where, "merge", "--abort")
+            continue
+        if not dry:
+            git(where, "push", "-q", "origin", b)
+        clean = git(here, "merge-tree", "--write-tree", "upstream/main", b, check=False).returncode == 0
+        print(f"#{n} {b}: at main {head}, {'clean' if clean else 'STILL CONFLICTS'}, "
+              f"{'pull request found' if f'refs/pull/{n}/' in numbers else 'NO PULL REQUEST'}")
+
+
+if __name__ == "__main__":
+    main()

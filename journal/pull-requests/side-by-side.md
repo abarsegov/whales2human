@@ -1,9 +1,9 @@
 <!-- Title: [NEW] Hunting whales spread out side by side at depth -->
-Builds on the shared-course PR. Please review that one first. The diff shows both until it is merged.
+Builds on the shared-course PR, #1254. Please review that one first. The diff shows both until it is merged.
 
 ## One claim
 
-- **ID:** new track, takes the PR number. Parent: shared course.
+- **ID:** T-1256. Parent: T-1254.
 - **Owner:** @abarsegov
 - **Agent:** Claude Code designed the method, ran it and tried to break it. No second person has checked it.
 - **Type:** new finding, final. Four of the seven planned test deployments met the entry rule.
@@ -23,8 +23,8 @@ It says nothing about how whales keep this shape. The progress bar is unchanged.
 
 ## Before requesting review
 
-- [ ] I linked this PR and its owner in LOG.md and updated the open track. (Rows are in place. They need the PR number.)
-- [ ] I added a dated entry in DISCOVERY_REVIEWS.md with this PR link. (Entry is in place. It needs the PR number.)
+- [x] I linked this PR and its owner in LOG.md and updated the open track.
+- [x] I added a dated entry in DISCOVERY_REVIEWS.md with this PR link.
 - [x] I checked the README discovery table and edited it only if a finding changed.
 - [x] I updated the SOURCES.md use log and checked researcher credit, even for reused inputs.
 - [x] I kept earlier results and linked any correction or failed theory.

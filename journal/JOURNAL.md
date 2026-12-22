@@ -212,6 +212,10 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 
 ### Housekeeping (2026-12-22)
 
+- Pull requests opened by a local session of @abarsegov on 2026-12-22: #1254 shared course, #1255 neighbour clicks, #1256 side by side, #1257 shared depth.
+- Division of work: this program researches, merges `main` into the open branches with [`tools/sync.py`](tools/sync.py) and writes texts. The local session publishes
+  [pull requests](open-pull-requests.md) and [comments](comments/README.md) and does not push to `claude/*` branches. The Codex agent reviews other people's work.
+
 - Main grew by some 7,500 commits overnight. #1060 is merged (T-1060) with its own ADEON source entry. Our four result branches now contain main at b20c1b9a, use that entry and merge without conflicts.
 - The Bahamas encounter of E012 is the one behind S185B (T02, #185). Another team published five tracks of it. Not compared, the host is blocked from here.
 
