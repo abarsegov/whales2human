@@ -1,0 +1,6 @@
+2017-07-16 marks minutes dropped files (1-based) 64605 117 []
+same forecasts, pending deadlines, changed censored labels 91 3 1
+2017-09-18 marks minutes dropped files (1-based) 87228 270 []
+same forecasts, pending deadlines, changed censored labels 108 3 2
+2017-10-28 marks minutes dropped files (1-based) 165133 277 [42, 43, 222, 223, 227, 228]
+same forecasts, pending deadlines, changed censored labels 8 2 1
