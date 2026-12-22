@@ -1,0 +1,64 @@
+original checks and exhaustive within-bin rotations passed
+near dates 9 stretches 86 seconds 140428 overlap 3711 roll 3257.623 local 3574.921
+ratios roll end60 start60 end120 whole 1.089089 1.002128 1.011203 1.011163 1.092173
+seconds roll excess 453.377 = changed expectation 317.298 + residual 136.079 earlier 52.917 final300 83.162
+residual log fractions 0.024911 0.130540 0.130083 1.033134
+attenuation by at least half True
+buzz lists dates 3 stretches 36 seconds 57537 overlap 2201 roll 1760.214 local 2065.570
+ratios roll end60 start60 end120 whole 1.346907 1.057240 1.037000 1.072127 1.354845
+seconds roll excess 440.786 = changed expectation 305.356 + residual 135.430 earlier 72.618 final300 62.812
+residual log fractions 0.186904 0.121997 0.233854 1.019731
+other six dates 6 stretches 50 seconds 82891 overlap 1510 roll 1497.410 local 1509.351
+ratios roll end60 start60 end120 whole 0.979324 0.975659 0.998546 0.981994 0.980602
+seconds roll excess 12.590 = changed expectation 11.942 + residual 0.649 earlier -19.701 final300 20.350
+sw02_254 dates 1 stretches 11 seconds 23120 overlap 682 roll 617.508 local 618.361
+ratios roll end60 start60 end120 whole 1.095189 1.093813 1.067068 1.095002 1.101071
+seconds roll excess 64.492 = changed expectation 0.852 + residual 63.639 earlier 54.574 final300 9.065
+residual log fractions 0.986171 0.713923 0.998120 1.058903
+sw14_119 dates 1 stretches 6 seconds 7718 overlap 60 roll 65.124 local 60.293
+ratios roll end60 start60 end120 whole 0.959051 0.997562 1.011618 0.992211 0.973698
+seconds roll excess -5.124 = changed expectation -4.830 + residual -0.293 earlier -3.838 final300 3.544
+sw15_061 dates 1 stretches 5 seconds 10001 overlap 152 roll 160.848 local 166.059
+ratios roll end60 start60 end120 whole 0.959935 0.937810 1.003155 0.975904 0.954664
+seconds roll excess -8.848 = changed expectation 5.210 + residual -14.059 earlier -10.642 final300 -3.417
+sw15_078 dates 1 stretches 15 seconds 18937 overlap 205 roll 240.113 local 237.622
+ratios roll end60 start60 end120 whole 0.883000 0.890390 0.938508 0.906000 0.887975
+seconds roll excess -35.113 = changed expectation -2.491 + residual -32.622 earlier -46.146 final300 13.524
+sw15_090 dates 1 stretches 6 seconds 12852 overlap 215 roll 220.788 local 234.550
+ratios roll end60 start60 end120 whole 0.979385 0.933628 0.944152 0.924582 0.994751
+seconds roll excess -5.788 = changed expectation 13.762 + residual -19.550 earlier -26.717 final300 7.167
+sw15_091 dates 1 stretches 7 seconds 10263 overlap 196 roll 193.027 local 192.466
+ratios roll end60 start60 end120 whole 1.011748 1.013998 1.033121 1.009611 0.983446
+seconds roll excess 2.973 = changed expectation -0.561 + residual 3.534 earlier 13.067 final300 -9.533
+residual log fractions 1.190117 2.789797 0.818971 -1.429155
+sw18_140 dates 1 stretches 8 seconds 13114 overlap 58 roll 53.926 local 56.543
+ratios roll end60 start60 end120 whole 1.035758 1.012504 0.991319 1.026448 1.013871
+seconds roll excess 4.074 = changed expectation 2.616 + residual 1.457 earlier -10.476 final300 11.933
+residual log fractions 0.353695 -0.248168 0.743022 0.392108
+sw19_241 dates 1 stretches 22 seconds 37482 overlap 1979 roll 1653.287 local 1865.827
+ratios roll end60 start60 end120 whole 1.190110 1.058766 1.053947 1.069865 1.267357
+seconds roll excess 325.713 = changed expectation 212.540 + residual 113.173 earlier 74.694 final300 38.479
+residual log fractions 0.328098 0.301884 0.388017 1.361328
+sw21_215 dates 1 stretches 6 seconds 6941 overlap 164 roll 53.001 local 143.200
+ratios roll end60 start60 end120 whole 1.982292 1.102362 1.067344 1.122204 1.935473
+seconds roll excess 110.999 = changed expectation 90.199 + residual 20.800 earlier 8.400 final300 12.400
+residual log fractions 0.142426 0.095248 0.168497 0.965069
+omit sw02_254 roll 1.088329 local 0.991222 log fraction -0.104167
+omit sw14_119 roll 1.106538 local 1.002700 log fraction 0.026638
+omit sw15_061 roll 1.106410 local 1.010472 log fraction 0.103022
+omit sw15_078 roll 1.118025 local 1.017047 log fraction 0.151516
+omit sw15_090 roll 1.103640 local 1.011037 log fraction 0.111307
+omit sw15_091 roll 1.099164 local 1.000654 log fraction 0.006918
+omit sw18_140 roll 1.095946 local 1.000839 log fraction 0.009151
+omit sw19_241 roll 1.077080 local 0.995265 log fraction -0.063920
+omit sw21_215 roll 1.010533 local 0.990258 log fraction -0.934359
+far dates 2 stretches 13 seconds 20220 overlap 960 roll 1007.257 local 962.417
+ratios roll end60 start60 end120 whole 0.795324 0.984461 0.978340 0.996443 0.858988
+seconds roll excess -47.257 = changed expectation -44.840 + residual -2.417 earlier 17.983 final300 -20.400
+sw17_182 dates 1 stretches 1 seconds 1883 overlap 55 roll 126.490 local 58.833
+ratios roll end60 start60 end120 whole 0.616657 0.967742 0.961672 0.979349 0.712572
+seconds roll excess -71.490 = changed expectation -67.656 + residual -3.833 earlier -3.767 final300 -0.067
+sw17_186 dates 1 stretches 12 seconds 18337 overlap 905 roll 880.767 local 903.584
+ratios roll end60 start60 end120 whole 1.025759 1.001470 0.995296 1.013836 1.035488
+seconds roll excess 24.233 = changed expectation 22.817 + residual 1.416 earlier 21.750 final300 -20.333
+residual log fractions 0.057754 -0.185414 0.540280 1.371186
