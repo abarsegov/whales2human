@@ -1,0 +1,70 @@
+distinct role and time checks S19A S04 84 42
+decision checks positive reverse 2ms repeat omit sign rotation single lead echo
+REC full plant gain 2.385971 gates 1 1 1 1 1 1 1 1 1 1
+REC gates passed at 0.5 67552 255048 960 23104 35264 8320 64896 57344 102400 24576
+REC minimum responding groups / moved rows 10 31
+REC responding retire inconclusive candidate unsupported
+REC 0 1 0 0 0
+REC 1 18 0 0 0
+REC 2 153 0 0 0
+REC 3 816 0 0 0
+REC 4 3055 5 0 0
+REC 5 8496 72 0 0
+REC 6 18078 486 0 0
+REC 7 29864 1960 0 0
+REC 8 38494 5264 0 0
+REC 9 38606 10014 0 0
+REC 10 29792 13958 8 0
+REC 11 17321 14459 44 0
+REC 12 7331 11117 116 0
+REC 13 2138 6242 188 0
+REC 14 391 2473 196 0
+REC 15 37 650 129 0
+REC 16 1 101 51 0
+REC 17 0 7 11 0
+REC 18 0 0 1 0
+REC probability 0.0 1.0 0.0 0.0 0.0
+REC probability 0.25 0.97983871 0.02015694 4.35e-06 0.0
+REC probability 0.5 0.74230957 0.25485229 0.00283813 0.0
+REC probability 0.75 0.22802229 0.66776471 0.104213 0.0
+REC probability 1.0 0.0 0.0 1.0 0.0
+day full plant gain 2.385971 gates 1 1 1 1 1 1 1 1 1 1
+day gates passed at 0.5 82 236 8 33 48 12 72 64 80 40
+day minimum responding groups / moved rows 5 56
+day responding retire inconclusive candidate unsupported
+day 0 1 0 0 0
+day 1 8 0 0 0
+day 2 28 0 0 0
+day 3 52 4 0 0
+day 4 52 18 0 0
+day 5 27 28 1 0
+day 6 6 21 1 0
+day 7 0 6 2 0
+day 8 0 0 1 0
+day probability 0.0 1.0 0.0 0.0 0.0
+day probability 0.25 0.9475708 0.05177307 0.00065613 0.0
+day probability 0.5 0.6796875 0.30078125 0.01953125 0.0
+day probability 0.75 0.2567749 0.5615387 0.1816864 0.0
+day probability 1.0 0.0 0.0 1.0 0.0
+delete REC rows-left actual status gain full status gain failed-full-gates
+delete sw091a002_14558 62 retire -3.65549 candidate 2.42751 -
+delete sw091a002_6771 62 retire -3.66405 candidate 2.77915 -
+delete sw091a003_15145 61 retire -5.20546 inconclusive 1.73389 2ms,sign
+delete sw097a001_480 61 retire -4.75184 candidate 2.54874 -
+delete sw100b001_10029 56 retire -3.56577 inconclusive 1.48091 2ms,sign
+delete sw100b001_131 58 retire -4.23924 candidate 2.92799 -
+delete sw100b001_19092 61 retire -4.18165 candidate 2.50741 -
+delete sw103a001_4338 59 retire -3.51419 candidate 2.80869 -
+delete sw103a001_4395 58 retire -4.64312 candidate 2.24242 -
+delete sw103a002_11740 58 retire -4.1937 inconclusive 1.8369 2ms
+delete sw103a002_11893 60 retire -3.90211 candidate 2.58712 -
+delete sw133a004_20239 60 retire -4.2251 candidate 2.7383 -
+delete sw134a001_10 61 retire -4.73688 candidate 2.61416 -
+delete sw140b_Coda_11 58 retire -3.4671 candidate 2.491 -
+delete sw140b_Coda_13 60 retire -4.06615 candidate 2.46083 -
+delete sw140b_Coda_25 53 retire -4.94981 candidate 2.07493 -
+delete sw143a_Coda_4 62 retire -3.80329 candidate 2.49561 -
+delete sw143a_Coda_7 61 retire -4.532 candidate 2.1667 -
+recorded omission decisions 18 0 0 0 gain range -5.205457 -3.467097
+full omission decisions 0 3 15 0 gain range 1.480911 2.927993
+scalar checks 358 robust False
