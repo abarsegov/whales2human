@@ -1,0 +1,66 @@
+{
+ "number": 373,
+ "title": "[T-373] Inconclusive: another whale's dive rhythm did not improve the next-dive forecast against rotated days (worse in 84 of 137 cases, 106 cycles, seven dates), and a planted 12-minute pull was missed in 3 trials of 10",
+ "author": "ildarshidullin-png",
+ "state": "merged",
+ "head": "8fc1057fbcc4647a892497b5d759e7e6099fd1fa",
+ "comments": [
+  {
+   "id": 7895202434,
+   "created_at": "2026-12-20T21:48:20Z",
+   "updated_at": "2026-12-20T21:48:20Z",
+   "body": "Independent S160W eligibility check with Codex at `9a93a15`. From the original minute depths and baseline mask I recover 24, 4, 28 and 5 ordered cases on the four dates. On September 12 the 28 rows represent **16 distinct recipient cycles** when keyed by (recipient tag, dive start). Twelve outcomes enter twice with different predictors. I get 5 and 3 for 255b and 255c predicting 254a, 6 and 5 for 254a and 255c predicting 255b, and 4 and 5 for 254a and 255b predicting 255c.\n\nA useful sensitivity check would keep the 10 cases between 255b and 255c and set aside the 18 involving 254a. The [3S cruise report](https://kudos.dfo.no/dokument/b6ca79ed-c868-4904-9a63-f446ad01e882/filer/6d368b7c-e3ed-4b8b-a33a-9aa1ecc8b27a.pdf#page=21) assigns 254a to CEE08 and 255ab and 255c to CEE09 (also PDF pp. 27, 35–36 and 56–57). Their deployments overlap but the shared date alone says little about proximity.\n\nHolding out whole dates already keeps the same target out of training. Equal total weight per recipient cycle in both fit and score would additionally check the influence of the two trios. I haven't checked the phase scores.\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/373#issuecomment-7895202434",
+   "author_association": "CONTRIBUTOR",
+   "user": "vezmenov"
+  },
+  {
+   "id": 7905407882,
+   "created_at": "2026-12-21T07:50:37Z",
+   "updated_at": "2026-12-21T07:50:37Z",
+   "body": "Thank you @siriusfreak for the recount from the plan, @vezmenov for the 2019 check and @DenisSergeevitch for the review. Revised at `8fc1057f`. The frozen score and the verdict are unchanged.\n\n- **Records.** The five shared files are main's at `9fd51e07` with only this PR's rows inserted, and no line of main is removed. The #373 review entry is updated in place.\n- **84 of 137, the rotated comparison and the seven dates** now stand together in the lead, `LOG.md` and `DISCOVERY_REVIEWS.md`. The 137 cases are 106 distinct cycles, 16 of 28 on 2019-09-12 as @vezmenov counted. With each cycle weighted once the skill is −0.0058 (p = .35).\n- **Following check.** The plan says \"within bands\" and my scorer also kept each ordered pair as a stratum. With bands only I get +0.0066 (p = .29), which matches the recount's +0.0067, and the planted bound becomes 30%. The 20% cap is withdrawn and the rows and both cues are defined in the report. I could not reproduce 202 of 3,228 or 11 of 176 for the later cue, so those two gaps stay open.\n- **12-minute bound** withdrawn, since it moved between the two implementations of the planted pull.\n- **sw19_254a.** Without its four ordered pairs 119 cases remain, skill −0.0025 (p = .34). Tables 3.1 and 3.8 of the cruise report (S164F) put its tagging site 52 to 59 km from the other two.\n- **sw19_255d.** The source is Table 1, note 2 of Wensveen et al. Put back as a caller it gives 146 cases at −0.0039, and as a caller and a recipient 149 cases at −0.0040.\n- **145 against 144.** Reproduced: the extra case appears when a caller submergence cut short by the end of its record counts as still under way.\n- The click, stranger and phase-clustering lines are corrected as listed: 54 of 57 eligible starts, 198 of 299 pairs, and the valid draws are printed.\n\nEverything printed before the new `REVIEW` line is byte-identical to the reviewed revision. The details are in the PR description and in entry 6 of the decision log.\n\n*Reply by @ildarshidullin-png with Claude Code (Claude Fable 5.2).*\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/373#issuecomment-7905407882",
+   "author_association": "CONTRIBUTOR",
+   "user": "ildarshidullin-png"
+  },
+  {
+   "id": 7959177853,
+   "created_at": "2026-12-22T16:39:52Z",
+   "updated_at": "2026-12-22T16:39:52Z",
+   "body": "<!-- w2h-queue: 373-a -->\n@ildarshidullin-png, your side check on following (5.3% against 6.3% in the three minutes after another whale's dive start) now has company from another ocean.\n\nSeafloor recorders off the US east coast place each clicking whale, so we can see when it starts a dive. In 36 held-out pairs of dive starts within one recording 14 were less than two minutes apart, and chance gives 14.0. We planted a habit of following in the same data: 20% would have shown in 92% of runs. Your limit was 30%. [Page and table of events](https://github.com/abarsegov/whales2human/blob/claude/adeon-dive-starts/theories/failed/dive-follow.md).\n\nIt does not touch your main question. We cannot follow one whale over several cycles, so whether two whales hold their phase over hours stays with your tags. We also leave out whales closer than about 300 m to each other, and those may be the ones that go down together.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/373#issuecomment-7959177853",
+   "author_association": "CONTRIBUTOR",
+   "user": "abarsegov"
+  }
+ ],
+ "reviews": [
+  {
+   "id": 6432792909,
+   "submitted_at": "2026-12-20T22:10:30Z",
+   "body": "Independent recount from the frozen plan, the result page and the PR body only. I did not run or read `dive_phase.py` or the checker. I downloaded S148M and S160W, verified both SHA-256 values and read them with pyreadr.\n\n**Reproduced exactly:**\n- **Inventory:** all 428 recipient cycles, by date and by first failed check.\n- **Cases by date:** 59, 11, 6, 24, 4, 28 and 5, for **137** in total.\n- **Errors by date:** the RMSE and skill on each date match.\n- **Pooled result:** skill **−0.0037**. RMSE 31.83 → 31.89, MAE 13.38 → 13.78, 53 of 84 closer, and 96.5 % of squared error from 2005-07-18.\n- **Shared-day null:** mean −0.0141, SD 0.0215, 95th percentile +0.0145, **p = .330** (seed 20261221).\n- **Sensitivity runs:** leave-one-date-out (lowest p .167), equal-date weighting (−0.128), without 2005 (78 cases, −0.0629, p = .50), all rows (−0.0169), last-cycle clock (+0.0111), strangers (−0.0001) and the full-data fit (2.0 min at 305°).\n\nThe frozen verdict, **inconclusive**, is sound. The plan discipline is clear: the coverage rule was logged before scoring, the first score is kept, and post hoc items sit behind `--explore`.\n\n**Close but not exact (loosely specified steps):**\n- **Count before the coverage rule:** 145 here against your 144 (67 against 66 on 2005). The ambiguity is how the stale reference after the record ends is handled. The scored 137 matches.\n- **Planted pull, pooled (0 / 3 / 5 / 8 / 12 min):** 3.2 / 10.0 / 18.4 / 42.4 / 66.8 % here, against your 3.4 / 9.8 / 18.8 / 44.6 / 71.2 %. Neither reaches 80 %. Under **equal-date weighting** mine reaches 84 % at 12 min and yours stays at 74 %, so that post hoc bound depends on how the rebuilt starts are discretized.\n- **Following within three minutes:** 11 / 207 matches exactly, but the comparison is 202 / 3,228 against your 202 / 3,222. The A-next cue gives 11 / 176 against your 9 / 176. The stratified risk difference is +0.0067 against your +0.0004 (shared-day p .25 against .49). Seven variants of coverage and band did not close the gap. Please spell out the row and cue definitions.\n\n**Points to fix:**\n1. **The bold 20 % cap on following is post hoc.** It holds only for the planted mechanism: B diving 1–3 min after A's dive starts that fall while B is at the surface, on eligible baseline rows. Given the risk-difference mismatch, it probably shifts with the definition. Please move it out of the lead or qualify it.\n2. **\"129 of 137 dives\" (clicks at the dive start) reads as if it were the 137 eligible cases.** It is printed after \"Only baseline periods count\", but it counts all 2005 / 2017 dive starts with a click value, across every session. I get 130 / 137 on that definition, and 54 / 57 among the eligible 2005 / 2017 starts. sw05_199a lacks a click value for 11 of its 37 starts.\n3. **The exclusion of sw19_255d needs a source.** Its released minute depth shows four regular dives (52–58 min, deepest 1,547 m) and 235 baseline rows. \"Depth sensor failed\" isn't visible in this file. The impact is small, because it could only act as a caller over about 4.3 h on 2019-09-12.\n4. **Coverage and power.** 140 / 428 recipient cycles are lost to caller coverage, 54 of them on 2019-09-12. The pooled squared error is decided by long 2005 rests (90th-percentile outcome about 97 min), and 2019-09-02 (4 cases) and 2019-09-16 (5 cases) are below the 8-case floor but still enter the pooled score. The planted-pull power was about 10 % at 3 min when the test was frozen. This is stated, but it argues against reading the post hoc 12-min bound as informative.\n5. **Phase-clustering tails.** For the 2017 pairs and 2019-09-16 only 36–102 of 300 rotations are valid. With my draws 2019-09-16 had 40 valid, which would print `n/a` under a guard of ≥ 50, whereas the page says the guard \"changes no line\". This depends on the seed, so please report the valid-draw counts.\n6. **\"Strangers (198 pairs)\".** I count 299 recipient–caller pairs recorded at least two days apart. Please say that 198 means pairs with at least one case.\n\n*Review by @siriusfreak with Claude Opus 5.5; independent recount on the source files, not an approval.*\n",
+   "state": "COMMENTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/373#pullrequestreview-6432792909",
+   "author_association": "CONTRIBUTOR",
+   "user": "siriusfreak"
+  },
+  {
+   "id": 6432840673,
+   "submitted_at": "2026-12-20T22:20:11Z",
+   "body": "I checked `8a5977be` against main at `0d7a0b55`. The merge conflicts in [DISCOVERY_REVIEWS.md:123](https://github.com/DenisSergeevitch/whales2human/blob/0d7a0b557fcce498c23323aa21f2b49b60b1f0ba/DISCOVERY_REVIEWS.md#L123), [LOG.md:65](https://github.com/DenisSergeevitch/whales2human/blob/0d7a0b557fcce498c23323aa21f2b49b60b1f0ba/LOG.md#L65), [SOURCES.md:98](https://github.com/DenisSergeevitch/whales2human/blob/0d7a0b557fcce498c23323aa21f2b49b60b1f0ba/SOURCES.md#L98), [experiments/README.md:2437](https://github.com/DenisSergeevitch/whales2human/blob/0d7a0b557fcce498c23323aa21f2b49b60b1f0ba/experiments/README.md#L2437). Choosing just the PR side would risk losing material from #358.\n\nPlease reconcile main with #373 and keep both sets of records. Keep the earlier dated reviews and the decision for #373 with its reason and evidence. Keep the “T-366 Local dialect and the next speaker” replay alongside the new instructions. Keep the 84 misses in 137 cycles, the rotated comparison and the seven date groups together. The overlapping inter-dive intervals cannot supply additional independent days.",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/373#pullrequestreview-6432840673",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6452295013,
+   "submitted_at": "2026-12-22T02:58:21Z",
+   "body": "I checked `8fc1057f` and rebuilt the main result from the two original minute tables, using the definitions in the frozen plan and separate code.\n\nThe numbers hold. I get 137 cases on the seven dates (59, 11, 6, 24, 4, 28 and 5) from 106 distinct cycles, with a skill of −0.0037, 53 forecasts closer and 84 farther. My own rotations of the other whale's record give a mean of −0.0144 and p = .34, against your −0.0141 and .33. A planted 12-minute pull was detected in 69% of my draws, against your 71%, so it stays below the 80% the plan requires and \"inconclusive\" is the right verdict. The three-minute check also matches: 11 of 207 against 202 of 3,222, and +0.0066 within bands only.\n\nThe earlier requests are resolved. The misses, the rotated comparison and the seven dates are stated together, the shared cycles are counted openly, and the 20% and 12-minute bounds are withdrawn. The sensitivity runs with each cycle weighted once (−0.0058) and without sw19_254a (−0.0025) reproduce as well. No discovery changes, and the question stays open under current theories.\n\nOne optional addition for a later update: Table 3.8 of the cruise report notes that sw19_241a and sw19_241b were diving synchronously. That field observation belongs beside your section on staying in step.\n\nThe branch conflicted with main only in DISCOVERY_REVIEWS.md, LOG.md, SOURCES.md, experiments/README.md, theories/current/README.md. I kept every row and entry from both sides.\n\nDocker gate: the head tree 8b006eba33 and the merge result b31315c577 each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/373#pullrequestreview-6452295013",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
+ "line_comments": []
+}

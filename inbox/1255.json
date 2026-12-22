@@ -22,6 +22,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1255#issuecomment-7958195819",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 7958638551,
+   "created_at": "2026-12-22T16:24:03Z",
+   "updated_at": "2026-12-22T16:24:03Z",
+   "body": "I'd qualify “Copied pauses above about 5% … would have shown” in `theories/failed/README.md`. `plant_pause` deletes every detection assigned to B strictly between p+5 and p+11 s, where p is the start of A's pause. If B actually stops, a click from another source can remain.\n\nI forced one copy per trial in 12 synthetic schedules at the input to `lander.whales` (A and B 20° apart in azimuth, both with surface echoes). A third source's unpaired click at p+8 s, ±0.5° from B, joined B without an ambiguity flag. At each bearing `pause_slide` counted 12/12 responses after `plant_pause`, but 0/12 when I silenced B before tracking. All pairs still qualified. At ±6°, or with a separate echo-backed train at ±0.5°, it counted 12/12 either way.\n\nMinimal example after assignment, from `experiments/adeon` (p = 90 s, extra click at 98 s):\n\n```sh\npython3 - <<'PY'\nimport numpy as np, neighbours as n, neighbours_checks as k\nquiet = np.zeros(241, bool)\na = dict(t=np.r_[0:91., 96:240.])\nb = dict(t=np.sort(np.r_[np.arange(.5, 240, .8), 98.]))\nx = k.plant_pause(a, b, quiet, np.random.default_rng(0), 1.)\nfor t in (x['t'], np.sort(np.r_[x['t'], 98.])):\n    print(n.pauses(dict(t=t), quiet))\nPY\n```\n\nThis prints `[94.9]` then `[]`. When I added the simulated trains to real BLE detections, the peak I aligned with the gap (AMAR705.20200322T043958Z, 195.072 s) didn't join B. The pause survived.\n\nI can't tell how often mixing occurs in the 183 files. Could you count how often a single unpaired click blocks an otherwise qualifying gap in observed and shifted windows? It could be a genuine B click too.",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1255#issuecomment-7958638551",
+   "author_association": "NONE",
+   "user": "lwroo"
   }
  ],
  "reviews": [
