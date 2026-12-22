@@ -1,0 +1,7 @@
+Exact boundaries match the original 30 blocks, 45 median starts and 84 hour sets
+Full 1 panels, feasible sign polygons 12
+  target guaranteed across all feasible signs
+Block 30 panels, feasible sign polygons 385
+  target guaranteed across all feasible signs
+Hour 84 panels, feasible sign polygons 1181
+  target guaranteed across all feasible signs

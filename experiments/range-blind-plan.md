@@ -1,0 +1,9 @@
+# Remove the maker cue entirely
+
+The continuous bounds over the 45 selected stretches survived all feasible sign changes. That finding, the fitted original and [the earlier plans](range-name-plan.md) are known. New challenge on [#1349](https://github.com/DenisSergeevitch/whales2human/pull/1349), 22 Dec 2026, Codex.
+
+Use only the pinned click_maker.py read and bouts functions on the same S429C sw19_241a/b, B shifted by 4230 s. Do not call the maker rule. Use **all 50** shared stretches, componentwise medians for time and delay, median absolute matched depth difference as in #1349. Use their own full-time midpoint and their own >600 s block assignment. Keep these fixed for each removal. Remove all members of each block once and separately each nonempty set removed by a sliding [s,s+3600) hour. Enumerate exact boundary masks.
+
+Allow either arrival order on every retained stretch, requiring absolute corrected delay above max(0, depth difference / 1500 − .020). Use the original clock domain, horizontal distances, medians and span. Require a nonempty feasible set before claiming a bound. Apply the same exact interval decision procedure and limits to test 2,000 m on the full day and 1,400 m for every omission. Report insufficient feasibility, unresolved cases or strictly feasible counterexamples if present. Recompute the minimum-over-grid examples independently with the direct integer-index grid at 10 ms / 1 ppm using depth at the nearest matched detection. Compare those to the interpolation implementation on the same grid. Any disagreement above 0.01 m requires investigation.
+
+This changes the selected sample and possibly the grouping. It does not identify the whales or test the 30-minute depth association. It assumes matches represent direct exchange between these two wearers and treats measurements as fixed. Empty feasible sets do not support a lower bound. No raw times or data exports.
