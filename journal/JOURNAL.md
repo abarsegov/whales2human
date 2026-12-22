@@ -19,6 +19,8 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   - **Exploratory:** they stand side by side (E010). SAV does not support it as a second site.
   - **Not confirmed:** the two-minute forecast from neighbours (E011 corrected, 4.8%, -0.3 to 8.2) and a drift towards their depth (failed in E017).
   - **What a neighbour tells about a whale's next two minutes is the course that whales there had already kept** (E017, post hoc, partial r +0.01, -0.03 to 0.06 beyond it).
+  - A current is too weak to give this course in 2017-2018 and an unlikely cause in 2019-2020 (E023).
+  - Dive starts and silences of one whale do not set off another's (E022).
   - Reactions to single clicks and pauses: none seen, but the test is blunt (E007 corrected, inconclusive).
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
 
@@ -269,6 +271,15 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - Artefact on the way: the noise step near 340 to 416 s makes several whales "start" together. A rule on the noise removes it.
 - Together with E014 to E017: whales on these recorders share the hour, the course and the depth, but not the moment.
 - Branch `claude/adeon-dive-starts`, page `theories/failed/dive-follow.md`.
+
+### E023 Could an ocean current carry the whales on their common course? (2026-12-22, plan frozen in 1daea7b4, scored 15:25 UTC, final)
+
+- Currents of the HYCOM reanalysis at the four recorders, 1,607 moments of 1994-2015. Drifting whales take the place of the real ones, 2,000 draws.
+- **By the plan ruled out in both seasons:** 99% of draws below +0.039 against +0.422 (2017-2018, 9%) and below +0.073 against +0.173 (2019-2020, 42%). The limit was 50%.
+- **The plan was too kind.** It drew each day on its own, but currents last for weeks. With all days of a season from one year of the model, added after the score: 9% and 75%. So clear for 2017-2018, unlikely but not excluded for 2019-2020.
+- **Correction to E009:** the argument "stronger below 300 m than above" is withdrawn. In 2017-2018 the pairs above 300 m share +0.548.
+- Limits: a model, not a measurement, it ends before our recordings and misses eddies below 9 km.
+- Part of branch `claude/adeon-first-season`, section "Could the water carry them?".
 
 ### Housekeeping (2026-12-22)
 

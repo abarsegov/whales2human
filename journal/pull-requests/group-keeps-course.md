@@ -19,10 +19,11 @@ The progress bar is unchanged. The result shows how much of a recipient's moveme
 - **Why that is not enough:** simulated whales that ignore each other pass A in 4 of 100 runs if the group's course is fixed for the day, and in 40 to 64 if it drifts within hours or less.
 - **Exploratory:** given one course pooled from the older whales and the present neighbours, the neighbours give +0.013 (-0.030 to 0.056) in 1,297 forecasts on 54 station-days of three seasons.
 - **Test B failed:** neighbours' depth against the next movement up or down, +0.045 (-0.032 to 0.265), p = 0.26.
+- **Could a current do it?** `experiments/adeon/current-plan.md`, frozen before any current was read. Whales that only drift with the currents of an ocean model (HYCOM, 1994-2015) share less than +0.039 in 99% of draws in 2017-2018 (9% of the whales' value) and less than +0.073 in 2019-2020 (42%). The plan allowed 50%. A stricter draw added after the score gives 9% and 75%, so for 2019-2020 a current is unlikely, not excluded. We withdraw our earlier argument from depth, which the new season does not support.
 - **Weakest point:** one site. SAV failed the entry rule and WIL gave ten pair-minutes. The older whales can include the recipient itself.
 - **Data:** `season-windows.csv`, `season-pairs.csv`, `season-minutes.csv`, `season-forecasts.csv`, `season-dives.csv`. `python3 season_tables.py replay` scores them without the audio. `season-files.csv` has SHA-256 of the 396 audio files.
-- **Sources:** SADEON in SOURCES.md. No audio included.
-- **Replay:** `experiments/README.md#neighbours-and-the-course-of-the-group`. No manual step.
+- **Sources:** SADEON and SHYCOM in SOURCES.md. No audio included.
+- **Replay:** `experiments/README.md#neighbours-and-the-course-of-the-group` and `#an-ocean-current-instead-of-whales`. No manual step.
 
 ## Before requesting review
 
