@@ -1,0 +1,16 @@
+synthetic feature checks passed
+seed replicates 464931 120
+case ms pass unsupported failures rate lower upper median-min-date-n median-total-n
+three 0 0 0 0 0.0 0.0 0.031019 639.0 2028.0
+three 2 0 0 0 0.0 0.0 0.031019 640.0 2029.0
+three 4 0 0 0 0.0 0.0 0.031019 640.0 2029.5
+three 8 0 0 0 0.0 0.0 0.031019 639.0 2027.5
+nine 0 0 0 0 0.0 0.0 0.031019 608.5 6083.5
+nine 2 0 0 0 0.0 0.0 0.031019 610.0 6071.5
+nine 4 0 0 0 0.0 0.0 0.031019 610.0 6092.5
+nine 8 0 0 0 0.0 0.0 0.031019 610.0 6081.0
+uneven 0 0 120 0 0.0 0.0 0.031019 0.0 69.0
+uneven 2 0 120 0 0.0 0.0 0.031019 0.0 67.0
+uneven 4 0 120 0 0.0 0.0 0.031019 0.0 70.0
+uneven 8 0 120 0 0.0 0.0 0.031019 0.0 70.5
+ordinary sensitivity gate False
