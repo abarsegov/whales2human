@@ -1,0 +1,13 @@
+1000 sets of four, pulse denominator 4000 per level and group
+overlap independent agreement 4/4
+background either 0 split 0
++0.04 recovered 651 split 95 correct sign 3123 sign and lag 3012 >=900 False
+-0.04 recovered 618 split 112 correct sign 3066 sign and lag 2938 >=900 False
++0.08 recovered 995 split 5 correct sign 3877 sign and lag 3866 >=900 True
+-0.08 recovered 992 split 3 correct sign 3876 sign and lag 3863 >=900 True
+earlier independent agreement 4/4
+background either 0 split 0
++0.04 recovered 888 split 13 correct sign 3674 sign and lag 3630 >=900 False
+-0.04 recovered 884 split 16 correct sign 3690 sign and lag 3622 >=900 False
++0.08 recovered 1000 split 0 correct sign 3987 sign and lag 3981 >=900 True
+-0.08 recovered 1000 split 0 correct sign 3979 sign and lag 3973 >=900 True
