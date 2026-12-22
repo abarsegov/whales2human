@@ -60,3 +60,8 @@ the own-call stratification. Recompute return flags directly from
 consecutive intervals, verify a second weighted estimator, and test
 edge conventions synthetically. A displaced cue can exploit broader
 encounter structure. No inference of silence, identity, hearing or cause.
+
+Before scoring, a code review flagged an ambiguity in the displaced
+comparisons. Conservatively require the same numerical support minima
+for each of the four displaced controls to issue a timing verdict.
+Report failures of the primary direction or effect size separately.

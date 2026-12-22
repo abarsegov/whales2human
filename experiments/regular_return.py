@@ -161,7 +161,8 @@ def compare(label, rows, include_own=True):
           sum(map(len, by_day.values())), end=" ")
     for flag in (True, False):
         arm = [r for r in retained if r.exposed == flag]
-        print(len(arm), sum(r.hit for r in arm), len({(r.tag, r.previous) for r in arm}), end=" ")
+        print(len(arm), sum(r.hit for r in arm), sum(not r.hit for r in arm),
+              len({(r.tag, r.previous) for r in arm}), end=" ")
     print()
     supported = (sum(r.exposed for r in retained) >= 20 and number >= 4
                  and sum(r.hit for r in retained) >= 10
@@ -208,7 +209,9 @@ def main(path, click_path):
     compare("no-jumps", [r for r in rows if r.tag not in CUTS])
     compare("no-near", [r for r in rows if not r.shared])
     compare("no-own-control", rows, False)
-    if not primary or not primary[1] or not all(others):
+    specific = all(x is not None and x[1] for x in others)
+    print("shift support", specific)
+    if not primary or not primary[1] or not specific:
         verdict = "inconclusive"
     elif primary[2] and all(primary[0] > x[0] for x in others):
         verdict = "candidate"
