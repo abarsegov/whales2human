@@ -1,0 +1,46 @@
+workbook 166 182 metadata times pulses residual True True True True
+workbook 552 620 metadata times pulses residual True True True True
+workbook 883 901 metadata times pulses residual True True True True
+workbook 1194 1203 metadata times pulses residual True True True True
+workbook 1206 1209 metadata times pulses residual True True True True
+equal positive non-sentinel tiny 7 of 7
+equal positive non-sentinel remaining 3 of 20
+selected rows 3185 short gaps 61 calls by multiplicity [(1, 26), (2, 9), (3, 2), (5, 1), (6, 1)]
+short calls per day [('2014-04-24', 1), ('2015-03-02', 21), ('2015-03-19', 3), ('2015-03-26', 6), ('2015-03-31', 3), ('2015-04-07', 2), ('2016-04-12', 2), ('2016-04-24', 1)]
+unique links / same originally / same on omission 37 1 26
+preserve mark times True
+S01 supported omit March 2 False
+ n / lost / added / different history 367 0 0 0
+ gain / shared n old new -0.008346805 367 -0.019655861 -0.008346805
+ altered or unshared tuples per day [('2015-03-02', 8), ('2015-03-31', 2)]
+S01 supported omit March 2 True
+ n / lost / added / different history 159 0 0 0
+ gain / shared n old new -0.002401319 159 -0.002204797 -0.002401319
+ altered or unshared tuples per day [('2015-03-31', 2)]
+all short omit March 2 False
+ n / lost / added / different history 371 0 4 0
+ gain / shared n old new -0.013594637 367 -0.019655861 -0.008346805
+ altered or unshared tuples per day [('2015-03-02', 12), ('2015-03-31', 2)]
+all short omit March 2 True
+ n / lost / added / different history 159 0 0 0
+ gain / shared n old new -0.002401319 159 -0.002204797 -0.002401319
+ altered or unshared tuples per day [('2015-03-31', 2)]
+range blocked by key with 23 positions
+preserve mark times False
+S01 supported omit March 2 False
+ n / lost / added / different history 367 0 0 0
+ gain / shared n old new -0.008346816 367 -0.019655861 -0.008346816
+ altered or unshared tuples per day [('2015-03-02', 8), ('2015-03-31', 2)]
+S01 supported omit March 2 True
+ n / lost / added / different history 159 0 0 0
+ gain / shared n old new -0.002401319 159 -0.002204797 -0.002401319
+ altered or unshared tuples per day [('2015-03-31', 2)]
+all short omit March 2 False
+ n / lost / added / different history 369 0 2 0
+ gain / shared n old new -0.008261965 367 -0.019655861 -0.008346816
+ altered or unshared tuples per day [('2015-03-02', 10), ('2015-03-31', 2)]
+all short omit March 2 True
+ n / lost / added / different history 159 0 0 0
+ gain / shared n old new -0.002401319 159 -0.002204797 -0.002401319
+ altered or unshared tuples per day [('2015-03-31', 2)]
+range blocked by key with 23 positions
