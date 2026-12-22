@@ -22,7 +22,8 @@ def roster(info, root, manifest):
     sheets, recordings, rejected = {}, set(), set()
     for line in manifest.read_text().splitlines():
         h, name = line.split()
-        path = root/name
+        assert Path(name).parent == Path("S04")
+        path = root/"S04"/Path(name).name
         if path.suffix == ".flac":
             recordings.add(path.stem)
             if path in paths.values():
