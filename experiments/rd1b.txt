@@ -1,0 +1,32 @@
+cue 166 166 short positions [3] deletion exact True duration minus sum us -1e-10 2.1
+gap 3 us 2.1000005 reference samples 0.25200006 larger than abs residuals True True
+cue 552 558 short positions [3, 4] deletion exact True duration minus sum us -1e-10 3.2
+gap 3 us 2.09999962 reference samples 0.2519999544 larger than abs residuals True False
+gap 4 us 1.09999928 reference samples 0.1319999136 larger than abs residuals True False
+cue 883 893 short positions [2] deletion exact True duration minus sum us 0.0 1.4
+gap 2 us 1.40000338 reference samples 0.1680004056 larger than abs residuals True True
+cue 1194 1207 short positions [2, 3] deletion exact True duration minus sum us 0.0 3.6
+gap 2 us 1.20000186 reference samples 0.1440002232 larger than abs residuals True False
+gap 3 us 2.39999645 reference samples 0.287999574 larger than abs residuals True False
+cue 1206 1219 short positions [2] deletion exact True duration minus sum us 0.0 2.8
+gap 2 us 2.79999949 reference samples 0.3359999388 larger than abs residuals True False
+hash verified 1501 Hz/channels [((44100, 1), 368), ((44100, 2), 26), ((48000, 2), 846), ((96000, 2), 42), ((120000, 2), 219)]
+length matches ordered / previous / next 218 0 0
+central length candidates 166 [1384]
+placement 166 1384 direct Hz/channels 120000 2
+pair 3 samples 0.25200006 indices 0 0 peak distance [0, 0]
+S19A marks 5 offset range samples [2, 1] min peak/median [35810616.74, 44607089.97]
+eligible True forward reversed rotated [[True, True], [False, False], [False, False]]
+S01 marks 5 offset range samples [1, 1] min peak/median [35810616.74, 44607089.97]
+eligible True forward reversed rotated [[True, True], [False, False], [False, False]]
+central length candidates 552 []
+central length candidates 883 []
+central length candidates 1194 [1119]
+placement 1194 1119 length only Hz/channels 48000 2
+S19A marks 5 offset range samples [118, 76] min peak/median [16.57, 16.62]
+eligible True forward reversed rotated [[False, False], [False, False], [False, False]]
+S01 marks 5 offset range samples [119, 76] min peak/median [16.57, 16.62]
+eligible True forward reversed rotated [[False, False], [False, False], [False, False]]
+central length candidates 1206 []
+secure direct placements [166]
+full sample or more among secure placements []
