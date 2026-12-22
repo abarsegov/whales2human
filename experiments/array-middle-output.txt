@@ -1,0 +1,28 @@
+early middle late start-only measurable-on-1 confirmed-on-1
+gap uses 295 1 228 0 231 128 124
+unique gaps 295 1 228 0 231 128 124
+histories >=3 59 0 52 0 52 28 27
+histories same competing track >=3 49
+middle multiplicity [(0, 3), (1, 2), (2, 2), (3, 7), (4, 24), (5, 21)]
+file n repeated early middle late
+5 4 0 3 0
+6 4 0 4 0
+7 4 0 3 0
+8 4 0 3 0
+9 7 0 7 0
+10 12 0 12 0
+11 3 0 3 0
+12 7 0 6 0
+13 1 0 1 0
+14 2 0 1 0
+16 1 0 1 0
+17 4 0 4 0
+18 6 0 4 0
+middle excess, omit range 0.881356 0.851064 0.90566
+first similar-path mark before decision 50 / 59
+seconds min q25 median q75 max 0.448667 0.482573 0.513688 0.605422 1.552125
+periods min q25 median q75 max 0.450591 0.490576 0.51325 0.622115 1.507324
+primary n far returns 59 38 21 gain -0.01786787
+fewer than 3 n far returns 7 5 5 gain 0.01379576
+no middle n far returns 3 2 3 gain 0.05993748
+repeated midpoint criterion True
