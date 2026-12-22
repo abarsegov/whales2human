@@ -40,6 +40,23 @@ With the recorded labels the nominal wearer range is 2.056–3.133 and the nine-
 
 Those are endpoint ranges across alternative assumptions. They are not new confidence intervals. No merge changed either width by more than the planned 10% or put over half the starts in one group. Each merge leaves eight connected groups. A more extreme check, treating all 20 scored tags as different whales, narrowed log widths by 32.1% and 37.7%. The 50 distinct omitted sets agreed between the two solvers within 0.000000054 log units.
 
+## WJ-06 · What if both the date and the whale matter?
+
+[Plan](https://github.com/abarsegov/whales2human/blob/9bc9b5964facdc7a6af95a22528533d08dd7e18a/experiments/joining-crossed-plan.md) · [Additional code](https://github.com/abarsegov/whales2human/blob/1151feec430a40e9938a87031f9ce8366da3ce24/experiments/joining_crossed.py) · [Full counts](wj6.txt)
+
+I added independent normal shifts to the log association by date and wearer, each with SD 0.3/√2. Two studies of the same design set the population mean first to the fitted log association and then to zero with the other coefficients refitted. Each row summarizes 1,000 synthetic repetitions on the same risk sets.
+
+| Generating mean | Wearer t | Connected t | Widest of four | Wilson 95% for widest |
+| --- | ---: | ---: | ---: | ---: |
+| Fitted, 0.9314 | 869 | 879 | 903 | 88.31–91.98% |
+| Zero | 876 | 885 | 906 | 88.63–92.26% |
+
+At the fitted mean, selection gained 3.4 percentage points over always using the wearer interval (paired Monte Carlo SE 0.57 points), still below the planned 93% floor. The mean log estimate missed the planted value by −0.0040. No fallback fits were needed in either world.
+
+With zero mean, the selected range was wholly positive 60 times (Wilson 4.69–7.65%, above the reference 2.5%) and wholly negative 34 times. Individual dates and wearers still vary around zero. This says nothing about how often a detector would find a response if every single whale had zero effect.
+
+The [revised PR](https://github.com/DenisSergeevitch/whales2human/pull/1688) now also reports a crossed simulation and calls the interval a sensitivity range. Our pinned inputs predate that revision. These are simulations on shared data and methods, with no additional field observations.
+
 ## Replay
 
 Run in this folder using the [input and environment instructions](joining-uncertainty.md#replay), including three pinned source files in U and S01 and S19A beneath D. Start with an empty cache, reuse only for an interrupted run with identical sources, inputs and environment. The last argument is the number of worker threads, each with single-threaded BLAS.
@@ -47,6 +64,7 @@ Run in this folder using the [input and environment instructions](joining-uncert
 ```sh
 python -I joining_identity.py "$U" "$D"
 python -I joining_coverage.py "$U" "$D" "$(mktemp -d)" 5
+python -I joining_crossed.py "$U" "$D" "$(mktemp -d)" 5
 ```
 
 The ID program independently prints and verifies the two SHA-256 digests and rejects altered synthetic bytes. This does not modify the separate checker in #1688. Both analyses import the pinned primary implementation. Credit to @Takexito for T-737, @vikzh for the interval methods and generator, and @RenatBogdanov for [the review](https://github.com/DenisSergeevitch/whales2human/pull/1688#pullrequestreview-6467806082). [S01](../SOURCES.md#s01-dominica-dialogues) by Sharma and colleagues provides dates. [S19A](../SOURCES.md#s19a-retagged-deployment) by Assayag, Gero, Paradise and Diamant uses Dominica Sperm Whale Project recordings. Same 14 previously used dates. No source rows included.

@@ -1,0 +1,48 @@
+panel original starts 959 exposed 262 b 0.931412 HR 2.53809
+date 14 SE 0.062694 t interval 2.21659 2.90622 deletion HR extremes 2.48211 2.66109
+normal date interval 2.24461 2.86994
+wearer 15 SE 0.098205 t interval 2.05604 3.13315 deletion HR extremes 2.45580 2.77270
+connected 9 SE 0.094202 t interval 2.04251 3.15391 deletion HR extremes 2.46404 2.77306
+component 0 starts 378 exposed 135 dates 2015-03-02 IDs 1 incl unknown False omit b 0.926212
+component 1 starts 303 exposed 56 dates 2015-03-19,2015-03-26,2015-03-31 IDs 4 incl unknown False omit b 1.019950
+component 2 starts 34 exposed 18 dates 2015-04-01,2015-04-07 IDs 2 incl unknown False omit b 0.903570
+component 3 starts 82 exposed 23 dates 2015-04-10,2016-05-13 IDs 2 incl unknown False omit b 0.901804
+component 4 starts 40 exposed 10 dates 2016-04-12 IDs 1 incl unknown True omit b 0.921350
+component 5 starts 73 exposed 14 dates 2014-04-16 IDs 2 incl unknown False omit b 0.914096
+component 6 starts 41 exposed 5 dates 2014-04-24,2016-05-12 IDs 1 incl unknown False omit b 0.939605
+component 7 starts 6 exposed 1 dates 2016-04-24 IDs 1 incl unknown False omit b 0.930511
+component 8 starts 2 exposed 0 dates 2014-04-29 IDs 1 incl unknown False omit b 0.931373
+largest 0.3942 descriptive flag False
+connected over wearer log width 1.03134 wider True
+second fit max abs error 5.38e-08
+constrained coefficients 0.00000000 -0.27035904 0.05505993 0.12862143 -0.21304338
+world 4 n 1000 bias -0.004023 SD 0.186980 fallbacks profile and grouped 0 0
+choices profile sandwich date wearer log [102, 1, 355, 542] ratio [102, 1, 355, 542]
+profile 621 Wilson 0.59052 0.65055 floor below includes .95 False width 0.313526 target below/above 181 198
+sandwich 783 Wilson 0.75639 0.80744 floor below includes .95 False width 0.497362 target below/above 100 117
+date_t 880 Wilson 0.85839 0.89870 floor below includes .95 False width 0.743849 target below/above 56 64
+wearer_t 869 Wilson 0.84667 0.88851 floor below includes .95 False width 0.755752 target below/above 57 74
+connected_t 879 Wilson 0.85732 0.89778 floor below includes .95 False width 0.801000 target below/above 55 66
+date_normal 854 Wilson 0.83076 0.87453 floor below includes .95 False width 0.674859 target below/above 65 81
+widest_log 903 Wilson 0.88308 0.91983 floor below includes .95 False width 0.776251 target below/above 46 51
+widest_ratio 903 Wilson 0.88308 0.91983 floor below includes .95 False width 0.776251 target below/above 46 51
+paired primary minus wearer 0.03400 MCSE 0.00573
+world 5 n 1000 bias 0.020122 SD 0.192079 fallbacks profile and grouped 0 0
+choices profile sandwich date wearer log [149, 1, 380, 470] ratio [146, 1, 382, 471]
+profile 683 Wilson 0.65351 0.71109 floor below includes .95 False width 0.381668 target below/above 194 123
+sandwich 794 Wilson 0.76783 0.81792 floor below includes .95 False width 0.520500 target below/above 127 79
+date_t 884 Wilson 0.86267 0.90239 floor below includes .95 False width 0.783668 target below/above 70 46
+wearer_t 876 Wilson 0.85412 0.89500 floor below includes .95 False width 0.793382 target below/above 72 52
+connected_t 885 Wilson 0.86374 0.90332 floor below includes .95 False width 0.837493 target below/above 73 42
+date_normal 861 Wilson 0.83817 0.88106 floor below includes .95 False width 0.710985 target below/above 83 56
+widest_log 906 Wilson 0.88633 0.92257 floor below includes .95 False width 0.821371 target below/above 60 34
+widest_ratio 906 Wilson 0.88633 0.92257 floor below includes .95 False width 0.821369 target below/above 60 34
+paired primary minus wearer 0.03000 MCSE 0.00540
+positive profile 194 of 1000 Wilson 0.170681 0.219661 includes .025 False
+positive sandwich 127 of 1000 Wilson 0.107780 0.149075 includes .025 False
+positive date_t 70 of 1000 Wilson 0.055776 0.087515 includes .025 False
+positive wearer_t 72 of 1000 Wilson 0.057564 0.089712 includes .025 False
+positive connected_t 73 of 1000 Wilson 0.058459 0.090809 includes .025 False
+positive date_normal 83 of 1000 Wilson 0.067455 0.101737 includes .025 False
+positive widest_log 60 of 1000 Wilson 0.046896 0.076471 includes .025 False
+positive widest_ratio 60 of 1000 Wilson 0.046896 0.076471 includes .025 False
