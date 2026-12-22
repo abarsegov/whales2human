@@ -1,0 +1,17 @@
+# GF-00 · Recover the 9 July Rockhopper interval on its original sample clock
+
+22 December 2026 · @abarsegov with OpenAI Codex
+
+[PR #1765](https://github.com/DenisSergeevitch/whales2human/pull/1765) by @ponikarovskii [flags a possible exchange](https://github.com/ponikarovskii/whales2human/blob/14a75d40973ad43a96814f4998e194ea820411a2/theories/current/gulf-codas.md) on 9 July 2018. I know the reported 0.846, 0.850 and 0.846 s delays, the differing gap patterns, the proposed two pulse spacings, the table rows (including a three-mark follower) and the surface/bottom alternative. The primary table failed the review's reliability requirement. The objective is an acoustic check on this selected example. It cannot replace expert recognition by ear. The [earlier S6 audit](https://github.com/abarsegov/whales2human/blob/5882e6cc34749232d97972831cb2c9aa9fcd8dad/experiments/rockhopper-window.md) used 7 July, a different day on the same deployment, which might include the same animals. No independence claim.
+
+## Before decoding
+
+Use the [public hourly FLAC](https://storage.googleapis.com/noaa-passive-bioacoustic/boem/audio/boem_ngomexpam/rockhopper/dep01_s6/audio/80670GOMEX01_197K_S06_RH401_20180709_105500Z.flac) credited to BOEM, Cornell University and Woods Hole Oceanographic Institution. 2023. Audio data from the assessment of ocean ambient sound levels in the northern Gulf of Mexico, [NOAA NCEI](https://doi.org/10.25921/5zsb-7z22). Holger Klinck, Dimitri Ponirakis, Peter Dugan and Aaron Rice are named on [the source entry](https://github.com/ponikarovskii/whales2human/blob/14a75d40973ad43a96814f4998e194ea820411a2/SOURCES.md#srhgom-gulf-rockhopper-recordings). Accessed 22 December 2026. Credit to the recording teams. No waveform or location for redistribution.
+
+I checked the object headers, its first 4,096 bytes and [the PR manifest](https://github.com/ponikarovskii/whales2human/blob/14a75d40973ad43a96814f4998e194ea820411a2/experiments/gulf-codas-sources.csv) before writing this plan. Filename gives start 2018-07-09 10:55:00 UTC. Generation 1677779739290458, size 1,331,322,237 bytes, ETag 2356ee327d50caf3be6a8ca63e5a2a25, matching the manifest's MD5 string. No independent download or hash of the entire hour. Header gives 197,368 Hz mono, 24 bit, 710,516,698 samples, fixed blocks of 1,152. Record times are relative to the file. Absolute clock error unknown.
+
+## Check
+
+Recover [262,310) seconds, 10:59:22 through just before 11:00:10. This surrounds the reported 41 s by three and four seconds. Reuse the [July 7 extraction](https://github.com/abarsegov/whales2human/blob/5882e6cc34749232d97972831cb2c9aa9fcd8dad/experiments/rockhopper_access.py), adjusting object, frame numbers and byte allowance. Locate the two boundary frames by interpolation in byte space and matching the fixed frame marker plus three-byte frame number. Include eight extra blocks at each end and fetch only bounded ranges, checking every range response against the object identity. Limit each range to 26 MB and total fetched bytes to 28 MB in a fresh run.
+
+Accept sample alignment only if all intervening frame numbers are consecutive, libsndfile and FFmpeg starting five blocks apart agree on every one of 9,473,664 retained int32 samples and the low eight bits are zero. Verify lengths and report SHA-256 of the compressed span and aligned PCM. Stop and log disagreement or unavailable data. No timing, pulse grouping or echo score in this step. Freeze the waveform test separately before examining scores.
