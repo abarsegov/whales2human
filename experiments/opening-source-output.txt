@@ -1,0 +1,28 @@
+S19A source rows [1657]
+S81A source rows [1683]
+same codaNUM2018 True
+source n local-role coda-key offset-us first-gap-us duration-residual-us
+S01 20 2 - 0.0 4.0 0.0
+S19A 20 2 6612 0.0 4.0 0.0
+S81A 20 2 6612 0.0 4.0 0.0
+S01 S19A max gap & mark differences us, gaps within 1 us 0.0 0.0 True
+S01 S81A max gap & mark differences us, gaps within 1 us 0.0 0.0 True
+S19A S81A max gap & mark differences us, gaps within 1 us 0.0 0.0 True
+verified 1501 sample rates [(44100, 394), (48000, 846), (96000, 42), (120000, 219)]
+Hz interval-us 4us-in-samples 44100 22.6757 0.1764
+Hz interval-us 4us-in-samples 48000 20.8333 0.192
+Hz interval-us 4us-in-samples 96000 10.4167 0.384
+Hz interval-us 4us-in-samples 120000 8.3333 0.48
+length matches with duration / summed gaps 218 215
+sequence matches, regular, any channel (forward, reverse, cycle), 2+ forward only 218 150 144 1 1 138
+S01 n distinct at >1ms 19
+S01 duration center length hits []
+S01 gaps center length hits []
+S19A n distinct at >1ms 19
+S19A duration center length hits []
+S19A gaps center length hits []
+S81A n distinct at >1ms 19
+S81A duration center length hits []
+S81A gaps center length hits []
+unique placements, clips 0 0
+two-channel exclusive leads 0
