@@ -1,4 +1,4 @@
-<!-- Title: [NEW] Hunting whales share a depth and drift towards their neighbours' -->
+<!-- Title: [NEW] Hunting whales share a depth and drift towards the depth of their neighbours -->
 Builds on the shared-course PR. Please review that one first. The diff shows both until it is merged.
 
 ## One claim
