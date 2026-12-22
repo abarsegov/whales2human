@@ -1,0 +1,35 @@
+source replay 28790 [5, 5, 5, 6, 6, 4, 5, 4, 5, 6, 6, 6, 6, 6, 3, 5, 5, 7, 4, 7, 5, 1]
+scramble invariant {'chains': 78, 'retained': 7042, 'adjacent': 6739, 'in_file': 6509, 'in_range': 5992, 'with_rival': 5952}
+rival latest cut 0.7 pass target, previous, rival, all 3155 3174 3036 1428 / 5952
+pooled hits 1377 165 delta 0.848739 median abs ms 0.125 7.10417 mean abs ms 0.53563 8.98442
+channel-1 sign agrees own/rival 0.98529 0.98249
+file, constructed, scored, own hit, rival hit, own only, rival only
+1 151 0 0 0 0 0
+2 228 13 11 4 7 0
+3 361 114 110 0 110 0
+4 350 70 68 0 68 0
+5 359 86 86 0 86 0
+6 293 169 164 38 128 2
+7 261 32 32 0 32 0
+8 221 59 58 0 58 0
+9 363 203 200 13 189 2
+10 436 134 125 24 101 0
+11 362 55 55 18 37 0
+12 361 124 120 26 94 0
+13 357 132 126 20 108 2
+14 398 121 113 13 100 0
+15 179 11 11 0 11 0
+16 211 27 27 0 27 0
+17 392 75 68 9 59 0
+18 249 3 3 0 3 0
+19 181 0 0 0 0 0
+20 239 0 0 0 0 0
+equal-minute rates 0.963553 0.105724 difference 0.857829 positive 16 / 16 omit range 0.848351 0.87912
+minutes coverage hit advantage signs omission pooled True True True True True True True
+rival closest age cut 0.7 pass target, previous, rival, all 3155 3174 3070 1486 / 5952
+pooled hits 1434 177 delta 0.845895 median abs ms 0.125 7.02083 mean abs ms 0.62724 8.95945
+channel-1 sign agrees own/rival 0.98721 0.97914
+rival latest cut 0.85 pass target, previous, rival, all 1122 1134 1005 121 / 5952
+pooled hits 118 22 delta 0.793388 median abs ms 0.10417 4.6875 mean abs ms 0.16908 6.8886
+channel-1 sign agrees own/rival 1.0 1.0
+pass True

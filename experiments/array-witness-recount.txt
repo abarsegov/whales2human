@@ -1,0 +1,5 @@
+recent pairs 5992 constructed 5952
+0.7 scored 1428 hits [1377, 165] pooled rates [0.964286 0.115546] median errors [0.125   7.10417] qualified 16 equal-minute rates [0.963553 0.105724]
+0.85 scored 121 hits [118, 22] pooled rates [0.975207 0.181818] median errors [0.10417 4.6875 ] qualified 5 equal-minute rates [0.985714 0.206061]
+age pairs 5992 constructed 5952
+0.7 scored 1486 hits [1434, 177] pooled rates [0.965007 0.119112] median errors [0.125   7.02083] qualified 16 equal-minute rates [0.971438 0.11351 ]

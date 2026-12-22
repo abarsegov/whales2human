@@ -1,0 +1,38 @@
+detections early, omitted 17437 11353
+== Sources told apart by the delays to 4 and 5 alone, chains of 25 or more clicks
+  at the same moment and at least 1 ms apart: median 5, mostly 3 to 6, at most 7
+  gaps between their clicks: 1% under 0.4 s, 11% to 0.8, 44% to 1.2, 45% longer
+same on old and updated source, scramble invariant {'chains': 63, 'retained': 6246, 'adjacent': 6183, 'in_file': 5970, 'in_range': 5515, 'with_rival': 5485}
+rival latest cut 0.7 pass target, previous, rival, all 3147 3164 2986 1429 / 5485
+pooled hits 1378 165 delta 0.848845 median abs ms 0.125 7.10417 mean abs ms 0.53538 8.97994
+channel-1 sign agrees own/rival 0.9853 0.98251
+file, constructed, scored, own hit, rival hit, own only, rival only
+1 151 0 0 0 0 0
+2 228 13 11 4 7 0
+3 361 114 110 0 110 0
+4 350 70 68 0 68 0
+5 359 86 86 0 86 0
+6 293 169 164 38 128 2
+7 261 32 32 0 32 0
+8 221 59 58 0 58 0
+9 363 203 200 13 189 2
+10 436 134 125 24 101 0
+11 362 55 55 18 37 0
+12 361 124 120 26 94 0
+13 357 132 126 20 108 2
+14 398 121 113 13 100 0
+15 179 11 11 0 11 0
+16 211 27 27 0 27 0
+17 392 75 68 9 59 0
+18 202 4 4 0 4 0
+19 0 0 0 0 0 0
+20 0 0 0 0 0 0
+equal-minute rates 0.963553 0.105724 difference 0.857829 positive 16 / 16 omit range 0.848351 0.87912
+minutes coverage hit advantage signs omission pooled True True True True True True True
+rival closest age cut 0.7 pass target, previous, rival, all 3147 3164 3019 1486 / 5485
+pooled hits 1434 177 delta 0.845895 median abs ms 0.125 7.02083 mean abs ms 0.62724 8.95945
+channel-1 sign agrees own/rival 0.98721 0.97914
+rival latest cut 0.85 pass target, previous, rival, all 1121 1133 1001 121 / 5485
+pooled hits 118 22 delta 0.793388 median abs ms 0.10417 4.6875 mean abs ms 0.16908 6.8886
+channel-1 sign agrees own/rival 1.0 1.0
+sensitivity pass True
