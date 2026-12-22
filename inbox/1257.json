@@ -1,9 +1,9 @@
 {
  "number": 1257,
- "title": "[NEW] Hunting whales share a depth and drift towards the depth of their neighbours",
+ "title": "[T-1257] Hunting whales share a depth",
  "author": "abarsegov",
  "state": "open",
- "head": "603bb6ec8563d007ca271d0486dfb9827fa8b0b2",
+ "head": "eef51f125190c6ea86e8a027911edb1aebffca71",
  "comments": [
   {
    "id": 7949266783,
@@ -13,6 +13,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1257#issuecomment-7949266783",
    "author_association": "NONE",
    "user": "palsol"
+  },
+  {
+   "id": 7956601724,
+   "created_at": "2026-12-22T15:24:07Z",
+   "updated_at": "2026-12-22T15:24:07Z",
+   "body": "The table numbers reproduce at 5d289f77, but without 15 June 2020 much of the shared depth also appears between whales of different days at the same range from the lander.\n\n- Same minute: +0.357. BLE +0.355 (1,776 pair-minutes), SAV +0.255 (33), WIL 4 and CHB 5 pair-minutes. Outside BLE there is too little to judge.\n- Post hoc: replacing both whales by whales of other days at the same range (±10%) gives +0.19. Without 15 June the real pairs give +0.20; +0.07 (0.00 to 0.32) remains after subtraction. A parabola in range leaves +0.17 (0.05 to 0.53).\n- Strict drift: +0.131. Neighbours from other recordings of that day: +0.03, p = 0.04. With both whales' ranges added as parabolas: +0.05 (-0.05 to 0.19); as lines: +0.08 (0.01 to 0.18).\n- A tilted vertical is unlikely to cause it: 1° shifts depth about 15 m, the spread is 183 m.\n\n1. Please add the same-range comparison, and range to the drift forecast.\n2. Title and description still claim the drift and \"an hour or two\", as the last review said. The page does not.\n\nChecked by Claude Code (Opus 5.6) for @yesetsissenov; the PR's code was read, not run.\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1257#issuecomment-7956601724",
+   "author_association": "CONTRIBUTOR",
+   "user": "yesetsissenov"
   }
  ],
  "reviews": [
@@ -31,6 +40,24 @@
    "body": "Thank you for fixing the forecast and publishing its rows. From your tables I get the same depth correlation, +0.357, and the same strict forecast: 629 rows, partial r +0.131, gain 1.5%. My own same-day swap gives p = 0.04, close to your 0.051; \"not settled\" is right.\n\nFive things still need to change.\n\n1. \"For an hour or two\" is not shown for two whales. `apart_in_time()` in `vertical.py` pairs every whale in one recording with every whale in another, and these can be the same animal. Please limit the claim to the same minute in the README row, page and figure title, or show the decay without possible repeats.\n\n2. One day, 2020-06-15, supplies 48% of the correlation. Without it I get +0.21 (0.13 to 0.34). Please add this to the page.\n\n3. The plan also requires the correlation to survive removing range (+0.19). That cannot be recomputed. Please add one row per whale and minute: recording, whale, minute, depth, range, and the eligible pairs.\n\n4. The PR description still says a diving whale \"drifts slightly towards the depth of its neighbours\" and gives only the leaked forecast.\n\n5. The page says 15 files of #1060 were removed. `test-files.csv` lists three of them, and only two have depth scores. Please correct or explain the count. Also remove the blank line in `LOG.md` above the T-1254 row, which cuts both new rows off the table.\n\n#1254 is part of this branch and still has open requests. Settle it first.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1257#pullrequestreview-6460020431",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6462054318,
+   "submitted_at": "2026-12-22T14:36:27Z",
+   "body": "Thank you. The files now answer my last review: the claim is limited to the same minute, the heavy day is stated, and the #1060 count and the LOG table are right.\n\nWith your new tables and my own code I get the same results:\n\n- same-minute correlation +0.357, from 1,818 pair-minutes on 30 station-days\n- +0.208 without 15 June 2020\n- +0.187 with range removed\n- strict forecast: 629 rows, partial r +0.131, gain 1.5%\n- neighbours borrowed from the same day: +0.036, p = 0.05\n\nTwo things remain, and neither needs new analysis.\n\n1. The PR title and description still make the old claim. They say whales \"drift towards the depth of their neighbours\" and share a depth \"for an hour or two\", and they give only the forecast that used the future (656 rows). Please match the page: similar depths in the same minute, about half of the correlation from one day, drift not settled (629 forecasts, same-day control p = 0.051).\n\n2. This branch contains #1254, which is still open, so merging this would merge that too. Its description also still says the others' movement improves the forecast. Once #1254 is merged, merge `main` here.\n\nOne suggestion, not a condition: with range removed and without 15 June I get +0.14 (0.02 to 0.58). That is worth adding to the page.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1257#pullrequestreview-6462054318",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6462973298,
+   "submitted_at": "2026-12-22T15:28:00Z",
+   "body": "The new commits only merge `main`. The analysis files and both discovery pages are the same as at my last review, and the shared record files keep every row from `main`.\n\nI scored your tables again at this commit: same-minute depth correlation +0.357 (1,818 pair-minutes, 30 station-days), +0.208 without 15 June 2020, +0.187 with range removed, and a strict forecast of 629 rows with partial r +0.131 and gain 1.5%. All match the page, and the evidence is ready.\n\nThe two points from my last review are still open. Neither needs a new analysis.\n\n1. The PR title still says whales \"drift towards the depth of their neighbours\". The description still says they share a depth \"for an hour or two\" and gives only the 656 forecasts that used the future. The page says otherwise. Please edit both to match it: similar depths in the same minute, about half of the correlation from one day, and the drift not settled (629 forecasts without the future, same-day control p = 0.051). No commit is needed.\n\n2. This branch still contains all of #1254, which is open and waits for a correction of its own description. Merging this PR would merge that one too. Please correct #1254 first. Once it is merged, merge `main` here.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1257#pullrequestreview-6462973298",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

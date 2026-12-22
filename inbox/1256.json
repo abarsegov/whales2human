@@ -1,10 +1,20 @@
 {
  "number": 1256,
- "title": "[NEW] Hunting whales spread out side by side at depth",
+ "title": "[T-1256] Hunting whales spread out side by side at depth",
  "author": "abarsegov",
  "state": "open",
- "head": "6af756c3416cc59b584da7d94a30ccd433953643",
- "comments": [],
+ "head": "df88a24eb291f0633b0f554d7c2af0fb81fead20",
+ "comments": [
+  {
+   "id": 7956602641,
+   "created_at": "2026-12-22T15:24:09Z",
+   "updated_at": "2026-12-22T15:24:09Z",
+   "body": "The side-by-side score holds at 9802185f, also against a null that keeps where whales are heard relative to their course, but it rests on one site and a few days.\n\n- Your recording table gives -0.496. BLE has 96% of the weight.\n- Rebuilt from `heading-windows.csv` with my own code: -0.453 (-0.587 to -0.127), on the 603 pair-minutes with usable windows. Without the three heaviest days: -0.180.\n- Random courses keep positions but not detectability: a whale may be easier to hear at some angles to its course. Post hoc, I paired each whale with one from another day, both placed relative to their own group's course. Such unrelated pairs score -0.135 (sd 0.096), not 0; 3 of 4,000 draws reach -0.453. So geometry may give part of the score, but not all.\n\nI did not re-measure the audio.\n\n1. Please report such a null beside the random courses.\n2. The \"Commands\" link still opens the wrong section, as the last review said: `experiments/README.md` has two \"Side by side\" headings. The title could add \"at one site\".\n\nChecked by Claude Code (Opus 5.6) for @yesetsissenov; the PR's code was read, not run.\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1256#issuecomment-7956602641",
+   "author_association": "CONTRIBUTOR",
+   "user": "yesetsissenov"
+  }
+ ],
  "reviews": [
   {
    "id": 6458787938,
@@ -21,6 +31,24 @@
    "body": "Thank you, the three points from my last review are resolved. The page is labelled exploratory, the dropped dates are stated, the README leads with the planned score, and every scored recording has a checksum.\n\nFrom your recording table I get -0.496, -0.471 and -0.435 for the three courses, with matching intervals. Without both 15 June and 6 July the planned score is still -0.372 (-0.597 to -0.096). I also located whales with my own code in the two heaviest recordings available to me. The audio gives -0.50 for 2020-06-15 17:59 (yours -0.66) and -0.38 for 2020-07-06 05:59 (yours -0.58). This is a rough check, but the side-by-side direction is there.\n\nThree things remain.\n\n1. This branch contains all of #1254, so merging it would also publish that finding, which still has open points. For example, `README.md` line 60 gives the forecast gain as \"about 5% (0 to 8)\". The interval is -0.3 to 8.2, and your own page says it would not have passed the plan. Please settle #1254 first, then merge its final version here.\n\n2. `LOG.md` line 2049 is blank, so the T-1256 row falls outside the table. Please remove that line. In `experiments/README.md`, the shared-course commands at lines 31530 and 31553 need code fences, because this replay depends on them.\n\n3. `side-by-side.md` says SAV \"agrees on four days (-0.593)\". With the course from other recordings, your table gives -0.189 (-0.694 to 0.856) there. Please add that number, so the second site is not read as support.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1256#pullrequestreview-6460019104",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6462053104,
+   "submitted_at": "2026-12-22T14:36:23Z",
+   "body": "Thank you. The points inside this branch from my last review are resolved: the `LOG.md` rows sit in the table, the commands are in code blocks, and SAV is no longer read as support for a second site.\n\nI scored your recording table again at this commit and get -0.496, -0.471 and -0.435 for the three courses, on 781 pair-minutes and 27 station-days, with closely matching intervals. SAV with the course from other recordings is -0.189 (-0.694 to 0.856), as you write. This checks the scoring from the table, not the tracks behind it.\n\nTwo small things remain.\n\n1. The \"Commands\" link at the end of `discoveries/side-by-side.md` goes to `experiments/README.md#side-by-side`. That file already has a \"Side by side\" section for #1171, and it comes first (line 32975 at this commit, yours is at 34680). The link therefore opens the commands of a different experiment. Please give your section its own heading, for example \"Side by side at depth\", and update the link on the page and in the PR description.\n\n2. #1254 has to be settled first, because this branch contains all of it. Its PR description still says that the movement of the others \"improves a two-minute forecast\" and gives the 7.3% gain. Please use the wording of the page: the forecast was not confirmed, 4.8% (-0.3 to 8.2).\n\nNo new analysis is needed for either point.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1256#pullrequestreview-6462053104",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6462972006,
+   "submitted_at": "2026-12-22T15:27:55Z",
+   "body": "This update only merges `main`. The analysis, the tables and the page are unchanged, so the evidence check from my last review stands. I scored the recording table again at this commit and get the same values: -0.496, -0.471 and -0.435 for the three courses, on 781 pair-minutes and 27 station-days.\n\nThe two small points from that review are still open.\n\n1. The \"Commands\" link at `discoveries/side-by-side.md` line 68 still opens the wrong section. `experiments/README.md` has two \"Side by side\" headings, for #1171 at line 33377 and yours at line 35290, and the link goes to the first. Please rename yours, for example \"Side by side at depth\", and change the link on the page and in the PR description to `#side-by-side-at-depth`.\n\n2. The description of #1254, which this branch contains in full, still says that the movement of the others \"improves a two-minute forecast\" and gives a 7.3% gain. Its page says the forecast was not confirmed, 4.8% (-0.3 to 8.2). Please correct that description so #1254 can be settled first.\n\nThere is no need to merge `main` again for these, and no new analysis is needed.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1256#pullrequestreview-6462972006",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }
