@@ -1,0 +1,48 @@
+42 tables, 26 calendar dates, 101428 clicks, all hashes match
+266 codas 142 bouts in 18 dates
+stage | bouts pairs dates
+prior click | 62 163 12
+other direction | 36 87 6
+regular before | 16 22 2
+track extends | 14 17 2
+regular after | 2 2 2
+within cap | 2 2 2
+case recording bout_s first_raw_index pre_raw_n regular_pre(prefix/full) age_s sep_ms post_clicks regular_post full_score log_change_with_prefix edge
+eligible 2017-09-04-98 1697.62126 3514 25 11/11 0.468 1.263 8 4 +nan +nan False
+eligible 2017-09-04-98 2652.68996 7193 19 10/10 7.146 10.541 0 0 +nan +nan False
+eligible 2017-09-04-98 2652.68996 7208 21 11/11 0.350 9.872 4 0 +nan +nan False
+short 2017-09-04-98 2652.68996 7270 9 8/8 1.146 10.515 9 4 +nan +nan False
+eligible 2017-09-04-98 3967.08244 12048 51 13/13 1.045 3.175 12 4 +nan +nan False
+eligible 2017-09-04-98 4350.41700 15190 43 14/14 2.492 2.400 0 0 +nan +nan False
+short 2017-09-04-98 4350.41700 15456 9 8/8 0.973 1.039 2 0 +nan +nan False
+eligible 2017-09-04-98 4539.92402 16050 62 13/13 0.225 26.256 0 0 +nan +nan False
+short 2017-09-04-98 4539.92402 16411 15 11/13 2.419 25.902 11 7 +nan +nan False
+short 2017-09-04-98 4819.35340 17963 16 8/8 0.329 20.859 1 0 +nan +nan False
+eligible 2017-09-04-98 4996.92068 18472 95 10/10 0.971 1.486 3 1 +nan +nan False
+eligible 2017-09-04-98 4996.92068 18790 54 11/12 0.582 2.237 2 0 +nan +nan False
+eligible 2017-09-04-98 5143.67736 19913 37 15/15 0.029 1.700 5 0 +nan +nan False
+eligible 2017-09-04-98 5581.62976 22391 125 8/8 1.221 1.248 2 0 +nan +nan False
+eligible 2017-09-04-98 5747.96998 23473 39 8/8 5.889 6.615 0 0 +nan +nan False
+eligible 2017-09-04-98 6395.84676 26340 73 11/11 2.707 25.008 6 1 +nan +nan False
+eligible 2017-09-04-98 6395.84676 26422 32 17/18 0.650 26.042 23 18 -0.04466 -0.03967 False
+eligible 2017-09-04-98 6807.91766 28128 19 9/9 0.531 1.496 4 3 +nan +nan False
+eligible 2017-09-04-98 6965.45292 28928 138 13/13 3.412 24.445 11 7 +nan +nan False
+eligible 2017-09-04-98 6965.45292 28970 25 9/9 9.233 24.322 0 0 +nan +nan False
+short 2017-10-02-196 765.51784 1015 13 10/10 0.503 3.332 1 0 +nan +nan False
+eligible 2017-10-02-196 1101.21862 1335 31 16/16 0.626 8.075 4 1 +nan +nan False
+short 2017-10-02-196 1394.03198 1819 16 12/12 0.870 18.495 0 0 +nan +nan False
+short 2017-10-02-196 1875.46622 2725 10 9/9 0.337 33.903 14 13 +0.02650 +0.02650 False
+short 2017-10-02-196 1941.72794 2823 14 10/10 0.384 34.416 5 4 +nan +nan False
+prefix stage | bouts pairs dates
+eligible | 13 17 2
+any post | 10 12 2
+regular post | 1 1 1
+within cap | 1 1 1
+also scored | 1 1 1
+prefix only | 13 16 2
+scored only | 1 1 1
+no floor | 18 25 2
+age <=2s | 10 11 2
+gap >=2ms | 9 12 2
+additional bouts 12 shortfall 58 at least half False
+additional without floor 16
