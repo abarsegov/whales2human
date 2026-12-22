@@ -1,0 +1,29 @@
+baseline 10 m 12 median absolute lag 3.57
+bounded starts 75 by date {'061': 13, '078': 15, '090': 14, '091': 16, '119': 17} unbounded {}
+comparisons 294 excluded 282 closest excluded bound (s) 141.83
+inside 12 uncertain cutoff 0 multiple candidates 0
+selected forced 12 potential losses 0 potential additions 0 unknown selected 0
+certified unchanged True
+selected with bounds 12 max possible absolute lag (s) 32.74
+certified signs 6 certified <=3 decisions 3
+witness 119 3s 0 x y (m) -2.440725477416564 -2.4756201989549163
+witness 119 10s 0 x y (m) -2.440725477416564 -1.6716367077001033
+witness 119 10s 1 x y (m) -2.440725477416564 -2.4756201989549163
+119 vectors 41 38 same sign 1 same <=3 1 count <=3 0 0 count <=10 0 1
+witness 061 3s 0 x y (m) 2.3888782234102592 -2.488070550405032
+witness 061 3s 3 x y (m) -2.4667611724462426 -1.5984073164161205
+witness 061 10s 3 x y (m) -2.4667611724462426 -2.488070550405032
+061 vectors 146 155 same sign 2 same <=3 1 count <=3 0 3 count <=10 3 3
+SD range 6.601767 7.579083
+witness 090 3s 0 x y (m) 2.248474553186177 -2.455594934150987
+witness 090 3s 4 x y (m) -2.4967919743353137 -1.673400994861397
+witness 090 10s 4 x y (m) -2.4967919743353137 -2.455594934150987
+090 vectors 171 125 same sign 1 same <=3 0 count <=3 0 4 count <=10 4 4
+SD range 1.273774 2.264766
+witness 091 3s 0 x y (m) -2.490711870448857 -2.4999989819275594
+witness 091 3s 2 x y (m) 2.202907946312748 -2.4999989819275594
+witness 091 10s 0 x y (m) -2.490711870448857 1.6712918641796952
+witness 091 10s 2 x y (m) -2.490711870448857 -2.4999989819275594
+091 vectors 139 125 same sign 3 same <=3 1 count <=3 0 2 count <=10 0 2
+SD range 11.798729 12.884616
+totals: same sign, same <=3, <=3 range, <=10 range 7 3 0 9 7 10
