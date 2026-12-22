@@ -1,0 +1,25 @@
+NOAA 500000 (30000000, 6) detector e410175582
+fit 350.80 ms at 20s, +0.270 ms/s
+pairs 21 span-s 33.248 5s bins 5 support True
+band shifts -600:2 -500:3 -400:3 -300:3 -200:5 -100:4 +100:4 +200:6 +300:4 +400:3 +500:4 +600:3
+inlier time:lag 19.8576:352.220 19.9886:351.580 20.0726:352.180 20.3241:351.720 22.7967:352.340 23.8808:351.200 23.9387:351.020 24.0294:351.240 32.5668:353.800 32.7020:354.700 33.2079:353.500 33.3806:353.460 33.5383:353.640 37.7398:355.360 37.9473:355.420 38.1210:356.100 38.2132:355.600 38.2817:356.140 38.5997:355.580 52.9867:360.720 53.1058:361.080
+drop each occupied fit bin, range at 10,14,29 s 348.000..349.500 349.080..350.340 353.130..353.750
+unique later-path clicks predicted 8 / 12 sham min/median/max 0 0.0 1 tying or beating 0 /40
+control 2411.2878 2411.6369 within 3 tight 2 outside from early / to late 0 0 qualifies True
+  2411.28778 -> 2411.63686  lag 349.080  error +0.632  sensors -21.604/-19.505 inside hit
+  2411.56642 -> 2411.91582  lag 349.400  error +0.877  sensors -21.598/-19.516 inside hit
+  2411.79230 -> 2412.14148  lag 349.180  error +0.596  sensors -21.594/-19.516 inside hit
+join 2410.4214 2411.2878 within 0 tight 0 outside from early / to late 3 3 qualifies False
+  2410.07238 -> 2410.42144  lag 349.060  error +0.940  sensors -21.904/-19.518 outside hit
+  2410.31340 -> 2410.66274  lag 349.340  error +1.155  sensors -21.660/-19.518 outside hit
+  2410.54402 -> 2410.89308  lag 349.060  error +0.813  sensors -21.075/-19.525 outside hit
+  2411.28778 -> 2411.63686  lag 349.080  error +0.632  sensors -21.604/-19.505 outside hit
+  2411.56642 -> 2411.91582  lag 349.400  error +0.877  sensors -21.598/-19.516 outside hit
+  2411.79230 -> 2412.14148  lag 349.180  error +0.596  sensors -21.594/-19.516 outside hit
+join 2413.9107 2414.2608 within 2 tight 0 outside from early / to late 0 0 qualifies False
+  2413.91074 -> 2414.26084  lag 350.100  error +0.944  sensors -21.627/-19.607 inside hit
+  2414.18620 -> 2414.53646  lag 350.260  error +1.030  sensors -21.626/-19.582 inside hit
+join 2428.0574 2428.7562 within 0 tight 0 outside from early / to late 0 0 qualifies False
+  2428.39934 -> 2428.75620  lag 356.860  error +3.792  sensors -21.196/-19.610 inside miss
+  2428.57832 -> 2428.93314  lag 354.820  error +1.704  sensors -21.184/-19.600 inside miss
+  2428.73688 -> 2429.09194  lag 355.060  error +1.901  sensors -21.178/-19.610 inside miss
