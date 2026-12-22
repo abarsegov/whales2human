@@ -20,8 +20,8 @@ BRANCHES = {
     "claude/adeon-shared-depth": (1257, "claude/adeon-shared-heading"),
     "claude/adeon-first-season": (1522, "claude/adeon-shared-depth"),
     "claude/adeon-dive-starts": (1523, None),
-    "claude/compass-repair": (None, None),
-    "claude/tagged-course": (None, None),
+    "claude/compass-repair": (1613, None),
+    "claude/tagged-course": (1614, None),
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")
