@@ -1,0 +1,36 @@
+T-244 all manual 206 saving -0.02023061
+hand a / kept / exclusions 110 109 {'count or index': 1}
+used by date [10, 18, 48, 33]
+references among 206 [15, 8, 60, 33]
+2014-04-29 n / blocks / largest 10 2 5
+  marked 9 contribution 0.00837159 within 0.00930176
+  other 1 contribution -0.01003900 within -0.10038999
+  pitch change above 5 SD 0 contribution 0.00000000 within NA
+  changed cutoffs / max samples / max seconds / max delta y (m) 0 0 0.00000 0.0000000
+2015-03-19 n / blocks / largest 18 6 4
+  marked 2 contribution -0.01350894 within -0.12158042
+  other 16 contribution 0.72779682 within 0.81877142
+  pitch change above 5 SD 6 contribution 0.23367751 within 0.70103253
+  changed cutoffs / max samples / max seconds / max delta y (m) 0 0 0.00000 0.0000000
+  extreme row / A B / marked / B end (s) / fs / index 1339 078a 078c False 765.326400 10.0 7653
+  pitch degrees before / now / max step / depth m / abs z -44.715286 76.531152 8.791387 0.913323 27.937407
+  majority from other rows True
+  B / n / marked / contribution 078a 1 1 -0.03360207
+  B / n / marked / contribution 078c 4 0 0.25492188
+  B / n / marked / contribution 078c 3 1 0.03552931
+  B / n / marked / contribution 078c 4 0 0.01271597
+  B / n / marked / contribution 078c 2 0 0.03679158
+  B / n / marked / contribution 078c 4 0 0.40793122
+  omit one block min / max 0.39388715 0.90202104
+2015-03-31 n / blocks / largest 48 11 8
+  marked 31 contribution -0.02377600 within -0.03681446
+  other 17 contribution -0.02819819 within -0.07961843
+  pitch change above 5 SD 0 contribution 0.00000000 within NA
+  changed cutoffs / max samples / max seconds / max delta y (m) 11 1 0.10000 0.0444637
+2015-04-01 n / blocks / largest 33 8 11
+  marked 26 contribution -0.01091816 within -0.01385766
+  other 7 contribution -0.00420189 within -0.01980893
+  pitch change above 5 SD 0 contribution 0.00000000 within NA
+  changed cutoffs / max samples / max seconds / max delta y (m) 2 1 0.10000 0.0481876
+equal-date marked / other / separately above 5 SD -0.00995788 0.17133943 0.05841938
+sample, reference and accounting checks passed
