@@ -1,0 +1,38 @@
+age                    hit 13/31 out  0 wins 6/8 date +17.472 alarm +17.661
+equal periods +26.104 pp, periods then dates +19.110 pp, nonsingle dates +23.859 pp (5)
+date sign flips >= observed 27 of 256
+age + nonwearer        hit 12/28 out  3 wins 6/8 date +21.580 alarm +20.278
+age + motion           hit 13/31 out  0 wins 6/8 date +16.858 alarm +17.535 d 0.095
+joint                  hit 12/28 out  3 wins 6/8 date  +9.063 alarm +13.214 d 0.219
+joint older cue        hit  6/16 out 15 wins 2/8 date  -7.639 alarm  -6.771 d 0.267
+joint recent cue       hit  9/21 out 10 wins 5/8 date +22.569 alarm +19.365 d 0.256
+joint first            hit  9/19 out  1 wins 5/8 date  +1.508 alarm +12.456 d 0.225
+wearer age             hit  9/21 out  0 wins 6/8 date +27.168 alarm +22.803
+wearer joint           hit  9/19 out  2 wins 6/8 date +20.174 alarm +15.263 d 0.313
+shared dates 7 difference pp +5.873 wins 2
+sw061 nonwearer -26.667 wearer -36.667
+sw085 nonwearer +33.333 wearer +33.333
+sw090 nonwearer +20.833 wearer +26.389
+sw091 nonwearer +41.667 wearer +50.000
+sw100 nonwearer +16.667 wearer +23.333
+sw103 nonwearer -50.000 wearer +nan
+sw106 nonwearer +20.000 wearer +25.000
+sw114 nonwearer +nan wearer +80.000
+sw133 nonwearer +16.667 wearer -40.000
+near wearer warning 18 of 31
+joint apart            hit  4/12 out  1 wins 3/5 date  -0.556 alarm  +6.944 d 0.207
+joint without sw061    hit 11/22 out  3 wins 6/7 date +15.747 alarm +19.773 d 0.326
+joint without sw078    hit 12/28 out  3 wins 6/8 date  +9.063 alarm +13.214 d 0.219
+joint without sw085    hit 10/25 out  3 wins 5/7 date  +3.377 alarm  +8.267 d 0.225
+joint without sw090    hit  6/14 out  5 wins 3/7 date  -0.000 alarm  +4.286 d 0.242
+joint without sw091    hit  9/24 out  3 wins 5/7 date  +9.476 alarm +12.708 d 0.156
+joint without sw097    hit 12/28 out  3 wins 6/8 date  +9.063 alarm +13.214 d 0.219
+joint without sw100    hit 10/24 out  4 wins 4/7 date  -2.976 alarm  +9.167 d 0.222
+joint without sw103    hit 12/27 out  3 wins 6/7 date +17.286 alarm +14.259 d 0.230
+joint without sw106    hit 11/27 out  3 wins 4/7 date  +2.286 alarm +10.370 d 0.170
+joint without sw114    hit 12/28 out  3 wins 6/8 date  +9.063 alarm +13.214 d 0.219
+joint without sw115    hit 12/28 out  3 wins 6/8 date  +9.063 alarm +13.214 d 0.219
+joint without sw119    hit 12/28 out  3 wins 6/8 date  +9.063 alarm +13.214 d 0.219
+joint without sw133    hit 11/27 out  3 wins 5/7 date  +5.778 alarm +11.049 d 0.233
+joint without sw134    hit 12/28 out  3 wins 6/8 date  +9.063 alarm +13.214 d 0.219
+DW-03 timing False caller contrast False both False
