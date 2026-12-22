@@ -1,0 +1,16 @@
+original older         hit  6/16 out 15 wins 2/8 date  -7.639 alarm  -6.771 d 0.267
+original recent        hit  9/21 out 10 wins 5/8 date +22.569 alarm +19.365 d 0.256
+older 1 recent 1 n 10
+older 1 recent 0 n 6
+older 0 recent 1 n 11
+older 0 recent 0 n 4
+common control date counts [(0, 1), (1, 6), (2, 3)] same control sets 0
+shared warnings old    hit  4/10 out  0 wins 2/8 date -18.750 alarm -17.500 d 0.212
+shared warnings new    hit  4/10 out  0 wins 4/8 date +24.375 alarm +19.000 d 0.505
+enough support True
+one common date old    hit  4/ 9 out  1 wins 2/8 date -12.500 alarm  -5.556
+one common date new    hit  4/ 9 out  1 wins 4/8 date +25.000 alarm +27.778
+enough support False
+two common dates old   hit  2/ 3 out  7 wins 0/3 date -16.667 alarm -16.667
+two common dates new   hit  2/ 3 out  7 wins 2/3 date +50.000 alarm +50.000
+enough support False
