@@ -1,11 +1,11 @@
-<!-- Title: [T-1254] Whales that hunt at the same time swim the same way -->
+<!-- Title: [T-1254] Whales that hunt at the same time tend to share a course, at one site -->
 ## One claim
 
 - **ID:** T-1254. Related: #1060 (first recipient test on these landers), T-95.
 - **Owner:** @abarsegov
 - **Agent:** Claude Code designed the method, ran it and tried to break it. No second person has checked it.
 - **Type:** new finding, with one correction after scoring. Four of the seven planned test deployments met the entry rule, and nearly all data come from one of them.
-- **After this PR a reader should believe:** sperm whales that click at the same time at depth keep a common course. A forecast of a whale's next two minutes from the others' movement was **not confirmed**.
+- **After this PR a reader should believe:** sperm whales that click at the same time at depth tend to share a course, as seen at one site. A forecast of a whale's next two minutes from the others' movement was **not confirmed**.
 
 It does not show that whales listen to each other. The progress bar is unchanged.
 
@@ -17,9 +17,10 @@ It does not show that whales listen to each other. The progress bar is unchanged
 - **The forecast, corrected 2026-12-22:** the planned version removed 7.3% of the error (3.1 to 9.7), but it looked a few seconds ahead through smoothing. Without that 4.8% (-0.3 to 8.2), so **this part of the plan counts as not confirmed**. Partial r +0.22 (0.10 to 0.28). Neighbours from other recordings of the same day give +0.04 (p = 0.0005).
 - **Beyond an old plan:** given the course of the group in the previous 1.5 h, the neighbours still add, partial r +0.144 (0.005 to 0.253) without the leak. Exploratory. We froze it for the four deployments left, and they gave no forecast, so it is untested.
 - **Second place:** Bahamas 2002, predictions written before the audio was opened. Three whales 1.3 to 4.9 km apart swam within 13 degrees of each other at 1 m/s for 16 to 17 minutes (p = 0.004). One encounter, joined by a rule written after we had seen the tracks, and void under the strictest one.
-- **Strongest rivals:** a shared destination or prey layer (open), a current (unlikely, see the page), a longer memory of the whale's own path (open).
+- **Strongest rivals:** a shared destination or prey layer (open), a current, also one that turns with the day (the model test in #1522 makes it unlikely), a longer memory of the whale's own path (open).
 - **Data:** `heading-windows.csv` (one row per whale and 30 s), `heading-pairs.csv`, `heading-forecasts.csv` and `heading-recordings.csv`. `python3 heading_tables.py replay` scores them without the audio in 15 seconds. `test-files.csv` has SHA-256 of the 439 audio files.
-- **Weakest point:** with pairs at least 15 degrees apart the shared velocity is +0.101 (-0.034 to 0.188). One site gives 98% of the pair-windows. VAC, HAT and JAX failed the entry rule, and CHB added one recording with a doubtful vertical (without it +0.165).
+- **Fading:** at 4 to 12 hours the shared velocity is -0.085 (-0.127 to -0.021).
+- **Weakest point:** with pairs at least 15 degrees apart the shared velocity is +0.101 (-0.034 to 0.188), and without the two heaviest days +0.001 (-0.090 to 0.143). One site gives 98% of the pair-windows. VAC, HAT and JAX failed the entry rule, and CHB added one recording with a doubtful vertical (without it +0.165).
 - **Sources:** SADEON, SMONACO, SAUTEC in SOURCES.md. No audio or tracks included.
 - **Replay:** `experiments/README.md#shared-course`. No manual step.
 
