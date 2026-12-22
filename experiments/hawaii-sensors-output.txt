@@ -1,0 +1,14 @@
+2017-09-18 marks minutes dropped files (1-based) 87228 270 []
+154 1706_FLAC/1706_20170918_214020_615.flac 22d2a4b272f68b1955963a8118154a49 500000 30000000 6 PCM_16
+155 1706_FLAC/1706_20170918_214120_615.flac 6c2356e1a2eac087c30132549709996d 500000 30000000 6 PCM_16
+sensor retained inliers slope residual-median-ms qualifying
+2 808 771 0.0455 0.03694 True
+4 803 561 1.023 0.01631 True
+5 797 598 1.045 0.03683 True
+reference and other [(2, 0.0455), (5, 1.045)]
+original changes, original numerator, denominator 15 6.0868248 0.0242722
+role required in-bounds own rival both own-only minus40 plus40 passes
+333 18 18 18 0 0 18 0 0 True
+328 21 21 20 6 6 14 0 0 False
+five-pick sets own, exclusive, total 12 6 15
+passes False
