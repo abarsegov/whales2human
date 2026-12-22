@@ -1,0 +1,30 @@
+band 3000 16000
+pair 1 delay_ms 845.94260
+real score 0.00000 slope -0.010 available 3 peaks 0.00000 0.00000 0.00000 0.00000
+unmasked score 0.00000 slope -0.010 available 4 peaks 0.00000 0.00000 0.00000 0.00000
+controls reaching score 60 passing 0 max 0.37368
+recovered of six at -6 -12 -18 dB 6 6 6 displaced at -12 of 60 56
+pair 2 delay_ms 850.28475
+real score 0.08868 slope 0.001 available 3 peaks 0.00000 0.00000 0.22816 0.08868
+unmasked score 0.19805 slope 0.000 available 4 peaks 0.19805 0.00000 0.40303 0.00000
+controls reaching score 14 passing 0 max 0.37247
+recovered of six at -6 -12 -18 dB 6 6 6 displaced at -12 of 60 58
+pair 3 delay_ms 845.13700
+real score 0.32192 slope -0.010 available 4 peaks 0.32192 0.00000 0.00000 0.32806
+unmasked score 0.32192 slope -0.010 available 4 peaks 0.32192 0.00000 0.00000 0.32806
+controls reaching score 8 passing 0 max 0.54028
+recovered of six at -6 -12 -18 dB 6 6 6 displaced at -12 of 60 57
+no simple copy prediction supported at -12 dB
+band 5000 20000
+pair 1 delay_ms 846.00847
+real score 0.00000 slope -0.010 available 3 peaks 0.00000 0.00000 0.00000 0.00000
+unmasked score 0.00000 slope -0.010 available 4 peaks 0.00000 0.00000 0.00000 0.00000
+controls reaching score 60 passing 0 max 0.33944
+pair 2 delay_ms 850.33035
+real score 0.10491 slope 0.001 available 3 peaks 0.00000 0.00000 0.21390 0.10491
+unmasked score 0.17800 slope 0.002 available 4 peaks 0.17800 0.00000 0.00000 0.38608
+controls reaching score 10 passing 0 max 0.34713
+pair 3 delay_ms 845.48154
+real score 0.00000 slope -0.010 available 4 peaks 0.32978 0.00000 0.00000 0.00000
+unmasked score 0.00000 slope -0.010 available 4 peaks 0.32978 0.00000 0.00000 0.00000
+controls reaching score 60 passing 0 max 0.41600
