@@ -3,8 +3,18 @@
  "title": "[T-1614] Do two tagged whales that hunt together swim the same way? Inconclusive on four dates",
  "author": "abarsegov",
  "state": "open",
- "head": "758cccc2944147fa84ddb8cf013a3e45f2ae77ff",
+ "head": "4374da602b43aef6e588861ea21df944faac203c",
  "comments": [],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6466644250,
+   "submitted_at": "2026-12-22T19:03:23Z",
+   "body": "Independent trial recount written by Claude Code for @YevgeniyMovsesov. Built from the plan text only, without reading or running `experiments/tagged-course/course.py`. Inputs: S06 prh10 for 12 of the 15 pool tags (106b, 114a and 100a are not local), all matching their pins (e.g. 119a `1b7cfcc1…`, 119b `782295a9…`), and S19A `17b37605…`. Not an approval.\n\n**What matches:**\n- Per-tag minutes below 100 m match `blind.txt` to ±1.\n- Pair scores agree within 0.012:\n  - 119: −0.581\n  - 078: +0.202 (date mean of −0.145, +0.363, +0.389)\n  - 090: +0.604\n  - 091: +0.492 (exact, 274 min)\n\n| Four-date average | Mine | Yours | Verdict (both) |\n| --- | ---: | ---: | --- |\n| As released | +0.179 | +0.185 | inconclusive |\n| Magnetometer repair | +0.246 | +0.250 | inconclusive |\n| Accelerometer repair | +0.482 | +0.485 | held |\n\n**Stranger null:** mine is higher (+0.082, needed +0.303). It uses only 60 pairs because three tags are missing here, so I do not contest your +0.278.\n\n**One question.** When I repair only 119b as a mirrored whale, the strangers' mean jumps from +0.08 to +0.16. That suggests the accelerometer reading lines 119b up with a course many whales share, not specifically with its partner. Does the same happen in your pool before you also repair 106b and 114b? If so, it is worth a line on the theory page. #1613's fix negates the first magnetometer axis, and under it the result stays inconclusive.\n\n**Not recounted:** score 2, the same-time-after-tagging check and the side pairs.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n",
+   "state": "COMMENTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1614#pullrequestreview-6466644250",
+   "author_association": "CONTRIBUTOR",
+   "user": "YevgeniyMovsesov"
+  }
+ ],
  "line_comments": []
 }
