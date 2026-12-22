@@ -46,7 +46,7 @@ def mark(os, jc, rows, flags, dates):
     groups = defaultdict(list)
     for r in rows:
         groups[r["tag"]].append(r)
-    marks, claimed = [], Counter()
+    marks, claimed, ties = [], Counter(), Counter()
     for a, b in os.PAIRS:
         offset, drift = os.clock(jc, groups[a], groups[b])
         for source, tag in ((b, a), (a, b)):
@@ -66,10 +66,15 @@ def mark(os, jc, rows, flags, dates):
                 i = bisect_left(starts, at)
                 j = min(range(max(0, i-1), min(i+1, len(here))), key=lambda k: abs(starts[k]-at))
                 near = here[j]
-                direct = min(here, key=lambda z: (abs(z[0]-at), z[0], -z[3] if z[0] < at else z[3]))
-                assert near[0] == direct[0]
-                assert sum(x[0] == near[0] for x in here) == 1 or abs(at-near[0]) > os.FOUND
+                dist = min(abs(x[0]-at) for x in here)
+                tied = [x for x in here if abs(x[0]-at) == dist]
+                # Match the parent's sorted bisect_left. The preceding group
+                # contributes its last member, the following group its first.
+                prior = [x for x in tied if x[0] < at]
+                assert near == (prior[-1] if prior else tied[0])
                 found = abs(near[0]-at) <= os.FOUND
+                if found and len(tied) > 1:
+                    ties[near[2] == 1, len({x[2] for x in tied}) > 1] += 1
                 candidates = [x["line"] for x in local
                               if r["complete"] and x["complete"] and r["n"] == x["n"]
                               and abs(sec(x["start"])-at) <= os.FOUND
@@ -85,7 +90,9 @@ def mark(os, jc, rows, flags, dates):
                 marks.append(dict(tag=tag, day=dates[tag], own=r["focal"] == 1,
                                   broad=broad, model=model, during=during,
                                   match=near[3] if found else None,
+                                  untied=near[3] if found and len(tied) == 1 else None,
                                   shape=candidates[0] if len(candidates) == 1 else None))
+    print("ties (wearer excluded, mixed labels)", ties)
     for r in marks:
         if claimed[r["shape"]] != 1:
             r["shape"] = None
@@ -101,7 +108,7 @@ def counts(rows, cue="model", pick="match"):
 
 
 def show(label, rows):
-    for method in ("match", "shape"):
+    for method in ("match", "untied", "shape"):
         a, b, c, d = counts(rows, "model", method)
         print(label, method, a, b, c, d, "ratio", round((a/b)/(c/d), 5) if b and c else None)
 
@@ -135,7 +142,7 @@ def main(script, modules, data):
         show(d, [r for r in marks if r["day"] == d])
         show("without "+d, [r for r in marks if r["day"] != d])
     for name, subset in [("all", marks), ("source wearer", [r for r in marks if r["own"]])]:
-        for key in ("match", "shape"):
+        for key in ("match", "untied", "shape"):
             found = {r[key] for r in subset if r[key]}
             print(name, key, "distinct found", len(found), "duplicate", len(found & flags),
                   "not far", sum(cls.get(i) != "far" for i in found),
