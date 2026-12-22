@@ -1,0 +1,50 @@
+ideal order rank including ties 1 /36
+Hz, mean dB, group 1 and 2 dB, lags s, slope steps, order rank, displaced >=, lead dB, pass
+control 15 (-6.0, 16, -0.031)
+1800 12.5973 12.6798 12.5148 -6.00019 -6.03114 16 1 0 9.3022 True
+1000 8.8687 8.9651 8.7723 -6.00019 -6.03114 16 1 0 6.1401 True
+both bands agree / accepted / planted location True True True
+control 15 (-2.75, -15, 0.065)
+1800 13.1685 13.3472 12.9898 -2.75014 -2.68483 -15 1 0 9.7034 True
+1000 9.7519 10.0906 9.4132 -2.75014 -2.68483 -15 1 0 7.0214 True
+both bands agree / accepted / planted location True True True
+control 15 (1.25, 28, -0.064)
+1800 12.4695 12.1194 12.8196 +1.24996 +1.18625 28 1 0 9.5536 True
+1000 8.1885 7.8134 8.5636 +1.24996 +1.18625 28 1 0 5.4580 True
+both bands agree / accepted / planted location True True True
+control 15 (4.25, -27, 0.032)
+1800 12.5043 12.6374 12.3711 +4.25016 +4.28220 -27 1 0 9.3257 True
+1000 8.5197 8.1495 8.8899 +4.25016 +4.28220 -27 1 0 5.8092 True
+both bands agree / accepted / planted location True True True
+15 dB accepted and located 4 / 4
+control 8 (-6.0, 16, -0.031)
+1800 6.1695 6.1215 6.2175 -6.00019 -6.03114 16 1 0 3.3575 True
+1000 3.4226 3.5394 3.3058 -6.00019 -6.03114 16 1 0 0.6933 False
+both bands agree / accepted / planted location True False True
+control 8 (-2.75, -15, 0.065)
+1800 7.3293 7.6286 7.0300 -2.75014 -2.68483 -15 1 0 4.5199 True
+1000 4.6362 4.9338 4.3387 -2.75014 -2.68483 -15 1 0 1.9058 True
+both bands agree / accepted / planted location True True True
+control 8 (1.25, 28, -0.064)
+1800 5.9689 5.3031 6.6348 +1.24996 +1.18625 28 1 0 3.1570 True
+1000 2.9177 2.4541 3.3813 +1.24996 +1.18625 28 3 15 0.1873 False
+both bands agree / accepted / planted location True False True
+control 8 (4.25, -27, 0.032)
+1800 6.0226 6.2571 5.7881 +4.25016 +4.28220 -27 1 0 3.2107 True
+1000 3.1734 2.9250 3.4217 +4.25016 +4.28220 -27 2 3 0.4600 False
+both bands agree / accepted / planted location True False True
+8 dB accepted and located 1 / 4
+reversed 15 (-6.0, 16, -0.031)
+1800 9.3345 6.1543 12.5148 -6.00019 -6.03114 16 14 0 6.0395 False
+1000 6.7249 4.6775 8.7723 -6.00839 -6.03114 16 13 0 3.9963 False
+both bands agree / accepted / planted location False False False
+reversed 15 (4.25, -27, 0.032)
+1800 9.5827 6.7943 12.3711 +4.24197 +4.28220 -27 9 0 6.3934 False
+1000 6.6254 4.3609 8.8899 +4.24197 +4.28220 -27 9 0 3.9135 False
+both bands agree / accepted / planted location True False False
+calibration True
+natural
+1800 2.8119 2.9424 2.6814 -8.08959 -7.98997 7 23 143 0.1020 False
+1000 2.7305 2.9226 2.5384 -1.24287 -1.30965 6 6 46 0.3351 False
+both bands agree / accepted / planted location False False -
+natural timing lead after calibration False
