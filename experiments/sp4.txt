@@ -1,0 +1,17 @@
+T-244 all manual 206 saving -0.02023061
+hand a / kept / exclusions 110 109 {'count or index': 1}
+used by date [10, 18, 48, 33]
+2015-03-19 078c listed 16345.6 sample / s / abs step m 163463 16346.30 2.85461
+  078c minus 078a seconds -2466.838300
+  offset links 9 extent 721.411900 876.417574 before / near / after 9 0 0 closest 15469.182
+  manual 53 extent 692.186233 7019.862808 before / near / after 53 0 0 closest 9325.737
+  manual same side as links True
+  peak 18 extent 696.869350 7019.862808 before / near / after 18 0 0 closest 9325.737
+  peak same side as links True
+2015-04-01 091a listed 6431.8 sample / s / abs step m 64323 6432.30 4.10940
+  091b minus 091a seconds -2000.202000
+  offset links 60 extent 7865.261800 15198.518783 before / near / after 0 0 60 closest 1433.462
+  manual 49 extent 7953.154250 15203.148025 before / near / after 0 0 49 closest 1521.354
+  manual same side as links True
+  peak 33 extent 7953.154250 15203.148025 before / near / after 0 0 33 closest 1521.354
+  peak same side as links True
