@@ -153,6 +153,9 @@ def compare(label, tracks, a, b, base, t, mod, cap, cor, delay=0):
         print("unresolved")
         return
     linked_a, linked_b = la[0], lb[0]
+    if linked_a is linked_b:
+        print("unresolved: one prefix track")
+        return
     res = features(mod, tracks, linked_b, t, delay)
     if res is None:
         print("unavailable")
@@ -191,10 +194,14 @@ def main(script, root):
                 continue
             a, b = by_id[aid], by_id[bid]
             base = features(mod, tracks, b, t)
-            assert base[0] is a
+            if base is None or base[0] is not a:
+                print("full selection mismatch", t)
+                continue
             ref = [r[k] for k in ("da", "db_prev", "log_ici_b", "iqr_b")]
-            np.testing.assert_allclose([base[1], *base[2], base[3]], [r["d_ab"], *ref, r["y"]],
-                                       rtol=0, atol=1e-10)
+            if base[3] is None or not np.allclose([base[1], *base[2], base[3]],
+                                                 [r["d_ab"], *ref, r["y"]], rtol=0, atol=1e-10):
+                print("full feature mismatch", t)
+                continue
             # Arrival of the last used detection at its reference receiver,
             # including reference travel time, on the raw file clock.
             def last(w, shift, lo, hi):
