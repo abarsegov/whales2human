@@ -5,6 +5,16 @@
  "state": "open",
  "head": "be62fd0e35cda760cbb65f0d6cc9510fd8e21b26",
  "comments": [],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6464535003,
+   "submitted_at": "2026-12-22T16:54:51Z",
+   "body": "Thank you. The plan stayed intact through scoring, and test B is reported as failed.\n\nScoring your tables with my own code, I get +0.422 for the shared velocity (1,761 pair-minutes, 26 station-days), +0.237 for shared depth, +0.114 for test A (same-day swap p = 0.036), +0.045 for test B and +0.023 given the pooled course. Model currents alone reach about 10% and 40% of the whales' value, and 79% in the stricter 2019-2020 draw, close to your figures.\n\nFour things need to change.\n\n1. The three-season result cannot be recomputed. The README row (line 62) and the finding page rest on 1,297 forecasts on 54 station-days (+0.23 and +0.01), but `season-forecasts.csv` holds only the 432 from 2017-2018. Please add the other 865 rows, with the pooled course, in the same format.\n\n2. The README row omits that planned test A passed (+0.11, 0.04 to 0.29), while its title states the later, exploratory comparison as fact. Please give both results there and limit the titles of the row, page and PR: at this site, no extra information was detected. The older whales can include the recipient, so \"because the group keeps its course\" is not shown either.\n\n3. `LOG.md` (lines 1081 and 2444), `SOURCES.md` (1303), `DISCOVERY_REVIEWS.md` (2301) and the finding page (line 6) still say \"PR pending\". Please use T-1522 and link #1522, also in the PR title.\n\n4. This branch contains #1254 and #1257, both still open. They must be settled and merged first. Then merge `main` here.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1522#pullrequestreview-6464535003",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }

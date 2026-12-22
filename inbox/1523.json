@@ -5,6 +5,16 @@
  "state": "open",
  "head": "13edcca727878a5fb1f25bcfd87876a02789377d",
  "comments": [],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6464536897,
+   "submitted_at": "2026-12-22T16:54:56Z",
+   "body": "Thank you for a clear negative result with the plan committed first. Scoring your event table with my own code gives the same counts: 14 of 36 start pairs against 13.9, 9 of 64 against 13.8, and 11 of 25 against 13.3. Three things need to change.\n\n1. The 20% limit rests on 40 simulated runs. `dive-follow.md` says a 20% habit after a dive start would show \"92 times out of 100\". Repeating your planted test 1,000 times, I get 87% (standard error 1), below the plan's 90% bar. At 25% I get 96%. Please rerun with at least 1,000 runs, say that this replaces the 40-run figure, and correct the limit in the page, plan outcome, `LOG.md`, `theories/failed/README.md` and the PR description.\n\n2. The events cannot be traced to their recordings. They come from `scan.py`, which exists only in the open #1254, and no input is pinned. Please list every recording scanned for the test, including those without an event, with size and SHA-256, and give the hours searched. Name the exact #1254 commit used. Add the deployments you used to the SADEON entry in `SOURCES.md`, which lists only four.\n\n3. `DISCOVERY_REVIEWS.md`, `LOG.md` (both rows) and `SOURCES.md` say \"PR pending\", and the track is \"NEW\". Please use T-1523 and link this PR there, on the page and in the failed-theory index.\n\nPlease also cite check A5 in `theories/failed/thirty-checks.md`. It asked nearly the same question with a five-minute window.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1523#pullrequestreview-6464536897",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }
