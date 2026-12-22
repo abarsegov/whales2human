@@ -1,0 +1,43 @@
+opportunities scored missing days REC seed draws 192 140 48 7 33 9101278 2000
+unmodified MAE ms 20.810451 24.714044 23.313279 17.251584
+day order 2014-04-16 2014-04-24 2014-04-29 2015-03-02 2015-03-19 2015-03-26 2015-03-31
+counts 3 1 2 85 11 34 4
+rotation single lead noecho 128 119 73 138
+mode, omitted date, highest gain ms, smallest tail, highest advantage over repeat ms, barriers
+add base extreme scalar decision inconclusive 3.198219
+add repeat extreme scalar decision inconclusive 2.301767
+add maxima by date 12.852833 -17.95225 3.105625 6.644924 5.685409 2.003118 10.047875
+add all 3.198219 27/128 -0.639827 sign,repeat
+add 2014-04-16 1.589117 24/64 0.086924 gain,sign
+add 2014-04-24 6.723297 1/64 0.072577 no-individual-barrier
+add 2014-04-29 3.213651 16/64 1.059223 sign
+add 2015-03-02 2.623768 18/64 -1.887 sign,repeat
+add 2015-03-19 2.783687 17/64 -0.655571 sign,repeat
+add 2015-03-26 3.397403 15/64 -0.876873 sign,repeat
+add 2015-03-31 2.05661 20/64 -2.278069 sign,repeat
+add Apr24 row 3321 ms observed history midpoint repeat lo hi gain-lo gain-hi 234.217 208.217 190.26475 195.179 216.26475 234.217 -17.95225 -17.95225
+contract base extreme scalar decision inconclusive 3.565206
+contract repeat extreme scalar decision inconclusive 2.665616
+contract maxima by date 12.852833 -17.95225 3.105625 7.818147 5.773136 3.311074 10.047875
+contract all 3.565206 25/128 3.194606 sign
+contract 2014-04-16 2.017268 22/64 2.660263 sign
+contract 2014-04-24 7.151448 1/64 4.546082 no-individual-barrier
+contract 2014-04-29 3.641803 15/64 4.37927 sign
+contract 2015-03-02 2.856382 17/64 2.312355 sign
+contract 2015-03-19 3.197217 17/64 3.199276 sign
+contract 2015-03-26 3.607561 15/64 3.069562 sign
+contract 2015-03-31 2.484761 19/64 2.195437 sign
+contract Apr24 row 3321 ms observed history midpoint repeat lo hi gain-lo gain-hi 234.217 208.217 190.26475 195.179 209.76475 234.217 -17.95225 -17.95225
+either base extreme scalar decision inconclusive 3.565206
+either repeat extreme scalar decision inconclusive 2.665616
+either maxima by date 12.852833 -17.95225 3.105625 7.818147 5.773136 3.311074 10.047875
+either all 3.565206 25/128 3.194606 sign
+either 2014-04-16 2.017268 22/64 2.660263 sign
+either 2014-04-24 7.151448 1/64 4.546082 no-individual-barrier
+either 2014-04-29 3.641803 15/64 4.37927 sign
+either 2015-03-02 2.856382 17/64 2.312355 sign
+either 2015-03-19 3.197217 17/64 3.199276 sign
+either 2015-03-26 3.607561 15/64 3.069562 sign
+either 2015-03-31 2.484761 19/64 2.195437 sign
+either Apr24 row 3321 ms observed history midpoint repeat lo hi gain-lo gain-hi 234.217 208.217 190.26475 195.179 209.76475 234.217 -17.95225 -17.95225
+all kink, rational subset, float and scalar checks passed
