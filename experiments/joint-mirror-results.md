@@ -73,7 +73,7 @@ After the exchange check I froze a [synchronized-shift test](https://github.com/
 | Metric with equal date weights | Observed | Shift mean | Middle 90% of shifts | At least observed |
 |---|---:|---:|---:|---:|
 | Joint later rate | 22.76% | 14.38% | 2.56 to 32.69% | 84/436 |
-| E | +9.78 pp | +2.06 pp | −14.90 to +17.86 | **55/436** |
+| E | +9.78 pp | +2.065 pp | −14.90 to +17.86 | **55/436** |
 | D | +23.39 pp | −0.64 pp | −21.42 to +19.18 | 8/436 |
 
 | Reference or weighting | Shifts | Joint rate ≥ observed | E ≥ observed | D ≥ observed |
@@ -86,7 +86,9 @@ After the exchange check I froze a [synchronized-shift test](https://github.com/
 | Pooled | 436 | 2 | 14 | **33** |
 | March 31 only | 436 | 6 | 46 | 123 |
 
-The maximum shifted E was +25.94 points at +79 s, the minimum −21.26 at +135 s. Requiring no annotated S19A starts from either tag in any shifted [−6,+4) s window, separately within each cluster, leaves 287, 376, 293, 327, 57 and 225 shifts in table order. The weighted control means are 12.91% joint, +1.35 points E and −0.60 D. Unmarked time can include missing coverage and undetected calls.
+The maximum shifted E was +25.94 points at +79 s, the minimum −21.26 at +135 s. Requiring no annotated S19A starts from either tag in any shifted [−6,+4) s window, anchored on each tag at the first 10 Hz sample at or after the recorded onset plus the integer shift, separately within each cluster, leaves 287, 376, 293, 327, 57 and 225 shifts in table order. The weighted control means are 12.91% joint, +1.35 points E and −0.60 D. Unmarked time can include missing coverage and undetected calls.
+
+**Reporting correction, 22 December.** The saved run prints the mean shifted E as +0.020650 in proportion units. The [independent recount by @aklto](https://github.com/DenisSergeevitch/whales2human/pull/1179#issuecomment-7944566419) gives +2.06503 percentage points. The earlier table rounded this to +2.06 after intermediate rounding. We now show +2.065. In 54 of the 55 shifts reaching the equal-date E, the two-cue March 19 date alone gave +50 points in that recount. No change to the scores, cutoff or verdict.
 
 The fixed rule required both E and D to beat the mean and have at most 5% of shifts reach them, with the tail requirement also holding without March 19 and under pooling. **E fails with equal dates (12.6%). D fails under pooling (7.6%).** The favorable two-date result cannot replace these requirements. The schedules overlap and the records are autocorrelated. The fractions describe reference schedules, with no randomization significance claim.
 
