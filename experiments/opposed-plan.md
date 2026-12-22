@@ -1,0 +1,22 @@
+# 93df71a4 · Could small timing changes supply the missing opposing openings?
+
+Exploratory sensitivity and transfer audit by @abarsegov with OpenAI Codex. [#1095](https://github.com/DenisSergeevitch/whales2human/pull/1095) found 20 and one opposing returns, with 81 and 17 when keeping every sign. Its errors and cases are known. #850 on intervening openings, #1089 on changing pace and our May tests used related data. No new encounters or fit.
+
+Keep [the same selection](https://github.com/weals-theater/whales2human/blob/b56e5a657c8f7dc245301ba0bdbefa8dc7cb1400/experiments/coda_1095.py). P is role B's preceding mark. W is B's train that another role A starts inside after W's third click and ≥2 ms from its clicks. At the later of W and A ends predict the first next B opening R within ten seconds, excluding intervening B. Keep literal recording boundaries, original masks, labels and event order. P and W must have strictly opposite changes in the first two gaps. Zero does not qualify. Report counts before and after the return filter, errors, date support and omissions. Verify S19A against #1095. No role is an identified receiver.
+
+## Timing stress
+
+Can the later panel reach ten conflicts over three dates? Keep all non-sign eligibility fixed. Test independent ±0.5 ms and ±2 ms per click as in [previous checks](https://github.com/abarsegov/whales2human/blob/8da71ee1bdc09cc49d440b4f5e1a4a946a16f973/experiments/sign-time-plan.md). These are scenarios without a calibrated error distribution. For times u,v,w the change u−2v+w can move by four times the individual radius. Use exact arithmetic including possible ties. Allowing changes without checking other timing rules favors reaching the threshold. No inference about changed annotations outside this set.
+
+Maximize conflicts with one consistent sign per opening even if reused. Consecutive same-role P→W edges form paths. Check optimization against explicit small enumerations. Count dates with possible conflicts and report conflicts guaranteed at each radius and nominal errors on these stable subsets. Find the infimum common radius for the original coverage threshold if possible. Failure at ±2 ms rules out rescuing support by sign uncertainty of this size alone. A favorable bound does not supply observations.
+
+## May 2018
+
+Apply the rule unchanged within worksheet to the 11 eligible S04 recordings (327 marks) in [our fixed sample](https://github.com/abarsegov/whales2human/blob/7b938ce9ad6d4c4656033b304ccefa7102a1d67d/experiments/sign-may-plan.md). Both directions as in #1095. Read 30 sheets for cross-role and cross-tag credit checks and verify all 19 available 60 kHz mono FLACs. Keep same-date views together. Two dates cannot pass three. Report whether **later plus May** could meet the count and date threshold without pooling scores or treating dates as fresh. Compare W, P, equal gaps and their W/P midpoint on log(second gap / first gap). Average absolute errors within date then equally across dates. Retain the parent's 5% improvement requirement over every rival and positive gains after each date omission, conditional on coverage in each panel.
+
+Check the three opening marks of P, W, R and onset of A against the [same waveform check](https://github.com/abarsegov/whales2human/blob/8da71ee1bdc09cc49d440b4f5e1a4a946a16f973/experiments/sign_may.py). Take the strongest absolute first difference within ±2 ms against preceding noise. Report clipping, weak support and changes in opposition among all scored returns. Keep nominal membership. A changed peak could also move the overlap or prediction time. No inference about direct arrivals, identity, movement, alignment between tags or whether A interrupted B. These checks are retrospective. Missing follow-up, shared pulses, echoes and repeated animals remain possible.
+
+## Sources
+
+- S19A Assayag et al. and DSWP, SHA-256 17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856. [All 14 tags, dates and panels](https://github.com/weals-theater/whales2human/blob/b56e5a657c8f7dc245301ba0bdbefa8dc7cb1400/theories/current/coda-1095.md#dates-and-uncertainty), including previously analyzed S01 material.
+- S04 Gubnitsky, Mevorach, Gero, Gruber and Diamant, 20 and 23 May 2018, Dominica. [#908 pin](https://github.com/khakhulin/whales2human/blob/4e5d97f254283a937b4d1b2f3c318ac63a5af2d0/experiments/pulse-recovery/files.sha256) eafbf73d631ded17b92aed2ff31c1438aa707f1bd9c700850bd39706a88de23c. No raw data distributed.
