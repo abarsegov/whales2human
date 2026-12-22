@@ -1,0 +1,28 @@
+2017-07-16 marks minutes warm-up through file (1-based) dropped files 64605 117 4 []
+verified paths >=18, raw joins, multiple fits 809 58234 26660
+18+ anchors 32795 exclusions {'irregular': 21720, 'returned': 7066, 'file': 2538, 'edge': 255} overdue 1216
+prefix 1 marks 17230 identical decisions 290
+prefix 2 marks 43516 identical decisions 838
+warm test 0 1216
+test n/hit ref 348/153 split 102/42 far 766/354 early 772/344 outside 557/258
+history Brier, gains main, earlier, outside 0.245276937 -0.005180545 -0.00684179 -0.003444864
+2017-09-18 marks minutes warm-up through file (1-based) dropped files 87228 270 4 []
+verified paths >=18, raw joins, multiple fits 1082 74308 29624
+18+ anchors 35586 exclusions {'irregular': 24905, 'returned': 6444, 'file': 2802, 'edge': 178} overdue 1257
+prefix 1 marks 4469 identical decisions 5
+prefix 2 marks 49488 identical decisions 656
+warm test 0 1257
+test n/hit ref 472/209 split 40/10 far 745/356 early 765/361 outside 554/252
+history Brier, gains main, earlier, outside 0.250326809 -0.003619779 -0.004326139 -0.004658384
+2017-10-28 marks minutes warm-up through file (1-based) dropped files 165133 277 4 [42, 43, 222, 223, 227, 228]
+verified paths >=18, raw joins, multiple fits 2324 150855 72709
+18+ anchors 85596 exclusions {'irregular': 63066, 'file': 8710, 'returned': 11165, 'edge': 319} overdue 2336
+prefix 1 marks 39773 identical decisions 717
+prefix 2 marks 86348 identical decisions 1466
+warm test 0 2336
+test n/hit ref 663/191 split 148/56 far 1525/588 early 1570/580 outside 1071/396
+history Brier, gains main, earlier, outside 0.230884311 -0.001807543 -0.004049666 -0.002595521
+pooled 4809 0.239605594 -0.003134129 -0.004827947 -0.003349486
+equal date 0.242162686 -0.003535956 -0.005072532 -0.003566256
+drop dates in order -0.002441548 -0.002962265 -0.004387224
+coverage mean pooled omission timing timing-dates proximity True False False False True True False pass False
