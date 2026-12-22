@@ -1,0 +1,12 @@
+# 602dec64 · Is the later forecast picking up the wearer's own call?
+
+Frozen after 6bce94ad on 22 December 2026. All 487 opportunities, the better score at +12 s and the strong own-opening control are known. The intervening starts have not been linked to these outcomes. At the late decision, 14 s after the companion onset, the wearer may have started a call.
+
+## Fixed comparison
+
+Keep [the original](pitch-forecast-plan.md) probabilities, weights and outcomes. Require all three time points and the own-opening gain to reproduce. For each later decision u=t+12 s, find all same-tag S19A starts in [t,u) without count or spacing filters. Use role 1 and focal for the wearer, role >1 and nonfocal for others. Verify the assignment. Decisions t may not use starts that occur after t.
+
+1. Decompose the late Brier gain and its difference from the original gain into wearer only, companion only, both and neither. Keep each row's original weight and verify additivity. Report date coverage. This is retrospective attribution, not a rule usable at t.
+2. At u compare updating everywhere to applying the same increase only after any intervening wearer start, or only after a recent wearer start in [u−4,u), the period containing both the reference and most recent movement. Apply the identical recent-start check for companions, regardless of wearer activity. Use p when no trigger occurs. Require ≥30 recent wearer exposures on five dates. To support selectivity require recent wearer updating to beat movement alone, updating everywhere and recent companion updating, both on average and on at least two thirds of the eight dates against each. Ties do not pass. Require gain over movement alone to remain positive after dropping any one date.
+3. Test whether wearer starts are necessary. Rebalance dates and active tags on paired cases with no intervening wearer start. Positive late gain and positive late-minus-original contrast on ≥50 cases and ≥5 dates would contradict necessity of a **recorded** wearer onset. Also report when neither role opens. Supplement with same-recording-only counts and restrict to intervals ending by the last marked onset in the original recording to check coverage. This last restriction uses future metadata only for sensitivity.
+4. Confirm that truncating the onset list at u leaves forecasts unchanged. Gaps in annotation, older shared behavior, timing errors and movement phase remain possible. No inference of silence or causality.
