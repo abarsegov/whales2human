@@ -1,0 +1,29 @@
+places 12 exact on .0001 s grid False
+known two / one / zero flanks 296 0 0 max distance sum 21.5603
+missing two / one / zero flanks 19 0 0 max distance sum 10.69336
+single pair date offset 60 flank distances from edges [4.52, 1.59]
+rate 1.788838 missed 0 of 296
+rate 3.577677 missed 0 of 296
+grid / hidden / endpoints m per second 1.78883827 1.77393053 1.317714
+step and rate multiples 1 1
+finite boxes 19 median width 17.263445
+infeasible minutes 0
+all low / high -4.049547 -0.482187 ratio 0.259966 half or less True spans zero and one False
+single date contribution to width 2.440390
+no singleton low / high -1.957619 -0.454991 ratio 0.188134 half or less True spans zero and one False
+two large low / high -3.530898 -1.276957 ratio 0.300188 half or less True spans zero and one False
+step and rate multiples 1 2
+finite boxes 19 median width 38.424246
+infeasible minutes 0
+all low / high -4.799529 2.421490 ratio 0.526222 half or less False spans zero and one True
+single date contribution to width 4.924639
+no singleton low / high -2.957595 0.104246 ratio 0.383352 half or less True spans zero and one False
+two large low / high -5.030863 -0.438101 ratio 0.611681 half or less False spans zero and one False
+step and rate multiples 2 2
+finite boxes 19 median width 38.424246
+infeasible minutes 0
+all low / high -4.799529 2.457032 ratio 0.378340 half or less True spans zero and one True
+single date contribution to width 4.924639
+no singleton low / high -2.957595 0.151635 ratio 0.203699 half or less True spans zero and one False
+two large low / high -5.030863 -0.367018 ratio 0.293414 half or less True spans zero and one False
+synthetic, nesting, free ranges and feasible-path replays passed
