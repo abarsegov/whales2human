@@ -1,0 +1,27 @@
+synthetic checks passed
+panel original B labels
+date stable possible prefix_edges/matched onset_edges/matched onset_copy_edges/matched any_click_edges/matched
+2014-04-29 34 4 4 4 0 0 0 0 1 1
+2015-03-19 37 6 6 6 0 0 0 0 0 0
+2015-03-31 53 33 37 31 0 0 0 0 3 3
+2015-04-01 75 48 65 45 0 0 0 0 8 6
+2016-05-12 17 0 0 0 0 0 0 0 0 0
+total 216 91 112 86 0 0 0 0 12 10
+Decimal edges and flow agree
+stage prefix max pairs 86 dates 4 insufficient False
+stage onset max pairs 0 dates 0 insufficient True
+stage onset_copy max pairs 0 dates 0 insufficient True
+stage any_click max pairs 10 dates 3 insufficient False
+panel free labels
+date stable possible prefix_edges/matched onset_edges/matched onset_copy_edges/matched any_click_edges/matched
+2014-04-29 48 38 20 19 0 0 0 0 1 1
+2015-03-19 85 18 9 9 0 0 0 0 0 0
+2015-03-31 149 103 62 49 0 0 0 0 4 4
+2015-04-01 162 118 94 51 0 0 0 0 11 7
+2016-05-12 93 8 4 4 0 0 0 0 1 1
+total 537 285 189 132 0 0 0 0 17 13
+Decimal edges and flow agree
+stage prefix max pairs 132 dates 5 insufficient False
+stage onset max pairs 0 dates 0 insufficient True
+stage onset_copy max pairs 0 dates 0 insufficient True
+stage any_click max pairs 13 dates 4 insufficient False
