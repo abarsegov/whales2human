@@ -1,0 +1,44 @@
+sequential checks passed 2
+original tags clicks pauses 148 3310986 31321
+recount tags 148 clicks 3310986 pauses 31321 warned 754568 16687 unwarned 2556418 14634
+ rates 0.02358221 0.00636172 median 3.9208399 above 1 146 fraction 0.986486
+common tags 148 all tags 150
+all 21 under .2, between 2.5 and 3, censored 12972 648 519
+all 10 under .2, between 2.5 and 3, censored 17578 755 557
+common 21 under .2, between 2.5 and 3, censored 12965 648 519
+common 10 under .2, between 2.5 and 3, censored 17571 755 548
+fixed intersection
+21 listed tags 148 clicks 3310986 pauses 31321 warned 754568 16687 unwarned 2556418 14634
+ rates 0.02358221 0.00636172 median 3.9208399 above 1 146 fraction 0.986486
+21 all tags 148 clicks 3324599 pauses 31321 warned 756706 16687 unwarned 2567893 14634
+ rates 0.02351746 0.00633845 median 3.9202988 above 1 147 fraction 0.993243
+21 horizon tags 148 clicks 3324080 pauses 31321 warned 756589 16687 unwarned 2567491 14634
+ rates 0.02352847 0.00634264 median 3.9295886 above 1 147 fraction 0.993243
+10 listed tags 148 clicks 3836726 pauses 33226 warned 873835 17558 unwarned 2962891 15668
+ rates 0.02105723 0.00591988 median 3.8183171 above 1 147 fraction 0.993243
+10 all tags 148 clicks 3855052 pauses 33226 warned 876971 17558 unwarned 2978081 15668
+ rates 0.02098418 0.00589321 median 3.8178988 above 1 147 fraction 0.993243
+10 horizon tags 148 clicks 3854504 pauses 33226 warned 876846 17558 unwarned 2977658 15668
+ rates 0.02099220 0.00589645 median 3.8178386 above 1 147 fraction 0.993243
+separately qualifying cohorts
+21 listed tags 148 clicks 3310986 pauses 31321 warned 754568 16687 unwarned 2556418 14634
+ rates 0.02358221 0.00636172 median 3.9208399 above 1 146 fraction 0.986486
+21 all tags 148 clicks 3324599 pauses 31321 warned 756706 16687 unwarned 2567893 14634
+ rates 0.02351746 0.00633845 median 3.9202988 above 1 147 fraction 0.993243
+21 horizon tags 148 clicks 3324080 pauses 31321 warned 756589 16687 unwarned 2567491 14634
+ rates 0.02352847 0.00634264 median 3.9295886 above 1 147 fraction 0.993243
+10 listed tags 148 clicks 3836726 pauses 33226 warned 873835 17558 unwarned 2962891 15668
+ rates 0.02105723 0.00591988 median 3.8183171 above 1 147 fraction 0.993243
+10 all tags 148 clicks 3855052 pauses 33226 warned 876971 17558 unwarned 2978081 15668
+ rates 0.02098418 0.00589321 median 3.8178988 above 1 147 fraction 0.993243
+10 horizon tags 148 clicks 3854504 pauses 33226 warned 876846 17558 unwarned 2977658 15668
+ rates 0.02099220 0.00589645 median 3.8178386 above 1 147 fraction 0.993243
+10-20 horizon tags 51 clicks 325360 pauses 1588 warned 75419 755 unwarned 249941 833
+ rates 0.00960340 0.00417121 median 2.7123587 above 1 41 fraction 0.803922
+ratio of medians 0.97372980 criterion True
+tags 148 percentiles by column original new quotient
+3.5003547 3.3871901 0.9101353
+4.6770597 4.6054804 1.0071171
+prefixes 110 percentiles by column original new quotient
+3.4672397 3.3652589 0.9056463
+4.7002600 4.6562784 1.0088016
