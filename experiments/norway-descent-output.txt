@@ -1,0 +1,14 @@
+Four identical cases in both shallow screens
+Margin and bias 3 5 summary {'no_transition': 1, 'shallow_again_before_first_observed_deep_or_end': 0, 'transition': 3, 'two_20m_early': 4}
+near shared, t1 annotation class, minute check at t1, transition, early pair, later shallow, n
+False uncertain none no_transition True False 1
+True deep none transition True False 1
+True shallow none transition True False 1
+True uncertain none transition True False 1
+Margin and bias 5 7 summary {'no_transition': 1, 'shallow_again_before_first_observed_deep_or_end': 0, 'transition': 3, 'two_20m_early': 4}
+near shared, t1 annotation class, minute check at t1, transition, early pair, later shallow, n
+False uncertain none no_transition True False 1
+True deep none transition True False 1
+True shallow none transition True False 1
+True uncertain none transition True False 1
+Consecutive-pair replay passed
