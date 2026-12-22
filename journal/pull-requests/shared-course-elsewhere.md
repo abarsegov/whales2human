@@ -1,9 +1,9 @@
-<!-- Title: [NEW] Hunting whales sharing a course: not confirmed at four other sites -->
+<!-- Title: [T-1782] Hunting whales sharing a course: not confirmed at four other sites -->
 Qualifies #1254. A planned test failed.
 
 ## One claim
 
-- **ID:** new. Parent: T-1254.
+- **ID:** T-1782. Parent: T-1254.
 - **Owner:** @abarsegov
 - **Agent:** Claude Code designed the measure, ran the test and checked whether it could have worked. No second person has checked it.
 - **Type:** failed prediction on new recordings, scored once under a plan committed before they were read.

@@ -22,7 +22,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   - **What a neighbour tells about a whale's next two minutes is the course that whales there had already kept** (E017, post hoc). Partial r +0.10 (0.05 to 0.16) beyond the older whales, +0.01 (-0.03 to 0.06) beyond one course pooled from them and the neighbours.
   - A current is too weak to give this course in 2017-2018 and an unlikely cause in 2019-2020 (E023).
   - Dive starts and silences: no sign that one whale's sets off another's, but the test is weak (E022, corrected in E030, inconclusive).
-  - **Pull requests merged into main on 2026-12-22:** #1254 to #1257, #1523, #1613 and #1614. Open: #1522, and E031 waits to be opened.
+  - **Pull requests merged into main on 2026-12-22:** #1254 to #1257, #1523, #1613 and #1614. Open: #1522 and #1782 (E031).
   - Reactions to single clicks and pauses: none seen, but the test is blunt (E007 corrected, inconclusive).
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
 
@@ -346,7 +346,7 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - **Against us, seen after the score:** the 15 station-days that the plan left out give +0.54 (0.31 to 0.69), all days +0.27 (0.07 to 0.48). Gap between the two groups p .027. Rhythm, pitch and level of the clicks are alike, so other animals are unlikely. No explanation yet.
 - **Lesson:** +0.61 in development, with the first settings we tried and p .0005, still did not repeat. Days differ more than the bootstrap over days suggests.
 - **Checked on the way:** HAT and CHB hold every recording twice, as FLAC and WAV. Twelve pairs are identical. The first run on VAC ran out of memory before any score, fixed without changing a bit of the result.
-- [Page](https://github.com/abarsegov/whales2human/blob/claude/adeon-far-bearings/theories/failed/shared-course-elsewhere.md), pull request text ready, to be opened by the local session.
+- [Page](https://github.com/abarsegov/whales2human/blob/claude/adeon-far-bearings/theories/failed/shared-course-elsewhere.md), [#1782](https://github.com/DenisSergeevitch/whales2human/pull/1782), opened by the local session at 22:42 UTC.
 
 ### E032 Which was unusual, the test days or the days left out? (2026-12-22, started 22:20 UTC, screening)
 
