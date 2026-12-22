@@ -1,0 +1,54 @@
+date counts [14, 14, 19, 10] listener counts [5, 5, 4, 6, 8, 11, 8, 5, 5] cap 2 median 14.2474 spread 1.40426
+date share, % rows / residualized cue sum of squares / error sum of squares
+0 24.561 14.749 3.163
+1 24.561 9.403 36.615
+2 33.333 63.249 23.461
+3 17.544 12.600 36.761
+common dose, omit 0
+hunts 43 SD 1.52646 fixed-unit pause -1.1372%
+listener    105600 lower0 0.4085511 upper075 0.0856345 upper10pct 0.0351705 first 0.095 (9.063%)
+date          1080 lower0 0.3689394 upper075 0.0617424 upper10pct 0.0312500 first 0.085 (8.149%)
+  independent regression check 5 tails, error < 1e-7 True
+both reject log .075 / 10pct False True
+common dose, omit 1
+hunts 43 SD 1.55407 fixed-unit pause +1.0629%
+listener    220000 lower0 0.6371000 upper075 0.0239955 upper10pct 0.0092182 first 0.060 (5.824%)
+date           720 lower0 0.6484091 upper075 0.0090909 upper10pct 0.0036364 first 0.040 (3.921%)
+  independent regression check 5 tails, error < 1e-7 True
+both reject log .075 / 10pct True True
+common dose, omit 2
+hunts 38 SD 1.04170 fixed-unit pause -2.6688%
+listener    120000 lower0 0.4123833 upper075 0.2826250 upper10pct 0.1885000 first 0.180 (16.473%)
+date           480 lower0 0.3379167 upper075 0.2529167 upper10pct 0.1487500 first 0.165 (15.211%)
+  independent regression check 5 tails, error < 1e-7 True
+both reject log .075 / 10pct False False
+common dose, omit 3
+hunts 47 SD 1.39851 fixed-unit pause -1.3356%
+listener    422400 lower0 0.3184186 upper075 0.0399882 upper10pct 0.0185440 first 0.070 (6.761%)
+date          1728 lower0 0.3304214 upper075 0.0488400 upper10pct 0.0247633 first 0.075 (7.226%)
+  independent regression check 4 tails, error < 1e-7 True
+both reject log .075 / 10pct True True
+equal dates omit Norway False
+hunts 57 SD 1.40426 fixed-unit pause -0.5464%
+listener  10560000 lower0 0.5004235 upper075 0.0918583 upper10pct 0.0332079 first 0.095 (9.063%)
+date          8640 lower0 0.4534848 upper075 0.0375473 upper10pct 0.0130019 first 0.070 (6.761%)
+  independent regression check 5 tails, error < 1e-7 True
+both reject log .075 / 10pct False True
+drop capped, row weights omit Norway False
+hunts 55 SD 1.42777 fixed-unit pause -0.7119%
+listener   7392000 lower0 0.3897394 upper075 0.0112389 upper10pct 0.0028823 first 0.055 (5.351%)
+date         13824 lower0 0.3914401 upper075 0.0122944 upper10pct 0.0067532 first 0.055 (5.351%)
+  independent regression check 5 tails, error < 1e-7 True
+both reject log .075 / 10pct True True
+equal dates omit Norway True
+hunts 38 SD 1.04170 fixed-unit pause -2.5277%
+listener    120000 lower0 0.4495500 upper075 0.2940250 upper10pct 0.2083333 first 0.195 (17.717%)
+date           480 lower0 0.3616667 upper075 0.2608333 upper10pct 0.1570833 first 0.170 (15.634%)
+  independent regression check 5 tails, error < 1e-7 True
+both reject log .075 / 10pct False False
+drop capped, row weights omit Norway True
+hunts 36 SD 1.06658 fixed-unit pause -1.0208%
+listener     84000 lower0 0.4291667 upper075 0.1259881 upper10pct 0.0472857 first 0.105 (9.968%)
+date           768 lower0 0.4257738 upper075 0.1558333 upper10pct 0.0838095 first 0.135 (12.628%)
+  independent regression check 5 tails, error < 1e-7 True
+both reject log .075 / 10pct False False
