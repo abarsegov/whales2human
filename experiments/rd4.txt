@@ -1,0 +1,17 @@
+preserve times True direct checks [('large', 48), ('large keys', 1), ('small', 574), ('small keys', 156)]
+omit March 2 False uncertain positions 61 combinations 2305843009213693952
+ n 367 choices 1152921504606846976 gain -0.022291657 -0.005711009
+ n 371 choices 1152921504606846976 gain -0.030965362 -0.010987259
+range -0.030965362 -0.005711009 reaches 0 False reaches .02 False
+omit March 2 True uncertain positions 25 combinations 33554432
+ n 159 choices 33554432 gain -0.002401319 -0.002204797
+range -0.002401319 -0.002204797 reaches 0 False reaches .02 False
+preserve times False direct checks [('large', 48), ('large keys', 1), ('small', 574), ('small keys', 156)]
+omit March 2 False uncertain positions 61 combinations 2305843009213693952
+ n 367 choices 2017612633061982208 gain -0.022291652 -0.005564197
+ n 369 choices 288230376151711744 gain -0.022131219 -0.005494428
+range -0.022291652 -0.005494428 reaches 0 False reaches .02 False
+omit March 2 True uncertain positions 25 combinations 33554432
+ n 159 choices 33554432 gain -0.002401319 -0.002204797
+range -0.002401319 -0.002204797 reaches 0 False reaches .02 False
+direct count, score, multiplicity and endpoint checks passed
