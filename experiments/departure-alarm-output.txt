@@ -1,0 +1,30 @@
+keys and outcomes agree across 22 tags
+periods 133 timer flow {'before_grid': 0, 'after_grid': 38, 'timers': 1435, 'reset': 1376, 'scored': 31, 'ineligible': 27, 'incomplete': 1}
+warnings 31 periods warned 20 hits 13 false alarms 18 renewed 7
+covered deep starts warned 13 of 118 hit starts outside coverage definition 0
+  sw061 0 of 6 matched 0.22951
+  sw085 1 of 3 matched 0.03333
+  sw090 5 of 12 matched 0.20040
+  sw091 3 of 4 matched 0.31657
+  sw100 2 of 3 matched 0.19390
+  sw103 0 of 1 matched 0.52819
+  sw106 1 of 1 matched 0.64615
+  sw133 1 of 1 matched 0.62080
+matches 31 unmatched 0 dates 8 wins 6 observed 0.52083 expected 0.34611 excess_pp +17.4725
+match depth matches 31 unmatched 0 dates 8 wins 6 observed 0.52083 expected 0.34974 excess_pp +17.1095
+first only matches 20 unmatched 0 dates 8 wins 5 observed 0.46726 expected 0.40491 excess_pp +6.2357
+without sw061 matches 25 unmatched 0 dates 7 wins 6 observed 0.59524 expected 0.36251 excess_pp +23.2730
+without sw078 matches 31 unmatched 0 dates 8 wins 6 observed 0.52083 expected 0.33397 excess_pp +18.6868
+without sw085 matches 28 unmatched 0 dates 7 wins 5 observed 0.54762 expected 0.40204 excess_pp +14.5579
+without sw090 matches 19 unmatched 0 dates 7 wins 5 observed 0.53571 expected 0.36979 excess_pp +16.5928
+without sw091 matches 27 unmatched 0 dates 7 wins 5 observed 0.48810 expected 0.35467 excess_pp +13.3429
+without sw097 matches 31 unmatched 0 dates 8 wins 6 observed 0.52083 expected 0.33034 excess_pp +19.0498
+without sw100 matches 28 unmatched 0 dates 7 wins 5 observed 0.50000 expected 0.37776 excess_pp +12.2242
+without sw103 matches 29 unmatched 1 dates 7 wins 6 observed 0.57143 expected 0.34279 excess_pp +22.8642
+without sw106 matches 30 unmatched 0 dates 7 wins 5 observed 0.45238 expected 0.30070 excess_pp +15.1676
+without sw114 matches 31 unmatched 0 dates 8 wins 6 observed 0.52083 expected 0.32828 excess_pp +19.2553
+without sw115 matches 31 unmatched 0 dates 8 wins 6 observed 0.52083 expected 0.37679 excess_pp +14.4046
+without sw119 matches 31 unmatched 0 dates 8 wins 6 observed 0.52083 expected 0.33638 excess_pp +18.4457
+without sw133 matches 30 unmatched 0 dates 7 wins 5 observed 0.45238 expected 0.30391 excess_pp +14.8468
+without sw134 matches 30 unmatched 1 dates 8 wins 6 observed 0.50000 expected 0.35637 excess_pp +14.3630
+DW-02 all criteria True
