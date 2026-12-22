@@ -1,0 +1,61 @@
+panel original starts 959 exposed 262 b 0.931412 HR 2.53809
+date 14 SE 0.062694 t interval 2.21659 2.90622 deletion HR extremes 2.48211 2.66109
+normal date interval 2.24461 2.86994
+wearer 15 SE 0.098205 t interval 2.05604 3.13315 deletion HR extremes 2.45580 2.77270
+connected 9 SE 0.094202 t interval 2.04251 3.15391 deletion HR extremes 2.46404 2.77306
+component 0 starts 378 exposed 135 dates 2015-03-02 IDs 1 incl unknown False omit b 0.926212
+component 1 starts 303 exposed 56 dates 2015-03-19,2015-03-26,2015-03-31 IDs 4 incl unknown False omit b 1.019950
+component 2 starts 34 exposed 18 dates 2015-04-01,2015-04-07 IDs 2 incl unknown False omit b 0.903570
+component 3 starts 82 exposed 23 dates 2015-04-10,2016-05-13 IDs 2 incl unknown False omit b 0.901804
+component 4 starts 40 exposed 10 dates 2016-04-12 IDs 1 incl unknown True omit b 0.921350
+component 5 starts 73 exposed 14 dates 2014-04-16 IDs 2 incl unknown False omit b 0.914096
+component 6 starts 41 exposed 5 dates 2014-04-24,2016-05-12 IDs 1 incl unknown False omit b 0.939605
+component 7 starts 6 exposed 1 dates 2016-04-24 IDs 1 incl unknown False omit b 0.930511
+component 8 starts 2 exposed 0 dates 2014-04-29 IDs 1 incl unknown False omit b 0.931373
+largest 0.3942 descriptive flag False
+connected over wearer log width 1.03134 wider True
+second fit max abs error 5.38e-08
+world 0 n 1000 bias -0.008288 SD 0.077242 fallbacks profile and grouped 0 0
+choices profile sandwich date wearer log [417, 2, 277, 304] ratio [416, 2, 277, 305]
+profile 956 Wilson 0.94145 0.96706 floor above includes .95 True width 0.312825 target below/above 18 26
+sandwich 896 Wilson 0.87554 0.91343 floor below includes .95 False width 0.279412 target below/above 49 55
+date_t 939 Wilson 0.92242 0.95222 floor unresolved includes .95 True width 0.367412 target below/above 30 31
+wearer_t 929 Wilson 0.91139 0.94333 floor unresolved includes .95 False width 0.364940 target below/above 33 38
+connected_t 931 Wilson 0.91358 0.94512 floor unresolved includes .95 False width 0.381316 target below/above 33 36
+date_normal 922 Wilson 0.90372 0.93705 floor unresolved includes .95 False width 0.333336 target below/above 36 42
+widest_log 982 Wilson 0.97173 0.98858 floor above includes .95 False width 0.408622 target below/above 8 10
+widest_ratio 982 Wilson 0.97173 0.98858 floor above includes .95 False width 0.408621 target below/above 8 10
+paired primary minus wearer 0.05300 MCSE 0.00709
+world 1 n 1000 bias -0.005043 SD 0.174970 fallbacks profile and grouped 0 0
+choices profile sandwich date wearer log [117, 0, 459, 424] ratio [116, 0, 460, 424]
+profile 620 Wilson 0.58951 0.64957 floor below includes .95 False width 0.313441 target below/above 191 189
+sandwich 798 Wilson 0.77200 0.82172 floor below includes .95 False width 0.489655 target below/above 94 108
+date_t 879 Wilson 0.85732 0.89778 floor below includes .95 False width 0.720747 target below/above 55 66
+wearer_t 862 Wilson 0.83923 0.88200 floor below includes .95 False width 0.716720 target below/above 61 77
+connected_t 876 Wilson 0.85412 0.89500 floor below includes .95 False width 0.757273 target below/above 58 66
+date_normal 851 Wilson 0.82759 0.87173 floor below includes .95 False width 0.653900 target below/above 68 81
+widest_log 893 Wilson 0.87231 0.91068 floor below includes .95 False width 0.745624 target below/above 47 60
+widest_ratio 893 Wilson 0.87231 0.91068 floor below includes .95 False width 0.745623 target below/above 47 60
+paired primary minus wearer 0.03100 MCSE 0.00548
+world 2 n 1000 bias 0.006640 SD 0.189408 fallbacks profile and grouped 0 0
+choices profile sandwich date wearer log [103, 1, 263, 633] ratio [103, 1, 263, 633]
+profile 600 Wilson 0.56931 0.62993 floor below includes .95 False width 0.313023 target below/above 210 190
+sandwich 752 Wilson 0.72430 0.77777 floor below includes .95 False width 0.494278 target below/above 126 122
+date_t 858 Wilson 0.83499 0.87827 floor below includes .95 False width 0.744739 target below/above 70 72
+wearer_t 865 Wilson 0.84242 0.88479 floor below includes .95 False width 0.772264 target below/above 67 68
+connected_t 868 Wilson 0.84560 0.88758 floor below includes .95 False width 0.811537 target below/above 63 69
+date_normal 838 Wilson 0.81388 0.85954 floor below includes .95 False width 0.675666 target below/above 80 82
+widest_log 881 Wilson 0.85946 0.89963 floor below includes .95 False width 0.785310 target below/above 61 58
+widest_ratio 881 Wilson 0.85946 0.89963 floor below includes .95 False width 0.785310 target below/above 61 58
+paired primary minus wearer 0.01600 MCSE 0.00397
+world 3 n 1000 bias 0.005583 SD 0.191811 fallbacks profile and grouped 0 0
+choices profile sandwich date wearer log [90, 1, 292, 617] ratio [90, 1, 292, 617]
+profile 561 Wilson 0.53007 0.59147 floor below includes .95 False width 0.313140 target below/above 236 203
+sandwich 751 Wilson 0.72327 0.77681 floor below includes .95 False width 0.501376 target below/above 135 114
+date_t 854 Wilson 0.83076 0.87453 floor below includes .95 False width 0.766367 target below/above 79 67
+wearer_t 857 Wilson 0.83393 0.87733 floor below includes .95 False width 0.786803 target below/above 78 65
+connected_t 878 Wilson 0.85626 0.89685 floor below includes .95 False width 0.858731 target below/above 64 58
+date_normal 835 Wilson 0.81072 0.85672 floor below includes .95 False width 0.695288 target below/above 90 75
+widest_log 872 Wilson 0.84986 0.89129 floor below includes .95 False width 0.800176 target below/above 69 59
+widest_ratio 872 Wilson 0.84986 0.89129 floor below includes .95 False width 0.800176 target below/above 69 59
+paired primary minus wearer 0.01500 MCSE 0.00385
