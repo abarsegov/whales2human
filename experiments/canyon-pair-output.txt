@@ -1,0 +1,15 @@
+band Hz (1800, 4200)
+best 5.0684 dB slope 15.8714 ms/25 m
+grid 128943 140633 lags relative to S6, s +3.024995 +3.112833
+third channel levels 5.878 5.068 4.485 5.357 3.967 5.984 5.951 5.281
+order ties or better incl actual 21 / 36 maximum 5.2810
+displaced ties or better 153 / 199 median 5.2166 max 6.0498
+distant 4.9292 lead 0.1393 pass False
+band Hz (1000, 3400)
+best 4.9449 dB slope 7.6797 ms/25 m
+grid 139265 150943 lags relative to S6, s +8.309656 +8.391350
+third channel levels 5.008 5.023 4.945 2.883 2.628 5.838 5.112 5.441
+order ties or better incl actual 1 / 36 maximum 4.9449
+displaced ties or better 87 / 199 median 4.9115 max 5.2878
+distant 4.8572 lead 0.0877 pass False
+timing anchor accepted False
