@@ -1,0 +1,20 @@
+Reproduced joint/apart: n, last 60, next 120, joint hits by second departure [(10, 0, 9, 0), (15, 0, 0, 0)]
+At own departure: n, earlier tag, later tag, union, either on later clock, missing a tag, union when a tag missing
+joint 10 7 8 9 9 3 3
+apart 15 0 3 3 3 1 1
+strict pairs 25 records n/dates unique, single status, supported, comparable (50, 5) (50, 5) (26, 4) (20, 3) mixed 0 matched tags 4
+  all joint/apart hits/n [(12, 13), (2, 7)] date mean 0.333333 leave-one range (0.0, 0.5) positive and supported False
+  focal joint/apart hits/n [(10, 13), (1, 7)] date mean 0.583333 leave-one range (0.375, 0.875) positive and supported True
+  before joint/apart hits/n [(0, 13), (1, 7)] date mean -0.333333 leave-one range (-0.5, 0) positive and supported False
+any mark on tag pairs 25 records n/dates unique, single status, supported, comparable (50, 5) (50, 5) (46, 5) (32, 4) mixed 0 matched tags 7
+  all joint/apart hits/n [(15, 17), (2, 15)] date mean 0.5625 leave-one range (0.416667, 0.75) positive and supported True
+  focal joint/apart hits/n [(13, 17), (1, 15)] date mean 0.75 leave-one range (0.666667, 0.916667) positive and supported True
+  before joint/apart hits/n [(0, 17), (1, 15)] date mean -0.25 leave-one range (-0.333333, 0) positive and supported False
+without late 078c pairs 20 records n/dates unique, single status, supported, comparable (40, 5) (40, 5) (24, 4) (20, 3) mixed 0 matched tags 4
+  all joint/apart hits/n [(12, 13), (2, 7)] date mean 0.333333 leave-one range (0.0, 0.5) positive and supported False
+  focal joint/apart hits/n [(10, 13), (1, 7)] date mean 0.583333 leave-one range (0.375, 0.875) positive and supported True
+  before joint/apart hits/n [(0, 13), (1, 7)] date mean -0.333333 leave-one range (-0.5, 0) positive and supported False
+both annotated pairs 21 records n/dates unique, single status, supported, comparable (42, 4) (42, 4) (22, 3) (16, 2) mixed 0 matched tags 3
+  all joint/apart hits/n [(9, 10), (1, 6)] date mean 0.5 leave-one range (0.0, 1) positive and supported False
+  focal joint/apart hits/n [(7, 10), (1, 6)] date mean 0.375 leave-one range (0.0, 0.75) positive and supported False
+  before joint/apart hits/n [(0, 10), (0, 6)] date mean 0 leave-one range (0, 0) positive and supported False

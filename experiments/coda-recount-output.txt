@@ -1,0 +1,10 @@
+joint pairs 10 pre60 0 first120 9 before_second 0 own_first 7 own_second 8 own_either 9 second120 9 one_tag_unannotated 3
+apart pairs 15 pre60 0 first120 0 before_second 0 own_first 0 own_second 3 own_either 3 second120 3 one_tag_unannotated 1
+reproduction_checks_passed True
+strict_post unique 50 ambiguous 0 unambiguous 50 supported 26 supported_dates 4 retained 20 tags 4 dates 3 joint_hits_total (12, 13) apart_hits_total (2, 7) date_mean_difference 0.333333 leave_one_date_out_min 0.0 supported_positive False
+strict_focal unique 50 ambiguous 0 unambiguous 50 supported 26 supported_dates 4 retained 20 tags 4 dates 3 joint_hits_total (10, 13) apart_hits_total (1, 7) date_mean_difference 0.583333 leave_one_date_out_min 0.375 supported_positive True
+strict_pre unique 50 ambiguous 0 unambiguous 50 supported 26 supported_dates 4 retained 20 tags 4 dates 3 joint_hits_total (0, 13) apart_hits_total (1, 7) date_mean_difference -0.333333 leave_one_date_out_min -0.5 supported_positive False
+loose_post unique 50 ambiguous 0 unambiguous 50 supported 46 supported_dates 5 retained 32 tags 7 dates 4 joint_hits_total (15, 17) apart_hits_total (2, 15) date_mean_difference 0.5625 leave_one_date_out_min 0.416667 supported_positive True
+exclude_late_078c unique 40 ambiguous 0 unambiguous 40 supported 24 supported_dates 4 retained 20 tags 4 dates 3 joint_hits_total (12, 13) apart_hits_total (2, 7) date_mean_difference 0.333333 leave_one_date_out_min 0.0 supported_positive False
+both_tags_annotated unique 42 ambiguous 0 unambiguous 42 supported 22 supported_dates 3 retained 16 tags 3 dates 2 joint_hits_total (9, 10) apart_hits_total (1, 6) date_mean_difference 0.5 leave_one_date_out_min 0.0 supported_positive False
+Missing support is inconclusive; annotations do not establish source or response.
