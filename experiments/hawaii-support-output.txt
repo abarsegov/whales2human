@@ -1,0 +1,46 @@
+matched source rows 2017-07-16 744
+matched source rows 2017-09-18 510
+matched source rows 2017-10-28 935
+2017-09-18 completed shifts 25
+2017-07-16 completed shifts 25
+2017-09-18 completed shifts 50
+2017-07-16 completed shifts 50
+2017-09-18 completed shifts 75
+2017-10-28 completed shifts 25
+2017-09-18 completed shifts 98
+2017-07-16 completed shifts 75
+2017-07-16 completed shifts 98
+2017-10-28 completed shifts 50
+2017-10-28 completed shifts 75
+2017-10-28 completed shifts 98
+2017-07-16 rows, kept by clock split, median separation (s), shifted range 744 227 17.33417 643 738
+2017-07-16 744 positive, effective, largest weight 0.52957 40.271042 0.109591
+2017-09-18 rows, kept by clock split, median separation (s), shifted range 510 161 17.98488 353 511
+2017-09-18 510 positive, effective, largest weight 0.523529 53.321248 0.080145
+2017-10-28 rows, kept by clock split, median separation (s), shifted range 935 255 18.059 777 932
+2017-10-28 935 positive, effective, largest weight 0.524064 68.374758 0.064463
+reproduced earlier split 2.2165168 -0.0860936 3.1556853 3.0528124
+pooled median span 17.83715
+pooled 2189 positive, effective, largest weight 0.525811 53.14979 0.09498
+full minute by clock support
+observed, kept and omitted contributions 9.1165938 1.4706306 7.6459632
+reference, kept and omitted contributions 4.1547259 1.2581162 2.8966097
+excess, kept, omitted 4.9618679 0.2125144 4.7493535
+kept weight, omitted weight 0.4660257 0.5339743
+omitted share, >=75% 0.9571705 True
+largest whole contributor, clock kept, excess after deletion 2017-09-18 333 328 155 False 3.1650542
+valid-count split by clock support
+observed, kept and omitted contributions 7.491856 2.3706003 5.1212557
+reference, kept and omitted contributions 0.6509088 -0.0959574 0.7468662
+excess, kept, omitted 6.8409473 2.4665577 4.3743895
+kept weight, omitted weight 0.5772393 0.4227607
+largest signed contributor, clock kept, excess after deletion 2017-09-18 333 328 155 False 4.5686919
+date(s), combinations, observed control sd excess upper-fraction whole control whole-excess
+2017-07-16+2017-09-18+2017-10-28 941192 7.491856 0.6509088 4.6200918 6.8409473 0.076367 9.1165938 4.1547259 4.9618679
+2017-07-16 98 -0.5108096 0.2619998 4.8123009 -0.7728095 0.5102041 4.0459515 1.4260047 2.6199467
+2017-09-18 98 81.2839974 2.4576752 19.033109 78.8263223 0.0 32.734646 10.2015554 22.5330906
+2017-10-28 98 26.1104113 2.7968103 20.923855 23.313601 0.1428571 36.888654 24.1214345 12.7672194
+2017-07-16+2017-09-18 9604 6.4582026 0.4720977 4.722243 5.9861049 0.1160975 7.3599274 2.4393146 4.9206129
+2017-07-16+2017-10-28 9604 1.0123438 0.4782437 4.7191425 0.5341001 0.4443982 6.2379073 3.4454209 2.7924864
+2017-09-18+2017-10-28 9604 59.5164815 2.5655471 13.7243838 56.9509344 0.0 34.2044472 15.8280107 18.3764365
+support direction upper dates omissions influence True True False True True True pass False

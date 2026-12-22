@@ -54,7 +54,7 @@ def whole(X, e, k, u, memory):
     return 2*(e@p@e-expected)/u**2, np.sum(p*p)/u**4
 
 
-def unitize(bp, tracks):
+def unitize(bp, tracks, include_all=False):
     memory = bp.memory(tracks)
     bounds = {}
     for B in tracks:
@@ -88,20 +88,34 @@ def unitize(bp, tracks):
                 if valid.sum() < bp.ENOUGH or echo(A, B):
                     continue
                 ident = A.name, B.name, w
-                if not move:
+                if not move or include_all:
                     raw = whole(centered(q[valid]), e[valid], k[valid], u, memory)
+                if not move:
                     full[ident] = (int(valid.sum()), *raw)
                 left, right = valid & (k < j-3), valid & (k >= j+3)
-                if left.sum() < 6 or right.sum() < 6:
+                kept = left.sum() >= 6 and right.sum() >= 6
+                if kept:
+                    assert min(k[right])-max(k[left]) > 6
+                    n, d = align(centered(q[left]), e[left], centered(q[right]), e[right], u)
+                elif not include_all:
                     continue
-                assert min(k[right])-max(k[left]) > 6
-                n, d = align(centered(q[left]), e[left], centered(q[right]), e[right], u)
-                if move:
-                    raw = whole(centered(q[valid]), e[valid], k[valid], u, memory)
-                score.append((n, d, *raw))
+                else:
+                    n, d = 0., 0.
+                if include_all:
+                    ids = np.flatnonzero(valid)
+                    half = len(ids)//2
+                    a, b = ids[:half-3], ids[half+3:]
+                    assert min(len(a), len(b)) >= 4 and k[b[0]]-k[a[-1]] > 6
+                    z, r = align(centered(q[a]), e[a], centered(q[b]), e[b], u)
+                    span = 0. if move else np.median(times[b, 1])-np.median(times[a, 1])
+                    score.append((z, r, *raw, n, d, raw[0]*kept, raw[1]*kept, z*kept, r*kept, kept, span))
+                else:
+                    if move:
+                        raw = whole(centered(q[valid]), e[valid], k[valid], u, memory)
+                    score.append((n, d, *raw))
                 if not move:
                     keys.append(ident)
-        terms = np.array(score).reshape(-1, 4)
+        terms = np.array(score).reshape(-1, 12 if include_all else 4)
         if move:
             return terms.sum(0), len(terms)
         original = {}
@@ -116,11 +130,11 @@ def unitize(bp, tracks):
 
 
 def calculate(job):
-    directory, tracks, date = job
+    directory, tracks, date, *expanded = job
     # Import the verified code by path inside each spawned process on Windows.
     sys.path.insert(0, str(directory))
     import beat_pace as pace
-    calculate_move = unitize(pace, tracks)
+    calculate_move = unitize(pace, tracks, *expanded)
     values = calculate_move(0)
     print("matched source rows", date, values[-1], flush=True)
     shifted = []
