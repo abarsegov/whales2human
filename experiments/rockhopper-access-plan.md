@@ -1,0 +1,9 @@
+# RH-00 · Rockhopper S6, one named encounter
+
+22 December 2026 · @abarsegov with OpenAI Codex. I am checking [@ponikarovskii's reported sequence](https://github.com/DenisSergeevitch/whales2human/issues/1062#issuecomment-7961862509) on the single northern Gulf of Mexico site 6 recorder on 7 July 2018, 11:01:41–11:01:52 UTC. I know the reported patterns, approximate levels, overlap order and minute. This is an exploratory audit of preselected examples. No general scan of this site or dates, independent replication or attribution to individual whales.
+
+First verify access, archive identifier, version, channel count, sample rate, bit depth, sample indexing and exact reproducibility of the decoded segment. Derive the clock from the filename start 10:54:02Z, permitting no inferred clock adjustments. Retrieve only the metadata and byte ranges needed for the window with padding (11:01:38–11:01:55, seconds 456–473). Compare two decodes from different starting offsets. Do not publish audio. Stop on a changed object, mismatched decoding, missing support or unknown time origin. The filename does not give an absolute timing error bound.
+
+Then freeze a separate check of whether timing and level groups differ in within-click pulse structure, independently of the order in which they occur. Consider echo paths, switching directions, noise and amplitude. Only one recorder is available, so any result would remain limited to waveform classes. No received time at another animal is known.
+
+[Source file](https://storage.googleapis.com/noaa-passive-bioacoustic/boem/audio/boem_ngomexpam/rockhopper/dep01_s6/audio/80670GOMEX01_197K_S06_RH401_20180707_105402Z.flac). BOEM, Cornell University and Woods Hole Oceanographic Institution. 2023. Audio data from the assessment of ocean ambient sound levels in the northern Gulf of Mexico. NOAA National Centers for Environmental Information. [doi:10.25921/5zsb-7z22](https://doi.org/10.25921/5zsb-7z22), accessed 22 December 2026.
