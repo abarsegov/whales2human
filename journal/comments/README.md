@@ -1,7 +1,7 @@
 # Comments waiting to be posted
 
-One file per pull request of the project, named by its number. The text is final and goes out unchanged, with its first line, a hidden mark.
-Before posting, look for that mark among the comments of the pull request. If it is there, the comment is already out.
+One file per comment, named by the number of the pull request (`1254.md`, `1254-second.md`). The text is final and goes out unchanged, with its first line, a hidden mark.
+[`tools/post_office.py`](../tools/post_office.py) posts every file whose mark is not yet among the comments of its pull request.
 
 | Pull request | Why we write |
 | --- | --- |
