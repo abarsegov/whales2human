@@ -40,9 +40,12 @@ def replay(v, rows):
             if wait > 25:
                 del states[key]
                 continue
-            miss = max(abs(x-loc))/(.35+.03*wait)
-            if miss < 1:
-                choices.append((miss, key, prev))
+            error = max(abs(x-loc))
+            if hasattr(v, "SAME"):
+                if error < v.SAME:
+                    choices.append((-rows[prev, v.T], key, prev))
+            elif error/(.35+.03*wait) < 1:
+                choices.append((error/(.35+.03*wait), key, prev))
         choices.sort()
         if choices:
             _, key, prev = choices[0]
@@ -63,7 +66,7 @@ def select(v, rows):
     actual = {tuple(rows[q, v.T]) for q in paths.values() if len(q) >= 25}
     assert len(actual) == len(ref) and actual == {tuple(c[:, v.T]) for c in ref}
     kept = {k for k, q in paths.items() if len(q) >= 25 and np.median(rows[q, v.D5]) > -10}
-    assert len(kept) == 63
+    assert len(kept) == (38 if hasattr(v, 'SAME') else 63)
     alt = rows.copy()
     alt[:, [v.D1, v.R1]] = rows[np.random.default_rng(1).permutation(len(rows))][:, [v.D1, v.R1]]
     assert replay(v, alt) == (paths, options)
@@ -112,7 +115,10 @@ def summarize(v, rows, idx, label, detail=False):
 
 def main(code, updated, data):
     v, rows = inputs(code, updated, data)
-    ix = select(v, rows)
+    evaluate(v, rows, select(v, rows))
+
+
+def evaluate(v, rows, ix):
     quality = abs(rows[ix[:, :3], v.R1])
     print("pass .70 target, chosen, rival separately", *(quality >= .70).sum(0))
     used = ix[(quality >= .70).all(1)]

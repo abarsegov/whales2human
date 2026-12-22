@@ -1,0 +1,61 @@
+upstream retained tracks, middle, total 38 31 791
+all revised chains independently matched
+separated links, scramble verified {'chains': 38, 'retained': 6664, 'adjacent': 6626, 'in_file': 6542, 'in_range': 6179, 'with_rival': 6151}
+rival latest cut 0.7 pass target, previous, rival, all 3332 3343 3246 1547 / 6151
+pooled hits 1494 170 delta 0.85585 median abs ms 0.3125 7.02083 mean abs ms 0.68334 9.13517
+channel-1 sign agrees own/rival 0.98772 0.97673
+file, constructed, scored, own hit, rival hit, own only, rival only
+1 194 0 0 0 0 0
+2 269 17 15 1 14 0
+3 391 130 127 0 127 0
+4 374 75 73 0 73 0
+5 409 110 110 0 110 0
+6 325 176 172 38 135 1
+7 326 44 43 0 43 0
+8 243 67 65 0 65 0
+9 327 165 162 3 160 1
+10 467 159 148 33 116 1
+11 394 63 60 20 41 1
+12 404 139 134 29 106 1
+13 402 157 149 23 126 0
+14 402 123 118 13 105 0
+15 217 17 17 0 17 0
+16 283 37 36 0 36 0
+17 400 62 59 10 49 0
+18 324 6 6 0 6 0
+19 0 0 0 0 0 0
+20 0 0 0 0 0 0
+equal-minute rates 0.963708 0.090002 difference 0.873706 positive 16 / 16 omit range 0.865286 0.889625
+minutes coverage hit advantage signs omission pooled True True True True True True True
+rival closest age cut 0.7 pass target, previous, rival, all 3332 3343 3254 1568 / 6151
+pooled hits 1513 172 delta 0.85523 median abs ms 0.3125 7.02083 mean abs ms 0.82539 9.12491
+channel-1 sign agrees own/rival 0.98788 0.9764
+rival latest cut 0.85 pass target, previous, rival, all 1164 1175 1095 136 / 6151
+pooled hits 133 20 delta 0.830882 median abs ms 0.32292 5.57292 mean abs ms 0.65319 6.80974
+channel-1 sign agrees own/rival 1.0 1.0
+separated pass True
+source membership and scramble verified {'all_assignments': 7726, 'two_or_more': 1482, 'kept_assignments': 6626, 'chosen_retained': 1031, 'in_file': 861, 'in_range': 233}
+scored old revised shared target and shared ordered triples 1304 113 70 3
+pass .70 target, chosen, rival separately 150 148 132
+primary n hits chosen rival decisive W L minutes 113 108 101 10 3 4
+median errors ms 0.3125 0.25 chosen most recent 113 both neither 98 2
+minute n W L 2 3 0 0
+minute n W L 5 9 1 0
+minute n W L 6 1 0 0
+minute n W L 9 49 5 0
+minute n W L 10 35 0 2
+minute n W L 12 3 0 0
+minute n W L 13 1 0 0
+minute n W L 14 1 0 0
+minute n W L 17 11 4 1
+lead minimum after omitting a decisive minute 2
+over 2 ms n hits chosen rival decisive W L minutes 5 4 1 4 1 1
+median errors ms 0.22917 3.54167 chosen most recent 5 both neither 0 0
+lead minimum after omitting a decisive minute 0
+both retained n hits chosen rival decisive W L minutes 92 88 85 6 3 4
+median errors ms 0.3125 0.25 chosen most recent 92 both neither 82 1
+lead minimum after omitting a decisive minute -2
+strict n hits chosen rival decisive W L minutes 28 28 28 0 0 0
+median errors ms 0.29167 0.20833 chosen most recent 28 both neither 28 0
+lead minimum after omitting a decisive minute 0
+n decisive minutes share drop separated retained True False False True True True True pass False
