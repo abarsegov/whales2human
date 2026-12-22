@@ -1,0 +1,29 @@
+2017-09-18 marks minutes dropped files (1-based) 87228 270 []
+154 1706_FLAC/1706_20170918_214020_615.flac 22d2a4b272f68b1955963a8118154a49 500000 30000000 6 PCM_16
+155 1706_FLAC/1706_20170918_214120_615.flac 6c2356e1a2eac087c30132549709996d 500000 30000000 6 PCM_16
+original changes, original numerator, denominator 15 6.0868248 0.0242722
+track 333 n 18 columns own/rival/reflected
+receiver 5 pass 18 0 0 median r 0.8589 0.2825 0.1449
+receiver 4 pass 15 0 0 median r 0.9115 0.3173 0.1583
+own/rival/unresolved, own also above reflection 15 0 3 15
+track 328 n 21 columns own/rival/reflected
+receiver 5 pass 20 6 0 median r 0.899 0.345 0.282
+receiver 4 pass 20 9 0 median r 0.9321 0.4277 0.2889
+own/rival/unresolved, own also above reflection 19 0 2 19
+ambiguous seconds d q r5(own/rival/mirror) r4(own/rival/mirror) decision
+7.59228 21.9259 25.2357 0.9051 0.556 0.2674 0.9649 0.6155 0.2807 own
+8.1851 21.8985 25.2357 0.9153 0.5066 0.3355 0.9669 0.5302 0.311 own
+14.9809 21.9196 25.1893 0.899 0.5024 0.2607 0.803 0.7045 0.2567 unclear
+15.63456 21.9062 25.1759 0.8788 0.5238 0.2673 0.9497 0.5608 0.3212 own
+16.28076 21.8799 25.1562 0.9372 0.6149 0.139 0.9786 0.545 0.2774 own
+16.86026 21.9046 25.1797 0.9176 0.5201 0.2591 0.9329 0.5914 0.26 own
+six ties own, rival, unresolved 5 0 1
+decision own stronger
+minimum gap between own and alternative search intervals (ms) 2.78
+minimum separation of distinct reference picks (ms) 37.68
+category n numerator share
+exclusive 6 1.7657737 0.290098
+complete-ambiguous 6 4.4444882 0.730182
+incomplete 3 -0.1234371 -0.020279
+both-receivers 5 2.0910577 0.343538
+also-reflection 5 2.0910577 0.343538
