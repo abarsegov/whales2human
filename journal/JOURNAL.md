@@ -23,6 +23,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
 | Dataset | Reachable from the cloud container | Status |
 | --- | --- | --- |
 | ADEON bottom landers, NOAA NCEI (`gs://noaa-passive-bioacoustic/adeon`) | yes, about 70 MB/s | **new to the project**. Tetrahedral 4-hydrophone arrays, 16 kHz, 7 sites, Nov 2018 to Dec 2020 |
+| ADEON first season, Nov 2017 to Nov 2018 (same bucket) | yes | **new**. 8 kHz, one file per hydrophone. Opened only after the E017 plan was frozen |
 | Bahamas 2002, AUTEC range (Monaco workshop data set 1) | yes, NOAA archive | one encounter, used once (E012) |
 | S01, S19A (GitHub) | yes | heavily reused |
 | S05 workbook (PMC S3) | yes | one encounter |
@@ -189,6 +190,17 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - The seven-site plan sounded like seven independent tests. It is one site, BLE, in a second season, plus small samples. The pages now say so.
 - Lesson for the next plan: put the agreement of the two vertical estimates in the entry rule, and count expected whales per site before promising a pooled test.
 
+### E017 The first season, 2017-2018 (2026-12-22, plan frozen in 6d567cf6 and 289ba15d, running)
+
+- Found by listing the archive: every site has a first season (Nov 2017 to Nov 2018) with four hydrophones in separate files at **8 kHz**. From June 2018 the
+  recorders ran 58 of 60 minutes. Untouched so far. Six recorders are used: BLE 501 and 508, SAV 510 and 505, WIL 511 and 379.
+- The detector was adapted on 667 recordings of BLE AMAR384 thinned to 8 kHz. First try (2-3.7 kHz, same tolerances) kept 11% of the pairs and lost the forecast.
+  Final settings (1.4-3.7 kHz, angular tolerance x 1.5, speeds over 60 s) keep about 60% of the pairs. Speeds correlate at 0.65 with the full recordings.
+- **Side by side does not survive the thinning** (-0.255 becomes +0.028), so this season cannot test the rank. Said in the plan before opening the data.
+- Two judged questions: do neighbours help to forecast course (A) and depth (B) when the older course and depth of the group are known? The control is stricter than in
+  E014 and E015, because it also uses the older part of the same recording. With it the used seasons give A +0.153 and +0.060, B +0.042 and +0.116.
+- Expected power is only about one half for each. A failure will bound the effect and not refute it.
+
 ### Housekeeping (2026-12-22)
 
 - Main grew by some 7,500 commits overnight. #1060 is merged (T-1060) with its own ADEON source entry. Our four result branches now contain main at b20c1b9a, use that entry and merge without conflicts.
@@ -206,7 +218,8 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 
 ## Next
 
-1. **An independent place for the shared course, the rank and the earlier-course question.** Needs an array or paired tags with headings. Candidates behind the network policy: S06 (Mendeley), Zenodo, Figshare.
-2. **Does a whale that swims level leave for its neighbours' depth?** On ADEON this can only be exploratory now, all deployments are spent.
-3. **Does a whale restore its spacing when a neighbour drifts?** Underpowered with one lander: range noise is about twice the effect (E013).
-4. The 1969 report on currents near the Bahamas array (SAUTEC) is known only from its abstract. The archive refuses automated downloads.
+1. **Finish E017**, then decide whether the near-continuous months allow a new question (whole dives, who turns first).
+2. **An independent place for the shared course, the rank and the earlier-course question.** Needs an array or paired tags with headings. Candidates behind the network policy: S06 (Mendeley), Zenodo, Figshare.
+3. **Does a whale that swims level leave for its neighbours' depth?** On ADEON this can only be exploratory now, all deployments are spent.
+4. **Does a whale restore its spacing when a neighbour drifts?** Underpowered with one lander: range noise is about twice the effect (E013).
+5. The 1969 report on currents near the Bahamas array (SAUTEC) is known only from its abstract. The archive refuses automated downloads.
