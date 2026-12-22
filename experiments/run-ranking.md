@@ -19,7 +19,7 @@ For a blinded audio review, one confirmed early return at either of the two deci
 
 ## Different outcome on all corrected cases
 
-Use the [five-mark run](return-clicks.md) as an outcome in its own right, starting within two seconds of the end of B's buzz. The signed rule F adds or subtracts .05 from context C following the partner cue. R always raises C by .05. Probabilities are clipped as in #1116. These predictions were trained on the pause outcome, with no refit or calibration to runs. H uses own history. Loss at constant .5 is .25 in every row. All scores give equal total weight to each wearer within date. Negative R−F favors R.
+Use the [five-mark run](return-clicks.md) as an outcome in its own right, starting within two seconds of the end of B's buzz. The signed rule F changes context C by +.05 for a partner peak-rate rise, −.05 for a fall and zero for a tie. R always raises C by .05. Probabilities are clipped as in #1116. These predictions were trained on the pause outcome, with no refit or calibration to runs. H uses own history. Loss at constant .5 is .25 in every row. All scores give equal total weight to each wearer within date. Negative R−F favors R.
 
 | July | Rule | Runs | H | C | F | R | R−F | Clock change in C−F |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
