@@ -1,0 +1,32 @@
+pinned click tables 42 minutes 2915
+baseline (2802, 881, 166, 105) numbered 442
+encounters {'eligible tables': 42, 'no table': 3}
+flow {'endfire': 115, 'kept': 262, 'edge or gap': 39, 'no aligned table': 23, 'short': 1, 'endpoints': 2}
+all numbered except endfire eligible 262 below 184 future seen 221 promotions 20 to possible 24 fields 4 above .5 20 2s 11 both bounds 20
+development eligible 27 below 12 future seen 15 promotions 7 to possible 7 fields 1 above .5 7 2s 4 both bounds 7
+development unflagged eligible 26 below 12 future seen 15 promotions 7 to possible 7 fields 1 above .5 7 2s 4 both bounds 7
+development no high eligible 27 below 12 future seen 15 promotions 7 to possible 7 fields 1 above .5 7 2s 4 both bounds 7
+held out eligible 235 below 172 future seen 206 promotions 13 to possible 17 fields 3 above .5 13 2s 7 both bounds 13
+held out unflagged eligible 91 below 54 future seen 69 promotions 9 to possible 12 fields 3 above .5 9 2s 5 both bounds 9
+held out no high eligible 75 below 46 future seen 60 promotions 5 to possible 7 fields 2 above .5 5 2s 2 both bounds 5
+certified rows: encounter start field partition p total previous future first2 lower flags
+2017-07-22-78 61762.5227 1706-77 held out 0.49 3 0 3 3 0.741650 -
+2017-07-22-78 61956.8290 1706-77 held out 0.38 6 2 4 0 0.542498 -
+2017-08-19-168 65920.6969 1706-168 held out 0.47 2 1 1 1 0.546308 -
+2017-08-19-168 68649.4773 1706-168 held out 0.38 12 4 8 1 0.563998 loose
+2017-08-19-168 68655.9066 1706-168 held out 0.37 9 4 5 1 0.500891 -
+2017-09-04-98 72840.3380 1705-97 held out 0.16 8 0 8 7 0.517657 turning
+2017-09-04-98 76154.5576 1705-97 held out 0.42 15 7 8 6 0.553286 -
+2017-09-04-98 76644.2089 1705-97 held out 0.43 20 4 16 9 0.700887 -
+2017-09-04-98 77592.8558 1705-97 held out 0.41 5 0 5 0 0.741906 -
+2017-09-04-98 78681.0115 1705-97 held out 0.44 70 34 36 25 0.576205 loose
+2017-09-04-98 79207.0042 1705-97 held out 0.48 14 6 8 6 0.625434 loose turning
+2017-09-04-98 82788.7502 1705-97 held out 0.46 7 3 4 3 0.593102 -
+2017-09-04-98 83060.7953 1705-97 held out 0.39 5 2 3 1 0.522213 -
+2017-09-19-293 2739.1436 1706-285 development 0.35 19 0 19 17 0.854144 -
+2017-09-19-293 2740.4703 1706-285 development 0.39 3 1 2 2 0.522213 -
+2017-09-19-293 2754.4853 1706-285 development 0.47 1 0 1 1 0.602780 -
+2017-09-19-293 2770.0107 1706-285 development 0.30 5 0 5 3 0.638614 -
+2017-09-19-293 2831.4286 1706-285 development 0.45 2 0 2 1 0.659797 -
+2017-09-19-293 2916.1429 1706-285 development 0.48 1 0 1 0 0.612351 -
+2017-09-19-294 6671.5882 1706-285 development 0.43 3 0 3 0 0.692599 -

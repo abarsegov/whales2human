@@ -1,0 +1,30 @@
+pinned click tables 42 minutes 2915
+encounters {'eligible tables': 42, 'no table': 3}
+held all kept add maybe 235 63 13 4
+  local3 hits 22 of 63 original 34.921 range 37.662 40.506 change pp +2.742 +5.586
+  local1 hits 37 of 63 original 58.730 range 63.158 65.000 change pp +4.428 +6.270
+  away3 hits 21 of 63 original 33.333 range 29.487 32.051 change pp -3.846 -1.282
+development all kept add maybe 27 15 7 0
+  local3 hits 1 of 15 original 6.667 range 13.636 13.636 change pp +6.970 +6.970
+  local1 hits 3 of 15 original 20.000 range 36.364 36.364 change pp +16.364 +16.364
+  away3 hits 0 of 15 original 0.000 range 9.091 9.091 change pp +9.091 +9.091
+pooled all kept add maybe 262 78 20 4
+  local3 hits 23 of 78 original 29.487 range 32.323 34.653 change pp +2.836 +5.166
+  local1 hits 40 of 78 original 51.282 range 57.143 58.824 change pp +5.861 +7.541
+  away3 hits 21 of 78 original 26.923 range 25.000 27.000 change pp -1.923 +0.077
+held clean all kept add maybe 91 37 9 3
+  local3 hits 10 of 37 original 27.027 range 29.787 33.333 change pp +2.760 +6.306
+  local1 hits 19 of 37 original 51.351 range 56.522 59.184 change pp +5.170 +7.832
+  away3 hits 7 of 37 original 18.919 range 18.750 21.277 change pp -0.169 +2.358
+without 1705-97 all kept add maybe 62 28 5 2
+  local3 hits 3 of 28 original 10.714 range 11.765 14.706 change pp +1.050 +3.992
+  local1 hits 9 of 28 original 32.143 range 39.394 42.857 change pp +7.251 +10.714
+  away3 hits 3 of 28 original 10.714 range 11.429 12.121 change pp +0.714 +1.407
+without 1706-168 all kept add maybe 220 56 10 4
+  local3 hits 21 of 56 original 37.500 range 41.791 44.928 change pp +4.291 +7.428
+  local1 hits 32 of 56 original 57.143 range 60.606 62.857 change pp +3.463 +5.714
+  away3 hits 21 of 56 original 37.500 range 33.824 36.765 change pp -3.676 -0.735
+without 1706-77 all kept add maybe 205 44 11 2
+  local3 hits 20 of 44 original 45.455 range 47.273 49.123 change pp +1.818 +3.668
+  local1 hits 33 of 44 original 75.000 range 78.182 78.947 change pp +3.182 +3.947
+  away3 hits 19 of 44 original 43.182 range 36.364 38.596 change pp -6.818 -4.585
