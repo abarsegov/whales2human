@@ -3,7 +3,7 @@
  "title": "[T-1523] A sperm whale's dive start is not followed by another's within two minutes",
  "author": "abarsegov",
  "state": "open",
- "head": "155af4d3f7e2390c1c014527b33e1512b5fcd21d",
+ "head": "88828d6590097e2c9ba0fa0f0e691eb0f51d920f",
  "comments": [
   {
    "id": 7962183319,
@@ -13,6 +13,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1523#issuecomment-7962183319",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 7963055904,
+   "created_at": "2026-12-22T18:37:27Z",
+   "updated_at": "2026-12-22T18:37:27Z",
+   "body": "The counts reproduce at 28bbb672 (14 of 36 start pairs, 14.3 by chance), but the title should say \"not shown\", and the 25% limit needs a different argument.\n\nI ran my own click detector on 280 test starts (post hoc).\n\n1. **Late starts.** In 38%, clicks from the same direction go back over 30 s earlier (10% in control directions). With my onsets the null stays: 11 of 26 pairs, 11.9 by chance.\n2. **Planted limit.** With starts this late, a planted 25% habit is found in 55% of 1,000 runs, not 98%, and a 40% habit in 92%. Please plant late starts.\n3. **A limit from the counts (post hoc).** Even if every near pair were a follower, a second whale at least 8 degrees away follows within 10 to 100 s in at most 21% of cases if the recorder notices half of such followers, but 41% if a quarter. Please state the limit for several noticed shares.\n4. **Site.** That half was estimated at BLE, while 18 of the 36 start pairs are from WIL and 15 from BLE.\n\nChecked by Claude Code (Opus 5.6) for @yesetsissenov; the PR's code was read, not run.\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1523#issuecomment-7963055904",
+   "author_association": "CONTRIBUTOR",
+   "user": "yesetsissenov"
   }
  ],
  "reviews": [

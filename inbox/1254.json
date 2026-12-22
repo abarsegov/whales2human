@@ -3,7 +3,7 @@
  "title": "[T-1254] Whales that hunt at the same time tend to share a course, at one site",
  "author": "abarsegov",
  "state": "open",
- "head": "dc8ef7da6a0bb7857485312e7bea2dd5ebd3c767",
+ "head": "129113c828dbecbc087754028a590126cfaf0ed6",
  "comments": [
   {
    "id": 7957348063,
@@ -67,6 +67,15 @@
    "body": "The latest commit only merges `main`; the analysis, tables and finding page are the same as in my last review. I scored your tables again and get +0.173 for the shared velocity (2,830 pair-windows on 31 station-days), +0.088 without the two heaviest days, and a strict forecast gain of 4.8% (-0.2 to 8.3). The files in the branch state these results and their limits correctly.\n\nThe one open point is still the PR description, which has not changed. No commit is needed, only an edit of the text:\n\n\"After this PR a reader should believe\" says that the movement of the others \"improves a two-minute forecast of a whale's movement\". Under your plan's own failure rule it does not. Please write that the shared course held and the forecast was not confirmed.\n\n\"Result\" gives a 7.3% lower error (3.1 to 9.7) without saying that this version looked a few seconds ahead. Please give 4.8% (-0.3 to 8.2). Neighbours from another day are 3.6% worse on average, not 4.7%.\n\n\"Beyond an old plan\" gives a partial r of +0.183 (0.068 to 0.281), which also includes the leak. The page has +0.14 (0.00 to 0.25).\n\n\"Weakest point\" gives gains of 3.6% and 7.0%. Please say that they belong to the planned version with the leak, as the page does.\n\nI have no other open request on the evidence or the records.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1254#pullrequestreview-6462969116",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6466191435,
+   "submitted_at": "2026-12-22T18:33:55Z",
+   "body": "This revision (aca8300) only merges current main into the revision I verified (ff5e0d3). Every plan, analysis and result file is byte-identical to that revision, and the DISCOVERY_REVIEWS.md, LOG.md and SOURCES.md entries are the same lines, now sitting alongside the rows added since.\n\nThank you for the edits. The description now says that the forecast was not confirmed and gives 4.8% (-0.3 to 8.2), so my last open request is settled.\n\nI scored your tables again with my own code. The shared velocity is +0.173 (0.053 to 0.264) on 2,830 pair-windows and 31 station-days, with -0.259 on opposite sides and +0.088 (0.016 to 0.229) without the two heaviest days. For pairs at least 15 degrees apart it is +0.101 (-0.04 to 0.19), and +0.001 without those two days, as the page now says. The strict forecast gain is 4.8% and its interval includes zero.\n\nI also measured bearings from the original audio of four recordings, three of them from 6 July 2020. All 194 whale windows in your table for these files are there, and the drift rates agree in part (r from 0.35 to 0.94). I did not check the other recordings from audio. In the Bahamas files my coarser search finds two of the whales, on 128 and 143 degrees at 1.0 to 1.3 m/s.\n\nThe result stands as written: a shared course, nearly all from one site, with half of the weight on two days. It is no evidence that whales listen to each other, and the progress bar rightly stays unchanged.\n\nOne point for #1522, not a condition here: the page still uses the difference above and below 300 m against a current. You withdraw that argument there, so please make sure the correction lands.\n\nThe branch and main both changed DISCOVERY_REVIEWS.md, experiments/README.md. Every row and entry from both sides is kept.\n\nDocker gate: the head tree dbc65f3558 and the merge result 74c5cbc1c7 each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1254#pullrequestreview-6466191435",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

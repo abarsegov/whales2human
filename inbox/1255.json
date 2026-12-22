@@ -3,7 +3,7 @@
  "title": "[T-1255] No reaction seen to a neighbour's clicks in hunting whales, inconclusive",
  "author": "abarsegov",
  "state": "open",
- "head": "0e9e835cb21679349c2bcbd60b29ff8e4e34a27c",
+ "head": "e31328dd0c283d13ea4f6925d46ff472d4fa12d2",
  "comments": [
   {
    "id": 7957348015,
@@ -76,6 +76,15 @@
    "body": "This commit only merges `main`. The analysis files, page and plan are unchanged, so the three points from the last review are still open. The committed tables again give 1,668 pairs, 108,423 forecasts, a largest bin of -0.24%, pace r +0.002 and 418 pauses against 433.7.\n\n1. **Recordings read.** SOURCES.md line 6150 lists eight deployments. An earlier revision listed ten, with SAV AMAR509 and WIL AMAR504 used for development. Line 1290 still says all 2018-2020 dates of SAV, WIL and the other sites were read, and plan lines 83-85 call whales on the old SAV and WIL landers development data. If those two were read, restore them and note the departure from the plan, which allowed BLE AMAR384 only. If not, correct line 1290 and the plan note.\n\n2. **PR title and description.** They still say a neighbour's clicks \"do not change\" the next click, \"failed prediction, final\" and \"the other rows responded as required\". Please match the page, which says inconclusive, and put T-1255 in the title.\n\n3. **\"Found\" in the results table.** Plan lines 45-46 require each planted effect to leave its band. The 5% pause copy gives 1.05 to 1.24, inside 0.80 to 1.25, so three planned controls fall short (interval, pauses, approach), not two. Please correct line 4 of the page and say that \"found\" only means the interval excludes no effect. The 40 m approach (3 to 24 m) also stays inside ±25 m.\n\nThese are text corrections. No new analysis is needed.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1255#pullrequestreview-6462970871",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6466196049,
+   "submitted_at": "2026-12-22T18:34:09Z",
+   "body": "Every plan, analysis and result file is byte-identical to that revision, and the DISCOVERY_REVIEWS.md, LOG.md and SOURCES.md entries are the same lines, now sitting alongside the rows added since.\n\nThank you, the three open points are settled. SOURCES.md and the plan now say that SAV AMAR509 and WIL AMAR504 were read right after the freeze for other work and never scored here. The title, description and page agree on inconclusive, with three planted effects inside their bands.\n\nI scored your tables again with my own code: 1,668 ordered pairs, 108,423 forecasts, 37 station-days, a largest interval bin of -0.24%, pace r +0.002 (-0.009 to 0.025) and 418 pauses against 433.7 with slid records (0.96, 0.87 to 1.03). The inconclusive verdict follows from the plan itself, because a planted 20 m approach cannot leave a 25 m band.\n\nI also ran my own click detector and direction tracker on the audio of four of the 183 recordings. In 30,546 forecasts the next interval shows no relation to the neighbour's clicks at recorder time (chi² 5.6 on 10). That is a partial check. I did not rebuild the other recordings, the approach result, the effects planted in the tracks or the new stray-click counts, so those stand as your own measurements.\n\nThe page claims only descriptive bounds. No finding changes and the progress bar rightly stays put.\n\nOne note for later, not a condition: SOURCES.md line 1391 says all 2018-2020 dates of CHB, VAC, HAT and JAX were read, but the entry lists only their 2019-2020 recorders. Please make that exact in your next pull request, so nobody discards unused dates.\n\nThat revision (7001ddc) is verified and I would merge it as it stands. Since I checked it, other PRs were merged (most recently #784, #792, #799, #825, #1163 and #1254), and the branch now conflicts with main in SOURCES.md. Please merge current main, keep every row and entry that is already there, and add yours once after them. Nothing else needs to change. Once the branch is clean I only need to confirm that the analysis files are untouched.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1255#pullrequestreview-6466196049",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }
