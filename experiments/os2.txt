@@ -1,0 +1,59 @@
+OS-01 reconstruction, gap lists and common masks verified
+near dates pairs stretches used/available, swaps 9/9 14/14 86/86 362
+reused observed swapped positions 16952 17186 169006 6855 6288 193838
+date mean % last O X prior O X 3.975818 3.222431 1.676867 1.709138
+pp last prior difference 0.753387 -0.032271 0.785658 positive dates 5 3 6
+omission minima last and difference 0.007914 0.068028
+sw02_254 pairs stretches swaps 3 11 16 pp -0.047002 -0.574074 0.527072 omit 0.853436 0.035454 0.817981
+sw14_119 pairs stretches swaps 1 6 14 pp 0.354957 -0.489827 0.844784 omit 0.803191 0.024923 0.778267
+sw15_061 pairs stretches swaps 1 5 10 pp -0.666667 -0.292297 -0.374370 omit 0.930894 0.000232 0.930662
+sw15_078 pairs stretches swaps 4 15 19 pp 0.520493 -0.092440 0.612933 omit 0.782499 -0.024750 0.807249
+sw15_090 pairs stretches swaps 1 6 15 pp 0.707657 -0.555556 1.263212 omit 0.759103 0.033140 0.725964
+sw15_091 pairs stretches swaps 1 7 21 pp -0.412698 1.071429 -1.484127 omit 0.899148 -0.170234 1.069381
+sw18_140 pairs stretches swaps 1 8 28 pp 0.669062 -0.151038 0.820100 omit 0.763928 -0.017425 0.781353
+sw19_241 pairs stretches swaps 1 22 225 pp -1.062490 0.602888 -1.665378 omit 0.980372 -0.111666 1.092038
+sw21_215 pairs stretches swaps 1 6 14 pp 6.717172 0.190476 6.526696 omit 0.007914 -0.060114 0.068028
+sign criterion True
+same first dates pairs stretches used/available, swaps 9/9 14/14 81/86 191
+reused observed swapped positions 8471 7210 91318 3490 3171 102810
+date mean % last O X prior O X 4.059910 2.982885 1.794759 1.588844
+pp last prior difference 1.077024 0.205915 0.871109 positive dates 7 5 6
+omission minima last and difference 0.489088 0.271322
+sign criterion True
+observed ends dates pairs stretches used/available, swaps 9/9 14/14 73/86 302
+reused observed swapped positions 15328 15013 136354 6020 5146 159692
+date mean % last O X prior O X 3.854489 3.182349 1.740786 1.812390
+pp last prior difference 0.672140 -0.071603 0.743743 positive dates 5 3 6
+omission minima last and difference -0.083489 0.020874
+sign criterion False
+both restrictions dates pairs stretches used/available, swaps 9/9 12/14 65/86 164
+reused observed swapped positions 7620 6411 76584 3109 2665 87818
+date mean % last O X prior O X 3.872620 2.896923 1.682595 1.628843
+pp last prior difference 0.975698 0.053752 0.921946 positive dates 7 5 6
+omission minima last and difference 0.375095 0.328513
+sign criterion True
+buzz lists dates pairs stretches used/available, swaps 3/3 3/3 36/36 267
+reused observed swapped positions 15961 16266 113004 5991 5315 137744
+date mean % last O X prior O X 8.630335 6.522421 1.959810 1.745702
+pp last prior difference 2.107915 0.214108 1.893806 positive dates 2 2 2
+omission minima last and difference -0.196714 -0.422639
+sign criterion False
+other six dates pairs stretches used/available, swaps 6/6 11/11 50/50 95
+reused observed swapped positions 991 920 56002 864 973 56094
+date mean % last O X prior O X 1.648559 1.572436 1.535395 1.690856
+pp last prior difference 0.076123 -0.155461 0.231584 positive dates 3 1 4
+omission minima last and difference -0.050183 0.025258
+sign criterion False
+equal stretches dates pairs stretches used/available, swaps 9/9 14/14 86/86 362
+reused observed swapped positions 16952 17186 169006 6855 6288 193838
+date mean % last O X prior O X 4.032805 3.261447 1.720743 1.729087
+pp last prior difference 0.771358 -0.008344 0.779702 positive dates 5 3 6
+omission minima last and difference 0.014689 0.046646
+sign criterion True
+far dates pairs stretches used/available, swaps 1/2 1/2 12/13 63
+reused observed swapped positions 3014 3806 37800 2166 2154 37800
+date mean % last O X prior O X 7.973545 10.068783 5.730159 5.698413
+pp last prior difference -2.095238 0.031746 -2.126984 positive dates 0 1 0
+sw17_182 unmatched
+sw17_186 pairs stretches swaps 1 12 63 pp -2.095238 0.031746 -2.126984
+inconclusive support
