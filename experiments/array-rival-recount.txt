@@ -1,0 +1,5 @@
+files=18 rows=17437 tracks_retained=63 events=7646
+all corr=0.70 ambiguous=1304 both_retained=1281 >2ms=19 decisive=41 chosen_unique=19 rival_unique=22 ties=1252 neither=11
+retained corr=0.70 ambiguous=1281 both_retained=1281 >2ms=19 decisive=40 chosen_unique=18 rival_unique=22 ties=1230 neither=11
+separated corr=0.70 ambiguous=19 both_retained=19 >2ms=19 decisive=18 chosen_unique=6 rival_unique=12 ties=0 neither=1
+all corr=0.85 ambiguous=226 both_retained=221 >2ms=2 decisive=4 chosen_unique=1 rival_unique=3 ties=222 neither=0
