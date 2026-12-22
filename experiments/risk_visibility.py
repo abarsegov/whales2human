@@ -31,7 +31,7 @@ def collect(script, modules, data, reader, directory):
     far = os.cohorts(jc, rows, flags)["far"]
     prep = os.prepare(jc, far, dates, flags)
     assert len(prep["D"]) == 957 and os.observed(prep["D"]) == 93
-    audio, rec, _ = vis.load_audio(data/jc.S19A, directory)
+    audio, rec = vis.load_audio(data/jc.S19A, directory)
     assert len(audio) == 218 and set(audio) == set(range(2, 220))
     tag = [r for r in rows if r["tag"] == TAG]
     assert len(tag) == 1270 and dates[TAG] == DAY
