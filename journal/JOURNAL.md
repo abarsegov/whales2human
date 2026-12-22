@@ -18,9 +18,10 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   - **Held twice or more under frozen plans:** whales that click at the same time share a course (E009, E017) and, in the same minute, a depth (E014, E017).
   - **Exploratory:** they stand side by side (E010). SAV does not support it as a second site.
   - **Not confirmed:** the two-minute forecast from neighbours (E011 corrected, 4.8%, -0.3 to 8.2) and a drift towards their depth (failed in E017).
-  - **What a neighbour tells about a whale's next two minutes is the course that whales there had already kept** (E017, post hoc, partial r +0.01, -0.03 to 0.06 beyond it).
+  - **What a neighbour tells about a whale's next two minutes is the course that whales there had already kept** (E017, post hoc). Partial r +0.10 (0.05 to 0.16) beyond the older whales, +0.01 (-0.03 to 0.06) beyond one course pooled from them and the neighbours.
   - A current is too weak to give this course in 2017-2018 and an unlikely cause in 2019-2020 (E023).
-  - Dive starts and silences of one whale do not set off another's (E022).
+  - Dive starts and silences: no sign that one whale's sets off another's, but the test is weak (E022, corrected in E030, inconclusive).
+  - **Pull requests merged into main on 2026-12-22:** #1254, #1255, #1256, #1257 and #1613.
   - Reactions to single clicks and pauses: none seen, but the test is blunt (E007 corrected, inconclusive).
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
 
@@ -316,7 +317,28 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - **Source:** the MARS hydrophone in Monterey Bay (MBARI Pacific Sound, 16 kHz, one hydrophone, 891 m deep, continuous since 2015). No gaps, which was the main weakness of ADEON. Only used here before for a detector test (T02 #470).
 - **Split fixed before any audio was opened:** days with at least 45 minutes of ten or more marks in the catalogue of Oestreich et al. 2024 (S470O). 101 days of 2015-2018 for development, 84 days of 2019-2022 for the test. Nobody opens a test day until a plan is committed.
 - First look, six development days: trains of 5.0 to 5.3 s with a scatter of 0.05 s on 4 December 2015 and 13 October 2016, for over an hour with short pauses. On both days other whales hunt at the same time for some minutes.
-- With one hydrophone a whale has no position. Two whales are certain only while slow and usual clicks overlap.
+- With one hydrophone a whale has no position. Two whales are certain only while slow and usual clicks overlap. A count of two or more whales from rhythm alone is right in 49% of cases against the ADEON tracks.
+- First 16 development days hold few slow trains: 39 on 2015-12-04, 18 on 2016-10-13, 0 to 4 on the others. More days are being counted. If too few overlap with hunting whales, this ends here.
+
+### E029 Why our pull requests kept conflicting (2026-12-22, solved)
+
+- Everybody adds rows at the same ends of LOG, SOURCES, DISCOVERY_REVIEWS and the experiments page, so git meets two changes in one place. [`tools/settle.py`](tools/settle.py) moves our rows to places that
+  500 merges have not touched, [`tools/sync.py`](tools/sync.py) rebuilds a shared file from main plus our rows when it still conflicts. Checked alone, in every order and after each of 46 other open pull requests: no conflict.
+- "Changes requested" is something else. It is the last verdict of the maintainer and stays until the maintainer reviews again.
+
+### E030 Dive starts are noticed late (2026-12-22, after review, corrects E022)
+
+- @yesetsissenov and @DenisSergeevitch found it, our clicks confirm it: 42% of 297 held-out starts have clicks from the same direction over 30 s earlier, 46% of 273 ends go on for over 30 s (empty directions 1%).
+- With such delays planted, only a habit of 50% of dive starts is found in 90% of 1,000 runs, if half of the followers are noticed. **Verdict changed from failed to inconclusive.** Events moved to the first or last faint click: 12 pairs against 12.9, 8 against 8.2, 6 against 7.6.
+- **Lesson:** a planted effect must go through the same faults as the real one. We had made this mistake before with copied pauses (E026).
+
+### E031 Does the shared course hold at other sites? (2026-12-22, plan frozen in 3491da4b, test running)
+
+- Found that deployments of 2018-2019 at VAC, HAT, JAX and CHB were never read by us. These shallow sites failed our echo calibration in 2019-2020, so the old method cannot use them.
+- **New measure without distance:** whales with one velocity drift the same way round when they are on the same side of the recorder. Score from -1 to +1, needs bearings only.
+- Development on 2019-2020 at these sites (already read): **+0.61 (0.46 to 0.74)**, 132 pairs on 44 station-days, whales of other days +0.04. BLE 2018-2019 gives +0.37 with the same measure.
+- Tried to break it: other days at the same bearings, a vertical wrong by 10 degrees, one whale seen in two directions (rhythms differ), days in a row as one encounter. It stands. **A current is not excluded** by this measure.
+- Branch `claude/adeon-far-bearings`, [plan](https://github.com/abarsegov/whales2human/blob/claude/adeon-far-bearings/experiments/adeon/far-plan.md). No pull request before the test is scored.
 
 ### Housekeeping (2026-12-22)
 
@@ -342,7 +364,7 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 
 ## Next
 
-1. **An independent place for the shared course, the rank and the earlier-course question.** Needs an array or paired tags with headings. Candidates behind the network policy: S06 (Mendeley), Zenodo, Figshare.
+1. **An independent place for the shared course:** E031 is running. If it holds, the first season (2017-2018) at the same sites is a further unread test. For the rank and the earlier course we still need distances.
 2. **The sound itself.** So far only positions were used. Does the kind of sound (buzz, slow clicks, coda) of a neighbour go with a change that the common course does not explain?
 3. **Does a whale restore its spacing when a neighbour drifts?** Underpowered with one lander: range noise is about twice the effect (E013).
 4. The 1969 report on currents near the Bahamas array (SAUTEC) is known only from its abstract. The archive refuses automated downloads.

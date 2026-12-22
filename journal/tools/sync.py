@@ -16,13 +16,9 @@ import settle  # noqa: E402
 
 MAIN = "https://github.com/DenisSergeevitch/whales2human"
 # branch: (pull request, branch it builds on)
-BRANCHES = {
-    "claude/adeon-neighbour-independence": (1255, None),
-    "claude/adeon-abreast": (1256, None),
-    "claude/adeon-shared-depth": (1257, None),
-    "claude/adeon-first-season": (1522, "claude/adeon-shared-depth"),
+BRANCHES = {                                                                # merged and taken out: #1254, #1255, #1256, #1257, #1613
+    "claude/adeon-first-season": (1522, None),
     "claude/adeon-dive-starts": (1523, None),
-    "claude/compass-repair": (1613, None),
     "claude/tagged-course": (1614, None),
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
