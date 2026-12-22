@@ -1,0 +1,192 @@
+search_exit_clock.py
+input 182a {'rows': 640, 'RC': 492, 'BUZZ': 141, 'empty': 5, 'dup': 2}
+input 182b {'rows': 430, 'RC': 334, 'BUZZ': 87, 'empty': 8, 'dup': 1}
+input 186a {'rows': 960, 'RC': 754, 'BUZZ': 187, 'empty': 14, 'dup': 5}
+input 186b {'rows': 900, 'RC': 602, 'BUZZ': 279, 'empty': 16, 'dup': 3}
+flow 182 {'initial': 6106, 'not_at_risk': 4744, 'control_kept': 605, 'cue_kept': 128, 'control_early': 518, 'cue_early': 105, 'cue_censored': 2, 'control_outside': 2, 'control_censored': 2}
+pair shift initial warning n distinct 182 0 235 175
+transition {('censored', 'censored'): 2, ('continue', 'continue'): 21, ('direct', 'continue'): 2, ('direct', 'direct'): 12, ('early', 'direct'): 8, ('early', 'early'): 86, ('early', 'other'): 11, ('other', 'continue'): 8, ('other', 'other'): 85}
+standard kept, direct, other pairs of n and unique 128 103 14 12 93 83
+standard 182a kept, direct 54 46 6 4
+standard 182b kept, direct 74 57 8 8
+earlier kept, direct, other pairs of n and unique 147 116 20 15 96 85
+earlier 182a kept, direct 64 54 9 6
+earlier 182b kept, direct 83 62 11 9
+distinct direct gained lost 5 2
+early 105 104
+early complete one-second checks 105
+stage n unique, direct n unique, possible by B end n unique, by buzz n unique
+B ends first or tied 21 21 6 6 0 0 0 0
+during delay 65 65 12 12 6 6 6 6
+grid wait only 19 19 8 8 8 8 8 8
+all early 105 104 26 26 14 14 14 14
+all early possible by B end 46 46
+missing geometry 0
+standard kept possible at decision, direct possible at decision, end, buzz 123 101 14 12 14 12 14 12
+earlier kept possible at decision, direct possible at decision, end, buzz 117 93 18 14 20 15 20 15
+flow 182 {'initial': 6106, 'not_at_risk': 4750, 'control_kept': 610, 'cue_kept': 123, 'control_early': 511, 'cue_early': 106, 'cue_censored': 2, 'control_outside': 2, 'control_censored': 2}
+pair shift initial warning n distinct 182 -2 231 177
+transition {('censored', 'censored'): 2, ('continue', 'continue'): 21, ('direct', 'continue'): 2, ('direct', 'direct'): 12, ('early', 'direct'): 4, ('early', 'early'): 87, ('early', 'other'): 15, ('other', 'continue'): 7, ('other', 'other'): 81}
+standard kept, direct, other pairs of n and unique 123 103 14 14 88 80
+earlier kept, direct, other pairs of n and unique 142 116 16 14 96 86
+distinct direct gained lost 2 2
+flow 182 {'initial': 6106, 'not_at_risk': 4754, 'control_kept': 604, 'cue_kept': 128, 'control_early': 512, 'cue_early': 102, 'cue_censored': 2, 'control_outside': 2, 'control_censored': 2}
+pair shift initial warning n distinct 182 2 232 174
+transition {('censored', 'censored'): 2, ('continue', 'continue'): 21, ('direct', 'continue'): 2, ('direct', 'direct'): 13, ('early', 'direct'): 6, ('early', 'early'): 83, ('early', 'other'): 13, ('other', 'continue'): 4, ('other', 'other'): 88}
+standard kept, direct, other pairs of n and unique 128 104 15 13 92 83
+earlier kept, direct, other pairs of n and unique 147 118 19 15 101 90
+distinct direct gained lost 4 2
+flow 186 {'initial': 6060, 'not_at_risk': 4978, 'cue_kept': 69, 'cue_early': 280, 'control_early': 608, 'control_kept': 123, 'cue_censored': 1, 'control_censored': 1}
+pair shift initial warning n distinct 186 0 350 267
+transition {('censored', 'censored'): 1, ('continue', 'continue'): 4, ('direct', 'direct'): 3, ('early', 'direct'): 3, ('early', 'early'): 261, ('early', 'other'): 16, ('other', 'continue'): 1, ('other', 'other'): 61}
+standard kept, direct, other pairs of n and unique 69 50 3 2 62 48
+standard 186a kept, direct 31 26 3 2
+standard 186b kept, direct 38 24 0 0
+earlier kept, direct, other pairs of n and unique 88 67 6 5 77 62
+earlier 186a kept, direct 42 36 3 2
+earlier 186b kept, direct 46 31 3 3
+distinct direct gained lost 3 0
+early 280 251
+early complete one-second checks 280
+stage n unique, direct n unique, possible by B end n unique, by buzz n unique
+B ends first or tied 58 58 18 18 0 0 0 0
+during delay 203 199 53 53 2 2 2 2
+grid wait only 19 19 3 3 3 3 3 3
+all early 280 251 74 69 5 5 5 5
+all early possible by B end 39 39
+missing geometry 0
+standard kept possible at decision, direct possible at decision, end, buzz 69 50 3 2 3 2 3 2
+earlier kept possible at decision, direct possible at decision, end, buzz 85 64 6 5 6 5 6 5
+flow 186 {'initial': 6060, 'not_at_risk': 4986, 'cue_kept': 68, 'cue_early': 273, 'control_early': 606, 'control_kept': 125, 'cue_censored': 1, 'control_censored': 1}
+pair shift initial warning n distinct 186 -2 342 265
+transition {('censored', 'censored'): 1, ('continue', 'continue'): 3, ('direct', 'direct'): 4, ('early', 'direct'): 3, ('early', 'early'): 255, ('early', 'other'): 15, ('other', 'continue'): 2, ('other', 'other'): 59}
+standard kept, direct, other pairs of n and unique 68 53 4 4 61 49
+earlier kept, direct, other pairs of n and unique 86 67 7 7 74 60
+distinct direct gained lost 3 0
+flow 186 {'initial': 6060, 'not_at_risk': 4970, 'cue_kept': 65, 'cue_early': 281, 'control_early': 611, 'control_kept': 131, 'cue_censored': 1, 'control_censored': 1}
+pair shift initial warning n distinct 186 2 347 267
+transition {('censored', 'censored'): 1, ('continue', 'continue'): 4, ('direct', 'direct'): 4, ('early', 'direct'): 2, ('early', 'early'): 257, ('early', 'other'): 22, ('other', 'continue'): 2, ('other', 'other'): 55}
+standard kept, direct, other pairs of n and unique 65 48 4 3 57 45
+earlier kept, direct, other pairs of n and unique 89 67 6 5 77 62
+distinct direct gained lost 2 0
+distinct per pair 0 -2 +2 15 14 15 5 7 5 all at least five True
+
+search_exit_score.py
+input 182a {'rows': 640, 'RC': 492, 'BUZZ': 141, 'empty': 5, 'dup': 2}
+input 182b {'rows': 430, 'RC': 334, 'BUZZ': 87, 'empty': 8, 'dup': 1}
+input 186a {'rows': 960, 'RC': 754, 'BUZZ': 187, 'empty': 14, 'dup': 5}
+input 186b {'rows': 900, 'RC': 602, 'BUZZ': 279, 'empty': 16, 'dup': 3}
+group n unique, direct other continue, unique per class, losses update shared B reverse, shared gain
+flow 182 {'initial': 6106, 'not_at_risk': 4744, 'control_kept': 605, 'cue_kept': 128, 'control_early': 518, 'cue_early': 105, 'cue_censored': 2, 'control_outside': 2, 'control_censored': 2}
+flow 186 {'initial': 6060, 'not_at_risk': 4978, 'cue_kept': 69, 'cue_early': 280, 'control_early': 608, 'control_kept': 123, 'cue_censored': 1, 'control_censored': 1}
+grid 0 182 128 0.42972098 0.43805804 0.42281170 0.45129145
+grid 0 186 69 0.28116090 0.24179237 0.22131026 0.21297101
+pair shift guard 182 0 0
+issued 147 116 20 96 31 15 85 27 0.50470498 0.52047758 0.47995627 0.54101763 0.01577259
+minimum controls, omit-hour range, best saving and transfer 123 0.01155592 0.01975649 0.02157503 0.10386297
+first 116 116 14 75 27 14 75 27 0.50575211 0.52005630 0.47978976 0.53801636 0.01430419
+common 128 103 12 85 31 10 77 27 0.49079799 0.50139509 0.46474410 0.51708466 0.01059710
+recovered 19 19 8 11 0 8 11 0 0.59839420 0.64903330 0.58243824 0.70225027 0.05063910
+possible 117 93 18 71 28 14 64 25 0.55748561 0.57940869 0.52723269 0.60475406 0.02192308
+182a 64 54 9 42 13 6 40 12 0.50376435 0.52108578 0.48278061 0.54186065 0.01732143
+182b 83 62 11 54 18 9 45 15 0.50543029 0.52000861 0.47777846 0.54036759 0.01457831
+support, score criteria True False
+pair shift guard 186 0 0
+issued 88 67 6 77 5 5 62 5 0.34207676 0.30351345 0.27994550 0.27566674 -0.03856331
+minimum controls, omit-hour range, best saving and transfer 608 -0.04305115 -0.03570501 0.00000000 0.00000000
+first 67 67 5 57 5 5 57 5 0.38063966 0.34275053 0.32622601 0.31561377 -0.03788913
+common 69 50 3 61 5 2 48 5 0.32872079 0.28619491 0.27151730 0.25429607 -0.04252588
+recovered 19 19 3 16 0 3 16 0 0.39058002 0.36640709 0.31055317 0.35327605 -0.02417293
+possible 85 64 6 74 5 5 59 5 0.34907563 0.31050420 0.28775510 0.28259544 -0.03857143
+186a 42 36 3 38 1 2 34 1 0.35383382 0.30606171 0.25376579 0.26873664 -0.04777211
+186b 46 31 3 39 4 3 28 4 0.33134206 0.30118678 0.30384871 0.28199423 -0.03015528
+support, score criteria True False
+pair shift guard 182 0 1
+issued 145 115 18 97 30 14 86 26 0.48603096 0.49957776 0.47149894 0.51777762 0.01354680
+minimum controls, omit-hour range, best saving and transfer 120 0.00892013 0.01719780 0.01719919 0.09273399
+first 115 115 13 76 26 13 76 26 0.48953860 0.50224046 0.47409051 0.51848980 0.01270186
+common 128 103 12 86 30 10 78 26 0.48095265 0.49127073 0.46510284 0.50662548 0.01031808
+recovered 17 17 6 11 0 6 11 0 0.52426771 0.56212485 0.51965786 0.60174670 0.03785714
+possible 118 95 16 75 27 13 68 24 0.52397267 0.54185403 0.50726392 0.56321515 0.01788136
+182a 63 54 8 43 12 6 41 11 0.46939099 0.48315517 0.46440719 0.50100421 0.01376417
+182b 82 61 10 54 18 8 45 15 0.49881533 0.51219512 0.47694749 0.53066451 0.01337979
+support, score criteria True False
+pair shift guard 186 0 1
+issued 86 65 6 75 5 5 60 5 0.33981846 0.30217727 0.27969269 0.27510085 -0.03764120
+minimum controls, omit-hour range, best saving and transfer 603 -0.04216094 -0.03471429 0.00000000 0.00000000
+first 65 65 5 55 5 5 55 5 0.37970958 0.34289639 0.32676609 0.31669231 -0.03681319
+common 69 50 3 61 5 2 48 5 0.32210293 0.28035345 0.27000148 0.24910382 -0.04174948
+recovered 17 17 3 14 0 3 14 0 0.41172269 0.39075630 0.31902761 0.38061825 -0.02096639
+possible 86 65 6 75 5 5 60 5 0.33981846 0.30217727 0.27969269 0.27510085 -0.03764120
+186a 41 35 3 37 1 2 33 1 0.34892733 0.30220259 0.25186660 0.26586112 -0.04672474
+186b 45 30 3 38 4 3 27 4 0.33151927 0.30215420 0.30504535 0.28351927 -0.02936508
+support, score criteria True False
+pair shift guard 182 0 5
+issued 138 110 15 102 21 13 88 19 0.41776989 0.42459701 0.40795992 0.43793700 0.00682712
+minimum controls, omit-hour range, best saving and transfer 108 0.00528912 0.01024390 0.00699404 0.05913561
+first 110 110 11 80 19 11 80 19 0.43107143 0.43750000 0.41743970 0.44967996 0.00642857
+common 127 102 14 92 21 12 81 19 0.43765708 0.44598666 0.42855134 0.46039852 0.00832958
+recovered 11 11 1 10 0 1 10 0 0.18816327 0.17764378 0.17022263 0.17860853 -0.01051948
+possible 136 109 15 101 20 13 87 18 0.41152386 0.41810474 0.40206708 0.43134529 0.00658088
+182a 60 51 7 45 8 5 42 8 0.40527211 0.41241497 0.40344388 0.42571429 0.00714286
+182b 78 59 8 57 13 8 46 11 0.42738357 0.43396782 0.41143380 0.44733909 0.00658425
+support, score criteria True False
+pair shift guard 186 0 5
+issued 77 57 5 69 3 4 53 3 0.30482110 0.26447787 0.24499735 0.23471243 -0.04034323
+minimum controls, omit-hour range, best saving and transfer 562 -0.04317907 -0.03840040 0.00000000 0.00000000
+first 57 57 4 50 3 4 50 3 0.33988185 0.29891694 0.28311851 0.26859291 -0.04096491
+common 67 48 3 61 3 2 46 3 0.28961011 0.24596406 0.22875419 0.21288760 -0.04364606
+recovered 10 10 2 8 0 2 8 0 0.40673469 0.38852041 0.35382653 0.38093878 -0.01821429
+possible 77 57 5 69 3 4 53 3 0.30482110 0.26447787 0.24499735 0.23471243 -0.04034323
+186a 36 30 3 32 1 2 28 1 0.33388322 0.28989512 0.25460601 0.25638889 -0.04398810
+186b 41 27 2 37 2 2 25 2 0.27930314 0.24216028 0.23656048 0.21567944 -0.03714286
+support, score criteria False False
+flow 182 {'initial': 6106, 'not_at_risk': 4750, 'control_kept': 610, 'cue_kept': 123, 'control_early': 511, 'cue_early': 106, 'cue_censored': 2, 'control_outside': 2, 'control_censored': 2}
+flow 186 {'initial': 6060, 'not_at_risk': 4986, 'cue_kept': 68, 'cue_early': 273, 'control_early': 606, 'control_kept': 125, 'cue_censored': 1, 'control_censored': 1}
+grid -2 182 123 0.45540650 0.46530197 0.44489381 0.48215115
+grid -2 186 68 0.30199880 0.26249250 0.22805372 0.23348139
+pair shift guard 182 -2 0
+issued 142 116 16 96 30 14 86 26 0.48283127 0.49254455 0.45715364 0.50818339 0.00971328
+minimum controls, omit-hour range, best saving and transfer 125 0.00430300 0.01347582 0.01082403 0.07356640
+first 116 116 13 77 26 13 77 26 0.49198100 0.50222115 0.46268033 0.51833568 0.01024015
+common 123 103 12 81 30 12 75 26 0.50078978 0.51074332 0.47193878 0.52713954 0.00995354
+recovered 19 19 4 15 0 4 15 0 0.36657358 0.37473147 0.36143931 0.38546724 0.00815789
+possible 115 94 15 73 27 13 66 24 0.53151730 0.54744898 0.50022183 0.56834960 0.01593168
+182a 60 54 6 42 12 5 41 11 0.45031463 0.45829082 0.44294218 0.47166156 0.00797619
+182b 82 62 10 54 18 9 45 15 0.50662394 0.51760826 0.46755226 0.53490667 0.01098432
+support, score criteria True False
+pair shift guard 186 -2 0
+issued 86 67 7 74 5 7 60 5 0.37401993 0.33741694 0.29645230 0.31135975 -0.03660299
+minimum controls, omit-hour range, best saving and transfer 614 -0.04103074 -0.03309524 0.00000000 0.00000000
+first 67 67 7 55 5 7 55 5 0.42426592 0.39133415 0.36018885 0.36896893 -0.03293177
+common 68 53 4 59 5 4 48 5 0.35947179 0.32022809 0.28601441 0.29163565 -0.03924370
+recovered 18 18 3 15 0 3 15 0 0.42897959 0.40235261 0.33588435 0.38587302 -0.02662698
+possible 84 65 7 72 5 7 58 5 0.37996356 0.34341594 0.30181001 0.31742711 -0.03654762
+186a 40 36 2 37 1 2 34 1 0.35808673 0.30522959 0.23813776 0.26286735 -0.05285714
+186b 46 31 5 37 4 5 26 4 0.38787489 0.36540594 0.34716060 0.35352706 -0.02246894
+support, score criteria True False
+flow 182 {'initial': 6106, 'not_at_risk': 4754, 'control_kept': 604, 'cue_kept': 128, 'control_early': 512, 'cue_early': 102, 'cue_censored': 2, 'control_outside': 2, 'control_censored': 2}
+flow 186 {'initial': 6060, 'not_at_risk': 4970, 'cue_kept': 65, 'cue_early': 281, 'control_early': 611, 'control_kept': 131, 'cue_censored': 1, 'control_censored': 1}
+grid 2 182 128 0.43351164 0.44302057 0.42960778 0.45762197
+grid 2 186 65 0.30233909 0.26558085 0.23335950 0.23918053
+pair shift guard 182 2 0
+issued 147 118 19 101 27 15 90 24 0.46049424 0.47150493 0.44984729 0.48818131 0.01101069
+minimum controls, omit-hour range, best saving and transfer 131 0.00612957 0.01610390 0.01281711 0.08005345
+first 118 118 14 80 24 14 80 24 0.46518679 0.47559236 0.45172518 0.49049810 0.01040557
+common 128 104 13 88 27 11 80 24 0.45820073 0.46639828 0.44656808 0.47987643 0.00819754
+recovered 19 19 6 13 0 6 13 0 0.47594522 0.50590763 0.47193878 0.54412997 0.02996241
+possible 117 94 17 74 26 14 67 23 0.52399965 0.54186290 0.50758765 0.56414094 0.01786325
+182a 63 55 8 46 9 6 44 9 0.40245708 0.41083576 0.41403466 0.42435860 0.00837868
+182b 84 63 11 55 18 9 46 15 0.50402211 0.51700680 0.47670675 0.53604835 0.01298469
+support, score criteria True False
+pair shift guard 186 2 0
+issued 89 67 6 77 6 5 62 6 0.35066040 0.31371818 0.27831919 0.28735840 -0.03694222
+minimum controls, omit-hour range, best saving and transfer 612 -0.04158537 -0.03427690 0.00000000 0.00000000
+first 67 67 5 56 6 5 56 6 0.38785105 0.35284039 0.32786323 0.32841456 -0.03501066
+common 65 48 4 55 6 3 45 6 0.35625589 0.31883830 0.30616170 0.29192936 -0.03741758
+recovered 24 24 2 22 0 2 22 0 0.33550595 0.29985119 0.20291241 0.27497874 -0.03565476
+possible 86 64 6 74 6 5 59 6 0.35762221 0.32068700 0.28556597 0.29429995 -0.03693522
+186a 45 37 3 41 1 2 35 1 0.36125850 0.31292517 0.23157596 0.27506803 -0.04833333
+186b 44 30 3 36 5 3 27 5 0.33982143 0.31452922 0.32612477 0.29992811 -0.02529221
+support, score criteria True False
+both primary, robust positive recovery False False
