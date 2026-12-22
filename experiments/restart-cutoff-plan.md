@@ -1,0 +1,22 @@
+# d87b029a · Did changing the cue or moving the history reverse the repeat gain?
+
+Exploratory model audit of @zelibobi4's [#1092](https://github.com/DenisSergeevitch/whales2human/pull/1092) after reading its reported cutoff change, 259b example, clock grid and [#810](https://github.com/DenisSergeevitch/whales2human/pull/810). The 30 s +.006183, 24.1 s +.006268 and 24.0 s −.001460 extra-update savings are known. No new clocks or independent observations.
+
+A completed feeding-buzz minute on B followed two minutes with no annotated starts. Predict at its end whether B starts another buzz in the next minute. At fixed recorded clocks vary the lead before this qualifying B minute required of A's last complete minute. A new eligible minute changes the flag X, other predictors, elapsed time and the predicted flag probability q. Does the reversal require more than replacing X?
+
+## Fixed tests
+
+Use the parent guard grid 10–50 s by 0.1 s, inclusive boundary, same 173 restarts and actual lag. No relative clock correction, no target selection by score. The primary boundary is 24.1 to 24.0 s. Also compare 30 to 24 s. Check the parent predictions first. Report the number switching minute and flag, scores and score changes by deployment, and how much came from unchanged flags. Include the two directions and leave out each target in turn, maintaining equal group weights. Distinguish a change robust to any one deletion from one relying on a particular target.
+
+Use H (B alone), C (both histories including elapsed time but omitting the latest A flag), M (both and the flag with one common coefficient), F (M plus the original restart adjustment). Score nats per prediction, equal deployment groups. For each lead report both incremental savings M loss minus F loss and savings over the context model C loss minus F loss. Show gains versus H, which does not change at the cutoff. Summarize ranges and fraction of settings with opposite comparisons as descriptive sensitivities only.
+
+For each transition take the two actual sets of context inputs and separately substitute the two X values. Recompute M, F and their losses in all four combinations, including M's dependence on X and q's dependence on context. Keep every fitted coefficient. For each comparison split the actual change into the average of switching X first and last, and the complementary context change. Check exact additivity and both substitution orders. Context includes depth, strokes, earlier buzz indicators and lag. The older X can reappear in the new history. Crossed cases are algebraic probes of fitted models, never operational forecasts or causal interventions.
+
+Call the extra-update reversal flag-driven only if replacing X on the old context turns the saving negative, replacing context while keeping the old X leaves it positive, and the magnitude of the flag component is larger. Otherwise record mixed, context-driven or unresolved. Ask separately whether the new model F itself gets worse when compared to C and to H. No search for better leads. No change to the parent decision.
+
+## Coverage, clocks and replay
+
+Use [this #1092 tree](https://github.com/zelibobi4/whales2human/tree/3e22f4108cd379fdebac72dde026acdfdb0807d6/experiments), including the [inventory](https://github.com/zelibobi4/whales2human/blob/3e22f4108cd379fdebac72dde026acdfdb0807d6/experiments/reciprocal-clocks-plan.md#tag-inventory) for all 15 views, dates and masks. Keep overnight and both directions together. Fit on all 531 original minutes from 199 (2005), 182 and 186 (2017), test 241, 244/245, 255 and 259 (2019), excluding 254a, 255d and extra devices. All used, including #368, #810 and #1092. Nominal 0.1 s stamps, 60 s bins, unknown clock drift, direct paths and audibility. Verify prior-only input construction by perturbing later marks and all guard values against the parent. Only wearer annotations, no onset timing within a minute or new acoustic checks. Differences in movement, shared prey or disturbance remain possible. A zero does not establish silence.
+
+- [S148M](../SOURCES.md#s148m-norwegian-minute-records) Isojunno et al. and field teams, CC BY 4.0. Manuscript_mtab_etab.Rd SHA-256 966fe64865e55ed970cfd2e1cc54f271b9daa00dc8ae6b5764fcb9c5e06860bb.
+- [S160W](../SOURCES.md#s160w-norway-2019-paired-tags) Wensveen et al. and 3S-2019-OPS crews. Supplementary_data.Rdata SHA-256 aba021b76f73f759ac98bc435e85faaca4320812a3526502917365b6cbdbd7b8. Link only. No source or prediction tables redistributed.
