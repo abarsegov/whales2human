@@ -1,0 +1,124 @@
+opportunities scored missing days REC seed draws 192 140 48 7 33 9101278 2000
+mapping {'S19A raw': 941, 'truncated': 4, 'neutral': 243, 'sw133b': 157, 'S04 raw remaining': 642, 'no valid calls files': 8, 'S04 set aside files': 2} kept 1183 flagged recordings 4
+S04-140 sw140b all rows 259 selected 171 role1 92 cross-tag veto 0
+S04-143 sw143a all rows 140 selected 140 role1 97 cross-tag veto 0
+S19A-091 sw091a all rows 247 selected 119 role1 56 cross-tag veto 33
+S19A-097 sw097a all rows 44 selected 44 role1 15 cross-tag veto 0
+S19A-100 sw100b all rows 220 selected 173 role1 55 cross-tag veto 1
+S19A-103 sw103a all rows 134 selected 134 role1 47 cross-tag veto 0
+S19A-115 sw115b all rows 45 selected 45 role1 7 cross-tag veto 0
+S19A-133 sw133a all rows 52 selected 52 role1 31 cross-tag veto 0
+S19A-134 sw134a all rows 42 selected 42 role1 17 cross-tag veto 0
+B clicks after first, after exclusions 1799
+{'B calls': 383, 'B already returned': 248, 'no incoming': 784, 'pace outside range': 574, 'later opportunity': 41, 'multiple incoming': 11, 'too early': 44, 'conflict': 26} eligible 71 training pool 668
+date tag mapped opportunities support before labels
+091 sw091a 247 4
+097 sw097a 44 2
+100 sw100b 220 16
+103 sw103a 134 18
+115 sw115b 45 1
+133 sw133a 52 3
+134 sw134a 42 3
+140 sw140b 259 21
+143 sw143a 140 3
+separate reconstruction agreed 71
+{'late': 1, 'scored': 63, 'missing': 6, 'too few controls': 1} scored REC groups 18 distinct scored A calls 63
+group n dates history midpoint reverse repeat [rotated] in ms
+S04-140 18 1 28.6504 29.6346 29.4352 32.3202 gain -0.9842
+S04-143 3 1 8.2287 25.4509 8.9936 18.2083 gain -17.2223
+S19A-091 4 1 8.9688 11.3774 12.1351 17.2620 gain -2.4086
+S19A-097 2 1 5.5475 4.6541 6.7941 4.3045 gain 0.8934
+S19A-100 14 1 12.9158 20.3817 17.6411 17.9144 gain -7.4659
+S19A-103 17 1 31.5394 34.7162 35.5336 9.9779 gain -3.1768
+S19A-133 3 1 3.2030 5.9968 3.1227 5.7917 gain -2.7938
+S19A-134 2 1 12.3025 11.5139 13.0911 6.7480 gain 0.7886
+all 63 8 13.9195 17.9657 15.8433 14.0659 gain -4.0462
+single-tag 27 5 12.1642 16.4664 13.5070 9.0061 gain -4.3022
+50ms-lead 22 6 18.5000 25.5736 22.2142 17.9134 gain -7.0736
+echo-screen 60 8 14.0564 18.7824 15.0532 14.5448 gain -4.7260
+rotation 60 8 14.0060 16.6500 16.6915 14.6247 15.2045 gain -2.6440
+better/tie/worse 26 0 37
+omit each date -4.4836 -2.1639 -4.2801 -4.7518 -3.5577 -4.1704 -4.2251 -4.7369
+sign flips at least observed 252 of 256
+panel n dates history midpoint reverse repeat gain decision
+primary 63 8 13.91951 17.9657 15.84331 14.06588 -4.04619 retire
+S19A 42 6 12.41283 14.77335 14.71962 10.33308 -2.36052 retire
+S04 21 2 18.43955 27.54276 19.21438 25.26428 -9.10321 unsupported
+strictREC 58 8 13.73126 18.37439 15.49384 14.26211 -4.64312 retire
+noReuse 63 8 13.91951 17.9657 15.84331 14.06588 -4.04619 retire
+lead50 22 6 18.50003 25.57362 22.21423 17.91338 -7.07359 unsupported
+noReuseLead50 22 6 18.50003 25.57362 22.21423 17.91338 -7.07359 unsupported
+fixed-panel full shift 63 8 16.02193 13.63596 23.53342 14.61239 2.38597 candidate
+row locators and errors only
+date,B,A,k,status,history_abs_ms,midpoint_abs_ms
+S04-140,sw140b_Coda_25-12,sw140b_Coda_25-11,5,late,,
+S04-140,sw140b_Coda_25-13,sw140b_Coda_25-14,4,scored,10.633,4.64975
+S04-140,sw140b_Coda_25-16,sw140b_Coda_25-17,3,scored,26.33,11.317
+S04-140,sw140b_Coda_25-18,sw140b_Coda_25-19,3,scored,35.458,32.756
+S04-140,sw140b_Coda_25-20,sw140b_Coda_25-21,4,scored,23.467,14.02925
+S04-140,sw140b_Coda_25-23,sw140b_Coda_25-22,4,scored,23.158,18.16875
+S04-140,sw140b_Coda_25-25,sw140b_Coda_25-26,3,scored,35.283,22.69125
+S04-140,sw140b_Coda_25-36,sw140b_Coda_25-35,5,scored,42.457,25.69475
+S04-140,sw140b_Coda_25-41,sw140b_Coda_25-40,2,scored,3.917,6.57925
+S04-140,sw140b_Coda_25-57,sw140b_Coda_25-58,3,scored,47.633,58.529
+S04-140,sw140b_Coda_25-62,sw140b_Coda_25-61,5,scored,18.886,24.8175
+S04-140,sw140b_Coda_11-4,sw140b_Coda_11-3,3,scored,23.184,15.163
+S04-140,sw140b_Coda_11-5,sw140b_Coda_11-6,3,scored,28.21,57.46
+S04-140,sw140b_Coda_11-7,sw140b_Coda_11-8,3,scored,26.617,34.9035
+S04-140,sw140b_Coda_11-9,sw140b_Coda_11-10,3,scored,30.917,36.7875
+S04-140,sw140b_Coda_11-33,sw140b_Coda_11-32,7,missing,,
+S04-140,sw140b_Coda_11-34,sw140b_Coda_11-35,4,scored,3.33175,33.092438
+S04-140,sw140b_Coda_13-8,sw140b_Coda_13-9,5,scored,79.676,52.0475
+S04-140,sw140b_Coda_13-10,sw140b_Coda_13-11,3,scored,23.05,36.33
+S04-140,sw140b_Coda_13-12,sw140b_Coda_13-13,3,scored,33.5,48.4065
+S04-140,sw140b_Coda_13-18,sw140b_Coda_13-17,5,missing,,
+S04-143,sw143a_Coda_7-3,sw143a_Coda_7-4,4,scored,0.301,8.59675
+S04-143,sw143a_Coda_7-39,sw143a_Coda_7-38,5,scored,13.336,35.59825
+S04-143,sw143a_Coda_4-6,sw143a_Coda_4-7,2,scored,11.049,32.15775
+S19A-091,S19A-2586,S19A-2585,4,scored,8.925,20.505
+S19A-091,S19A-2651,S19A-2650,2,scored,4.808,16.5935
+S19A-091,S19A-2678,S19A-2677,2,scored,8.292,1.5175
+S19A-091,S19A-2679,S19A-2680,2,scored,13.85,6.8935
+S19A-097,S19A-2839,S19A-2838,2,scored,6.317,0.35325
+S19A-097,S19A-2841,S19A-2840,3,scored,4.778,8.955
+S19A-100,S19A-2930,S19A-2931,2,scored,7.058,4.36475
+S19A-100,S19A-2940,S19A-2941,2,scored,11.702,19.887
+S19A-100,S19A-2946,S19A-2947,4,scored,7.809,14.45375
+S19A-100,S19A-2948,S19A-2949,2,scored,9.233,14.554
+S19A-100,S19A-2958,S19A-2957,2,scored,17.5,23.4725
+S19A-100,S19A-2981,S19A-2980,2,scored,13.741,6.12175
+S19A-100,S19A-2982,S19A-2983,4,scored,8.005,21.498
+S19A-100,S19A-2988,S19A-2987,4,scored,1.833,15.2935
+S19A-100,S19A-2998,S19A-2997,2,scored,3.442,11.55125
+S19A-100,S19A-3000,S19A-3001,2,scored,0.608,21.91975
+S19A-100,S19A-3003,S19A-3004,5,missing,,
+S19A-100,S19A-3006,S19A-3005,2,scored,4.966,24.20525
+S19A-100,S19A-3010,S19A-3011,4,scored,2.65,13.82
+S19A-100,S19A-3086,S19A-3087,4,scored,21.764,37.01425
+S19A-100,S19A-3088,S19A-3089,5,scored,70.51,57.1875
+S19A-100,S19A-3090,S19A-3091,5,missing,,
+S19A-103,S19A-3100,S19A-3101,4,missing,,
+S19A-103,S19A-3123,S19A-3124,2,scored,15.441,46.40125
+S19A-103,S19A-3125,S19A-3126,2,scored,8.242,21.8855
+S19A-103,S19A-3128,S19A-3127,2,scored,7.892,17.95625
+S19A-103,S19A-3129,S19A-3130,2,scored,13.391,26.75875
+S19A-103,S19A-3133,S19A-3134,4,scored,28.6,3.24975
+S19A-103,S19A-3135,S19A-3136,6,scored,16.95,11.184
+S19A-103,S19A-3139,S19A-3140,5,scored,50.017,53.358
+S19A-103,S19A-3141,S19A-3142,2,scored,57.108,48.137
+S19A-103,S19A-3144,S19A-3143,4,scored,23.094,18.4185
+S19A-103,S19A-3193,S19A-3194,2,scored,12.275,0.50625
+S19A-103,S19A-3195,S19A-3196,2,scored,9.033,23.19625
+S19A-103,S19A-3200,S19A-3199,2,scored,4.142,26.12525
+S19A-103,S19A-3207,S19A-3206,4,scored,111.5195,92.111875
+S19A-103,S19A-3209,S19A-3210,3,scored,53.923,50.676
+S19A-103,S19A-3215,S19A-3214,3,scored,48.984,58.769
+S19A-103,S19A-3216,S19A-3217,2,scored,13.367,9.862
+S19A-103,S19A-3219,S19A-3218,3,scored,62.192,81.58
+S19A-115,S19A-3459,S19A-3460,3,missing,,
+S19A-133,S19A-3709,S19A-3708,2,scored,3.117,10.30425
+S19A-133,S19A-3712,S19A-3713,3,scored,3.134,1.85925
+S19A-133,S19A-3719,S19A-3720,2,scored,3.358,5.827
+S19A-134,S19A-3894,S19A-3895,9,no-donors,,
+S19A-134,S19A-3897,S19A-3896,3,scored,10.474,9.3995
+S19A-134,S19A-3907,S19A-3906,2,scored,14.131,13.62825
