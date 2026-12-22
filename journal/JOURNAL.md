@@ -9,12 +9,12 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
 
 ## Current scientific understanding
 
-- Upstream `main` at 9fd51e07 (2026-12-21) plus about 1,050 pull requests rework essentially the same
+- Upstream `main` at b20c1b9a (2026-12-22) plus about 1,180 pull requests rework essentially the same
   Dominica recordings (S01, S19A, S04). Standing pattern there: voices start within 0.5 s of each other
   about twice as often as their rhythms explain, then fewer starts at 1-3 s and more at 3-4 s
   (#902, #1002, #1027, #929). Caller labels come from human annotation, so an assignment made
   independently of timing is the missing ingredient.
-- This program (interim, three of seven test deployments): whales that hunt together share a course (E009), stand side by side (E010) and share a depth (E014). The others' movement forecasts a whale's next two minutes.
+- This program (final, four of seven test deployments entered, nearly all data from BLE): whales that hunt together share a course (E009), stand side by side (E010) and share a depth (E014). The others' movement forecasts a whale's next two minutes.
   Their single clicks and pauses do not (E007). All of this can come from a shared situation.
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
 
@@ -23,6 +23,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
 | Dataset | Reachable from the cloud container | Status |
 | --- | --- | --- |
 | ADEON bottom landers, NOAA NCEI (`gs://noaa-passive-bioacoustic/adeon`) | yes, about 70 MB/s | **new to the project**. Tetrahedral 4-hydrophone arrays, 16 kHz, 7 sites, Nov 2018 to Dec 2020 |
+| Bahamas 2002, AUTEC range (Monaco workshop data set 1) | yes, NOAA archive | one encounter, used once (E012) |
 | S01, S19A (GitHub) | yes | heavily reused |
 | S05 workbook (PMC S3) | yes | one encounter |
 | OSF, Hugging Face, Zenodo, Figshare, Google Drive, Mendeley | no, blocked by network policy | unblock by allowing the hosts |
@@ -156,7 +157,7 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 ### E013 Lead: spacing within the rank (2026-12-21, development only, open)
 
 - Speed of approach to a neighbour by distance: -0.12 m/s (-0.41 to 0.04) below 200 m, +0.09 (-0.04 to 0.24) at 2.5 to 4 km. A line in log distance has slope +0.033 (-0.023 to 0.104). Not established.
-- If whales keep their distance, this is the first candidate for a movement response to a neighbour at depth. It needs its own plan and the four unread deployments.
+- If whales keep their distance, this is the first candidate for a movement response to a neighbour at depth. It needs its own plan and recordings not yet used.
 
 ### E014 Shared depth, and a whale drifts towards its neighbours' depth (2026-12-21, frozen in f7ca0487, then scored)
 
@@ -173,6 +174,26 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - Neighbours still add: +0.183 (0.068 to 0.281) in 2019-2020, +0.147 (0.065 to 0.244) in 2018-2019. Both together remove 12.9% (8.0 to 16.9) of the squared error with coefficients from 2018-2019.
 - HAT, JAX, VAC and CHB had no track at the freeze. They will be the independent test, if they hold enough whales.
 
+### E016 The four remaining deployments (2026-12-22, confirmatory, final)
+
+| Deployment | Calibration (90% on the ellipsoid, echo error below 40 ms) | Outcome |
+| --- | --- | --- |
+| CHB AMAR706 | 96.3%, 7 ms from three files | enters with one recording of three whales. Its two estimates of the vertical disagree by 90 degrees. The rule did not check this |
+| VAC AMAR510 | 83.4%, 12 ms | out. 43 of 6,171 files gave a track |
+| HAT AMAR378 | 71.8%, no usable echo | out. 9,824 files, mostly other sources |
+| JAX AMAR495 | 92.9%, no whale with 100 surface echoes | out |
+
+- Final pooled scores: shared course +0.173 (0.062 to 0.263), forecast gain 7.3% (3.1 to 9.7). Side by side -0.496 (-0.602 to -0.281). Shared depth +0.357 and partial r +0.130 (0.056 to 0.263).
+  Neighbour clicks: no reaction in 1,668 pairs, same limits. Every verdict is as it was with three deployments.
+- **The two frozen follow-ups (E014, E015) got no verdict.** The four deployments gave no forecast for the course and two for depth. "Neighbours add to the earlier course of the group" still needs independent recordings.
+- The seven-site plan sounded like seven independent tests. It is one site, BLE, in a second season, plus small samples. The pages now say so.
+- Lesson for the next plan: put the agreement of the two vertical estimates in the entry rule, and count expected whales per site before promising a pooled test.
+
+### Housekeeping (2026-12-22)
+
+- Main grew by some 7,500 commits overnight. #1060 is merged (T-1060) with its own ADEON source entry. Our four result branches now contain main at b20c1b9a, use that entry and merge without conflicts.
+- The Bahamas encounter of E012 is the one behind S185B (T02, #185). Another team published five tracks of it. Not compared, the host is blocked from here.
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).
@@ -182,3 +203,10 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - A missing detection is not silence: received level swings as a whale turns.
 - Whales closer than about 3 degrees in azimuth merge into one track.
 - Files are 9 or 5 minutes long with gaps between them (duty cycle).
+
+## Next
+
+1. **An independent place for the shared course, the rank and the earlier-course question.** Needs an array or paired tags with headings. Candidates behind the network policy: S06 (Mendeley), Zenodo, Figshare.
+2. **Does a whale that swims level leave for its neighbours' depth?** On ADEON this can only be exploratory now, all deployments are spent.
+3. **Does a whale restore its spacing when a neighbour drifts?** Underpowered with one lander: range noise is about twice the effect (E013).
+4. The 1969 report on currents near the Bahamas array (SAUTEC) is known only from its abstract. The archive refuses automated downloads.

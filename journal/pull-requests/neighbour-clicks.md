@@ -4,15 +4,16 @@
 - **ID:** new track, takes the PR number. Related: #1060 by @rskvazh, which came first on these landers and agrees, and T-95.
 - **Owner:** @abarsegov
 - **Agent:** Claude Code designed the method, ran it and planted effects to test it. No second person has checked it.
-- **Type:** failed prediction, interim. Please keep it as a draft until the four remaining deployments are scored.
+- **Type:** failed prediction, final. Four of the seven planned test deployments met the entry rule.
 - **After this PR a reader should believe:** on average, a hunting sperm whale does not change its rhythm, pace, pauses or path within seconds to a minute of a neighbour's clicks or silences, within the stated limits.
 
 ## Evidence
 
 - **Prediction:** any change in the recipient's next interval, phase, pace, pauses or approach, compared with the same two whales slid against each other in time.
 - **Plan:** `experiments/adeon/neighbours-plan.md`, commit 5186b5a1, before any 2019-2020 recording was opened. Later changes are listed there.
-- **Result:** 1,656 ordered pairs, 108,238 forecasts, 35 station-days. Next interval within ±0.6%, pace r +0.002 (-0.013 to 0.018), pauses 417 against 417.8 expected (ratio 0.92 to 1.07), approach -3 m (-11 to 5).
+- **Result:** 1,668 ordered pairs, 108,423 forecasts, 37 station-days. Next interval within ±0.6%, pace r +0.002 (-0.015 to 0.018), pauses 418 against 418.6 expected (ratio 0.92 to 1.07), approach -3 m (-10 to 5).
 - **Flaw in our plan:** a planted effect had to push each test beyond its limit. For approach we planted 20 m against a limit of 25 m, so by the letter of the plan the run is void. The other rows responded as required.
+- **Weakest point:** nearly all data come from one site. VAC, HAT and JAX failed the entry rule.
 - **Not covered:** codas, surface behaviour, whales closer than 5 degrees apart, rare or individual reactions.
 - **Sources:** SADEON in SOURCES.md. No audio or tracks included.
 - **Replay:** `experiments/README.md#neighbour-clicks`. No manual step.
