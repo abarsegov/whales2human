@@ -1,0 +1,39 @@
+hashes matched, S06 22 S19A 1
+rests tags dates last60 last60-300 last300-600 first300-600 19 11 9 0 3 12 8
+circular listing-clock mean 5.41587
+edge difference 4 date flip >= observed 104 of 512 by date {'sw061': -2, 'sw085': 1, 'sw090': 1, 'sw091': 0, 'sw100': 2, 'sw103': 0, 'sw106': 1, 'sw133': 1, 'sw134': 0}
+rest boundary 2 clock listing inverse check max <1e-7 True
+free  n 19 hit 12 mean  8.1989 excess +3.8011 tails 0.0331160 0.0557439
+pre   n 19 hit 12 mean  9.4591 excess +2.5409 tails 0.1244594 0.2017335
+post  n 19 hit 12 mean 11.6753 excess +0.3247 tails 0.5736984 0.5718584
+both  n 19 hit 12 mean 12.2488 excess -0.2488 tails 0.7747621 0.7731997
+certain hits 9 misses 3 variable 7 unforced hit dates 3
+rest boundary 2 clock seconds inverse check max <1e-7 True
+free  n 19 hit 12 mean  5.5266 excess +6.4734 tails 0.0009911 0.0017374
+pre   n 19 hit 12 mean  7.9296 excess +4.0704 tails 0.0262130 0.0429617
+post  n 19 hit 12 mean  9.1342 excess +2.8658 tails 0.0627771 0.1658172
+both  n 19 hit 12 mean 11.4455 excess +0.5545 tails 0.4915178 0.4887641
+certain hits 7 misses 3 variable 9 unforced hit dates 4
+rest boundary 10 clock listing inverse check max <1e-7 True
+free  n 23 hit 14 mean  8.9774 excess +5.0226 tails 0.0119349 0.0452265
+pre   n 23 hit 14 mean 11.8340 excess +2.1660 tails 0.1935553 0.2856979
+post  n 23 hit 14 mean 14.6780 excess -0.6780 tails 0.8388223 0.8147459
+both  n 23 hit 14 mean 14.8582 excess -0.8582 tails 0.8825598 0.8552545
+certain hits 10 misses 6 variable 7 unforced hit dates 4
+rest boundary 10 clock seconds inverse check max <1e-7 True
+free  n 23 hit 14 mean  6.7889 excess +7.2111 tails 0.0006447 0.0007618
+pre   n 23 hit 14 mean 10.4958 excess +3.5042 tails 0.0517728 0.0699379
+post  n 23 hit 14 mean 12.7075 excess +1.2925 tails 0.3005464 0.3878739
+both  n 23 hit 14 mean 14.1784 excess -0.1784 tails 0.7075106 0.6751219
+certain hits 9 misses 6 variable 8 unforced hit dates 4
+primary, each date excluded with both edge conditions
+sw061 both  n 17 hit 12 mean 11.6661 excess +0.3339 tails 0.5876010 0.5852448
+sw085 both  n 17 hit 11 mean 11.7792 excess -0.7792 tails 0.9255115 0.9246887
+sw090 both  n 12 hit  7 mean  7.4321 excess -0.4321 tails 0.8439811 0.8439811
+sw091 both  n 17 hit 10 mean 10.2488 excess -0.2488 tails 0.7747621 0.7731997
+sw100 both  n 17 hit 10 mean 10.2488 excess -0.2488 tails 0.7747621 0.7731997
+sw103 both  n 18 hit 12 mean 11.7323 excess +0.2677 tails 0.6203130 0.6180288
+sw106 both  n 18 hit 11 mean 11.2488 excess -0.2488 tails 0.7747621 0.7731997
+sw133 both  n 18 hit 11 mean 11.3854 excess -0.3854 tails 0.8242548 0.8227492
+sw134 both  n 18 hit 12 mean 12.2488 excess -0.2488 tails 0.7747621 0.7731997
+DW-01 all criteria False
