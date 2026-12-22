@@ -1,0 +1,27 @@
+selection Counter({'overlap': 40, 'kept': 23, 'collision': 16, 'third': 1})
+labels 231 links 114 pairs 23 windows {'ABAB': 62, 'other': 65, 'ABBA': 15}
+gaps pairs dates, ms errors B/older/latest/last-B then gains vs B/older
+MF-01 43 31 5 13.153 16.839 13.937 91.951 gain -0.783 2.903
+58 original accepted, retained on T-1519 21 reversed/tied 0
+catalogue restricted 18 12 4 24.556 29.359 23.985 135.412 gain 0.571 5.373
+peak times 17 12 4 26.432 30.256 24.923 135.805 gain 1.509 5.333
+MF-01 scores outside restriction 25
+common 17 lost 1 added 0 different A interval 0
+target mean signed / median absolute / max absolute shift, ms 0.257 0.043 3.665
+base mean signed / median absolute / max absolute shift, ms 1.250 0.000 27.687
+catalogue common 17 12 4 24.580 29.067 23.890 135.394 gain 0.690 5.178
+2005-01-23 37.336 38.364 37.177 144.363 gain 0.159 1.187
+2005-02-01 43.417 53.417 36.073 207.200 gain 7.343 17.343
+2005-02-03 9.863 14.683 12.785 95.740 gain -2.922 1.898
+2005-02-07 7.703 9.805 9.523 94.275 gain -1.820 0.282
+drop a date: gain ranges -1.528 1.123 to 1.894 6.810
+catalogue same index 17 12 4 24.580 29.067 23.890 135.394 gain 0.690 5.178
+peaks common 17 12 4 26.432 30.256 24.923 135.805 gain 1.509 5.333
+2005-01-23 44.321 45.368 43.018 145.122 gain 1.302 2.350
+2005-02-01 43.389 53.389 36.044 207.166 gain 7.344 17.344
+2005-02-03 10.324 12.455 11.099 96.653 gain -0.775 1.356
+2005-02-07 7.693 9.810 9.530 94.280 gain -1.837 0.281
+drop a date: gain ranges -0.437 1.329 to 2.624 7.017
+peaks same index 17 12 4 26.432 30.256 24.923 135.805 gain 1.509 5.333
+catalogue >10ms 16 11 4 24.699 29.857 24.560 141.216 gain 0.139 5.296
+peaks >10ms 16 11 4 26.448 31.030 25.613 141.752 gain 0.835 5.417
