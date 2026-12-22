@@ -1,0 +1,48 @@
+tide-development.csv: 958 whales, 61 station-days, 427905 pairs more than a day apart
+Traceback (most recent call last):
+  File "/tmp/claude-0/s/017644400554/scratchpad/ew/experiments/adeon/tide.py", line 158, in <module>
+    main()
+    ~~~~^^
+  File "/tmp/claude-0/s/017644400554/scratchpad/ew/experiments/adeon/tide.py", line 153, in main
+    s, null, top = limit(parts, name)
+                   ~~~~~^^^^^^^^^^^^^
+  File "/tmp/claude-0/s/017644400554/scratchpad/ew/experiments/adeon/tide.py", line 98, in limit
+    s, null, lo, hi = fit(parts, period), draw(0), 0, 60
+                      ~~~^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/s/017644400554/scratchpad/ew/experiments/adeon/tide.py", line 79, in fit
+    A, B = map(sum, zip(*(q.sums(v, h, period) for q, (v, h) in zip(parts, data))))
+                    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/s/017644400554/scratchpad/ew/experiments/adeon/tide.py", line 79, in <genexpr>
+    A, B = map(sum, zip(*(q.sums(v, h, period) for q, (v, h) in zip(parts, data))))
+                          ~~~~~~^^^^^^^^^^^^^^
+  File "/tmp/claude-0/s/017644400554/scratchpad/ew/experiments/adeon/tide.py", line 73, in sums
+    return normal_equations(self.a, self.b, self.x["w"], v, np.cos(b), np.sin(b), np.cos(p), np.sin(p))
+  File "/usr/local/lib/python3.13/site-packages/numba/core/dispatcher.py", line 441, in _compile_for_args
+    raise e
+  File "/usr/local/lib/python3.13/site-packages/numba/core/dispatcher.py", line 374, in _compile_for_args
+    return_val = self.compile(tuple(argtypes))
+  File "/usr/local/lib/python3.13/site-packages/numba/core/dispatcher.py", line 900, in compile
+    cres = self._cache.load_overload(sig, self.targetctx)
+  File "/usr/local/lib/python3.13/site-packages/numba/core/caching.py", line 751, in load_overload
+    return self._load_overload(sig, target_context)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/numba/core/caching.py", line 758, in _load_overload
+    data = self._cache_file.load(key)
+  File "/usr/local/lib/python3.13/site-packages/numba/core/caching.py", line 606, in load
+    return self._load_data(data_name)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/numba/core/caching.py", line 648, in _load_data
+    tup = pickle.loads(data)
+  File "/usr/local/lib/python3.13/site-packages/numba/core/environment.py", line 51, in _rebuild_env
+    mod = importlib.import_module(modname)
+  File "/usr/local/lib/python3.13/importlib/__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1404, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1369, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1333, in _find_and_load_unlocked
+ModuleNotFoundError: No module named '<dynamic>'
+
+real	0m1.920s
+user	0m1.619s
+sys	0m0.249s
