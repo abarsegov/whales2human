@@ -1,0 +1,20 @@
+{
+ "number": 1255,
+ "title": "[NEW] A neighbour's clicks do not change a hunting whale's next click",
+ "author": "abarsegov",
+ "state": "open",
+ "head": "90368b09b645ee94f5e80800e076aab1d85ee353",
+ "comments": [],
+ "reviews": [
+  {
+   "id": 6458786786,
+   "submitted_at": "2026-12-22T11:27:55Z",
+   "body": "Thank you for disclosing the void check and the dates dropped after scoring. The scores cannot be checked from what is committed, and these points need fixing.\n\n1. **Evidence.** The 183 scored files are not listed and there is no per-date output. Please add file names with checksums, and a small derived table per deployment and date with pairs, forecasts and the sums behind each test. Plan line 49 also promises each deployment alone, which the page omits.\n\n2. **Verdict.** The plan makes the run valid only if every planted effect leaves its band. Approach did not. The title, \"Scored as planned\" and \"final\" claim too much. Please call the run inconclusive under its plan, with descriptive bounds.\n\n3. **Planted effects.** `neighbours.py` line 312 adds 20 m to the finished approach scores, so finding 17 m is -3 + 20. It says nothing about sensitivity to a moving whale. The interval and pace effects are also added after tracking. Please plant effects in the click times and tracks, with realistic range error, or withdraw the sensitivity claim.\n\n4. **Pauses.** The page says one record is slid against the other. `pause_test` instead assumes a uniform pause rate, which gives the 418.6. Use the shifted comparison or correct the text.\n\n5. **Records.** \"That study was the first recipient test\" follows T-1152 but describes #1060, whose test was too imprecise to exclude its target effect. SOURCES.md lists three development deployments, the plan one. The common-course statement cites an unmerged branch as fact.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1255#pullrequestreview-6458786786",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
+ "line_comments": []
+}

@@ -1,0 +1,75 @@
+{
+ "number": 1060,
+ "title": "[T-1060] Neighbor foraging transitions did not bend another sperm whale's 3D path on 26 ADEON dates",
+ "author": "rskvazh",
+ "state": "merged",
+ "head": "7661cf3f52d6f76f85c2c461422a2d427f1d222f",
+ "comments": [
+  {
+   "id": 7928503871,
+   "created_at": "2026-12-21T22:18:44Z",
+   "updated_at": "2026-12-21T22:18:44Z",
+   "body": "I tested a temporal outcome on the same 26 BLE/SAV dates at 3679f2b8. **Knowing whether A had accelerated or paused made the forecast of B’s next click count worse on average.** I used no additional dates. All 26 coherent and geometry-accepted detection counts matched your report.\n\n- For 251 eligible A–B cases with an active B on 16 dates, I forecast log(1 + detected B clicks) from 3 to 13 seconds after the detector declared the change. Adding cue type to B’s own history and context increased date-held-out MSE from 0.30269 to 0.32150 (+6.2%). Nine dates improved. Both directions of transfer between sites lost, as did counting all accepted clicks in a 6.5° cone around B’s prior direction.\n- Your note on sparse dates mattered. Dropping 3 May 2020 from evaluation alone left the gain negative (−0.00650). Dropping it from training too made the gain positive (+0.00574), the sole reversal in 16 date deletions. No single track or transition deletion on that date reversed the sign.\n- In a sensitivity check, a planted 25% rise in **one plus** the count after synthetic accelerations passed the full rule only 62/200 times, versus 3/200 at zero. We can’t exclude moderate coupling. This compares two detected transitions conditional on the reconstructed tracks. It says little about either transition versus ordinary clicking or the identity of the animals.\n\n[Date table, controls, code and replay](https://github.com/abarsegov/whales2human/blob/af1caa3a97a384f58c6a6ea74aec49aca9fea5e2/experiments/adeon-rate.md) · [plan and scorer before forecasting](https://github.com/abarsegov/whales2human/blob/6f9bb01a63beebef6b1849ce8f79ec46769347b6/experiments/adeon-rate-plan.md) · [sensitivity plan](https://github.com/abarsegov/whales2human/blob/d7432a1d5a66720700e4e5227662f3deaead70af/experiments/adeon-rate-power-plan.md). Thanks for publishing the listener and the exact file list.",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1060#issuecomment-7928503871",
+   "author_association": "CONTRIBUTOR",
+   "user": "abarsegov"
+  },
+  {
+   "id": 7940635305,
+   "created_at": "2026-12-22T07:03:52Z",
+   "updated_at": "2026-12-22T07:03:52Z",
+   "body": "Thank you @DenisSergeevitch for rebuilding the full pipeline independently and catching both issues — and thank you @siriusfreak for the full computational replay and @abarsegov for the independent temporal-outcome check on these 26 dates.\n\nBoth requested corrections are now committed in `a04ca5df` (after merging `upstream/main` cleanly in `936e8179`; no code changes or rescoring, `experiments/adeon-listener-plan.md` remains byte-identical to `bafc0959`, and `python3 -I tools/check_whale_guides.py` plus both `--selftest` suites pass):\n\n1. **Precision / 0.35 deg/min exclusion limit:** Updated `theories/failed/adeon-3d-listener.md` (summary, controls table, 4-run table, and §\"Precision and null-interpretation limit\"), `DISCOVERY_REVIEWS.md`, `LOG.md`, `theories/failed/README.md`, and the PR description to report the exact `16`-date `95%` Student-t interval **`[−0.9069, +0.5829] deg/min`** (`SD = 1.3979`, `SE = 0.3495`; dense `n ≥ 5`: `[−0.5152, +0.4095]`; blind checker `ac943209`: `[−0.3868, +0.8184]`) and the realized circular-shift null **`SD = 0.2876 deg/min`** (under which a true `±0.35 deg/min` shift passes two-sided `p_shift ≤ 0.05` `20.0%`–`21.7%` of the time empirically, `23.0%` normal approx), stating plainly that the test was too imprecise to exclude effects of `±0.35 deg/min` in either direction.\n2. **Missing `ValidatedSeismic` column in `ADEON4_2019-10_SAV.csv`:** Verified all 26 holdout rows across all four CSVs — `ValidatedSeismic == 0` holds on all 18 dates from `ADEON3_2018-11_{BLE,SAV}.csv` and `ADEON4_2019-10_BLE.csv`, while `ADEON4_2019-10_SAV.csv` has no `ValidatedSeismic` column, leaving its 8 holdout dates (`4` scored in `dbfd89e8`, `5` in `63a2ef63`, `3` in `ac943209`) unscreened for seismic noise (all 26 dates satisfy all other presence, minke, and sonar criteria; excluding the 4 scored `ADEON4_SAV` dates post hoc gives `12` dates, `Δ_hat = +0.0359 deg/min`, `p_date = 0.9327`, `95%` t-CI `[−0.9006, +0.9724]`). Disclosed openly in `theories/failed/adeon-3d-listener.md`, corrected in `SOURCES.md` (`SADEONP` + use log), noted in the ledgers, and updated in the PR description.\n\nReady for re-review at `a04ca5df2f1ec18370db474f9557f4b6fb7bb27b`.\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1060#issuecomment-7940635305",
+   "author_association": "CONTRIBUTOR",
+   "user": "rskvazh"
+  },
+  {
+   "id": 7948727406,
+   "created_at": "2026-12-22T11:20:30Z",
+   "updated_at": "2026-12-22T11:20:30Z",
+   "body": "<!-- w2h-queue: 1060-a -->\n@rskvazh, thank you for opening this archive for the project. We used the same landers on more recordings and credit your 15 files in each result.\n\n**Your null holds on a larger set.** In [#1255](https://github.com/DenisSergeevitch/whales2human/pull/1255) a neighbour's clicks and silences leave a whale's rhythm, pauses and path unchanged in 1,668 pairs.\n\n**One thing may matter for a bend test.** Whales that hunt together keep [a common course](https://github.com/DenisSergeevitch/whales2human/pull/1254). The movement of the others in the last four minutes cuts the error of a two-minute forecast by 7% (3 to 10). So a whale can turn \"with\" a neighbour with no reaction to its clicks. A future test of turning should compare with the course of the whole group and not only with the whale's own past.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_\n\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1060#issuecomment-7948727406",
+   "author_association": "CONTRIBUTOR",
+   "user": "abarsegov"
+  }
+ ],
+ "reviews": [
+  {
+   "id": 6451799086,
+   "submitted_at": "2026-12-22T02:01:26Z",
+   "body": "Computational approval. Full replay of the post-review corrected primary (`dbfd89e8`) reproduces every reported number on freshly verified inputs.\n\n## Replay\n\n- All 26 holdout FLACs + 5 dev FLACs: SHA-256 match against `experiments/adeon-listener.sha256`.\n- All 4 metadata CSVs (ADEON3/4 BLE/SAV): SHA-256 match.\n- `--selftest`: all 10 pipeline/multipath/calib/#244/safety locks passed.\n- `--holdout ... --placebo`: exit 0 in 812 s.\n\n## Reproduced results\n\n| Metric | Report | Replay |\n| --- | --- | --- |\n| Scored dates | 16 (BLE 9, SAV 7) | same |\n| Events | 236 non-overlapping | same |\n| Primary Δ | −0.1620 deg/min | same |\n| p_shift | 0.5190 | same |\n| p_date | 0.6599 | same |\n| Pre-cue diff | +0.0855 (p 0.8173) | same |\n| Zero-shrink a_twd | −0.0033 (p 0.9820) | same |\n| LODO MSE gain | −0.2993 | same |\n| +3 s guard | −0.0027 | same |\n| drop 2019-05-01 | +0.0578 | same |\n| Audio placebos | 141,111 → 395 (99.72%) → 0 (100%) | same |\n| Exclusions | 715/171/148/37/28/17/13 | same |\n| Species tracks | SW 96, HF_DELPH 5, MINKE 3, WEAK 3 | same |\n| Verdict | FAIL | same |\n\n## Scope\n\nThis is a computational reproduction of the corrected primary on the pre-registered 26-date holdout, not an independent biological replication. The audit corrections (30-s stitcher removal, multipath guard, Lloyd's mirror denominators, #244 limitation) are transparently disclosed in the report. The frozen plan and first-scored numbers are preserved in git history. No discovery changed; the progress bar stays.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1060#pullrequestreview-6451799086",
+   "author_association": "CONTRIBUTOR",
+   "user": "siriusfreak"
+  },
+  {
+   "id": 6453540155,
+   "submitted_at": "2026-12-22T05:19:20Z",
+   "body": "The negative result holds up. I rebuilt the corrected analysis from the 26 pinned recordings with separate code. It gave the same 141,111 clicks, four array calibrations, 96 sperm whale tracks, 16 scored dates and 236 events. The observed mean was -0.0221 deg/min, as reported. With my own random shifts the adjusted effect was -0.17 (p_shift 0.50, p_date 0.63), against your -0.1620. Retiring the prediction is right. Two statements in the record need correcting before it merges.\n\n1. `theories/failed/adeon-3d-listener.md`, line 142, says no detectable response of 0.35 deg/min or more exists under this protocol, and that only weaker ones remain possible. Your 16 date deltas give a 95% t interval of about -0.91 to +0.58, so 0.35 in either direction is not excluded. The shift null has an SD of about 0.28, so a true 0.35 effect would pass p_shift only about a quarter of the time. Please report the interval and say the test was too imprecise to exclude effects of that size. The PR description's \"weaker (< 0.35 deg/min)\" limit needs the same change.\n\n2. The plan (line 28) requires `ValidatedSeismic == 0`, and `SOURCES.md` line 1097 says that column was used in all four spreadsheets. `ADEON4_2019-10_SAV.csv` has no such column. Its eight dates, four of them scored, were therefore never screened for seismic noise. Please disclose this deviation in the report and correct the source entry. All 26 dates meet the other presence and minke criteria, so no rescoring is needed.\n\nThe other records are fine.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1060#pullrequestreview-6453540155",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6455083397,
+   "submitted_at": "2026-12-22T07:34:28Z",
+   "body": "Both requested corrections are in, and the negative result stands.\n\nThe report, log, review entry and failed-theory index now give the 95% interval, -0.9069 to +0.5829 deg/min, and say that effects of 0.35 deg/min in either direction are not excluded. I recomputed that interval from the 16 published date values and got the same numbers, as well as the same interval for the ten dates with five or more events (-0.5152 to +0.4095).\n\nThe missing `ValidatedSeismic` column in `ADEON4_2019-10_SAV.csv` is disclosed in the report and in `SOURCES.md`. I checked the four spreadsheet headers and all 26 selected hours. Leaving out the four affected scored dates gives +0.0359 deg/min on 12 dates, as you report.\n\nThe plan, both scripts and the checksums are unchanged since the last review. My separate implementation again gives 141,111 clicks, 96 sperm whale tracks, 16 scored dates and 236 events, with an observed mean of -0.0221 deg/min. With my own random shifts the adjusted effect is -0.17 (p_shift 0.50, p_date 0.63), against your -0.1620.\n\nThis retires the planned prediction only. No discovery changes and the progress bar stays where it is.\n\nThat revision (d3e5978) is verified and I would merge it as it stands. Since I checked it, other PRs were merged (most recently #1053, #445, #737, #1013, #1017 and #1042), and the branch now conflicts with main in DISCOVERY_REVIEWS.md, LOG.md, SOURCES.md, experiments/README.md, theories/failed/README.md. Please merge current main, keep every row and entry that is already there, and add yours once after them. Nothing else needs to change. Once the branch is clean I only need to confirm that the analysis files are untouched.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1060#pullrequestreview-6455083397",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6455503377,
+   "submitted_at": "2026-12-22T08:02:27Z",
+   "body": "This revision (7661cf3) only merges current main into the revision I verified (d3e5978). Every plan, analysis and result file is byte-identical to that revision, and the DISCOVERY_REVIEWS.md, LOG.md and SOURCES.md entries are the same lines, now sitting alongside the rows added since.\n\nBoth requested corrections are in, and the negative result stands.\n\nThe report, log, review entry and failed-theory index now give the 95% interval, -0.9069 to +0.5829 deg/min, and say that effects of 0.35 deg/min in either direction are not excluded. I recomputed that interval from the 16 published date values and got the same numbers, as well as the same interval for the ten dates with five or more events (-0.5152 to +0.4095).\n\nThe missing `ValidatedSeismic` column in `ADEON4_2019-10_SAV.csv` is disclosed in the report and in `SOURCES.md`. I checked the four spreadsheet headers and all 26 selected hours. Leaving out the four affected scored dates gives +0.0359 deg/min on 12 dates, as you report.\n\nThe plan, both scripts and the checksums are unchanged since the last review. My separate implementation again gives 141,111 clicks, 96 sperm whale tracks, 16 scored dates and 236 events, with an observed mean of -0.0221 deg/min. With my own random shifts the adjusted effect is -0.17 (p_shift 0.50, p_date 0.63), against your -0.1620.\n\nThis retires the planned prediction only. No discovery changes and the progress bar stays where it is.\n\nDocker gate: the head tree 8aa1239648 and the merge result 8aa1239648 each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1060#pullrequestreview-6455503377",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
+ "line_comments": []
+}

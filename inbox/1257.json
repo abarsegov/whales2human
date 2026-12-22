@@ -1,0 +1,30 @@
+{
+ "number": 1257,
+ "title": "[NEW] Hunting whales share a depth and drift towards the depth of their neighbours",
+ "author": "abarsegov",
+ "state": "open",
+ "head": "c5b025a9a70fce1caaed8385b5765dfe59797078",
+ "comments": [
+  {
+   "id": 7949266783,
+   "created_at": "2026-12-22T11:38:05Z",
+   "updated_at": "2026-12-22T11:38:05Z",
+   "body": "I ran `vertical.py` on simulated whales that ignore each other (120 runs per case, using ADEON's file layout). If feeding depth varies by 100–150 m between days, part 3b averages +0.10 to +0.17, with the interval above 0 in 58–88% of runs. If the whales also start their dives together, that drops to +0.04 and 22% (100 m case).\n\nThe control for earlier depth does better: it averages +0.03 to +0.06 in the first two cases, against your +0.15.\n\nThis supports point 3 of the review above, since the same-day swap is aimed at exactly this explanation.\n\nI have not replayed the audio, and the dive lengths and depth wander in the simulation are my own assumptions. Simulation done with Claude Code; I can share the script.\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1257#issuecomment-7949266783",
+   "author_association": "NONE",
+   "user": "palsol"
+  }
+ ],
+ "reviews": [
+  {
+   "id": 6458788925,
+   "submitted_at": "2026-12-22T11:28:02Z",
+   "body": "The plan and coefficients were committed before the depth score, and the failed prediction is reported.\n\n1. The forecast uses the future. `depths()` in `experiments/adeon/vertical.py` (lines 22-33) fits range over the whole track, including the two minutes being forecast. Please fit it only on earlier clicks and report partial r and gain again, labelled post hoc.\n\n2. The same function contradicts \"adds no movement\" (`shared-depth.md` line 44, `vertical-plan.md` lines 13-14). A wrong range slope creates vertical speed. For a level whale 500 m deep at 1,500 m range, a 1 m/s error gives about 0.29 m/s of false movement. The reported effect is 0.15 m/s. Please correct the text and repeat with zero slope.\n\n3. The strongest control has no code. The same-day neighbour swap (line 29), the diving and level split (line 30) and the scores without the #1060 files (line 46) are in no committed script. Please add it. The swap keeps half the effect (p = 0.05 for the rest), so the README and LOG rows need it too.\n\n4. The result cannot be checked from the PR. Please add the list of audio files, a station-day table like `heading-days.csv`, and the 656 forecast rows if the source terms allow.\n\n5. `LOG.md` says the plan was frozen before any test depth was seen. The plan says you knew the test pairs' median depth difference, 121 m, and the page omits it. Please correct both.\n\nThis branch contains all of #1254, which must be settled first.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1257#pullrequestreview-6458788925",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
+ "line_comments": []
+}

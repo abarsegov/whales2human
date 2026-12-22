@@ -1,0 +1,20 @@
+{
+ "number": 1256,
+ "title": "[NEW] Hunting whales spread out side by side at depth",
+ "author": "abarsegov",
+ "state": "open",
+ "head": "62356d40f646393a474bd02aa06c66d937fe55db",
+ "comments": [],
+ "reviews": [
+  {
+   "id": 6458787938,
+   "submitted_at": "2026-12-22T11:27:59Z",
+   "body": "The station-day table reproduces the pooled score: -0.496 on 781 pair-minutes and 27 station-days, my interval -0.607 to -0.261. I have not re-measured the tracks. Three points need work.\n\nFirst, the plan says \"the course must exist first\" (formation-plan.md, line 27). Your heading-days.csv gives a common velocity of -0.022 on 15 June 2020 and -0.076 on 3 May 2020. These two days carry 42% of the side-by-side weight. All days at or below zero carry 45%. On the ten days above +0.1, the score is -0.420 (-0.620 to 0.095). Daily values are noisy, so this does not refute the result, but \"the group's course\" is not shown for much of it. Please score each pair against a course estimated only from other whales, or show per recording that a common course exists, and report the result as exploratory.\n\nSecond, side-by-side.md line 6 says \"Scored as planned\", and README line 61 leads with 78% as if it were planned. Test dates were removed after the main site's result was seen, moving that site's -0.371 to a pooled -0.496. The 78% was added after the test and covers only groups faster than 0.4 m/s. Please say both there and lead with the planned score.\n\nThird, the ADEON files behind the score are not listed. Please commit one row per recording with file name, SHA-256, pair-minutes, weight and score. The 26 recordings of 3 May, 15 June and 6 July 2020 carry 65% of the weight and would allow a check.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1256#pullrequestreview-6458787938",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
+ "line_comments": []
+}
