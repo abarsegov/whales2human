@@ -24,12 +24,12 @@ def decisions(marks, dates, pause):
     check = 0
     for i, row in enumerate(marks):
         z = [round(x*UNIT) for x in row]
-        assert all(y > x for x, y in zip(z, z[1:]))
+        assert all(y >= x for x, y in zip(z, z[1:]))
         check += sum(b-a > pause for a, b in zip(z, z[1:]))
         for j, mark in enumerate(z):
             t = mark+pause
             observed = [x for x in z if x <= t]
-            if mark != observed[-1]:
+            if len(observed) != j+1:
                 continue
             assert observed == z[:j+1]
             k = keys(observed, t)
@@ -149,6 +149,10 @@ def main(script, root):
         report(transfer, "may")
         if pause == 301000:
             transport(m, d, risk, labels, marks, pred)
+            clean = {i for i, z in enumerate(marks) if np.min(np.diff(z)) > .001}
+            retained = [r for r in rows if r[1] in clean]
+            print("removed for short gaps", len(marks)-len(clean), len(rows)-len(retained))
+            report(score(retained, {t: {t} for t in set(dates)}), "longer gaps")
 
 
 if __name__ == "__main__":

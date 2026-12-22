@@ -62,3 +62,12 @@ the entire evaluation date.
   distribution and weighting from the training task. Separately
   report errors after three observed marks. No association tests,
   significance tests or new data.
+
+## Guard correction before fitting
+
+The initial run at 063340a1 stopped before the first forecast.
+Five S19A entries had ties after rounding to microseconds. Preserve
+the number of annotated clicks. A pause can start only after the
+last click at that tick. Report a sensitivity training and scoring
+without the 39 entries having any unrounded interval ≤1 ms. This is
+an annotation-quality check, independent of the continuation label.
