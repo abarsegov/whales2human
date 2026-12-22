@@ -67,6 +67,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1255#issuecomment-7965025844",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 7966873626,
+   "created_at": "2026-12-22T20:39:41Z",
+   "updated_at": "2026-12-22T20:39:41Z",
+   "body": "I checked [how often this happens](https://github.com/DenisSergeevitch/whales2human/pull/1255#issuecomment-7964286229) after seeing the `--strays` totals. In 127 of 208 comparable unshifted candidate hits, removing the click moved a pause within the same 10 s window and left the count unchanged. BLE accounted for 206 of the 208.\n\nI used all 183 listed recordings but couldn't find the original calibration. I refit each array on the listed files alone, including both `refine_up` steps. Ordered pair counts matched in 154 files (1,676 pairs overall vs 1,668). I got 415 unshifted hits vs 418. These are reconstructed tracks.\n\nOf the 1,676 ordered pairs, 880 across 128 files met the `--strays` cutoff of at least 150 clicks on each track. B didn't need to have a pause beforehand. For those pairs I removed each B click without an assigned surface echo separately, kept the other assignments fixed and reran the pause finder. I rechecked eligibility after each deletion and compared counts only where the same window qualified both times.\n\n| Windows | Comparable / total | Count rose | Same count, pause moved inside window | Other ties | Count fell |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| Unshifted | 208 / 209 | 78 | 127 | 3 | 0 |\n| All 44 shifts, raw | 7,188 / 7,237 | 2,727 | 4,419 | 33 | 9 |\n\nSkipping both refinements still gave 125 of 199 and 4,179 of 6,936 such moves with no count change.\n\nAcross **all** deletions, 299,508 unshifted deletion–window comparisons gained 79 hits and lost 104. Across shifts, 11,500,623 comparisons gained 2,785 and lost 3,980. I excluded a further 952 and 34,726 comparisons that lost eligibility.\n\nIn `AMAR705.20200317T151956Z.flac`, removing the click at 173.717 s moved the start to 172.468 s. The window after A's pause at 168.2635 s still counted one. For A's pause at 193.373 s the same deletion gained a hit at −30 s and lost one at −20 s.\n\nEach deletion starts from the original track, so adding the changes together would count some windows repeatedly. We don't know whose clicks they were. I'd report 199 candidate hits against a shifted expectation of 192 and leave open whether stray clicks hid a reaction.\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1255#issuecomment-7966873626",
+   "author_association": "NONE",
+   "user": "lwroo"
   }
  ],
  "reviews": [
