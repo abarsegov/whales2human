@@ -1,0 +1,55 @@
+warning retained 1321 late 9 broad 62 intersection 9
+panel original starts/prior/future 959 262 272 ratio 1.5658741 wearer 1.0243434 2.3936911
+second fit max error 7.46e-09
+date 1.08181 2.26654 components 9 0.97717 2.50925
+profile 1.29251 1.89659 sandwich 1.18272 2.07316 widest wearer 1.02434 2.39369
+range starts 951.00000000 959.00000000 masks 255 0
+range prior 260.00000000 262.00000000 masks 48 0
+range future 272.00000000 272.00000000 masks 0 0
+range ratio 1.52793093 1.57134282 masks 179 2
+range lower 0.96718988 1.03181842 masks 179 2
+range upper 2.38935296 2.42003022 masks 9 244
+nonpositive contrast 0 lower at most one 272
+changed 0 masks 1 ratio at most one 0 lower at most one 0
+changed 1 masks 9 ratio at most one 0 lower at most one 0
+changed 2 masks 36 ratio at most one 0 lower at most one 4
+changed 3 masks 84 ratio at most one 0 lower at most one 19
+changed 4 masks 126 ratio at most one 0 lower at most one 54
+changed 5 masks 126 ratio at most one 0 lower at most one 84
+changed 6 masks 84 ratio at most one 0 lower at most one 69
+changed 7 masks 36 ratio at most one 0 lower at most one 32
+changed 8 masks 9 ratio at most one 0 lower at most one 9
+changed 9 masks 1 ratio at most one 0 lower at most one 1
+fewest changes 2 first mask 20
+panel mask 2 starts/prior/future 958 262 272 ratio 1.5713428 wearer 1.0318184 2.3929775
+second fit max error 7.59e-09
+date 1.09126 2.26263 components 9 0.98386 2.50963
+profile 1.29702 1.90323 sandwich 1.19025 2.07445 widest wearer 1.03182 2.39298
+panel mask 20 starts/prior/future 957 261 272 ratio 1.5489098 wearer 0.9987814 2.4020488
+second fit max error 6.15e-09
+date 1.04998 2.28493 components 9 0.95374 2.51550
+profile 1.27818 1.87651 sandwich 1.15758 2.07252 widest wearer 0.99878 2.40205
+panel mask 179 starts/prior/future 954 260 272 ratio 1.5279309 wearer 0.9671899 2.4137690
+second fit max error 6.74e-09
+date 1.01142 2.30821 components 9 0.92499 2.52390
+profile 1.26075 1.85121 sandwich 1.12490 2.07535 widest wearer 0.96719 2.41377
+panel mask 511 starts/prior/future 951 260 272 ratio 1.5358221 wearer 0.9772460 2.4136701
+second fit max error 6.57e-09
+date 1.02379 2.30394 components 9 0.93376 2.52608
+profile 1.26699 1.86119 sandwich 1.13670 2.07508 widest wearer 0.97725 2.41367
+panel censor nine starts/prior/future 943 259 268 ratio 1.5648461 wearer 1.0118927 2.4199634
+second fit max error 6.03e-09
+date 1.06852 2.29171 components 9 0.96451 2.53884
+profile 1.28997 1.89785 sandwich 1.17581 2.08261 widest wearer 1.01189 2.41996
+panel remove tag starts/prior/future 915 256 259 ratio 1.6048979 wearer 1.0314219 2.4972295
+second fit max error 5.44e-09
+date 1.10200 2.33729 components 9 0.98050 2.62692
+profile 1.32025 1.95064 sandwich 1.21043 2.12792 widest wearer 1.03142 2.49723
+panel censor broad starts/prior/future 844 240 238 ratio 1.5914309 wearer 0.9003410 2.8129924
+second fit max error 1.15e-08
+date 0.95206 2.66019 components 9 0.84256 3.00590
+profile 1.29836 1.95046 sandwich 1.11439 2.27269 widest wearer 0.90034 2.81299
+panel reassign broad starts/prior/future 912 256 259 ratio 1.5066082 wearer 0.9104838 2.4930353
+second fit max error 1.09e-09
+date 0.95031 2.38857 components 9 0.87040 2.60784
+profile 1.23795 1.83326 sandwich 1.09822 2.06686 widest wearer 0.91048 2.49304
