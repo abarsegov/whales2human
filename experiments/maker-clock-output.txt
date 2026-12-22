@@ -1,0 +1,17 @@
+Full: 45/50 decided, 30 blocks, 27 perfect clocks of 2121, nominal 30/45
+Grid x stretch: zeros 0 within 1 us 0
+Fixed: train 17 stretches in 15 blocks, held 28 in 15, 35 tied optimizers, held flip invariant
+Fixed simultaneous: 25..28/28, equal-block 0.866667..1.000000
+Fixed all correct / all wrong / vary / fixed half: 22 0 6 0
+Fixed all >20 ms: 21 within 1 us (any fit): 0
+Secured: True
+fixed optimizer range 25..28, all >20 ms 21
+nearest: total 25/28, mean block 0.866667 A 15/18 B 10/10
+nominal: total 17/28, mean block 0.610000 A 7/18 B 10/10
+majority: total 18/28, mean block 0.573333 A 18/18 B 0/10
+offset-only: total 20/28, mean block 0.726667 A 10/18 B 10/10
+expanding optimizer range 24..28, all >20 ms 22
+nearest: total 26/28, mean block 0.900000 A 16/18 B 10/10
+nominal: total 17/28, mean block 0.610000 A 7/18 B 10/10
+majority: total 18/28, mean block 0.573333 A 18/18 B 0/10
+offset-only: total 21/28, mean block 0.760000 A 11/18 B 10/10

@@ -1,0 +1,43 @@
+{
+  "fixed": {
+    "train_blocks": 15,
+    "test_blocks": 15,
+    "train_count": 17,
+    "test_count": 28,
+    "maximizers": 35,
+    "worst": 25.0,
+    "best": 28.0,
+    "block_min": 0.8666666666666667,
+    "block_max": 1.0,
+    "forced": {
+      "all_correct": 22,
+      "all_wrong": 0,
+      "vary_or_zero": 6
+    },
+    "selected": {
+      "correct": 25.0,
+      "a": 15.0,
+      "b": 10.0,
+      "equal_block": 0.8666666666666667
+    },
+    "offset_only": {
+      "correct": 20.0,
+      "a": 10.0,
+      "b": 10.0,
+      "equal_block": 0.7266666666666667
+    },
+    "nominal": 17.0,
+    "majority": 18,
+    "margin_20ms_all": 21,
+    "near_zero_1us_any": 0,
+    "held_flip_invariant": true
+  },
+  "expanding": {
+    "correct": 26.0,
+    "a": 16.0,
+    "b": 10.0,
+    "low": 24.0,
+    "high": 28.0,
+    "over20": 22
+  }
+}
