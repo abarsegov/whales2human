@@ -1,0 +1,10 @@
+full target 2000 m, cases 1 {'certified': 1, 'counterexample': 0, 'unresolved': 0}
+  conservative floor 2002 m, fine-grid example 2027.690 m
+  maximum polygons per case 43 depth 10
+block target 1400 m, cases 30 {'certified': 30, 'counterexample': 0, 'unresolved': 0}
+  conservative floor 1402 m, fine-grid example 1447.051 m
+  maximum polygons per case 35 depth 8
+all hour sets target 1400 m, cases 84 {'certified': 84, 'counterexample': 0, 'unresolved': 0}
+  conservative floor 1400 m, fine-grid example 1421.114 m
+  maximum polygons per case 109 depth 10
+Synthetic checks and fine-grid witness checks passed.
