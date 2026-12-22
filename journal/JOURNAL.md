@@ -333,14 +333,25 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - With such delays planted, only a habit of 50% of dive starts is found in 90% of 1,000 runs, if half of the followers are noticed. **Verdict changed from failed to inconclusive.** Events moved to the first or last faint click: 12 pairs against 12.9, 8 against 8.2, 6 against 7.6.
 - **Lesson:** a planted effect must go through the same faults as the real one. We had made this mistake before with copied pauses (E026).
 
-### E031 Does the shared course hold at other sites? (2026-12-22, plan frozen in 3491da4b, test running)
+### E031 Does the shared course hold at other sites? (2026-12-22, plan frozen in 3491da4b, **failed**)
 
 - Found that deployments of 2018-2019 at VAC, HAT, JAX and CHB were never read by us. These shallow sites failed our echo calibration in 2019-2020, so the old method cannot use them.
 - **New measure without distance:** whales with one velocity drift the same way round when they are on the same side of the recorder. Score from -1 to +1, needs bearings only.
 - Development on 2019-2020 at these sites (already read): **+0.61 (0.46 to 0.74)**, 132 pairs on 44 station-days, whales of other days +0.04. BLE 2018-2019 gives +0.37 with the same measure.
 - Tried to break it: other days at the same bearings, a vertical wrong by 10 degrees, one whale seen in two directions (rhythms differ), days in a row as one encounter. It stands. **A current is not excluded** by this measure.
-- Branch `claude/adeon-far-bearings`, [plan](https://github.com/abarsegov/whales2human/blob/claude/adeon-far-bearings/experiments/adeon/far-plan.md). No pull request before the test is scored.
+- Branch `claude/adeon-far-bearings`, [plan](https://github.com/abarsegov/whales2human/blob/claude/adeon-far-bearings/experiments/adeon/far-plan.md).
+- **Scored once on 2026-12-22 at 22:18 UTC: failed.** +0.06 (-0.12 to 0.32), 112 pairs on 29 station-days, strangers 95% below +0.19, p .31. No planned variation changes this.
+- **Could the test have worked? Yes.** Same program at BLE: +0.36 and +0.33 in two seasons. Samples of the test's size drawn from BLE pass in 92%.
+- **Against us, seen after the score:** the 15 station-days that the plan left out give +0.54 (0.31 to 0.69), all days +0.27 (0.07 to 0.48). Gap between the two groups p .027. Rhythm, pitch and level of the clicks are alike, so other animals are unlikely. No explanation yet.
+- **Lesson:** +0.61 in development, with the first settings we tried and p .0005, still did not repeat. Days differ more than the bootstrap over days suggests.
+- **Checked on the way:** HAT and CHB hold every recording twice, as FLAC and WAV. Twelve pairs are identical. The first run on VAC ran out of memory before any score, fixed without changing a bit of the result.
+- [Page](https://github.com/abarsegov/whales2human/blob/claude/adeon-far-bearings/theories/failed/shared-course-elsewhere.md), pull request text ready, to be opened by the local session.
 
+### E032 Which was unusual, the test days or the days left out? (2026-12-22, started 22:20 UTC, screening)
+
+- E031 contradicts itself: +0.06 on the test days, +0.54 on the days left out, +0.61 in 2019-2020. Only recordings that nobody has read can settle it.
+- VAC AMAR506, HAT AMAR381 and 509, JAX AMAR494 and 504, CHB AMAR493 and 507 of 2017-2018 are unread, at 8 kHz. VAC covers June to November 2018 only.
+- Now counting clicks in the first 45 s of each hour, no directions. If too few hours hold whales, there is no test and this ends here. The plan is written before any direction is computed.
 ### Housekeeping (2026-12-22)
 
 - Pull requests opened by a local session of @abarsegov on 2026-12-22: #1254 shared course, #1255 neighbour clicks, #1256 side by side, #1257 shared depth. The fifth, group keeps its course, is marked "to open".
