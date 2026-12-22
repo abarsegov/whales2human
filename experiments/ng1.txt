@@ -1,0 +1,54 @@
+planted dates 9 rows outcomes cue joint 18000 1404 3617 681
+logloss H S N then Brier H S N 0.270464032 0.270532913 0.253090324 0.071426951 0.071438804 0.068134318
+gain per1000 17.373708 17.442589 both win 9 positive slopes 9
+S-N t interval 12.916679 21.968500 omission minima 16.125829 16.196336
+criterion pass
+buffer 3 directions 28 label boundary disagreements 0
+buffer 15 directions 28 label boundary disagreements 0
+buffer 3 directions 4 label boundary disagreements 0
+prefix audit passed
+primary dates 9 rows outcomes cue joint 452171 3276 27870 215
+date  rows outcomes cue joint  H-N S-N per1000  N slope
+sw02_254 83722 740 6997 62 0.001954 0.002658 0.029834
+sw14_119 30761 194 1323 8 -0.016794 -0.000703 0.059318
+sw15_061 33999 240 2238 21 0.008742 0.002640 0.046787
+sw15_078 70243 497 3801 25 -0.001106 -0.003439 0.077320
+sw15_090 41579 344 2715 20 -0.010637 -0.008855 0.082811
+sw15_091 34003 307 2499 23 -0.008921 -0.000425 0.061227
+sw18_140 47075 146 1401 5 0.000995 -0.003921 -0.010055
+sw19_241 86900 712 5970 47 -0.022784 -0.017285 0.113613
+sw21_215 23889 96 926 4 0.016753 0.005616 0.041769
+logloss H S N then Brier H S N 0.039884344 0.039885242 0.039887877 0.006830797 0.006830808 0.006831004
+gain per1000 -0.003533 -0.002635 both win 3 positive slopes 8
+S-N t interval -0.007989 0.002719 omission minima -0.006069 -0.003666
+criterion fail
+buzz lists dates 3 rows outcomes cue joint 157864 954 8297 56
+logloss H S N then Brier H S N 0.033061798 0.033058280 0.033063476 0.005152046 0.005151927 0.005152347
+gain per1000 -0.001679 -0.005197 both win 1 positive slopes 2
+S-N t interval -0.033773 0.023380 omission minima -0.010894 -0.010603
+other dates dates 6 rows outcomes cue joint 294307 2322 19573 159
+logloss H S N then Brier H S N 0.043295618 0.043298724 0.043300078 0.007670173 0.007670248 0.007670333
+gain per1000 -0.004460 -0.001354 both win 2 positive slopes 6
+S-N t interval -0.005903 0.003195 omission minima -0.007101 -0.002157
+far dates 2 rows outcomes cue joint 35464 322 3699 29
+date  rows outcomes cue joint  H-N S-N per1000  N slope
+sw17_182 2257 24 276 2 -0.008696 -0.016226 0.056232
+sw17_186 33207 298 3423 27 -0.041583 -0.024019 0.056232
+logloss H S N then Brier H S N 0.051957277 0.051962294 0.051982417 0.009663905 0.009663416 0.009664815
+gain per1000 -0.025139 -0.020123 both win 0 positive slopes 2
+S-N t interval -0.069633 0.029387 omission minima -0.041583 -0.024019
+no recent matches dates 9 rows outcomes cue joint 426422 3075 26187 205
+logloss H S N then Brier H S N 0.039850637 0.039848575 0.039848807 0.006853927 0.006853779 0.006853887
+gain per1000 0.001830 -0.000232 both win 4 positive slopes 9
+S-N t interval -0.006929 0.006465 omission minima -0.002038 -0.001439
+criterion fail
+next gap below 480 dates 9 rows outcomes cue joint 452100 3205 27861 206
+logloss H S N then Brier H S N 0.039046549 0.039046520 0.039050315 0.006655554 0.006655559 0.006655797
+gain per1000 -0.003766 -0.003795 both win 2 positive slopes 7
+S-N t interval -0.007980 0.000390 omission minima -0.006607 -0.004584
+criterion fail
+buffer 15 dates 9 rows outcomes cue joint 451704 3271 28393 216
+logloss H S N then Brier H S N 0.039839724 0.039847571 0.039849424 0.006820933 0.006821247 0.006821345
+gain per1000 -0.009700 -0.001853 both win 4 positive slopes 9
+S-N t interval -0.013050 0.009344 omission minima -0.014789 -0.003221
+criterion fail
