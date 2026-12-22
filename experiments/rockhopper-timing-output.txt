@@ -1,0 +1,31 @@
+Hz, dB (3000, 16000, 8) peaks in 17 s 59 candidates L F 1 7
+L start 3.969286 gaps ms 81.18 114.13 72.97 dB 31.08 30.34 30.94 31.52 cost 0.0915
+F start 7.812112 gaps ms 111.35 97.64 103.14 dB 9.51 9.94 10.09 10.44 cost 0.6269
+F start 9.770125 gaps ms 108.66 104.74 100.94 dB 8.59 12.82 12.03 10.39 cost 0.4527
+F start 11.367405 gaps ms 113.40 103.43 101.90 dB 10.36 10.82 11.04 11.12 cost 0.3751
+F start 13.166780 gaps ms 113.99 105.27 109.00 dB 11.98 13.75 13.80 14.08 cost 0.1543
+L F 1 4 difference 20.08 overlaps 0 criterion False
+Hz, dB (5000, 20000, 8) peaks in 17 s 42 candidates L F 2 3
+L start 3.969306 gaps ms 81.21 114.14 73.01 dB 27.02 27.74 25.97 26.62 cost 0.1018
+F start 7.812117 gaps ms 111.34 93.29 107.42 dB 8.83 9.55 9.42 9.91 cost 0.8943
+L start 9.884698 gaps ms 82.67 104.68 70.48 dB 9.70 21.34 21.35 20.49 cost 1.3723
+F start 11.367344 gaps ms 113.45 103.44 101.90 dB 9.57 9.90 10.13 9.92 cost 0.3739
+F start 13.166709 gaps ms 113.99 105.27 109.00 dB 11.41 13.25 13.34 13.38 cost 0.1568
+L F 2 3 difference 13.74 overlaps 0 criterion False
+Hz, dB (2000, 12000, 8) peaks in 17 s 75 candidates L F 1 7
+L start 3.969291 gaps ms 81.19 114.13 72.98 dB 32.45 30.87 32.20 32.96 cost 0.1098
+F start 7.812117 gaps ms 111.27 97.72 103.13 dB 10.55 11.02 11.18 11.47 cost 0.6208
+F start 9.770125 gaps ms 108.66 104.74 100.94 dB 9.37 14.13 12.93 11.64 cost 0.4717
+F start 11.367400 gaps ms 113.45 103.45 101.83 dB 11.21 11.66 12.14 11.95 cost 0.3805
+F start 13.166780 gaps ms 113.99 105.27 109.00 dB 13.11 14.81 14.80 15.14 cost 0.1510
+L F 1 4 difference 20.52 overlaps 0 criterion False
+Hz, dB (3000, 16000, 10) peaks in 17 s 38 candidates L F 1 2
+L start 3.969286 gaps ms 81.18 114.13 72.97 dB 31.08 30.34 30.94 31.52 cost 0.0915
+F start 11.367405 gaps ms 113.40 103.43 101.90 dB 10.36 10.82 11.04 11.12 cost 0.3751
+F start 13.166780 gaps ms 113.99 105.27 109.00 dB 11.98 13.75 13.80 14.08 cost 0.1543
+L F 1 2 difference 19.46 overlaps 0 criterion False
+matched starts L 3.969286 1 1 1
+matched starts F 7.812112 1 1 0
+matched starts F 9.770125 0 1 0
+matched starts F 11.367405 1 1 1
+matched starts F 13.166780 1 1 1
