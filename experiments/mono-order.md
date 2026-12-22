@@ -59,6 +59,14 @@ The author's 200 shuffles give 62.9 ms. The second row with pair weighting repro
 
 [Plan](https://github.com/abarsegov/whales2human/blob/55a464b852a86a8647e21c5a291f3f0209ce02b4/experiments/mono-groups-plan.md) · [Code](mono_groups.py) · [All variants](mono-groups-output.txt)
 
+## MO-03 · How many completions can support a listener forecast?
+
+Using every click count, 101 supported same-recording pairs survived the separation check. In 62 the second onset fell during the earlier call, in 38 after its end, and in one within 15 ms of its end. Of 81 pairs with **different four-digit codes**, 58 overlapped and 23 were separated. This is a clip collection selected by waveform overlap. The numbers cannot estimate how often whales interrupt each other in general.
+
+I kept the latest visible completed predecessor before each later onset, then checked both codes against S82R and required other-date history for the later code. That left 20 changes of code from 14 connected sets on only three dates. Ten survived the stricter check requiring every pulse and unique durations. The prespecified minimum was 20 sets on six dates and at least two later codes. **No forecast was fitted.** The catalogue labels do not independently identify an animal in the audio. More continuous, timed and caller-attributed recordings would be needed to tell which call was actually next.
+
+[Plan](https://github.com/abarsegov/whales2human/blob/b51c499d7726b565c05ace093ecffa09ef770b09/experiments/mono-callers-plan.md) · [Code](mono_callers.py) · [Support counts](mono-callers-output.txt)
+
 ## Replay
 
 From this fork's experiments directory with Python 3.12.14, NumPy 2.3.5, SciPy 1.16.3, pandas 3.0.1 and openpyxl 3.1.5. Use an external data directory with the [S07 and S01 files in T-1011's layout](s07-join-audit/README.md) and [S82R Results.xlsx](https://github.com/Project-CETI/Database-for-ship-noise/blob/3c0fe9dc49c08c315995ae92e4de9045e07f2b82/Results.xlsx). Source hashes are checked. The output directory must exist.
@@ -68,6 +76,7 @@ D=/path/to/data
 O=/path/to/output
 python -I s07-join-audit/overlap.py "$D" "$O"
 python -I mono_order.py "$D" "$D/Results.xlsx" "$O/overlaps.csv"
+python -I mono_callers.py "$D" "$D/Results.xlsx" "$O/overlaps.csv"
 curl -fsSL https://raw.githubusercontent.com/boris-timofeenko/whales2human/101b3d49b120bbaf7771c334e0ebb3f50f3bd883/experiments/session-trend/blocks.py -o "$O/blocks.py"
 python -I mono_groups.py "$D/S01/DominicaCodas.csv" "$D/Results.xlsx" "$O/blocks.py"
 ```
