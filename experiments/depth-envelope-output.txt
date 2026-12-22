@@ -1,0 +1,51 @@
+sw14_119a 34648 4519.970125 33462.964066667 repeated times 0
+sw14_119b 23139 2649.797858333 28373.243375 repeated times 0
+sw15_061b 22812 650.603575 26804.103341667 repeated times 0
+sw15_061c 24058 616.610383333 20735.59475 repeated times 0
+sw15_090a 28071 2350.6549 36317.671125 repeated times 0
+sw15_090b 25531 396.091066667 32348.129008333 repeated times 0
+sw18_140a 73166 478.4512 32920.556066667 repeated times 0
+sw18_140b 64724 4230.263966667 40410.236266667 repeated times 0
+sw19_241a 168025 1945.533725 84076.866658333 repeated times 0
+sw19_241b 91942 29.812991667 80200.449724998 repeated times 0
+sw21_215a 55700 7866.668066667 56223.196424999 repeated times 0
+sw21_215b 28300 2925.153241667 33116.853166667 repeated times 0
+sw14_119 1290 {'history': 1136, 'copies': 14, 'depth': 16, 'faster': 58, 'slower': 49, 'lost_faster': 10, 'lost_slower': 7}
+sw15_061 1008 {'history': 826, 'copies': 8, 'faster': 73, 'slower': 55, 'lost_slower': 14, 'lost_faster': 18, 'depth': 14}
+sw15_090 1574 {'history': 1354, 'faster': 97, 'slower': 63, 'lost_faster': 22, 'lost_slower': 22, 'depth': 2, 'copies': 14}
+sw18_140 1332 {'history': 1180, 'faster': 80, 'slower': 45, 'lost_faster': 1, 'lost_slower': 6, 'depth': 14, 'copies': 6}
+sw19_241 3992 {'history': 3874, 'depth': 14, 'slower': 36, 'lost_slower': 10, 'copies': 6, 'faster': 46, 'lost_faster': 6}
+sw21_215 1512 {'history': 1386, 'slower': 44, 'faster': 70, 'depth': 4, 'lost_faster': 6, 'lost_slower': 2}
+cases 716 date counts [107, 128, 160, 125, 82, 114] ridge agrees within 1e-9
+independent keys, features and outcomes agree 716 original 5.79622955 fixed 5.87274779
+full MSE 5.79622955 saving 0.040341177 best_pct 0.69598999 below_1pct True wins 4 peak 4.832821 n=1
+  bounds 0.040341177363943964 0.04034117736394398 zero rows 490 levels 5
+  date savings 0.0427092 0.1800435 -0.0067594 0.0092412 0.0213902 -0.0045776
+  adjustment -4.8328212 ratio 1.755194-1.755194 n=1 dates=1
+  adjustment -0.1638259 ratio 1.447931-1.629176 n=5 dates=2
+  adjustment -0.1020084 ratio 1.014304-1.416926 n=213 dates=6
+  adjustment +0.8248575 ratio 1.323032-1.676136 n=7 dates=5
+cap MSE 5.79622955 saving 0.014871337 best_pct 0.25656916 below_1pct True wins 4 peak 0.500000 n=8
+odd MSE 5.79622955 saving 0.031884122 best_pct 0.55008383 below_1pct True wins 2 peak 4.832821 n=1
+both MSE 5.79622955 saving 0.007439669 best_pct 0.12835359 below_1pct True wins 2 peak 0.500000 n=1
+clipped MSE 5.79622955 saving 0.004702913 best_pct 0.08113745 below_1pct True wins 5 peak 0.123210 n=219
+omit sw14_119 MSE 6.17128497 saving 0.042554273 best_pct 0.68955288 below_1pct True wins 3 peak 4.832821 n=1
+only sw14_119 MSE 3.92095243 saving 0.233927308 best_pct 5.96608379 below_1pct False wins 1 peak 1.219274 n=2
+omit sw15_061 MSE 5.90518243 saving 0.017083845 best_pct 0.28930258 below_1pct True wins 3 peak 1.263881 n=4
+only sw15_061 MSE 5.25146515 saving 0.275192710 best_pct 5.24030345 below_1pct False wins 1 peak 4.832821 n=1
+omit sw15_090 MSE 6.24572750 saving 0.050363804 best_pct 0.80637211 below_1pct True wins 5 peak 4.832821 n=1
+only sw15_090 MSE 3.54873980 saving 0.124759100 best_pct 3.51558884 below_1pct False wins 1 peak 1.361279 n=4
+omit sw18_140 MSE 4.76000733 saving 0.063011407 best_pct 1.32376702 below_1pct False wins 4 peak 4.832821 n=1
+only sw18_140 MSE 10.97734067 saving 0.094795359 best_pct 0.86355486 below_1pct True wins 1 peak 0.755418 n=8
+omit sw19_241 MSE 5.97302309 saving 0.046288959 best_pct 0.77496703 below_1pct True wins 4 peak 4.832821 n=1
+only sw19_241 MSE 4.91226182 saving 0.098241375 best_pct 1.99992140 below_1pct False wins 1 peak 0.896471 n=3
+omit sw21_215 MSE 5.72215197 saving 0.077984994 best_pct 1.36286129 below_1pct False wins 5 peak 4.832821 n=1
+only sw21_215 MSE 6.16661742 saving 0.270503632 best_pct 4.38658041 below_1pct False wins 1 peak 5.095636 n=1
+date-specific unrestricted best_pct 3.15555562
+cases 731 date counts [106, 136, 159, 126, 86, 118] ridge agrees within 1e-9
+minus2 MSE 4.87256281 saving 0.054962539 best_pct 1.12800062 below_1pct False wins 5 peak 5.792575 n=1
+cases 715 date counts [111, 132, 154, 129, 82, 107] ridge agrees within 1e-9
+plus2 MSE 5.67596665 saving 0.027583307 best_pct 0.48596669 below_1pct True wins 5 peak 2.673091 n=1
+cases 595 date counts [97, 109, 129, 105, 55, 100] ridge agrees within 1e-9
+strict MSE 6.06252094 saving 0.010963019 best_pct 0.18083268 below_1pct True wins 3 peak 0.574028 n=7
+all checks passed
