@@ -1,0 +1,42 @@
+S01
+all supported 131 unsupported 107 dates 7 records 15 unordered 410 directed 820
+  B A difference (ms) actual and swapped loss 48.985000 10.956085 38.028915 0.351090 0.303389
+  B positive dates 6 omit 30.92747 57.47510
+  A positive dates 4 omit -0.10512 28.44176
+  B-A positive dates 5 omit 2.48571 48.42761
+nearest supported 131 unsupported 107 dates 7 records 15 unordered 90 directed 131
+  B A difference (ms) actual and swapped loss 42.978606 6.613988 36.364618 0.351090 0.310141
+  B positive dates 6 omit 23.87476 50.32921
+  A positive dates 4 omit -4.81173 23.33073
+  B-A positive dates 5 omit 0.54403 46.36732
+similar supported 98 unsupported 140 dates 6 records 12 unordered 89 directed 169
+  B A difference (ms) actual and swapped loss 13.158138 16.279839 -3.121701 0.302479 0.355807
+  B positive dates 5 omit 5.19776 16.18088
+  A positive dates 4 omit 4.07114 19.85749
+  B-A positive dates 3 omit -4.57739 1.12661
+support supported 98 unsupported 140 dates 6 records 12 unordered 391 directed 645
+  B A difference (ms) actual and swapped loss 26.495289 24.403683 2.091606 0.302479 0.342525
+  B positive dates 5 omit 20.36904 32.18546
+  A positive dates 4 omit 13.81975 29.63502
+  B-A positive dates 4 omit -3.15372 7.38258
+S04
+all supported 43 unsupported 14 dates 2 records 5 unordered 78 directed 156
+  B A difference (ms) actual and swapped loss 66.990508 -9.045453 76.035961 0.411848 0.292952
+  B positive dates 2 omit 44.21222 89.76880
+  A positive dates 1 omit -33.63376 15.54286
+  B-A positive dates 2 omit 28.66936 123.40256
+nearest supported 43 unsupported 14 dates 2 records 5 unordered 31 directed 43
+  B A difference (ms) actual and swapped loss 68.471202 -17.848092 86.319294 0.411848 0.318912
+  B positive dates 2 omit 52.53797 84.40444
+  A positive dates 0 omit -18.51461 -17.18157
+  B-A positive dates 2 omit 69.71954 102.91905
+similar supported 30 unsupported 27 dates 2 records 4 unordered 30 directed 58
+  B A difference (ms) actual and swapped loss 10.450185 -10.408916 20.859101 0.340619 0.346822
+  B positive dates 2 omit 10.06366 10.83671
+  A positive dates 0 omit -17.28078 -3.53705
+  B-A positive dates 2 omit 14.37376 27.34444
+support supported 30 unsupported 27 dates 2 records 4 unordered 69 directed 121
+  B A difference (ms) actual and swapped loss 36.422595 -3.469800 39.892395 0.340619 0.337584
+  B positive dates 2 omit 35.07306 37.77213
+  A positive dates 1 omit -9.88041 2.94081
+  B-A positive dates 2 omit 32.13224 47.65255
