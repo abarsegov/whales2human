@@ -1,0 +1,16 @@
+Grid baseline 233 clocks, 2037.740691 m
+Grid omit 1: 50 cases, smallest 1470.990406 m
+  below 2000 m: 2
+  below 1400 m: 0
+  below 1000 m: 0
+Grid omit 2: 1225 cases, smallest 1403.753142 m
+  below 2000 m: 98
+  below 1400 m: 0
+  below 1000 m: 0
+  minimizing pair in one original block: False can fit one hour: False
+Continuous omit 1: checked 50 deletion sets, 718 sign polygons
+Continuous failure below 1400 after 2 removals: 1398.755040 m
+Continuous omit 2: checked 1225 deletion sets, 18024 sign polygons
+Minimum deletions for <2000 m: 1..1
+Minimum deletions for <1400 m: 2..2
+At least 1000 m after every one and two stretch deletion
