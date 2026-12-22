@@ -1,0 +1,7 @@
+Grid verified: early 35, joint 27 and 84 clocks, all ranges match
+Early fit, later 28: 22..28, always correct 18
+Joint 10 m/s + 100 m, 45 names: 41..45, always correct 38
+Omit forcing link n=1, (minimum, maximum, always correct) [(18.0, 45.0, 12)]
+Omit one other link n=3, (minimum, maximum, always correct) [(41.0, 45.0, 38), (41.0, 45.0, 38), (41.0, 45.0, 38)]
+Every deletion reaches 80%: False
+Joint 20 m/s + 200 m, 45 names: 18..45, always correct 12
