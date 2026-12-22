@@ -1,0 +1,13 @@
+Reproduced all 38 across nine dates, 14/12 by 2/3 m/s, shared 13 with 9 already flagged
+Eleven pressure hashes and 10 Hz verified, distinct second starts 35
+t1 calibration n=13, median absolute error 0.144 m, within 5 m 11
+Original unresolved 24 distinct 22 pressure usable 4 distinct 4 dates 4
+  exclusions {'discordant': 1, 'missing': 19}
+  shared False pairs 4 underwater incl robust 1 robust 1 surface 3 indeterminate 0
+  shared True pairs 0 underwater incl robust 0 robust 0 surface 0 indeterminate 0
+  robust distinct events 1 dates 1
+Original flagged 14 distinct 14 pressure usable 7 distinct 7 dates 3
+  exclusions {'discordant': 1, 'missing': 5, 'skip': 1}
+  shared False pairs 2 underwater incl robust 2 robust 2 surface 0 indeterminate 0
+  shared True pairs 5 underwater incl robust 5 robust 5 surface 0 indeterminate 0
+  robust distinct events 7 dates 3

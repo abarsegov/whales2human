@@ -1,0 +1,13 @@
+date opportunity totals {'sw14_119': 1, 'sw15_061': 3, 'sw15_078': 4, 'sw15_090': 4, 'sw15_091': 4}
+coverage original_2m_s=false covered 4
+coverage original_2m_s=false depth_mismatch 1
+coverage original_2m_s=false no_pressure 1
+coverage original_2m_s=true clock_cut 1
+coverage original_2m_s=true covered 7
+coverage original_2m_s=true depth_mismatch 1
+coverage original_2m_s=true no_pressure 1
+classes original_2m_s=false surface_compatible 3
+classes original_2m_s=false underwater 1
+classes original_2m_s=false wide_intersection 1
+classes original_2m_s=true underwater 7
+classes original_2m_s=true wide_intersection 7
