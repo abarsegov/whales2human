@@ -1,0 +1,32 @@
+accepted marks 7997 exclusions {'history': 2153, 'irregular': 5500, 'already returned': 254, 'edge': 11}
+landmarks checked by prefix replay 333 eligible 79
+file n hits ref split far earlyFar clearFar totalBrierSaved
+1 2 1 0 0 2 0 0 -0.02
+2 2 1 0 1 1 1 0 -0.093928
+3 9 5 0 2 7 7 3 -0.077646
+4 7 4 1 2 4 4 1 -0.074867
+5 4 3 0 2 2 3 1 -0.032926
+6 4 2 0 0 4 3 2 -0.095174
+7 4 2 0 2 2 3 0 -0.043431
+8 4 1 2 0 2 1 1 -0.04617
+9 7 2 0 1 6 3 4 -0.277507
+10 12 1 0 6 6 8 3 -0.458582
+11 3 3 0 1 2 1 1 0.219889
+12 7 2 1 3 3 3 1 -0.093438
+13 1 0 1 0 0 0 0 0.0
+14 2 1 0 1 1 1 0 0.108231
+15 0 0 0 0 0 0 0 0.0
+16 1 1 0 0 1 1 1 0.107713
+17 4 1 0 1 3 4 0 -0.286523
+18 6 2 0 0 6 2 1 -0.156288
+test opportunities, hits, baseline Brier 59 21 0.2526735257023736
+reference n hit files 4 1 3
+possible split n hit files 17 5 8
+separated n hit files 38 15 12
+earlier n hit files 33 12 12
+corroborated n hit files 15 8 9
+Brier gain on all test returns: split, separated, earlier, corroborated
+pooled -0.01411797 -0.01786787 -0.01968148 -0.00068234
+equal nonempty files -0.00534382 -0.00062969 0.00039358 0.00829658
+omit one file separated min max -0.022751663715909164 -0.012672819325604939
+coverage files reference gain equal deletion timing corroboration True True False False False False True False pass False
