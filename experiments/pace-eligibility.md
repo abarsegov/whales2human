@@ -40,9 +40,26 @@ Even in the comparison windows only about one track in five retained measurable 
 
 [HE-02 plan](https://github.com/abarsegov/whales2human/blob/33ad688be1de171cf8839536480688c82eaa0ebd/experiments/pace-persistence-plan.md) · [Matched counts and controls](pace-persistence-output.txt)
 
+## HE-03 · Can the coda itself break a track in the published click tables?
+
+I removed the actual triggering clicks and reran the direction tracker. The one regular continuation out of 17 stayed one. One previously unmatched target regained a single post-window click. None of the 16 matched targets changed its set of post-window clicks.
+
+I then inserted the measured calls at their matched comparison times. All pre-onset assignments were preserved. Across 71 assignments the calls added 408 clicks. The detector table was edited before retracking, with no changes to acoustic waveforms.
+
+| Intervention | Other detections removed | Tracks with eight regular intervals | Tracks with any later click |
+|---|---:|---:|---:|
+| Before insertion | 0 | 13 | 55 |
+| Insert, retain all other pulses | 0 | 13 | 55 |
+| Give inserted pulses priority within 6 ms | 22 | 13 | 55 |
+| Widen priority to 30 ms | 110 | 12 | 55 |
+
+Without suppression and at 6 ms, three post clicks changed assignment in one control. Neither binary outcome changed. At 30 ms the bout-weighted regularity difference was −0.8 percentage points. This fell short of the 7.35 points needed to explain half the HE-02 difference. This rules out a large effect of these particular table edits on the matched observations. It leaves acoustic masking before detection untested.
+
+[HE-03 plan](https://github.com/abarsegov/whales2human/blob/072216d77ce4fb969381c937161fc2bf02efc972/experiments/pace-interference-plan.md) · [Intervention counts](pace-interference-output.txt)
+
 ## Replay
 
-Credit to NOAA PIFSC HICEAS 2017, S08, and @yesetsissenov for the released tables. Use Python 3.12, NumPy 2.3.5 and SciPy 1.16.3. From this branch's experiments directory, place the five files from the pinned PR in their own folder. No raw audio needed. Both programs verify the five digests. The second also verifies the first output.
+Credit to NOAA PIFSC HICEAS 2017, S08, and @yesetsissenov for the released tables. Use Python 3.12, NumPy 2.3.5 and SciPy 1.16.3. From this branch's experiments directory, place the five files from the pinned PR in their own folder. No raw audio needed. All three programs verify the five digests. The latter two also verify the first output.
 
 ```sh
 mkdir he-input
@@ -53,6 +70,7 @@ do
 done
 python -I pace_eligibility.py he-input
 python -I pace_persistence.py he-input
+python -I pace_interference.py he-input
 ```
 
-The record names and nominal minute counts apply to this version only. Calendar dates are labels. Detection 293 and 294 do not supply any of the 17 onset-eligible tracks. All comparisons are conditional on the published coda list.
+The record names and nominal minute counts apply to this version only. Calendar dates are labels. The [updated detection manifest](https://github.com/yesetsissenov/whales2human/blob/7b1bd80ba3c75afc779f203afafefd8ed6af011a/experiments/hawaii-coda-effect-detections.csv) retains both 98 and 196 in its encounter split, under 1705-97 and 1705-196. All 17 onset-eligible tracks and all matched moments are from those two retained detections. The file of clicks and the original scorer are byte-identical across the two versions. The 142-bout denominator here refers to the first release. All comparisons are conditional on the published coda list.
