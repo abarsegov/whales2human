@@ -1,0 +1,23 @@
+Minute means unavailable in S160W. Point test only.
+Margins (s,m); speed flag; n; point support; shallow points (cases); shallow with deep end; inconsistent with prior
+(3, 5) False 5 5 4 1 0
+  near shared False n/shallow 1 1
+  near shared True n/shallow 4 3
+(3, 5) True 1 0 0 0 0
+  near shared True n/shallow 1 0
+(5, 5) False 5 5 4 1 0
+  near shared False n/shallow 1 1
+  near shared True n/shallow 4 3
+(5, 5) True 1 0 0 0 0
+  near shared True n/shallow 1 0
+(3, 7) False 5 5 4 1 0
+  near shared False n/shallow 1 1
+  near shared True n/shallow 4 3
+(3, 7) True 1 0 0 0 0
+  near shared True n/shallow 1 0
+(5, 7) False 5 5 4 1 0
+  near shared False n/shallow 1 1
+  near shared True n/shallow 4 3
+(5, 7) True 1 0 0 0 0
+  near shared True n/shallow 1 0
+Decimal interval recount passed
