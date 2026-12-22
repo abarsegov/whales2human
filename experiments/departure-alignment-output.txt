@@ -1,0 +1,11 @@
+Nominal first-click comparison 10/14; shared 7/7, other 3/7, speed-positive 9/9
+Pressure clock corrected: earlier 10 scored 14 changes 0
+Additional c/d window beyond the 078c cut: comparable True category robust original speed-positive True
+Nominal N/<10s/<60s (28, 8, 11) five date supports verified
+N, <10s, <60s, old-only ordered pairs, new-only ordered pairs, reversed pairs
+091a corrected vs nominal (28, 9, 11, 0, 0, 0)
+Also restrict 078c vs nominal (23, 9, 11, 5, 0, 0)
+6e93ffd1e with 30 s guard (23, 8, 11) 091a correction (23, 9, 11, 0, 0, 0)
+091a corrected + 078c forward vs nominal, number of settings
+(28, 9, 11, 0, 0, 0) 81
+Independent interval membership check passed
