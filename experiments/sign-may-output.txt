@@ -1,0 +1,40 @@
+sign_may.py
+versions 3.12.14 2.3.5 2.0.2 0.13.1
+clips {'disputed': 2, 'disputed rows': 40, 'keep': 11, 'keep rows': 327, 'roles': 4, 'roles rows': 32, 'prior': 2, 'prior rows': 116, 'other': 11, 'other rows': 332}
+sw140 flow {'clips': 6, 'rows': 209, 'lead': 19, 'prior': 37, 'D0 scored': 12, 'return zero change': 0, 'competing': 19, 'D1 missing': 3, 'D1 scored': 17, 'D0 missing': 2, 'gaps': 1}
+sw140 audio incl repeated uses {'marks': 261, 'passing': 260, 'clipped': 68, 'triplets': 86, 'order-agrees': 86, 'A present': 29, 'A changed': 0, 'A tied': 0, 'all present': 28, 'all agree': 28} absolute sample shift median/max 1.0 119
+sw143 flow {'clips': 5, 'rows': 118, 'D0 early': 2, 'D0 scored': 13, 'return zero change': 0, 'lead': 2, 'D1 scored': 8, 'D1 early': 1, 'prior': 11, 'D1 missing': 1, 'competing': 4, 'D0 missing': 1}
+sw143 audio incl repeated uses {'marks': 189, 'passing': 189, 'clipped': 94, 'triplets': 63, 'order-agrees': 62, 'A present': 21, 'A changed': 0, 'A tied': 0, 'all present': 21, 'all agree': 20} absolute sample shift median/max 1.0 107
+losses own current repeat displaced repicked-A
+sw140 29 D,Y [((0, 0), 11), ((0, 1), 1), ((1, 0), 15), ((1, 1), 2)]
+sw140 0.11229856 0.12240026 0.10596183 0.12062070 0.12240026 gain -0.01010170 repicked -0.01010170
+sw143 21 D,Y [((0, 0), 13), ((1, 0), 7), ((1, 1), 1)]
+sw143 0.05253685 0.05636437 0.04945961 0.05681892 0.05636437 gain -0.00382752 repicked -0.00382752
+equal dates 0.08241770 0.08938231 0.07771072 0.08871981 0.08938231 gain -0.00696461 repicked -0.00696461
+equal turns 0.08719864 0.09466519 0.08223090 0.09382395 0.09466519 gain -0.00746654 repicked -0.00746654
+over 2ms support [25, 15]
+over 2ms 0.08495155 0.09054504 0.07944409 0.08798443 0.09054504 gain -0.00559349 repicked -0.00559349
+disjoint support [22, 15]
+disjoint 0.08084342 0.08797289 0.07536954 0.08712933 0.08797289 gain -0.00712947 repicked -0.00712947
+clip deletions 11 range -0.008692008610686544 -0.005855064587372047
+adequate support False score criteria False
+
+sign_time.py
+clips {'disputed': 2, 'disputed rows': 40, 'keep': 11, 'keep rows': 327, 'roles': 4, 'roles rows': 32, 'prior': 2, 'prior rows': 116, 'other': 11, 'other rows': 332}
+sw140 29 turns {'calls': 82, 'full_scale': 46, 'unavailable': 1, 'flipped': 1, 'half': 1, 'rail': 2, 'wide': 3, 'Y_changed': 0, 'q_changed': 6, 'D_changed': 0}
+sw143 21 turns {'calls': 49, 'full_scale': 43, 'unavailable': 0, 'flipped': 1, 'half': 2, 'rail': 7, 'wide': 7, 'Y_changed': 1, 'q_changed': 1, 'D_changed': 1}
+marked sw140 reversals 3 3 gain -0.010101698 to -0.010101698
+marked sw143 reversals 1 1 gain -0.003827522 to -0.003827522
+marked both dates max reversals 4 gain -0.006964610 to -0.006964610 rescue conditions possible False
+peaks sw140 reversals 3 3 gain -0.009641928 to -0.009641928
+peaks sw143 reversals 2 2 gain -0.004273950 to -0.004273950
+peaks both dates max reversals 5 gain -0.006957939 to -0.006957939 rescue conditions possible False
+half sw140 reversals 2 3 gain -0.014586851 to -0.010101698
+half sw143 reversals 1 4 gain -0.006261384 to -0.003827522
+half both dates max reversals 7 gain -0.010424118 to -0.006964610 rescue conditions possible False
+rail sw140 reversals 2 3 gain -0.015274112 to -0.010101698
+rail sw143 reversals 0 6 gain -0.013404241 to 0.012568172
+rail both dates max reversals 9 gain -0.014339176 to 0.001233237 rescue conditions possible False
+wide sw140 reversals 2 3 gain -0.015274112 to -0.009641928
+wide sw143 reversals 0 6 gain -0.013404241 to 0.012568172
+wide both dates max reversals 9 gain -0.014339176 to 0.001463122 rescue conditions possible False
