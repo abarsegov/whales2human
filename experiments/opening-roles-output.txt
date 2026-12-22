@@ -1,0 +1,85 @@
+verified 238 case definitions and p/q/r to 8 decimals
+verified 195 case definitions and p/q/r to 8 decimals
+full n rec dates 238 53 12 opposed correct ties n days up 53 0 104 12 51 flips n rec 126 32 identity rows 30
+  Brier history plusA rotated 0.264615 0.258259 0.279554 gain vs .5 -0.008259
+  gain vs history 0.006356 omit 0.002825 0.007601
+  gain vs rotation 0.021295 omit 0.012412 0.025623
+trimmed n rec dates 195 46 12 opposed correct ties n days up 42 0 82 11 40 flips n rec 104 27 identity rows 23
+  Brier history plusA rotated 0.268232 0.265913 0.284599 gain vs .5 -0.015913
+  gain vs history 0.002319 omit -0.000501 0.005260
+  gain vs rotation 0.018686 omit 0.013442 0.021931
+tol ns 100000 unique 3678 binary 3521 ambiguous S01 rows 0 unlinked 162
+trim 0 class counts {'A-wearer': 72, 'B-wearer': 72, 'unresolved': 39, 'all-other': 55}
+B-wearer n rec dates 72 32 11 opposed correct ties n days up 19 0 34 9 11 flips n rec 38 20 identity rows 10
+  Brier history plusA rotated 0.259287 0.254863 0.266481 gain vs .5 -0.004863
+  gain vs history 0.004424 omit -0.000235 0.008738
+  gain vs rotation 0.011618 omit 0.001197 0.021246
+A-wearer n rec dates 72 32 11 opposed correct ties n days up 11 0 29 8 20 flips n rec 40 18 identity rows 11
+  Brier history plusA rotated 0.267966 0.256369 0.292947 gain vs .5 -0.006369
+  gain vs history 0.011596 omit 0.003756 0.016041
+  gain vs rotation 0.036577 omit 0.021941 0.044287
+all-other n rec dates 55 11 7 opposed correct ties n days up 14 0 25 6 14 flips n rec 26 7 identity rows 4
+  Brier history plusA rotated 0.244409 0.210146 0.232289 gain vs .5 0.039854
+  gain vs history 0.034263 omit 0.026669 0.039633
+  gain vs rotation 0.022143 omit 0.013097 0.028309
+mixed 0
+unresolved n rec dates 39 12 5 opposed correct ties n days up 9 0 16 4 6 flips n rec 22 9 identity rows 5
+  Brier history plusA rotated 0.337334 0.371421 0.348536 gain vs .5 -0.121421
+  gain vs history -0.034087 omit -0.047395 -0.007020
+  gain vs rotation -0.022885 omit -0.030091 -0.013993
+trim 1 class counts {'A-wearer': 63, 'unresolved': 31, 'B-wearer': 52, 'all-other': 49}
+B-wearer n rec dates 52 24 10 opposed correct ties n days up 14 0 24 8 9 flips n rec 27 13 identity rows 8
+  Brier history plusA rotated 0.277123 0.271926 0.288886 gain vs .5 -0.021926
+  gain vs history 0.005196 omit -0.000540 0.011516
+  gain vs rotation 0.016960 omit 0.008923 0.026095
+A-wearer n rec dates 63 25 9 opposed correct ties n days up 9 0 24 7 15 flips n rec 37 16 identity rows 7
+  Brier history plusA rotated 0.257108 0.251698 0.270443 gain vs .5 -0.001698
+  gain vs history 0.005409 omit -0.005165 0.011968
+  gain vs rotation 0.018744 omit 0.009837 0.024798
+all-other n rec dates 49 9 6 opposed correct ties n days up 12 0 23 6 13 flips n rec 23 6 identity rows 3
+  Brier history plusA rotated 0.285418 0.252781 0.277567 gain vs .5 -0.002781
+  gain vs history 0.032637 omit 0.024414 0.038210
+  gain vs rotation 0.024786 omit 0.006143 0.030050
+mixed 0
+unresolved n rec dates 31 10 4 opposed correct ties n days up 7 0 11 3 3 flips n rec 17 7 identity rows 5
+  Brier history plusA rotated 0.260519 0.264448 0.266581 gain vs .5 -0.014448
+  gain vs history -0.003929 omit -0.011906 0.002265
+  gain vs rotation 0.002133 omit -0.005869 0.006362
+tol ns 2000000 unique 3678 binary 3521 ambiguous S01 rows 0 unlinked 162
+trim 0 class counts {'A-wearer': 72, 'B-wearer': 72, 'unresolved': 39, 'all-other': 55}
+B-wearer n rec dates 72 32 11 opposed correct ties n days up 19 0 34 9 11 flips n rec 38 20 identity rows 10
+  Brier history plusA rotated 0.259287 0.254863 0.266481 gain vs .5 -0.004863
+  gain vs history 0.004424 omit -0.000235 0.008738
+  gain vs rotation 0.011618 omit 0.001197 0.021246
+A-wearer n rec dates 72 32 11 opposed correct ties n days up 11 0 29 8 20 flips n rec 40 18 identity rows 11
+  Brier history plusA rotated 0.267966 0.256369 0.292947 gain vs .5 -0.006369
+  gain vs history 0.011596 omit 0.003756 0.016041
+  gain vs rotation 0.036577 omit 0.021941 0.044287
+all-other n rec dates 55 11 7 opposed correct ties n days up 14 0 25 6 14 flips n rec 26 7 identity rows 4
+  Brier history plusA rotated 0.244409 0.210146 0.232289 gain vs .5 0.039854
+  gain vs history 0.034263 omit 0.026669 0.039633
+  gain vs rotation 0.022143 omit 0.013097 0.028309
+mixed 0
+unresolved n rec dates 39 12 5 opposed correct ties n days up 9 0 16 4 6 flips n rec 22 9 identity rows 5
+  Brier history plusA rotated 0.337334 0.371421 0.348536 gain vs .5 -0.121421
+  gain vs history -0.034087 omit -0.047395 -0.007020
+  gain vs rotation -0.022885 omit -0.030091 -0.013993
+trim 1 class counts {'A-wearer': 63, 'unresolved': 31, 'B-wearer': 52, 'all-other': 49}
+B-wearer n rec dates 52 24 10 opposed correct ties n days up 14 0 24 8 9 flips n rec 27 13 identity rows 8
+  Brier history plusA rotated 0.277123 0.271926 0.288886 gain vs .5 -0.021926
+  gain vs history 0.005196 omit -0.000540 0.011516
+  gain vs rotation 0.016960 omit 0.008923 0.026095
+A-wearer n rec dates 63 25 9 opposed correct ties n days up 9 0 24 7 15 flips n rec 37 16 identity rows 7
+  Brier history plusA rotated 0.257108 0.251698 0.270443 gain vs .5 -0.001698
+  gain vs history 0.005409 omit -0.005165 0.011968
+  gain vs rotation 0.018744 omit 0.009837 0.024798
+all-other n rec dates 49 9 6 opposed correct ties n days up 12 0 23 6 13 flips n rec 23 6 identity rows 3
+  Brier history plusA rotated 0.285418 0.252781 0.277567 gain vs .5 -0.002781
+  gain vs history 0.032637 omit 0.024414 0.038210
+  gain vs rotation 0.024786 omit 0.006143 0.030050
+mixed 0
+unresolved n rec dates 31 10 4 opposed correct ties n days up 7 0 11 3 3 flips n rec 17 7 identity rows 5
+  Brier history plusA rotated 0.260519 0.264448 0.266581 gain vs .5 -0.014448
+  gain vs history -0.003929 omit -0.011906 0.002265
+  gain vs rotation 0.002133 omit -0.005869 0.006362
+additional S19A date codes {'sw103': 134} candidate cases {'sw103': 3}
