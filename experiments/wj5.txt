@@ -1,0 +1,92 @@
+changed synthetic bytes rejected
+17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856 S19A/dswp-2014-2016-retagged-maor-2025.csv
+53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45 S01/DominicaCodas.csv
+tag sw061b wearer rows 407 distinct 1 nonmodal 0 blank 0 starts 378
+tag sw078a wearer rows 70 distinct 1 nonmodal 0 blank 0 starts 41
+tag sw078b wearer rows 9 distinct 1 nonmodal 0 blank 0 starts 7
+tag sw078c wearer rows 22 distinct 1 nonmodal 0 blank 0 starts 12
+tag sw085a wearer rows 199 distinct 1 nonmodal 0 blank 0 starts 184
+tag sw090a wearer rows 142 distinct 1 nonmodal 0 blank 0 starts 47
+tag sw090b wearer rows 40 distinct 1 nonmodal 0 blank 0 starts 12
+tag sw091a wearer rows 56 distinct 1 nonmodal 0 blank 0 starts 17
+tag sw091b wearer rows 54 distinct 1 nonmodal 0 blank 0 starts 4
+tag sw097a wearer rows 15 distinct 1 nonmodal 0 blank 0 starts 13
+tag sw100a wearer rows 25 distinct 1 nonmodal 0 blank 0 starts 20
+tag sw100b wearer rows 55 distinct 1 nonmodal 0 blank 0 starts 47
+tag sw103a wearer rows 47 distinct 1 nonmodal 0 blank 0 starts 40
+tag sw106a wearer rows 50 distinct 1 nonmodal 0 blank 0 starts 44
+tag sw106b wearer rows 35 distinct 1 nonmodal 0 blank 0 starts 29
+tag sw114a wearer rows 1 distinct 1 nonmodal 0 blank 0 starts 0
+tag sw114b wearer rows 28 distinct 1 nonmodal 0 blank 0 starts 23
+tag sw115b wearer rows 7 distinct 1 nonmodal 0 blank 0 starts 6
+tag sw119a wearer rows 59 distinct 1 nonmodal 0 blank 0 starts 2
+tag sw119b wearer rows 54 distinct 1 nonmodal 0 blank 0 starts 0
+tag sw133a wearer rows 31 distinct 1 nonmodal 0 blank 0 starts 18
+tag sw133b wearer rows 0 distinct 0 nonmodal 0 blank 0 starts 0
+tag sw134a wearer rows 17 distinct 1 nonmodal 0 blank 0 starts 15
+tags 23 no wearer rows 1 nonmodal rows 0
+unknown tags 1 starts 40
+panel original starts 959 exposed 262 b 0.931412 HR 2.53809
+date 14 SE 0.062694 t interval 2.21659 2.90622 deletion HR extremes 2.48211 2.66109
+normal date interval 2.24461 2.86994
+wearer 15 SE 0.098205 t interval 2.05604 3.13315 deletion HR extremes 2.45580 2.77270
+connected 9 SE 0.094202 t interval 2.04251 3.15391 deletion HR extremes 2.46404 2.77306
+component 0 starts 378 exposed 135 dates 2015-03-02 IDs 1 incl unknown False omit b 0.926212
+component 1 starts 303 exposed 56 dates 2015-03-19,2015-03-26,2015-03-31 IDs 4 incl unknown False omit b 1.019950
+component 2 starts 34 exposed 18 dates 2015-04-01,2015-04-07 IDs 2 incl unknown False omit b 0.903570
+component 3 starts 82 exposed 23 dates 2015-04-10,2016-05-13 IDs 2 incl unknown False omit b 0.901804
+component 4 starts 40 exposed 10 dates 2016-04-12 IDs 1 incl unknown True omit b 0.921350
+component 5 starts 73 exposed 14 dates 2014-04-16 IDs 2 incl unknown False omit b 0.914096
+component 6 starts 41 exposed 5 dates 2014-04-24,2016-05-12 IDs 1 incl unknown False omit b 0.939605
+component 7 starts 6 exposed 1 dates 2016-04-24 IDs 1 incl unknown False omit b 0.930511
+component 8 starts 2 exposed 0 dates 2014-04-29 IDs 1 incl unknown False omit b 0.931373
+largest 0.3942 descriptive flag False
+connected over wearer log width 1.03134 wider True
+second fit max abs error 5.38e-08
+original wearer 15 bounds 2.056043 3.133153 width 0.421256 abs rel change 0.000000 largest 0.39416 majority False
+original connected 9 bounds 2.042515 3.153905 width 0.434460 abs rel change 0.000000 largest 0.39416 majority False
+merge01 wearer 14 bounds 2.054113 3.136098 width 0.423135 abs rel change 0.004461 largest 0.39416 majority False
+merge01 connected 8 bounds 2.075425 3.103893 width 0.402491 abs rel change 0.073582 largest 0.39416 majority False
+merge02 wearer 14 bounds 2.088710 3.084152 width 0.389730 abs rel change 0.074838 largest 0.39416 majority False
+merge02 connected 8 bounds 2.075425 3.103893 width 0.402491 abs rel change 0.073582 largest 0.39416 majority False
+merge03 wearer 14 bounds 2.056281 3.132790 width 0.421025 abs rel change 0.000549 largest 0.39416 majority False
+merge03 connected 8 bounds 2.075425 3.103893 width 0.402491 abs rel change 0.073582 largest 0.39416 majority False
+merge04 wearer 14 bounds 2.043234 3.152796 width 0.433756 abs rel change 0.029673 largest 0.43587 majority False
+merge04 connected 8 bounds 2.023235 3.183959 width 0.453428 abs rel change 0.043659 largest 0.43587 majority False
+merge05 wearer 14 bounds 2.053598 3.136884 width 0.423636 abs rel change 0.005650 largest 0.39416 majority False
+merge05 connected 8 bounds 2.034382 3.166514 width 0.442439 abs rel change 0.018366 largest 0.39416 majority False
+merge06 wearer 14 bounds 2.041810 3.154994 width 0.435150 abs rel change 0.032982 largest 0.39416 majority False
+merge06 connected 8 bounds 2.025422 3.180522 width 0.451267 abs rel change 0.038686 largest 0.39416 majority False
+merge07 wearer 14 bounds 2.057449 3.131012 width 0.419889 abs rel change 0.003245 largest 0.39416 majority False
+merge07 connected 8 bounds 2.025422 3.180522 width 0.451267 abs rel change 0.038686 largest 0.39416 majority False
+merge08 wearer 14 bounds 2.056171 3.132958 width 0.421132 abs rel change 0.000295 largest 0.39416 majority False
+merge08 connected 8 bounds 2.019071 3.190525 width 0.457548 abs rel change 0.053142 largest 0.39416 majority False
+merge09 wearer 14 bounds 2.036542 3.163154 width 0.440316 abs rel change 0.045246 largest 0.39416 majority False
+merge09 connected 8 bounds 2.019071 3.190525 width 0.457548 abs rel change 0.053142 largest 0.39416 majority False
+merge10 wearer 14 bounds 2.045147 3.149846 width 0.431884 abs rel change 0.025228 largest 0.39416 majority False
+merge10 connected 8 bounds 2.018160 3.191965 width 0.458450 abs rel change 0.055220 largest 0.39416 majority False
+merge11 wearer 14 bounds 2.048856 3.144144 width 0.428260 abs rel change 0.016626 largest 0.39416 majority False
+merge11 connected 8 bounds 2.018160 3.191965 width 0.458450 abs rel change 0.055220 largest 0.39416 majority False
+merge12 wearer 14 bounds 2.057507 3.130923 width 0.419833 abs rel change 0.003379 largest 0.39416 majority False
+merge12 connected 8 bounds 2.038572 3.160005 width 0.438324 abs rel change 0.008894 largest 0.39416 majority False
+merge13 wearer 14 bounds 2.053997 3.136274 width 0.423248 abs rel change 0.004728 largest 0.39416 majority False
+merge13 connected 8 bounds 2.034810 3.165847 width 0.442018 abs rel change 0.017397 largest 0.39416 majority False
+merge14 wearer 14 bounds 2.050176 3.142120 width 0.426972 abs rel change 0.013569 largest 0.39416 majority False
+merge14 connected 8 bounds 2.075425 3.103893 width 0.402491 abs rel change 0.073582 largest 0.39416 majority False
+separate_tags wearer 20 bounds 2.199840 2.928348 width 0.286054 abs rel change 0.320951 largest 0.39416 majority False
+separate_tags connected 14 bounds 2.216590 2.906220 width 0.270883 abs rel change 0.376506 largest 0.39416 majority False
+summary wearer min/max across 14 merges
+lower 2.0365425 2.0887095
+upper 3.0841522 3.1631543
+log_width 0.3897304 0.4403162
+abs_rel_change 0.0002948 0.0748377
+share 0.3941606 0.4358707
+changes above 10 percent 0
+summary connected min/max across 14 merges
+lower 2.0181604 2.0754253
+upper 3.1038931 3.1919654
+log_width 0.4024911 0.4584505
+abs_rel_change 0.0088943 0.0735824
+share 0.3941606 0.4358707
+changes above 10 percent 0
+distinct omissions 50 second fit max abs error 5.38e-08
