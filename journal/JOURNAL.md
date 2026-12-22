@@ -193,7 +193,7 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 ### E017 The first season, 2017-2018 (2026-12-22, plan frozen in 6d567cf6 and 289ba15d, running)
 
 - Found by listing the archive: every site has a first season (Nov 2017 to Nov 2018) with four hydrophones in separate files at **8 kHz**. From June 2018 the
-  recorders ran 58 of 60 minutes. Untouched so far. Six recorders are used: BLE 501 and 508, SAV 510 and 505, WIL 511 and 379.
+  recorders ran 43 of 60 minutes: two files of 19 min, one of 5, then a gap of 15. Untouched so far. Six recorders are used: BLE 501 and 508, SAV 510 and 505, WIL 511 and 379.
 - The detector was adapted on 667 recordings of BLE AMAR384 thinned to 8 kHz. First try (2-3.7 kHz, same tolerances) kept 11% of the pairs and lost the forecast.
   Final settings (1.4-3.7 kHz, angular tolerance x 1.5, speeds over 60 s) keep about 60% of the pairs. Speeds correlate at 0.65 with the full recordings.
 - **Side by side does not survive the thinning** (-0.255 becomes +0.028), so this season cannot test the rank. Said in the plan before opening the data.
@@ -218,7 +218,7 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 
 ## Next
 
-1. **Finish E017**, then decide whether the near-continuous months allow a new question (whole dives, who turns first).
+1. **Finish E017**, then decide whether the longer recordings of June to November 2018 allow a new question (whole dives, who turns first).
 2. **An independent place for the shared course, the rank and the earlier-course question.** Needs an array or paired tags with headings. Candidates behind the network policy: S06 (Mendeley), Zenodo, Figshare.
 3. **Does a whale that swims level leave for its neighbours' depth?** On ADEON this can only be exploratory now, all deployments are spent.
 4. **Does a whale restore its spacing when a neighbour drifts?** Underpowered with one lander: range noise is about twice the effect (E013).
