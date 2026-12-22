@@ -1,0 +1,51 @@
+T-244 all manual 206 saving -0.02023061
+hand a / kept / exclusions 110 109 {'count or index': 1}
+used by date [10, 18, 48, 33]
+order B-z B-change B-pitch B-pitch-change A-z A-change type clicks A-count B-count A-log-depth B-log-depth peak
+2014-04-29 peak / refitted prior contributions -0.03348199 0.03181458
+ outside any baseline / counts by feature 0 [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+ largest absolute standardized value A-count 2.370036
+ original errors / gain 0.23580090 0.23746831 -0.00166741
+ clip history errors / gain 0.23580090 0.23746831 -0.00166741
+ clip peak errors / gain 0.23580090 0.23746831 -0.00166741
+2015-03-19 peak / refitted prior contributions -0.21131512 0.92560300
+ outside any baseline / counts by feature 15 [4, 1, 6, 6, 1, 1, 0, 1, 0, 0, 1, 0, 0]
+ largest absolute standardized value B-pitch-change 27.937407
+ original errors / gain 19.76611110 19.05182321 0.71428789
+ clip history errors / gain 17.97754789 17.24269089 0.73485699
+ clip peak errors / gain 19.76611110 19.05182321 0.71428789
+2015-03-31 peak / refitted prior contributions -0.08812218 0.03614798
+ outside any baseline / counts by feature 7 [0, 2, 1, 2, 0, 4, 0, 0, 0, 0, 0, 0, 3]
+ largest absolute standardized value peak 6.426502
+ original errors / gain 1.56905435 1.62102855 -0.05197420
+ clip history errors / gain 1.62702400 1.68353028 -0.05650628
+ clip peak errors / gain 1.56905435 1.58716592 -0.01811157
+2015-04-01 peak / refitted prior contributions -0.00421515 -0.01090490
+ outside any baseline / counts by feature 10 [5, 0, 0, 0, 6, 0, 0, 0, 0, 4, 6, 5, 1]
+ largest absolute standardized value B-count 3.484343
+ original errors / gain 1.33316244 1.34828249 -0.01512005
+ clip history errors / gain 1.38961187 1.40384771 -0.01423583
+ clip peak errors / gain 1.33316244 1.34835173 -0.01518929
+adjusted peak True
+2014-04-29 coefficient / plain / corrected / gain 0.13930866 1.51561432 1.34223624 0.17337808
+2015-03-19 coefficient / plain / corrected / gain 0.25247427 1.12419788 1.01115220 0.11304568
+2015-03-31 coefficient / plain / corrected / gain 0.20463231 1.30152015 1.37877554 -0.07725539
+2015-04-01 coefficient / plain / corrected / gain 0.21846290 1.87605782 1.88549041 -0.00943259
+omit None errors / relative saving 1.45434754 1.40441360 0.03433426 wins 2
+omit 2014-04-29 errors / relative saving 1.43392528 1.41086183 0.01608414 wins 1
+omit 2015-03-19 errors / relative saving 1.56439743 1.58486300 -0.01308208 wins 2
+omit 2015-03-31 errors / relative saving 1.50529001 1.53772636 -0.02154824 wins 1
+omit 2015-04-01 errors / relative saving 1.31377745 1.26142745 0.03984693 wins 2
+meets correction criteria False
+adjusted peak False
+2014-04-29 coefficient / plain / corrected / gain 0.01250756 1.51561432 1.49130372 0.02431059
+2015-03-19 coefficient / plain / corrected / gain 0.19665423 1.12419788 1.34171125 -0.21751336
+2015-03-31 coefficient / plain / corrected / gain 0.13780440 1.30152015 1.29471068 0.00680947
+2015-04-01 coefficient / plain / corrected / gain 0.13949955 1.87605782 1.83099446 0.04506335
+omit None errors / relative saving 1.45434754 1.48968003 -0.02429439 wins 3
+omit 2014-04-29 errors / relative saving 1.43392528 1.49299165 -0.04119208 wins 1
+omit 2015-03-19 errors / relative saving 1.56439743 1.67385231 -0.06996616 wins 2
+omit 2015-03-31 errors / relative saving 1.50529001 1.97122468 -0.30953150 wins 1
+omit 2015-04-01 errors / relative saving 1.31377745 1.34850147 -0.02643067 wins 2
+meets correction criteria False
+reference, decomposition, and least squares checks passed
