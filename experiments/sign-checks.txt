@@ -1,0 +1,88 @@
+shared_sign.py
+issued 215 [((0, 'early'), 7), ((0, 'missing'), 33), ((0, 'scored'), 88), ((0, 'tied'), 1), ((1, 'early'), 5), ((1, 'missing'), 11), ((1, 'scored'), 70)]
+early forecast losses history current Bvote priorA half Bonly Aminus Aplus meanShift lossShift
+full n 158 days 7 A+ C+ D Y 54 59 70 41 vs history Bvote previousA meanShift +0.0087707 +0.0044449 +0.0036850 +0.0035354
+scores 0.210071562 0.201300871 0.205745787 0.204985910 0.210099744 0.191164715 0.204111483 0.221088006 0.204836317 0.206125110
+pooled n 158 days 7 A+ C+ D Y 54 59 70 41 vs history Bvote previousA meanShift +0.0021081 -0.0028808 -0.0027488 -0.0025563
+Bminus n 92 days 7 A+ C+ D Y 29 17 29 17 vs history Bvote previousA meanShift +0.0080756 +0.0055683 +0.0009971 +0.0034060
+Bplus n 66 days 6 A+ C+ D Y 25 42 41 24 vs history Bvote previousA meanShift +0.0153365 +0.0097970 +0.0081880 +0.0078836
+variable n 113 days 7 A+ C+ D Y 43 41 54 26 vs history Bvote previousA meanShift +0.0102220 +0.0047602 +0.0045821 +0.0042208
+fixed n 45 days 4 A+ C+ D Y 11 18 16 15 vs history Bvote previousA meanShift +0.0068936 +0.0036622 +0.0007652 +0.0000000
+pulses n 77 days 6 A+ C+ D Y 19 22 36 17 vs history Bvote previousA meanShift +0.0159665 +0.0130454 +0.0103063 +0.0074462
+disjoint n 118 days 7 A+ C+ D Y 42 47 53 32 vs history Bvote previousA meanShift +0.0036106 -0.0017301 -0.0028504 -0.0042263
+omit date vs column 0 +0.00529729 to +0.01092468
+omit date vs column 2 +0.00081666 to +0.00641731
+omit date vs column 3 -0.00013597 to +0.00616839
+omit date vs column 4 +0.00568202 to +0.01166416
+passes False
+issued 59 [((0, 'missing'), 8), ((0, 'scored'), 20), ((1, 'early'), 1), ((1, 'missing'), 2), ((1, 'scored'), 28)]
+later forecast losses history current Bvote priorA half Bonly Aminus Aplus meanShift lossShift
+full n 48 days 6 A+ C+ D Y 30 19 28 17 vs history Bvote previousA meanShift +0.0089148 +0.0016894 +0.0061335 +0.0057452
+scores 0.245419201 0.236504440 0.238193798 0.242637989 0.242542788 0.196290257 0.231257903 0.258827672 0.242249635 0.242802104
+pooled n 48 days 6 A+ C+ D Y 30 19 28 17 vs history Bvote previousA meanShift +0.0014353 -0.0048057 +0.0009640 +0.0054895
+Bminus n 28 days 6 A+ C+ D Y 19 8 19 8 vs history Bvote previousA meanShift +0.0103377 +0.0033754 +0.0118247 +0.0110185
+Bplus n 20 days 4 A+ C+ D Y 11 11 9 9 vs history Bvote previousA meanShift +0.0089068 -0.0014566 +0.0008063 +0.0111629
+variable n 21 days 4 A+ C+ D Y 11 8 12 5 vs history Bvote previousA meanShift +0.0040819 +0.0021388 +0.0100081 +0.0136302
+fixed n 27 days 5 A+ C+ D Y 19 11 16 12 vs history Bvote previousA meanShift +0.0068923 -0.0037879 -0.0010143 +0.0000000
+pulses n 22 days 4 A+ C+ D Y 16 8 13 9 vs history Bvote previousA meanShift +0.0022227 -0.0050133 -0.0017634 +0.0203380
+disjoint n 33 days 6 A+ C+ D Y 22 16 21 13 vs history Bvote previousA meanShift +0.0118193 +0.0043381 +0.0042005 +0.0023493
+omit date vs column 0 +0.00383660 to +0.01197388
+omit date vs column 2 -0.00264638 to +0.00483261
+omit date vs column 3 +0.00148915 to +0.01014193
+omit date vs column 4 -0.00075398 to +0.00926602
+passes False
+
+sign_frequency.py
+issued 215 [((0, 'early'), 7), ((0, 'missing'), 33), ((0, 'scored'), 88), ((0, 'tied'), 1), ((1, 'early'), 5), ((1, 'missing'), 11), ((1, 'scored'), 70)]
+counts 158 ties 0 one prior 13
+columns own updated repeat previousA meanShift lossShift
+all 158 7 0.19116472 0.18518614 0.19268123 0.18794694 0.18778973 0.18907852 gain +0.00597858 contribution +0.00597858
+pooled 158 7 0.18252568 0.18358528 0.17453349 0.18004560 0.17932216 0.18056634 gain -0.00105960 contribution +0.00597858
+nonzero 158 7 0.19116472 0.18518614 0.19268123 0.18794694 0.18778973 0.18907852 gain +0.00597858 contribution +0.00597858
+agreement 88 7 0.19099203 0.18641212 0.18641212 0.18529205 0.18807241 0.18940036 gain +0.00457991 contribution +0.00319958
+disagreement 70 7 0.20445878 0.19988340 0.21536426 0.20328355 0.19406851 0.19513521 gain +0.00457538 contribution +0.00277900
+one 13 4 0.25000000 0.25000000 0.25666667 0.24742037 0.25607222 0.25641667 gain +0.00000000 contribution +0.00015125
+multiple 145 7 0.19430141 0.18513149 0.19517256 0.18984501 0.19086062 0.19229388 gain +0.00916992 contribution +0.00582733
+disjoint 118 7 0.18830624 0.18813934 0.18920844 0.18458861 0.18400855 0.18516537 gain +0.00016689 contribution +0.00013727
+no_dual 154 7 0.18447676 0.17795574 0.18603649 0.18222202 0.18074506 0.18204985 gain +0.00652102 contribution +0.00636713
+pulses 77 6 0.19731141 0.18266054 0.19187425 0.19292625 0.19047692 0.19184771 gain +0.01465088 contribution +0.00573266
+slope 0.08045457 penalty 0.20668775 bestWeight 0.19462830 maximum 0.00782937
+deletion gain range +0.00166260 to +0.00797181
+passes True
+issued 59 [((0, 'missing'), 8), ((0, 'scored'), 20), ((1, 'early'), 1), ((1, 'missing'), 2), ((1, 'scored'), 28)]
+counts 48 ties 0 one prior 6
+columns own updated repeat previousA meanShift lossShift
+all 48 6 0.19629026 0.19029915 0.19313269 0.19682754 0.19728077 0.19783324 gain +0.00599111 contribution +0.00599111
+pooled 48 6 0.21131563 0.20904256 0.21392730 0.21119425 0.21508303 0.21572539 gain +0.00227308 contribution +0.00599111
+nonzero 48 6 0.19629026 0.19029915 0.19313269 0.19682754 0.19728077 0.19783324 gain +0.00599111 contribution +0.00599111
+agreement 20 6 0.18885409 0.18547181 0.18547181 0.19108068 0.19829390 0.19890733 gain +0.00338228 contribution +0.00440762
+disagreement 28 5 0.23661456 0.23315174 0.24005877 0.23283497 0.23134366 0.23189227 gain +0.00346283 contribution +0.00158348
+one 6 4 0.31944444 0.31625000 0.34000000 0.30560139 0.30750000 0.30750000 gain +0.00319444 contribution +0.00341049
+multiple 42 6 0.16352208 0.16146184 0.15333162 0.16786404 0.17105283 0.17170420 gain +0.00206024 contribution +0.00258061
+disjoint 33 6 0.22017778 0.21166934 0.21940465 0.21685836 0.21665960 0.21715939 gain +0.00850844 contribution +0.00562166
+no_dual 46 6 0.19243249 0.18740005 0.18867816 0.19389186 0.19444105 0.19500991 gain +0.00503244 contribution +0.00521273
+pulses 22 4 0.26139306 0.25915752 0.26329534 0.26142744 0.28321213 0.28381140 gain +0.00223554 contribution -0.00054540
+slope 0.08940805 penalty 0.29496964 bestWeight 0.15155466 maximum 0.00677510
+deletion gain range +0.00291770 to +0.00798605
+passes True
+common weights: 0.07762790 to 0.18760503 (check open upper bound)
+
+sign_disjoint.py
+issued 215 [((0, 'early'), 7), ((0, 'missing'), 33), ((0, 'scored'), 88), ((0, 'tied'), 1), ((1, 'early'), 5), ((1, 'missing'), 11), ((1, 'scored'), 70)]
+component lengths [(1, 68), (2, 19), (3, 7), (4, 2), (5, 2), (6, 1), (7, 1)] max triples 118 selections 18874368
+gain min mean max -0.001378532 0.001814447 0.005949209
+deletion lower -0.003865077 upper 0.008624041
+forward n 118 gain 0.000166893
+reverse n 118 gain 0.004468283
+all pass False
+rotation combinations 45482508288000000 samples 99999 movable 113
+actual 0.005978580 threshold95 0.009109990 upper 0.27611000
+issued 59 [((0, 'missing'), 8), ((0, 'scored'), 20), ((1, 'early'), 1), ((1, 'missing'), 2), ((1, 'scored'), 28)]
+component lengths [(1, 16), (2, 6), (3, 2), (4, 2), (6, 1)] max triples 33 selections 2304
+gain min mean max 0.001108641 0.007170844 0.013747446
+deletion lower -0.003629172 upper 0.018373540
+forward n 33 gain 0.008508442
+reverse n 33 gain 0.006444404
+all pass False
+rotation combinations 2073600 samples 99999 movable 21
+actual 0.005991109 threshold95 0.006574442 upper 0.08879000
