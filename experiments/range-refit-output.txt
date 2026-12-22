@@ -1,0 +1,16 @@
+10 ms / 1 ppm full clocks 99, span 2037.741 m
+block n=30: post-fit 1463.373, refit 1463.373, recentered refit 1463.373 m
+  more clocks 4, lower by >1 m 1, below 1400 0, below 1000 0, largest reduction 170.188 m
+hour at a median n=45: post-fit 1426.006, refit 1426.006, recentered refit 1426.006 m
+  more clocks 15, lower by >1 m 4, below 1400 0, below 1000 0, largest reduction 170.188 m
+all hour sets n=84: post-fit 1426.006, refit 1426.006, recentered refit 1426.006 m
+  more clocks 25, lower by >1 m 10, below 1400 0, below 1000 0, largest reduction 170.188 m
+Scalar checks passed on all refit minimizers
+1 ms / 0.1 ppm full clocks 9804, span 2027.690 m
+block n=30: post-fit 1447.051, refit 1447.051, recentered refit 1447.051 m
+  more clocks 5, lower by >1 m 1, below 1400 0, below 1000 0, largest reduction 164.485 m
+hour at a median n=45: post-fit 1421.114, refit 1421.114, recentered refit 1421.114 m
+  more clocks 16, lower by >1 m 4, below 1400 0, below 1000 0, largest reduction 164.485 m
+all hour sets n=84: post-fit 1421.114, refit 1421.114, recentered refit 1421.114 m
+  more clocks 27, lower by >1 m 10, below 1400 0, below 1000 0, largest reduction 164.485 m
+Scalar checks passed on all refit minimizers
