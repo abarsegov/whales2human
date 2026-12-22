@@ -1,0 +1,13 @@
+Exact boundaries match the original 30 blocks, 45 median starts and 84 hour sets
+45 Full 2000 m {'witness': 1} smallest witness 1982.490 m
+45 Full 1900 m {'covered': 1}
+45 Block 1400 m {'covered': 29, 'witness': 1} smallest witness 1393.768 m
+45 Block 1000 m {'covered': 30}
+45 Hour 1400 m {'covered': 81, 'witness': 3} smallest witness 1371.290 m
+45 Hour 1000 m {'covered': 84}
+50 Full 2000 m {'witness': 1} smallest witness 1996.333 m
+50 Full 1900 m {'covered': 1}
+50 Block 1400 m {'covered': 30, 'witness': 1} smallest witness 1397.795 m
+50 Block 1000 m {'covered': 31}
+50 Hour 1400 m {'covered': 91, 'witness': 3} smallest witness 1397.795 m
+50 Hour 1000 m {'covered': 94}
