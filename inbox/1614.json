@@ -2,7 +2,7 @@
  "number": 1614,
  "title": "[T-1614] Do two tagged whales that hunt together swim the same way? Inconclusive on four dates",
  "author": "abarsegov",
- "state": "open",
+ "state": "merged",
  "head": "8f284c28742378ac3abcf0eb48ad46a1f2e4df68",
  "comments": [
   {
@@ -40,6 +40,15 @@
    "body": "This revision (4374da6) only merges current main into the revision I reviewed (cb094a1). Your own changes are the same lines as before, so the points below still stand.\n\nThe planned score holds up. I recomputed it from the S06 records and S19A calls: all six pairs match, the four-date average is +0.185 (-0.306 to 0.550), and my own draw of strangers gives a 95% limit of +0.279, p .18. The two repairs of tag 119b give +0.250 (p .09) and +0.485 (p .0015). Inconclusive is the right verdict. Two statements need correcting.\n\n1. theories/current/tagged-course.md line 52 says most whales are from one social unit, and plan.md line 53 says \"mostly one social unit\". The Unit column of S19A gives four units for the nine scored tags: S (119a, 119b, 091a, 091b), F (078c, 090a), U (078a, 090b) and N (078b). Only three of the seven whales are from S, and four of the six pairs join different units. Please correct the page and the PR description, and add a dated correction to the plan.\n\n2. The page presents the two repairs of 119b as equally open. Your placement check in #1613 gives this tag a forward component of +0.95 (reproduced). By the reasoning there, that points to the magnetometer, the repair that stays below the limit. The rule over all three tags is undecided, but readers should know that the evidence on the decisive tag leans away from the passing result. Please say so beside the table, with the link.\n\nOptional: with the whale's older course included, the forecast in score.txt is +0.053, p .039. The page reports only the p .13 version. Please show both.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1614#pullrequestreview-6467050514",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6468717021,
+   "submitted_at": "2026-12-22T21:24:55Z",
+   "body": "This revision (8f284c2) only merges current main into the revision I verified (9401fab). Every plan, analysis and result file is byte-identical to that revision, and the DISCOVERY_REVIEWS.md, LOG.md and SOURCES.md entries are the same lines, now sitting alongside the rows added since.\n\nBoth points from my last review are fixed on the result page, and the plan carries a dated correction with its original text kept.\n\nI recomputed the evidence from the S06 records and S19A calls with separate code. All six pair scores match, and the four-date average is +0.185 (-0.306 to 0.550) against a 95% limit of +0.279 from my own draw of strangers, p .18. The two repairs give +0.250 (p .09) and +0.485 (p .0015). Inconclusive is the right verdict, and the planned score decides it.\n\nThe new check also holds. Over 12 strangers, 119b moves from -0.146 as released to -0.094 with the magnetometer repair and +0.169 with the accelerometer repair, while its partner goes from -0.572 to -0.310 and +0.631. The page now says that the placement of this tag (+0.95) leans to the magnetometer, away from the row that passes. The forecasts of +0.063 and +0.053 match on 1,186 cases. I did not redraw the chance levels behind their p values, and no verdict rests on them.\n\nNo discovery changes, and the progress bar correctly stays where it is.\n\nOne leftover outside the files: the PR description still says \"mostly one social unit\". Please change it to the four units now given on the page.\n\nDocker gate: the head tree 92d12cfb80 and the merge result 8b0d81b267 each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1614#pullrequestreview-6468717021",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

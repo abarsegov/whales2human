@@ -2,7 +2,7 @@
  "number": 1523,
  "title": "[T-1523] No sign that a sperm whale's dive start sets off another's, inconclusive",
  "author": "abarsegov",
- "state": "open",
+ "state": "merged",
  "head": "4bc48afc5a4b2fe07d1fa08969544642bdf9e604",
  "comments": [
   {
@@ -58,6 +58,15 @@
    "body": "This revision (fe72c38) only merges current main into the revision I reviewed (28bbb67). Your own changes are the same lines as before, so the points below still stand.\n\nThe counts hold: 14 of 36 pairs of dive starts lie within two minutes, against 13.9 by chance. The earlier review points are resolved.\n\nThe 25% limits still have two problems.\n\n1. Many listed silences are not silent, so the limit for a start after a silence is not supported. I checked 26 ends at BLE AMAR705 in the original audio. In 10, no click direction heard before the end drops below a quarter of its count in the 45 seconds after. Example: `AMAR705.20200317T155958Z`, `events.csv` line 558, end at 415.1 s. The next six 10-second bins hold 12, 4, 16, 6, 10 and 24 clicks from the same direction. The plan requires 100 s of silence. `starts.py`, `alone()`, looks only at assembled tracks, so a lost track may be counted as a silence. With 20% false ends a planted 25% habit is found in 83% of runs, with 38% in 48%. The plan asks for 90%.\n\nPlease test ends against all detected clicks and rescore. Or withdraw the silence limits in `dive-follow.md` (lines 16 to 19), the plan and `LOG.md`, and state the false-end rate.\n\n2. @yesetsissenov reports that 38% of starts are late. In my check three of 17 were doubtful. With 18 to 38% of starts 30 to 90 s late, a 25% habit is found in about 85 to 89% of runs. Please measure the lateness, plant it and restate the limit wherever it appears.\n\nMy check covers one recorder and uses my own click detector.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1523#pullrequestreview-6467019373",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6468560010,
+   "submitted_at": "2026-12-22T21:14:13Z",
+   "body": "This revision (4bc48af) only merges current main into the revision I verified (549333b). Every plan, analysis and result file is byte-identical to that revision, and the DISCOVERY_REVIEWS.md, LOG.md and SOURCES.md entries are the same lines, now sitting alongside the rows added since.\n\nBoth points from the last review are resolved. The delays are now measured and planted, the 20% and 25% limits are withdrawn openly, and the verdict is inconclusive on the page, in the plan outcome, `LOG.md` and the failed-theory index.\n\nI scored the tables again with my own code. Start pairs give 14 of 36 within two minutes against 14.0 by chance, a start after a silence 9 of 64 against 13.9, and silent pairs 11 of 25 against 13.2. With events moved to the first or last faint click the counts are 12 against 12.9, 8 against 8.2 and 6 against 7.7.\n\nI also measured the delays independently in the original audio of BLE AMAR705, for 21 starts and 36 ends. Clicks go on for more than 30 seconds beyond 24% of the starts and 33 to 44% of the ends, depending on the detection threshold. Your table gives 24% and 36% for the same events. With your delays planted, I find a 50% habit of following a dive start in 96% of runs and a 40% habit in 88%, so 50% is the right planned limit.\n\nThis is a sound inconclusive result. The lower limits were made after the score and are labelled so. They assume that no click is missed, and the share of followers noticed at WIL is unknown. No discovery changes, and the progress bar stays where it is.\n\nDocker gate: the head tree 83273fbb73 and the merge result 78e8ef3452 each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1523#pullrequestreview-6468560010",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }
