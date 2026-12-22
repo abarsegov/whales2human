@@ -1,0 +1,77 @@
+eligible / offline / added by confirmation / issued / lost / scored
+sw14_119 3682 3278 2 3280 0 3280
+sw15_061 2368 2020 0 2020 0 2020
+sw15_078 3308 2628 2 2630 18 2612
+sw15_090 3302 2972 4 2976 0 2976
+sw15_091 3068 2882 4 2886 0 2886
+sw16_133 44 44 0 44 0 44
+all 15772 13824 12 13836 18 13818
+missing click indicator identifies exactly the 44 rows from 133
+omit 133 False B click terms True training dates
+primary date, n, H MSE, F MSE, percent saved, 133 share of training rows and weight
+sw14_119 3280 598.09715 600.98896 -0.48350 0.00418 0.20000
+sw15_061 2020 716.47262 709.09579 +1.02960 0.00373 0.20000
+sw15_078 2612 613.78045 617.21111 -0.55894 0.00393 0.20000
+sw15_090 2976 669.92109 661.83610 +1.20686 0.00406 0.20000
+sw15_091 2886 535.39973 528.67734 +1.25559 0.00402 0.20000
+sw16_133 44 4522.80927 4665.56864 -3.15643 0.00000 0.00000
+mean MSE +1276.08005 +1297.22966
+primary saving %, dates / rows -1.65739 +0.38440
+winning dates 3 omit one score -1.75686 -1.93479 -1.75312 -1.93203 -1.87640 +0.50617
+minute saving %, dates / rows -4.05946 -0.13594
+common real, earlier, later %, dates -2.01427 +0.75717 -0.57241
+common real, earlier, later %, rows +0.39272 +0.04637 -0.09119
+omit 133 True B click terms True training dates
+primary date, n, H MSE, F MSE, percent saved, 133 share of training rows and weight
+sw14_119 3280 582.37794 583.88454 -0.25870 0.00000 0.00000
+sw15_061 2020 671.90902 667.70496 +0.62569 0.00000 0.00000
+sw15_078 2612 609.82886 609.82956 -0.00011 0.00000 0.00000
+sw15_090 2976 653.90687 649.94556 +0.60579 0.00000 0.00000
+sw15_091 2886 513.30254 510.68218 +0.51049 0.00000 0.00000
+mean MSE +606.26505 +604.40936
+primary saving %, dates / rows +0.30609 +0.27631
+winning dates 3 omit one score +0.44039 +0.21507 +0.38320 +0.22365 +0.26442
+minute saving %, dates / rows +0.49022 +0.44043
+common real, earlier, later %, dates +0.34607 -0.00679 -0.08772
+common real, earlier, later %, rows +0.27443 +0.01122 -0.08664
+five-date gates [False, False, True, True, True]
+omit 133 False B click terms False training dates
+primary date, n, H MSE, F MSE, percent saved, 133 share of training rows and weight
+sw14_119 3280 672.33887 674.95973 -0.38981 0.00418 0.20000
+sw15_061 2020 712.61506 713.76411 -0.16124 0.00373 0.20000
+sw15_078 2612 693.98761 694.38248 -0.05690 0.00393 0.20000
+sw15_090 2976 699.13206 700.26827 -0.16252 0.00406 0.20000
+sw15_091 2886 606.19266 606.31383 -0.01999 0.00402 0.20000
+sw16_133 44 4526.61733 4631.29778 -2.31255 0.00000 0.00000
+mean MSE +1318.48060 +1336.83103
+primary saving %, dates / rows -1.39179 -0.21383
+winning dates 0 omit one score -1.48485 -1.51361 -1.52015 -1.51096 -1.50563 -0.16022
+common real, earlier, later %, dates -1.87586 +0.96749 -0.64617
+common real, earlier, later %, rows -0.36194 +0.31168 -0.14130
+omit 133 True B click terms False training dates
+primary date, n, H MSE, F MSE, percent saved, 133 share of training rows and weight
+sw14_119 3280 584.21935 585.07015 -0.14563 0.00000 0.00000
+sw15_061 2020 676.12037 673.11268 +0.44485 0.00000 0.00000
+sw15_078 2612 611.84365 611.51478 +0.05375 0.00000 0.00000
+sw15_090 2976 657.79099 655.18206 +0.39662 0.00000 0.00000
+sw15_091 2886 511.55525 511.62191 -0.01303 0.00000 0.00000
+mean MSE +608.30592 +607.30031
+primary saving %, dates / rows +0.16531 +0.14091
+winning dates 3 omit one score +0.23924 +0.08541 +0.19341 +0.10148 +0.20137
+common real, earlier, later %, dates +0.19720 +0.00301 -0.07824
+common real, earlier, later %, rows +0.13525 +0.02503 -0.07835
+omit 133 False B click terms True training rows
+primary date, n, H MSE, F MSE, percent saved, 133 share of training rows and weight
+sw14_119 3280 582.99977 584.47020 -0.25222 0.00418 0.00418
+sw15_061 2020 673.30509 669.22762 +0.60559 0.00373 0.00373
+sw15_078 2612 606.28568 606.62481 -0.05593 0.00393 0.00393
+sw15_090 2976 654.03203 650.15348 +0.59302 0.00406 0.00406
+sw15_091 2886 513.33086 510.77157 +0.49856 0.00402 0.00402
+sw16_133 44 4412.90630 4536.32317 -2.79673 0.00000 0.00000
+mean MSE +1240.47662 +1259.59514
+primary saving %, dates / rows -1.54122 +0.18903
+winning dates 3 omit one score -1.65077 -1.75475 -1.67294 -1.74684 -1.69233 +0.28732
+minute saving %, dates / rows -3.79403 +0.28533
+common real, earlier, later %, dates -1.66750 +0.88646 -0.39856
+common real, earlier, later %, rows +0.15238 +0.06194 -0.09069
+all augmented fits agreed within 1e-6 m
