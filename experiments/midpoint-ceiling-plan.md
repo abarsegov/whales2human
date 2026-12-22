@@ -1,0 +1,13 @@
+# 82210f0c · Is candidate status attainable with intermittent responses?
+
+22 December 2026 · @abarsegov with OpenAI Codex. [c99487a1](midpoint-sensitivity-plan.md) had no candidates at half REC exposure and the all-on additive result failed the date sign and repetition checks. Freeze the exact bound before computing it. This is an explanatory analysis of the same conditional panel, not independent validation.
+
+## Model and falsification
+
+Keep the 140 scored rows, forecasts, role filter, masks and seven date weights. For each outcome y allow **any** fraction of the additive shift up to one full predicted quarter step. Also check the contraction toward 2x from c99487a1 separately, and a more permissive envelope allowing either type on each row. Clip exposed responses as in the simulation and allow the unchanged endpoint explicitly. Form the closed interval covering all permitted labels per row. No restrictions on which dates, excerpts or rows respond. This even permits choices guided by knowing the errors in advance.
+
+I expect every allowed additive assignment to miss the original candidate gate. Compute the largest possible equal-date gain, smallest possible date sign tail and largest possible advantage over repeating the previous gap. If the smallest sign tail exceeds 0.05, largest gain is below 2 ms or maximum advantage over repetition is nonpositive, that failure alone certifies impossibility. If no individual gate rules out candidacy, report this bound as inconclusive unless a concrete witness passes all gates. Separate optimizing witnesses may be incompatible. No threshold or response search.
+
+## Method and checks
+
+For each case the error difference |z−a|−|z−m| as a function of allowed outcome z is monotone (possibly with flat portions). Here a is the comparison and m the midpoint forecast. Therefore the best case is at an endpoint. Date means with positive weights are maximized simultaneously for a given comparison. A sign flip reaches the observed statistic exactly when the subset whose signs were reversed sums to ≤0, up to the original numerical tolerance. Raising individual date gains can only remove such subsets. Enumerate all 128 with rational arithmetic, then cross-check the extremizing outcomes with the original floating sign rule, the scalar decision and a piecewise check at both kinks. Recompute at each one-date omission with fixed forecasts. Report date counts and signs. Show the one-row 24 April 2014 comparison on both endpoints to check how a single observation enters the constraint. No changes to the original result. No conclusions about unobserved continuations, adaptive responses outside these bounds or another sample.
