@@ -29,3 +29,12 @@ python -I array_recheck.py vertical_line.py vertical_line_updated.py vertical_li
 ```
 
 [Recheck](array_recheck.py) · [collision scoring](array_rival.py) · [separated scoring](array_witness.py) · previous [separated](array-witness.md) and [competing](array-rival.md) analyses.
+
+## Why a recount can differ by a few marks
+
+[Denis's review](https://github.com/DenisSergeevitch/whales2human/pull/1218#pullrequestreview-6457933021) reports 1,491/1,546. I checked whether the published result survives counting directly in 48 kHz samples. The [boundary audit](check_array_bounds.py) recovers **1,494/1,547** with ≥48 samples for rival separation and ≤48 samples for a hit, as planned.
+
+* Direct comparisons of floating delay differences in milliseconds put two separations at 0.9999999999999982 instead of 1. The triple at channel-3 sample 4,381,576 drops out and the rival changes at 24,804,621. With exact inclusive scoring this gives 1,493/1,546.
+* Two own predictions miss by exactly 48 samples, at 23,086,928 and 37,870,595. A direct floating ≤1 ms test drops one of those. Counting strictly less than 48 samples drops both. Together with the floating separation rule, the latter gives 1,491/1,546. Switching only the time window between floating seconds and integer samples had no effect.
+
+This is a sufficient way to reproduce the numerical difference. The reviewer's implementation is unknown. All variants give the same substantive conclusion. Run `python -I check_array_bounds.py vertical_line_fixed.py data` on the same verified cache ([all combinations](array-bounds-output.txt)).
