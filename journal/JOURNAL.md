@@ -312,13 +312,14 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - Slow clicks, one every 5 to 8 s, are thought to be a male's signal to others. Nobody here has tested what other whales do when they hear one, beyond two very small samples (T01 #378, T02 #382).
 - Searched the stored clicks of three recorders of 2018-2019 for regular trains with intervals of 3 to 12 s from one direction. 37 clear trains in 19 recordings on 14 days, about ten of them with another whale in the recording. Too few for any test. Closed on these recorders.
 
-### E028 Do hunting whales react to a male's slow clicks? (2026-12-22, started 18:05 UTC, exploration)
+### E028 Do hunting whales react to a male's slow clicks? (2026-12-22, closed, too few slow clicks)
 
 - **Source:** the MARS hydrophone in Monterey Bay (MBARI Pacific Sound, 16 kHz, one hydrophone, 891 m deep, continuous since 2015). No gaps, which was the main weakness of ADEON. Only used here before for a detector test (T02 #470).
 - **Split fixed before any audio was opened:** days with at least 45 minutes of ten or more marks in the catalogue of Oestreich et al. 2024 (S470O). 101 days of 2015-2018 for development, 84 days of 2019-2022 for the test. Nobody opens a test day until a plan is committed.
 - First look, six development days: trains of 5.0 to 5.3 s with a scatter of 0.05 s on 4 December 2015 and 13 October 2016, for over an hour with short pauses. On both days other whales hunt at the same time for some minutes.
 - With one hydrophone a whale has no position. Two whales are certain only while slow and usual clicks overlap. A count of two or more whales from rhythm alone is right in 49% of cases against the ADEON tracks.
-- First 16 development days hold few slow trains: 39 on 2015-12-04, 18 on 2016-10-13, 0 to 4 on the others. More days are being counted. If too few overlap with hunting whales, this ends here.
+- First 16 development days hold few slow trains: 39 on 2015-12-04, 18 on 2016-10-13, 0 to 4 on the others.
+- **Closed at 20:35 UTC.** On 63 of 66 development days we could count trains of slow clicks (three were too noisy). About ten days hold more than ten minutes of them, chance trains included, and only a part of those falls while another whale hunts. A reaction could not be told from chance. The 84 test days stay unopened for anybody who has a better question.
 
 ### E029 Why our pull requests kept conflicting (2026-12-22, solved)
 
