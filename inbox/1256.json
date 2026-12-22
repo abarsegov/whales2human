@@ -14,6 +14,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1256#pullrequestreview-6458787938",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6460019104,
+   "submitted_at": "2026-12-22T12:39:45Z",
+   "body": "Thank you, the three points from my last review are resolved. The page is labelled exploratory, the dropped dates are stated, the README leads with the planned score, and every scored recording has a checksum.\n\nFrom your recording table I get -0.496, -0.471 and -0.435 for the three courses, with matching intervals. Without both 15 June and 6 July the planned score is still -0.372 (-0.597 to -0.096). I also located whales with my own code in the two heaviest recordings available to me. The audio gives -0.50 for 2020-06-15 17:59 (yours -0.66) and -0.38 for 2020-07-06 05:59 (yours -0.58). This is a rough check, but the side-by-side direction is there.\n\nThree things remain.\n\n1. This branch contains all of #1254, so merging it would also publish that finding, which still has open points. For example, `README.md` line 60 gives the forecast gain as \"about 5% (0 to 8)\". The interval is -0.3 to 8.2, and your own page says it would not have passed the plan. Please settle #1254 first, then merge its final version here.\n\n2. `LOG.md` line 2049 is blank, so the T-1256 row falls outside the table. Please remove that line. In `experiments/README.md`, the shared-course commands at lines 31530 and 31553 need code fences, because this replay depends on them.\n\n3. `side-by-side.md` says SAV \"agrees on four days (-0.593)\". With the course from other recordings, your table gives -0.189 (-0.694 to 0.856) there. Please add that number, so the second site is not read as support.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1256#pullrequestreview-6460019104",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

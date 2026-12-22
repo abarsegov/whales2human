@@ -14,6 +14,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1254#pullrequestreview-6459138159",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6460017778,
+   "submitted_at": "2026-12-22T12:39:41Z",
+   "body": "Thank you for finding the leak and reporting it openly. From the new recording table I get +0.173 for the shared velocity and 4.8% for the strict forecast gain, as you report. A rough bearing check of my own on the three 2020-07-06 recordings, with an assumed whale depth, also shows opposite drift on opposite sides.\n\nFour things still need to change.\n\n1. By your plan the forecast now fails, but the summaries present it as a result. `README.md` line 60 gives \"about 5% (0 to 8)\"; the interval is -0.3 to 8.2. The `discoveries/README.md` row says the two-minute forecast \"held in a later season\", and the page opens with it in bold. Please say there, and in the PR description, that the shared course held and the forecast was not confirmed.\n\n2. 2020-06-26 and 2020-07-06 carry 53% of the weight. Without both I get +0.088 (0.013 to 0.227) and a strict gain of 1.8% (-2.2 to 6.2). Please add this to the page. In the README row, say that the Bahamas case is one encounter, joined by a rule written after seeing the tracks.\n\n3. The opposite-side, 15 degree, decoy and same-day swap results still cannot be recomputed from sums per recording. Please add one row per whale and 30 s window (recording, whale, time, sideways speed, error, bearing, range, depth) and the eligible pairs.\n\n4. `LOG.md` still has the blank line before your last row, and the older replay commands are still outside code blocks.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1254#pullrequestreview-6460017778",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

@@ -24,6 +24,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1257#pullrequestreview-6458788925",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6460020431,
+   "submitted_at": "2026-12-22T12:39:49Z",
+   "body": "Thank you for fixing the forecast and publishing its rows. From your tables I get the same depth correlation, +0.357, and the same strict forecast: 629 rows, partial r +0.131, gain 1.5%. My own same-day swap gives p = 0.04, close to your 0.051; \"not settled\" is right.\n\nFive things still need to change.\n\n1. \"For an hour or two\" is not shown for two whales. `apart_in_time()` in `vertical.py` pairs every whale in one recording with every whale in another, and these can be the same animal. Please limit the claim to the same minute in the README row, page and figure title, or show the decay without possible repeats.\n\n2. One day, 2020-06-15, supplies 48% of the correlation. Without it I get +0.21 (0.13 to 0.34). Please add this to the page.\n\n3. The plan also requires the correlation to survive removing range (+0.19). That cannot be recomputed. Please add one row per whale and minute: recording, whale, minute, depth, range, and the eligible pairs.\n\n4. The PR description still says a diving whale \"drifts slightly towards the depth of its neighbours\" and gives only the leaked forecast.\n\n5. The page says 15 files of #1060 were removed. `test-files.csv` lists three of them, and only two have depth scores. Please correct or explain the count. Also remove the blank line in `LOG.md` above the T-1254 row, which cuts both new rows off the table.\n\n#1254 is part of this branch and still has open requests. Settle it first.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1257#pullrequestreview-6460020431",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []
