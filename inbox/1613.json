@@ -2,7 +2,7 @@
  "number": 1613,
  "title": "[T-1613] Three Dominica tags have a sign error in their compass: a repair, and what it changes",
  "author": "abarsegov",
- "state": "open",
+ "state": "merged",
  "head": "0e38c71ef1a8df6e8e72f78ca21e5d9769813a32",
  "comments": [
   {
@@ -24,6 +24,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1613#pullrequestreview-6466403487",
    "author_association": "CONTRIBUTOR",
    "user": "YevgeniyMovsesov"
+  },
+  {
+   "id": 6467648417,
+   "submitted_at": "2026-12-22T20:08:59Z",
+   "body": "This revision (0e38c71) only merges current main into the revision I verified (4033cf7). Every plan, analysis and result file is byte-identical to that revision, and the DISCOVERY_REVIEWS.md, LOG.md and SOURCES.md entries are the same lines, now sitting alongside the rows added since.\n\nVerified by recomputing from the original S06 and S19A files.\n\nThe sign error is real. On 106b, 114b and 119b the angle between gravity and the magnetic field has a middle half of 56.5°, 53.1° and 65.5°. Turning the first magnetometer axis brings it to 1.4°, 1.3° and 1.1°. Below 100 m and under 60° of pitch, the headings move by a median of 52°, 73° and 46°, and median 10 s turns fall from 24.0°, 20.1° and 10.7° to 11.5°, 9.3° and 7.1°. The new figures with steep swimming also match: 49°, 51° and 34°, with 61%, 51% and 59% of turns on the published side. That settles the question about the unnamed pitch limit.\n\nT-429 prediction 1 goes from .4470 (p .004) to .4548 (p .016), and to p .031 without 2 March 2015, where .025 is allowed. Inconclusive is the right reading. Prediction 3 still holds at .4240 (p .004 and .009). The repaired heard-call distances match too. I did not recompute the other twelve program replays. Which sensor is at fault is correctly left open, and the progress bar correctly stays where it is.\n\nOne optional addition: the page advises repairing the three files or leaving them out, but the two give different verdicts for prediction 1. Without the three tags I get .4512, p .011, and .023 without the largest date, which passes. The verdict sits close to its limit.\n\nDocker gate: the head tree 62d4d76115 and the merge result c8516e4a07 each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1613#pullrequestreview-6467648417",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []
