@@ -74,7 +74,7 @@ def select(src, data, mode):
             assert (name, lines) not in out
             out[name, lines] = op.Event(date, name, tuple(index[i] for i in lines), errors)
     print("flow", dict(sorted(flow.items())), dict(audit))
-    assert sum(flow.values()) == 327
+    assert sum(flow.values()) == sum(len(rows) for rows in data.values())
     return out
 
 

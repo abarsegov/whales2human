@@ -1,0 +1,128 @@
+opposed.py
+clips {'disputed': 2, 'disputed rows': 40, 'keep': 11, 'keep rows': 327, 'roles': 4, 'roles rows': 32, 'prior': 2, 'prior rows': 116, 'other': 11, 'other rows': 332}
+2014-04-16 marks, pre-all, pre-opposed, scored-all, scored-opposed 105 5 1 3 1
+2014-04-24 marks, pre-all, pre-opposed, scored-all, scored-opposed 50 3 0 3 0
+2014-04-29 marks, pre-all, pre-opposed, scored-all, scored-opposed 95 1 0 1 0
+2015-03-02 marks, pre-all, pre-opposed, scored-all, scored-opposed 1270 51 12 40 9
+2015-03-19 marks, pre-all, pre-opposed, scored-all, scored-opposed 182 9 4 6 2
+2015-03-26 marks, pre-all, pre-opposed, scored-all, scored-opposed 427 20 7 14 6
+2015-03-31 marks, pre-all, pre-opposed, scored-all, scored-opposed 333 14 2 14 2
+early flow {'active': 616, 'conflictDistantR': 1, 'conflictInvalidR': 1, 'conflictMissingR': 4, 'conflictScored': 20, 'invalidOrDistantP': 7, 'invalidW': 45, 'missingP': 6, 'multiple': 27, 'none': 1201, 'otherDistantR': 9, 'otherInvalidR': 1, 'otherMissingR': 6, 'otherScored': 61, 'roleOrInvalidA': 2, 'tieP': 1, 'tieW': 8, 'timing': 422, 'uncertain': 24}
+2015-04-01 marks, pre-all, pre-opposed, scored-all, scored-opposed 119 8 2 7 1
+2015-04-07 marks, pre-all, pre-opposed, scored-all, scored-opposed 44 1 0 1 0
+2015-04-10 marks, pre-all, pre-opposed, scored-all, scored-opposed 173 4 1 3 0
+2016-04-12 marks, pre-all, pre-opposed, scored-all, scored-opposed 134 2 0 2 0
+2016-04-24 marks, pre-all, pre-opposed, scored-all, scored-opposed 45 1 0 1 0
+2016-05-12 marks, pre-all, pre-opposed, scored-all, scored-opposed 52 2 0 1 0
+2016-05-13 marks, pre-all, pre-opposed, scored-all, scored-opposed 42 2 0 2 0
+later flow {'active': 123, 'conflictMissingR': 2, 'conflictScored': 1, 'invalidOrDistantP': 1, 'invalidW': 15, 'missingP': 3, 'none': 339, 'otherMissingR': 1, 'otherScored': 16, 'tieW': 6, 'timing': 100, 'uncertain': 2}
+2018-05-20 marks, pre-all, pre-opposed, scored-all, scored-opposed 209 11 2 10 2
+2018-05-23 marks, pre-all, pre-opposed, scored-all, scored-opposed 118 7 2 6 2
+May flow {'active': 72, 'conflictScored': 4, 'invalidOrDistantP': 1, 'invalidW': 2, 'missingP': 2, 'multiple': 3, 'none': 185, 'otherDistantR': 1, 'otherMissingR': 1, 'otherScored': 12, 'timing': 44}
+early infimum already
+all W P zero mid 81 7 0.09740714 0.10596681 0.07479758 0.09369276
+opposed 20 5 0.09922501 0.07853711 0.06688785 0.07997055
+omit 2014-04-16 gains P zero mid -0.00406150 -0.01942002 -0.01316889
+omit 2015-03-02 gains P zero mid -0.04115454 -0.03865036 -0.02879072
+omit 2015-03-19 gains P zero mid -0.00734542 -0.03029492 -0.01481085
+omit 2015-03-26 gains P zero mid -0.02887199 -0.04143009 -0.02176193
+omit 2015-03-31 gains P zero mid -0.02200603 -0.03189043 -0.01773992
+panel criteria False
+ms 0.0 stable n dates, possible n dates 20 5 20 5
+ms 0.5 stable n dates, possible n dates 11 3 24 5
+stable 11 3 0.11335760 0.16726143 0.12236983 0.12267989
+ms 2.0 stable n dates, possible n dates 6 2 38 5
+stable 6 2 0.10669684 0.17914399 0.13006231 0.13239150
+later infimum strictly above 1.147900000 ms
+all W P zero mid 17 7 0.09591842 0.05105638 0.08618354 0.07185267
+opposed 1 1 0.04751152 0.26644829 0.01343129 0.10946839
+ms 0.0 stable n dates, possible n dates 1 1 1 1
+ms 0.5 stable n dates, possible n dates 0 0 6 2
+stable 0 0
+ms 2.0 stable n dates, possible n dates 0 0 12 6
+stable 0 0
+May infimum impossible
+all W P zero mid 16 2 0.14708141 0.16642515 0.14960480 0.14418115
+opposed 4 2 0.23159318 0.21481214 0.19150514 0.18920913
+omit 2018-05-20 gains P zero mid +0.00087933 -0.01021376 -0.04971530
+omit 2018-05-23 gains P zero mid -0.03444141 -0.06996232 -0.03505281
+panel criteria False
+ms 0.0 stable n dates, possible n dates 4 2 4 2
+ms 0.5 stable n dates, possible n dates 4 2 4 2
+stable 4 2 0.23159318 0.21481214 0.19150514 0.18920913
+ms 2.0 stable n dates, possible n dates 2 1 5 2
+stable 2 1 0.41294252 0.37850111 0.34298020 0.37788971
+later+May infimum strictly above 0.397950000 ms
+ms 0.0 stable n dates, possible n dates 5 3 5 3
+ms 0.5 stable n dates, possible n dates 4 2 10 4
+ms 2.0 stable n dates, possible n dates 2 1 17 8
+May audio including repeated uses {'P W supported': 16, 'P sign changed': 1, 'R sign changed': 0, 'W sign changed': 1, 'all 10 supported': 16, 'all supported opposed at peak': 2, 'marks': 160, 'nominal opposed': 4, 'opposed 0->0': 12, 'opposed 1->0': 2, 'opposed 1->1': 2, 'rail': 42, 'rail cases': 9, 'returns': 16, 'unsupported': 0}
+
+opposed_peaks.py
+early stable 0.5 ms 11 3 0.11335760 0.16726143 0.12236983 0.12267989
+omit 2015-03-02 gains P zero mid +0.02453912 +0.00265907 -0.00540078
+omit 2015-03-26 gains P zero mid +0.04860894 -0.00620277 +0.00672790
+omit 2015-03-31 gains P zero mid +0.08856342 +0.03058040 +0.02663976
+panel criteria False
+early stable 2.0 ms 6 2 0.10669684 0.17914399 0.13006231 0.13239150
+omit 2015-03-02 gains P zero mid +0.06485185 +0.04264395 +0.03242593
+omit 2015-03-31 gains P zero mid +0.08004245 +0.00408700 +0.01896340
+panel criteria False
+later stable 0.5 ms 0 0
+later stable 2.0 ms 0 0
+May stable 0.5 ms 4 2 0.23159318 0.21481214 0.19150514 0.18920913
+omit 2018-05-20 gains P zero mid +0.00087933 -0.01021376 -0.04971530
+omit 2018-05-23 gains P zero mid -0.03444141 -0.06996232 -0.03505281
+panel criteria False
+May stable 2.0 ms 2 1 0.41294252 0.37850111 0.34298020 0.37788971
+input {'trains': 327, 'marks': 1859, 'rail': 500, 'fallback': 6}
+method nominal
+flow {'active': 72, 'conflictScored': 4, 'invalidOrDistantP': 1, 'invalidW': 2, 'missingP': 2, 'multiple': 3, 'none': 185, 'otherDistantR': 1, 'otherMissingR': 1, 'otherScored': 12, 'timing': 44} {'onset order changed or tied': 0, 'cross-role mark pairs within 2 ms': 0}
+all tuples lost gained 0 0
+2018-05-20 all opposed lost gained 10 2 0 0
+2018-05-23 all opposed lost gained 6 2 0 0
+complete trains and changed openings {'cases with fallback': 0, 'cases with rail': 14, 'nominal opposition with fallback': 0, 'nominal opposition with rail': 3}
+all 16 2 0.14708141 0.16642515 0.14960480 0.14418115
+opposed 4 2 0.23159318 0.21481214 0.19150514 0.18920913
+omit 2018-05-20 gains P zero mid +0.00087933 -0.01021376 -0.04971530
+omit 2018-05-23 gains P zero mid -0.03444141 -0.06996232 -0.03505281
+panel criteria False
+method peak
+flow {'active': 72, 'conflictScored': 2, 'invalidOrDistantP': 1, 'invalidW': 2, 'missingP': 2, 'multiple': 3, 'none': 185, 'otherDistantR': 1, 'otherMissingR': 1, 'otherScored': 14, 'timing': 44} {'onset order changed or tied': 0, 'cross-role mark pairs within 2 ms': 1}
+all tuples lost gained 0 0
+2018-05-20 all opposed lost gained 10 2 0 0
+2018-05-23 all opposed lost gained 6 0 2 0
+complete trains and changed openings {'cases with fallback': 0, 'cases with rail': 14, 'nominal opposition with fallback': 0, 'nominal opposition with rail': 3, 'W changed opening': 1, 'changed opening rail': 0, 'changed opening fallback': 0, 'P changed opening': 1}
+all 16 2 0.14578297 0.16734807 0.14973935 0.14533631
+opposed 2 1 0.41406038 0.37556061 0.34444687 0.37918197
+method edge
+flow {'active': 72, 'conflictScored': 4, 'invalidOrDistantP': 1, 'invalidW': 2, 'missingP': 2, 'multiple': 3, 'none': 185, 'otherDistantR': 1, 'otherMissingR': 1, 'otherScored': 12, 'timing': 44} {'onset order changed or tied': 0, 'cross-role mark pairs within 2 ms': 0}
+all tuples lost gained 0 0
+2018-05-20 all opposed lost gained 10 2 0 0
+2018-05-23 all opposed lost gained 6 2 0 0
+complete trains and changed openings {'cases with fallback': 0, 'cases with rail': 14, 'nominal opposition with fallback': 0, 'nominal opposition with rail': 3}
+all 16 2 0.14494409 0.16771671 0.14910664 0.14459086
+opposed 4 2 0.23166969 0.21158596 0.19412043 0.19062573
+omit 2018-05-20 gains P zero mid -0.00040677 -0.00442977 -0.04658291
+omit 2018-05-23 gains P zero mid -0.03976070 -0.07066874 -0.03550501
+panel criteria False
+two exclusions stable False
+
+opposed_reuse.py
+clips {'disputed': 2, 'disputed rows': 40, 'keep': 11, 'keep rows': 327, 'roles': 4, 'roles rows': 32, 'prior': 2, 'prior rows': 116, 'other': 11, 'other rows': 332}
+input {'trains': 327, 'marks': 1859, 'rail': 500, 'fallback': 6}
+P/W uses unique changed 32 29 1
+changed opening uses, contrast samples nominal peak edge 2 258 -22 70 opening marks rail weak 3 0 0
+whole contrast -22 all lost gained 16 2 0 exact True
+click 1 contrast 259 all lost gained 16 0 0 exact False
+click 2 contrast 78 all lost gained 16 0 0 exact False
+click 3 contrast 157 all lost gained 16 0 0 exact False
+shared train sufficient True
+method 0 separation samples, changed train, lost quartet []
+method 1 separation samples, changed train, lost quartet [(0, False, False)]
+method 2 separation samples, changed train, lost quartet []
+remove clips 1
+retained method all opposed 0 16 4
+retained method all opposed 1 16 2
+retained method all opposed 2 16 4
+same losses after exclusion True
