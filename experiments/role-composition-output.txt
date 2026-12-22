@@ -1,0 +1,16 @@
+Common, onset only, unfinished, quick return 323 11 401 17
+Original unit weights
+Gains for masks 0..7. Bits: 1 drop onset only, 2 add unfinished, 4 add quick
+0.0032198 0.0023768 -0.0009213 -0.0011487 0.0006840 0.0000048 -0.0029789 -0.0031469
+Bit, gain change alone, change last, average contribution, sufficient, necessary
+1 -0.0008430 -0.0001679 -0.0004881 False False
+2 -0.0041412 -0.0031517 -0.0036290 True True
+4 -0.0025358 -0.0019981 -0.0022496 False False
+Equal total training weight
+Gains for masks 0..7. Bits: 1 drop onset only, 2 add unfinished, 4 add quick
+0.0032198 0.0023912 -0.0014276 -0.0016400 0.0006664 0.0000010 -0.0035582 -0.0037328
+Bit, gain change alone, change last, average contribution, sufficient, necessary
+1 -0.0008286 -0.0001746 -0.0004807 False False
+2 -0.0046474 -0.0037338 -0.0041697 True True
+4 -0.0025534 -0.0020928 -0.0023022 False False
+Common features and labels, reference gains and summation verified
