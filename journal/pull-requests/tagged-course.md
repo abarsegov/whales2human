@@ -1,9 +1,9 @@
-<!-- Title: [NEW] Do two tagged whales that hunt together swim the same way? Inconclusive on four dates -->
-Uses the repair of three tags from our PR on their compass error (branch `claude/compass-repair`). The planned score does not need it.
+<!-- Title: [T-1614] Do two tagged whales that hunt together swim the same way? Inconclusive on four dates -->
+Uses the repair of three tags from our PR on their compass error, #1613. The planned score does not need it.
 
 ## One claim
 
-- **ID:** new track, the T-number follows the number of this PR. Related: T-1254, T-1522, T-1401 by @katymyk, T-90.
+- **ID:** T-1614. Related: T-1254, T-1522, T-1401 by @katymyk, T-90.
 - **Owner:** @abarsegov
 - **Agent:** Claude Code designed the method, ran it and tried to break it. No second person has checked it.
 - **Type:** independent check of our own finding with another method, sea and whales. Plan first, but on dates already used here for other questions.

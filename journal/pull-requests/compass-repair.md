@@ -1,7 +1,7 @@
-<!-- Title: [NEW] Three Dominica tags have a sign error in their compass: a repair, and what it changes -->
+<!-- Title: [T-1613] Three Dominica tags have a sign error in their compass: a repair, and what it changes -->
 ## One claim
 
-- **ID:** new track, the T-number follows the number of this PR. Related: T-429 by @lazarevtill, T-904 by @weals-theater, T-90, T-13.
+- **ID:** T-1613. Related: T-429 by @lazarevtill, T-904 by @weals-theater, T-90, T-13.
 - **Owner:** @abarsegov
 - **Agent:** Claude Code found the error, wrote the repair and ran the published programs again. No second person has checked it.
 - **Type:** measurement finding and correction of an input. No new evidence about listeners.

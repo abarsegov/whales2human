@@ -3,7 +3,7 @@ Builds on the shared-course PR, #1254. Please review that one first. The diff sh
 
 ## One claim
 
-- **ID:** T-1257. Parent: T-1254. Related: T-95.
+- **ID:** T-1257. Parent: T-1254. Related: T-95, T-1401 by @katymyk.
 - **Owner:** @abarsegov
 - **Agent:** Claude Code designed the method, ran it and tried to break it. No second person has checked it.
 - **Type:** new finding, with one failed prediction and one part corrected in review. Four of the seven planned test deployments met the entry rule, and nearly all data come from one of them.
@@ -15,7 +15,7 @@ One food layer would explain it. The progress bar is unchanged.
 
 - **Prediction 1:** depths of two whales in the same minute correlate, also after removing what range explains. Plan `experiments/adeon/vertical-plan.md`, commit f7ca0487. We knew the median depth difference of the test pairs, 121 m, and no other test depth.
 - **Result 1:** +0.357 (0.152 to 0.794), 1,818 pair-minutes on 30 station-days. Range removed +0.187 (0.042 to 0.544). One day, 15 June 2020, supplies about half. Without it +0.208 (0.131 to 0.341).
-- **Is it only range?** Raised by @yesetsissenov. Whales from two other days at the same ranges correlate +0.214. That leaves +0.136 (-0.125 to 0.545), and -0.014 (-0.160 to 0.099) without 15 June 2020. **So this season does not show a shared depth beyond range.** In 2018-2019 strangers give 0.00 and +0.42 (0.20 to 0.65) remains. In 2017-2018, scored in #1522, +0.23 (0.16 to 0.57) remains. Post hoc, `same_range.py`.
+- **Is it only range?** Raised by @yesetsissenov. Whales from two other days at the same ranges correlate +0.214. That leaves +0.136 (-0.125 to 0.545), and -0.014 (-0.160 to 0.099) without 15 June 2020. **So this season does not show a shared depth beyond range.** In 2018-2019 strangers give 0.00 and +0.42 (0.20 to 0.65) remains. In 2017-2018, scored in #1522, +0.23 (0.16 to 0.57) remains. Made after all scores, with `same_range.py`. 2018-2019 was the exploratory season, its rows are in `first-minutes.csv` and `first-pairs.csv`. 2017-2018 comes from #1522.
 - **Prediction 2:** the neighbours' depth says which way a whale moves in the next two minutes. Planned result: partial r +0.130 (0.056 to 0.263), gain 1.7%.
 - **Correction, 2026-12-22:** that forecast used the future through the range. With earlier clicks only: +0.131 (0.063 to 0.245), gain 1.5% (0.9 to 2.6), 629 forecasts on 16 station-days. In 2018-2019 only +0.035 (-0.080 to 0.128).
 - **Strongest rival, raised by @palsol and in review:** the depth of the day. Neighbours borrowed from another recording of the same day give +0.037 (p = 0.051). With the ranges of both whales in the forecast +0.074 (0.002 to 0.197) remains, with their squares +0.044 (-0.040 to 0.177). The drift then failed in 2017-2018 (#1522).
