@@ -1,0 +1,29 @@
+all
+Matched exposed 57, distinct controls 562
+Matched rates 0.245614 vs 0.175021, change from exposed selection +0.061404, control selection/weight -0.039307
+all observed +0.048496, schedule differences p +1.285465 k -0.565215 age +1.850679
+matched observed +0.070593, schedule differences p +0.289087 k -0.718385 age +1.007472
+H unexposed Brier 0.11102347, equal date 0.10557890
+  all predicted 0.231671 vs 0.128154, residual -0.055021
+  matched predicted 0.182814 vs 0.152484, residual +0.040263
+H-controls unexposed Brier 0.11107687, equal date 0.10598769
+  all predicted 0.257160 vs 0.130641, residual -0.078022
+  matched predicted 0.202670 vs 0.160982, residual +0.028905
+nonlinear-controls unexposed Brier 0.10766853, equal date 0.10240057
+  all predicted 0.210116 vs 0.129973, residual -0.031647
+  matched predicted 0.185422 vs 0.181770, residual +0.066940
+without sw061b
+Matched exposed 21, distinct controls 148
+Matched rates 0.285714 vs 0.189331, change from exposed selection +0.135714, control selection/weight -0.055107
+all observed +0.015776, schedule differences p +1.557471 k -0.682888 age +2.240359
+matched observed +0.096383, schedule differences p +0.330110 k -0.836782 age +1.166892
+H unexposed Brier 0.10822287, equal date 0.10446967
+  all predicted 0.251894 vs 0.132738, residual -0.103380
+  matched predicted 0.187938 vs 0.155418, residual +0.063863
+H-controls unexposed Brier 0.10861185, equal date 0.10472885
+  all predicted 0.283773 vs 0.135454, residual -0.132543
+  matched predicted 0.209808 vs 0.165834, residual +0.052409
+nonlinear-controls unexposed Brier 0.10399689, equal date 0.10088362
+  all predicted 0.210301 vs 0.134541, residual -0.059984
+  matched predicted 0.189220 vs 0.195658, residual +0.102822
+Restriction and weighting suffice to change the H residual sign
