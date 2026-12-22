@@ -306,6 +306,18 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - **Following into a dive (E022):** the 20% limit came from 40 planted runs. With 1,000 it is 88%, so the limit is 25%. Lesson: a limit near 90% needs a thousand runs.
 - **Files:** all 25,894 files read for E022 now have a SHA-256 in the branch.
 
+### E027 Slow clicks of males on ADEON (2026-12-22, looked for, too few)
+
+- Slow clicks, one every 5 to 8 s, are thought to be a male's signal to others. Nobody here has tested what other whales do when they hear one, beyond two very small samples (T01 #378, T02 #382).
+- Searched the stored clicks of three recorders of 2018-2019 for regular trains with intervals of 3 to 12 s from one direction. 37 clear trains in 19 recordings on 14 days, about ten of them with another whale in the recording. Too few for any test. Closed on these recorders.
+
+### E028 Do hunting whales react to a male's slow clicks? (2026-12-22, started 18:05 UTC, exploration)
+
+- **Source:** the MARS hydrophone in Monterey Bay (MBARI Pacific Sound, 16 kHz, one hydrophone, 891 m deep, continuous since 2015). No gaps, which was the main weakness of ADEON. Only used here before for a detector test (T02 #470).
+- **Split fixed before any audio was opened:** days with at least 45 minutes of ten or more marks in the catalogue of Oestreich et al. 2024 (S470O). 101 days of 2015-2018 for development, 84 days of 2019-2022 for the test. Nobody opens a test day until a plan is committed.
+- First look, six development days: trains of 5.0 to 5.3 s with a scatter of 0.05 s on 4 December 2015 and 13 October 2016, for over an hour with short pauses. On both days other whales hunt at the same time for some minutes.
+- With one hydrophone a whale has no position. Two whales are certain only while slow and usual clicks overlap.
+
 ### Housekeeping (2026-12-22)
 
 - Pull requests opened by a local session of @abarsegov on 2026-12-22: #1254 shared course, #1255 neighbour clicks, #1256 side by side, #1257 shared depth. The fifth, group keeps its course, is marked "to open".
