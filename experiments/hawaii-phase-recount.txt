@@ -1,0 +1,4 @@
+2017-07-16 source 744 changes 15717 copies 0 retained 227 ratio 2.9781390070733575
+2017-09-18 source 510 changes 10744 copies 2 retained 161 ratio -5.663225329407916
+2017-10-28 source 935 changes 19176 copies 0 retained 255 ratio -1.725758007479317
+pooled source retained 643 ratio 2.216516849481353 positive share 0.48522550544323484 effective weight 23.775211621801468 largest weight share 0.13753803746318788 whole minute 3.155685329301035
