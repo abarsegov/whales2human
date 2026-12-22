@@ -1,0 +1,5 @@
+primary 13312 min original, corresponding blocked and mask (0.002808295394894905, -0.007453033332048962, 704383)
+shared 0 negative or tied blocked 3609
+lost {'repeat-omit8': 16, 'repeat-omit6': 1, 'extend8-start21': 4}
+surviving separate masks [1744767, 1752959, 1761151, 1769343]
+equal-fold shared 0
