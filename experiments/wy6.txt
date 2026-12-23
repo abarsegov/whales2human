@@ -1,0 +1,30 @@
+check hashes, calendars and movement files 3933 23
+check interval boundaries and bad samples, tags, affected, intervals 23 17 30
+summary exposed of 248 1 changed states of 490 0
+summary changed transitions of 20 {'grid': 0, 'native_5_0': 0, 'native_20_0': 0, 'native_60_0': 0, 'native_20_10': 0}
+summary n own outside both [146, 24, 18, 11] [144, 24, 18, 11] same joint starts and order True
+tag sw061b 7 7 removed added 0 0
+tag sw078a 8 8 removed added 0 0
+tag sw078b 3 3 removed added 0 0
+tag sw078c 9 9 removed added 0 0
+tag sw085a 7 7 removed added 0 0
+tag sw090a 7 7 removed added 0 0
+tag sw090b 7 7 removed added 0 0
+tag sw091a 9 9 removed added 0 0
+tag sw091b 7 7 removed added 0 0
+tag sw097a 7 7 removed added 0 0
+tag sw100a 3 3 removed added 0 0
+tag sw100b 8 8 removed added 0 0
+tag sw103a 6 6 removed added 0 0
+tag sw106a 6 6 removed added 0 0
+tag sw106b 8 8 removed added 0 0
+tag sw114a 6 6 removed added 0 0
+tag sw114b 7 7 removed added 0 0
+tag sw115b 1 1 removed added 0 0
+tag sw119a 9 9 removed added 0 0
+tag sw119b 8 8 removed added 0 0
+tag sw133a 7 7 removed added 0 0
+tag sw133b 0 0 removed added 0 0
+tag sw134a 6 4 removed added 2 0
+summary removed and added dive starts 2 0
+decision unaffected first decisions and joint windows True
