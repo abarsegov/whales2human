@@ -742,7 +742,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 
 - Three recorders nobody had tracked: AEON4 AMAR679, AEON3 AMAR509, AEON3-GEB AMAR501. 219 whales, but 22 pairs on two days of one week. Course +0.16. Eight weeks were needed.
 - **Lesson, the second time:** hours that pass the screen say nothing about hours with two whales. 252 hours in Georges Basin gave 16 whales. Before a plan promises power, count two whales in a sample of 60 recordings.
-- With this no AEON recorder inside the Gulf with useful supply is left (AEON5 AMAR378 is unscreened, few expected).
+- ~~With this no AEON recorder inside the Gulf with useful supply is left (AEON5 AMAR378 is unscreened, few expected).~~ **Wrong, see E086.**
 
 ### E069 Does the tide carry the whales at the Northeast Channel? (2026-12-23, plan 7bb136be3 at 15:41 UTC, program and planted data a41d9f3d8, scored 15:47 UTC, **main rule missed by three minutes, second held**)
 
@@ -859,6 +859,22 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Trap found:** whales heard 20 to 90 minutes earlier help with the pace, companions of the same minute do not. The earlier whale is the whale itself: +3.9% within 15 degrees, -0.3% beyond 90. By its pulses the same whale +2.4% (0.4 to 4.4), surely another +0.5% (-0.3 to 1.5).
 - **Method to keep:** give the comparison learner strangers instead of nothing. Then both have as many numbers to get lost in.
 - On the page of E082, [#2331](https://github.com/DenisSergeevitch/whales2human/pull/2331).
+
+### E085 Does a whale's own click pace tell where it goes next in depth? (2026-12-23, exploration on 2018-2019, **no, dropped**)
+
+- **Why:** the project knows little about what a whale's own clicks tell of its next move. At Blake Escarpment pace, depth and speed up or down are known minute by minute.
+- **532 forecasts, 222 whales, 29 days.** Depth, last two speeds and distance take away 42% of the error in the speed up or down of the next two minutes. The pace adds -0.3% (-0.6 to -0.1), a change of pace +0.1% (-0.4 to +0.4), the level +2.5% (-1.1 to +5.9).
+- The level is no clean cue: a whale nearer than measured is louder, so it corrects the distance and with it the depth.
+- Development only. The other two seasons were not looked at for this.
+- **Looked for and closed the same evening:** a second place for the shared depth. SAV, WIL and the shallow stations give fewer than 100 forecasts. With tags others have the question (#1401, #1566).
+
+### E086 Two and a half years inside the Gulf of Maine that we had overlooked (2026-12-23, 19:38 UTC, screening)
+
+- **Our mistake:** E068 said that no recorder with useful supply is left. Four deployments are stored as WAV and not as FLAC, and the list of files asked for FLAC only, so they looked empty.
+- **Unheard by us:** AEON4 AMAR504, January to December 2022 (24,121 files). AEON5-WIB AMAR696, December 2022 to December 2023 (26,894). AEON3 AMAR495, July 2021 to January 2022 (12,506). AEON5 AMAR510 has nine days only.
+- **What for:** the weak half of E078, whether the course of a surely different whale foretells inside the Gulf. Also pace (E066, not confirmed there).
+- **Order:** 45 s of every hour are screened, then whales are counted without a look at course or pace, then a plan is frozen with every limit in its text, then the score.
+- **Lesson:** a list that comes out empty is a finding about the list. Look at the folder.
 
 ## Unresolved methodological concerns
 
