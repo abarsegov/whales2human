@@ -1,0 +1,20 @@
+development.csv: 1752 lines, 1106 whales, 922 with company, 4 encounters
+With a vote
+  1. together, number of whales taken out    +0.23  95% [-0.05, +0.55]  2952 pairs, 5 days (4 above 0), 4 encounters
+      whales of other encounters             -0.04  95% below +0.10, p 0.0030
+  2. together, both small                    +0.39  95% [+0.22, +0.52]  1054 pairs, 5 days (4 above 0), 4 encounters
+      whales of other encounters             -0.04  95% below +0.10, p 0.0005
+  3. half an hour to two hours apart         +0.35  95% [+0.09, +0.47]  112409 pairs, 5 days (5 above 0), 4 encounters
+      whales of other encounters             -0.06  95% below -0.03, p 0.0005
+Without a vote
+  together, as it is                         +0.23  95% [-0.05, +0.55]  2952 pairs, 5 days (4 above 0), 4 encounters
+      whales of other encounters             -0.05  95% below +0.09, p 0.0025
+      pace -1% when the number doubles
+  noise and loudness taken out               +0.08  95% [-0.09, +0.33]  2952 pairs, 5 days (3 above 0), 4 encounters
+  pitch taken out                            +0.24  95% [-0.05, +0.55]  2952 pairs, 5 days (4 above 0), 4 encounters
+  both faster than 1.2 s                     +0.23  95% [-0.05, +0.55]  2952 pairs, 5 days (4 above 0), 4 encounters
+  two hours apart or more                    60556 pairs, 2 encounters
+    1705-264   670 whales,  11 at once, pace 0.49 0.52 0.55 s, pitch 6.2 kHz, spacing 4.0 ms (462)
+    1706-121    84 whales,   9 at once, pace 0.47 0.49 0.51 s, pitch 5.7 kHz, spacing 3.9 ms (59)
+    1706-285    67 whales,   7 at once, pace 0.53 0.56 0.60 s, pitch 6.0 kHz, spacing 3.2 ms (48)
+    1706-41    101 whales,   7 at once, pace 0.59 0.64 0.75 s, pitch 5.6 kHz, spacing 4.0 ms (61)
