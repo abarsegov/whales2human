@@ -30,6 +30,7 @@ BRANCHES = {                                                                # me
     "claude/whales-or-instruments": (2135, None),
     "claude/shared-reach": (2150, "claude/adeon-moves-together"),
     "claude/opposite-ways": (2158, "claude/shared-reach"),
+    "claude/pace-by-day": (None, "claude/gulf-course"),                          # not opened yet
     "claude/range-fix": (None, None),                                              # not opened yet
     "claude/gulf-course": (2233, "claude/aeon-new-recorders"),
 }
