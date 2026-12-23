@@ -1,0 +1,22 @@
+development non-wearer calls 1507 {'1 incomplete or out of range': 77, '2 no predecessor': 265, '4 B active': 399, '5 other start': 113, '6 no unique recent B': 454, '7 early': 9, '7 no target in 5 s': 22, '7 tie': 1, '8 disputed': 1, '9 release': 3, 'kept': 163}
+later non-wearer calls 381 {'1 incomplete or out of range': 13, '2 no predecessor': 74, '4 B active': 94, '5 other start': 14, '6 no unique recent B': 140, '7 early': 2, '7 no target in 5 s': 5, '8 disputed': 2, 'kept': 37}
+development parent n / first / flags / gain pct 163 79 46 -0.011
+later parent n / first / flags / gain pct 37 25 11 -14.973
+cases, assignments 200 512
+parent cross-checks passed 7 training dates
+full dev supported, later supported, reject, joint hurdles 512 512 512 0
+development min, max, all zero, all one, positive -1.77485677 -0.92114795 -1.58789264 -1.07508875 0
+later min, max, all zero, all one, positive -14.12117467 -2.07489163 -5.44063141 -11.20711316 0
+training slope min, max, all zero, all one, positive -0.03708848 -0.03144561 -0.03173024 -0.03680385 0
+both positive 0 best common gain -2.074891632460907
+drop scored 061b only, slope still full dev supported, later supported, reject, joint hurdles 512 512 512 0
+development min, max, all zero, all one, positive 0.79222586 1.40734020 0.79222586 1.40734020 512
+later min, max, all zero, all one, positive -14.12117467 -2.07489163 -5.44063141 -11.20711316 0
+training slope min, max, all zero, all one, positive -0.03708848 -0.03144561 -0.03173024 -0.03680385 0
+both positive 0 best common gain -2.074891632460907
+parent cross-checks passed 6 training dates
+refit without 061b dev supported, later supported, reject, joint hurdles 512 512 512 0
+development min, max, all zero, all one, positive 2.54274742 4.95843225 2.54274742 4.95843225 512
+later min, max, all zero, all one, positive -15.77989606 3.10763248 -2.76390530 -9.39005576 128
+training slope min, max, all zero, all one, positive -0.06854948 -0.06197839 -0.06197839 -0.06854948 0
+both positive 128 best common gain 3.1076324840308978
