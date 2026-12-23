@@ -1,0 +1,3 @@
+# PF-03 | Which March links depend on the missing seconds?
+
+Reproduce #2023 March 19 on A/B/C at A + (0,1224.22,2466.84) seconds. Require opportunities 3/6/3, matches 0/2/1, runner 1 and rounded offsets +251,+252 on B and +195 on C. Count C matches before and after 16346 s. For every real gap in [9,17] s in C per #429 check the same five-second fit with integer camera displacement, holding the pre-step origin fixed. Also anchor after the gap (subtract gap before). Enumerate breakpoints and midpoints including ties. Compare original links at original camera setting and after refitting. Does every candidate preserve three links? If uncertain anchoring affects answers, report both and locate the acoustic ties. No change to photo-only order is tested.
