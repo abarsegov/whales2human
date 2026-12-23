@@ -29,6 +29,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   - **Slow clicks of one whale do not change what hunting whales do in the next minute** (E043, 1,047 cases, within 3 points), nor are they answered in kind. Nor do hunting whales as a group swim towards the caller or away (E047, 0.00, -0.13 to +0.13).
   - **Whales start and stop clicking independently of each other** within about 1 in 100 for the next minute (E045, E046, 33 deployments). **Nor do they change pace or loudness then** (E056, within 0.7% and 0.1 dB). The lead "one falls silent, another starts" was not confirmed.
 - **Instruments at the recorder do not see what whales share** (E054): echosounder, thermometer and clock foretell neither course nor pace of the next whale. Whales heard 12 to 90 minutes earlier do for course (held), undecided for pace.
+- **It covers at least 3 km** (E057, held at BLE): far whales are as alike in course and pace as close ones.
 - **What they share belongs to an hour or two, not to the moment** (E049): course, depth, pace and vertical speed. Certainly different whales up to 1.5 hours apart are alike. Same recording against the hour around it: +0.05 to +0.07 in all four, none certain.
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
 
@@ -633,11 +634,14 @@ Every number was reproduced. What had to change is wording, and the pattern is t
 - Limits: most starts are whales that turn, the listener may have heard them all along. Reactions of a few seconds are diluted.
 - Added to [#2069](https://github.com/DenisSergeevitch/whales2human/pull/2069), as it uses the same starts and stops. No own pull request for a null result.
 
-### E057 How far does the shared state reach? (2026-12-23, exploration on 2018-2019 only, open)
+### E057 How far does the shared state reach? (2026-12-23, plan frozen in 46ad075bb, scored once 13:15 UTC, **held: 3 km apart is as alike as close by**)
 
-- BLE has distances. In the same recording two whales 3 to 5 km apart share a course (+0.46, 0.12 to 0.87) as much as two within 1.5 km (+0.32, 0.11 to 0.59). For pace the same: +0.21 (0.02 to 0.42) beyond 5 km, +0.18 (0.07 to 0.31) within 1.5 km.
-- So the likeness is not one of close companions. It reaches across the area that one recorder hears. To be tested on the two other seasons.
-- **Warning on depth:** whales of days far apart (3 days or more) are alike in depth, +0.26 (0.12 to 0.42), if their places lie within 1.5 km. So the place, or an error of ours that goes with direction, adds to the shared depth. Must be checked against [#1257](https://github.com/DenisSergeevitch/whales2human/pull/1257).
+- BLE has distances. **2017-2018 and 2019-2020, two whales of one recording, 97.5%:** 3 km apart or more, course +0.96 (0.24 to 1.76), pace +0.41 (0.15 to 0.92). Within 1.5 km +0.47 and +0.36. Near less far -0.50 (-1.32 to 0.26) and -0.05 (-0.46 to 0.25).
+- All three seasons: pace +0.28 near, +0.30 far, difference -0.02 (-0.17 to 0.14). Whales of other days 0.
+- Survives wrong ranges (pace), any day left out, only pairs 60 degrees apart.
+- **So the likeness is not one of close companions.** One big group or common prey remain. A listener that copies only its nearest neighbour does not fit.
+- **False alarm on depth, cleared.** Whales 3 to 17 days apart at one place looked alike in depth (+0.26). Over all gaps it is +0.05. Strangers at the same places as the real pairs of #1257: 0.00, +0.02 and +0.20 in the three seasons, real pairs +0.24, +0.39, +0.23. The first two seasons stand, the third was weak before.
+- Branch `claude/shared-reach`, builds on #2097, "to open".
 
 ### Upkeep, 2026-12-23: files above 1 MiB
 
