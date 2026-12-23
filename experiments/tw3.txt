@@ -1,0 +1,13 @@
+eligible A B / candidates / top modes 314 276 161 [(-1450, 158), (-9948, 1), (2387, 1)]
+within mode / unique / displaced 158 158 0
+anchor count, interval from A, slope ppm, median error, predicted B-A 10 -126.83 26.06 0.0 0.0001 -1449.8044
+2058 A / +clock / +B history / +B rise / bracketed / marks / earlier / later 61 8 8 5 0 0 0 5
+runs 1 nearest earlier / later lag None 9318.321
+anchor count, interval from A, slope ppm, median error, predicted B-A 10 -122.63 -61.32 2.4283 0.000387 -1449.762431
+2136 original near match lag 618.535 failed A ['water'] failed B ['water']
+2136 A / +clock / +B history / +B rise / bracketed / marks / earlier / later 10 0 0 0 0 0 0 0
+runs 0 nearest earlier / later lag None None
+anchor count, interval from A, slope ppm, median error, predicted B-A 10 -150.48 26.65 13.1183 0.00035 -1449.667726
+2217 A / +clock / +B history / +B rise / bracketed / marks / earlier / later 72 7 7 4 0 0 4 0
+runs 1 nearest earlier / later lag 14716.231 None
+openings with any control 2 pass False

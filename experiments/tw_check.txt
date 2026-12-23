@@ -1,0 +1,16 @@
+Recorded openings; native one-second half-open medians, sample zero at tag time zero.
+Prior = z(-2)-z(-22); crossing = first k=1..20 with |z(k)-z(0)| >= 3 m.
+RMS = RMS of (A[k]-A[0])-(B[k]-B[0]), k=1..20; B shifts apply only to B.
+lines 2058/2343: prior A=-5.0333 B=-3.6551 m
+  B shift +0.0s: crossing A=(16, -3.308666476527957) B=(16, -3.1768641580701686); post RMS=0.2981 m
+  B shift -0.5s: crossing A=(16, -3.308666476527957) B=(16, -3.076662779428851); post RMS=0.3536 m
+  B shift +0.5s: crossing A=(16, -3.308666476527957) B=(16, -3.208102446054454); post RMS=0.2274 m
+lines 2136/2421: prior A=-4.2252 B=-2.8870 m
+  B shift +0.0s: crossing A=(10, -3.2199816684753566) B=(10, -3.5469987596724555); post RMS=0.3852 m
+  B shift -0.5s: crossing A=(10, -3.2199816684753566) B=(10, -3.3787584877088475); post RMS=0.3423 m
+  B shift +0.5s: crossing A=(10, -3.2199816684753566) B=(9, -3.012073708646597); post RMS=0.3719 m
+lines 2217/2504: prior A=-4.8364 B=-3.6645 m
+  B shift +0.0s: crossing A=(12, -3.2309826179378263) B=(12, -3.126279172144006); post RMS=0.0904 m
+  B shift -0.5s: crossing A=(12, -3.2309826179378263) B=(11, -3.0062912703808156); post RMS=0.0825 m
+  B shift +0.5s: crossing A=(12, -3.2309826179378263) B=(12, -3.059205117544307); post RMS=0.1142 m
+All three parent crossing seconds reproduced.
