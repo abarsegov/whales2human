@@ -1,0 +1,13 @@
+check hashes, calendars and movement files 3933 23
+support schedule {'scheduled': 138, 'prior5R1': 9, 'unfinished': 3, 'unresolved_tags': 2} fault intersections 0
+support 146 groups 11 sizes [20, 8, 7, 23, 13, 6, 6, 34, 7, 8, 14]
+constant pooled median hit, mean group median hit 0.0956000 0.9041096 0.0630000 0.9090909
+trend pooled median hit, mean group median hit 0.0019687 1.0000000 0.0015605 1.0000000
+decision trend validated True
+slope ppm 5.6391
+window 1 inside start and end margins full min max seconds 19862.2849045 19862.2838583 19862.2855776 12260.7134037 12260.7127336 12260.7144704
+window 2 outside start and end margins full min max seconds 32146.3541753 32146.3522924 32146.3550899 -23.3558670 -23.3567916 -23.3539637
+mark outside covered True end margin 12528.184 links of 36 36 counterparts 1 shift hits 0 max ms 1.963 confirmed receiver role own
+mark outside covered True end margin 253.496 links of 36 0 counterparts 0 shift hits 0 max ms None confirmed receiver role unresolved
+mark own covered True end margin 185.758 links of 36 36 counterparts 1 shift hits 0 max ms 1.704 confirmed receiver role outside
+decision reciprocal sequence False
