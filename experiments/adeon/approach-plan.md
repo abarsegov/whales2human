@@ -64,4 +64,4 @@ Written on 2026-12-23, after the score. Everything above is unchanged since the 
 So nothing points to whales that come nearer, and over three seasons a pull of 0.10 m/s would have shown. Two of the three seasons were development, so this is a bound to plan with, not a confirmed absence. No distance and no length of the pause stands out.
 
 **Tried in development and dropped.** Without ordinary moments to compare with, the season of 2019-2020 gave +0.081 m/s (+0.026 to +0.159) after a pause and 2018-2019 gave -0.016 (-0.055 to +0.036). Against ordinary moments of the same pairs the first fell to -0.023 (-0.146 to +0.117). Whoever scores only the moments after a pause can find an approach that is not there.
-We also looked for the buzz inside the pauses: five or more fast clicks from the direction of the whale are seen in 3 to 7% of pauses. The cue stays unchecked.
+We also looked for the buzz inside the pauses: five or more fast clicks from the direction of the whale are seen in at most 7% of pauses at any loudness. The cue stays unchecked.
