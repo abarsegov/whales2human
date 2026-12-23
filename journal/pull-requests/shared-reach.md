@@ -1,4 +1,4 @@
-<!-- Title: [NEW] Hunting whales 3 km apart share a course and a click pace no less than close neighbours (one site, frozen test) -->
+<!-- Title: [NEW] Hunting whales 3 km apart are as alike as close neighbours, but not whales at two stations 97 km apart (two frozen tests) -->
 Builds on #2097 and contains its commits. Please review that one first.
 
 ## One claim
@@ -6,14 +6,14 @@ Builds on #2097 and contains its commits. Please review that one first.
 - **ID:** NEW. Parents: T-2097, T-1254, T-1978.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code made the rules on 2018-2019, froze them, scored two other seasons once and tried to break the result. No second person has checked it.
-- **Type:** planned test. The seasons had been used before for other questions. The likeness had never been sorted by distance in them.
-- **After this PR a reader should believe:** at one site, whales 3 km apart or more are alike in course and in click pace, and closer whales are not shown to be more alike. So what they share is not a matter of close company.
+- **Type:** two planned tests. The seasons had been used before for other questions. The likeness had never been sorted by distance in them.
+- **After this PR a reader should believe:** at one site, whales 3 km apart or more are alike in course and in click pace, and closer whales are not shown to be more alike. So what they share is not a matter of close company. In click pace it does not reach the next station, 97 km away or more, so it is no rhythm of the whole coast either.
 
 It adds one row to the README table. The progress bar is unchanged.
 
 ## Evidence
 
-- **Plan:** `experiments/moves-together/reach-plan.md`, commit 46ad075bb.
+- **Plans:** `experiments/moves-together/reach-plan.md`, commit 46ad075bb, and `wide-plan.md`, commit d15af84c3. Each was committed before its score.
 - **Data:** whale tracks with distances from ADEON seafloor landers, nearly all at Blake Escarpment.
 
 | 97.5% intervals, 2017-2018 and 2019-2020 | Closer than 1.5 km | 3 km apart or more | Near less far |
@@ -23,11 +23,19 @@ It adds one row to the README table. The progress bar is unchanged.
 
 Whales of other days at the same distances: -0.04 to +0.01.
 
+**Second test, click pace, whales of different recordings up to 12 hours apart, seven stations, 95% intervals**
+
+| Same station | Another station, 97 km away or more | Difference |
+| --- | --- | --- |
+| +0.31 (+0.22 to +0.43) | +0.02 (-0.07 to +0.12) | **+0.28 (+0.18 to +0.42)** |
+
+It stands in each season and without any one station. A weak rhythm of the whole coast stays possible: planted with 30% of the spread it is found in 68% of runs, with 10% in 10%.
+
 - **Could it see closeness?** For pace yes: a likeness planted in close whales only gives near less far +0.45 (+0.14 to +0.82). For course hardly.
 - **Tried to break it:** ranges a third too long, every station-day left out, far pairs 60 degrees apart or more. Pace stands in all three. For course the first leaves only 49 pairs and is open.
 - **Counterexample:** at two shallow sites without distances, whales 60 degrees away added nothing to a forecast.
 - **Also in this PR:** the shared depth of T-1257 against whales of other days at the same places. The place does not explain it in two seasons (+0.25, +0.38). In 2019-2020 nothing certain is left (+0.03, -0.16 to +0.34), as the page already warned.
-- **Weakest points:** one site. One big group and one patch of prey look the same here. No contact is shown or ruled out.
+- **Weakest points:** one site for the first test. Nothing is known between 5 and 97 km. One big group and one patch of prey look the same here. No contact is shown or ruled out.
 - **What would refute it:** another site with distances where whales 3 km apart are no more alike than whales of other days.
 - **Sources:** SADEON in SOURCES.md. Nothing new was read from the archive.
 - **Replay:** `experiments/README.md#how-far-apart-whales-are-still-alike`, three minutes from the tables. No manual step.

@@ -29,7 +29,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   - **Slow clicks of one whale do not change what hunting whales do in the next minute** (E043, 1,047 cases, within 3 points), nor are they answered in kind. Nor do hunting whales as a group swim towards the caller or away (E047, 0.00, -0.13 to +0.13).
   - **Whales start and stop clicking independently of each other** within about 1 in 100 for the next minute (E045, E046, 33 deployments). **Nor do they change pace or loudness then** (E056, within 0.7% and 0.1 dB). The lead "one falls silent, another starts" was not confirmed.
 - **Instruments at the recorder do not see what whales share** (E054): echosounder, thermometer and clock foretell neither course nor pace of the next whale. Whales heard 12 to 90 minutes earlier do for course (held), undecided for pace.
-- **It covers at least 3 km** (E057, held at BLE): far whales are as alike in course and pace as close ones.
+- **It covers at least 3 km** (E057, held at BLE): far whales are as alike in course and pace as close ones. **It does not reach the next station, 97 km away** (E059, held, pace).
 - **What they share belongs to an hour or two, not to the moment** (E049): course, depth, pace and vertical speed. Certainly different whales up to 1.5 hours apart are alike. Same recording against the hour around it: +0.05 to +0.07 in all four, none certain.
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
 
@@ -642,6 +642,15 @@ Every number was reproduced. What had to change is wording, and the pattern is t
 - **So the likeness is not one of close companions.** One big group or common prey remain. A listener that copies only its nearest neighbour does not fit.
 - **False alarm on depth, cleared.** Whales 3 to 17 days apart at one place looked alike in depth (+0.26). Over all gaps it is +0.05. Strangers at the same places as the real pairs of #1257: 0.00, +0.02 and +0.20 in the three seasons, real pairs +0.24, +0.39, +0.23. The first two seasons stand, the third was weak before.
 - Branch `claude/shared-reach`, builds on #2097, "to open".
+
+### E059 Does the shared pace reach the next station? (2026-12-23, plan frozen in d15af84c3, 13:33 UTC, scored once, **held: no, it is local**)
+
+- Pace of whales of different recordings up to 12 hours apart, seven ADEON stations 97 to about 1000 km apart. **Same station +0.31 (0.22 to 0.43), another station +0.02 (-0.07 to 0.12), difference +0.28 (0.18 to 0.42).** Development 2018-2019: +0.28, -0.19, +0.47.
+- Stands in both seasons, without any one station, and for whales with partners of both kinds (+0.20, 0.09 to 0.38).
+- Planted rhythm of the whole coast: 30% of the spread found in 68% of runs, 10% in 10%. So a weak one is open.
+- With E057: the likeness covers 3 km and is gone at 97 km. **Season, moon and weather of the coast are out as main cause. A group or local prey remain.**
+- The plan's first line had a guessed clock time, corrected in its Outcome.
+- Same branch as E057.
 
 ### Upkeep, 2026-12-23: files above 1 MiB
 
