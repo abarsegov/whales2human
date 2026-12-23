@@ -1,9 +1,9 @@
-<!-- Title: [NEW] A second look inside the Gulf of Maine: whales share a click pace there too, and their common course is less sure than we said (three overlooked recorders, frozen plans) -->
+<!-- Title: [T-2388] A second look inside the Gulf of Maine: whales share a click pace there too, and their common course is less sure than we said (three overlooked recorders, frozen plans) -->
 Builds on #2311, which builds on #2233 and #2310, and contains their commits. Please review those first.
 
 ## One claim
 
-- **ID:** NEW. Parents: T-2022, T-2233, T-2311.
+- **ID:** T-2388. Parents: T-2022, T-2233, T-2311.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code found that four recorders stored as WAV had been overlooked, froze three plans, scored each once and tried to break the results. No second person has checked it.
 - **Type:** planned tests on recordings nobody here had read. Two of them repeat earlier tests by the old rules.

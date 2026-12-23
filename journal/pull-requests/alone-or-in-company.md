@@ -1,9 +1,9 @@
-<!-- Title: [NEW] A hunting whale clicks the same whether or not another whale hunts beside it (274 whales against themselves, frozen test, 8% and 2 dB excluded) -->
-Builds on #2310 and on the second look inside the Gulf of Maine (branch `claude/gulf-again`), and contains their commits. Please review those first.
+<!-- Title: [T-2389] A hunting whale clicks the same whether or not another whale hunts beside it (274 whales against themselves, frozen test, 8% and 2 dB excluded) -->
+Builds on #2310 and #2388 and contains their commits. Please review those first.
 
 ## One claim
 
-- **ID:** NEW. Parents: T-2310, T-1979.
+- **ID:** T-2389. Parents: T-2310, T-1979.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code froze the plan, checked its power with the answer hidden, scored it once and tried to break it. No second person has checked it.
 - **Type:** planned test. The paces and spacings had been used before for likeness between whales. Nobody had looked at the change between alone and in company outside the development year.
