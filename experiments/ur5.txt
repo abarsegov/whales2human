@@ -1,0 +1,29 @@
+check decisions returns per-date 140 90 3 1 1 51 7 16 11
+check history actual recent 0.02723 0.02558 0.02810
+check B=77 A=32 third_role=10 no_start=21 tied=0 no_role=0
+check columns smoothed-rate baseline mismatch
+day sw106a n B slope 6 3 -0.245416 0.2731569 0.3667475 0.3735194
+day sw114b n B slope 1 1 -0.181125 0.1284028 0.1799038 0.1833641
+day sw119a n B slope 3 1 -0.026270 0.3241166 0.3678315 0.3587968
+day sw061b n B slope 64 42 -0.391236 0.2261946 0.2410068 0.2466412
+day sw078a n B slope 12 6 -0.203037 0.2757764 0.2597236 0.2621550
+day sw085a n B slope 18 16 -0.038784 0.1811041 0.2167774 0.2157184
+day sw090a n B slope 15 8 -0.139964 0.2650291 0.2779524 0.2749028
+support penalty 2 n B mixed dates negative slopes 119 77 6 7 7
+summary equal 0.23911150 0.27284900 0.27358537
+summary pooled 0.23328383 0.25290992 0.25578352
+summary mixed 0.25756296 0.28833987 0.28862226
+check min omit gain -0.04248975 -0.00236490
+decision 2 fail
+support penalty 0.5 n B mixed dates negative slopes 119 77 6 7 7
+summary equal 0.23911150 0.27894664 0.28059998
+summary pooled 0.23328383 0.25962560 0.26226997
+summary mixed 0.25756296 0.29468748 0.29557624
+check min omit gain -0.04991337 -0.00280506
+decision 0.5 fail
+support penalty 8 n B mixed dates negative slopes 119 77 6 7 7
+summary equal 0.23911150 0.26230337 0.26298360
+summary pooled 0.23328383 0.24402608 0.24697001
+summary mixed 0.25756296 0.27796984 0.27878075
+check min omit gain -0.03027390 -0.00185032
+decision 8 fail
