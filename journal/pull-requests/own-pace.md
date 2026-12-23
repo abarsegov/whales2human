@@ -1,9 +1,9 @@
-<!-- Title: [NEW] A whale's own earlier clicks foretell its pace, and another whale's add nothing (frozen test, two seasons) -->
+<!-- Title: [T-2310] A whale's own earlier clicks foretell its pace, and another whale's add nothing (frozen test, two seasons) -->
 Builds on #2022 and contains its commits. Please review that one first.
 
 ## One claim
 
-- **ID:** NEW. Parent: T-2022.
+- **ID:** T-2310. Parent: T-2022.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code found the pattern in one year, froze the plan, scored it once and tried to break it. No second person has checked it.
 - **Type:** planned test. The paces were known before. Which whale is which was not known to anyone when the plan was frozen.

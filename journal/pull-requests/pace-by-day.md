@@ -1,13 +1,13 @@
-<!-- Title: [T-2273] Hunting whales click faster by day in two regions, and that is not why whales of one hour click alike (frozen test) -->
+<!-- Title: [T-2273] Hunting whales click faster by day in two regions, and a daily curve explains little of why whales of one hour click alike (frozen test) -->
 Builds on #2233, which builds on #2022, and contains their commits. Please review those first.
 
 ## One claim
 
 - **ID:** T-2273. Parents: T-1978, T-2022.
 - **Owner:** @abarsegov.
-- **Agent:** Claude Code found the pattern in one year, froze the test, scored it once and tried to break it. No second person has checked it.
+- **Agent:** Claude Code found the pattern in one year, froze the test, scored it once and tried to break it. @siriusfreak recomputed both tests with an own program, same numbers and verdicts.
 - **Type:** planned test. The paces had been used before for other questions, never by the hour of the day.
-- **After this PR a reader should believe:** at the entrance of the Gulf of Maine and off Virginia to Florida hunting sperm whales leave less time between clicks by day than in the evening. This explains little of why two whales of the same hour click alike.
+- **After this PR a reader should believe:** at the entrance of the Gulf of Maine and off Virginia to Florida hunting sperm whales leave less time between clicks by day than in the evening. A daily curve explains little of why two whales of the same hour click alike.
 
 It adds one row to the README table. The progress bar is unchanged.
 
@@ -24,7 +24,7 @@ It adds one row to the README table. The progress bar is unchanged.
 
 95% for the main test, 98.33% for the others, whole weeks drawn.
 
-- **What it means for the goal:** if the clock set the pace of all, one whale would foretell another without either knowing. But the hour of the day foretells only 1 to 3% of the differences, and without it two whales of one recording are nearly as alike as before, +0.16 against +0.18.
+- **What it means for the goal:** if the clock set the pace of all, one whale would foretell another without either knowing. A daily curve for each place, fitted after the score, foretells only 1 to 3% of the differences. Without it two whales heard together for two minutes stay at +0.22 against +0.23 at the entrance (change -0.01, -0.07 to +0.04) and +0.15 against +0.16 off the coast (-0.01, -0.04 to +0.02). So up to a third could still be the hour at the entrance. The planned form, with the curve of 2022 for all places, takes nothing away (+0.18 to +0.18, +0.16 to +0.29), but that curve does not fit the coast.
 - **Strongest rival:** noise with a daily rhythm hides faint whales. Off the coast the difference is the same in each third of the noise. At the entrance it is -5% (-12 to +3) in the quietest third and -12% in the noisiest, so noise may add to it there.
 - **Other checks:** faint and loud whales, lone whales and company, only intervals below 0.8 s, every day counted once.
 - **Counterexample:** Hatteras, Jacksonville, Savannah Deep and the Virginia Canyons show nothing.

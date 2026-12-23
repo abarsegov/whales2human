@@ -1,9 +1,9 @@
-<!-- Title: [NEW] Whales an hour apart swim alike a little, and it is not only one whale heard twice (two frozen tests held, one only just) -->
-Builds on #2233 and on the branch `claude/own-pace`, and contains their commits. Please review those first.
+<!-- Title: [T-2311] Whales an hour apart swim alike a little, and it is not only one whale heard twice (two frozen tests held, one only just) -->
+Builds on #2233 and #2310, and contains their commits. Please review those first.
 
 ## One claim
 
-- **ID:** NEW. Parents: T-2233, T-2022.
+- **ID:** T-2311. Parents: T-2233, T-2022.
 - **Owner:** @abarsegov. The question came from @siriusfreak in the [review of #2233](https://github.com/DenisSergeevitch/whales2human/pull/2233#pullrequestreview-6483641163).
 - **Agent:** Claude Code froze the plan, scored it once in each of two samples and tried to break it. No second person has checked it.
 - **Type:** planned test. Courses and spacings were known apart from each other, nobody had set one beside the other outside 2022.

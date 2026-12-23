@@ -793,18 +793,18 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 
 - Northeast Channel 2023 to 2025. Another whale's pace 12 to 90 minutes earlier alone +0.25 (0.02 to 0.45), its own +0.67 (0.56 to 0.77). **Both known: another's -0.05 (-0.21 to +0.15).** A planted share of 0.25 is found in 94%.
 - Six recorders inside the Gulf (plan e22e11505): another's alone -0.08 (-0.37 to +0.21), rule 2 not held. Beside the own past -0.02 (-0.17 to +0.14).
-- **The first answer to the question of the project for one behaviour:** for the pace another whale adds nothing we could find. Branch `claude/own-pace`.
+- **The first answer to the question of the project for one behaviour:** for the pace another whale adds nothing we could find. [#2310](https://github.com/DenisSergeevitch/whales2human/pull/2310).
 
 ### E077 Do males of one size hunt together? (2026-12-23, plan 51a1c5735, **not confirmed**)
 
-- 2022, explored: 47% of pairs in one recording within 0.5 ms, 28% on other days. 2023 to 2025: 30.5 against 26.8%, +4 points (-4 to +12). Inside the Gulf +9 (-10 to +23). In `claude/own-pace`.
+- 2022, explored: 47% of pairs in one recording within 0.5 ms, 28% on other days. 2023 to 2025: 30.5 against 26.8%, +4 points (-4 to +12). Inside the Gulf +9 (-10 to +23). In [#2310](https://github.com/DenisSergeevitch/whales2human/pull/2310).
 
 ### E078 Its own past or another whale's: the course (2026-12-23, plan a79052b66, scored 17:49 UTC, **held, barely**)
 
 - Asked by @siriusfreak in the review of #2233: is the common course between recordings one whale heard twice? They found that about half of the +0.37 is there between recordings of one day.
 - Surely different whales, 12 to 90 minutes: +0.27 (0.003 to 0.53) inside the Gulf, +0.21 (0.05 to 0.37) at the entrance. Its own +0.49 and +0.32. With pairs or days alike both include 0.
 - Beside the own past +0.13 (-0.04 to 0.34) and +0.25 (0.03 to 0.46). **Not claimed:** noise in the drift alone gives +0.15 and +0.14.
-- **Lesson:** "beyond its own past" needs an own past that is measured well. Work out what noise alone would give before writing the rule. Branch `claude/own-course`.
+- **Lesson:** "beyond its own past" needs an own past that is measured well. Work out what noise alone would give before writing the rule. [#2311](https://github.com/DenisSergeevitch/whales2human/pull/2311).
 
 ### E079 What else can recognised males tell? (2026-12-23, exploration on 2022, **three leads closed for lack of data**)
 
