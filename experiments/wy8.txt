@@ -1,0 +1,152 @@
+check hashes, calendars and movement files 3933 23
+check fractional sw133b 12.5 grid sizes 34254 32884
+check fractional sw134a 12.5 grid sizes 27266 26175
+tag published sw061b 7 407 4
+tag published sw078a 8 70 0
+tag published sw078b 3 9 0
+tag published sw078c 9 22 1
+tag published sw085a 7 199 0
+tag published sw090a 7 142 3
+tag published sw090b 7 40 1
+tag published sw091a 9 56 2
+tag published sw091b 7 54 3
+tag published sw097a 7 15 1
+tag published sw100a 3 25 0
+tag published sw100b 8 55 2
+tag published sw103a 7 47 0
+tag published sw106a 6 25 1
+tag published sw106b 8 35 1
+tag published sw114a 6 1 0
+tag published sw114b 8 28 1
+tag published sw115b 1 7 0
+tag published sw119a 9 59 1
+tag published sw119b 8 54 1
+tag published sw133a 8 31 2
+tag published sw134a 6 17 0
+type published 5R1 [[0, 0], [241, 24], [0, 0], [0, 0], [1, 1]]
+type published 1+1+3 [[295, 38], [51, 8], [0, 0], [105, 12], [361, 26]]
+type published 5R2 [[17, 4], [28, 6], [0, 0], [0, 0], [1, 1]]
+type published 5R3 [[1, 1], [24, 2], [0, 0], [10, 3], [0, 0]]
+type published 6i [[13, 8], [24, 12], [0, 0], [8, 5], [9, 6]]
+type published 8R [[5, 5], [20, 12], [0, 0], [3, 2], [0, 0]]
+type published 9i [[6, 3], [19, 10], [0, 0], [0, 0], [0, 0]]
+type published 10i [[46, 10], [6, 4], [0, 0], [1, 1], [0, 0]]
+summary published calls tags dives 5R1-dives [1398, 22, 149, 24] median calls first last percent [8, 65, 151, 19]
+summary published 5R1 cells [[0, 0], [241, 24], [0, 0], [0, 0], [1, 1]]
+check published reference passes
+tag true-rate sw061b 7 407 4
+tag true-rate sw078a 8 70 0
+tag true-rate sw078b 3 9 0
+tag true-rate sw078c 9 22 1
+tag true-rate sw085a 7 199 0
+tag true-rate sw090a 7 142 3
+tag true-rate sw090b 7 40 1
+tag true-rate sw091a 9 56 2
+tag true-rate sw091b 7 54 3
+tag true-rate sw097a 7 15 1
+tag true-rate sw100a 3 25 0
+tag true-rate sw100b 8 55 2
+tag true-rate sw103a 7 47 0
+tag true-rate sw106a 6 25 1
+tag true-rate sw106b 8 35 1
+tag true-rate sw114a 6 1 0
+tag true-rate sw114b 8 28 1
+tag true-rate sw115b 1 7 0
+tag true-rate sw119a 9 59 1
+tag true-rate sw119b 8 54 1
+tag true-rate sw133a 8 31 2
+tag true-rate sw134a 7 17 0
+type true-rate 5R1 [[0, 0], [241, 24], [0, 0], [0, 0], [1, 1]]
+type true-rate 1+1+3 [[295, 38], [51, 8], [0, 0], [105, 12], [361, 26]]
+type true-rate 5R2 [[17, 4], [28, 6], [0, 0], [0, 0], [1, 1]]
+type true-rate 5R3 [[1, 1], [24, 2], [0, 0], [10, 3], [0, 0]]
+type true-rate 6i [[13, 8], [24, 12], [0, 0], [8, 5], [9, 6]]
+type true-rate 8R [[5, 5], [20, 12], [0, 0], [3, 2], [0, 0]]
+type true-rate 9i [[6, 3], [19, 10], [0, 0], [0, 0], [0, 0]]
+type true-rate 10i [[46, 10], [6, 4], [0, 0], [1, 1], [0, 0]]
+summary true-rate calls tags dives 5R1-dives [1398, 22, 150, 24] median calls first last percent [8, 65, 151, 19]
+summary true-rate 5R1 cells [[0, 0], [241, 24], [0, 0], [0, 0], [1, 1]]
+tag mended sw061b 7 407 4
+tag mended sw078a 8 70 0
+tag mended sw078b 3 9 0
+tag mended sw078c 9 22 1
+tag mended sw085a 7 199 0
+tag mended sw090a 7 142 3
+tag mended sw090b 7 40 1
+tag mended sw091a 9 56 2
+tag mended sw091b 7 54 3
+tag mended sw097a 7 15 1
+tag mended sw100a 3 25 0
+tag mended sw100b 8 55 2
+tag mended sw103a 6 47 0
+tag mended sw106a 6 25 1
+tag mended sw106b 8 35 1
+tag mended sw114a 6 1 0
+tag mended sw114b 7 28 1
+tag mended sw115b 1 7 0
+tag mended sw119a 9 59 1
+tag mended sw119b 8 54 1
+tag mended sw133a 7 31 2
+tag mended sw134a 4 17 0
+type mended 5R1 [[0, 0], [241, 24], [0, 0], [0, 0], [1, 1]]
+type mended 1+1+3 [[295, 38], [51, 8], [0, 0], [105, 12], [361, 26]]
+type mended 5R2 [[17, 4], [28, 6], [0, 0], [0, 0], [1, 1]]
+type mended 5R3 [[1, 1], [24, 2], [0, 0], [10, 3], [0, 0]]
+type mended 6i [[13, 8], [24, 12], [0, 0], [8, 5], [9, 6]]
+type mended 8R [[5, 5], [20, 12], [0, 0], [3, 2], [0, 0]]
+type mended 9i [[6, 3], [19, 10], [0, 0], [0, 0], [0, 0]]
+type mended 10i [[46, 10], [6, 4], [0, 0], [1, 1], [0, 0]]
+summary mended calls tags dives 5R1-dives [1398, 22, 144, 24] median calls first last percent [8, 65, 151, 19]
+summary mended 5R1 cells [[0, 0], [241, 24], [0, 0], [0, 0], [1, 1]]
+summary sampling changed phase labels 0
+summary repair changed phase labels 0
+bridge raw sw061b [7, 7, 7, np.int64(7), np.int64(7)]
+bridge raw sw078a [8, 8, 8, np.int64(8), np.int64(8)]
+bridge raw sw078b [3, 3, 3, np.int64(3), np.int64(3)]
+bridge raw sw078c [9, 9, 9, np.int64(9), np.int64(9)]
+bridge raw sw085a [7, 7, 7, np.int64(7), np.int64(7)]
+bridge raw sw090a [7, 7, 7, np.int64(7), np.int64(7)]
+bridge raw sw090b [7, 7, 7, np.int64(7), np.int64(7)]
+bridge raw sw091a [9, 9, 9, np.int64(9), np.int64(9)]
+bridge raw sw091b [7, 7, 7, np.int64(7), np.int64(7)]
+bridge raw sw097a [7, 7, 7, np.int64(7), np.int64(7)]
+bridge raw sw100a [3, 3, 3, np.int64(3), np.int64(3)]
+bridge raw sw100b [8, 8, 8, np.int64(8), np.int64(8)]
+bridge raw sw103a [7, 7, 7, np.int64(6), np.int64(6)]
+bridge raw sw106a [6, 6, 6, np.int64(6), np.int64(6)]
+bridge raw sw106b [8, 8, 8, np.int64(8), np.int64(8)]
+bridge raw sw114a [6, 6, 6, np.int64(6), np.int64(6)]
+bridge raw sw114b [8, 8, 8, np.int64(7), np.int64(7)]
+bridge raw sw115b [1, 1, 1, np.int64(1), np.int64(1)]
+bridge raw sw119a [9, 9, 9, np.int64(9), np.int64(9)]
+bridge raw sw119b [8, 8, 8, np.int64(8), np.int64(8)]
+bridge raw sw133a [8, 8, 8, np.int64(7), np.int64(7)]
+bridge raw sw133b [0, 0, 0, 0, 0]
+bridge raw sw134a [7, 7, 7, np.int64(6), np.int64(6)]
+summary raw true-clock own tags, complete, >300, late, all tags [150, 150, 150, np.int64(146), np.int64(146)]
+summary dives explicit 146 34 38 24 18 21 3 11 6
+bridge mended sw061b [7, 7, 7, np.int64(7), np.int64(7)]
+bridge mended sw078a [8, 8, 8, np.int64(8), np.int64(8)]
+bridge mended sw078b [3, 3, 3, np.int64(3), np.int64(3)]
+bridge mended sw078c [9, 9, 9, np.int64(9), np.int64(9)]
+bridge mended sw085a [7, 7, 7, np.int64(7), np.int64(7)]
+bridge mended sw090a [7, 7, 7, np.int64(7), np.int64(7)]
+bridge mended sw090b [7, 7, 7, np.int64(7), np.int64(7)]
+bridge mended sw091a [9, 9, 9, np.int64(9), np.int64(9)]
+bridge mended sw091b [7, 7, 7, np.int64(7), np.int64(7)]
+bridge mended sw097a [7, 7, 7, np.int64(7), np.int64(7)]
+bridge mended sw100a [3, 3, 3, np.int64(3), np.int64(3)]
+bridge mended sw100b [8, 8, 8, np.int64(8), np.int64(8)]
+bridge mended sw103a [6, 6, 6, np.int64(6), np.int64(6)]
+bridge mended sw106a [6, 6, 6, np.int64(6), np.int64(6)]
+bridge mended sw106b [8, 8, 8, np.int64(8), np.int64(8)]
+bridge mended sw114a [6, 6, 6, np.int64(6), np.int64(6)]
+bridge mended sw114b [7, 7, 7, np.int64(7), np.int64(7)]
+bridge mended sw115b [1, 1, 1, np.int64(1), np.int64(1)]
+bridge mended sw119a [9, 9, 9, np.int64(9), np.int64(9)]
+bridge mended sw119b [8, 8, 8, np.int64(8), np.int64(8)]
+bridge mended sw133a [7, 7, 7, np.int64(7), np.int64(7)]
+bridge mended sw133b [0, 0, 0, 0, 0]
+bridge mended sw134a [4, 4, 4, np.int64(4), np.int64(4)]
+summary mended true-clock own tags, complete, >300, late, all tags [144, 144, 144, np.int64(144), np.int64(144)]
+summary dives explicit 144 34 38 24 18 21 3 11 6
