@@ -1,7 +1,7 @@
-<!-- Title: [NEW] A range projected twice: four merged pages scored again, no verdict changes -->
+<!-- Title: [T-2272] A range projected twice: four merged pages scored again, no verdict changes -->
 ## One correction
 
-- **ID:** NEW. Corrects T-1254, T-1256, T-1257 and T-1522.
+- **ID:** T-2272. Corrects T-1254, T-1256, T-1257 and T-1522.
 - **Owner:** @abarsegov. **The fault was found by @GusevV1987** in review of #2150.
 - **Agent:** Claude Code checked the fault on every stored track, corrected five programs and ran every planned test again.
 - **Type:** correction of our own programs. No new recordings, no new claim.

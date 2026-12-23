@@ -30,8 +30,9 @@ BRANCHES = {                                                                # me
     "claude/whales-or-instruments": (2135, None),
     "claude/shared-reach": (2150, "claude/adeon-moves-together"),
     "claude/opposite-ways": (2158, "claude/shared-reach"),
-    "claude/pace-by-day": (None, "claude/gulf-course"),                          # not opened yet
-    "claude/range-fix": (None, None),                                              # not opened yet
+    "claude/pace-by-day": (2273, "claude/gulf-course"),
+    "claude/range-fix": (2272, None),
+    "claude/own-pace": (None, "claude/aeon-new-recorders"),                      # not opened yet
     "claude/gulf-course": (2233, "claude/aeon-new-recorders"),
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"

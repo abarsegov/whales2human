@@ -1,9 +1,9 @@
-<!-- Title: [NEW] Hunting whales click faster by day in two regions, and that is not why whales of one hour click alike (frozen test) -->
+<!-- Title: [T-2273] Hunting whales click faster by day in two regions, and that is not why whales of one hour click alike (frozen test) -->
 Builds on #2233, which builds on #2022, and contains their commits. Please review those first.
 
 ## One claim
 
-- **ID:** NEW. Parents: T-1978, T-2022.
+- **ID:** T-2273. Parents: T-1978, T-2022.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code found the pattern in one year, froze the test, scored it once and tried to break it. No second person has checked it.
 - **Type:** planned test. The paces had been used before for other questions, never by the hour of the day.
