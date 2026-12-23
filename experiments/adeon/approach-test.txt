@@ -1,0 +1,3 @@
+approach-2017-2018.csv
+  pull towards A after its pause               -0.093 m/s (-0.201 to +0.073), 1332 pauses, 15 station-days
+  pauses dealt to other moments: middle -0.001, 90% from -0.069 to +0.066, as high in 0.986
