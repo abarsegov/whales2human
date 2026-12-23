@@ -1,0 +1,4 @@
+valid_before_dedup 3871 discarded 682 included 3189
+primary days 13 targets 428 pairs 556 540 distances 0.3086251834 0.3025852550 delta -0.0060399284
+shared days 13 targets 409 pairs 478 479 distances 0.3047136158 0.3011700411 delta -0.0035435747
+nearest days 13 targets 428 pairs 428 428 distances 0.3094287665 0.2996429254 delta -0.0097858411
