@@ -1,0 +1,12 @@
+inventory prefix 218 1310 by focal label [(0, 110), (1, 108)]
+inventory positive 218 1321 by focal label [(0, 110), (1, 108)]
+inventory complete 215 1294 by focal label [(0, 108), (1, 107)]
+intersections 71 files 137 verified 70 unresolved 1 sample corrections [(-1, 10), (0, 48), (1, 12)]
+screen total, clean, removed 218 209 9
+check unresolved {'short': 1}
+role 0 {'files': 103, 'central': 502, 'interior': 391, 'eligible': 356, 'early': 80, 'late': 78, 'passes': 356, 'affected': 61}
+role 1 {'files': 106, 'central': 755, 'affected': 62, 'interior': 259, 'eligible': 224, 'early': 19, 'late': 19, 'passes': 212}
+coverage total {'files': 209, 'central': 1257, 'interior': 650, 'eligible': 580, 'early': 99, 'late': 97, 'passes': 568, 'affected': 123} unique source IDs eligible, passing 580 568
+score main, -30ms, +30ms, difference 0.9793103448275862 0.1706896551724138 0.16724137931034483 0.8103448275862069
+score TP FP FN F1 1257 568 0 0.8157040882543802
+decision True

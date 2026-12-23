@@ -1,0 +1,7 @@
+clips=218 declared_clicks=1321 usable_clicks=1310
+unique_duration_agreements=218 ordered_duration_mismatches=0
+nonpositive_declared_intervals=6 affected_rows=3; marks after first omitted
+pairs_tested=23653 verified_pairs=70 ambiguous_pairs=0
+anchor_searches_capped=0
+transferred_clicks=707 affected_clips=132 clicks_gt_15ms_from_central=625
+transferred_coda_starts=111 starts_gt_15ms_from_central_clicks=98
