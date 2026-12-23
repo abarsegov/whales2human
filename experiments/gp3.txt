@@ -1,0 +1,26 @@
+units 10000000000000000000000 60000
+screen S19A rows tags 3933 23 {'consecutive': 1208, 'cluster': 395, 'keep': 442, 'blocked': 109, 'flank': 241, 'skip_tags': 3, 'wear': 21}
+check S19A strata dates gaps midpoint checks 12 9 442 158
+pooled S19A effective hits Qf Qr 421.2802 66.4354 62.3679 excess Qf Qr diff Pf Pr diff +0.0597410 +0.0442189 +0.0155222 +0.1025530 +0.0886082 +0.0139449
+day S19A 2014-04-16 effective hits Qf Qr 14.0000 0.0690 1.7271 excess Qf Qr diff Pf Pr diff -0.0300299 +0.0924362 -0.1224661 +0.0136431 +0.1883891 -0.1747460
+day S19A 2014-04-24 effective hits Qf Qr 1.2802 0.0000 1.2802 excess Qf Qr diff Pf Pr diff +0.0000000 +0.0000000 +0.0000000 +0.0000000 +0.0000000 +0.0000000
+day S19A 2015-03-02 effective hits Qf Qr 208.0000 47.0624 30.5112 excess Qf Qr diff Pf Pr diff +0.0989046 +0.0273985 +0.0715060 +0.1433922 +0.0787605 +0.0646317
+day S19A 2015-03-19 effective hits Qf Qr 20.0000 2.6388 0.8476 excess Qf Qr diff Pf Pr diff +0.0138223 -0.0200167 +0.0338390 +0.0678528 -0.0478926 +0.1157454
+day S19A 2015-03-26 effective hits Qf Qr 91.0000 6.7718 18.8072 excess Qf Qr diff Pf Pr diff +0.0141978 +0.1042864 -0.0900887 +0.0514869 +0.1689409 -0.1174540
+day S19A 2015-03-31 effective hits Qf Qr 31.0000 5.0167 2.2832 excess Qf Qr diff Pf Pr diff +0.0729950 -0.0313374 +0.1043324 +0.0586420 -0.0268248 +0.0854668
+day S19A 2015-04-07 effective hits Qf Qr 4.0000 2.3217 0.0000 excess Qf Qr diff Pf Pr diff +0.3309797 +0.0000000 +0.3309797 +0.3730081 +0.0000000 +0.3730081
+day S19A 2015-04-10 effective hits Qf Qr 27.0000 2.5550 5.4978 excess Qf Qr diff Pf Pr diff +0.0120313 +0.1270816 -0.1150503 +0.1312123 +0.1655572 -0.0343449
+day S19A 2016-04-12 effective hits Qf Qr 25.0000 0.0000 1.4136 excess Qf Qr diff Pf Pr diff -0.0185628 +0.0034423 -0.0220051 +0.0116781 +0.0101999 +0.0014782
+clock 0 {'anchors': 228, 'full': 174, 'short': 53, 'terminal': 2, 'overlap': 1}
+clock 1 {'anchors': 228, 'full': 158, 'terminal': 1, 'short': 69, 'overlap': 1}
+check May strata dates gaps midpoint checks 3 2 127 43
+pooled May effective hits Qf Qr 118.6003 17.7042 14.9209 excess Qf Qr diff Pf Pr diff +0.0685531 +0.0320876 +0.0364655 +0.1060280 +0.0436742 +0.0623538
+day May 2018-05-20 effective hits Qf Qr 68.6003 9.2101 10.3544 excess Qf Qr diff Pf Pr diff +0.0413450 +0.0350858 +0.0062592 +0.1096911 +0.0506340 +0.0590572
+day May 2018-05-23 effective hits Qf Qr 50.0000 8.4941 4.5665 excess Qf Qr diff Pf Pr diff +0.1058829 +0.0279740 +0.0779089 +0.1010022 +0.0341254 +0.0668769
+check clip strata dates gaps midpoint checks 15 2 127 194
+pooled clip effective hits Qf Qr 111.4092 16.3047 13.7683 excess Qf Qr diff Pf Pr diff +0.0425007 -0.0093333 +0.0518340 +0.0501536 -0.0065202 +0.0566738
+day clip 2018-05-20 effective hits Qf Qr 64.4092 8.2829 9.2018 excess Qf Qr diff Pf Pr diff +0.0174601 -0.0139129 +0.0313730 +0.0479335 -0.0084551 +0.0563886
+day clip 2018-05-23 effective hits Qf Qr 47.0000 8.0218 4.5665 excess Qf Qr diff Pf Pr diff +0.0768164 -0.0030575 +0.0798739 +0.0531961 -0.0038685 +0.0570646
+without 2015-03-02 effective hits Qf Qr 213.2802 19.3730 31.8566 excess Qf Qr diff Pf Pr diff +0.0215471 +0.0606228 -0.0390757 +0.0627249 +0.0982120 -0.0354871
+deletion range -0.03907570094999309 2015-03-02 0.044620433725131456 2015-03-26
+decision S19A days positive, eligible 3 7 coverage True contrast criteria False
