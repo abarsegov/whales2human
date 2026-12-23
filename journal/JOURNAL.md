@@ -456,12 +456,28 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - Whales with company 3 to 6 h apart: +0.42 without a break, -0.09 with one, but only 6 station-days. With all whales, lone ones too: +0.33 against +0.33. At 3 to 24 h +0.34 against +0.22, difference -0.06 to +0.29.
 - The first look was a small-sample effect. No plan.
 
-### E041 Two recorders of AEON (2026-12-23, plan frozen 06:17 UTC in cac7c8956, running)
+### E041 Two recorders of AEON (2026-12-23, plan frozen 06:17 UTC in cac7c8956, scored once 06:56 UTC, **one of three held at a new place**)
 
-- **New source.** AEON is the network after ADEON. @yesetsissenov brought it in on 22 December for the Northeast Channel (#1675, #1863). Its Wilmington recorder of 2021 seems unused: 451 hours with clicks on 166 days, more than any season of ADEON outside Blake Escarpment.
+- **New source.** AEON is the network after ADEON. @yesetsissenov brought it in on 22 December for the Northeast Channel (#1675, #1863). Its Wilmington recorder of 2021 seems unused.
 - **Question:** do the shared course and the shared pace hold in another year (Wilmington) and at another place (Northeast Channel)? All programs unchanged. Pace with the number of whales taken out, weeks as units.
-- Third rule: do neighbours tell the pace of the next minutes beyond the whale's own pace?
+
+| Northeast Channel, 514 recordings with two or more whales | Score | Verdict |
+| --- | ---: | --- |
+| Shared course | +0.01 (-0.14 to 0.24), 396 pairs | not confirmed |
+| Shared pace | +0.26 (0.15 to 0.40), 316 pairs, p 0.0005 | **held** |
+| Neighbours tell the pace of the next minutes | -11.1% (-20.1 to 0.7) | not confirmed, rather worse |
+
+- **Wilmington: no verdict.** 451 hours with clicks gave 14 recordings with two whales. The rule for entry counts clicks and not whales, so the supply was guessed wrongly again.
+- **Checks on the pace, after the score:** one whale taken for two does not explain it (+0.28 without all doubtful pairs). It fades within 1.5 to 6 hours (+0.14) and is gone after 6. With noise, loudness and time of day also out +0.16 (0.04 to 0.30).
+- **Course:** whales there drift slowly past the recorder, 0.22 degrees a minute at the middle against 0.5 to 0.9 at Vacapes, so the test is weaker. Planted: if every company held one course, the score would be about 0.5 to 0.6. That is ruled out. If a third of them did, about +0.17, which is not.
 - Branch `claude/aeon-new-recorders`. Note to @yesetsissenov in the queue (1863-a).
+
+### E042 Is the pace common to one side only? (2026-12-23, plan frozen 07:01 UTC in 31c557c0f, running)
+
+- **Found by looking at E041:** whales less than 90 degrees apart +0.38, further apart 0.00. ADEON test seasons +0.55 and +0.03, development +0.43 and +0.31.
+- **Why it matters:** noise, detector, hour and season act on all whales of a recording alike. A pace common to one side only cannot come from those alone.
+- **Against it, known before the plan:** where distance can be measured (Blake Escarpment, 1,842 pairs) the likeness does not fall with distance, +0.33 at 1.0 to 1.5 km and +0.39 beyond 2.5 km.
+- **Test:** three recorders nobody has scored, Northeast Channel 2022 and 2024-2025 and the second AEON site 2023.
 
 ## Unresolved methodological concerns
 
