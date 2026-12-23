@@ -21,6 +21,7 @@ BRANCHES = {                                                                # me
     "claude/adeon-far-first-season": (None, "claude/adeon-far-bearings"),       # not opened yet
     "claude/adeon-regular-tide": (None, None),                                  # not opened yet
     "claude/adeon-click-pace": (None, "claude/adeon-far-bearings"),             # not opened yet
+    "claude/pacific-pace": (None, None),                                        # not opened yet
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")
