@@ -1,0 +1,15 @@
+old slot start_s separation_ms 1 109.681651 -40.24
+old slot start_s separation_ms 2 109.592361 +43.72
+old slot start_s separation_ms 3 112.959758 +254.97
+scores 1800 False controls and target 234.661 232.935 138.118 125.418 108.101 168.504 150.885 273.188
+scores 1200 False controls and target 195.645 193.372 108.743 110.248 96.606 116.948 104.597 148.963
+scores 1800 True controls and target -inf -inf -inf -inf -inf -inf -inf 260.737
+pair 1 start 106.51802 intervals and separation 87.04 107.62 77.82 -107.31 132.40 161.89 201.11
+levels 1 13.5 14.5 15.2 15.7 2.7 6.3 5.2 5.5 medians 14.8 5.4
+pair 2 start 109.59236 intervals and separation 89.29 109.05 90.31 43.72 103.32 186.87 237.46
+levels 2 12.9 12.9 14.0 15.8 14.0 14.0 14.3 14.1 medians 13.5 14.0
+pair 3 start 112.95976 intervals and separation 89.49 108.44 83.96 254.97 105.67 202.74 210.63
+levels 3 15.1 15.6 14.1 12.6 11.1 11.0 10.5 11.1 medians 14.6 11.0
+check support 4 1 4 4 4 4 stable and strong 4 0 4 4 4 4
+check s64le indices c758d53d38088582943fffa95c2c3df4b1730870369984e129422934814e2ac3
+decision False margin 38.5263 strong 21 band matches 20 intermediate matches 16
