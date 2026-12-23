@@ -33,6 +33,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
 - **A common depth needs no common course, the pace partly goes with it** (E060, held at BLE).
 - **What they share belongs to an hour or two, not to the moment** (E049): course, depth, pace and vertical speed. Certainly different whales up to 1.5 hours apart are alike. Same recording against the hour around it: +0.05 to +0.07 in all four, none certain.
 - **For the pace, another whale tells nothing beyond a whale's own past** (E076, held at the Northeast Channel). For the course it foretells a little, and whether beyond the own past cannot be said (E078).
+- **Neither the whale ahead nor the whale behind takes up the pace of the other** within three minutes (E080, 15% excluded, 745 pairs). This needs no model of what they share, because that drops out.
 - **Whales click faster by day** at the Northeast Channel and off Virginia to Florida (E070), which explains little of the shared hour.
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
 
@@ -805,6 +806,22 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - Beside the own past +0.13 (-0.04 to 0.34) and +0.25 (0.03 to 0.46). **Not claimed:** noise in the drift alone gives +0.15 and +0.14.
 - **Lesson:** "beyond its own past" needs an own past that is measured well. Work out what noise alone would give before writing the rule. Branch `claude/own-course`.
 
+### E079 What else can recognised males tell? (2026-12-23, exploration on 2022, **three leads closed for lack of data**)
+
+- *One leaves, does the other?* Two males heard together. An hour later the second is still there in 75% of cases if the first is, 62% if not (100 cases). The other seasons hold only 9 cases with the first still there, plus 87 in one basin on 7 weeks. No test possible.
+- *Does a large male drive a smaller one away?* 112 pairs: no difference in who stays (+0.05, -0.14 to +0.30).
+- *Does the larger follow the smaller in pace?* -0.28 (-0.68 to -0.02) in 40 pairs, with a method that E080 shows to be biased. 59 pairs left elsewhere. Not pursued.
+- *How long do males stay?* Whales 3 to 28 days apart have one spacing 2.0% more often than chance (1.2 to 2.9). Says nothing about another whale. Kept as a note.
+
+### E080 Who follows whom: the whale ahead or behind? (2026-12-23, plan 9fbfbfad2 at 18:18 UTC, scored 18:18:22, **neither**)
+
+- **Idea:** @Anarh2404 in #2295 sorts pairs by who swims ahead. What whales share drops out. We add the beam: the whale behind points its clicks at the one ahead, so the one ahead hears best.
+- **Pace, 745 pairs on 123 days: 0.00 (-0.06 to +0.06).** Taking over 15% would give 0.11 and was seen in 95% of tries. The most sensitive test of a reaction we have.
+- **Dive, their program with our unpublished season 2018-2019:** +0.06 (-0.12 to +0.37). Their verdict goes from undetermined to "copying of half excluded".
+- **Mistakes caught in development:** (1) halves of a recording are not at the same time for a whale that fades, this alone gave -0.11 (-0.17 to -0.04). (2) A lead at 4 to 6 minutes (-0.09) went away when the course was taken from more whales. Check first how sure a label is.
+- **Rest:** equal mutual following gives 0.
+- Branch `claude/who-leads`, [page](https://github.com/abarsegov/whales2human/blob/claude/who-leads/theories/failed/ahead-or-behind.md), pull request text ready.
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).
@@ -817,6 +834,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - "A later whale from behind is another whale" (E064) is wrong. Only two whales of one recording, or a distance no whale could swim, are certain.
 - The weight of a day must stand in the plan (E073).
 - A badly measured own past leaves room for a neighbour that tells nothing (E078).
+- Two whales must be compared at the same moments. Halves of a track end sooner for a whale that swims away (E080).
 
 ## Next
 
