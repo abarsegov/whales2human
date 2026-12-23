@@ -1,0 +1,45 @@
+<!-- Title: [NEW] What one hunting whale's clicks tell about another's next minutes: how deep, and hardly anything else (one rule for four behaviours) -->
+Builds on the branch `claude/who-leads`, which builds on #2273, and contains their commits. Please review those first. New here: `discoveries/neighbour-forecast.md` and `experiments/forecast/`.
+
+## One claim
+
+- **ID:** NEW. Parents: T-1254, T-1257, T-1978, T-2022.
+- **Owner:** @abarsegov.
+- **Agent:** Claude Code froze the plan, scored it once and tried to break it. No second person has checked it.
+- **Type:** planned measurement on seasons used before for related questions. Sizes, no independent discovery.
+- **After this PR a reader should believe:** the clicks of one hunting whale take away about a fifth of the squared error in the forecast of another's depth. For its sideways speed, click pace and speed up or down no help is shown. Beside the whale's own last two minutes they add next to nothing.
+
+It adds one row to the README table and qualifies the pages on shared course and shared pace. The progress bar is unchanged.
+
+## Evidence
+
+- **Plan:** `experiments/forecast/plan.md`, commit 9d6310826. Strengths fitted on 2018 to 2020 and 2022, scored on the other seasons and places.
+
+| Part of the squared error that goes | One other whale | Its own last two minutes | What the other adds to its own |
+| --- | ---: | ---: | ---: |
+| **Depth** | **+21.1% (7.4 to 34.9)** | +85.1% | +1.4% (0.5 to 2.4) |
+| Sideways speed | +1.4% (-2.6 to 5.9) | +10.5% | +1.3% (-1.0 to 3.8) |
+| Click pace | +0.5% (-3.4 to 4.2) | +36.8% | -0.4% (-1.5 to 0.7) |
+| Speed up or down | -1.6% (-5.7 to 1.6) | +23.1% | -0.2% (-0.6 to 0.1) |
+
+- **Against our expectation:** we had foretold that course and pace would help too. They are alike between whales, but too weakly to forecast with.
+- **A reaction would have shown:** a planted whale that moves a fifth of the way to its companion adds 9.0, 8.8, 10.5 and 5.1%, in the order of the table. All upper ends lie below.
+- **Tried to break it:** the +1.4% for the depth is the whale's own movement. With its own speed up or down in the forecast 0.1% is left. With the usual depth at each distance taken out, one whale still tells +16.1% (2.7 to 28.4) of the depth. Without the heaviest day +22%, every forecast alike +21%, every day alike +35%.
+- **Counterexample:** the season 2019-2020 alone gives +19% (-7 to 41) for the depth.
+- **Weakest point:** nearly all depths come from Blake Escarpment. Only straight-line forecasts from two minutes were tried.
+- **What would refute it:** a forecast fixed in advance that takes away more than a twentieth of the error with another whale's clicks, beside the whale's own last two minutes with its speed.
+- **Sources:** SADEON and S-AEONP in SOURCES.md, no new audio.
+- **Replay:** `experiments/README.md#one-table-of-forecasts`, half a minute from the tables. No manual step.
+
+## Before requesting review
+
+- [x] I linked this PR and its owner in LOG.md and updated the open track.
+- [x] I added a dated entry in DISCOVERY_REVIEWS.md with this PR link.
+- [x] I checked the README discovery table and edited it only if a finding changed.
+- [x] I updated the SOURCES.md use log and checked researcher credit, even for reused inputs.
+- [x] I kept earlier results and linked any correction or failed theory.
+- [x] I checked that no private, sensitive or unlicensed files are in the diff.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv

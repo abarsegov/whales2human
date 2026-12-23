@@ -34,6 +34,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
 - **What they share belongs to an hour or two, not to the moment** (E049): course, depth, pace and vertical speed. Certainly different whales up to 1.5 hours apart are alike. Same recording against the hour around it: +0.05 to +0.07 in all four, none certain.
 - **For the pace, another whale tells nothing beyond a whale's own past** (E076, held at the Northeast Channel). For the course it foretells a little, and whether beyond the own past cannot be said (E078).
 - **Neither the whale ahead nor the whale behind takes up the pace of the other** within three minutes (E080, 15% excluded, 745 pairs). This needs no model of what they share, because that drops out.
+- **In use as a forecast, one whale's clicks tell the depth of another (21% of the error) and hardly anything else** (E082). Beside a whale's own last two minutes with its speed they add 0.1% even there.
 - **Whales click faster by day** at the Northeast Channel and off Virginia to Florida (E070), which explains little of the shared hour.
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
 
@@ -822,6 +823,24 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Newcomer, second plan bf1b4d67a at 18:26 UTC:** does a whale that starts later take up the pace of the first? +0.03 (-0.05 to +0.08), 1,020 pairs. Not shown, 15% excluded, but not if every day counts alike (+0.05, -0.08 to +0.17). A plus would not have shown listening either.
 - **Rest:** equal mutual following gives 0.
 - Branch `claude/who-leads`, [page](https://github.com/abarsegov/whales2human/blob/claude/who-leads/theories/failed/ahead-or-behind.md), pull request text ready.
+
+### E081 Does a hunting whale point its beam at its neighbour? (2026-12-23, exploration, **cannot be asked here, control failed**)
+
+- **Idea, new in this project:** a sperm whale is far louder ahead than sideways. So the level at the recorder should tell where a whale points, and at Blake Escarpment distances and depths are known.
+- **Control first:** a whale that swims to the recorder must be louder than one that swims away. By the common course +0.4 dB (-0.9 to +1.5) and 0.0 dB (-1.0 to +1.0) in two seasons, by its own change of distance -0.2 and -0.4 dB for 1 m/s. The spread between whales is 6 to 8 dB. **No control, no question.** Dropped before any neighbour was looked at.
+- **By the way:** whales going down are louder, by 3.8 dB (1.7 to 5.4) and 2.0 dB (0.1 to 3.9) for 1 m/s. The recorder lies below them. A change of level may tell a dive at stations without depths. Not tested.
+- 2017-2018 was put into a table for this and not looked at.
+- **Looked for before that and dropped:** turns of neighbours (done by @sergekzhr in #2229 and @Anarh2404 in #2295), clicks timed to keep clear of a neighbour's (E007 had the test), codas in the Gulf of Mexico (E048, #1765, too few), new recorders in the Gulf of Maine (no supply left).
+
+### E082 One table of forecasts (2026-12-23, plan 9d6310826 at 18:44 UTC, scored once, **held for the depth only**)
+
+- **Question:** how much do one whale's clicks help to forecast the next minutes of another? Four behaviours by one rule, strengths fitted on other seasons.
+- **One other whale takes away of the squared error:** depth +21% (7 to 35), sideways speed +1.4% (-2.6 to 5.9), pace +0.5% (-3.4 to 4.2), up or down -1.6% (-5.7 to 1.6). Its own last two minutes 85, 10, 37 and 23%.
+- **Against our guess:** we had expected course and pace too. A likeness can be sure and still too weak to be of use.
+- **Excluded for all four:** a whale that moves a fifth of the way to its companion within these minutes.
+- **A false trail, caught:** for the depth another whale added +1.4% (0.5 to 2.4) beside the own past, and a whale of the hour did not. That looked like the moment. It was the whale's own dive: with its own speed known 0.1% is left. **Lesson: a neighbour's gain beside an own past is worth nothing until the own past holds its speed too.**
+- Depth stands with the distance taken out (+16%, 3 to 28).
+- Branch `claude/forecast-table`, [page](https://github.com/abarsegov/whales2human/blob/claude/forecast-table/discoveries/neighbour-forecast.md), pull request text ready.
 
 ## Unresolved methodological concerns
 
