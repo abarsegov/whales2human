@@ -1,0 +1,12 @@
+triples / measurable / paired / known / links / flips / hits local and swapped 1568 1019 176 174 93 23 160 147
+Independent bounded MILP check; order and choice margin 0.0001, bounds [0,1], M=3.
+sw078 protect=False n=1 failures=0 binary=0 original_failures=1 order_ok=True status=0 dual_bound=0.0
+sw090 protect=False n=99 failures=2 binary=2 original_failures=2 order_ok=True status=0 dual_bound=2.0
+sw091 protect=False n=56 failures=10 binary=10 original_failures=2 order_ok=True status=0 dual_bound=10.0
+sw119 protect=False n=18 failures=2 binary=2 original_failures=1 order_ok=True status=0 dual_bound=2.0
+protect=False feasible_total=14
+sw078 protect=True n=1 failures=0 binary=0 original_failures=0 order_ok=True status=0 dual_bound=0.0
+sw090 protect=True n=99 failures=2 binary=2 original_failures=0 order_ok=True status=0 dual_bound=2.0
+sw091 protect=True n=56 failures=10 binary=10 original_failures=0 order_ok=True status=0 dual_bound=10.0
+sw119 protect=True n=18 failures=2 binary=2 original_failures=0 order_ok=True status=0 dual_bound=2.0
+protect=True feasible_total=14

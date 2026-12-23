@@ -1,0 +1,16 @@
+triples / measurable / paired / known / links / flips / hits local and swapped 1568 1019 176 174 93 23 160 147
+strict clean / raw retained / fixed reference ceiling 132 118 121
+all day n links both raw-missed-links | unprotected: missed decisions, links | protected: same
+  sw078 1 1 0 0 | 0 0 0 0 | 0 0 0 0
+  sw090 99 54 45 5 | 2 2 1 1 | 2 2 1 1
+  sw091 56 28 28 6 | 10 10 6 6 | 10 10 6 6
+  sw119 18 10 8 2 | 2 2 2 2 | 2 2 2 2
+  totals 174 93 81 13 | 14 14 9 9 | 14 14 9 9
+  dates with forced link errors 3 3
+strict and clean day n links both raw-missed-links | unprotected: missed decisions, links | protected: same
+  sw090 71 42 29 3 | 2 2 1 1 | 2 2 1 1
+  sw091 48 24 24 5 | 9 9 5 5 | 9 9 5 5
+  sw119 13 7 6 0 | 0 0 0 0 | 0 0 0 0
+  totals 132 73 59 8 | 11 11 6 6 | 11 11 6 6
+  dates with forced link errors 2 2
+Each pair of reported costs gives lower and upper bounds. Equal counts certify the optimum.
