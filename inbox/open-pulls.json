@@ -1,10 +1,74 @@
 [
  {
-  "number": 2319,
-  "title": "[NEW] Does alternating order survive a row-preserving timing control?",
+  "number": 2327,
+  "title": "[NEW] Can cross-receiver waveform review reject false BLE track assignments?",
   "author": "alitsvin",
   "draft": true,
-  "updated_at": "2026-12-23T18:17:08Z",
+  "updated_at": "2026-12-23T18:50:14Z",
+  "branch": "id-weakrecover"
+ },
+ {
+  "number": 2326,
+  "title": "[T-2326] Delay ordering does not consistently beat level on matched peaks",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T18:48:51Z",
+  "branch": "id-delayreplica"
+ },
+ {
+  "number": 2325,
+  "title": "[NEW] A hunting whale follows neither the whale ahead, nor the one behind, nor the one that was there first (frozen tests, 15% of the pace excluded)",
+  "author": "abarsegov",
+  "draft": false,
+  "updated_at": "2026-12-23T18:40:14Z",
+  "branch": "claude/who-leads"
+ },
+ {
+  "number": 2324,
+  "title": "[T-2324] Waveform agreement in gaps between track marks",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T18:47:00Z",
+  "branch": "id-weakarray"
+ },
+ {
+  "number": 2323,
+  "title": "[T-2323] Timing-guided waveform agreement survives below the detector threshold",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T18:38:02Z",
+  "branch": "id-hydroweak"
+ },
+ {
+  "number": 2322,
+  "title": "[T-2322] Earlier peak normalization gains depend on one May file",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T18:31:42Z",
+  "branch": "id-hydrocontext"
+ },
+ {
+  "number": 2321,
+  "title": "[T-2321] Adding crop margins gives no stable chronological gain",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T18:25:28Z",
+  "branch": "id-blindpadding"
+ },
+ {
+  "number": 2320,
+  "title": "[T-2320] Gallery date deletion did not improve on the score gap",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T18:28:05Z",
+  "branch": "id-galleryjack"
+ },
+ {
+  "number": 2319,
+  "title": "[T-2319] Alternating peak order is sensitive to the crop model",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T18:20:09Z",
   "branch": "id-nameclock"
  },
  {
@@ -12,15 +76,15 @@
   "title": "[T-1663] Unit-held versus date-held type transfer in historical Dominica codas",
   "author": "SeiOkami",
   "draft": true,
-  "updated_at": "2026-12-23T18:12:02Z",
+  "updated_at": "2026-12-23T18:39:13Z",
   "branch": "w2h/261223-977f15ab/16"
  },
  {
   "number": 2317,
   "title": "[T-1886] Do overlapping codas change apparent exchange order when sorted by completion?",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-23T18:10:56Z",
+  "draft": false,
+  "updated_at": "2026-12-23T18:37:14Z",
   "branch": "w2h/261223-977f15ab/20"
  },
  {
@@ -28,15 +92,15 @@
   "title": "[T-2316] Shorter peak exclusion loses S04 matches at fixed depth",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-23T18:16:16Z",
+  "updated_at": "2026-12-23T18:18:58Z",
   "branch": "id-guardcost"
  },
  {
   "number": 2315,
   "title": "[T-1805] Does S02 next-type order add information beyond local repertoire mix?",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-23T18:10:40Z",
+  "draft": false,
+  "updated_at": "2026-12-23T18:33:32Z",
   "branch": "w2h/261223-977f15ab/14"
  },
  {
@@ -44,15 +108,15 @@
   "title": "[T-1374] Can 1 ms timestamp quantization explain the long-even lag profile?",
   "author": "SeiOkami",
   "draft": true,
-  "updated_at": "2026-12-23T18:10:22Z",
+  "updated_at": "2026-12-23T18:36:48Z",
   "branch": "w2h/261223-977f15ab/18"
  },
  {
   "number": 2313,
   "title": "[T-1685] Within-clan style after conditioning on area and year",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-23T18:10:05Z",
+  "draft": false,
+  "updated_at": "2026-12-23T18:40:17Z",
   "branch": "w2h/261223-977f15ab/19"
  },
  {
@@ -65,18 +129,18 @@
  },
  {
   "number": 2311,
-  "title": "[NEW] Whales an hour apart swim alike a little, and it is not only one whale heard twice (two frozen tests held, one only just)",
+  "title": "[T-2311] Whales an hour apart swim alike a little, and it is not only one whale heard twice (two frozen tests held, one only just)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T18:09:40Z",
+  "updated_at": "2026-12-23T18:44:04Z",
   "branch": "claude/own-course"
  },
  {
   "number": 2310,
-  "title": "[NEW] A whale's own earlier clicks foretell its pace, and another whale's add nothing (frozen test, two seasons)",
+  "title": "[T-2310] A whale's own earlier clicks foretell its pace, and another whale's add nothing (frozen test, two seasons)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T18:09:36Z",
+  "updated_at": "2026-12-23T18:40:08Z",
   "branch": "claude/own-pace"
  },
  {
@@ -100,7 +164,7 @@
   "title": "[T-2307] Shared tempo stays where two voices overlap in time; the body-size check was too thin (undecided)",
   "author": "maxim-k",
   "draft": false,
-  "updated_at": "2026-12-23T18:14:25Z",
+  "updated_at": "2026-12-23T18:51:06Z",
   "branch": "research/two-animals-tempo"
  },
  {
@@ -156,7 +220,7 @@
   "title": "[T-2300] The full autocorrelation profile resolved five of six lag ties incorrectly",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-23T17:57:05Z",
+  "updated_at": "2026-12-23T18:22:30Z",
   "branch": "id-namecurve"
  },
  {
@@ -196,7 +260,7 @@
   "title": "[T-2295] The whale behind is not shown to copy the dive of the whale ahead (undetermined, copying of half stays possible)",
   "author": "Anarh2404",
   "draft": false,
-  "updated_at": "2026-12-23T18:08:47Z",
+  "updated_at": "2026-12-23T18:50:33Z",
   "branch": "research/front-rear"
  },
  {
@@ -332,7 +396,7 @@
   "title": "[T-1905] Does a signed-delay return beat its opposite-side mirror?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-23T17:29:01Z",
+  "updated_at": "2026-12-23T18:47:21Z",
   "branch": "w2h/261223-977f15ab/08"
  },
  {
@@ -369,10 +433,10 @@
  },
  {
   "number": 2273,
-  "title": "[T-2273] Hunting whales click faster by day in two regions, and that is not why whales of one hour click alike (frozen test)",
+  "title": "[T-2273] Hunting whales click faster by day in two regions, and a daily curve explains little of why whales of one hour click alike (frozen test)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T18:09:29Z",
+  "updated_at": "2026-12-23T18:50:22Z",
   "branch": "claude/pace-by-day"
  },
  {
@@ -380,7 +444,7 @@
   "title": "[T-2272] A range projected twice: four merged pages scored again, no verdict changes",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T18:09:18Z",
+  "updated_at": "2026-12-23T18:50:09Z",
   "branch": "claude/range-fix"
  },
  {
@@ -1116,7 +1180,7 @@
   "title": "[T-2180] Cross-recording peak ranking recovered 300 of 469 marks versus 318 by height",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-23T14:29:29Z",
+  "updated_at": "2026-12-23T18:45:10Z",
   "branch": "id-clickrank"
  },
  {
@@ -1212,7 +1276,7 @@
   "title": "[T-2168] The western dialect's codas among eastern Mediterranean sperm whales: the one-way sharing is borderline once linked units count once, and most of it is single uncertain codas",
   "author": "solucas1",
   "draft": false,
-  "updated_at": "2026-12-23T15:16:58Z",
+  "updated_at": "2026-12-23T18:50:02Z",
   "branch": "research/med-asymmetry"
  },
  {
@@ -1612,7 +1676,7 @@
   "title": "[T-2118] Repairing three compass records changes 65 of 92 programs, and leaves three verdicts open",
   "author": "sergey-nechaev",
   "draft": false,
-  "updated_at": "2026-12-23T12:31:49Z",
+  "updated_at": "2026-12-23T18:38:36Z",
   "branch": "compass-audit"
  },
  {
@@ -3196,7 +3260,7 @@
   "title": "[T-1874] Read-only stdlib prior-work and Python-clone scanner",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-23T06:36:52Z",
+  "updated_at": "2026-12-23T18:50:45Z",
   "branch": "tools/prior-work-fastscan"
  },
  {
@@ -3668,7 +3732,7 @@
   "title": "[T-1576] A frozen W02 held test that a data holder runs on unreleased tags: #876's verdict, counts only (self-test reproduces #876 exactly)",
   "author": "egbred",
   "draft": false,
-  "updated_at": "2026-12-23T15:50:52Z",
+  "updated_at": "2026-12-23T18:39:33Z",
   "branch": "w02-steward-held"
  },
  {
@@ -3684,7 +3748,7 @@
   "title": "[T-1568] Quiet Monterey Bay samples hold no more coda-like patterns than chance; busy minutes untested by share and open",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-23T14:49:15Z",
+  "updated_at": "2026-12-23T18:47:42Z",
   "branch": "monterey-codas"
  },
  {
@@ -3804,7 +3868,7 @@
   "title": "[T-1373] Add OpenWhale open whale dataset (S1373P, crimeacs/OpenWhale) to SOURCES.md",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-22T22:28:35Z",
+  "updated_at": "2026-12-23T18:47:46Z",
   "branch": "sources-ear-of-poseidon"
  },
  {
