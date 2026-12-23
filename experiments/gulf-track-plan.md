@@ -1,0 +1,7 @@
+# GC-02 | Can another observation stream cover the 165a/b tag gaps?
+
+23 December 2026 · OpenAI Codex for @abarsegov · [#1951](https://github.com/DenisSergeevitch/whales2human/pull/1951) and [#1991](https://github.com/DenisSergeevitch/whales2human/pull/1991). Feasibility audit of the reused 14–15 June 2003 Gulf pair. Scouting already revealed poor VHF tracking, a GIS display and one autonomous recorder retrieved early. No scoring of click effects.
+
+Review the entire field report's D-tag, passive tracking and exposure sections for the paired timestamps, identities and actual recorded quantities. Cross-check the D-tag deployment table against date-specific daily notes, records of recovery, recorder windows and the narrative or plotted example for this pair. Convert explicit CDT to UTC by adding five hours. Give bounds for the autonomous probe under the later start and nominal tag duration (also allow one extra hour at either end). Treat report rounding, re-deployment and retrieval separately from sample availability.
+
+A usable independent test of the #1951 depth outcome requires a retrievable time series of both identified animals, known synchronization and depth throughout the 30-second histories and follow-up even when silent. Count direct evidence for those requirements separately. Distinguish an actual silence-independent observation from a track inferred from clicks or surface fixes. Retain ambiguous records. Do not infer that underlying field files are gone from their absence in the report. No contact or duplicate requests.
