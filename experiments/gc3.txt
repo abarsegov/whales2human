@@ -1,0 +1,15 @@
+filename mismatch W2096525913 sw03_165b 2301 sw02_238b
+Gulf 2003 W2096525913 sw03_165b type 2 abstract Hz 23.53 pmh=2306 pmh=2406 mag=2301 mag=2406
+filename mismatch W2260199690 sw03_197a 2411 sw03_197b
+filename mismatch W2601445244 sw03_165a 2309 sw02_248a
+Gulf 2003 W2601445244 sw03_165a type 2 abstract Hz 23.53 pmh=2310 pmh=2410 mag=2309 mag=2401
+Gulf 2003 W2917871957 sw03_173b type 1 abstract Hz 23.53 pmh=2408 mag=2408
+Gulf 2003 W7209038740 sw03_156a type 1 abstract Hz 23.53 pmh=2400
+Gulf 2003 W7209620623 sw03_162a type 2 abstract Hz 50 pmh=2407
+Gulf 2003 W7209839832 sw03_167a type 2 abstract Hz 50 pmh=2401
+Gulf 2003 W7210206056 sw03_164a type 2 abstract Hz 50 pmh=2409
+shared 2301 W2096525913=sw03_165b W7209589196=sw02_238b
+shared 2309 W2601445244=sw03_165a W7210176698=sw02_248a
+shared 2401 W2601445244=sw03_165a W7209839832=sw03_167a
+works, locations, unique handles, multi-work handles, Gulf 30 42 35 3 18
+Gulf 2003 counts by field type and original rate {'gulf': 18, ('2', '23.53'): 2, ('1', '23.53'): 2, ('2', '50'): 3}
