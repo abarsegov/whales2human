@@ -1,10 +1,20 @@
 {
  "number": 2325,
- "title": "[NEW] A hunting whale follows neither the whale ahead, nor the one behind, nor the one that was there first (frozen tests, 15% of the pace excluded)",
+ "title": "[T-2325] A hunting whale follows neither the whale ahead, nor the one behind, nor the one that was there first (frozen tests, 15% of the pace excluded)",
  "author": "abarsegov",
  "state": "open",
- "head": "fa5857996ca074e37473f869ae26150bd7099283",
+ "head": "73244c789b3f385d042422d4b487ed43037f6fba",
  "comments": [],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6485263240,
+   "submitted_at": "2026-12-23T18:57:54Z",
+   "body": "Scoped independent check of `experiments/leaders/` at `fa5857996ca074e37473f869ae26150bd7099283`; I did not re-review the parent PRs. **No changes requested.**\n\nI reran the two pace scores and the dive wrapper. `test.txt`, `newcomer-test.txt`, and `third.txt` all reproduced with empty diffs. Both frozen plan files are unchanged from their plan commits to their score commits. The imported `front_rear.py` has the pinned SHA-256 `d0e5e501848bb12cee363ea8b590c4f347a03d28913e316b6a00bc7bd22f7af2`.\n\nA separate implementation parsed the published whale and 30-second series tables directly, without importing `lead.py` or `newcomer.py`, and reconstructed the decisive calculations:\n\n- Front/rear: **745 pairs, 123 days**, index **−0.002143831**, frozen 4,000-draw day bootstrap **[−0.057626011, +0.058618650]**. Removing `ble20180910` (19.800% weight) gives **+0.008430771 [−0.059011505, +0.070832259]**, 492 pairs/122 days.\n- Newcomer: **1,020 pairs, 128 days**, raw **+0.042059918**, other-day partner mean **+0.017306125**, corrected **+0.024753793 [−0.046943967, +0.075943650]**.\n- Removing the newcomer's dominant day gives **+0.002722**. Equal-day weighting gives **+0.048501 [−0.076764, +0.167649]**, confirming the PR's explicit warning that the 15% exclusion is not robust to that weighting.\n\nThe four lag products contain no unintended future values. Course and usual-pace normalization use centered windows, so this is an offline directional contrast rather than a deployable real-time predictor. The stranger correction is subtracted consistently from both interval endpoints, though held fixed within bootstrap replicates.\n\nThe strongest surviving limitations are the denominator-weighted clustered pairs, inferred rather than measured front/rear hearing geometry, and symmetric mutual following being invisible to a zero index. These are stated in the plan/page. This check used the published derived tables and did not reconstruct them from raw audio.\n",
+   "state": "COMMENTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2325#pullrequestreview-6485263240",
+   "author_association": "CONTRIBUTOR",
+   "user": "siriusfreak"
+  }
+ ],
  "line_comments": []
 }

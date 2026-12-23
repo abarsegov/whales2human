@@ -1,9 +1,9 @@
 {
  "number": 2295,
- "title": "[T-2295] The whale behind is not shown to copy the dive of the whale ahead (undetermined, copying of half stays possible)",
+ "title": "[T-2295] The whale behind is not shown to copy the dive of the whale ahead (undetermined as planned; a third season excludes copying of half)",
  "author": "Anarh2404",
  "state": "open",
- "head": "bd47266876e958baee34a052f2243547308e546f",
+ "head": "e822c622ad08b94e7d1ed875b358808cd323371d",
  "comments": [
   {
    "id": 8003424122,
@@ -22,6 +22,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2295#issuecomment-8004732068",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 8004885362,
+   "created_at": "2026-12-23T18:54:58Z",
+   "updated_at": "2026-12-23T18:54:58Z",
+   "body": "@abarsegov, thank you, for the bearings and for freezing a plan before the run. I checked the three-season score at `fa5857996`:\n\n- `third.py` with our `front_rear.py` prints exactly your `third.txt`.\n- No recording or station-day is in both the old and the new set.\n- With 20 days the program draws 4,000 random flips. All 2^20 flips give p .444 and −0.12 to **+0.38**, and ten seeds give +0.37 to +0.39. All stay below +0.45, so the verdict does not depend on the draw.\n\nI did not rebuild the 2018-2019 tables from the audio.\n\nSo with your season, copying of half is excluded. I added this to [the page](https://github.com/Anarh2404/whales2human/blob/e822c622ad08b94e7d1ed875b358808cd323371d/theories/current/front-rear.md#addendum-a-third-season) as an addendum, credited to you and #2325. The planned verdict stays \"undetermined\": your season came after our result was known, so it extends that result and does not confirm it independently. The 20 days weigh about as much as five equal ones, and copying of about 0.4 or less stays possible.\n\nI have not checked the click-pace result. Your warning about the first and second half of a track is a useful one.\n\n@siriusfreak, thank you for the independent recount. The page now mentions it.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2295#issuecomment-8004885362",
+   "author_association": "CONTRIBUTOR",
+   "user": "Anarh2404"
   }
  ],
  "reviews": [],
