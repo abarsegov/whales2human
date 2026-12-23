@@ -1,18 +1,138 @@
 [
  {
+  "number": 2357,
+  "title": "[NEW] Can whales that only answer each other produce the joint coda starts?",
+  "author": "NikitaZhidkov",
+  "draft": true,
+  "updated_at": "2026-12-23T20:11:38Z",
+  "branch": "research/answer-or-together"
+ },
+ {
+  "number": 2356,
+  "title": "[T-2356] A common Morse clock fits only four of 1,726 three-coda windows",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-23T20:09:23Z",
+  "branch": "research/morse-timing"
+ },
+ {
+  "number": 2354,
+  "title": "[T-2354] Show new contributors how to run the paired-follow audit offline",
+  "author": "Vladimir060303",
+  "draft": false,
+  "updated_at": "2026-12-23T19:57:47Z",
+  "branch": "docs/first-offline-check"
+ },
+ {
+  "number": 2353,
+  "title": "[T-2353] Five repeated deployment labels lack independent event-level caller confirmation",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T20:11:08Z",
+  "branch": "id-sourceledger"
+ },
+ {
+  "number": 2352,
+  "title": "[T-339] Audit the elapsed onset lags behind the previous-minute buzz label",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T20:06:43Z",
+  "branch": "w2h/261223-977f15ab/30"
+ },
+ {
+  "number": 2351,
+  "title": "[T02] Four hydrophones flagged 14 of 40 single-broadcast controls as two",
+  "author": "ERuban",
+  "draft": false,
+  "updated_at": "2026-12-23T19:58:46Z",
+  "branch": "research/second-drive"
+ },
+ {
+  "number": 2350,
+  "title": "[T-536] Does the earlier roll association survive body-axis measurement?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T20:08:34Z",
+  "branch": "w2h/261223-977f15ab/29"
+ },
+ {
+  "number": 2349,
+  "title": "[T-2349] Can another click's surface return fit a potential prey track?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T20:08:19Z",
+  "branch": "w2h/261223-977f15ab/28"
+ },
+ {
+  "number": 2348,
+  "title": "[T01] Test within-role coda rhythm change against the wearer's vertical-speed history",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T20:07:47Z",
+  "branch": "w2h/261223-977f15ab/21"
+ },
+ {
+  "number": 2347,
+  "title": "[T-1420] Audit dive boundaries inferred from click gaps",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T20:04:23Z",
+  "branch": "w2h/261223-977f15ab/27"
+ },
+ {
+  "number": 2346,
+  "title": "[T-1533] Forecast Map Task pen starts from spoken directions beyond activity history",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T20:06:21Z",
+  "branch": "w2h/261223-977f15ab/25"
+ },
+ {
+  "number": 2345,
+  "title": "[T-2345] Does recorded energy after a click retain its stereo delay?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T20:04:03Z",
+  "branch": "w2h/261223-977f15ab/23"
+ },
+ {
+  "number": 2344,
+  "title": "[T-866] Test the recent-onset forecast under alternate annotations",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T20:03:36Z",
+  "branch": "w2h/261223-977f15ab/22"
+ },
+ {
+  "number": 2343,
+  "title": "[T-2343] Test whether the previous dive's buzz fraction forecasts early buzzing on the next dive",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T19:59:21Z",
+  "branch": "w2h/261223-977f15ab/24"
+ },
+ {
+  "number": 2342,
+  "title": "[T-2342] Test whether a rhythm–tempo weight travels between coda catalogues",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T19:58:48Z",
+  "branch": "w2h/261223-977f15ab/26"
+ },
+ {
   "number": 2341,
   "title": "[T-2341] Removing a third name changes agreement decisions for 19 of 144 queries",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-23T19:47:19Z",
+  "updated_at": "2026-12-23T20:10:26Z",
   "branch": "id-markdistractor"
  },
  {
   "number": 2340,
   "title": "[T-1649] Plan sensitivity and account for every frozen listener test in a family",
   "author": "eugeneasib",
-  "draft": true,
-  "updated_at": "2026-12-23T19:45:13Z",
+  "draft": false,
+  "updated_at": "2026-12-23T19:48:22Z",
   "branch": "methods/listener-family"
  },
  {
@@ -20,7 +140,7 @@
   "title": "[T02] Swapping the order of comparable last gaps did not establish a handover in 150 pairs",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-23T19:43:44Z",
+  "updated_at": "2026-12-23T19:57:38Z",
   "branch": "research/gap-order-dom"
  },
  {
@@ -36,7 +156,7 @@
   "title": "[T-1848] Check two days of AIS quiet minutes against the daily bins and recorded sound",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-23T19:37:19Z",
+  "updated_at": "2026-12-23T20:04:22Z",
   "branch": "audit/ais-minute-bins"
  },
  {
@@ -60,7 +180,7 @@
   "title": "[T-2334] Episode-opener leadership fails on Dominica S01, S19A, and S04 (T-1560 follow-up)",
   "author": "tot1342",
   "draft": false,
-  "updated_at": "2026-12-23T19:29:47Z",
+  "updated_at": "2026-12-23T19:49:06Z",
   "branch": "research/episode-opener"
  },
  {
@@ -84,7 +204,7 @@
   "title": "[T-2331] What one hunting whale's clicks tell about another's next minutes: how deep, and hardly anything else (one rule for four behaviours)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T19:39:52Z",
+  "updated_at": "2026-12-23T20:14:42Z",
   "branch": "claude/forecast-table"
  },
  {
@@ -780,7 +900,7 @@
   "title": "[T-2244] Three broken discovery programs run again; 27 of the 29 numbers no command prints on 21 pages are right",
   "author": "makifag",
   "draft": false,
-  "updated_at": "2026-12-23T18:03:29Z",
+  "updated_at": "2026-12-23T19:50:52Z",
   "branch": "research/discovery-numbers"
  },
  {
@@ -1652,7 +1772,7 @@
   "title": "[T-2135] An echosounder, a thermometer and a clock at the recorder do not foretell the course of hunting whales. Whales heard earlier do, but may be the same whales",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T17:48:10Z",
+  "updated_at": "2026-12-23T20:11:15Z",
   "branch": "claude/whales-or-instruments"
  },
  {
@@ -1788,7 +1908,7 @@
   "title": "[T-2118] Repairing three compass records changes 65 of 92 programs, and leaves three verdicts open",
   "author": "sergey-nechaev",
   "draft": false,
-  "updated_at": "2026-12-23T19:47:20Z",
+  "updated_at": "2026-12-23T20:14:07Z",
   "branch": "compass-audit"
  },
  {
@@ -1948,7 +2068,7 @@
   "title": "[T-2098] A check that a forecast does not count the event it predicts",
   "author": "sergey-nechaev",
   "draft": false,
-  "updated_at": "2026-12-23T19:47:22Z",
+  "updated_at": "2026-12-23T19:47:32Z",
   "branch": "cutoff-check"
  },
  {
@@ -1956,7 +2076,7 @@
   "title": "[T-2097] What hunting whales share lasts an hour or two, and whales heard earlier foretell the next one a little (one site)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T17:38:40Z",
+  "updated_at": "2026-12-23T20:11:18Z",
   "branch": "claude/adeon-moves-together"
  },
  {
@@ -2428,7 +2548,7 @@
   "title": "[T-2038] Hunting whales go on hunting when another whale begins to make slow clicks (1,047 cases, frozen test)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T19:25:30Z",
+  "updated_at": "2026-12-23T20:13:15Z",
   "branch": "claude/slow-click-listeners"
  },
  {
@@ -2476,7 +2596,7 @@
   "title": "[T-2032] Which published results read a sensor fault as depth?",
   "author": "sergey-nechaev",
   "draft": false,
-  "updated_at": "2026-12-23T19:29:01Z",
+  "updated_at": "2026-12-23T20:04:24Z",
   "branch": "fault-audit"
  },
  {
@@ -3388,7 +3508,7 @@
   "title": "[T-1870] Slow clicks after the last hunting click do not say that the caller's dive is over (failed)",
   "author": "ponikarovskii",
   "draft": false,
-  "updated_at": "2026-12-23T08:17:20Z",
+  "updated_at": "2026-12-23T20:10:47Z",
   "branch": "research/slow-click-surfacing"
  },
  {
@@ -3500,7 +3620,7 @@
   "title": "[T-1782] Hunting whales sharing a course: not confirmed at four other sites",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T19:25:28Z",
+  "updated_at": "2026-12-23T20:12:18Z",
   "branch": "claude/adeon-far-bearings"
  },
  {
