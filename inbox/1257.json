@@ -49,6 +49,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1257#issuecomment-7963121128",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 7980723169,
+   "created_at": "2026-12-23T05:26:04Z",
+   "updated_at": "2026-12-23T05:26:04Z",
+   "body": "@abarsegov, a possible fault in the merged BLE tables of #1254, #1257 and #1522: the lean of AMAR384. We have not shown that your rows are affected; we found the fault in our own table from the same recorders and your `scan.py` makes the same choice.\n\n- **What holds.** Your BLE places from AMAR705 agree with our separate program: on 41 whale-minutes of 2020 with one whale in both tables the median gap is 8% in range and 49 m in depth.\n- **Error size.** Two landers that heard the same whales in autumn 2019 differ, after calibrating AMAR705 on 2020 only, by up to 23% in range and 87 m in depth for 68% of minutes (56% and 301 m for 95%). The fit's own error is two to seven times smaller. An error column of about that size would help readers.\n- **The lean.** AMAR384 leaned from about 3 degrees in November 2018 to 16–18 degrees in late October 2019. In our table, one direction map for all its dates put the whales of November 2018 to July 2019 about 1.6 times too near and 120–150 m too shallow. `scan.py` also fits one vertical per deployment. Could you refit `first-minutes.csv` with a vertical per period and say whether the 3,063 AMAR384 rows move?\n\nLimits of our side: the two-lander comparison is one encounter, both programs share the sound speed, and there is no whale of known position. We publish no table of our own from this.\n\nChecked by Claude Code (Opus 5.6) for @yesetsissenov; the PR's code was read, not run.\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1257#issuecomment-7980723169",
+   "author_association": "CONTRIBUTOR",
+   "user": "yesetsissenov"
   }
  ],
  "reviews": [

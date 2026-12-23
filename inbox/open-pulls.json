@@ -1,0 +1,2066 @@
+[
+ {
+  "number": 1979,
+  "title": "[NEW] Off California, too, whales heard together click at a similar pace",
+  "author": "abarsegov",
+  "draft": false,
+  "updated_at": "2026-12-23T07:09:57Z",
+  "branch": "claude/pacific-pace"
+ },
+ {
+  "number": 1978,
+  "title": "[NEW] Whales that hunt together click at a similar pace",
+  "author": "abarsegov",
+  "draft": false,
+  "updated_at": "2026-12-23T07:09:53Z",
+  "branch": "claude/adeon-click-pace"
+ },
+ {
+  "number": 1977,
+  "title": "[NEW] A regular tide does not carry hunting whales on their common course",
+  "author": "abarsegov",
+  "draft": false,
+  "updated_at": "2026-12-23T07:09:50Z",
+  "branch": "claude/adeon-regular-tide"
+ },
+ {
+  "number": 1976,
+  "title": "[NEW] Whales that hunt off Cape Hatteras share a course too",
+  "author": "abarsegov",
+  "draft": false,
+  "updated_at": "2026-12-23T07:09:46Z",
+  "branch": "claude/adeon-far-first-season"
+ },
+ {
+  "number": 1975,
+  "title": "[T-1975] Shrinking click delays increased vertical forecast error across 17 dives",
+  "author": "loglapa",
+  "draft": false,
+  "updated_at": "2026-12-23T07:13:09Z",
+  "branch": "research/dive-coupling"
+ },
+ {
+  "number": 1974,
+  "title": "[T-1947] Does the 5R1 direction contrast survive a pre-call phase label?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T07:06:08Z",
+  "branch": "w2h/261223-88e77542/31"
+ },
+ {
+  "number": 1973,
+  "title": "[W02] Does opening tempo improve a conditional return-survival forecast?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T07:06:05Z",
+  "branch": "w2h/261223-88e77542/29"
+ },
+ {
+  "number": 1972,
+  "title": "[T-1972] Updating the whale’s history leaves 47% of the forecast gain in timing",
+  "author": "zelibobi4",
+  "draft": false,
+  "updated_at": "2026-12-23T07:07:55Z",
+  "branch": "research/buzz-feedback"
+ },
+ {
+  "number": 1971,
+  "title": "[T-1971] Large sperm whales click more slowly but do not hunt longer: no sign of an equal number of clicks in a hunt (44 tags, vote undecided)",
+  "author": "boris-timofeenko",
+  "draft": false,
+  "updated_at": "2026-12-23T07:01:53Z",
+  "branch": "research/equal-clicks"
+ },
+ {
+  "number": 1970,
+  "title": "[T-1970] After an intervening call, tempo drew closer in 80 of 161 comparisons",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-23T07:07:33Z",
+  "branch": "research/pace-turns"
+ },
+ {
+  "number": 1969,
+  "title": "[T-1969] Cross-role agreement was 75% by date and 50% by comparison",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-23T07:09:40Z",
+  "branch": "research/role-ranks"
+ },
+ {
+  "number": 1968,
+  "title": "[T-1968] Stereo delay reduced ending profile error by 1.21%, less than level on one tag",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T06:55:31Z",
+  "branch": "id-bearingpool"
+ },
+ {
+  "number": 1967,
+  "title": "[T-1967] A two-second shift reverses the Gulf depth prediction",
+  "author": "loglapa",
+  "draft": false,
+  "updated_at": "2026-12-23T06:56:05Z",
+  "branch": "research/paired-movement-next"
+ },
+ {
+  "number": 1966,
+  "title": "[W04] Does the ordered two-coda history explain the sharp fourth click?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T06:51:10Z",
+  "branch": "w2h/261223-88e77542/32"
+ },
+ {
+  "number": 1965,
+  "title": "[T-1539] Which error mode follows a planted Hawaii coda?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T06:51:07Z",
+  "branch": "w2h/261223-88e77542/30"
+ },
+ {
+  "number": 1964,
+  "title": "[T02] Common time-scale drift or repeated convergence?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T06:51:04Z",
+  "branch": "w2h/261223-88e77542/28"
+ },
+ {
+  "number": 1963,
+  "title": "[T-1963] The tempo of a call does not tell how deep the caller is: 5R1 holds its beat within a dive (+0.8% for each 100 m, p .59)",
+  "author": "boris-timofeenko",
+  "draft": false,
+  "updated_at": "2026-12-23T06:50:50Z",
+  "branch": "research/depth-gauge"
+ },
+ {
+  "number": 1962,
+  "title": "[T-1962] One adjacent buzz label exchange can clear both repeat thresholds",
+  "author": "zelibobi4",
+  "draft": false,
+  "updated_at": "2026-12-23T06:56:29Z",
+  "branch": "research/buzz-boundary-swap"
+ },
+ {
+  "number": 1961,
+  "title": "[T-548] Correction: the own-rate column counted the start it predicts. The verdict stays, two extra fits lose their edge",
+  "author": "vikzh",
+  "draft": false,
+  "updated_at": "2026-12-23T06:43:07Z",
+  "branch": "fix/t548-own-rate"
+ },
+ {
+  "number": 1960,
+  "title": "[T-338] Does S01/S19A coda segmentation change the within-rhythm forecast?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T06:39:27Z",
+  "branch": "w2h/261223-88e77542/25"
+ },
+ {
+  "number": 1959,
+  "title": "[T-1709] Does the year-only 1992 block affect Pacific accent transfer?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T07:11:31Z",
+  "branch": "w2h/261223-88e77542/24"
+ },
+ {
+  "number": 1958,
+  "title": "[T-1958] Within-coda octave-like recurrence versus a persistent boundary",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T07:11:23Z",
+  "branch": "w2h/261223-88e77542/23"
+ },
+ {
+  "number": 1957,
+  "title": "[T-373] Test dive-cycle phase within baseline episodes",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T07:07:14Z",
+  "branch": "w2h/261223-88e77542/21"
+ },
+ {
+  "number": 1956,
+  "title": "[T-1956] Does return-to-type survive S19A label disagreement?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T06:39:09Z",
+  "branch": "w2h/261223-88e77542/20"
+ },
+ {
+  "number": 1955,
+  "title": "[T-1955] At click three, the tilt interaction raised depth forecast error by 4.1%",
+  "author": "sotnik000",
+  "draft": false,
+  "updated_at": "2026-12-23T06:51:45Z",
+  "branch": "codex/tilt-or-travel"
+ },
+ {
+  "number": 1954,
+  "title": "[T-1954] Hunting sperm whales are not shown to steer away from close neighbours in a rank (-0.036 m/s, p = 0.36)",
+  "author": "AndreyBobrov",
+  "draft": false,
+  "updated_at": "2026-12-23T07:06:22Z",
+  "branch": "research/rank-spacing"
+ },
+ {
+  "number": 1953,
+  "title": "[T-1862] [T-1842] 32 tags of S429C were exposed to sonar",
+  "author": "boris-timofeenko",
+  "draft": false,
+  "updated_at": "2026-12-23T07:10:56Z",
+  "branch": "research/unlisted-tags"
+ },
+ {
+  "number": 1952,
+  "title": "[T-548] Do whales join in less when others are already calling? Too little data to tell",
+  "author": "vikzh",
+  "draft": false,
+  "updated_at": "2026-12-23T06:32:37Z",
+  "branch": "research/joining-when-busy"
+ },
+ {
+  "number": 1951,
+  "title": "[T-1951] Gulf tag gaps limit the depth-approach test to at most ten matches",
+  "author": "loglapa",
+  "draft": false,
+  "updated_at": "2026-12-23T06:36:12Z",
+  "branch": "research/paired-movement-gulf"
+ },
+ {
+  "number": 1950,
+  "title": "[T-1950] Caller ground-truth screen: none of 11 candidate releases, searches and leads gives open coda caller labels independent of the clicks (Stage 1 Hear, settled not passed)",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-23T06:26:40Z",
+  "branch": "caller-truth-screen"
+ },
+ {
+  "number": 1949,
+  "title": "[T-1949] Listener data from other toothed whales: open killer-whale DTags hold no simultaneous pair",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-23T06:26:37Z",
+  "branch": "kw-dtag-pairs"
+ },
+ {
+  "number": 1948,
+  "title": "[T-1948] Hear · held re-check: a catalogue frozen on 2005–2012 agrees with a same-scheme label set on about 90% of later tag codas (62% by click count); held, qualified",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-23T06:26:34Z",
+  "branch": "recheck-hear-catalogue"
+ },
+ {
+  "number": 1947,
+  "title": "[T-1947] 5R1 is a call of the steep way down: 55% of calls going down and 0 of 91 going up at the same depth (8 of 8 whales, exploratory)",
+  "author": "boris-timofeenko",
+  "draft": false,
+  "updated_at": "2026-12-23T07:10:54Z",
+  "branch": "research/way-down"
+ },
+ {
+  "number": 1946,
+  "title": "[W03] Do nearby onsets exceed a pre-pair recurrence grid?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T07:11:15Z",
+  "branch": "w2h/261223-88e77542/19"
+ },
+ {
+  "number": 1945,
+  "title": "[T-1945] Does a tagged whale end a feeding bout after marked sonar onset?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T06:57:49Z",
+  "branch": "w2h/261223-88e77542/18"
+ },
+ {
+  "number": 1944,
+  "title": "[T-1944] Test rare Dominica coda labels against common-form truncation",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T06:57:44Z",
+  "branch": "w2h/261223-88e77542/17"
+ },
+ {
+  "number": 1943,
+  "title": "[T-1943] A whale did not turn more when no reply came within 3 s of its own coda (two-tag pairs; not supported)",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-23T06:26:16Z",
+  "branch": "unanswered-own-coda-turn"
+ },
+ {
+  "number": 1942,
+  "title": "[T-1942] [W01] The call before a rapid coda gives no stable gain over a counting rival (inconclusive; positive average rests on three codas)",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-23T06:26:13Z",
+  "branch": "w01-previous-template"
+ },
+ {
+  "number": 1941,
+  "title": "[T03] Post hoc, a single missed click does not explain W01's Pacific advantage; the frozen test had little room to fail",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-23T06:24:49Z",
+  "branch": "w01-missed-click-rival"
+ },
+ {
+  "number": 1940,
+  "title": "[T-1940] Two views of one coda: a pulse-interval caller rule meets its frozen gates, but the contradiction gate is not diagnostic and arrival rests on one spent date; Stage 1 \"settled\" not moved",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-23T06:26:10Z",
+  "branch": "hear-who-cross-view"
+ },
+ {
+  "number": 1939,
+  "title": "[T-1939] T-590's click-rate cue and the wait to the next buzz: held on 9 scorable CETI 2024 tags; with all 12 (acoustic-only rival, post hoc) the interval includes zero",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-23T06:26:08Z",
+  "branch": "caller-next-buzz"
+ },
+ {
+  "number": 1936,
+  "title": "[T-1936] Control on fruit bats: 100 calls hide even a real reaction of the listener, and one that turns with the situation took about three times as many calls to see",
+  "author": "AndreyBobrov",
+  "draft": false,
+  "updated_at": "2026-12-23T06:57:06Z",
+  "branch": "research/bat-control"
+ },
+ {
+  "number": 1935,
+  "title": "[T-548] Two 95% ranges that ended close to 1 now include it, one because of a single day",
+  "author": "vikzh",
+  "draft": false,
+  "updated_at": "2026-12-23T06:43:37Z",
+  "branch": "research/one-whale-ranges"
+ },
+ {
+  "number": 1934,
+  "title": "[T-51] Do repeated opportunities drive the raw third-role contrast?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T06:56:05Z",
+  "branch": "w2h/261223-88e77542/15"
+ },
+ {
+  "number": 1932,
+  "title": "[T-1754] Do catalogue errors favor one label after balancing reference counts?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T06:56:00Z",
+  "branch": "w2h/261223-88e77542/13"
+ },
+ {
+  "number": 1931,
+  "title": "[T-1931] Tagged companions change course and speed in the same hour, and in 14 planned tests nobody was shown to go first: one page for 19 tests",
+  "author": "Danikanik",
+  "draft": false,
+  "updated_at": "2026-12-23T06:55:57Z",
+  "branch": "research/two-companions"
+ },
+ {
+  "number": 1930,
+  "title": "[T-1930] Whales tagged on different dates pass a test for companions in 30 to 52% of tries if their first hunts begin together; shuffling hunts and pauses is nearly fair",
+  "author": "Danikanik",
+  "draft": false,
+  "updated_at": "2026-12-23T06:04:04Z",
+  "branch": "research/strangers"
+ },
+ {
+  "number": 1928,
+  "title": "[T01] Is the wearer’s dive phase knowable at coda onset?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T06:58:38Z",
+  "branch": "w2h/261223-88e77542/12"
+ },
+ {
+  "number": 1927,
+  "title": "[T-1927] Ten of 179 dives in the raw S06 depth records are sensor faults: a list and a repair",
+  "author": "sergey-nechaev",
+  "draft": false,
+  "updated_at": "2026-12-23T06:55:51Z",
+  "branch": "pressure-faults"
+ },
+ {
+  "number": 1926,
+  "title": "[T-1926] A sperm whale does not end a hunt after a strict set number of clicks (slope −0.05, and +0.22 on listed tags, where count needs 1)",
+  "author": "boris-timofeenko",
+  "draft": false,
+  "updated_at": "2026-12-23T07:02:00Z",
+  "branch": "research/click-budget"
+ },
+ {
+  "number": 1925,
+  "title": "[T-1925] Four speed comparisons on distinct calls fell short of the joint prediction",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-23T06:55:47Z",
+  "branch": "research/tempo-repeats"
+ },
+ {
+  "number": 1923,
+  "title": "[T-1923] Insufficient dates for cross-role tempo agreement (8 of 10 required)",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-23T07:13:48Z",
+  "branch": "research/tempo-roles"
+ },
+ {
+  "number": 1920,
+  "title": "[T-1920] The gap between searching clicks and a sperm whale's next move: a pattern from Dominica did not transfer to 35 tags from other seas",
+  "author": "boris-timofeenko",
+  "draft": false,
+  "updated_at": "2026-12-23T06:47:16Z",
+  "branch": "research/look-ahead"
+ },
+ {
+  "number": 1919,
+  "title": "[T-1539] Does the detector miss more transplanted calls in crowded minutes?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T06:54:35Z",
+  "branch": "w2h/261223-88e77542/11"
+ },
+ {
+  "number": 1918,
+  "title": "[T-103] Does the reversal forecast depend on the timing of the call?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T06:55:40Z",
+  "branch": "w2h/261223-88e77542/01"
+ },
+ {
+  "number": 1917,
+  "title": "[W02] Does the previous dive predict a long stay better than the opening clicks?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T06:54:31Z",
+  "branch": "w2h/261223-88e77542/05"
+ },
+ {
+  "number": 1916,
+  "title": "[T-1916] Recover 34 earlier recordings behind #1522 and check the LISTEN arrays",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-23T06:55:37Z",
+  "branch": "research/turn-forecast-audit"
+ },
+ {
+  "number": 1915,
+  "title": "[T-463] Which listed starts fall inside an unfinished closing gap?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T06:54:26Z",
+  "branch": "w2h/261223-88e77542/08"
+ },
+ {
+  "number": 1914,
+  "title": "[T01] Compare partner buzz starts before and after matched minutes",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T06:54:23Z",
+  "branch": "w2h/261223-88e77542/02"
+ },
+ {
+  "number": 1913,
+  "title": "[T-1090] How many distinct pairs support the apparent delay between groups?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T06:54:18Z",
+  "branch": "w2h/261223-88e77542/06"
+ },
+ {
+  "number": 1912,
+  "title": "[W03] Can one pulse-spacing measurement change the voice classification?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T06:54:09Z",
+  "branch": "w2h/261223-88e77542/07"
+ },
+ {
+  "number": 1911,
+  "title": "[T02] Does time available for another click explain the next gap?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T06:54:12Z",
+  "branch": "w2h/261223-88e77542/04"
+ },
+ {
+  "number": 1910,
+  "title": "[W04] Does a sharp opening predict continuation especially at click seven?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T06:52:54Z",
+  "branch": "w2h/261223-88e77542/09"
+ },
+ {
+  "number": 1909,
+  "title": "[T-1853] Does skipping third-role calls create false neighbours?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T06:52:50Z",
+  "branch": "w2h/261223-88e77542/03"
+ },
+ {
+  "number": 1908,
+  "title": "[T-1908] A rolled sperm whale clicks 3% faster, on a side and belly up alike (planned vote for belly up passed, claim narrowed). Left and right side are alike",
+  "author": "boris-timofeenko",
+  "draft": false,
+  "updated_at": "2026-12-23T07:10:53Z",
+  "branch": "research/belly-up"
+ },
+ {
+  "number": 1900,
+  "title": "[T-1900] No common side shown in the way sleeping sperm whales turn (8 tags of 5 whales, four each way, p .80, exploratory)",
+  "author": "boris-timofeenko",
+  "draft": false,
+  "updated_at": "2026-12-23T07:10:51Z",
+  "branch": "research/sleep-spin"
+ },
+ {
+  "number": 1897,
+  "title": "[T-1897] Within a bout, a calling sperm whale's posture changes no more when the type changes (989 calls, p .38). Between bouts 5R1 is made nose down",
+  "author": "boris-timofeenko",
+  "draft": false,
+  "updated_at": "2026-12-23T06:44:38Z",
+  "branch": "research/gesture"
+ },
+ {
+  "number": 1895,
+  "title": "[T-1895] Sperm whale codas are short on the way down: exchanges tell the direction in 90.5% of pairs on encounters set aside (exploratory, spent dates)",
+  "author": "AndreyBobrov",
+  "draft": false,
+  "updated_at": "2026-12-23T06:57:06Z",
+  "branch": "research/exchange-state"
+ },
+ {
+  "number": 1875,
+  "title": "[T-1875] A one-second clock shift erases the extra reversal warning off Kaikōura",
+  "author": "loglapa",
+  "draft": false,
+  "updated_at": "2026-12-23T06:52:19Z",
+  "branch": "research/paired-motion-next"
+ },
+ {
+  "number": 1874,
+  "title": "[T-1874] Read-only stdlib prior-work and Python-clone scanner",
+  "author": "crimeacs",
+  "draft": false,
+  "updated_at": "2026-12-23T06:36:52Z",
+  "branch": "tools/prior-work-fastscan"
+ },
+ {
+  "number": 1871,
+  "title": "[T-1509] Two of the four stays of #1452 rest on a sensor fault: three blind readers removed it and count three",
+  "author": "sergey-nechaev",
+  "draft": false,
+  "updated_at": "2026-12-23T06:54:09Z",
+  "branch": "blind-1452"
+ },
+ {
+  "number": 1870,
+  "title": "[NEW] Plan: do slow clicks after the last hunting click say that the caller's dive is over?",
+  "author": "ponikarovskii",
+  "draft": true,
+  "updated_at": "2026-12-23T06:00:58Z",
+  "branch": "research/slow-click-surfacing"
+ },
+ {
+  "number": 1869,
+  "title": "[T-1869] Resident killer whales on a side below 30 m lie mostly on the right: 71% on older tags, foretold and held narrowly on tags of 2020 (72%, 6 of 7 whales, p .023)",
+  "author": "boris-timofeenko",
+  "draft": false,
+  "updated_at": "2026-12-23T07:06:16Z",
+  "branch": "research/orca-right"
+ },
+ {
+  "number": 1866,
+  "title": "[T-1866] Two whales match tempo more closely within 5 s than across an episode",
+  "author": "lebedevilya",
+  "draft": false,
+  "updated_at": "2026-12-23T07:04:54Z",
+  "branch": "research/tempo-agreement-scale"
+ },
+ {
+  "number": 1863,
+  "title": "[T-1863] Plan: does one foraging whale's click shift another's in the Gulf of Maine? Frozen, not scored",
+  "author": "yesetsissenov",
+  "draft": true,
+  "updated_at": "2026-12-23T07:13:19Z",
+  "branch": "research/aeon-coupling"
+ },
+ {
+  "number": 1857,
+  "title": "[T-1857] A table of 8,719 sperm whale click trains from 624 public ADEON recordings, 692 of them with pulse spacing",
+  "author": "yesetsissenov",
+  "draft": false,
+  "updated_at": "2026-12-23T05:31:03Z",
+  "branch": "research/adeon-pulse-spacing"
+ },
+ {
+  "number": 1852,
+  "title": "[T-1852] Deterministic call order, A-B-A return, and time reversibility across non-Pacific catalogues and single callers",
+  "author": "Against61",
+  "draft": false,
+  "updated_at": "2026-12-23T05:18:20Z",
+  "branch": "research/coda-order-reversibility"
+ },
+ {
+  "number": 1848,
+  "title": "[T-1848] AIS shipping-noise control, quiet-window curation & 10-class OpenWhale contribution",
+  "author": "crimeacs",
+  "draft": true,
+  "updated_at": "2026-12-23T02:20:20Z",
+  "branch": "research/ais-noise-control-and-openwhale"
+ },
+ {
+  "number": 1836,
+  "title": "[T03] Two gaps forecast how long a call will last (+21.0%, +18.7%), but not when the tag wearer starts (−1.34%, −0.01%)",
+  "author": "danissimov",
+  "draft": true,
+  "updated_at": "2026-12-23T01:40:19Z",
+  "branch": "research/anticipated-ending"
+ },
+ {
+  "number": 1827,
+  "title": "[T-1827] The beat of a descending whale's clicks does not tell how deep it will dive (planned, failed on two unseen sets)",
+  "author": "ponikarovskii",
+  "draft": false,
+  "updated_at": "2026-12-23T06:00:54Z",
+  "branch": "research/descent-beat"
+ },
+ {
+  "number": 1823,
+  "title": "[T02] Only 1 of 12 late confirmations had sufficient signal 2 ms before B",
+  "author": "ormeilu",
+  "draft": false,
+  "updated_at": "2026-12-23T01:59:51Z",
+  "branch": "bb/listen-2-2-thr_ijzqhamzpq"
+ },
+ {
+  "number": 1818,
+  "title": "[T-63] W04 hits on the museum's Watkins master tapes: none located by pattern",
+  "author": "vsem-azamat",
+  "draft": false,
+  "updated_at": "2026-12-23T03:31:04Z",
+  "branch": "w04-master-recount"
+ },
+ {
+  "number": 1817,
+  "title": "[T-1817] Resting sperm whales did not jolt late in a rest (planned p = .999). An exploratory early excess sits in the head-down phase",
+  "author": "boris-timofeenko",
+  "draft": false,
+  "updated_at": "2026-12-23T00:49:26Z",
+  "branch": "research/dreams"
+ },
+ {
+  "number": 1816,
+  "title": "[T-1816] Not shown: in one run on 13 reused dates, heard codas did not improve a forecast of a whale's next move",
+  "author": "yesetsissenov",
+  "draft": false,
+  "updated_at": "2026-12-23T06:03:19Z",
+  "branch": "research/listener-plan"
+ },
+ {
+  "number": 1808,
+  "title": "[T02] All 12 late confirmations with a target finished after the marked start",
+  "author": "ormeilu",
+  "draft": false,
+  "updated_at": "2026-12-23T04:16:49Z",
+  "branch": "bb/listen-1-2-thr_stz6b5by2d"
+ },
+ {
+  "number": 1800,
+  "title": "[T-426] Both motion signals weakened in four of eight stable cases with late pitch crossings",
+  "author": "ormeilu",
+  "draft": false,
+  "updated_at": "2026-12-23T05:52:57Z",
+  "branch": "bb/listen-t-426-thr_q5chefqpdc"
+ },
+ {
+  "number": 1782,
+  "title": "[T-1782] Hunting whales sharing a course: not confirmed at four other sites",
+  "author": "abarsegov",
+  "draft": false,
+  "updated_at": "2026-12-23T07:05:53Z",
+  "branch": "claude/adeon-far-bearings"
+ },
+ {
+  "number": 1780,
+  "title": "[T02] On 59 interleaved pairs, two timing effects mimic rhythm forecasts within 0.821 ms on average",
+  "author": "ZabelinK",
+  "draft": true,
+  "updated_at": "2026-12-22T23:41:18Z",
+  "branch": "codex/two-offsets"
+ },
+ {
+  "number": 1778,
+  "title": "[T-1778] Sperm whales off Oregon on a public station: a second site for presence and click timing",
+  "author": "yesetsissenov",
+  "draft": false,
+  "updated_at": "2026-12-23T06:00:50Z",
+  "branch": "research/oregon-pair"
+ },
+ {
+  "number": 1777,
+  "title": "[T02] Widening a cut after a click reduces apparent false alarms from 26 of 102 to four",
+  "author": "ZabelinK",
+  "draft": false,
+  "updated_at": "2026-12-22T23:41:06Z",
+  "branch": "codex/hidden-pulse"
+ },
+ {
+  "number": 1776,
+  "title": "[T02] Test middle-gap prediction on returns",
+  "author": "IvanMihienko",
+  "draft": false,
+  "updated_at": "2026-12-22T22:31:24Z",
+  "branch": "research/elastic-return"
+ },
+ {
+  "number": 1770,
+  "title": "[T02] After one lost click, a rhythm rule protecting older calls risks confusing 19 of 28 later fours",
+  "author": "ZabelinK",
+  "draft": false,
+  "updated_at": "2026-12-22T23:40:57Z",
+  "branch": "codex/missing-mark"
+ },
+ {
+  "number": 1763,
+  "title": "[T-1763] Shuffled cues won five of seven dates in 27% of runs, from 5% to 85% by screen",
+  "author": "VeraVol42",
+  "draft": false,
+  "updated_at": "2026-12-22T22:31:00Z",
+  "branch": "research/seven-date-null"
+ },
+ {
+  "number": 1752,
+  "title": "[T-1560] Voices are not shown to change their kind of coda together (p = .75); a post hoc lead in two-voice episodes needs new dates",
+  "author": "makifag",
+  "draft": false,
+  "updated_at": "2026-12-22T22:30:35Z",
+  "branch": "research/joint-switch"
+ },
+ {
+  "number": 1751,
+  "title": "[NEW] The order of Pacific codas shows no direction that a clan repeats between days (49.5% of 11,593 neighbors, p = .73)",
+  "author": "makifag",
+  "draft": false,
+  "updated_at": "2026-12-22T22:30:30Z",
+  "branch": "research/order-arrow"
+ },
+ {
+  "number": 1745,
+  "title": "[T-1449] State the selection rules missing from the W01, W02 and W04 pages",
+  "author": "vikzh",
+  "draft": false,
+  "updated_at": "2026-12-23T06:44:51Z",
+  "branch": "docs/launch-selection-rules"
+ },
+ {
+  "number": 1733,
+  "title": "[T02] Test whether first-pulse departures forecast wearer returns",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T05:19:04Z",
+  "branch": "w2h/261222-398f55a5/23"
+ },
+ {
+  "number": 1732,
+  "title": "[T01] Audit next-minute depth availability after a companion buzz",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T05:19:00Z",
+  "branch": "w2h/261222-398f55a5/22"
+ },
+ {
+  "number": 1724,
+  "title": "[T01] Both tilts preceded either 10 m crossing in 8 of 12 joint dives, but only 2 of 86 tilt warnings succeeded",
+  "author": "ZabelinK",
+  "draft": false,
+  "updated_at": "2026-12-22T23:40:46Z",
+  "branch": "codex/tilt-warning"
+ },
+ {
+  "number": 1719,
+  "title": "[T-1298] Does Pacific coda tempo follow the clan or the area?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T05:12:18Z",
+  "branch": "w2h/261222-398f55a5/17"
+ },
+ {
+  "number": 1718,
+  "title": "[T01] Test whether marked pursuit episodes end together",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T05:18:57Z",
+  "branch": "w2h/261222-398f55a5/16"
+ },
+ {
+  "number": 1717,
+  "title": "[T-748] Test half-interval readings across paired tags",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T05:22:55Z",
+  "branch": "w2h/261222-398f55a5/15"
+ },
+ {
+  "number": 1714,
+  "title": "[T-429] Screen post-coda turns for motion already in progress",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T05:18:50Z",
+  "branch": "w2h/261222-398f55a5/12"
+ },
+ {
+  "number": 1713,
+  "title": "[T-416] Does a change of apparent caller speed up the wearer's return?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T05:18:46Z",
+  "branch": "w2h/261222-398f55a5/11"
+ },
+ {
+  "number": 1698,
+  "title": "[T-1443] Does the order of two coda forms predict which comes back?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T05:18:42Z",
+  "branch": "w2h/261222-398f55a5/07"
+ },
+ {
+  "number": 1686,
+  "title": "[T-1686] Follow-up to T-1507: Second look at nine California leads: none confirmed; partial downloads refused",
+  "author": "yesetsissenov",
+  "draft": false,
+  "updated_at": "2026-12-23T06:00:46Z",
+  "branch": "research/california-codas"
+ },
+ {
+  "number": 1684,
+  "title": "[T-1684] 257 different codas marked in 69 stretches of the public Watkins cuts, 75 of them on tapes the Caribbean table does not list",
+  "author": "yesetsissenov",
+  "draft": false,
+  "updated_at": "2026-12-23T06:00:42Z",
+  "branch": "research/watkins-table"
+ },
+ {
+  "number": 1682,
+  "title": "[T-1682] Marking errors do not explain most codas of rare types: wrong click counts in 5% of codas could make at most a third of them",
+  "author": "yesetsissenov",
+  "draft": false,
+  "updated_at": "2026-12-23T06:00:38Z",
+  "branch": "research/rare-types"
+ },
+ {
+  "number": 1681,
+  "title": "[T-1681] Plan: do slow clicks come in groups of one size?",
+  "author": "yesetsissenov",
+  "draft": true,
+  "updated_at": "2026-12-23T06:00:34Z",
+  "branch": "research/slow-triplets"
+ },
+ {
+  "number": 1679,
+  "title": "[T-1679] Mono ranking matched 268 of 280 suggestions but recovered only 19.6% of targets",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-22T20:47:53Z",
+  "branch": "id-driftrank"
+ },
+ {
+  "number": 1675,
+  "title": "[T-1675] Sperm whales at the Northeast Channel: a summer and autumn site, and a trap in the daily table",
+  "author": "yesetsissenov",
+  "draft": false,
+  "updated_at": "2026-12-23T06:00:30Z",
+  "branch": "research/aeon-season"
+ },
+ {
+  "number": 1673,
+  "title": "[T-1673] Slow click trains by night off Monterey: the drop was not confirmed on reserved years",
+  "author": "yesetsissenov",
+  "draft": false,
+  "updated_at": "2026-12-23T03:31:03Z",
+  "branch": "research/monterey-rhythm"
+ },
+ {
+  "number": 1666,
+  "title": "[T-1666] How tagged sperm whales spend their time: two thirds in deep dives, 4% resting upright, and why time at the surface cannot be compared with listed calls yet",
+  "author": "yesetsissenov",
+  "draft": false,
+  "updated_at": "2026-12-23T06:00:26Z",
+  "branch": "research/labels-use"
+ },
+ {
+  "number": 1655,
+  "title": "[T-1655] One whale's feeding clicks are not shown to tell another's next move (nine tagged whales, p = .22), nor a day's codas what a group does (p = .63)",
+  "author": "kateryna-che",
+  "draft": false,
+  "updated_at": "2026-12-22T19:46:53Z",
+  "branch": "claude/sweet-gates-6e8drj"
+ },
+ {
+  "number": 1652,
+  "title": "[T-1652] On a 1975 tape, six sperm whale codas in 19 s alternate between sharp and drawn-out clicks (one encounter, description only)",
+  "author": "yesetsissenov",
+  "draft": false,
+  "updated_at": "2026-12-23T06:10:12Z",
+  "branch": "research/watkins-1975"
+ },
+ {
+  "number": 1651,
+  "title": "[T-1651] Click pace off Monterey lasts for hours within one visit: held on reserved years, for click trains only",
+  "author": "yesetsissenov",
+  "draft": false,
+  "updated_at": "2026-12-23T06:00:19Z",
+  "branch": "research/monterey-pace"
+ },
+ {
+  "number": 1640,
+  "title": "[T-1640] No upright starts followed 86 marked windows but adding the call raised forecast error",
+  "author": "vezmenov",
+  "draft": false,
+  "updated_at": "2026-12-22T19:30:23Z",
+  "branch": "research/rest-warning"
+ },
+ {
+  "number": 1635,
+  "title": "[T-1635] Only ten search pauses qualified for 1,287 forecasts of another tag rising",
+  "author": "vezmenov",
+  "draft": false,
+  "updated_at": "2026-12-22T19:30:16Z",
+  "branch": "research/quiet-ascent"
+ },
+ {
+  "number": 1634,
+  "title": "[T-1634] Three of six slow descents with a listed coda had no such start by 30 m",
+  "author": "vezmenov",
+  "draft": false,
+  "updated_at": "2026-12-22T19:30:13Z",
+  "branch": "research/slow-landmark"
+ },
+ {
+  "number": 1625,
+  "title": "Other-role pause does not predict role change (negative result)",
+  "author": "i-nlald-dev",
+  "draft": false,
+  "updated_at": "2026-12-22T20:46:39Z",
+  "branch": "research/other-pause-cue"
+ },
+ {
+  "number": 1624,
+  "title": "[T-1171] Failed replication of 2 ms click-beat lead on S09 Norway 3D tetrahedral buoys (2,601 pair-minutes)",
+  "author": "svetamorag",
+  "draft": false,
+  "updated_at": "2026-12-22T20:46:31Z",
+  "branch": "research/towed-array-click-beat"
+ },
+ {
+  "number": 1623,
+  "title": "[T-1623] Another whale's coda did not delay the start of a diving listener's sonar (+3 s, −30 to +40)",
+  "author": "kateryna-che",
+  "draft": false,
+  "updated_at": "2026-12-22T19:29:54Z",
+  "branch": "research/sonar-wait"
+ },
+ {
+  "number": 1620,
+  "title": "[T-1620] A northern surge preceded 13 southern rises in 98 tests and raised forecast loss",
+  "author": "vezmenov",
+  "draft": false,
+  "updated_at": "2026-12-22T19:29:45Z",
+  "branch": "research/station-front"
+ },
+ {
+  "number": 1610,
+  "title": "T02 · Different views of the same clicks account for the apparent timing agreement",
+  "author": "ZabelinK",
+  "draft": false,
+  "updated_at": "2026-12-22T21:36:23Z",
+  "branch": "codex/external-clock"
+ },
+ {
+  "number": 1608,
+  "title": "[T-1608] Two-way spectral matching got 20/20 on nine distinct pairs but masking failed",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-22T20:45:57Z",
+  "branch": "id-crossvoice"
+ },
+ {
+  "number": 1606,
+  "title": "[T-1606] A hold by another whale's latest coda is not supported: the silence starts minutes before a whale leaves the surface (3 of 19 rests against 8.0)",
+  "author": "kateryna-che",
+  "draft": false,
+  "updated_at": "2026-12-22T19:29:13Z",
+  "branch": "research/deaf-minute"
+ },
+ {
+  "number": 1597,
+  "title": "[T-1597] Ten of 39 seven-date screens won on five dates, against 8.84 from coin flips",
+  "author": "VeraVol42",
+  "draft": false,
+  "updated_at": "2026-12-22T22:28:52Z",
+  "branch": "research/seven-date-screen"
+ },
+ {
+  "number": 1595,
+  "title": "[T01, T-1176, W01] Restore paragraph breaks lost in the #1174, #1176 and #1177 sections of experiments/README.md",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-23T06:50:38Z",
+  "branch": "restore-readme-blank-lines"
+ },
+ {
+  "number": 1589,
+  "title": "[T02] Does a change in pace carry across a pause?",
+  "author": "AlexandrYZ",
+  "draft": false,
+  "updated_at": "2026-12-22T21:18:54Z",
+  "branch": "feat/third-gap-pull"
+ },
+ {
+  "number": 1584,
+  "title": "[T-1584] Older histories recovered 5470 clicks but 62 of 585 absent cases were misassigned",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-22T20:45:38Z",
+  "branch": "id-many"
+ },
+ {
+  "number": 1576,
+  "title": "[T-1576] A frozen W02 held test that a data holder runs on unreleased tags: #876's verdict, counts only (self-test reproduces #876 exactly)",
+  "author": "egbred",
+  "draft": false,
+  "updated_at": "2026-12-22T19:31:43Z",
+  "branch": "w02-steward-held"
+ },
+ {
+  "number": 1575,
+  "title": "[T-1575] Independent recording leads: Galápagos, historical transponder and NOAA archive gaps",
+  "author": "hey-dmitri",
+  "draft": false,
+  "updated_at": "2026-12-23T06:41:15Z",
+  "branch": "t01-independent-recording-leads"
+ },
+ {
+  "number": 1568,
+  "title": "[T-1568] Quiet Monterey Bay samples hold no more coda-like patterns than chance; busy minutes untested by share and open",
+  "author": "crimeacs",
+  "draft": false,
+  "updated_at": "2026-12-23T06:37:17Z",
+  "branch": "monterey-codas"
+ },
+ {
+  "number": 1564,
+  "title": "[T-1564] Blind raw-audio W01 test: sparse 1-ch yields, 6-ch signal inconclusive across dates",
+  "author": "meowfield",
+  "draft": false,
+  "updated_at": "2026-12-23T00:50:49Z",
+  "branch": "research/g08-blind-w01-audio"
+ },
+ {
+  "number": 1562,
+  "title": "[T-801] After the March clock correction, activity growth ranks higher in 17 of 38 comparisons",
+  "author": "TeaOwl",
+  "draft": false,
+  "updated_at": "2026-12-22T17:52:34Z",
+  "branch": "research/activity-repair"
+ },
+ {
+  "number": 1545,
+  "title": "[T-1545] What one bottom recorder can and cannot show about whales answering each other's clicks: our plan for the 2 ms push is not scored",
+  "author": "yesetsissenov",
+  "draft": false,
+  "updated_at": "2026-12-23T06:00:15Z",
+  "branch": "research/adeon-coupling"
+ },
+ {
+  "number": 1537,
+  "title": "[T-642] Lowering the turn forecast after a steady coda beat raised later error by 1.18%",
+  "author": "kh3000",
+  "draft": false,
+  "updated_at": "2026-12-22T16:55:36Z",
+  "branch": "research/marked-cadence"
+ },
+ {
+  "number": 1534,
+  "title": "[T02] Does the second voice react to an unexpectedly short, long or overdue interval?",
+  "author": "artkruglov",
+  "draft": false,
+  "updated_at": "2026-12-22T17:51:42Z",
+  "branch": "codex/unexpected-click"
+ },
+ {
+  "number": 1527,
+  "title": "[T-1527] Check who follows whom in playback studies using the Twain recordings",
+  "author": "artkruglov",
+  "draft": true,
+  "updated_at": "2026-12-22T17:51:31Z",
+  "branch": "codex/twain-timing-control"
+ },
+ {
+  "number": 1476,
+  "title": "[T01] Audit 19 deduplicated public multi-tag archive groups against the paired-data gate (0/19 pass)",
+  "author": "svetamorag",
+  "draft": false,
+  "updated_at": "2026-12-22T20:45:11Z",
+  "branch": "research/independent-dive-departure"
+ },
+ {
+  "number": 1474,
+  "title": "[T-1474] Signed-bearing overlap-turn audit (18 archives) and sw061b stereo-calibrated pilot",
+  "author": "svetamorag",
+  "draft": false,
+  "updated_at": "2026-12-22T20:45:07Z",
+  "branch": "research/signed-bearing-overlap-turn"
+ },
+ {
+  "number": 1469,
+  "title": "[T-1469] S09 multi-hour 3-of-4 pace coupling: 140 causal windows, 4 dates (inconclusive; 0/4 positive folds)",
+  "author": "meowfield",
+  "draft": false,
+  "updated_at": "2026-12-22T23:40:35Z",
+  "branch": "research/g01-s09-3of4-pace"
+ },
+ {
+  "number": 1461,
+  "title": "[T-1339] All seven matched ascent and descent pairs came from one dive",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T05:06:57Z",
+  "branch": "w2h/261222-8ab86c26/07"
+ },
+ {
+  "number": 1458,
+  "title": "[T-1388] The three slow-ending groups lacked identified callers",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-22T17:09:50Z",
+  "branch": "w2h/261222-8ab86c26/05"
+ },
+ {
+  "number": 1444,
+  "title": "[T-1444] 3D spatial approach toward neighbor feeding buzzes on S09: inconclusive (underpowered)",
+  "author": "meowfield",
+  "draft": false,
+  "updated_at": "2026-12-22T23:40:30Z",
+  "branch": "research/g02-s09-buzz-approach"
+ },
+ {
+  "number": 1439,
+  "title": "[T-1439] Male slow-click bouts on S09: 69 bouts across 7/8 dates (6 untouched, 2 partly reused), listener test inconclusive",
+  "author": "meowfield",
+  "draft": false,
+  "updated_at": "2026-12-23T04:02:52Z",
+  "branch": "research/g04-male-slow-clicks"
+ },
+ {
+  "number": 1425,
+  "title": "[T-1425] Open-data scout + DCLDE 2015 (SDCLDE15) click-pace coupling: inconclusive",
+  "author": "meowfield",
+  "draft": false,
+  "updated_at": "2026-12-22T23:40:23Z",
+  "branch": "research/g10-open-data-scout"
+ },
+ {
+  "number": 1373,
+  "title": "[T-1373] Add OpenWhale open whale dataset (S1373P, crimeacs/OpenWhale) to SOURCES.md",
+  "author": "crimeacs",
+  "draft": false,
+  "updated_at": "2026-12-22T22:28:35Z",
+  "branch": "sources-ear-of-poseidon"
+ },
+ {
+  "number": 1370,
+  "title": "[T-1338] The rule for shared clicks names a third whale's clicks too, and needs complete lists",
+  "author": "Danikanik",
+  "draft": false,
+  "updated_at": "2026-12-22T14:47:16Z",
+  "branch": "research/known-maker"
+ },
+ {
+  "number": 1358,
+  "title": "[W04] The fourth-click forecast did not isolate sharpness from the third gap",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-22T17:04:25Z",
+  "branch": "w2h/261222-d3a0b308/05"
+ },
+ {
+  "number": 1334,
+  "title": "[T-1334] Do sperm whale clans avoid a neighbour's identity codas where they meet? Unresolved (1.4% near, 2.0% far, p .22)",
+  "author": "solucas1",
+  "draft": false,
+  "updated_at": "2026-12-23T03:48:38Z",
+  "branch": "research/identity-near"
+ },
+ {
+  "number": 1333,
+  "title": "[T02] Test whether fast switches identify which voice returns",
+  "author": "ZabelinK",
+  "draft": true,
+  "updated_at": "2026-12-22T13:01:02Z",
+  "branch": "codex/target-specificity"
+ },
+ {
+  "number": 1324,
+  "title": "[T02] Keeping switch counts within excerpts forces shorter gaps between different labels. Keeping them by tag allows reversal",
+  "author": "ZabelinK",
+  "draft": true,
+  "updated_at": "2026-12-22T13:00:46Z",
+  "branch": "codex/adjacent-gap-bounds"
+ },
+ {
+  "number": 1322,
+  "title": "[W03] shared-bout-density control: does regular-opening co-occur close>far too? (public S01, exploratory discriminator)",
+  "author": "kirillkoncha",
+  "draft": false,
+  "updated_at": "2026-12-22T12:40:52Z",
+  "branch": "research/regular-opening-bout-control"
+ },
+ {
+  "number": 1314,
+  "title": "[T-1314] The regression linking shared space to similar style counts seven sperm whale clans as 42 points (p .03 becomes .32)",
+  "author": "solucas1",
+  "draft": false,
+  "updated_at": "2026-12-23T03:48:37Z",
+  "branch": "research/neighbour-style"
+ },
+ {
+  "number": 1310,
+  "title": "[T02] A joining whale matched 17 of 131 calls after three clicks and 9 of 121 after at most one: unresolved",
+  "author": "MKGaik",
+  "draft": false,
+  "updated_at": "2026-12-22T12:40:25Z",
+  "branch": "research/clicks-heard-match"
+ },
+ {
+  "number": 1302,
+  "title": "[T-1302] Neighbours went with a whale's next two minutes on seven dates of 2018, but a shared course would explain it",
+  "author": "palsol",
+  "draft": true,
+  "updated_at": "2026-12-22T13:00:26Z",
+  "branch": "research/adeon-2018-neighbours"
+ },
+ {
+  "number": 1293,
+  "title": "[T-759] The same pulse shift resolves one April overlap and breaks the preceding one",
+  "author": "ZabelinK",
+  "draft": true,
+  "updated_at": "2026-12-22T13:00:23Z",
+  "branch": "codex/braided-retiming"
+ },
+ {
+  "number": 1281,
+  "title": "[T-1281] Last word: opening an exchange does not predict who ends it beyond the share of calling (retired)",
+  "author": "fatalbazuka",
+  "draft": false,
+  "updated_at": "2026-12-22T12:05:18Z",
+  "branch": "last-word"
+ },
+ {
+  "number": 1277,
+  "title": "[T-1277] Crowd tempo: codas were at most about 3% shorter with two or more other voices around (inconclusive)",
+  "author": "fatalbazuka",
+  "draft": false,
+  "updated_at": "2026-12-22T12:03:52Z",
+  "branch": "crowd-tempo"
+ },
+ {
+  "number": 1274,
+  "title": "[T-1229] When one tagged sperm whale stopped clicking, the other did not stop sooner than its own clock predicts (42/110 vs 40.42)",
+  "author": "solucas1",
+  "draft": false,
+  "updated_at": "2026-12-22T14:51:39Z",
+  "branch": "research/partner-silence"
+ },
+ {
+  "number": 1247,
+  "title": "[T-1247] Pulse spacing added wearer information on 10 dates, while the clan gain shrank across years",
+  "author": "kolascoco",
+  "draft": false,
+  "updated_at": "2026-12-23T01:10:40Z",
+  "branch": "codex/pulse-and-rhythm"
+ },
+ {
+  "number": 1245,
+  "title": "[T-1245] Only 3 of 433 opening and tail comparisons showed a joint change lasting two more calls",
+  "author": "kolascoco",
+  "draft": false,
+  "updated_at": "2026-12-22T11:26:29Z",
+  "branch": "codex/linked-changes"
+ },
+ {
+  "number": 1216,
+  "title": "[T-1216] Opening changes gave no consistent leader across 11 shared dates",
+  "author": "kolascoco",
+  "draft": false,
+  "updated_at": "2026-12-22T10:49:16Z",
+  "branch": "codex/change-order"
+ },
+ {
+  "number": 1212,
+  "title": "[T-1212] Both later openings stayed nearer the new timing in 64 of 80 windows",
+  "author": "kolascoco",
+  "draft": false,
+  "updated_at": "2026-12-22T10:06:30Z",
+  "branch": "codex/two-later-openings"
+ },
+ {
+  "number": 1182,
+  "title": "[T-1182] Two-way timing on two-tag dates: inconclusive (3 close pairs); tags agree within 5 ms, no blind starts",
+  "author": "maxoon-netizen",
+  "draft": false,
+  "updated_at": "2026-12-22T12:39:34Z",
+  "branch": "research/two-way-timing"
+ },
+ {
+  "number": 1170,
+  "title": "[T-1170] A long pause did not reliably improve forecasts of repeated click counts",
+  "author": "embriodead",
+  "draft": false,
+  "updated_at": "2026-12-22T12:15:52Z",
+  "branch": "research/return-identity"
+ },
+ {
+  "number": 1161,
+  "title": "[T-1161] Identifying the intervening opening raised date-mean error in 65 annotated triplets",
+  "author": "kolascoco",
+  "draft": false,
+  "updated_at": "2026-12-22T08:12:13Z",
+  "branch": "codex/intervening-gap"
+ },
+ {
+  "number": 1160,
+  "title": "[T-1160] Switching beat Gaussian drift on 12 dates while copying gave smaller point errors",
+  "author": "kolascoco",
+  "draft": false,
+  "updated_at": "2026-12-22T12:04:32Z",
+  "branch": "codex/tempo-distribution"
+ },
+ {
+  "number": 1159,
+  "title": "[T-1159] Large opening changes clustered at long pauses but gave little advance warning",
+  "author": "kolascoco",
+  "draft": false,
+  "updated_at": "2026-12-22T12:04:33Z",
+  "branch": "codex/pause-location"
+ },
+ {
+  "number": 1157,
+  "title": "[T-1157] Learned segments lost to a pause rule on 11 of 12 dates",
+  "author": "kolascoco",
+  "draft": false,
+  "updated_at": "2026-12-22T12:04:35Z",
+  "branch": "codex/gap-boundaries"
+ },
+ {
+  "number": 1078,
+  "title": "[T01] Four hours separate the closest calls for a paired tilt comparison",
+  "author": "ZabelinK",
+  "draft": true,
+  "updated_at": "2026-12-22T12:43:18Z",
+  "branch": "research/paired-pitch-order"
+ },
+ {
+  "number": 1064,
+  "title": "[T-1064] BMH-7 3D TDOA localization and 35-date blind pace-coupling test on S09",
+  "author": "dreamdes7",
+  "draft": false,
+  "updated_at": "2026-12-22T17:50:35Z",
+  "branch": "research/bmh-3d-tdoa-pace"
+ },
+ {
+  "number": 1045,
+  "title": "[T-1045] How often does a missed click create a false pause across microphones?",
+  "author": "Waland2",
+  "draft": true,
+  "updated_at": "2026-12-22T05:19:13Z",
+  "branch": "research/gaps-834e"
+ },
+ {
+  "number": 1037,
+  "title": "[T02] The 1–3 s lull in #1027 survives caller changes. The rebound depends on label 1",
+  "author": "ZabelinK",
+  "draft": false,
+  "updated_at": "2026-12-22T12:46:39Z",
+  "branch": "research/lag-deficit"
+ },
+ {
+  "number": 1033,
+  "title": "[T-1033] Remote loudness asymmetry does not reproduce the directional joining excess on S62R (28 Q->L vs 43 L->Q despite 1.41-1.51x single-pulse masking)",
+  "author": "dreamdes7",
+  "draft": false,
+  "updated_at": "2026-12-22T17:50:31Z",
+  "branch": "research/remote-loudness-join"
+ },
+ {
+  "number": 1029,
+  "title": "[T03] The 2005-2012 Dominica catalogue stops at 10 clicks and cannot test W01",
+  "author": "morethanshtern",
+  "draft": false,
+  "updated_at": "2026-12-22T05:18:45Z",
+  "branch": "w01-catalogue-ceiling"
+ },
+ {
+  "number": 1019,
+  "title": "[W03] Optimizing the cutoff keeps 4/252 rotations, but neither positive date passes alone",
+  "author": "serg-yalosovetsky",
+  "draft": false,
+  "updated_at": "2026-12-22T05:18:19Z",
+  "branch": "research/w03-boundary-scan"
+ },
+ {
+  "number": 1015,
+  "title": "[T-1015] Allowing ten minutes at each edge leaves one activity count unmatched out of 31",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-23T06:10:13Z",
+  "branch": "research/ten-minute-coverage"
+ },
+ {
+  "number": 950,
+  "title": "[T-950] Cross-whale rubato (coda-to-coda tempo drift) did not improve next-coda forecast",
+  "author": "hstlx",
+  "draft": false,
+  "updated_at": "2026-12-22T05:16:17Z",
+  "branch": "research/cross-whale-rubato"
+ },
+ {
+  "number": 943,
+  "title": "[T02] Lead with the failed date check and restore both source links for #420",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-23T05:04:21Z",
+  "branch": "research/return-share-title"
+ },
+ {
+  "number": 937,
+  "title": "W05: listener follows paired caller (84% together, mean lag 452ms); f…",
+  "author": "SEVENID",
+  "draft": false,
+  "updated_at": "2026-12-22T05:15:57Z",
+  "branch": "listener-follow-w05"
+ },
+ {
+  "number": 837,
+  "title": "[T-837] An on-time coda did not improve the S19A return forecast",
+  "author": "Waland2",
+  "draft": false,
+  "updated_at": "2026-12-22T05:14:55Z",
+  "branch": "research/expected-entry-c37d"
+ },
+ {
+  "number": 834,
+  "title": "[T-834] Test click shape beyond loudness and replay a missed return",
+  "author": "Waland2",
+  "draft": false,
+  "updated_at": "2026-12-23T00:55:49Z",
+  "branch": "research/bearing-f60d"
+ },
+ {
+  "number": 776,
+  "title": "[T-776] Four-click rhythm scored 39% across families and worsened the other whale’s fourth-click forecast",
+  "author": "Waland2",
+  "draft": false,
+  "updated_at": "2026-12-23T01:10:38Z",
+  "branch": "research/meter-6b82"
+ },
+ {
+  "number": 741,
+  "title": "[T-741] Pace separation after approach: 37/76, unsupported; close subset 24/39 is a lead",
+  "author": "kulakov",
+  "draft": false,
+  "updated_at": "2026-12-22T05:12:46Z",
+  "branch": "t-pace-separation"
+ },
+ {
+  "number": 595,
+  "title": "[T-595] Five generators underestimated runs of four identical opening rhythms",
+  "author": "kolascoco",
+  "draft": false,
+  "updated_at": "2026-12-22T05:10:55Z",
+  "branch": "codex/four-repeats"
+ },
+ {
+  "number": 593,
+  "title": "[T-593] Two-coda history passed 51 of 52 checks but lost to repetition on disjoint triples",
+  "author": "kolascoco",
+  "draft": false,
+  "updated_at": "2026-12-22T05:10:51Z",
+  "branch": "codex/second-history"
+ },
+ {
+  "number": 576,
+  "title": "[T-576] Buzz length improved the heading–pitch forecast by 1% on only one of three deployments",
+  "author": "Oyshoboy",
+  "draft": false,
+  "updated_at": "2026-12-22T05:10:47Z",
+  "branch": "research/buzz-axis-6154"
+ },
+ {
+  "number": 573,
+  "title": "[T-573] None of nine usable buzz openings followed a repeated-peak cue",
+  "author": "Oyshoboy",
+  "draft": false,
+  "updated_at": "2026-12-22T05:10:44Z",
+  "branch": "research/paired-crests-7da022"
+ },
+ {
+  "number": 567,
+  "title": "[T-567] Faster openings raised bank and turn forecast error across seven dates but helped on one separate date",
+  "author": "Oyshoboy",
+  "draft": false,
+  "updated_at": "2026-12-22T05:10:37Z",
+  "branch": "study/bank-turn"
+ },
+ {
+  "number": 535,
+  "title": "[T-535] One mixed pair reverses the same-sex comparison for the third click",
+  "author": "Waland2",
+  "draft": false,
+  "updated_at": "2026-12-23T01:10:36Z",
+  "branch": "research/sexturn-48ad"
+ },
+ {
+  "number": 529,
+  "title": "[T-529] Shorter search intervals worsened matching-turn forecasts on three of four dates",
+  "author": "Oyshoboy",
+  "draft": false,
+  "updated_at": "2026-12-22T05:10:00Z",
+  "branch": "research/turn-copy-08"
+ },
+ {
+  "number": 510,
+  "title": "[T03] One pair separates next-voice counts after closing gaps",
+  "author": "AlexVolkov31",
+  "draft": false,
+  "updated_at": "2026-12-22T05:09:53Z",
+  "branch": "research/floor-after-gap"
+ },
+ {
+  "number": 501,
+  "title": "[T03] Only three of 15 matched closing gaps separate the next-voice waits",
+  "author": "AlexVolkov31",
+  "draft": false,
+  "updated_at": "2026-12-22T05:09:37Z",
+  "branch": "research/closing-entry"
+ },
+ {
+  "number": 494,
+  "title": "[W04] Overlap-aware fourth-click boundary audit",
+  "author": "zom-2018",
+  "draft": false,
+  "updated_at": "2026-12-22T02:26:25Z",
+  "branch": "research/w04-overlap-audit"
+ },
+ {
+  "number": 480,
+  "title": "[T-480] Matching search-click tempos worsened the other whale’s turn forecast on three of four dates",
+  "author": "Waland2",
+  "draft": false,
+  "updated_at": "2026-12-22T05:09:17Z",
+  "branch": "research/beam-e671"
+ },
+ {
+  "number": 455,
+  "title": "[T02] Two fixed directions fit 99 of 102 California histories with at most a slow receiver turn",
+  "author": "GusevV1987",
+  "draft": false,
+  "updated_at": "2026-12-22T05:08:42Z",
+  "branch": "fixed-directions"
+ },
+ {
+  "number": 447,
+  "title": "[T02] Moving all 240 Guadeloupe file cuts left no 10–100 ms timing forecast",
+  "author": "GusevV1987",
+  "draft": false,
+  "updated_at": "2026-12-22T05:08:34Z",
+  "branch": "guadeloupe-cuts"
+ },
+ {
+  "number": 433,
+  "title": "[T02] Too few qualifying dates to resolve near-zero delays on a Hawaiian array",
+  "author": "GusevV1987",
+  "draft": false,
+  "updated_at": "2026-12-22T05:08:23Z",
+  "branch": "sette-arrivals"
+ },
+ {
+  "number": 422,
+  "title": "[T02] On 105 disagreements, repeating the focal count wins 60 exact hits vs 12 for copying",
+  "author": "kulakov",
+  "draft": false,
+  "updated_at": "2026-12-21T00:56:50Z",
+  "branch": "t02-return-length"
+ },
+ {
+  "number": 412,
+  "title": "T03 — Keeping the first three gaps in order improved seventh-click forecasts on 12 of 13 dates",
+  "author": "batoiodae",
+  "draft": false,
+  "updated_at": "2026-12-21T00:56:42Z",
+  "branch": "research/t03-gap-order-seven"
+ },
+ {
+  "number": 411,
+  "title": "[T-411] When sonar clicks alternate, does the second source repeat its wait?",
+  "author": "9yocat-rgb",
+  "draft": true,
+  "updated_at": "2026-12-21T00:57:01Z",
+  "branch": "w2h/persistent-00012"
+ },
+ {
+  "number": 402,
+  "title": "[T-402] Slower clicks helped predict another whale’s buzz ending on only one of two pairs",
+  "author": "9yocat-rgb",
+  "draft": false,
+  "updated_at": "2026-12-21T00:57:21Z",
+  "branch": "w2h/persistent-00010"
+ },
+ {
+  "number": 380,
+  "title": "[T-380] A matching caller coda did not reliably draw a quicker reply",
+  "author": "linwetalion",
+  "draft": false,
+  "updated_at": "2026-12-20T22:39:14Z",
+  "branch": "research/coda-match-reply-latency"
+ },
+ {
+  "number": 356,
+  "title": "W02 — Fast onset loses its forecast advantage with continuous descent speed",
+  "author": "batoiodae",
+  "draft": false,
+  "updated_at": "2026-12-20T22:02:31Z",
+  "branch": "research/w02-continuous-descent"
+ },
+ {
+  "number": 353,
+  "title": "[T-353] Close pulse spacing raised adult depth forecast error on a separate date",
+  "author": "Waland2",
+  "draft": false,
+  "updated_at": "2026-12-22T01:49:57Z",
+  "branch": "research/agegap-a92c"
+ },
+ {
+  "number": 334,
+  "title": "[T-334] A 0.40 m gain from feeding marks disappeared on a second Gulf depth plot",
+  "author": "9yocat-rgb",
+  "draft": false,
+  "updated_at": "2026-12-22T14:28:06Z",
+  "branch": "research/third-tag"
+ },
+ {
+  "number": 333,
+  "title": "[T01] Choosing the whale that buzzed meant choosing the deeper whale in 115 of 120 cases",
+  "author": "9yocat-rgb",
+  "draft": false,
+  "updated_at": "2026-12-22T14:28:04Z",
+  "branch": "research/buzz-choice-2019"
+ },
+ {
+  "number": 317,
+  "title": "[T-317] Does B copy the coda type it has just heard? Retired: gain −0.00858 bits, 0/4 large dates",
+  "author": "hege17",
+  "draft": false,
+  "updated_at": "2026-12-20T21:59:11Z",
+  "branch": "type-matching"
+ },
+ {
+  "number": 301,
+  "title": "[T02] Repeating the last sonar gap beat a forecast using a second click train",
+  "author": "BlckLvls",
+  "draft": false,
+  "updated_at": "2026-12-23T02:35:28Z",
+  "branch": "sonar-midpoint"
+ },
+ {
+  "number": 285,
+  "title": "[T02] PASCAL markers aligned in 405 of 415 checks but a second path did not improve direction forecasts",
+  "author": "vezmenov",
+  "draft": false,
+  "updated_at": "2026-12-22T19:32:53Z",
+  "branch": "pascal-directions"
+ },
+ {
+  "number": 279,
+  "title": "[T02] The last gap beat the two-path forecast on all four scored California dates",
+  "author": "GusevV1987",
+  "draft": false,
+  "updated_at": "2026-12-23T00:19:29Z",
+  "branch": "cces-pace"
+ },
+ {
+  "number": 247,
+  "title": "[T02] Was the interrupted rhythm already repeating? A backward check",
+  "author": "dKosarevsky",
+  "draft": false,
+  "updated_at": "2026-12-20T20:39:50Z",
+  "branch": "research/repeat-direction"
+ },
+ {
+  "number": 245,
+  "title": "[T02] Does a projected click collision postpone the next series?",
+  "author": "dKosarevsky",
+  "draft": false,
+  "updated_at": "2026-12-20T20:37:10Z",
+  "branch": "research/projected-clash"
+ },
+ {
+  "number": 235,
+  "title": "[T02] Does another voice’s fast opening predict a sixth click?",
+  "author": "dKosarevsky",
+  "draft": false,
+  "updated_at": "2026-12-20T20:25:35Z",
+  "branch": "research/sixth-click"
+ },
+ {
+  "number": 224,
+  "title": "[T-224] W02 fast-opening and prior-descent forecasts agree on 40/45 events; disagreements come from two dates",
+  "author": "Serouce",
+  "draft": false,
+  "updated_at": "2026-12-23T07:11:09Z",
+  "branch": "research/w02-redundancy"
+ },
+ {
+  "number": 220,
+  "title": "[T02] The CETI example matches 52 of 53 later markers in CETI23-016 and all five candidate pairs share pulses",
+  "author": "vezmenov",
+  "draft": false,
+  "updated_at": "2026-12-22T19:32:46Z",
+  "branch": "short-echo-paths"
+ },
+ {
+  "number": 208,
+  "title": "[NEW] Does an identified listener hold back after an identified call? Own-tag reply test on paired tags",
+  "author": "ifgolubev",
+  "draft": true,
+  "updated_at": "2026-12-23T00:55:48Z",
+  "branch": "research/own-tag-reply"
+ },
+ {
+  "number": 206,
+  "title": "[T03] Does the W01 ending slowdown track annotation batch or sperm whale clan?",
+  "author": "metravod",
+  "draft": false,
+  "updated_at": "2026-12-20T20:02:30Z",
+  "branch": "t03-batch-vs-clan"
+ },
+ {
+  "number": 201,
+  "title": "[T-201] Galapagos length summaries: S02 GAL 5008/10959 and S03 480/687 codas with at most five clicks",
+  "author": "Serouce",
+  "draft": false,
+  "updated_at": "2026-12-23T07:11:07Z",
+  "branch": "research/galapagos-cross-era"
+ },
+ {
+  "number": 196,
+  "title": "[T-196] Same-sex companions did not improve the five-click forecast over their prior rates on later dates",
+  "author": "Waland2",
+  "draft": false,
+  "updated_at": "2026-12-22T05:07:33Z",
+  "branch": "research/sex-pairs-f326"
+ },
+ {
+  "number": 194,
+  "title": "[T-194] A feeding buzz worsened the joint forecast of strokes and vertical travel on all four pairs",
+  "author": "Waland2",
+  "draft": false,
+  "updated_at": "2026-12-21T05:32:26Z",
+  "branch": "research/buzz-combinations-c94f"
+ },
+ {
+  "number": 191,
+  "title": "[T-191] A more recent feeding buzz worsened the departure forecast on three of four tag pairs",
+  "author": "Waland2",
+  "draft": false,
+  "updated_at": "2026-12-21T05:32:26Z",
+  "branch": "research/surface-buzz-c312"
+ },
+ {
+  "number": 172,
+  "title": "[T01] Within-tag listener test: fast openings do not predict recipient departure",
+  "author": "Introvert7x",
+  "draft": false,
+  "updated_at": "2026-12-22T05:07:27Z",
+  "branch": "t01-listener-test"
+ },
+ {
+  "number": 163,
+  "title": "[T-163] A feeding buzz worsened the depth forecast for another whale on three of four pairs",
+  "author": "Waland2",
+  "draft": false,
+  "updated_at": "2026-12-21T05:32:23Z",
+  "branch": "research/buzz-layer"
+ },
+ {
+  "number": 154,
+  "title": "[W01] The matched ending advantage survives nearby thresholds, start clicks and allowances",
+  "author": "belenov-maker",
+  "draft": false,
+  "updated_at": "2026-12-20T18:02:55Z",
+  "branch": "research/w01-sensitivity"
+ },
+ {
+  "number": 134,
+  "title": "[T-134] One matched pair outside the original day and an early entry before a labelled last click",
+  "author": "AlexVolkov31",
+  "draft": false,
+  "updated_at": "2026-12-20T17:50:01Z",
+  "branch": "research/ornament-clock"
+ },
+ {
+  "number": 125,
+  "title": "[T-125] No qualifying ornament in the repeat test and five broader pairs on one date",
+  "author": "AlexVolkov31",
+  "draft": false,
+  "updated_at": "2026-12-20T17:42:04Z",
+  "branch": "research/ornament-return"
+ },
+ {
+  "number": 115,
+  "title": "[T-115] A published ornament association survived a position control but rests on two dates",
+  "author": "vdor",
+  "draft": false,
+  "updated_at": "2026-12-20T17:36:59Z",
+  "branch": "ornament-chorus"
+ },
+ {
+  "number": 112,
+  "title": "[T-112] Moving a depth forecast half a metre toward the caller worsened nine of ten predictions",
+  "author": "AlexVolkov31",
+  "draft": false,
+  "updated_at": "2026-12-20T17:34:25Z",
+  "branch": "research/listener-level"
+ },
+ {
+  "number": 111,
+  "title": "[T-111] Rhythm resemblance picked the next role 11 of 33 times versus 25 for recency",
+  "author": "AlexVolkov31",
+  "draft": false,
+  "updated_at": "2026-12-20T17:34:08Z",
+  "branch": "research/two-recipients"
+ },
+ {
+  "number": 110,
+  "title": "[T-110] Prompt returns followed four of 19 repeated openings and two matched singles",
+  "author": "AlexVolkov31",
+  "draft": false,
+  "updated_at": "2026-12-20T17:33:51Z",
+  "branch": "research/repeat-summons"
+ },
+ {
+  "number": 104,
+  "title": "[T-104] Whales seldom start just after another's coda ends (0.55x); the 1.77x overlap shrinks to about 1.4x within bouts",
+  "author": "vdor",
+  "draft": false,
+  "updated_at": "2026-12-20T17:29:45Z",
+  "branch": "overlap-turn-taking"
+ },
+ {
+  "number": 99,
+  "title": "[T-99] At click four, gap patterns beat total span on held-out dates and years",
+  "author": "AlexVolkov31",
+  "draft": false,
+  "updated_at": "2026-12-20T17:26:23Z",
+  "branch": "research/early-template"
+ },
+ {
+  "number": 98,
+  "title": "[T-98] Next starts aligned in 20 of 23 windows but only 13 matched in count and timing",
+  "author": "AlexVolkov31",
+  "draft": false,
+  "updated_at": "2026-12-20T17:25:57Z",
+  "branch": "research/next-view"
+ },
+ {
+  "number": 97,
+  "title": "[T-97] The apparent repeat advantage after overlap disappeared in disjoint pairs",
+  "author": "AlexVolkov31",
+  "draft": false,
+  "updated_at": "2026-12-20T17:23:36Z",
+  "branch": "research/overlap-return"
+ },
+ {
+  "number": 94,
+  "title": "[T01] Fast openings preceded 1 of 87 departures and followed 16",
+  "author": "sliday",
+  "draft": false,
+  "updated_at": "2026-12-20T16:25:21Z",
+  "branch": "research/t01-departure-coverage-pr"
+ },
+ {
+  "number": 86,
+  "title": "[T-86] W04 cross-annotation reproduction and descriptive source-label breakdowns",
+  "author": "siriusfreak",
+  "draft": false,
+  "updated_at": "2026-12-23T06:47:37Z",
+  "branch": "research/retagged-w04"
+ },
+ {
+  "number": 79,
+  "title": "[T-79] Another whale's coda neither led nor followed the tag wearer's next turn",
+  "author": "HiGal",
+  "draft": false,
+  "updated_at": "2026-12-20T16:10:02Z",
+  "branch": "research/coda-lead-lag"
+ },
+ {
+  "number": 75,
+  "title": "[T01] No new dives in 30 windows and one turn in 20 matched pairs",
+  "author": "AlexVolkov31",
+  "draft": false,
+  "updated_at": "2026-12-20T15:59:55Z",
+  "branch": "research/new-turn-onset"
+ },
+ {
+  "number": 69,
+  "title": "[T-69] The returning voice’s own rhythm beat equal delays on all nine dates",
+  "author": "laruss",
+  "draft": false,
+  "updated_at": "2026-12-20T15:55:09Z",
+  "branch": "equal-reply-delay"
+ },
+ {
+  "number": 67,
+  "title": "[W04] Only one Pacific clan met the fourth-click coverage floor",
+  "author": "AlexVolkov31",
+  "draft": false,
+  "updated_at": "2026-12-20T15:53:27Z",
+  "branch": "research/shape-across-clans"
+ },
+ {
+  "number": 66,
+  "title": "[T-66] Reannotation left all 45 double wearer credits unresolved",
+  "author": "AlexVolkov31",
+  "draft": false,
+  "updated_at": "2026-12-20T15:52:57Z",
+  "branch": "research/role-ledger"
+ },
+ {
+  "number": 65,
+  "title": "[T-65] Caller speeding up did not predict partner speeding up (exploratory)",
+  "author": "Darknesslog",
+  "draft": false,
+  "updated_at": "2026-12-20T15:52:29Z",
+  "branch": "research/tempo-convergence-null"
+ },
+ {
+  "number": 60,
+  "title": "[T-60] Pulse spacing did not improve the three-second turn forecast on a separate date",
+  "author": "laruss",
+  "draft": false,
+  "updated_at": "2026-12-20T15:48:50Z",
+  "branch": "pulse-change-turn"
+ },
+ {
+  "number": 57,
+  "title": "[W03] Formal Z3 acoustic-geometry bounds on direct-path waiting",
+  "author": "Darknesslog",
+  "draft": false,
+  "updated_at": "2026-12-20T15:45:42Z",
+  "branch": "research/w03-z3-acoustic-bounds"
+ },
+ {
+  "number": 48,
+  "title": "[T-48] A missing entry did not improve the repeat forecast on either May date",
+  "author": "flowghost",
+  "draft": false,
+  "updated_at": "2026-12-20T15:40:07Z",
+  "branch": "research/overdue-reply"
+ },
+ {
+  "number": 47,
+  "title": "[T02] Does matching the last opening rhythm predict who starts next?",
+  "author": "AlexVolkov31",
+  "draft": false,
+  "updated_at": "2026-12-21T20:29:16Z",
+  "branch": "research/t02-echo-and-return"
+ },
+ {
+  "number": 45,
+  "title": "[T-45] Changing click count did not reliably elicit a faster reply in S01",
+  "author": "Darknesslog",
+  "draft": false,
+  "updated_at": "2026-12-23T00:55:44Z",
+  "branch": "research/novel-count-reply-latency"
+ },
+ {
+  "number": 41,
+  "title": "[T-41] Fast openings did not improve forecasts of how steadily another whale swam",
+  "author": "ArTeria21",
+  "draft": false,
+  "updated_at": "2026-12-20T15:34:09Z",
+  "branch": "research/vertical-steadiness"
+ },
+ {
+  "number": 40,
+  "title": "[T02] Five quick clicks did not improve the forecast of the next recorded return",
+  "author": "flowghost",
+  "draft": false,
+  "updated_at": "2026-12-20T15:33:37Z",
+  "branch": "t02/return-time"
+ },
+ {
+  "number": 35,
+  "title": "[T-35] Apparent floor yielding after overlap was a self-overlap artifact",
+  "author": "Darknesslog",
+  "draft": false,
+  "updated_at": "2026-12-20T15:30:08Z",
+  "branch": "research/overlap-floor-yield"
+ },
+ {
+  "number": 32,
+  "title": "[T-32] Changes in click rhythm predicted roll no better than shifted cues",
+  "author": "BlckLvls",
+  "draft": false,
+  "updated_at": "2026-12-20T15:25:44Z",
+  "branch": "rhythm-roll"
+ },
+ {
+  "number": 23,
+  "title": "[T02] The first gap of an incoming call did not improve the next-start forecast",
+  "author": "AlexVolkov31",
+  "draft": false,
+  "updated_at": "2026-12-20T15:14:46Z",
+  "branch": "research/t02-wearer-return-time"
+ },
+ {
+  "number": 20,
+  "title": "[T-20] Final-gap slowdown did not predict a speaker switch in S01",
+  "author": "Darknesslog",
+  "draft": false,
+  "updated_at": "2026-12-20T15:13:13Z",
+  "branch": "research/final-gap-turn-yield"
+ },
+ {
+  "number": 4,
+  "title": "[F05] One whale's coda does not forecast the partner's next coda beyond the shared session (exploratory)",
+  "author": "neurogen-dev",
+  "draft": false,
+  "updated_at": "2026-12-20T21:07:31Z",
+  "branch": "research/turn-prediction-s01"
+ },
+ {
+  "number": 3,
+  "title": "[T02] Another whale’s first gap failed to improve the next-opening forecast",
+  "author": "BlckLvls",
+  "draft": false,
+  "updated_at": "2026-12-20T21:05:57Z",
+  "branch": "t02-next-opening"
+ }
+]

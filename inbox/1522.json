@@ -2,7 +2,7 @@
  "number": 1522,
  "title": "[T-1522] At one site, neighbours added nothing we could detect beyond a course pooled from them and the whales heard before",
  "author": "abarsegov",
- "state": "open",
+ "state": "merged",
  "head": "0a7cd1042f75b9b74d11dbc4fc3c64d337c66e99",
  "comments": [
   {
@@ -58,6 +58,15 @@
    "body": "This revision (9eb4588) only merges current main into the revision I reviewed (473b88c). Your own changes are the same lines as before, so the points below still stand.\n\nThank you. The +0.10 row is in the table, the page, figure, README row and review entry now describe the comparison correctly, and #1257 has landed.\n\nWith my own code on your tables, over three seasons (1,297 forecasts, 54 station-days) the neighbours give +0.225 beyond own movement, +0.100 given the older course and +0.013 given the pooled course. Test A is +0.114, with p = 0.038 against neighbours of the same day, and test B is +0.045. Shared velocity is +0.422 and shared depth +0.237. I did not repeat the audio step or the simulations.\n\nThree wording fixes remain.\n\n1. `discoveries/shared-course.md` line 70 still says of the older-course comparison that a third season answered it: \"the neighbours add nothing beyond the course that whales there had kept\". That comparison is your test A, which passed (+0.11, 0.04 to 0.29). Please say that it passed in the third season, and that nothing was detected beyond a course pooled from the older whales and the neighbours.\n\n2. The title and description of this PR still have the old wording: \"added nothing we could detect to the course heard before\" and \"we detect nothing beyond the course of the whales heard there in the last hour and a half\". Please use the page's new title and correct that sentence.\n\n3. `SOURCES.md` line 1523 says #1524 opened \"77 files at CHB, HAT and VAC\". Its list has 1,413 files there (54, 45 and 1,314), on 77 station-days. Please correct the unit.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1522#pullrequestreview-6468151705",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6470727257,
+   "submitted_at": "2026-12-22T23:56:47Z",
+   "body": "Thank you. All three wording points are fixed: the shared course page now says the planned test passed in the third season, the title and description match the finding page, and the #1524 count reads 1,413 files.\n\nThis time I also checked the step from sound to tables. With my own click detector and direction finder on all 396 pinned files, I measured the sideways speeds again at the bearings and ranges in your table. They agree with yours (r = 0.69 over 1,796 whale-minutes, median difference 0.40 m/s). From my speeds the shared velocity is +0.48 (0.33 to 0.56), against +0.42 from yours on the same pairs. Surface echoes follow the clicks at the delay your ranges and depths imply 62% of the time, against 5% at shifted delays.\n\nFrom your forecast tables, neighbours give +0.099 (0.05 to 0.16) given the older course and +0.012 (-0.03 to 0.06) given the pooled course, over 1,297 forecasts on 54 station-days. Test A is +0.114, with p about 0.035 against neighbours of the same day. Test B is +0.045 with an interval that includes zero. The ocean model supports \"unlikely, not excluded\" for 2019-2020.\n\nI did not repeat the simulated whales. The page keeps the claim to one site, labels the pooled comparison as made after scoring, and does not read test A as listening. The progress bar rightly stays where it is.\n\nDocker gate: the head tree 12107cf2ec and the merge result 03c441a572 each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1522#pullrequestreview-6470727257",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

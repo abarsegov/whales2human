@@ -3,8 +3,18 @@
  "title": "[T-1782] Hunting whales sharing a course: not confirmed at four other sites",
  "author": "abarsegov",
  "state": "open",
- "head": "bfe20325ca53997f13f156fd7f676772de1debe4",
+ "head": "f577223b93a002a29e8c98f36dd18582964c8c85",
  "comments": [],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6470543427,
+   "submitted_at": "2026-12-22T23:41:21Z",
+   "body": "The planned score reproduces from your bearing table: +.059 (-.127 to .323), 112 pairs on 29 station-days. The merge is clean, and the records, the frozen plan and the progress bar are fine. I found no error.\n\nIt is held because the bearing table has not been checked against audio. No recording of a test day is on this machine, and `experiments/adeon/far-files.csv` pins them by MD5 only. I fetch a source only when its SHA-256 matches the pin.\n\nPlease add SHA-256 values for the six recordings with the most weight in the test: `AMAR510.20190417T170139Z`, `AMAR510.20190417T232139Z`, `AMAR510.20190505T080139Z`, `AMAR510.20190409T192139Z`, `AMAR510.20190412T192139Z` and `AMAR511.20181108T232104Z`. They total about 170 MB. I will then fetch them from NOAA and compare the bearings.\n",
+   "state": "COMMENTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1782#pullrequestreview-6470543427",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }
