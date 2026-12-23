@@ -665,8 +665,9 @@ Every number was reproduced. What had to change is wording, and the pattern is t
 
 ### E061 Are companies of whales that swim the same way of one size? (2026-12-23, exploration, **too few, open**)
 
-- If they are, size could make their common pace. BLE 2018-2020 has body length from the clicks for 595 whales in our pairs. Both clearly moving: same way +0.18 (-0.02 to 0.41), 97 pairs, opposite ways -0.02 (-0.17 to 0.14), 41 pairs. With slow whales too +0.17 and +0.20. No answer.
-- The Northeast Channel has three years of whales and `length.py` can read them. That would decide it.
+- If they are, size could make their common pace. BLE 2018-2020 has body length from the clicks for 290 whales of our table. Slow whales included: same way +0.46 (0.18 to 0.86), 100 pairs, opposite ways +0.27 (0.14 to 0.44), 67 pairs, difference +0.19 (-0.09 to 0.56). Both clearly moving +0.17 and +0.19, 37 and 15 pairs. No answer.
+- **Corrected the same hour:** the first numbers here (+0.18 and -0.02) joined two tables by whale number, and the two number the whales differently. Now matched by direction and pace. No pull request used the wrong join. The join in `whales-elsewhere.csv` was checked: 7,814 whales, bearing and start agree in all. **Lesson: check every join by a second column.**
+- At the Northeast Channel some 40 pairs of one recording would have both lengths, too few as well. Parked.
 
 ### E062 Same way or opposite ways at stations without distances (2026-12-23, **exploratory after a leak**, clean test frozen in 6e34a87e5 at 13:53 UTC)
 
@@ -675,6 +676,12 @@ Every number was reproduced. What had to change is wording, and the pattern is t
 - The advantage of the same way is gone after 1.5 hours, as it would be for one whale that passes by. So only pairs of one recording count as proof.
 - As a guess at the way of a whale it is weak: whales within 5% of each other in pace swim the same way in 65% of pairs, whales a third apart in 57%.
 - **Clean test:** five untracked AEON recorders inside the Gulf of Maine, `experiments/moves-together/gulf-plan.md` in `claude/opposite-ways`. Main measure: two whales of one recording. Click search started 13:52 UTC, about four hours.
+
+### E063 Do the paces of two whales that go together draw closer within minutes? (2026-12-23, exploration, **no**)
+
+- If one adjusts to the other, the gap between their paces should shrink from the first half of a recording to the second. Stations without distances, both heard for three minutes at once.
+- Same way, both clearly moving: gap 14.5%, change +4.9 points (0.5 to 9.6), so rather wider, 62 pairs. Opposite ways -2.4 (-7.8 to 3.1). All 284 pairs +0.2 (-2.3 to 2.6). BLE 2018-2019: same way +1.9 (-2.0 to 6.7), 52 pairs.
+- They are alike from the start and do not grow more alike. It fits a common state and not an adjustment within minutes. No plan, no pull request.
 
 ### Upkeep, 2026-12-23: files above 1 MiB
 
