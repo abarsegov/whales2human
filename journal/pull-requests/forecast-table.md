@@ -13,7 +13,7 @@ It adds one row to the README table and qualifies the pages on shared course and
 
 ## Evidence
 
-- **Plan:** `experiments/forecast/plan.md`, commit 9d6310826. Strengths fitted on 2018 to 2020 and 2022, scored on the other seasons and places.
+- **Plans:** `experiments/forecast/plan.md`, commit 9d6310826, and `learn-plan.md`, commit 1cc4a8e3f. Strengths fitted on 2018 to 2020 and 2022, scored on the other seasons and places.
 
 | Part of the squared error that goes | One other whale | Its own last two minutes | What the other adds to its own |
 | --- | ---: | ---: | ---: |
@@ -24,12 +24,14 @@ It adds one row to the README table and qualifies the pages on shared course and
 
 - **Against our expectation:** we had foretold that course and pace would help too. They are alike between whales, but too weakly to forecast with.
 - **A reaction would have shown:** a planted whale that moves a fifth of the way to its companion adds 9.0, 8.8, 10.5 and 5.1%, in the order of the table. All upper ends lie below.
+- **Not only straight lines:** decision trees that see all numbers of all companions do no better than trees that see whales of another day in their place: -0.1% (-0.3 to 0.1), -0.1% (-7.2 to 5.6), 0.0% (-0.9 to 1.0) and -0.9% (-7.5 to 5.4), in the order of the table. Three kinds of planted reaction are excluded for the first three, the speed up or down stays open.
+- **A trap:** whales heard 20 to 90 minutes earlier do help with the pace, +2.5% (1.2 to 3.8). It is the whale itself, heard before: +3.9% from the same bearing, -0.3% from the other side.
 - **Tried to break it:** the +1.4% for the depth is the whale's own movement. With its own speed up or down in the forecast 0.1% is left. With the usual depth at each distance taken out, one whale still tells +16.1% (2.7 to 28.4) of the depth. Without the heaviest day +22%, every forecast alike +21%, every day alike +35%.
 - **Counterexample:** the season 2019-2020 alone gives +19% (-7 to 41) for the depth.
-- **Weakest point:** nearly all depths come from Blake Escarpment. Only straight-line forecasts from two minutes were tried.
+- **Weakest point:** nearly all depths come from Blake Escarpment. Only the last minutes were used, so a reaction within seconds or a rare one would not show.
 - **What would refute it:** a forecast fixed in advance that takes away more than a twentieth of the error with another whale's clicks, beside the whale's own last two minutes with its speed.
 - **Sources:** SADEON and S-AEONP in SOURCES.md, no new audio.
-- **Replay:** `experiments/README.md#one-table-of-forecasts`, half a minute from the tables. No manual step.
+- **Replay:** `experiments/README.md#one-table-of-forecasts`, half a minute from the tables, ten more for the learner. No manual step.
 
 ## Before requesting review
 

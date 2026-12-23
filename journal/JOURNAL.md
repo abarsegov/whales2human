@@ -843,6 +843,21 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - Depth stands with the distance taken out (+16%, 3 to 28).
 - Branch `claude/forecast-table`, [page](https://github.com/abarsegov/whales2human/blob/claude/forecast-table/discoveries/neighbour-forecast.md), pull request text ready.
 
+### E083 Do males that hunt at one place keep company? (2026-12-23, exploration, **dropped, too few cases**)
+
+- **Idea, new here:** males can be known again by their pulses. If two were heard together and one is still there hours later, is the other there too?
+- **2022:** of 749 recordings within 12 hours after such a pair, 66 hold both again. For 20 to 60 minutes apart both are found in 16% of cases, in one recording in 9%. **They seem to take turns, but the recorder does that:** only 22% of recordings give a clear spacing for two whales, the louder one hides the other.
+- **2023 to 2025 has 15 such cases.** No test is possible. Not scored, not published.
+
+### E084 A learner instead of a straight line (2026-12-23, plan 1cc4a8e3f at 19:26 UTC, scored once, **finds nothing in companions**)
+
+- **Why:** the weak point of E082 was that only straight lines were tried.
+- **True companions against strangers in their place,** beyond the own past: depth -0.1% (-0.3 to 0.1), sideways -0.1% (-7.2 to 5.6), pace 0.0% (-0.9 to 1.0), up or down -0.9% (-7.5 to 5.4). Three kinds of planted reaction are excluded for the first three. Up or down stays open.
+- In development the sideways speed had +6.6% (1.5 to 12.5). It did not come back.
+- **Trap found:** whales heard 20 to 90 minutes earlier help with the pace, companions of the same minute do not. The earlier whale is the whale itself: +3.9% within 15 degrees, -0.3% beyond 90. By its pulses the same whale +2.4% (0.4 to 4.4), surely another +0.5% (-0.3 to 1.5).
+- **Method to keep:** give the comparison learner strangers instead of nothing. Then both have as many numbers to get lost in.
+- On the page of E082, branch `claude/forecast-table`.
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).
