@@ -1,0 +1,53 @@
+screen clips rows anchors overlap short retained returns 17 399 228 1 53 174 166
+audio sw140a_Coda_15 bins 158 prefix checked True
+audio sw140a_Coda_16 bins 277 prefix checked True
+audio sw140a_Coda_2 bins 303 prefix checked True
+audio sw140a_Coda_3 bins 112 prefix checked True
+audio sw140b_Coda_11 bins 241 prefix checked True
+audio sw140b_Coda_12 bins 270 prefix checked True
+audio sw140b_Coda_13 bins 80 prefix checked True
+audio sw140b_Coda_14 bins 99 prefix checked True
+audio sw140b_Coda_25 bins 316 prefix checked True
+audio sw143a_Coda_1 bins 0 prefix checked False
+audio sw143a_Coda_2 bins 424 prefix checked True
+audio sw143a_Coda_3 bins 282 prefix checked True
+audio sw143a_Coda_4 bins 41 prefix checked True
+audio sw143a_Coda_5 bins 122 prefix checked True
+audio sw143a_Coda_6 bins 140 prefix checked True
+audio sw143a_Coda_7 bins 483 prefix checked True
+audio sw143a_Coda_9 bins 118 prefix checked True
+check prefixes 16 bins 3466
+selection [('early added', 11), ('early primary', 857), ('scheduled', 18097), ('short', 75), ('wear', 963)]
+fit Q-model audio 2018-05-20 single, off, on, difference 0.20502131343547048 0.18157718923391708 0.21085507424872058 0.029277885014803495
+day Q-model audio 2018-05-20 fitted gain, max over original history 0.000058849 0.002326739
+fit Q-model audio 2018-05-23 single, off, on, difference -0.24185842799190183 -0.2968752703028532 -0.22132194315556997 0.07555332714728324
+day Q-model audio 2018-05-23 fitted gain, max over original history 0.000506670 0.029772750
+gain Q-model audio cross pooled, May 20, May 23, min delete, fitted pooled 0.001622596 0.001756510 0.001414515 0.0007140926439689289 sw140b_Coda_11 0.000234201
+fit Q-model older 2018-05-20 single, off, on, difference 0.20502131343547048 0.5255128456286147 0.10404551038219034 -0.4214673352464243
+day Q-model older 2018-05-20 fitted gain, max over original history 0.014297322 0.016565212
+fit Q-model older 2018-05-23 single, off, on, difference -0.24185842799190183 -0.2116215655006537 -0.2560940954272346 -0.044472529926580906
+day Q-model older 2018-05-23 fitted gain, max over original history 0.000194454 0.029460534
+gain Q-model older cross pooled, May 20, May 23, min delete, fitted pooled -0.014510906 0.001258576 -0.039014255 -0.020454917163517883 sw140b_Coda_25 0.008775114
+fit Q-model Q 2018-05-20 single, off, on, difference 0.20502131343547048 0.10240244125311526 1.0634259137680808 0.9610234725149656
+day Q-model Q 2018-05-20 fitted gain, max over original history 0.040620748 0.042888638
+fit Q-model Q 2018-05-23 single, off, on, difference -0.24185842799190183 -0.380095415663928 0.8734004283781693 1.2534958440420974
+day Q-model Q 2018-05-23 fitted gain, max over original history 0.075334959 0.104601039
+gain Q-model Q cross pooled, May 20, May 23, min delete, fitted pooled 0.053726582 0.039956979 0.075122427 0.03889088832034746 sw143a_Coda_7 0.054213662
+decision Q-model False
+fit history audio 2018-05-20 single, off, on, difference 0.143629634908794 0.11554215734234297 0.1506313089665503 0.03508915162420734
+day history audio 2018-05-20 fitted gain, max over original history 0.000084783 0.008688373
+fit history audio 2018-05-23 single, off, on, difference -0.28824220430444447 -0.33725165158395565 -0.270025104473399 0.06722654711055664
+day history audio 2018-05-23 fitted gain, max over original history 0.000400975 0.040951441
+gain history audio cross pooled, May 20, May 23, min delete, fitted pooled 0.001556080 0.001569044 0.001535934 0.0007740288697345606 sw140b_Coda_11 0.000208593
+fit history older 2018-05-20 single, off, on, difference 0.143629634908794 0.45757605367365184 0.044505746541982805 -0.41307030713166903
+day history older 2018-05-20 fitted gain, max over original history 0.013773884 0.022377474
+fit history older 2018-05-23 single, off, on, difference -0.28824220430444447 -0.2523943235263022 -0.3050476134682588 -0.052653289941956616
+day history older 2018-05-23 fitted gain, max over original history 0.000272527 0.040822993
+gain history older cross pooled, May 20, May 23, min delete, fitted pooled -0.013063555 0.001486767 -0.035672516 -0.019121157356307913 sw140b_Coda_25 0.008487208
+fit history Q 2018-05-20 single, off, on, difference 0.143629634908794 0.04309966449099334 0.9772932859376289 0.9341936214466355
+day history Q 2018-05-20 fitted gain, max over original history 0.038671373 0.047274963
+fit history Q 2018-05-23 single, off, on, difference -0.28824220430444447 -0.42483160223144545 0.8068213549985739 1.2316529572300192
+day history Q 2018-05-23 fitted gain, max over original history 0.073035135 0.113585601
+gain history Q cross pooled, May 20, May 23, min delete, fitted pooled 0.051400893 0.037821642 0.072500959 0.036435434089963255 sw143a_Coda_7 0.052127063
+decision history False
+check all optimum gradients and scalar likelihood comparisons passed
