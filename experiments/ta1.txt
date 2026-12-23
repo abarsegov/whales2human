@@ -1,0 +1,42 @@
+check S01 rows days focal past future 3774 13 1706 0.31675825 0.31090335
+check S19A rows days focal past future 3189 14 1423 0.27985976 0.27275945
+counts S01 past future both 2608 2600 2156
+weights S01 share_past share_future common 0.74719912 0.73399763 0.65623308
+difference S01 total shared_only one_side_only -0.00585490 +0.00404465 -0.00989955
+residual S01 past future difference +0.34623474 +0.32920314 -0.01703160
+day S01 sw061 counts 1341 1328 1187 past future common shared_delta unique_delta +0.25069647 +0.24629087 +0.74597701 -0.00426144 -0.00014416
+day S01 sw078 counts 197 192 167 past future common shared_delta unique_delta +0.20250753 +0.21049662 +0.68153595 +0.00852188 -0.00053279
+day S01 sw085 counts 282 271 222 past future common shared_delta unique_delta +0.22574921 +0.23441781 +0.69628752 +0.00708444 +0.00158416
+day S01 sw090 counts 271 272 195 past future common shared_delta unique_delta +0.20255888 +0.19570367 +0.66433022 -0.00230667 -0.00454854
+day S01 sw091 counts 111 116 75 past future common shared_delta unique_delta +0.16161962 +0.16709586 +0.57490637 +0.00130698 +0.00416926
+day S01 sw097 counts 13 12 8 past future common shared_delta unique_delta +0.33206025 +0.30777237 +0.59090909 +0.03732022 -0.06160810
+day S01 sw100 counts 138 147 113 past future common shared_delta unique_delta +0.30038863 +0.27569589 +0.70085470 -0.00915069 -0.01554204
+day S01 sw106 counts 66 70 46 past future common shared_delta unique_delta +0.40602173 +0.35748648 +0.56481481 -0.01995106 -0.02858419
+day S01 sw114 counts 24 26 21 past future common shared_delta unique_delta +0.16028642 +0.17053915 +0.81818182 -0.00853765 +0.01879038
+day S01 sw115 counts 14 15 11 past future common shared_delta unique_delta +0.76639737 +0.78302592 +0.65384615 -0.00513742 +0.02176597
+day S01 sw119 counts 42 39 29 past future common shared_delta unique_delta +0.44538982 +0.45762299 +0.54838710 +0.05954317 -0.04731000
+day S01 sw133 counts 86 84 64 past future common shared_delta unique_delta +0.54195948 +0.49864062 +0.65942029 -0.00155693 -0.04176194
+day S01 sw134 counts 23 28 18 past future common shared_delta unique_delta +0.12222186 +0.13695532 +0.63157895 -0.01029443 +0.02502789
+omit S01 common 0.6427373465405074 sw114 0.6652202399911428 sw119
+omit S01 difference -0.007728521571337077 sw115 -0.0022982050026751355 sw106
+counts S19A past future both 2172 2157 1762
+weights S19A share_past share_future common 0.69081429 0.66743043 0.60922452
+difference S19A total shared_only one_side_only -0.00710030 -0.00406637 -0.00303393
+residual S19A past future difference +0.29578945 +0.27761967 -0.01816978
+day S19A sw061 counts 1257 1241 1086 past future common shared_delta unique_delta +0.22714961 +0.22728071 +0.73340356 -0.00037103 +0.00050213
+day S19A sw078 counts 157 152 124 past future common shared_delta unique_delta +0.17438954 +0.17950219 +0.64734848 +0.00252215 +0.00259050
+day S19A sw085 counts 259 250 200 past future common shared_delta unique_delta +0.21618184 +0.21658342 +0.69833333 +0.00048193 -0.00008036
+day S19A sw090 counts 51 52 30 past future common shared_delta unique_delta +0.13648880 +0.11292678 +0.52536232 -0.01354939 -0.01001262
+day S19A sw091 counts 41 41 27 past future common shared_delta unique_delta +0.19750370 +0.19208868 +0.60294118 -0.00005811 -0.00535691
+day S19A sw097 counts 16 15 10 past future common shared_delta unique_delta +0.26359552 +0.25132928 +0.60714286 +0.02849796 -0.04076420
+day S19A sw100 counts 134 137 106 past future common shared_delta unique_delta +0.29420020 +0.26346768 +0.70535714 -0.00917260 -0.02155992
+day S19A sw103 counts 45 46 27 past future common shared_delta unique_delta +0.37149694 +0.32581977 +0.50000000 -0.00129103 -0.04438614
+day S19A sw106 counts 61 64 41 past future common shared_delta unique_delta +0.41887057 +0.36727104 +0.57000000 -0.01110490 -0.04049463
+day S19A sw114 counts 20 22 16 past future common shared_delta unique_delta +0.10683602 +0.13557705 +0.73684211 -0.00244738 +0.03118841
+day S19A sw115 counts 13 14 10 past future common shared_delta unique_delta +0.65054969 +0.64777033 +0.62500000 -0.00556554 +0.00278618
+day S19A sw119 counts 6 6 2 past future common shared_delta unique_delta +0.23776798 +0.30378019 +0.30000000 -0.03181462 +0.09782683
+day S19A sw133 counts 89 89 65 past future common shared_delta unique_delta +0.52110702 +0.48326554 +0.64583333 -0.00259534 -0.03524614
+day S19A sw134 counts 23 28 18 past future common shared_delta unique_delta +0.10189916 +0.11196969 +0.63157895 -0.01046130 +0.02053182
+omit S19A common 0.5994077809420904 sw114 0.6330110198084872 sw119
+omit S19A difference -0.012724343652549264 sw119 -0.003677286710321026 sw106
+decision [True, True] True
