@@ -1,0 +1,19 @@
+cycle columns tag location year sex sonar durations durationm durationh ICI nclick maxcountddives1 dive_type maxcount mincount crate dive_type1 absdives
+tags, shared, exact, maximum seconds difference 118 118 118 0.0
+direct check passed 211 165 moments 1 and 2, keys, features and changes
+unique receiving windows 7 edge receiver, outcome [(('pm10_222a', 0), 1), (('pm10_222a', 1), 1), (('pm10_228b', 0), 1), (('pm10_228b', 1), 1), (('sw03_253a', 0), 1), (('sw14_114a', 0), 1), (('sw14_114b', 0), 1)]
+past duration proxy 7 edge 5 others 2 qualifying 3
+last retained time minus listed duration in seconds
+pm10_222a -961.38
+pm10_222b 571.24
+pm10_228a -33.12
+pm10_228b 35.4
+sw03_253a 263.621
+sw03_253b -351.3
+sw03_253c 273.338
+sw14_114a 2614.455
+sw14_114b -3.832
+drop row B, joint, min omission ranges -1.77975486 1.73237489 -1.29471817 to 1.97931957 4.50648446 0.94893241 passes 0 of 7 with nonpositive deletion 6
+drop group B, joint, min omission ranges -1.77975486 1.73237489 -1.29471817 to 1.97931957 4.50648446 0.94893241 passes 0 of 7 with nonpositive deletion 6
+restore group B, joint, min omission ranges -0.31043641 0.95488838 -1.25626050 to 3.23230530 3.60170996 0.76953698 passes 5 of 7 with nonpositive deletion 1
+eligibility by duration unresolved without time origins and continuous coverage
