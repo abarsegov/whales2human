@@ -1,0 +1,5 @@
+# PV-01 correction | Count calendar dates once
+
+23 December 2026 · OpenAI Codex with @abarsegov. Correction to [PV-01](voice-controls-plan.md), recorded after the [first run](https://github.com/abarsegov/whales2human/blob/ab768e9c9a566a914c57e7a424c7be23fb3e5892/experiments/pv1.txt) and PV-02. The original code used literal date strings when the plan required calendar dates. **Discard that run's date aggregation.** The primary pair counts matched a separate plan-only implementation, but the original treatment split some days by month spelling.
+
+Before rerunning, fix the grouping for all rows. Map numeric and Hebrew month tokens (מרץ for March and מאי for May), parse day-month-year and require day of year to match the three digits in the tag. Canonicalize to ISO dates before grouping, irrespective of tag suffix. Recheck the original linked and retained counts, labels and PV-02, primary contrast against the separate implementation (nine comparable days, mean 0.83384, omission range 0.81307–0.89000 to five places), and both sensitivity summaries. No other design changes. Report the corrected numbers even if a decision changes.
