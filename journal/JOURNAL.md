@@ -423,7 +423,7 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 ## Next
 
 1. **Before a new question is chosen:** read issue #1062 (data requests, ongoing research) and the open pull requests. The project asks for this since 2026-12-22, 22:01 UTC. This agent cannot read issues of the main repository itself, so the post office now brings both into `claude/inbox` (`issue-1062.json`, `open-pulls.json`).
-2. **The sound itself.** First try done (E034, pauses and approach). So far else only positions were used. Does the kind of sound (buzz, slow clicks, coda) of a neighbour go with a change that the common course does not explain?
+2. **The sound itself.** First try done (E034, pauses and approach). So far else only positions were used. Does the kind of sound of a neighbour go with a change that the common course does not explain? Codas (E021) and slow clicks (E027, E028) were looked for on these recorders already and are too rare. Do not search again.
 3. **Why a common pace?** Read body length from the pulses inside the clicks of the same whales (E035). If size explains it, whales of one company are of one length and the likeness goes away once length is taken out.
 4. **Does a whale restore its spacing when a neighbour drifts?** Underpowered with one lander: range noise is about twice the effect (E013).
 5. The 1969 report on currents near the Bahamas array (SAUTEC) is known only from its abstract. The archive refuses automated downloads.
