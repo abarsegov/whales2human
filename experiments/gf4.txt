@@ -1,0 +1,24 @@
+match 279.8733 5 96.8 149.6 87.8 79.8 ms 2.98 lead 3.2
+match 280.7191 4 101.1 84.9 90.6 ms 2.93 lead 2.9
+match 284.6353 5 101.5 130.8 92.3 72.5 ms 3.18 lead 9.7
+match 285.4855 4 92.6 88.1 95.4 ms 2.92 lead 3.3
+match 288.8572 5 108.7 131.4 88.3 84.2 ms 3.17 lead 8.0
+match 289.7028 3 92.7 80.8 ms 2.91 lead 3.2
+pair 1 A B first2 last3 spacing/lead 2.98/3.22 2.93/2.87 2.97/0.74 2.99/3.56
+single A 2.96/0.54 3.17/1.29 2.98/2.89 2.99/3.00 3.01/3.62
+single B 2.95/4.14 2.92/3.07 2.79/0.41 3.05/2.68
+omit 2.98/2.52 2.98/4.60 2.97/3.06 2.97/2.47 2.97/2.67
+orders 2.98 2.98 split 0 of 120 omit split 0 of 5
+decision 1 stable spacing True transition False full split False flag robust True
+pair 2 A B first2 last3 spacing/lead 3.18/9.69 2.92/3.26 3.17/9.25 3.19/9.60
+single A 3.16/9.13 3.17/8.48 3.18/9.31 3.19/9.40 3.20/3.44
+single B 2.93/5.25 2.94/2.57 2.92/1.70 2.94/4.06
+omit 3.18/9.64 3.18/9.93 3.18/9.60 3.18/9.59 3.17/9.11
+orders 3.18 3.18 split 120 of 120 omit split 5 of 5
+decision 2 stable spacing True transition False full split True flag robust True
+pair 3 A B first2 last3 spacing/lead 3.17/7.97 2.91/3.23 3.18/3.66 3.16/7.87
+single A 3.10/4.60 3.18/2.75 3.17/8.71 3.16/7.89 3.15/7.33
+single B 3.11/0.05 2.91/3.28 2.92/5.21
+omit 3.17/8.32 3.17/7.62 3.17/7.90 3.17/7.84 3.17/7.04
+orders 3.17 3.17 split 120 of 120 omit split 5 of 5
+decision 3 stable spacing True transition False full split True flag robust True
