@@ -28,7 +28,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   - Reactions to single clicks and pauses: none seen, but the test is blunt (E007 corrected, inconclusive). Nor do whales come nearer after a neighbour's pause (E034, inconclusive, over three seasons less than about 0.03 m/s).
   - **Slow clicks of one whale do not change what hunting whales do in the next minute** (E043, 1,047 cases, within 3 points), nor are they answered in kind. Nor do hunting whales as a group swim towards the caller or away (E047, 0.00, -0.13 to +0.13).
   - **Whales start and stop clicking independently of each other** within about 1 in 100 for the next minute (E045, E046, 33 deployments). **Nor do they change pace or loudness then** (E056, within 0.7% and 0.1 dB). The lead "one falls silent, another starts" was not confirmed.
-- **Instruments at the recorder do not see what whales share** (E054): echosounder, thermometer and clock foretell neither course nor pace of the next whale. Whales heard 12 to 90 minutes earlier do for course (held), undecided for pace.
+- **Instruments at the recorder do not see what whales share** (E054): echosounder, thermometer and clock foretell neither course nor pace of the next whale. Whales heard 12 to 90 minutes earlier do for course, **but they may be the same whales** (E064).
 - **It covers at least 3 km** (E057, held at BLE): far whales are as alike in course and pace as close ones. **It does not reach the next station, 97 km away** (E059, held, pace).
 - **A common depth needs no common course, the pace partly goes with it** (E060, held at BLE).
 - **What they share belongs to an hour or two, not to the moment** (E049): course, depth, pace and vertical speed. Certainly different whales up to 1.5 hours apart are alike. Same recording against the hour around it: +0.05 to +0.07 in all four, none certain.
@@ -690,7 +690,11 @@ Every number was reproduced. What had to change is wording, and the pattern is t
 
 - **Rule:** if the later whale is behind the first, on the side the first came from, it is another whale. Needs only bearings, so it works at every lander.
 - **It matters.** Exploratory set of E062, same way, up to 1.5 hours: later whale ahead +0.67, behind +0.32. Two whales for certain (one recording or behind): same less opposite ways **+0.19 (0.07 to 0.31)**, not +0.37. Added to the Gulf plan as measure 4 at 14:13 UTC, before any track there existed.
-- **Checked our other results.** E059 (same station against the next one) had this hole. With two whales of one recording it is +0.41 against +0.05, difference +0.36 (0.20 to 0.56), so it stands. Hole and check are now on the page. E060 and E049 already had pairs of one recording and pairs too far apart. E035, E041 use whales heard at once.
+- **Checked our other results.** E059 (same station against the next one) had this hole. With two whales of one recording it is +0.41 against +0.05, difference +0.36 (0.20 to 0.56), so it stands. Hole and check are now on the page. E060 and E049 already had pairs of one recording and pairs too far apart. E035, E041 use whales heard at once. #2097 has positions and whales too far apart to be one.
+- **It breaks one of ours, [#2135](https://github.com/DenisSergeevitch/whales2human/pull/2135) (E054).** Course of the next whale from earlier ones: the 16% gain comes only from pairs that may be one whale (-20.9%). With earlier whales that must be others +0.1% (2017-2018 and 2019-2020) and +0.8% (2018-2019). Likeness: one recording +0.50, behind +0.03, ahead +0.71. The check is too strict, since a company that swims on is ahead as well, so the share of the company stays open. Page, title, README row and pull request text corrected at 14:23 UTC. That instruments foretell nothing stands.
+- **Lesson:** at a lander without distances, never build a claim on whales of different recordings without this check.
+
+**Also frozen for the inner Gulf, 14:21 UTC (da8ddd548):** `gulf-wide-plan.md` in `claude/shared-reach`. Is the pace of whales at two stations of the Gulf, 85 km apart or more, alike? Development (Northeast Channel and AEON2, 2023-2024): -0.03 (-0.13 to +0.05), one recording +0.39. Prediction: local again.
 
 ### E065 Does a slow click pace foretell that whales leave? (2026-12-23, plan frozen 14:19 UTC in 17c0c4a98, scored once, **failed, dropped**)
 

@@ -1,4 +1,4 @@
-<!-- Title: [T-2135] Earlier whales foretell the next whale's course, an echosounder and a thermometer at the same spot do not -->
+<!-- Title: [T-2135] An echosounder, a thermometer and a clock at the recorder do not foretell the course of hunting whales. Whales heard earlier do, but may be the same whales -->
 Stands alone on `main`. It brings in a new source, the echosounders of the ADEON landers, and uses whale tables made for #1782, #1976 and #1978.
 
 ## One claim
@@ -6,6 +6,7 @@ Stands alone on `main`. It brings in a new source, the echosounders of the ADEON
 - **ID:** T-2135. Parents: T-1254, T-1976, T-1978. Related: T-2097.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code found the echosounder files, made the rules on 2018-2019, froze them, scored two other seasons once and tried to break the result. No second person has checked it.
+- **Corrected on 2026-12-23, our own finding:** the first version said that earlier whales foretell the next whale. We had not excluded one whale heard twice. A later whale behind the earlier one must be another, and with only such pairs the gain is gone.
 - **Type:** planned test. The instruments of the test seasons were unseen. The whales in them had been used before for other questions.
 - **After this PR a reader should believe:** at two sites the likeness of hunting whales in course is not explained by what an echosounder, a thermometer and a clock at the recorder can see. It is not shown that whales listen.
 
@@ -22,11 +23,14 @@ It adds one row to the README table. The progress bar is unchanged.
 | All instruments | -0.2% (-2.8 to +2.9) | +1.5% (+0.2 to +3.9) |
 | Earlier whales beyond all instruments | **-16.0% (-26.0 to -5.5)** | -24.8% (-48.2 to +10.6) |
 | Verdict of the plan | **held** | **undecided** |
+| Earlier whales that must be others, 95%, not planned | +0.1% (0.0 to +0.2), 341 whales | |
+| Earlier whales that may be the same, 95%, not planned | -20.9% (-30.8 to -10.5), 540 whales | |
 
 - **Could the instruments have been found?** Yes. An effect of the echo or the temperature, planted as strongly as whales really resemble each other, takes off 33 to 38%, and earlier whales then add nothing in 30 of 30 runs.
-- **Tried to break it:** a forest of trees instead of lines (instruments again nothing), every week left out in turn (course -14 to -18%), two whales of one recording, which are surely two (as alike as whales an hour apart).
-- **Counterexample:** earlier whales 60 degrees away or more add nothing, -0.5% (-7 to +9) for course. So this is about whales in a similar direction, probably companions.
-- **Weakest points:** the echosounder sees the water above the recorder and not where the whales hunt. Currents were not measured. Some earlier whales may be the same whale.
+- **Tried to break it:** a forest of trees instead of lines (instruments again nothing), every week left out in turn (course -14 to -18%), two whales of one recording, which are surely two.
+- **Two for certain:** whales of one recording share a course, likeness +0.50 (+0.29 to +0.73). Whales of two recordings with the later one behind do not, +0.03 (-0.11 to +0.21). Companions that swim on are ahead, like the whale itself, so how much of the 16% is company stays open.
+- **Counterexample:** earlier whales 60 degrees away or more add nothing, -0.5% (-7 to +9) for course.
+- **Weakest points:** the echosounder sees the water above the recorder and not where the whales hunt. Currents were not measured.
 - **What would refute it:** an instrument nearer to the whales that foretells their course as well as earlier whales do.
 - **Of use to others:** an hourly table of echo strength, echo depth and bottom temperature, and a small reader for the raw files.
 - **Sources:** SADEON, and new SADEONE, in SOURCES.md. No raw files included.
