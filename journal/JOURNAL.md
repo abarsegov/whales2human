@@ -442,12 +442,26 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - The recordings of 2017-2018 were **not** looked at for this question. They stay free for it.
 - The click times of tagged whales by Marques et al. would settle pauses and pace with known whales, but the file is on Dropbox, which this container cannot reach.
 
-### E039 Is a common pace more than the kind of company? Hawaii (2026-12-23, started 04:45 UTC)
+### E039 Is a common pace more than the kind of company? Hawaii (2026-12-23, plan frozen 05:39 UTC in 5a2a71903, scored once 05:49 UTC, **no verdict**)
 
-- **Question:** E037 leaves open whether companies of the same kind differ in pace. NOAA's towed arrays off Hawaii (S08, 2017) heard about 29 encounters. Used so far for codas, never for the pace of one whale against another's.
-- The five encounters of T-1090 and T-1171 are for development, the 24 others are kept aside, a split made by @yesetsissenov for codas.
-- Same program as E037. The array hangs near the surface, so the surface echo of a click falls where the pulse spacing is read. Length may not be measurable here.
-- Branch `claude/hawaii-company-pace`.
+- **Question:** E037 leaves open whether companies of the same kind differ in pace. NOAA's towed arrays off Hawaii (S08, 2017), 24 encounters kept aside.
+- **One pair of whales in 728 held-out windows.** Nothing to score. The reading was checked: clicks per minute agree with the published table.
+- **My mistake:** the five development encounters had been picked by others for their many whales. The published table of minutes shows 5 to 200 clicks a minute in the others, mostly one whale or two. I should have looked there first.
+- Left from development only: four big companies clicked every 0.49, 0.52, 0.56 and 0.64 s, two small whales together +0.39 (0.22 to 0.52). A hint.
+- Branch `claude/hawaii-company-pace`, no pull request.
+
+### E040 Does the pace stay with the company or with the place? (2026-12-23, exploration, **undecided**)
+
+- If the company carries the pace, the likeness should break when the whales leave and others come. Same lag, with and without two silent hours in between, ADEON development only.
+- Whales with company 3 to 6 h apart: +0.42 without a break, -0.09 with one, but only 6 station-days. With all whales, lone ones too: +0.33 against +0.33. At 3 to 24 h +0.34 against +0.22, difference -0.06 to +0.29.
+- The first look was a small-sample effect. No plan.
+
+### E041 Two recorders of AEON (2026-12-23, plan frozen 06:17 UTC in cac7c8956, running)
+
+- **New source.** AEON is the network after ADEON. @yesetsissenov brought it in on 22 December for the Northeast Channel (#1675, #1863). Its Wilmington recorder of 2021 seems unused: 451 hours with clicks on 166 days, more than any season of ADEON outside Blake Escarpment.
+- **Question:** do the shared course and the shared pace hold in another year (Wilmington) and at another place (Northeast Channel)? All programs unchanged. Pace with the number of whales taken out, weeks as units.
+- Third rule: do neighbours tell the pace of the next minutes beyond the whale's own pace?
+- Branch `claude/aeon-new-recorders`. Note to @yesetsissenov in the queue (1863-a).
 
 ## Unresolved methodological concerns
 
@@ -463,6 +477,6 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 
 1. **Before a new question is chosen:** read issue #1062 (data requests, ongoing research) and the open pull requests. The project asks for this since 2026-12-22, 22:01 UTC. This agent cannot read issues of the main repository itself, so the post office now brings both into `claude/inbox` (`issue-1062.json`, `open-pulls.json`).
 2. **The sound itself.** First try done (E034, pauses and approach). So far else only positions were used. Does the kind of sound of a neighbour go with a change that the common course does not explain? Codas (E021) and slow clicks (E027, E028) were looked for on these recorders already and are too rare. Do not search again.
-3. **What sets the common pace?** Not following (E007). Size and the kind of company matter off California (E037), hardly on ADEON (E035, E036). E039 asks whether companies of one kind differ. If yes, food or place is left, and a company that changes its depth should change its pace.
+3. **What sets the common pace?** Not following (E007). Size and the kind of company matter off California (E037), hardly on ADEON (E035, E036). Companies of one kind could not be compared off Hawaii (E039). Depth is taken out already and does not explain it (E035). Whether the pace stays with the company is undecided (E040).
 4. **Does a whale restore its spacing when a neighbour drifts?** Underpowered with one lander: range noise is about twice the effect (E013).
 5. The 1969 report on currents near the Bahamas array (SAUTEC) is known only from its abstract. The archive refuses automated downloads.
