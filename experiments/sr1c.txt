@@ -1,0 +1,54 @@
+inventory prefix 218 1310 by focal label [(0, 110), (1, 108)]
+inventory positive 218 1321 by focal label [(0, 110), (1, 108)]
+inventory complete 215 1294 by focal label [(0, 108), (1, 107)]
+panel prefix
+intersections 71 files 137 verified 70 unresolved 1 sample corrections [(-1, 10), (0, 48), (1, 12)]
+coverage clicks 2 pairs 67 extra IDs 706 isolated IDs 624 ('affected', 132) ('extra', 707) ('far_from_central', 625) ('files', 218) ('inside_span', 442) ('isolated', 625) ('outside_span', 265) ('references', 1310)
+role clicks 0 ('affected', 66) ('extra', 419) ('far_from_central', 380) ('files', 110) ('inside_span', 264) ('isolated', 380) ('outside_span', 155) ('references', 543)
+role clicks 1 ('affected', 66) ('extra', 288) ('far_from_central', 245) ('files', 108) ('inside_span', 178) ('isolated', 245) ('outside_span', 110) ('references', 767)
+score clicks 2 union TP FP FN 1310 707 0 P R F1 0.64947942 1.00000000 0.78749624
+score clicks 2 isolated TP FP FN 1310 625 0 P R F1 0.67700258 1.00000000 0.80739599
+decision loss at least .02 True
+coverage onsets 2 pairs 67 extra IDs 110 isolated IDs 96 ('affected', 111) ('extra', 111) ('far_from_central', 97) ('files', 218) ('inside_span', 57) ('isolated', 97) ('outside_span', 54) ('references', 218)
+role onsets 0 ('affected', 59) ('extra', 59) ('far_from_central', 52) ('files', 110) ('inside_span', 39) ('isolated', 52) ('outside_span', 20) ('references', 110)
+role onsets 1 ('affected', 52) ('extra', 52) ('far_from_central', 45) ('files', 108) ('inside_span', 18) ('isolated', 45) ('outside_span', 34) ('references', 108)
+score onsets 2 union TP FP FN 218 111 0 P R F1 0.66261398 1.00000000 0.79707495
+score onsets 2 isolated TP FP FN 218 97 0 P R F1 0.69206349 1.00000000 0.81801126
+coverage clicks 0 pairs 67 extra IDs 706 isolated IDs 624 ('affected', 132) ('extra', 707) ('far_from_central', 625) ('files', 218) ('inside_span', 442) ('isolated', 625) ('outside_span', 265) ('references', 1310)
+score clicks 0 union TP FP FN 1310 707 0 P R F1 0.64947942 1.00000000 0.78749624
+score clicks 0 isolated TP FP FN 1310 625 0 P R F1 0.67700258 1.00000000 0.80739599
+coverage onsets 0 pairs 67 extra IDs 110 isolated IDs 96 ('affected', 111) ('extra', 111) ('far_from_central', 97) ('files', 218) ('inside_span', 57) ('isolated', 97) ('outside_span', 54) ('references', 218)
+score onsets 0 union TP FP FN 218 111 0 P R F1 0.66261398 1.00000000 0.79707495
+score onsets 0 isolated TP FP FN 218 97 0 P R F1 0.69206349 1.00000000 0.81801126
+coverage clicks 15 pairs 66 extra IDs 703 isolated IDs 621 ('affected', 131) ('extra', 703) ('far_from_central', 621) ('files', 218) ('inside_span', 442) ('isolated', 621) ('outside_span', 261) ('references', 1310)
+score clicks 15 union TP FP FN 1310 703 0 P R F1 0.65077000 1.00000000 0.78844418
+score clicks 15 isolated TP FP FN 1310 621 0 P R F1 0.67840497 1.00000000 0.80839247
+coverage onsets 15 pairs 66 extra IDs 110 isolated IDs 96 ('affected', 110) ('extra', 110) ('far_from_central', 96) ('files', 218) ('inside_span', 57) ('isolated', 96) ('outside_span', 53) ('references', 218)
+score onsets 15 union TP FP FN 218 110 0 P R F1 0.66463415 1.00000000 0.79853480
+score onsets 15 isolated TP FP FN 218 96 0 P R F1 0.69426752 1.00000000 0.81954887
+panel positive
+intersections 71 files 137 verified 70 unresolved 1 sample corrections [(-1, 10), (0, 48), (1, 12)]
+coverage clicks 2 pairs 67 extra IDs 708 isolated IDs 626 ('affected', 132) ('extra', 709) ('far_from_central', 627) ('files', 218) ('inside_span', 445) ('isolated', 627) ('outside_span', 264) ('references', 1321)
+role clicks 0 ('affected', 66) ('extra', 419) ('far_from_central', 380) ('files', 110) ('inside_span', 265) ('isolated', 380) ('outside_span', 154) ('references', 551)
+role clicks 1 ('affected', 66) ('extra', 290) ('far_from_central', 247) ('files', 108) ('inside_span', 180) ('isolated', 247) ('outside_span', 110) ('references', 770)
+score clicks 2 union TP FP FN 1321 709 0 P R F1 0.65073892 1.00000000 0.78842137
+score clicks 2 isolated TP FP FN 1321 627 0 P R F1 0.67813142 1.00000000 0.80819823
+decision loss at least .02 True
+coverage onsets 2 pairs 67 extra IDs 110 isolated IDs 96 ('affected', 111) ('extra', 111) ('far_from_central', 97) ('files', 218) ('inside_span', 57) ('isolated', 97) ('outside_span', 54) ('references', 218)
+role onsets 0 ('affected', 59) ('extra', 59) ('far_from_central', 52) ('files', 110) ('inside_span', 39) ('isolated', 52) ('outside_span', 20) ('references', 110)
+role onsets 1 ('affected', 52) ('extra', 52) ('far_from_central', 45) ('files', 108) ('inside_span', 18) ('isolated', 45) ('outside_span', 34) ('references', 108)
+score onsets 2 union TP FP FN 218 111 0 P R F1 0.66261398 1.00000000 0.79707495
+score onsets 2 isolated TP FP FN 218 97 0 P R F1 0.69206349 1.00000000 0.81801126
+panel complete
+intersections 69 files 133 verified 68 unresolved 1 sample corrections [(-1, 10), (0, 46), (1, 12)]
+coverage clicks 2 pairs 65 extra IDs 686 isolated IDs 611 ('affected', 128) ('extra', 687) ('far_from_central', 612) ('files', 215) ('inside_span', 431) ('isolated', 612) ('outside_span', 256) ('references', 1294)
+role clicks 0 ('affected', 64) ('extra', 412) ('far_from_central', 375) ('files', 108) ('inside_span', 261) ('isolated', 375) ('outside_span', 151) ('references', 532)
+role clicks 1 ('affected', 64) ('extra', 275) ('far_from_central', 237) ('files', 107) ('inside_span', 170) ('isolated', 237) ('outside_span', 105) ('references', 762)
+score clicks 2 union TP FP FN 1294 687 0 P R F1 0.65320545 1.00000000 0.79022901
+score clicks 2 isolated TP FP FN 1294 612 0 P R F1 0.67890871 1.00000000 0.80875000
+decision loss at least .02 True
+coverage onsets 2 pairs 65 extra IDs 107 isolated IDs 93 ('affected', 108) ('extra', 108) ('far_from_central', 94) ('files', 215) ('inside_span', 56) ('isolated', 94) ('outside_span', 52) ('references', 215)
+role onsets 0 ('affected', 57) ('extra', 57) ('far_from_central', 50) ('files', 108) ('inside_span', 38) ('isolated', 50) ('outside_span', 19) ('references', 108)
+role onsets 1 ('affected', 51) ('extra', 51) ('far_from_central', 44) ('files', 107) ('inside_span', 18) ('isolated', 44) ('outside_span', 33) ('references', 107)
+score onsets 2 union TP FP FN 215 108 0 P R F1 0.66563467 1.00000000 0.79925651
+score onsets 2 isolated TP FP FN 215 94 0 P R F1 0.69579288 1.00000000 0.82061069
