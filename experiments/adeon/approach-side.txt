@@ -1,0 +1,35 @@
+Test season alone, then all three seasons and planted pulls. Nothing here has a vote.
+approach-2017-2018.csv
+  0 to 500 m apart                             -0.194 m/s (-0.586 to +0.097), 77 pauses, 8 station-days
+  500 to 1000 m apart                          +0.100 m/s (-0.390 to +0.281), 204 pauses, 10 station-days
+  1000 to 2000 m apart                         -0.102 m/s (-0.254 to +0.333), 372 pauses, 7 station-days
+  2000 to 7000 m apart                         -0.048 m/s (-0.182 to +0.250), 554 pauses, 8 station-days
+  pauses of 4 to 8 s                           -0.100 m/s (-0.288 to +0.218), 713 pauses, 14 station-days
+  pauses of 8 to 20 s                          -0.076 m/s (-0.245 to +0.033), 592 pauses, 13 station-days
+  pauses of 20 s or more                       -0.025 m/s (-0.120 to +0.418), 27 pauses, 4 station-days
+  both below 300 m                             -0.062 m/s (-0.185 to +0.077), 1175 pauses, 12 station-days
+  without the two largest days                 -0.050 m/s (-0.438 to +0.206), 238 pauses, 13 station-days
+  ble                                          -0.093 m/s (-0.201 to +0.073), 1332 pauses, 15 station-days
+all three seasons
+approach-2018-2019.csv approach-2019-2020.csv approach-2017-2018.csv
+  pull towards A after its pause               -0.040 m/s (-0.092 to +0.028), 3576 pauses, 56 station-days
+  pauses dealt to other moments: middle +0.000, 90% from -0.032 to +0.033, as high in 0.976
+approach-2018-2019.csv approach-2019-2020.csv approach-2017-2018.csv
+  0 to 500 m apart                             +0.011 m/s (-0.097 to +0.122), 353 pauses, 30 station-days
+  500 to 1000 m apart                          -0.021 m/s (-0.148 to +0.118), 726 pauses, 40 station-days
+  1000 to 2000 m apart                         -0.039 m/s (-0.139 to +0.076), 991 pauses, 33 station-days
+  2000 to 7000 m apart                         -0.033 m/s (-0.129 to +0.098), 1227 pauses, 32 station-days
+  pauses of 4 to 8 s                           -0.054 m/s (-0.111 to +0.018), 1898 pauses, 55 station-days
+  pauses of 8 to 20 s                          -0.000 m/s (-0.068 to +0.101), 1577 pauses, 44 station-days
+  pauses of 20 s or more                       -0.094 m/s (-0.180 to +0.040), 101 pauses, 20 station-days
+  both below 300 m                             -0.035 m/s (-0.089 to +0.047), 2435 pauses, 42 station-days
+  without the two largest days                 -0.017 m/s (-0.087 to +0.063), 2482 pauses, 54 station-days
+  ble                                          -0.040 m/s (-0.092 to +0.028), 3576 pauses, 56 station-days
+planted 0.1 in all three
+p2018-2019-0.1.csv p2019-2020-0.1.csv t0.1.csv
+  pull towards A after its pause               +0.072 m/s (+0.022 to +0.140), 3573 pauses, 56 station-days
+  pauses dealt to other moments: middle -0.000, 90% from -0.034 to +0.035, as high in 0.002
+planted 0.05 in all three
+p2018-2019-0.05.csv p2019-2020-0.05.csv t0.05.csv
+  pull towards A after its pause               +0.017 m/s (-0.034 to +0.086), 3578 pauses, 56 station-days
+  pauses dealt to other moments: middle +0.000, 90% from -0.034 to +0.033, as high in 0.203
