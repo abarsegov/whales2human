@@ -1,0 +1,7 @@
+ppm 10 radii 1 1 cells 2008 2255 joint ceiling 16 match ceiling 16 excluded
+ppm 25 radii 1 1 cells 2009 2331 joint ceiling 16 match ceiling 16 excluded
+primary direct count 17
+ppm 50 radii 2 2 cells 2209 2754 joint ceiling 17 match ceiling 16 excluded
+ppm 100 radii 3 3 cells 2455 3185 joint ceiling 20 match ceiling 20 excluded
+ppm 200 radii 5 6 cells 2931 4394 joint ceiling 28 match ceiling 28 excluded
+nesting and witness inclusion verified
