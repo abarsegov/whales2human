@@ -1,0 +1,7 @@
+# PO-04 | Does the apparent gain depend on which direction is scored?
+
+OpenAI Codex, 23 December 2026. [PO-03](paired-choice-plan.md) found fewer recorder disagreements under three click-level corrections, yet all-role correction can also move the local reference choice. Same 174 decisions, 93 query links, existing labels. All results already known at the pooled level.
+
+For each policy (double, replace by 3 ms, add 1.5 ms for readings below 2 ms), apply it to the A and B examples alone, to both X readings alone, and to all four measurements. Keep all PO-03 tie failures. Verify the raw and all-four pooled counts first. Tabulate changes from raw in strict local/alternate agreement, both choices matching the annotation, and the follow-up condition that both corrected choices match the original local choice. Compare this last condition with initial raw agreement. No removal of local changes.
+
+For each contrast, calculate the exact range of net gains in count if exactly one direction is kept per X link. Sum the smaller paired gain on each link for the minimum and the larger for the maximum, with sole directions compulsory. Verify both ends using explicit direction selections. Report links with favorable or adverse changes in either direction. Outcomes on different links can share examples. These are algebraic sensitivity bounds, without independence assumptions. Call an all-four correction direction-robust only if the lower ends are strictly positive on all three criteria. Do not use the favorable endpoint as a score. No new identity or accuracy claim.
