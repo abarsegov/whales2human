@@ -1,6 +1,6 @@
 {
  "number": 2038,
- "title": "[NEW] Hunting whales go on hunting when another whale begins to make slow clicks (1,047 cases, frozen test)",
+ "title": "[T-2038] Hunting whales go on hunting when another whale begins to make slow clicks (1,047 cases, frozen test)",
  "author": "abarsegov",
  "state": "open",
  "head": "605c2d44532865d1b487204bf4b3ff3f2b827d86",

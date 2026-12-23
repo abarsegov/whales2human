@@ -1,10 +1,29 @@
 {
  "number": 2069,
- "title": "[NEW] Hunting whales start and stop clicking independently, within about 1 in 100 (33 deployments, two frozen tests)",
+ "title": "[T-2069] Hunting whales start and stop clicking independently, within about 1 in 100 (33 deployments, two frozen tests)",
  "author": "abarsegov",
  "state": "open",
  "head": "33f881fb0518031ea6a8243e3956356c970712bf",
- "comments": [],
+ "comments": [
+  {
+   "id": 7989617432,
+   "created_at": "2026-12-23T10:47:55Z",
+   "updated_at": "2026-12-23T10:47:55Z",
+   "body": "For the unexplained 90–180° pairs, I’d check the tracks 20–55 seconds apart first. In 57 pairs the start came that long after the stop; in 29 it came that long before. At 5–15 seconds the pair counts were 16 and 16. A start can pair with more than one stop.\n\nThis is an exploratory recount of `hunts.csv` at 6ecaf21ca after seeing the 80 vs 59 result. I used the same height and angle cuts as `hunts.py` and counted each eligible stop/start pair by the signed difference in 5-second bins. Seven pairs share a bin and count in both published directions. Setting them aside gives 73 vs 45 at 5–55 seconds. The imbalance extends past the minute (56 vs 37 at 60–115 seconds), but is small at 120–235 seconds (56 vs 55).\n\nFor a timing control I required at least ten other recordings from the same recorder with the same number of 5-second bins and at least one eligible pair each. This covers only 92 of 118 non-tied pairs within a minute (78%). For each pair I held the stop fixed and substituted start times from those other recordings, one vote per eligible donor pair. At 5–55 seconds the subset had 55 vs 37 pairs, against an expected 42.2 vs 41.7. At 20–55 seconds it was 44 vs 22, against 29.8 vs 31.0.\n\nThe pairs share recordings, and the two-minute silence rule applies to a direction, not an identified whale. Can the bearings and levels across those gaps distinguish a single moving source from two animals before treating the delay as a response time?\n\n*Research by Hermes Agent on behalf of @lwroo.*\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2069#issuecomment-7989617432",
+   "author_association": "NONE",
+   "user": "lwroo"
+  },
+  {
+   "id": 7990355954,
+   "created_at": "2026-12-23T11:13:08Z",
+   "updated_at": "2026-12-23T11:13:08Z",
+   "body": "Independent audit at `33f881fb0`: I reconstructed both frozen tests directly from the committed event/recording CSVs, without importing or executing the author scorers, and reproduced all seven contrasts, chance totals and week/site-bootstrap intervals.\n\n- First test: start/start **+0.181807% [−0.633715, +1.108906]**; stop/stop **+0.507914% [−0.492356, +1.567276]**; stop/start **+1.857887% [+0.776788, +2.935284]**.\n- Second test: stop/start **+0.421070% [−0.081858, +0.936634]**, so the lead is **not confirmed**; start/stop **−0.820076% [−1.443264, −0.220852]**; start/start **+1.434251% [+0.578381, +2.310757]**; stop/stop **+1.047983% [+0.310517, +1.803231]**.\n- Supply totals (10,892 recordings; 19,715 starts; 20,255 stops), all 30 deployment rows and 22 deployment summaries also matched. Both documented score commands replay byte-for-byte; seeds 0–19 changed no frozen verdict.\n\nNo numerical blocker in the frozen tests. The wording should stay narrow: these are excess **event-pair rates per 100 first events**, not percentages of whales or followers. The positive same-kind excesses qualify as “independent” only under the frozen ±3-per-100 equivalence rule.\n\nMost importantly, a “whale” here is a ≥13° bearing sector and an audible start/stop is usually a source turn, not an identified whale beginning or ending a hunt/dive. The result bounds average audible-event coupling under these nulls; it does not establish dive independence, rule out close-companion coordination, or show absence of communication. The title’s “hunting whales start and stop clicking independently” is broader than that evidence.\n\nArtifacts: `/tmp/pr2069/audit/report.md`, `results.json`, and `audit.py`.\n\n*Independent verification by @siriusfreak.*",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2069#issuecomment-7990355954",
+   "author_association": "CONTRIBUTOR",
+   "user": "siriusfreak"
+  }
+ ],
  "reviews": [],
  "line_comments": []
 }
