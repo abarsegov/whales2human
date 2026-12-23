@@ -1,0 +1,40 @@
+eligible A B / candidates / top modes 314 276 161 [(-1450, 158), (-9948, 1), (2387, 1)]
+within mode / unique / displaced 158 158 0
+opening 2058 2343
+anchor count, interval from A, slope ppm, median error, predicted B-A 10 -126.83 26.06 0.0 0.0001 -1449.8044
+withheld B residual seconds -0.0011
+eligible / chosen controls (lag s, distance) 27 [(45.679, 15.082)]
+opening 2136 2421
+anchor count, interval from A, slope ppm, median error, predicted B-A 10 -122.63 -61.32 2.4283 0.000387 -1449.762431
+withheld B residual seconds 0.000231
+eligible / chosen controls (lag s, distance) 1 [(100.535, 13.876)]
+opening 2217 2504
+anchor count, interval from A, slope ppm, median error, predicted B-A 10 -150.48 26.65 13.1183 0.00035 -1449.667726
+withheld B residual seconds -0.002374
+eligible / chosen controls (lag s, distance) 26 [(45.231, 10.573)]
+original 2058/2343 signed k [-16, -16] prior -5.033 -3.655 end -4.626 -4.318 anchor, before/after RMS and peak -0.3205 0.5520 0.2981 0.5232 ongoing True
+B shift 0.0 signed k [-16, -16] prior -5.033 -3.655 end -4.626 -4.318 anchor, before/after RMS and peak -0.3205 0.5520 0.2981 0.5232 ongoing True
+controls RMS 0.3723 median, excess 0.3723 -0.0741 pass True
+control 1 signed k [None, None] prior 0.179 0.619 end -0.093 -0.471 anchor, before/after RMS and peak 0.5109 0.2313 0.3723 0.6842 ongoing False
+B shift -0.5 signed k [-16, -16] prior -5.033 -3.554 end -4.626 -4.222 anchor, before/after RMS and peak -0.3664 0.5883 0.3536 0.6211 ongoing True
+controls RMS 0.3836 median, excess 0.3836 -0.03 pass True
+B shift 0.5 signed k [-16, -16] prior -5.033 -3.735 end -4.626 -4.407 anchor, before/after RMS and peak -0.2817 0.5338 0.2274 0.4434 ongoing True
+controls RMS 0.3936 median, excess 0.3936 -0.1662 pass True
+original 2136/2421 signed k [-10, -10] prior -4.225 -2.887 end -7.554 -7.288 anchor, before/after RMS and peak 1.0915 0.8774 0.3852 0.6213 ongoing True
+B shift 0.0 signed k [-10, -10] prior -4.225 -2.887 end -7.554 -7.288 anchor, before/after RMS and peak 1.0915 0.8774 0.3852 0.6213 ongoing True
+controls RMS 2.1018 median, excess 2.1018 -1.7166 pass True
+control 1 signed k [None, None] prior 1.058 -0.04 end -2.562 0.409 anchor, before/after RMS and peak 1.6559 0.8842 2.1018 3.0299 ongoing False
+B shift -0.5 signed k [-10, -10] prior -4.225 -2.788 end -7.554 -7.437 anchor, before/after RMS and peak 0.9449 0.9597 0.3423 0.5858 ongoing True
+controls RMS 2.142 median, excess 2.142 -1.7997 pass True
+B shift 0.5 signed k [-10, -9] prior -4.225 -2.934 end -7.554 -7.022 anchor, before/after RMS and peak 1.3116 0.8073 0.3719 0.5844 ongoing True
+controls RMS 2.0613 median, excess 2.0613 -1.6893 pass True
+original 2217/2504 signed k [-12, -12] prior -4.836 -3.665 end -5.584 -5.54 anchor, before/after RMS and peak -2.4429 0.9244 0.0904 0.1636 ongoing True
+B shift 0.0 signed k [-12, -12] prior -4.836 -3.665 end -5.584 -5.54 anchor, before/after RMS and peak -2.4429 0.9244 0.0904 0.1636 ongoing True
+controls RMS 0.239 median, excess 0.239 -0.1486 pass True
+control 1 signed k [-20, -18] prior -1.8 -1.309 end -3.158 -3.325 anchor, before/after RMS and peak -1.7645 0.3634 0.2390 0.4256 ongoing True
+B shift -0.5 signed k [-12, -11] prior -4.836 -3.744 end -5.584 -5.561 anchor, before/after RMS and peak -2.6437 0.8687 0.0825 0.1635 ongoing True
+controls RMS 0.2426 median, excess 0.2426 -0.1602 pass True
+B shift 0.5 signed k [-12, -12] prior -4.836 -3.633 end -5.584 -5.537 anchor, before/after RMS and peak -2.2588 0.9469 0.1142 0.2078 ongoing True
+controls RMS 0.2387 median, excess 0.2387 -0.1245 pass True
+controls total, distinct, different starts <45 s apart 3 3 0
+qualified, supported, conclusion 3 3 pass
