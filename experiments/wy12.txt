@@ -1,0 +1,36 @@
+check hashes, calendars and movement files 3933 23
+support schedule {'scheduled': 138, 'prior5R1': 9, 'unfinished': 3, 'unresolved_tags': 2} fault intersections 0
+brackets left right (False, False) [0, 0, 0, 0]
+brackets left right (False, True) [16, 2, 0, 2]
+brackets left right (True, False) [52, 5, 1, 2]
+brackets left right (True, True) [31, 9, 2, 4]
+support decisions, dates, wearers, exposures, dates, positives, dates 46 9 10 6 4 13 5
+summary cells unexposed-no unexposed-yes exposed-no exposed-yes [31, 9, 2, 4]
+date 2014-04-16 [5, 0, 0, 0] 0.1033163 0.0722037 0.0570308 0.3877655 0.3129417 0.2728740 0.1455424
+date 2014-04-24 [4, 0, 0, 1] 0.1789993 0.1663627 0.1547872 0.5468337 0.5173037 0.4887940 0.0345158
+date 2015-03-02 [0, 1, 1, 2] 0.4433478 0.4700139 0.4528913 1.1273587 1.2042767 1.1617267 0.0874358
+date 2015-03-19 [5, 0, 0, 0] 0.1033163 0.0722037 0.0570308 0.3877655 0.3129417 0.2728740 0.1455424
+date 2015-03-26 [1, 1, 0, 1] 0.4235700 0.4337795 0.4494752 1.0976086 1.1289895 1.1838552 0.1267374
+date 2015-03-31 [4, 6, 1, 0] 0.3745960 0.4053255 0.4634600 1.0055180 1.1150178 1.3976797 0.2626912
+date 2015-04-01 [5, 1, 0, 0] 0.1413889 0.1389825 0.1441903 0.4583967 0.4509093 0.4764635 0.2815668
+date 2015-04-10 [2, 0, 0, 0] 0.0900000 0.0619457 0.0481380 0.3566749 0.2862017 0.2476973 0.1550407
+date 2016-05-12 [5, 0, 0, 0] 0.1141344 0.0782692 0.0719354 0.4122448 0.3281795 0.3122587 0.0345158
+summary minimum training 26 equal Brier, log, contrast 0.2191854 0.2110096 0.2109932 0.6422407 0.6285291 0.6460248 0.1415098
+summary pooled 0.2324309 0.2291947 0.2374650 0.6739073 0.6761731 0.7317636 0.1612961 equal gain pct 3.7375651 0.0077512
+drop 2014-04-16 2.7583418 -1.2482841 training min 21
+drop 2014-04-24 1.6895014 -1.8762956 training min 21
+drop 2015-03-02 0.8516209 -3.2929530 training min 22
+drop 2015-03-19 2.7583418 -1.2482841 training min 21
+drop 2015-03-26 4.1739933 0.7634097 training min 26
+drop 2015-03-31 10.7125223 7.3944165 training min 25
+drop 2015-04-01 5.5948027 0.4307703 training min 26
+drop 2015-04-10 2.1538574 -0.9074205 training min 24
+drop 2016-05-12 3.0996988 -0.2339787 training min 21
+summary omission gain pct vs history -3.2929530 7.3944165
+check purging and probability counts agree
+decision insufficient support
+single refit count, min and max gain pct 102 11.14741 22.05204
+tip all 0.05 7 exposed 0 dates 3 refit gain pct 4.2183
+tip all 0.0 17 exposed 0 dates 5 refit gain pct 0.36701
+tip edge 0.05 7 exposed 0 dates 3 refit gain pct 4.49847
+tip edge 0.0 20 exposed 0 dates 6 refit gain pct 0.4591
