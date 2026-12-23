@@ -1,0 +1,12 @@
+check moments eligible yes/no by heard count >=90 yes/no [[5, 2], [0, 6]]
+units date 13 qualified 7 total hours 89.62306
+quota date 20 budget 255 mean 256.066 p bounds 0.513809 0.521489 p80 hours 281.767 282.45 MC p, mean, p80 0.52056 255.844 281.674 decision no
+omit one 20 231.009 278.264
+quota date 24 budget 310 mean 307.279 p bounds 0.554433 0.562755 p80 hours 335.517 336.333 MC p, mean, p80 0.56301 307.035 335.608 decision no
+omit one 24 277.21 333.917
+quota date 45 budget 580 mean 576.148 p bounds 0.545995 0.557435 p80 hours 615.067 616.567 MC p, mean, p80 0.55522 575.939 615.408 decision no
+omit one 45 519.77 626.094
+units encounter 10 qualified 6 total hours 89.62306
+quota encounter 20 budget 255 mean 298.744 p bounds 0.105393 0.108268 p80 hours 328.233 328.833 MC p, mean, p80 0.10658 298.904 328.862 decision no
+quota encounter 24 budget 310 mean 358.492 p bounds 0.103104 0.106198 p80 hours 390.867 391.6 MC p, mean, p80 0.10527 358.637 391.253 decision no
+quota encounter 45 budget 580 mean 672.173 p bounds 0.036492 0.038403 p80 hours 716.75 718.067 MC p, mean, p80 0.03653 672.442 717.439 decision no
