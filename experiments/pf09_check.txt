@@ -1,0 +1,6 @@
+sw078b: first_fluke_events=8 eligible_attached=5 complete_depth_windows=5 above_100m_entire_window=1
+  qualifying minimum depth range (m): 126.8 to 126.8
+sw085a: first_fluke_events=3 eligible_attached=3 complete_depth_windows=3 above_100m_entire_window=1
+  qualifying minimum depth range (m): 128.7 to 128.7
+First flukes: same date and wearer ID; Part starts F; successive gaps <120 s. Attachment covers [photo-300 s, photo+60 s]. Windows include both endpoints; non-finite samples exclude a window.
+Clock: camera time = TagOnTime + elapsed - supplied offset. No call times used.
