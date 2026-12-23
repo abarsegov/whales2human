@@ -6,7 +6,7 @@ Uses the whale tracks of #1782 and contains its commits. Best reviewed after #17
 - **ID:** NEW. Related: T-1254, T-1257, T-1646.
 - **Owner:** @abarsegov
 - **Agent:** Claude Code found the pattern, wrote the plans, scored each test once and tried to break the result. No second person has checked it.
-- **Type:** new finding with three planned tests on recordings whose paces nobody had compared.
+- **Type:** new finding with three planned tests on recordings whose paces nobody had compared, and a planned test of one rival, body length.
 - **After this PR a reader should believe:** sperm whales that hunt at the same time click at a similar pace, and the likeness fades within a day. Two planned tests at four sites held. The main one, at Blake Escarpment, did not confirm it.
 
 It adds a row to the README table. The progress bar is unchanged, because a common pace is a shared situation and no evidence that one whale listens to another.
@@ -28,8 +28,9 @@ It adds a row to the README table. The progress bar is unchanged, because a comm
 - **The planned forecast failed** in test 1: 29% more squared error than the mean of the season. In test 3 it removed 33%.
 - **Tried to break it, after the scores:** no whale is counted twice, neither as an echo nor as a split train. Noise, loudness, missed clicks, time of day and time of year each leave +0.36 to +0.48.
 - **How long:** +0.49 in the same recording, +0.23 to +0.32 between 1.5 and 6 hours, near zero after a day, in both sets of recordings.
-- **Weakest points:** the main test. Size or food can explain a common pace. Whales at a similar depth are most alike, which speaks for food, but that was seen before it was tested.
-- **Sources:** SADEON in SOURCES.md. No audio included.
+- **Is it size?** Planned separately, `experiments/adeon/length-plan.md`, commit 144d23433, before any length outside Blake Escarpment was computed. Body length is read from the pulses inside the clicks. With length taken out +0.37 (0.11 to 0.60) remains at other sites (140 pairs, 46 station-days), +0.31 (0.13 to 0.47) at Blake Escarpment. That rule is met. Two others are **not confirmed**: similar length within a company (+0.29, -0.03 to 0.61) and slower clicks of longer whales (+0.3%, -1.8 to 3.0 per 10%).
+- **Weakest points:** the main test. The measure of length is rough, and at the other sites it told almost nothing about pace, so size keeps some room. The same food can explain a common pace. Whales at a similar depth are most alike, which speaks for food, but that was seen before it was tested.
+- **Sources:** SADEON in SOURCES.md. Papers on pulse spacing and pace are cited there. No audio included.
 - **Replay:** `experiments/README.md#shared-click-pace`, three minutes from the tables. No manual step.
 
 ## Before requesting review

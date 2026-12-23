@@ -21,7 +21,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   - **Not confirmed:** the two-minute forecast from neighbours (E011 corrected, 4.8%, -0.3 to 8.2) and a drift towards their depth (failed in E017).
   - **What a neighbour tells about a whale's next two minutes is the course that whales there had already kept** (E017, post hoc). Partial r +0.10 (0.05 to 0.16) beyond the older whales, +0.01 (-0.03 to 0.06) beyond one course pooled from them and the neighbours.
   - A current is too weak to give this course in 2017-2018 and an unlikely cause in 2019-2020 (E023). A regular tide is ruled out as the main cause (E033).
-  - **Whales that hunt together click at a similar pace** (E035), for hours and not days. Two of three planned tests held, the main one did not confirm it. Size or the same food may explain it.
+  - **Whales that hunt together click at a similar pace** (E035), for hours and not days. Two of three planned tests held, the main one did not confirm it. Body length, roughly measured from the clicks, does not explain all of it (E036). The same food may.
   - Dive starts and silences: no sign that one whale's sets off another's, but the test is weak (E022, corrected in E030, inconclusive).
   - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613 and #1614. Open: #1782 (E031). Waiting to be opened: the tide (E033), Hatteras (E032) and the common pace (E035).
   - Reactions to single clicks and pauses: none seen, but the test is blunt (E007 corrected, inconclusive). Nor do whales come nearer after a neighbour's pause (E034, inconclusive, over three seasons less than about 0.03 m/s).
@@ -410,6 +410,16 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - Main grew by some 7,500 commits overnight. #1060 is merged (T-1060) with its own ADEON source entry. Our four result branches now contain main at b20c1b9a, use that entry and merge without conflicts.
 - The Bahamas encounter of E012 is the one behind S185B (T02, #185). Another team published five tracks of it. Not compared, the host is blocked from here.
 
+### E036 Is the common pace a matter of size? (2026-12-23, **measured length does not explain all of it, similar length not confirmed**)
+
+- **Why:** size and food are the two rivals of E035 that need no listening. Size can be read from the same clicks: the spacing of the pulses inside a click grows with the body.
+- **Plan:** `length-plan.md`, commit 144d23433, 03:48 UTC, before any length outside Blake Escarpment was computed. Branch `claude/adeon-body-length`, now part of `claude/adeon-click-pace` and of its pull request.
+- **Development, Blake Escarpment 2018-2020:** spacing clear for 38% of whales. Likeness of length +0.46 (0.28 to 0.63), whales of other days -0.04. Click interval +2.2% (1.6 to 2.9) per 10% of spacing. Likeness of pace +0.44, with length taken out +0.31 (0.13 to 0.47).
+- **Test, eight recorders at five other sites, 140 pairs on 46 station-days:** likeness of length +0.29 (-0.03 to 0.61), **not confirmed**. Pace on length +0.3% (-1.8 to 3.0), **not confirmed**. Pace with length taken out +0.37 (0.11 to 0.60), **rule met**.
+- **Weak spot, seen only after the score:** at the test sites measured length told nothing about pace, so taking it out could change little. Size could still carry all if no more than 20% of the spread in measured length were true there, 45% at Blake Escarpment. A future plan must fix this limit before the score.
+- **Not a reflection:** in development the spacing does not go with angle, distance or depth, and is the same on the four hydrophones.
+- **Lesson:** the file lists of AMAR509 and AMAR504 were empty in the working folder and two recorders were silently skipped at first. Noticed before scoring by counting the output. Always compare the number of recordings read with the number asked for.
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).
@@ -424,6 +434,6 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 
 1. **Before a new question is chosen:** read issue #1062 (data requests, ongoing research) and the open pull requests. The project asks for this since 2026-12-22, 22:01 UTC. This agent cannot read issues of the main repository itself, so the post office now brings both into `claude/inbox` (`issue-1062.json`, `open-pulls.json`).
 2. **The sound itself.** First try done (E034, pauses and approach). So far else only positions were used. Does the kind of sound of a neighbour go with a change that the common course does not explain? Codas (E021) and slow clicks (E027, E028) were looked for on these recorders already and are too rare. Do not search again.
-3. **Why a common pace?** Read body length from the pulses inside the clicks of the same whales (E035). If size explains it, whales of one company are of one length and the likeness goes away once length is taken out.
+3. **Food or listening behind the common pace?** Size is dealt with as far as one can measure it (E036). If food sets the pace, a company that changes its depth should change its pace the way whales of other days do at those depths. If whales listen, a neighbour's change should come first. The second was tried bluntly in `neighbour-clicks`.
 4. **Does a whale restore its spacing when a neighbour drifts?** Underpowered with one lander: range noise is about twice the effect (E013).
 5. The 1969 report on currents near the Bahamas array (SAUTEC) is known only from its abstract. The archive refuses automated downloads.
