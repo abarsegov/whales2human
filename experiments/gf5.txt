@@ -1,0 +1,82 @@
+match 279.8733 5 96.8 149.6 87.8 79.8 ms 2.98 lead 3.2
+match 280.7191 4 101.1 84.9 90.6 ms 2.93 lead 2.9
+match 284.6353 5 101.5 130.8 92.3 72.5 ms 3.18 lead 9.7
+match 285.4855 4 92.6 88.1 95.4 ms 2.92 lead 3.3
+match 288.8572 5 108.7 131.4 88.3 84.2 ms 3.17 lead 8.0
+match 289.7028 3 92.7 80.8 ms 2.91 lead 3.2
+view 279.8733 all winner lead 2.98 3.218 long-short wide narrow envelope total -1.3049 -1.6867 -0.1024 -2.9502
+view 279.8733 first2 winner lead 2.97 0.739 long-short wide narrow envelope total -1.8422 +0.0886 +0.6769 -0.7385
+decision 279.8733 components disagree True
+view 279.8733 last3 winner lead 2.99 3.557 long-short wide narrow envelope total -1.0458 -2.1309 -0.2475 -2.7876
+view 279.8733 1 winner lead 2.96 0.538 long-short wide narrow envelope total -0.9752 -0.3067 +0.9863 -0.3471
+view 279.8733 2 winner lead 3.17 1.285 long-short wide narrow envelope total -1.1098 +1.4247 +0.4124 +1.2853
+view 279.8733 3 winner lead 2.98 2.890 long-short wide narrow envelope total -0.8392 -1.2066 -0.2535 -2.4948
+view 279.8733 4 winner lead 2.99 2.997 long-short wide narrow envelope total -1.0831 -2.2304 -0.1987 -2.3444
+view 279.8733 5 winner lead 3.01 3.619 long-short wide narrow envelope total -1.0353 -1.6809 -0.1859 -1.9298
+view 280.7191 all winner lead 2.93 2.873 long-short wide narrow envelope total -1.6795 +0.0464 -1.8847 -3.2532
+view 280.7191 1 winner lead 2.95 4.140 long-short wide narrow envelope total -3.0362 -0.3050 -2.6587 -5.9176
+view 280.7191 2 winner lead 2.92 3.069 long-short wide narrow envelope total -2.5126 -0.4078 -1.8073 -4.6428
+view 280.7191 3 winner lead 2.79 0.413 long-short wide narrow envelope total -0.9136 +0.0627 -1.1812 -1.3216
+view 280.7191 4 winner lead 3.05 2.684 long-short wide narrow envelope total -0.6118 +0.6726 -1.5509 -0.6132
+view 284.6353 all winner lead 3.18 9.686 long-short wide narrow envelope total +3.5752 +2.3999 +2.0485 +7.9077
+view 284.6353 first2 winner lead 3.17 9.247 long-short wide narrow envelope total +2.1615 +2.5863 +2.0625 +6.5237
+decision 284.6353 components disagree False
+view 284.6353 last3 winner lead 3.19 9.603 long-short wide narrow envelope total +4.5560 +2.3310 +1.7082 +8.5825
+view 284.6353 1 winner lead 3.16 9.133 long-short wide narrow envelope total +2.0085 +2.3609 +1.6983 +5.8765
+view 284.6353 2 winner lead 3.17 8.478 long-short wide narrow envelope total +2.3068 +2.7893 +2.3935 +7.0907
+view 284.6353 3 winner lead 3.18 9.312 long-short wide narrow envelope total +3.2543 +2.6046 +1.9616 +7.6392
+view 284.6353 4 winner lead 3.19 9.399 long-short wide narrow envelope total +4.7758 +1.9984 +1.5815 +8.3473
+view 284.6353 5 winner lead 3.20 3.435 long-short wide narrow envelope total -0.8855 +2.4183 +1.2652 +3.2432
+view 285.4855 all winner lead 2.92 3.257 long-short wide narrow envelope total -3.2520 -0.2682 -2.1117 -6.3994
+view 285.4855 1 winner lead 2.93 5.248 long-short wide narrow envelope total -3.6482 -0.3441 -1.8905 -5.5430
+view 285.4855 2 winner lead 2.94 2.571 long-short wide narrow envelope total -1.3727 -0.2082 -1.5218 -2.5707
+view 285.4855 3 winner lead 2.92 1.695 long-short wide narrow envelope total -1.2733 -2.5332 -1.1542 -4.8904
+view 285.4855 4 winner lead 2.94 4.056 long-short wide narrow envelope total -4.0013 -1.5607 -1.5827 -7.4921
+view 288.8572 all winner lead 3.17 7.972 long-short wide narrow envelope total +3.7479 +1.2132 +1.1748 +6.0705
+view 288.8572 first2 winner lead 3.18 3.663 long-short wide narrow envelope total +1.0464 +1.1893 +0.7939 +2.6118
+decision 288.8572 components disagree False
+view 288.8572 last3 winner lead 3.16 7.871 long-short wide narrow envelope total +3.4045 +1.2962 +1.2741 +5.9618
+view 288.8572 1 winner lead 3.10 4.600 long-short wide narrow envelope total -0.5169 +0.8880 +0.6020 +0.7708
+view 288.8572 2 winner lead 3.18 2.749 long-short wide narrow envelope total +2.0730 +1.2519 +0.9684 +4.2898
+view 288.8572 3 winner lead 3.17 8.712 long-short wide narrow envelope total +4.4395 +1.3354 +1.4336 +7.1318
+view 288.8572 4 winner lead 3.16 7.894 long-short wide narrow envelope total +3.4834 +0.9280 +1.1316 +5.4657
+view 288.8572 5 winner lead 3.15 7.329 long-short wide narrow envelope total +1.9300 +1.5979 +1.1548 +4.6584
+view 289.7028 all winner lead 2.91 3.234 long-short wide narrow envelope total -0.3760 -0.9738 -2.5953 -3.6159
+view 289.7028 1 winner lead 3.11 0.051 long-short wide narrow envelope total +1.9295 -0.4597 -1.9615 +0.0508
+view 289.7028 2 winner lead 2.91 3.278 long-short wide narrow envelope total -0.7113 -0.6452 -2.5582 -3.5782
+view 289.7028 3 winner lead 2.92 5.209 long-short wide narrow envelope total -2.1109 -2.5811 -2.5650 -7.2951
+check peak and lead match 38
+control 3000 16000 2.98 26 of 26
+control 3000 16000 3.18 26 of 26
+native 3000 0 279.8733 peaks 3.20 3.18 3.01 3.02 3.03 long-short +0.15480 +0.06526 -0.02529 -0.01983 -0.02134
+native 3000 0 280.7191 peaks 2.94 2.90 2.91 2.91 long-short -0.20238 -0.16929 -0.11803 -0.08242
+native 3000 0 284.6353 peaks 3.16 3.18 3.18 3.18 3.19 long-short +0.20240 +0.28275 +0.24887 +0.20796 +0.17832
+native 3000 0 285.4855 peaks 2.92 2.92 2.92 2.94 long-short -0.22402 -0.15452 -0.08061 -0.16088
+native 3000 0 288.8572 peaks 3.12 3.16 3.16 3.15 3.16 long-short +0.06666 +0.10258 +0.16785 +0.13538 +0.13806
+native 3000 0 289.7028 peaks 2.93 2.91 2.91 long-short -0.16613 -0.22739 -0.21393
+summary 3000 0 first2 long last3 short True False False
+native 3000 -0.5 279.8733 peaks 3.20 3.18 3.00 3.02 3.03 long-short +0.15564 +0.06704 -0.02604 -0.02029 -0.02101
+native 3000 -0.5 280.7191 peaks 2.94 2.91 2.92 2.92 long-short -0.19537 -0.16570 -0.13527 -0.18214
+native 3000 -0.5 284.6353 peaks 3.16 3.18 3.18 3.18 3.19 long-short +0.20398 +0.28583 +0.25190 +0.21352 +0.18253
+native 3000 -0.5 285.4855 peaks 2.91 2.92 2.91 2.92 long-short -0.21123 -0.15819 -0.09781 -0.16834
+native 3000 -0.5 288.8572 peaks 3.12 3.16 3.16 3.15 3.16 long-short +0.06665 +0.10275 +0.16883 +0.13640 +0.13914
+native 3000 -0.5 289.7028 peaks 2.93 2.91 2.90 long-short -0.16328 -0.22364 -0.21826
+summary 3000 -0.5 first2 long last3 short True False False
+native 3000 0.5 279.8733 peaks 3.20 3.18 3.01 3.02 3.03 long-short +0.15456 +0.06739 -0.02470 -0.01957 -0.02162
+native 3000 0.5 280.7191 peaks 2.94 2.90 2.90 2.91 long-short -0.21673 -0.18245 -0.13008 -0.07961
+native 3000 0.5 284.6353 peaks 3.16 3.18 3.18 3.18 3.19 long-short +0.20123 +0.28049 +0.24772 +0.20689 +0.17766
+native 3000 0.5 285.4855 peaks 2.91 2.92 2.92 2.93 long-short -0.25517 -0.15980 -0.07558 -0.16768
+native 3000 0.5 288.8572 peaks 3.12 3.16 3.16 3.15 3.16 long-short +0.06740 +0.10243 +0.16757 +0.13513 +0.13730
+native 3000 0.5 289.7028 peaks 2.94 2.91 2.93 long-short -0.16618 -0.22162 -0.07884
+summary 3000 0.5 first2 long last3 short True False False
+control 5000 20000 2.98 26 of 26
+control 5000 20000 3.18 26 of 26
+native 5000 0 279.8733 peaks 3.20 3.23 3.03 3.04 3.05 long-short +0.13526 +0.02824 -0.03545 -0.02621 -0.03101
+native 5000 0 280.7191 peaks 2.94 2.90 2.93 2.93 long-short -0.22261 -0.19684 -0.11779 -0.08795
+native 5000 0 284.6353 peaks 3.15 3.17 3.18 3.18 3.19 long-short +0.15067 +0.20597 +0.20002 +0.15446 +0.12743
+native 5000 0 285.4855 peaks 2.91 2.91 2.91 2.93 long-short -0.26104 -0.20414 -0.14604 -0.21044
+native 5000 0 288.8572 peaks 3.12 3.15 3.15 3.14 3.14 long-short +0.04861 +0.06575 +0.12282 +0.10220 +0.09460
+native 5000 0 289.7028 peaks 2.93 2.90 2.89 long-short -0.12565 -0.16277 -0.17949
+summary 5000 0 first2 long last3 short True False False
+check 26 primary curves against GF-03
+decision native calibrated True stable by group True False False
