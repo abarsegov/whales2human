@@ -626,6 +626,8 @@ Every number was reproduced. What had to change is wording, and the pattern is t
 - Daily presence at the Northeast Channel against three basins 100 to 200 km inside, one sample in eight hours there. The only correlations above noise are on the same day (+0.21 and +0.16), as shared weather would give. Nothing one to eight days later.
 - Weak: 13 to 48 days with whales inside. Look again if the hourly screens show more.
 
+- **Looked again the same day with every hour of 2022:** share of hours with clicks at the entrance and at two basins 85 and 180 km inside. Same day +0.27 to +0.33 (chance 0.05), days one to seven nothing above +0.08. Hour by hour the tie lasts half a day, and the western recorders are 3 to 6 hours **ahead** of the eastern ones. 180 km in five hours is a storm, not a whale. **Closed: no whales foretell others days later. Lesson: weather makes stations alike in what they hear, and it travels.**
+
 ### E056 Does a whale change its clicks when another starts or stops? (2026-12-23, plan frozen 13:02 UTC in fa7f96553, scored once 13:06 UTC, **no reaction, as predicted**)
 
 - **Why:** a change locked to the moment is one thing the shared hour cannot fake. Until now 55 starts had been looked at (E004). T-1760 looked at depth and leaving only.
@@ -683,6 +685,12 @@ Every number was reproduced. What had to change is wording, and the pattern is t
 - If one adjusts to the other, the gap between their paces should shrink from the first half of a recording to the second. Stations without distances, both heard for three minutes at once.
 - Same way, both clearly moving: gap 14.5%, change +4.9 points (0.5 to 9.6), so rather wider, 62 pairs. Opposite ways -2.4 (-7.8 to 3.1). All 284 pairs +0.2 (-2.3 to 2.6). BLE 2018-2019: same way +1.9 (-2.0 to 6.7), 52 pairs.
 - They are alike from the start and do not grow more alike. It fits a common state and not an adjustment within minutes. No plan, no pull request.
+
+### E064 One whale heard twice, a stricter control (2026-12-23, 14:10 UTC)
+
+- **Rule:** if the later whale is behind the first, on the side the first came from, it is another whale. Needs only bearings, so it works at every lander.
+- **It matters.** Exploratory set of E062, same way, up to 1.5 hours: later whale ahead +0.67, behind +0.32. Two whales for certain (one recording or behind): same less opposite ways **+0.19 (0.07 to 0.31)**, not +0.37. Added to the Gulf plan as measure 4 at 14:13 UTC, before any track there existed.
+- **Checked our other results.** E059 (same station against the next one) had this hole. With two whales of one recording it is +0.41 against +0.05, difference +0.36 (0.20 to 0.56), so it stands. Hole and check are now on the page. E060 and E049 already had pairs of one recording and pairs too far apart. E035, E041 use whales heard at once.
 
 ### Upkeep, 2026-12-23: files above 1 MiB
 

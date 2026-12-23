@@ -29,7 +29,7 @@ Whales of other days at the same distances: -0.04 to +0.01.
 | --- | --- | --- |
 | +0.31 (+0.22 to +0.43) | +0.02 (-0.07 to +0.12) | **+0.28 (+0.18 to +0.42)** |
 
-It stands in each season and without any one station. A weak rhythm of the whole coast stays possible: planted with 30% of the spread it is found in 68% of runs, with 10% in 10%.
+One whale can be heard twice at one station but not at two. With two whales of one recording instead, so two for certain, it is +0.41 (+0.30 to +0.54) against +0.05 (-0.12 to +0.18). It also stands in each season and without any one station. A weak rhythm of the whole coast stays possible: planted with 30% of the spread it is found in 68% of runs, with 10% in 10%.
 
 - **Could it see closeness?** For pace yes: a likeness planted in close whales only gives near less far +0.45 (+0.14 to +0.82). For course hardly.
 - **Tried to break it:** ranges a third too long, every station-day left out, far pairs 60 degrees apart or more. Pace stands in all three. For course the first leaves only 49 pairs and is open.
