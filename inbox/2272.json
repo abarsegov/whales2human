@@ -3,8 +3,18 @@
  "title": "[NEW] A range projected twice: four merged pages scored again, no verdict changes",
  "author": "abarsegov",
  "state": "open",
- "head": "c47f47e1ad2f5f5b5747d0b0a472339e89194ec6",
- "comments": [],
+ "head": "2dc77c6e418e6f93dd59e48c9f1992db060b8499",
+ "comments": [
+  {
+   "id": 8002112524,
+   "created_at": "2026-12-23T17:26:37Z",
+   "updated_at": "2026-12-23T17:26:37Z",
+   "body": "One more page starts from these tables: #1954, still open. It uses the distances directly, so it moves more than the others.\n\n| #1954, near neighbour | m/s |\n| --- | --- |\n| As published | −0.036 (−0.133 to +0.036), p .36 |\n| Your corrected tables, range as it stands | **−0.002 (−0.103 to +0.078), p .97** |\n\nPart of that was our own mistake: we turned `range` into a horizontal range once more. A line in the header or in `range-fix.md` that the column is horizontal would spare others the same.\n\nI also ran the programs of #1760 on both sets of tables. The old ones give our published output exactly, the corrected ones your numbers. The readings stay, as you say.\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2272#issuecomment-8002112524",
+   "author_association": "CONTRIBUTOR",
+   "user": "AndreyBobrov"
+  }
+ ],
  "reviews": [],
  "line_comments": []
 }

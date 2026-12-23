@@ -1,10 +1,114 @@
 [
  {
-  "number": 2283,
-  "title": "[NEW] Does peak selection miss the quieter worksheet row in two-row seconds?",
+  "number": 2296,
+  "title": "[T-2296] The component quota blocked every two-name test with past references",
   "author": "alitsvin",
-  "draft": true,
-  "updated_at": "2026-12-23T17:16:22Z",
+  "draft": false,
+  "updated_at": "2026-12-23T17:47:40Z",
+  "branch": "id-namefour"
+ },
+ {
+  "number": 2295,
+  "title": "[T-2295] The whale behind is not shown to copy the dive of the whale ahead (undetermined, copying of half stays possible)",
+  "author": "Anarh2404",
+  "draft": false,
+  "updated_at": "2026-12-23T17:47:07Z",
+  "branch": "research/front-rear"
+ },
+ {
+  "number": 2294,
+  "title": "[T-2294] The height cutoff failed across all paired offers on one stereo tag",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T17:41:15Z",
+  "branch": "id-tagprefix"
+ },
+ {
+  "number": 2293,
+  "title": "[T-2293] Level separation and timing failed to screen most wrong pair proposals",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T17:41:46Z",
+  "branch": "id-fourreject"
+ },
+ {
+  "number": 2292,
+  "title": "[T02] Three hydrophones recovered the delay on one playback but missed most of the next",
+  "author": "ERuban",
+  "draft": false,
+  "updated_at": "2026-12-23T17:40:03Z",
+  "branch": "research/mirror-angle"
+ },
+ {
+  "number": 2291,
+  "title": "[T-2291] A fixed total peak budget favored matches over two-row coverage",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T17:36:55Z",
+  "branch": "id-wholebudget"
+ },
+ {
+  "number": 2290,
+  "title": "[T-2290] Absolute height allocated extra reviews better across full recordings",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T17:32:38Z",
+  "branch": "id-filepool"
+ },
+ {
+  "number": 2289,
+  "title": "[T-2289] The pooled-course test would have seen strong attention to neighbours, but not a weak one",
+  "author": "Anarh2404",
+  "draft": false,
+  "updated_at": "2026-12-23T17:35:12Z",
+  "branch": "research/pooled-course-power"
+ },
+ {
+  "number": 2288,
+  "title": "[T-2288] Most missed Focal 0 marks still had a peak in the first 13",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T17:30:36Z",
+  "branch": "id-roleloss"
+ },
+ {
+  "number": 2287,
+  "title": "[T-2287] Absolute height recovered more marks than relative height at equal peak budgets",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T17:28:43Z",
+  "branch": "id-quietbudget"
+ },
+ {
+  "number": 2286,
+  "title": "[T-2286] Local contrast did not consistently recover more quiet marks",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T17:25:29Z",
+  "branch": "id-slotreview"
+ },
+ {
+  "number": 2285,
+  "title": "[T-2285] The quieter row deficit persisted with level measured outside the search",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T17:21:03Z",
+  "branch": "id-heldlevel"
+ },
+ {
+  "number": 2284,
+  "title": "[T-2284] The peak search missed 98 of 188 Focal 0 marks on one stereo tag",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T17:22:46Z",
+  "branch": "id-rolecoverage"
+ },
+ {
+  "number": 2283,
+  "title": "[T-2283] The quieter worksheet row lost more marks even at the supplied count",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T17:19:08Z",
   "branch": "id-gridbalance"
  },
  {
@@ -25,26 +129,26 @@
  },
  {
   "number": 2280,
-  "title": "[NEW] Can the fixed one-second count rule transfer to a stereo tag?",
+  "title": "[T-2280] A fixed height gap recovered 87 of 139 counts on one stereo tag",
   "author": "alitsvin",
-  "draft": true,
-  "updated_at": "2026-12-23T17:13:33Z",
+  "draft": false,
+  "updated_at": "2026-12-23T17:17:23Z",
   "branch": "id-taggrid"
  },
  {
   "number": 2279,
   "title": "[T-1793] Check if the next hunting click waits for the bottom return",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-23T17:13:04Z",
+  "draft": false,
+  "updated_at": "2026-12-23T17:29:33Z",
   "branch": "w2h/261223-977f15ab/09"
  },
  {
   "number": 2278,
   "title": "[T-1905] Does a signed-delay return beat its opposite-side mirror?",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-23T17:12:39Z",
+  "draft": false,
+  "updated_at": "2026-12-23T17:29:01Z",
   "branch": "w2h/261223-977f15ab/08"
  },
  {
@@ -60,7 +164,7 @@
   "title": "[T-2276] Does the latest switch bring forward the next listed wearer coda?",
   "author": "SeiOkami",
   "draft": true,
-  "updated_at": "2026-12-23T17:10:37Z",
+  "updated_at": "2026-12-23T17:23:43Z",
   "branch": "w2h/261223-977f15ab/02"
  },
  {
@@ -68,7 +172,7 @@
   "title": "[T01] Test whether a partner's change in feeding pace predicts the next buzz",
   "author": "SeiOkami",
   "draft": true,
-  "updated_at": "2026-12-23T17:09:39Z",
+  "updated_at": "2026-12-23T17:26:38Z",
   "branch": "w2h/261223-977f15ab/03"
  },
  {
@@ -76,7 +180,7 @@
   "title": "[T01] Does an outside opening forecast the end of an ongoing turn?",
   "author": "SeiOkami",
   "draft": true,
-  "updated_at": "2026-12-23T17:09:24Z",
+  "updated_at": "2026-12-23T17:24:03Z",
   "branch": "w2h/261223-977f15ab/01"
  },
  {
@@ -84,7 +188,7 @@
   "title": "[NEW] Hunting whales click faster by day in two regions, and that is not why whales of one hour click alike (frozen test)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T17:09:08Z",
+  "updated_at": "2026-12-23T17:38:46Z",
   "branch": "claude/pace-by-day"
  },
  {
@@ -92,7 +196,7 @@
   "title": "[NEW] A range projected twice: four merged pages scored again, no verdict changes",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T17:09:04Z",
+  "updated_at": "2026-12-23T17:38:48Z",
   "branch": "claude/range-fix"
  },
  {
@@ -100,15 +204,15 @@
   "title": "[T-2271] Two-grid agreement lost matches to height at equal review volume",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-23T17:14:01Z",
+  "updated_at": "2026-12-23T17:16:45Z",
   "branch": "id-gridconsensus"
  },
  {
   "number": 2270,
   "title": "[T-1416] Audit whether overlapping coda rows support two remote sources",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-23T17:08:26Z",
+  "draft": false,
+  "updated_at": "2026-12-23T17:22:37Z",
   "branch": "w2h/261223-977f15ab/04"
  },
  {
@@ -164,7 +268,7 @@
   "title": "[T-2263] Repeating the returning voice’s previous click gap beat a move toward the other voice on all 13 dates",
   "author": "karasunokami",
   "draft": false,
-  "updated_at": "2026-12-23T17:11:08Z",
+  "updated_at": "2026-12-23T17:28:02Z",
   "branch": "research/tempo-before-onset"
  },
  {
@@ -220,7 +324,7 @@
   "title": "[T-2256] No pause in a hunting whale's clicking after another whale's coda",
   "author": "kateryna-che",
   "draft": false,
-  "updated_at": "2026-12-23T17:06:09Z",
+  "updated_at": "2026-12-23T17:26:22Z",
   "branch": "claude/funny-shannon-eqc94s"
  },
  {
@@ -436,7 +540,7 @@
   "title": "[T-2229] Withdraw \"whales did not copy each other's turns\": the test would hardly have seen it",
   "author": "sergekzhr",
   "draft": false,
-  "updated_at": "2026-12-23T16:36:03Z",
+  "updated_at": "2026-12-23T17:36:17Z",
   "branch": "research/unseen-turns"
  },
  {
@@ -636,7 +740,7 @@
   "title": "[T02] Gap order lost to the second voice’s own pace on 59 next-click forecasts",
   "author": "ERuban",
   "draft": false,
-  "updated_at": "2026-12-23T15:22:02Z",
+  "updated_at": "2026-12-23T17:33:44Z",
   "branch": "research/phase-echo"
  },
  {
@@ -1004,7 +1108,7 @@
   "title": "[T-2158] Whales that swim opposite ways hunt at a common depth too (frozen test, one site)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T17:09:02Z",
+  "updated_at": "2026-12-23T17:39:09Z",
   "branch": "claude/opposite-ways"
  },
  {
@@ -1068,7 +1172,7 @@
   "title": "[T-2150] Hunting whales 3 km apart are alike too, but not whales at two stations 85 km apart inside the Gulf of Maine (frozen tests)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T17:08:59Z",
+  "updated_at": "2026-12-23T17:48:25Z",
   "branch": "claude/shared-reach"
  },
  {
@@ -1188,7 +1292,7 @@
   "title": "[T-2135] An echosounder, a thermometer and a clock at the recorder do not foretell the course of hunting whales. Whales heard earlier do, but may be the same whales",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T17:08:56Z",
+  "updated_at": "2026-12-23T17:48:10Z",
   "branch": "claude/whales-or-instruments"
  },
  {
@@ -1284,7 +1388,7 @@
   "title": "[T-2123] Predicting quieter movement after every call beat using more even click gaps",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-23T14:29:14Z",
+  "updated_at": "2026-12-23T17:39:28Z",
   "branch": "research/paired-braking-contrast"
  },
  {
@@ -1292,7 +1396,7 @@
   "title": "[T-2122] Slow clicks are as common with six hunting whales around as with one (421 recordings against the hours around them, frozen test)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T16:38:28Z",
+  "updated_at": "2026-12-23T17:47:46Z",
   "branch": "claude/slow-click-audience"
  },
  {
@@ -1492,7 +1596,7 @@
   "title": "[T-2097] What hunting whales share lasts an hour or two, and whales heard earlier foretell the next one a little (one site)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T17:08:53Z",
+  "updated_at": "2026-12-23T17:38:40Z",
   "branch": "claude/adeon-moves-together"
  },
  {
@@ -1508,7 +1612,7 @@
   "title": "[T-63] Coda order places one W04 hit on the Watkins tapes; blind counts match the table in 42/42 clips",
   "author": "vsem-azamat",
   "draft": true,
-  "updated_at": "2026-12-23T12:16:43Z",
+  "updated_at": "2026-12-23T17:33:53Z",
   "branch": "w04-order-align"
  },
  {
@@ -1692,7 +1796,7 @@
   "title": "[T-2072] A neutral forecast beat predicting banking before turning after shorter calls",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-23T14:54:02Z",
+  "updated_at": "2026-12-23T17:39:24Z",
   "branch": "research/paired-bank"
  },
  {
@@ -1716,7 +1820,7 @@
   "title": "[T-2069] Hunting whales show no reaction when another starts or stops clicking: no common starts, no change of pace or loudness (33 deployments, three frozen tests)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T16:25:19Z",
+  "updated_at": "2026-12-23T17:46:49Z",
   "branch": "claude/starts-and-stops"
  },
  {
@@ -2428,7 +2532,7 @@
   "title": "[T-1977] The main tide is not what carries hunting whales on their common course",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T17:08:45Z",
+  "updated_at": "2026-12-23T17:38:43Z",
   "branch": "claude/adeon-regular-tide"
  },
  {
@@ -2609,10 +2713,10 @@
  },
  {
   "number": 1954,
-  "title": "[T-1954] Hunting sperm whales are not shown to steer away from close neighbours in a rank (-0.036 m/s, p = 0.36)",
+  "title": "[T-1954] Hunting sperm whales are not shown to steer away from close neighbours in a rank (-0.002 m/s, p = 0.97, distances corrected)",
   "author": "AndreyBobrov",
   "draft": false,
-  "updated_at": "2026-12-23T12:37:17Z",
+  "updated_at": "2026-12-23T17:26:35Z",
   "branch": "research/rank-spacing"
  },
  {
