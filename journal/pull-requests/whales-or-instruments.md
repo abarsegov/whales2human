@@ -28,7 +28,7 @@ It adds one row to the README table. The progress bar is unchanged.
 
 - **Could the instruments have been found?** Yes. An effect of the echo or the temperature, planted as strongly as whales really resemble each other, takes off 33 to 38%, and earlier whales then add nothing in 30 of 30 runs.
 - **Tried to break it:** a forest of trees instead of lines (instruments again nothing), every week left out in turn (course -14 to -18%), two whales of one recording, which are surely two.
-- **Two for certain:** whales of one recording share a course, likeness +0.50 (+0.29 to +0.73). Whales of two recordings with the later one behind do not, +0.03 (-0.11 to +0.21). Companions that swim on are ahead, like the whale itself, and a whale that turned back is behind. So how much of the 16% is company stays open.
+- **Two for certain:** whales of one recording share a course, likeness +0.50 (+0.29 to +0.73). Whales of two recordings with the later one behind do not, +0.03 (-0.11 to +0.21). Companions that swim on are ahead, like the whale itself. In a simulated company with no whale counted twice those behind give -0.10, so this check cannot tell a company from one whale, and how much of the 16% is company stays open.
 - **Counterexample:** earlier whales 60 degrees away or more add nothing, -0.5% (-7 to +9) for course.
 - **Weakest points:** the echosounder sees the water above the recorder and not where the whales hunt. Currents were not measured.
 - **What would refute it:** an instrument nearer to the whales that foretells their course as well as earlier whales do.

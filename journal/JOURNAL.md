@@ -725,6 +725,15 @@ Five recorders, 3,296 hours, 9,888 recordings searched, 1,757 whales. The usual 
 
 The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a limit of 1 MiB for a file. Seven of our tables in #1782, #1976, #1978, #2022 and #2069 were above it. They are now gzip files. Every score that reads them was run again and is the same. **Run this check on each branch before it is offered.**
 
+### E067 Does the course go with the company while depth and pace stay at the place? (2026-12-23, exploration, **killed by a simulation, no pull request**)
+
+- **The lead:** a later whale that comes from behind, up to 1.5 hours after, shared the course of the first by a third of what whales of one recording share, but depth and pace by 70 to 80%. The same at BLE and at all stations without distances. It would have ruled out a current as the cause of the common course.
+- **First doubt:** at BLE the course from behind was even below 0 for whales too far away to be one (-0.30, -0.57 to -0.11), ahead +0.52. Whales of other days at the same angles 0. Bearings of two whales in one recording do not drift apart (-0.02), so it is not the way whales pass the recorder.
+- **What kills it:** simulated companies that swim on, no whale counted twice. One recording +0.36, behind -0.10, ahead +0.39. Once the company has gone, those behind a first whale are mostly those whose first whale had strayed. The choice itself makes the pattern. Course and pace differ here because the choice is made by course.
+- **What is left:** if all whales stayed where they are, ahead and behind would be equal (+0.35, +0.37). They are not. So the company, or the water with it, moves on. That is no news.
+- **Rule of E064 withdrawn for course.** For one whale heard twice only two controls are sound: one recording, or a distance no whale could swim. #2135 says so now, with the program (`experiments/instruments/behind.py`).
+- **Lesson:** simulate the selection rule on the plain explanation before believing a pattern it makes. It took ten lines.
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).
