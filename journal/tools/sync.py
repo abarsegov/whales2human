@@ -9,6 +9,7 @@ our edits replaced a line of main, because that needs a person."""
 import re
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -46,7 +47,7 @@ TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")
 # text of ours that is on main already: a branch may change it on purpose
 OUR_PAGES = ("discoveries/shared-course.md", "discoveries/shared-depth.md", "theories/failed/neighbour-clicks.md")
-OUR_LINES = ("| [SADEON](", "- For [shared course](", "| [Hunting whales tend to share a course, at one site]", "| [Hunting whales tend to share a course, at two sites]")
+OUR_LINES = ("| [SADEON](", "| [Hunting whales share a depth, at one site]", "- For [shared course](", "| [Hunting whales tend to share a course, at one site]", "| [Hunting whales tend to share a course, at two sites]")
 CONFLICT = re.compile(r"<<<<<<< [^\n]*\n(.*?)\|\|\|\|\|\|\| [^\n]*\n(.*?)=======\n(.*?)>>>>>>> [^\n]*\n", re.S)
 
 
@@ -79,9 +80,31 @@ def union(where, name):
     return trouble
 
 
+def again(where, name, ref, bases):
+    """With two common ancestors git first merges those and can leave their conflicts inside ours. Then merge the file by the newer one alone."""
+    if len(bases) < 2:
+        return
+    new = max(bases, key=lambda b: int(git(where, "show", "-s", "--format=%ct", b).stdout))
+    with tempfile.TemporaryDirectory() as d:
+        parts = []
+        for say, c in (("ours", "HEAD"), ("base", new), ("main", ref)):
+            r = git(where, "show", f"{c}:{name}", check=False)
+            if r.returncode:                                                # not in all three, leave it as git made it
+                return
+            parts.append(Path(d) / say)
+            parts[-1].write_text(r.stdout)
+        subprocess.run(["git", "merge-file", "--diff3", "-L", "ours", "-L", "base", "-L", "main", *map(str, parts)], capture_output=True)
+        (Path(where) / name).write_text(parts[0].read_text())
+
+
 def merge(where, ref, message):
+    bases = git(where, "merge-base", "--all", "HEAD", ref).stdout.split()
     git(where, "-c", "merge.conflictStyle=diff3", "merge", "--no-commit", "--no-ff", ref, check=False)
-    trouble = [x for f in git(where, "diff", "--name-only", "--diff-filter=U").stdout.split() if not settle.rebuild(where, f, ref) for x in union(where, f)]
+    trouble = []
+    for f in git(where, "diff", "--name-only", "--diff-filter=U").stdout.split():
+        if not settle.rebuild(where, f, ref):
+            again(where, f, ref, bases)
+            trouble += union(where, f)
     git(where, "add", "-A")
     if trouble or git(where, "grep", "-nE", "^(<<<<<<<|>>>>>>>|[|]{7})( |$)", "--", "*.md", check=False).stdout:
         return trouble or ["conflict markers left"]
