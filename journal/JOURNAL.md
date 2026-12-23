@@ -40,6 +40,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
 | S01, S19A (GitHub) | yes | heavily reused |
 | S05 workbook (PMC S3) | yes | one encounter |
 | S06 movement files (Mendeley, host allowed on 2026-12-22) | yes, by its official archive | spent for responses, course (E024) and compass (E025). Three files need a repair |
+| Vertical arrays (SHRU), Gulf of Mexico 2018 to 2020 (same bucket, `boem/`) | yes, 70 MB/s | **new as an array**, E048. Canyon 2018 development, the other three unopened |
 | OSF, Hugging Face, Zenodo, Figshare, Google Drive | no, blocked by network policy | unblock by allowing the hosts |
 
 **Split fixed before any detection was run (2026-12-21):** the 2018-2019 ADEON deployments are for
@@ -537,6 +538,16 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - Not to be mined: clear bouts only +0.18 (-0.05 to +0.39), and +0.14 in 2023. Same sign twice, but chosen among several looks, and there are no unread bouts left to test it on at this place.
 - Added to `claude/slow-click-listeners` before its pull request is opened, because it is the same question.
 - **Exploration, no plan, no result:** two whales at almost the same pace do not avoid each other's pace. Pairs with paces within 2% are at most a tenth rarer than expected.
+
+### E048 A vertical array in the Gulf of Mexico (2026-12-23, started 09:54 UTC, exploration)
+
+- **Why:** T-1437 asks for a recording that shows whales exchanging codas and tells callers apart without loudness. Hawaii (S08) could not answer. T-1415, does a coda change the clicks of another whale, waits for the same.
+- **Source found:** two WHOI moorings (SHRU) of the BOEM Gulf of Mexico programme, same archive as S1812G. **Four hydrophones at 175, 200, 250 and 275 m**, 9.8 kHz, continuous: Canyon 2018 (152 days), Slope 2018 (26 days), Canyon 2019 (140 days), Slope 2019 (149 days). 1.6 TB. In this project only one hour of it was used (T02, #1812), as a second receiver and not as an array.
+- **It works.** Every click gets an angle of arrival to about 0.01 to 0.02 in the sine. Several whales can be followed at once. No compass direction.
+- **Split, fixed at 10:00 UTC before any scan:** Canyon 2018 for development. Canyon 2019, Slope 2018 and Slope 2019 are not opened.
+- **Trap 1:** rows of clicks 0.1 to 0.17 s apart are common and come from other species. Their energy rises towards 4.7 kHz, that of sperm whales falls. Every click now carries its colour in four bands.
+- **Trap 2:** an echo from the sea floor of a whale at the surface comes 0.2 to 1 s later from below. That is just where whales are said to join each other's codas. Rows that repeat an earlier row at one lag must go.
+- Other use: depth and range of hunting whales, for the shared depth of T-1257 in another ocean.
 
 ## Unresolved methodological concerns
 
