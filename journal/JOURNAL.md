@@ -979,7 +979,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Tried to break it:** heaviest days, one whale twice, bent sound, bad echoes, distance. It stays between +0.32 and +0.50.
 - **Weak:** WIL 2019 to 2020 alone +0.08 (-0.21 to 0.23).
 - **For the goal:** with the BLE coefficient another whale's depth removes 19% (4 to 32%) of the squared error at the same time. Later in the recording +11% (-9 to 29%), not certain. The depth is of the hour: other recordings of the day +0.12.
-- Branch `claude/depth-elsewhere`, page `discoveries/shared-depth-elsewhere.md`, to open. The README row now says three sites.
+- Branch `claude/depth-elsewhere`, page `discoveries/shared-depth-elsewhere.md`, to open. It has a README row of its own.
 - **Lesson:** ask again whether a limit of ours (250 m) made a place look empty.
 
 ## Unresolved methodological concerns

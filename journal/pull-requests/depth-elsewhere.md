@@ -9,7 +9,7 @@ Stands alone. It carries #1257 to two new places.
 - **Type:** planned test of a known finding at other places. The recordings had served other questions, but whales of one recording were never compared in depth off Wilmington, and only over 33 pair-minutes at Savannah Deep.
 - **After this PR a reader should believe:** two sperm whales that hunt at the same time hunt at similar depths at three places, not at one. From one whale's clicks one can say something about the depth of another.
 
-The README row on the shared depth now says three sites. The progress bar is unchanged, because this shows a shared situation and no listening.
+The finding gets a README row of its own. The progress bar is unchanged, because this shows a shared situation and no listening.
 
 ## Evidence
 
