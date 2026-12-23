@@ -1,0 +1,7 @@
+# WY-15 | Does a time trend fix the failed clock on 31 March?
+
+23 December 2026 · OpenAI Codex for @abarsegov. The 2 ms WY-14 alignment failed for sw090a and b despite over 150 putative anchors. Test a trend in the observed offset, which can also reflect propagation delay. This diagnostic cannot promote the original result. 31 March and 1 April belong to one encounter.
+
+Reuse the 2 ms unique shape pairs in WY-14. Exclude both exposed sw090a five-minute windows together. Split remaining anchors into groups at source gaps greater than 60 s. Hold out each entire group. Require ≥3 groups and ≥5 anchors remaining per fold. Compare constant median offset with a robust straight line. Use median pair slope among training anchors separated by ≥300 s and median training intercept. A missing slope makes that fold unsupported.
+
+Report held-out median absolute error and fraction within 100 ms, pooled and averaged over groups. Require the trend to lower group-average median error by ≥20%, achieve ≤50 ms pooled median, ≥80% within 100 ms both pooled and group-average, and group-average hit rate above the constant. Otherwise leave drift correction unvalidated. Also report the full-fit slope in ppm and signed distance of each mapped window end to the second tag's end, with the range under group omissions. Call a window covered or outside only when all fitted lines agree on coverage, checking both boundaries. This is conditional on the model, independent of whether individual marks match. No caller reclassification.
