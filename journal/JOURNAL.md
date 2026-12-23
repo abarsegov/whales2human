@@ -23,7 +23,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   - A current is too weak to give this course in 2017-2018 and an unlikely cause in 2019-2020 (E023). A regular tide is ruled out as the main cause (E033).
   - **Whales heard at one place within hours click at a similar pace** (E035, E041, E042), for hours and not days. Two of three planned tests on ADEON held, the main one did not confirm it, and it held in each of three years at the Northeast Channel. Being heard together adds nothing to the same day. Body length, roughly measured from the clicks, does not explain all of it (E036). The same food may.
     Held again off California under a frozen plan (E037, +0.53, 0.32 to 0.74), but there much of it is that big companies of small whales click fast. Changes of pace within minutes do not go together (E007, r +0.002, -0.015 to 0.018), so whales share a level and do not follow each other.
-  - Dive starts and silences: no sign that one whale's sets off another's, but the test is weak (E022, corrected in E030, inconclusive).
+  - Diving in step: no habit of one whale in ten to leave the surface with another (E095). Silences: no sign, weak test (E022, E030).
   - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613 and #1614. Open: #1782 (E031), #1976 (E032), #1977 (E033), #1978 (E035), #1979 (E037). #2022 (Gulf of Maine, E041, E042), #2038 (slow clicks, E043, E047), #2069 (starts and stops, E045, E046). #2097 (the shared hour, E049).
   - Reactions to single clicks and pauses: none seen, but the test is blunt (E007 corrected, inconclusive). Nor do whales come nearer after a neighbour's pause (E034, inconclusive, over three seasons less than about 0.03 m/s).
   - **Slow clicks of one whale do not change what hunting whales do in the next minute** (E043, 1,047 cases, within 3 points), nor are they answered in kind. Nor do hunting whales as a group swim towards the caller or away (E047, 0.00, -0.13 to +0.13).
@@ -44,7 +44,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
 
 | Dataset | Reachable from the cloud container | Status |
 | --- | --- | --- |
-| ADEON bottom landers, NOAA NCEI (`gs://noaa-passive-bioacoustic/adeon`) | yes, about 70 MB/s | **new to the project**. Tetrahedral 4-hydrophone arrays, 16 kHz, 7 sites, Nov 2018 to Dec 2020 |
+| ADEON bottom landers, NOAA NCEI (`gs://noaa-passive-bioacoustic/adeon`) | yes, about 70 MB/s | **new to the project**. Tetrahedral 4-hydrophone arrays, 16 kHz, 7 sites, Nov 2018 to Dec 2020. Channel 1 alone goes on between the four-channel files (E095) |
 | ADEON first season, Nov 2017 to Nov 2018 (same bucket) | yes | **new**. 8 kHz, one file per hydrophone. Opened only after the E017 plan was frozen |
 | Bahamas 2002, AUTEC range (Monaco workshop data set 1) | yes, NOAA archive | one encounter, used once (E012) |
 | S01, S19A (GitHub) | yes | heavily reused |
@@ -929,6 +929,25 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Lesson, now the third time (E068, E086):** the share of hours with clicks says nothing about hours with two whales. Freezing first cost little here, but the plan promised a 68 to 75% chance for a sample that never had ten weeks in it. **From now on: no plan without a count of two whales in one recording on 60 sampled files.**
 - No unread recorder inside the Gulf with useful supply is left in the archive as listed on 23 December (AEON5 AMAR501 and AMAR510 ran for few days, no clicks in 64 sampled files).
 
+### E094 Four ideas looked at and dropped (2026-12-23, exploration, no plan made)
+
+- **Do two males keep company over days?** An E083 idea, explored again by mistake. In 2022 the companion of a male is heard again near him within 12 to 72 hours in 13.3% of cases, another male of that day in 9.7% (+3.7 points, -2.9 to +9.9). Nothing after a week. **Lesson: search this journal for an idea before trying it.**
+- **By-product:** the same pulse spacing comes back for weeks more often than chance in Jordan Basin. At 2 to 4 weeks there are 22 pairs of one spacing against 3 of the next class in 2022, and 20 against 3 in 2023. So some ten males stay or return. Seen, not tested.
+- **Does a smaller male keep silent when a larger one is near?** 25 slow-click callers of clear size in 2023: alone 3.6% of males, a larger one near 2.1%, chance matches 1%. Too few.
+- **Families diving in step in the Gulf of Mexico** (four SHRU recorders): whales can be followed for some 17 minutes only. Not scored.
+- **Other archives:** no array of hydrophones with sperm whales that is open and unread was found. Australia's IMOS stations (`s3://imos-data/IMOS/ANMN/Acoustic/`, Perth Canyon and five more sites) are open and nobody here has named them. One hydrophone each, 6 kHz, no directions.
+
+### E095 Do whales dive in step? The second try (2026-12-23, plan 1be807f59 at 22:08 UTC, scored 22:09 UTC, **failed prediction, clear limit**)
+
+- **Idea:** E022 was weak because the first loud click comes late (E030). A whale on its way down gives its depth with every echo. The line through the depths meets depth 0 at the moment it left, also before the recording began.
+- **Checked first:** 600 real whales laid into other recordings. 43% noticed, moment good to 17 s in the middle, worse than a minute in 21%. Power with the answer hidden: a habit of 10% adds 3.3, one of 20% is found in 90%.
+- **Test:** 1,002 whales, 166 days, 379 pairs. 136 within three minutes, 160.0 by chance. **For 100 whales -2.4 (-6.7 to +2.5): no habit of 10% or more.** Development +0.1 (-3.2 to +3.6).
+- **Tried to break it:** the tracker finds 83% of whales that leave together with another and 84% of the others. Followers added to 10% of these whales would give so low a score in 0.2% of tries.
+- **Loose end:** days with one or two pairs, 18 of 31 within three minutes. The development season has 5 of 15. Found after the score.
+- Not new whales: E022 had used them. `claude/dive-in-step`, stands alone, to open.
+
+**Found on the way: the landers recorded far more than we thought.** Between the four-channel files channel 1 went on alone, 9 minutes at 16 kHz, with one-minute files at 512 kHz in the gaps. So 47 of every 60 minutes are nearly continuous at BLE (AMAR384, AMAR705) and on the AEON landers. AMAR501 has two channel-1 files in each cycle, AMAR508 none. One channel gives no direction. We tried to follow whales there by the delay of the surface echo alone: it finds 25% of what four channels find, and 81% of its trails are no whale we know. Not good enough yet.
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).
@@ -937,7 +956,8 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - The vertical is known to about 4 degrees, so ranges beyond 2 km are uncertain by some 10 to 20%.
 - A missing detection is not silence: received level swings as a whale turns.
 - Whales closer than about 3 degrees in azimuth merge into one track.
-- Files are 9 or 5 minutes long with gaps between them (duty cycle).
+- Four-channel files are 9 or 5 minutes long. The minutes between them are recorded on channel 1 alone (E095, corrected on 2026-12-23: we had written "gaps").
+- An extrapolated moment is better than a first click: any event that lies outside the recording may still be read from the way there (E095).
 - "A later whale from behind is another whale" (E064) is wrong. Only two whales of one recording, or a distance no whale could swim, are certain.
 - The weight of a day must stand in the plan (E073).
 - A badly measured own past leaves room for a neighbour that tells nothing (E078).
@@ -956,4 +976,4 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 4. **A second place for the common depth.** Needs distances. BLE gives nearly all of it, SAV and WIL fewer than 100 forecasts. No array known to us is free to use and unread.
 5. **Which sound?** All tests here used hunting clicks and slow clicks. Codas are rare on these recorders (E021), feeding buzzes are not heard. Tags with both whales of a pair are the place for it, and others work on those.
 
-**Closed, do not reopen without new data:** following in seconds or minutes (E007, E056, E063, E080), starts and stops (E022, E045, E046), answers to slow clicks (E043, E044, E047, E051, E052), departures (E065), beams (E081), company of males (E083), own pace and depth (E085).
+**Closed, do not reopen without new data:** following in seconds or minutes (E007, E056, E063, E080), starts and stops (E022, E045, E046, E095), answers to slow clicks (E043, E044, E047, E051, E052), departures (E065), beams (E081), company of males (E083), own pace and depth (E085).

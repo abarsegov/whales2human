@@ -39,6 +39,7 @@ BRANCHES = {                                                                # me
     "claude/forecast-table": (2331, "claude/who-leads"),
     "claude/gulf-again": (2388, "claude/own-course"),
     "claude/company-pace": (2389, "claude/gulf-again"),
+    "claude/dive-in-step": (None, None),                                    # not opened yet
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")
