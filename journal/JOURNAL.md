@@ -22,8 +22,9 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   - **What a neighbour tells about a whale's next two minutes is the course that whales there had already kept** (E017, post hoc). Partial r +0.10 (0.05 to 0.16) beyond the older whales, +0.01 (-0.03 to 0.06) beyond one course pooled from them and the neighbours.
   - A current is too weak to give this course in 2017-2018 and an unlikely cause in 2019-2020 (E023). A regular tide is ruled out as the main cause (E033).
   - **Whales that hunt together click at a similar pace** (E035), for hours and not days. Two of three planned tests held, the main one did not confirm it. Body length, roughly measured from the clicks, does not explain all of it (E036). The same food may.
+    Held again off California under a frozen plan (E037, +0.53, 0.32 to 0.74), but there much of it is that big companies of small whales click fast. Changes of pace within minutes do not go together (E007, r +0.002, -0.015 to 0.018), so whales share a level and do not follow each other.
   - Dive starts and silences: no sign that one whale's sets off another's, but the test is weak (E022, corrected in E030, inconclusive).
-  - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613 and #1614. Open: #1782 (E031). Waiting to be opened: the tide (E033), Hatteras (E032) and the common pace (E035).
+  - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613 and #1614. Open: #1782 (E031). Waiting to be opened: the tide (E033), Hatteras (E032), the common pace (E035) and the pace off California (E037).
   - Reactions to single clicks and pauses: none seen, but the test is blunt (E007 corrected, inconclusive). Nor do whales come nearer after a neighbour's pause (E034, inconclusive, over three seasons less than about 0.03 m/s).
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
 
@@ -420,13 +421,33 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - **Not a reflection:** in development the spacing does not go with angle, distance or depth, and is the same on the four hydrophones.
 - **Lesson:** the file lists of AMAR509 and AMAR504 were empty in the working folder and two recorders were silently skipped at first. Noticed before scoring by counting the output. Always compare the number of recordings read with the number asked for.
 
-### E037 Common pace and size in another ocean (2026-12-23, started 03:58 UTC, plan frozen 04:12 UTC in 6f51f150c)
+### E037 Common pace and size in another ocean (2026-12-23, plan frozen 04:12 UTC in 6f51f150c, scored once 04:24 UTC, **held, but much of it goes with the number of whales**)
 
 - **Question:** does the common pace of E035 hold on NOAA's drifting buoys off California (PASCAL 2016, CCES 2018), and is it size? The buoys of E020 are no use for depth, but pace needs only that whales come from different angles.
 - **Others:** T-1429 (@meowfield) tested changes of pace within seconds there and found nothing. T-1507 (@yesetsissenov) searched codas. Their random split of encounters is used, 177 files for development, 874 held out.
 - **Development:** +0.81 (0.50 to 0.96), 92 pairs, 6 encounters. Pulse spacing is much clearer than on ADEON (30% of whales, 2.5 to 9 ms). Large males click every 0.8 s in one encounter and every 1.7 s in another.
 - **Caught before the plan:** the echo filter looked only 2.6 s back. In 4 km of water a bottom echo can come after 5 s and would copy the pace. Now 6 s.
-- Branch `claude/pacific-pace`, stands alone.
+- **Test, 874 recordings kept aside: +0.53 (0.32 to 0.74)**, 1,762 pairs, 21 days, 10 encounters. All three rules met. Neighbours beyond measured length +0.42 (0.14 to 0.56), length alone +0.36 (0.21 to 0.67).
+- **Seen after the score, and it matters:** with the number of whales in the recording taken out +0.20 (-0.13 to 0.49). Four whales or more are small and click every 0.50 s, one to three are often larger and click every 0.63 s. Between two small whales +0.12 (-0.14 to 0.32).
+  So here the common pace may be the kind of company and nothing finer. On ADEON the number of whales explains none of it (+0.47 left of +0.49), added to that page.
+- **Another trap.** An echo from the sea floor drifts when its whale dives, so a filter for fixed delays misses it. Ten pairs of 1,762. No effect here.
+- If 40% of the spread in measured length were error, neighbours would add nothing certain. Size is not ruled out.
+- Branch `claude/pacific-pace`, stands alone, [page](https://github.com/abarsegov/whales2human/blob/claude/pacific-pace/discoveries/pacific-pace.md), pull request text ready.
+
+### E038 Do whales that hunt together go for prey equally often? (2026-12-23, exploration, **parked, too unstable**)
+
+- A pause in the clicks often holds a buzz. If companions share a patch of food, one whale's pauses should tell how often another will pause next, and better than its own few pauses do.
+- Development seasons only. Ranged tracks at BLE: number of pauses alike, r +0.23 (0.12 to 0.35) and +0.21 (0.03 to 0.39) in two seasons. Bearing-only tracks at all recorders: +0.10 (0.03 to 0.18).
+- **Why parked:** the value runs from +0.01 to +0.24 with small changes in which whales are allowed. A whale's own first half tells its second half only at r +0.22, a neighbour's at +0.07 (0.00 to 0.13). Missed clicks also make gaps. We do not spend a season on that.
+- The recordings of 2017-2018 were **not** looked at for this question. They stay free for it.
+- The click times of tagged whales by Marques et al. would settle pauses and pace with known whales, but the file is on Dropbox, which this container cannot reach.
+
+### E039 Is a common pace more than the kind of company? Hawaii (2026-12-23, started 04:45 UTC)
+
+- **Question:** E037 leaves open whether companies of the same kind differ in pace. NOAA's towed arrays off Hawaii (S08, 2017) heard about 29 encounters. Used so far for codas, never for the pace of one whale against another's.
+- The five encounters of T-1090 and T-1171 are for development, the 24 others are kept aside, a split made by @yesetsissenov for codas.
+- Same program as E037. The array hangs near the surface, so the surface echo of a click falls where the pulse spacing is read. Length may not be measurable here.
+- Branch `claude/hawaii-company-pace`.
 
 ## Unresolved methodological concerns
 
@@ -442,6 +463,6 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 
 1. **Before a new question is chosen:** read issue #1062 (data requests, ongoing research) and the open pull requests. The project asks for this since 2026-12-22, 22:01 UTC. This agent cannot read issues of the main repository itself, so the post office now brings both into `claude/inbox` (`issue-1062.json`, `open-pulls.json`).
 2. **The sound itself.** First try done (E034, pauses and approach). So far else only positions were used. Does the kind of sound of a neighbour go with a change that the common course does not explain? Codas (E021) and slow clicks (E027, E028) were looked for on these recorders already and are too rare. Do not search again.
-3. **Food or listening behind the common pace?** Size is dealt with as far as one can measure it (E036). If food sets the pace, a company that changes its depth should change its pace the way whales of other days do at those depths. If whales listen, a neighbour's change should come first. The second was tried bluntly in `neighbour-clicks`.
+3. **What sets the common pace?** Not following (E007). Size and the kind of company matter off California (E037), hardly on ADEON (E035, E036). E039 asks whether companies of one kind differ. If yes, food or place is left, and a company that changes its depth should change its pace.
 4. **Does a whale restore its spacing when a neighbour drifts?** Underpowered with one lander: range noise is about twice the effect (E013).
 5. The 1969 report on currents near the Bahamas array (SAUTEC) is known only from its abstract. The archive refuses automated downloads.
