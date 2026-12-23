@@ -1,0 +1,7 @@
+selection [('early added', 11), ('early primary', 857), ('scheduled', 18097), ('short', 75), ('wear', 963)]
+omit None bins 17059 early 857 Q bins 1476 Q early 115
+Q early by date {np.str_('2014-04-16'): 3, np.str_('2015-03-02'): 73, np.str_('2015-03-19'): 4, np.str_('2015-03-26'): 15, np.str_('2015-03-31'): 8, np.str_('2015-04-01'): 1, np.str_('2015-04-07'): 3, np.str_('2015-04-10'): 5, np.str_('2016-04-12'): 1, np.str_('2016-05-13'): 2}
+gain per early 0.016500 maximum gradient 1.7967849430533533e-12
+omit 2015-03-02 bins 9400 early 481 Q bins 629 Q early 42
+Q early by date {np.str_('2014-04-16'): 3, np.str_('2015-03-19'): 4, np.str_('2015-03-26'): 15, np.str_('2015-03-31'): 8, np.str_('2015-04-01'): 1, np.str_('2015-04-07'): 3, np.str_('2015-04-10'): 5, np.str_('2016-04-12'): 1, np.str_('2016-05-13'): 2}
+gain per early 0.002541 maximum gradient 1.088129586435116e-12

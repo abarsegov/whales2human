@@ -1,0 +1,28 @@
+selection [('early added', 11), ('early primary', 857), ('scheduled', 18097), ('short', 75), ('wear', 963)]
+distinct origins with an E or L / both 867 857
+omit None bins, early, late, Q early, Q late, Q early dates 17059 857 867 115 69 10
+cue, E per early, conditional L per late, joint per return bin, marginal L per late
+Q 0.01650000 -0.00074578 0.00782710 0.00060430
+2014-04-16 E L Q-E 44 46 3 total nats -0.002158 0.034268 0.032110 0.054461
+2014-04-24 E L Q-E 22 23 0 total nats -1.493839 -0.193760 -1.687599 0.039666
+2014-04-29 E L Q-E 2 2 0 total nats 0.048842 0.008905 0.057747 0.004553
+2015-03-02 E L Q-E 376 378 73 total nats 10.926667 -0.221999 10.704668 -0.090684
+2015-03-19 E L Q-E 46 48 4 total nats -0.412607 -0.124598 -0.537205 0.381309
+2015-03-26 E L Q-E 176 179 15 total nats 2.360849 0.155936 2.516784 0.096375
+2015-03-31 E L Q-E 59 59 8 total nats 2.198256 0.144496 2.342752 0.071269
+2015-04-01 E L Q-E 4 4 1 total nats 0.019722 0.034056 0.053778 -0.001106
+2015-04-07 E L Q-E 13 13 3 total nats 0.345115 0.093417 0.438532 0.191466
+2015-04-10 E L Q-E 67 67 5 total nats -0.377533 -0.585401 -0.962935 -0.094139
+2016-04-12 E L Q-E 40 40 1 total nats 0.133352 -0.084394 0.048958 -0.083243
+2016-04-24 E L Q-E 2 2 0 total nats -0.221405 -0.023978 -0.245383 -0.028476
+2016-05-13 E L Q-E 6 6 2 total nats 0.615242 0.116465 0.731708 -0.017524
+positive early dates and deletion bounds 8 13 0.006681570756275042 0.01872376176035527
+D -0.00558649 -0.00178460 -0.00367452 -0.00127065
+P 0.04067954 0.00605237 0.02326553 0.00506489
+omit 2015-03-02 bins, early, late, Q early, Q late, Q early dates 9400 481 489 42 25 9
+cue, E per early, conditional L per late, joint per return bin, marginal L per late
+Q 0.00254072 -0.00236001 0.00007014 -0.00071157
+positive early dates and deletion bounds 7 12 -0.0003409612283882301 0.004614740810010296
+D 0.00424013 0.00234639 0.00328545 0.00262032
+P 0.01796285 -0.00398448 0.00689868 -0.00074755
+support True pass True
