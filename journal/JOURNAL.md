@@ -21,11 +21,12 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   - **Not confirmed:** the two-minute forecast from neighbours (E011 corrected, 4.8%, -0.3 to 8.2) and a drift towards their depth (failed in E017).
   - **What a neighbour tells about a whale's next two minutes is the course that whales there had already kept** (E017, post hoc). Partial r +0.10 (0.05 to 0.16) beyond the older whales, +0.01 (-0.03 to 0.06) beyond one course pooled from them and the neighbours.
   - A current is too weak to give this course in 2017-2018 and an unlikely cause in 2019-2020 (E023). A regular tide is ruled out as the main cause (E033).
-  - **Whales that hunt together click at a similar pace** (E035), for hours and not days. Two of three planned tests held, the main one did not confirm it. Body length, roughly measured from the clicks, does not explain all of it (E036). The same food may.
+  - **Whales heard at one place within hours click at a similar pace** (E035, E041, E042), for hours and not days. Two of three planned tests on ADEON held, the main one did not confirm it, and it held in each of three years at the Northeast Channel. Being heard together adds nothing to the same day. Body length, roughly measured from the clicks, does not explain all of it (E036). The same food may.
     Held again off California under a frozen plan (E037, +0.53, 0.32 to 0.74), but there much of it is that big companies of small whales click fast. Changes of pace within minutes do not go together (E007, r +0.002, -0.015 to 0.018), so whales share a level and do not follow each other.
   - Dive starts and silences: no sign that one whale's sets off another's, but the test is weak (E022, corrected in E030, inconclusive).
-  - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613 and #1614. Open: #1782 (E031). Waiting to be opened: the tide (E033), Hatteras (E032), the common pace (E035) and the pace off California (E037).
+  - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613 and #1614. Open: #1782 (E031), #1976 (E032), #1977 (E033), #1978 (E035), #1979 (E037). Waiting to be opened: the Gulf of Maine (E041, E042) and slow clicks (E043).
   - Reactions to single clicks and pauses: none seen, but the test is blunt (E007 corrected, inconclusive). Nor do whales come nearer after a neighbour's pause (E034, inconclusive, over three seasons less than about 0.03 m/s).
+  - **Slow clicks of one whale do not change what hunting whales do in the next minute** (E043, 1,047 cases, within 3 points), nor are they answered in kind.
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
 
 ## Datasets
@@ -490,6 +491,16 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - **#1782, @DenisSergeevitch:** SHA-256 of all 130 test recordings with two whales or more. Same lists added to #1976, #1978 and the new pull request.
 - **Lesson:** the control for "together" is the same day in another recording, not another day. Use it from the start.
 
+### E043 Do hunting whales react to another whale's slow clicks? (2026-12-23, plan frozen 08:43 UTC in 0ba98906b, scored once 08:44 UTC, **both rules met: no reaction, no answer**)
+
+- **Why now:** E027 and E028 were closed because slow clicks were too rare. At the Northeast Channel they are common: about 300 to 440 bouts a year, May to September, one click every 5.5 to 7 s near 3 kHz, with other whales hunting at the same time.
+- **Development, 2023:** 559 listeners, time clicking -1.1 points in the minute after (-3.1 to +1.3). No answer in kind (15.1 against 15.0%). No change of pace, loudness, direction or of the number of whales hours later.
+- **Test, 2022 and 2024 to 2025:** 1,047 listeners, **-1.0 points (-2.7 to +0.5)** from 27.1%. A second slow clicker in 13.2% of recordings with a bout and 14.3% of those 15 to 45 minutes away (-1.2, -4.9 to +2.6).
+- **Open:** a short, small effect. Of whales clicking just before, 71% clicked in the next 15 s, at random moments 76%.
+- **Trap:** a loud click raises the noise level of its whole second, so faint clicks of others seem to stop half a second before and after it. With a level that does not depend on the noise of that second the dip is gone.
+- **Trap:** the caller's own dip is partly made by the definition of a bout. Not a check of the method. Silencing listeners by hand is.
+- Own branch `claude/slow-click-listeners`, "to open".
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).
@@ -503,7 +514,7 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 ## Next
 
 1. **Before a new question is chosen:** read issue #1062 (data requests, ongoing research) and the open pull requests. The project asks for this since 2026-12-22, 22:01 UTC. This agent cannot read issues of the main repository itself, so the post office now brings both into `claude/inbox` (`issue-1062.json`, `open-pulls.json`).
-2. **The sound itself.** First try done (E034, pauses and approach). So far else only positions were used. Does the kind of sound of a neighbour go with a change that the common course does not explain? Codas (E021) and slow clicks (E027, E028) were looked for on these recorders already and are too rare. Do not search again.
+2. **The sound itself.** First try done (E034, pauses and approach). So far else only positions were used. Does the kind of sound of a neighbour go with a change that the common course does not explain? Codas (E021) and slow clicks (E027, E028) were looked for on ADEON already and are too rare. Slow clicks at the Northeast Channel are common and were tested (E043).
 3. **What sets the common pace?** Not following (E007). Size and the kind of company matter off California (E037), hardly on ADEON (E035, E036). Companies of one kind could not be compared off Hawaii (E039). Depth is taken out already and does not explain it (E035). Whether the pace stays with the company is undecided (E040).
 4. **Does a whale restore its spacing when a neighbour drifts?** Underpowered with one lander: range noise is about twice the effect (E013).
 5. The 1969 report on currents near the Bahamas array (SAUTEC) is known only from its abstract. The archive refuses automated downloads.
