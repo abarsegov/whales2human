@@ -1,0 +1,9 @@
+baseline 6 42 0.37457011
+pm10_222a pm10_222b 5 0.64637115
+pm10_228a pm10_228b 13 0.35053547
+sw03_253a sw03_253b 7 0.85142608
+sw03_253a sw03_253c 5 -0.38465322
+sw03_253b sw03_253c 5 -0.04472
+sw14_114a sw14_114b 7 0.55025836
+interior distinct per date 2 1 sets 2 pair counts [6] hunt counts [42, 43] range 0.37457011 0.38631004
+closed distinct per date 2 1 sets 2 pair counts [6] hunt counts [42, 43] range 0.37457011 0.38631004
