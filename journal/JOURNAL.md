@@ -36,6 +36,8 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
 - **Neither the whale ahead nor the whale behind takes up the pace of the other** within three minutes (E080, 15% excluded, 745 pairs). This needs no model of what they share, because that drops out.
 - **In use as a forecast, one whale's clicks tell the depth of another (21% of the error) and hardly anything else** (E082). Beside a whale's own last two minutes with its speed they add 0.1% even there.
 - **Whales click faster by day** at the Northeast Channel and off Virginia to Florida (E070), which explains little of the shared hour.
+- **The same male clicks at the same pace and loudness alone and in company** (E089, 8% and 2 dB excluded).
+- **Inside the Gulf of Maine** the common pace held on a second try, the common course did not (E088). Both stand at +0.30 there.
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
 
 ## Datasets
@@ -887,7 +889,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 ### E088 Second look inside the Gulf: pace, course, another whale (2026-12-23, three plans, each scored once, **pace held, course not confirmed, third open**)
 
 - **Recorders of E086:** 1,014 whales, 218 recordings with two or more, 14 weeks with a pair. AEON3 AMAR495 heard three whales only.
-- **Course** (655908d21): +0.24 (-0.08 to +0.41), 199 pairs. Not confirmed. E067 had +0.37. All inside the Gulf together +0.30 (0.14 to 0.43).
+- **Course** (655908d21): +0.24 (-0.08 to +0.41), 199 pairs. Not confirmed. E066 had +0.37. All inside the Gulf together +0.30 (0.14 to 0.43).
 - **Pace** (109da277b): +0.40 (0.25 to 0.52), 179 pairs. Held. E066 had +0.24 (-0.08 to +0.46). All together +0.30 (0.09 to 0.45). Against whales 2 to 24 hours away +0.06 (-0.13 to +0.27): it belongs to the day.
 - **Earlier course of a surely different whale** (64b1887ba): +0.24 (-0.09 to +0.52), 276 whales. Open again. All nine recorders +0.25 (0.05 to 0.45), 25 degrees or more +0.17 (-0.07 to +0.41).
 - **Lesson:** power worked out from a first find is too good. We had 97% for the course, and it failed.
@@ -923,7 +925,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 
 1. **A whale against itself** (E089) is the cleanest design we have. Next: does company change how long it goes on, its course, or its silences?
 2. **Waiting for data:** the entrance of the Gulf after April 2025. Rule 2 of E078 for whales 25 degrees away or more, plan first, second program offered by @ponikarovskii.
-3. **Still open for want of numbers:** does a whale's speed up or down answer a companion's (E084)? Is the common course inside the Gulf real (E067, E088)?
+3. **Still open for want of numbers:** does a whale's speed up or down answer a companion's (E084)? Is the common course inside the Gulf real (E066, E088)?
 4. **A second place for the common depth.** Needs distances. BLE gives nearly all of it, SAV and WIL fewer than 100 forecasts. No array known to us is free to use and unread.
 5. **Which sound?** All tests here used hunting clicks and slow clicks. Codas are rare on these recorders (E021), feeding buzzes are not heard. Tags with both whales of a pair are the place for it, and others work on those.
 
