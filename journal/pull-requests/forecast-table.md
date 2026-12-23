@@ -1,9 +1,9 @@
-<!-- Title: [NEW] What one hunting whale's clicks tell about another's next minutes: how deep, and hardly anything else (one rule for four behaviours) -->
+<!-- Title: [T-2331] What one hunting whale's clicks tell about another's next minutes: how deep, and hardly anything else (one rule for four behaviours) -->
 Builds on #2325, which builds on #2273, and contains their commits. Please review those first. New here: `discoveries/neighbour-forecast.md` and `experiments/forecast/`.
 
 ## One claim
 
-- **ID:** NEW. Parents: T-1254, T-1257, T-1978, T-2022.
+- **ID:** T-2331. Parents: T-1254, T-1257, T-1978, T-2022.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code froze the plan, scored it once and tried to break it. No second person has checked it.
 - **Type:** planned measurement on seasons used before for related questions. Sizes, no independent discovery.

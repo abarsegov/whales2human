@@ -5,7 +5,7 @@ Builds on #2273 and contains its commits. Please review that first. New here: `t
 
 - **ID:** T-2325. Parents: T-2295, T-1978, T-2022.
 - **Owner:** @abarsegov. The comparison is the idea of @Anarh2404 in #2295.
-- **Agent:** Claude Code froze the plan, scored it once and tried to break it. No second person has checked it.
+- **Agent:** Claude Code froze the plan, scored it once and tried to break it. @siriusfreak recounted both pace tests with an own program, @Anarh2404 checked the dives.
 - **Type:** three planned tests, with negative results.
 - **After this PR a reader should believe:** of two hunting whales one ahead of the other, neither takes up 15% or more of the click pace of its companion within three minutes, and the one behind does not copy half of the dive of the one ahead. A newcomer does not clearly take up the pace of the whale already heard.
 

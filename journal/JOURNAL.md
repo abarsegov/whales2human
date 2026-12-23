@@ -807,6 +807,8 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - Surely different whales, 12 to 90 minutes: +0.27 (0.003 to 0.53) inside the Gulf, +0.21 (0.05 to 0.37) at the entrance. Its own +0.49 and +0.32. With pairs or days alike both include 0.
 - Beside the own past +0.13 (-0.04 to 0.34) and +0.25 (0.03 to 0.46). **Not claimed:** noise in the drift alone gives +0.15 and +0.14.
 - **Lesson:** "beyond its own past" needs an own past that is measured well. Work out what noise alone would give before writing the rule. [#2311](https://github.com/DenisSergeevitch/whales2human/pull/2311).
+- **Two recounts (2026-12-23), by @siriusfreak and @ponikarovskii, all numbers the same.** The entrance is firm, the Gulf is on the edge: with other seeds 11% of intervals reach 0, with one week left out 9 of 28. By plain count 51 and 56% of whales go the foretold way, so the likeness sits in strong drifts. **Lesson: write week, seed, weights and every limit of the code into the plan. A second person should be able to write the program from the text.**
+- **Next, when a new season of the entrance is published:** rule 2 for whales 25 degrees away or more, the only rule. @ponikarovskii offers the second program.
 
 ### E079 What else can recognised males tell? (2026-12-23, exploration on 2022, **three leads closed for lack of data**)
 
@@ -841,7 +843,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Excluded for all four:** a whale that moves a fifth of the way to its companion within these minutes.
 - **A false trail, caught:** for the depth another whale added +1.4% (0.5 to 2.4) beside the own past, and a whale of the hour did not. That looked like the moment. It was the whale's own dive: with its own speed known 0.1% is left. **Lesson: a neighbour's gain beside an own past is worth nothing until the own past holds its speed too.**
 - Depth stands with the distance taken out (+16%, 3 to 28).
-- Branch `claude/forecast-table`, [page](https://github.com/abarsegov/whales2human/blob/claude/forecast-table/discoveries/neighbour-forecast.md), pull request text ready.
+- Pull request [#2331](https://github.com/DenisSergeevitch/whales2human/pull/2331).
 
 ### E083 Do males that hunt at one place keep company? (2026-12-23, exploration, **dropped, too few cases**)
 
@@ -856,7 +858,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - In development the sideways speed had +6.6% (1.5 to 12.5). It did not come back.
 - **Trap found:** whales heard 20 to 90 minutes earlier help with the pace, companions of the same minute do not. The earlier whale is the whale itself: +3.9% within 15 degrees, -0.3% beyond 90. By its pulses the same whale +2.4% (0.4 to 4.4), surely another +0.5% (-0.3 to 1.5).
 - **Method to keep:** give the comparison learner strangers instead of nothing. Then both have as many numbers to get lost in.
-- On the page of E082, branch `claude/forecast-table`.
+- On the page of E082, [#2331](https://github.com/DenisSergeevitch/whales2human/pull/2331).
 
 ## Unresolved methodological concerns
 
