@@ -1,10 +1,58 @@
 [
  {
-  "number": 2211,
-  "title": "[NEW] Can one verifier per candidate handle names absent from fitting?",
+  "number": 2217,
+  "title": "[T-2217] Training-day agreement matched a simpler margin screen",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T15:48:55Z",
+  "branch": "id-refitconsensus"
+ },
+ {
+  "number": 2216,
+  "title": "[NEW] Compare pulse spectra across independently timed AMAR receivers",
   "author": "alitsvin",
   "draft": true,
-  "updated_at": "2026-12-23T15:34:35Z",
+  "updated_at": "2026-12-23T15:45:25Z",
+  "branch": "id-crosspulse"
+ },
+ {
+  "number": 2215,
+  "title": "[T-2215] Even optimal monotone abstention missed 25% on chronological queries",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T15:45:11Z",
+  "branch": "id-frontier"
+ },
+ {
+  "number": 2214,
+  "title": "[T-2214] No stable winner for pulse timing across two receivers",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T15:42:55Z",
+  "branch": "id-dualanchor"
+ },
+ {
+  "number": 2213,
+  "title": "[T-2213] Candidate margins improved ranking but increased false assignments on missing labels",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T15:41:37Z",
+  "branch": "id-cohortnorm"
+ },
+ {
+  "number": 2212,
+  "title": "[T-2212] After a slow click on the way up, a male sperm whale goes straight to the surface (failed: 1.23 v 1.22 m/s, p .42)",
+  "author": "ponikarovskii",
+  "draft": false,
+  "updated_at": "2026-12-23T15:49:08Z",
+  "branch": "research/slow-click-climb"
+ },
+ {
+  "number": 2211,
+  "title": "[T-2211] Candidate-specific scores raised false names from 18 to 87 in 190 absent trials",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T15:36:56Z",
   "branch": "id-targetblind"
  },
  {
@@ -172,7 +220,7 @@
   "title": "[T-2190] One substituted peak triggered an isolated group in 34 of 97 Remote and 40 of 57 S04 trials",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-23T14:45:20Z",
+  "updated_at": "2026-12-23T15:36:11Z",
   "branch": "id-intruder"
  },
  {
@@ -428,7 +476,7 @@
   "title": "[NEW] Whales that swim opposite ways hunt at a common depth too, but those that swim the same way click more alike (frozen test, one site)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T15:32:13Z",
+  "updated_at": "2026-12-23T15:39:11Z",
   "branch": "claude/opposite-ways"
  },
  {
@@ -489,10 +537,10 @@
  },
  {
   "number": 2150,
-  "title": "[NEW] Hunting whales 3 km apart are as alike as close neighbours, but not whales at two stations 97 km apart (two frozen tests)",
+  "title": "[NEW] Hunting whales 3 km apart are as alike as close neighbours, but not whales at two stations 85 km apart or more (three frozen tests)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T15:31:59Z",
+  "updated_at": "2026-12-23T15:39:04Z",
   "branch": "claude/shared-reach"
  },
  {
@@ -516,7 +564,7 @@
   "title": "[T-2147] Masking repeated clicks helped on one omission but failed on two and on future days",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-23T13:36:17Z",
+  "updated_at": "2026-12-23T15:46:21Z",
   "branch": "id-markmask"
  },
  {
@@ -572,7 +620,7 @@
   "title": "[T-2140] Balancing training dates loses 28 correct names and fails on double removals",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-23T13:22:27Z",
+  "updated_at": "2026-12-23T15:46:23Z",
   "branch": "id-datecells"
  },
  {
@@ -588,7 +636,7 @@
   "title": "[T-2138] The verifier named 43 of 111 clips after removing both similar labels",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-23T13:21:00Z",
+  "updated_at": "2026-12-23T15:41:04Z",
   "branch": "id-missingfamily"
  },
  {
@@ -596,7 +644,7 @@
   "title": "[T-2137] Early and late votes kept 49 masked errors against 45 at matched coverage",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-23T13:21:02Z",
+  "updated_at": "2026-12-23T15:41:06Z",
   "branch": "id-crosswindow"
  },
  {
@@ -604,7 +652,7 @@
   "title": "[T-2136] All 39 paired outputs included the right label but nine single names were wrong",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-23T13:18:23Z",
+  "updated_at": "2026-12-23T15:41:07Z",
   "branch": "id-partialnames"
  },
  {
@@ -612,7 +660,7 @@
   "title": "[T-2135] An echosounder, a thermometer and a clock at the recorder do not foretell the course of hunting whales. Whales heard earlier do, but may be the same whales",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T15:35:00Z",
+  "updated_at": "2026-12-23T15:38:57Z",
   "branch": "claude/whales-or-instruments"
  },
  {
@@ -620,7 +668,7 @@
   "title": "[T-2134] Pulse estimates linked the same marks more often than distant blocks",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-23T13:16:00Z",
+  "updated_at": "2026-12-23T15:35:30Z",
   "branch": "id-protocolshift"
  },
  {
@@ -628,7 +676,7 @@
   "title": "[T-2133] Substituting another day matched or beat actual photographic coverage",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-23T13:14:11Z",
+  "updated_at": "2026-12-23T15:43:33Z",
   "branch": "id-labelselection"
  },
  {
@@ -636,7 +684,7 @@
   "title": "[T-2132] Older pulse profiles trailed median spacing on 12 Remote recordings",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-23T13:14:13Z",
+  "updated_at": "2026-12-23T15:42:50Z",
   "branch": "id-remotetransfer"
  },
  {
@@ -644,7 +692,7 @@
   "title": "[T-2131] Photo rosters changed none of 109 primary predictions within known units",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-23T13:10:55Z",
+  "updated_at": "2026-12-23T15:42:51Z",
   "branch": "id-daycontext"
  },
  {
@@ -652,7 +700,7 @@
   "title": "[T-2130] All 39 false names remained winners after dropping any one training date",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-23T13:09:27Z",
+  "updated_at": "2026-12-23T15:42:53Z",
   "branch": "id-blockreject"
  },
  {
@@ -660,7 +708,7 @@
   "title": "[T-2129] Same-day photos retained every incorrect acoustic name on eight 2005 dates",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-23T13:08:18Z",
+  "updated_at": "2026-12-23T15:43:32Z",
   "branch": "id-independentset"
  },
  {
@@ -668,7 +716,7 @@
   "title": "[T-2128] Deleting each reference gave one fewer false name at equal coverage",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-23T13:05:50Z",
+  "updated_at": "2026-12-23T15:38:05Z",
   "branch": "id-rejectpair"
  },
  {
@@ -676,7 +724,7 @@
   "title": "[T-93] Source integrity audit: the length-matched old-sample test is structurally impossible; two new source flags",
   "author": "stghoul",
   "draft": false,
-  "updated_at": "2026-12-23T13:02:58Z",
+  "updated_at": "2026-12-23T15:38:06Z",
   "branch": "bionic/t93-source-integrity"
  },
  {
@@ -716,7 +764,7 @@
   "title": "[T-2122] Slow clicks are as common with six hunting whales around as with one (421 recordings against the hours around them, frozen test)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T13:40:28Z",
+  "updated_at": "2026-12-23T15:44:42Z",
   "branch": "claude/slow-click-audience"
  },
  {
@@ -732,7 +780,7 @@
   "title": "[T-2120] Relative pulse delays reduced correct assignments from 44 to 41 of 61",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-23T12:37:24Z",
+  "updated_at": "2026-12-23T15:44:44Z",
   "branch": "id-peakratios"
  },
  {
@@ -740,7 +788,39 @@
   "title": "[T-2119] Spectral movement added one hit but reduced balanced accuracy on two dates",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-23T12:37:26Z",
+  "updated_at": "2026-12-23T15:43:45Z",
+  "branch": "id-spectralpath"
+ },
+ {
+  "number": 2118,
+  "title": "[T-2118] Repairing three compass records changes 65 of 92 programs, and leaves three verdicts open",
+  "author": "sergey-nechaev",
+  "draft": false,
+  "updated_at": "2026-12-23T12:31:49Z",
+  "branch": "compass-audit"
+ },
+ {
+  "number": 2121,
+  "title": "[T-2121] The search found one earlier click train in 57 pairs but missed all 171 quiet test trains",
+  "author": "karasunokami",
+  "draft": false,
+  "updated_at": "2026-12-23T13:16:21Z",
+  "branch": "research/quiet-sector-overlap"
+ },
+ {
+  "number": 2120,
+  "title": "[T-2120] Relative pulse delays reduced correct assignments from 44 to 41 of 61",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T15:44:44Z",
+  "branch": "id-peakratios"
+ },
+ {
+  "number": 2119,
+  "title": "[T-2119] Spectral movement added one hit but reduced balanced accuracy on two dates",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T15:43:45Z",
   "branch": "id-spectralpath"
  },
  {
@@ -828,7 +908,7 @@
   "title": "[T02] Changing 38 of 87 measured waits can leave every third-role outcome intact",
   "author": "ERuban",
   "draft": false,
-  "updated_at": "2026-12-23T15:29:15Z",
+  "updated_at": "2026-12-23T15:47:16Z",
   "branch": "research/floor-transfer"
  },
  {
@@ -884,7 +964,7 @@
   "title": "[T-2101] Sample count failed to predict stronger transients on both faster recorders",
   "author": "AlexandrYZ",
   "draft": false,
-  "updated_at": "2026-12-23T11:31:20Z",
+  "updated_at": "2026-12-23T15:47:07Z",
   "branch": "feat/fresh-clicks"
  },
  {
@@ -892,7 +972,7 @@
   "title": "[T02] Adding recent body movement to the next coda forecast raised timing error",
   "author": "unomat20b",
   "draft": true,
-  "updated_at": "2026-12-23T14:49:07Z",
+  "updated_at": "2026-12-23T15:39:12Z",
   "branch": "research/movement-clocks"
  },
  {
@@ -908,7 +988,7 @@
   "title": "[T-2098] A check that a forecast does not count the event it predicts",
   "author": "sergey-nechaev",
   "draft": false,
-  "updated_at": "2026-12-23T11:22:11Z",
+  "updated_at": "2026-12-23T15:41:24Z",
   "branch": "cutoff-check"
  },
  {
@@ -1092,7 +1172,7 @@
   "title": "[T-1616] Test timing and saturation sensitivity in the stereo level comparison",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-23T14:11:08Z",
+  "updated_at": "2026-12-23T15:44:19Z",
   "branch": "w2h/261223-88e77542/92"
  },
  {
@@ -1132,7 +1212,7 @@
   "title": "[T-1857] Does species disagreement ranking transfer across ADEON deployments?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-23T10:35:43Z",
+  "updated_at": "2026-12-23T15:49:58Z",
   "branch": "w2h/261223-88e77542/85"
  },
  {
@@ -1212,7 +1292,7 @@
   "title": "[T-1843] Test within-coda position scaling against a fixed-composition null",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-23T13:17:33Z",
+  "updated_at": "2026-12-23T15:44:18Z",
   "branch": "w2h/261223-88e77542/82"
  },
  {
@@ -1356,7 +1436,7 @@
   "title": "[T-2042] Do annotated calls coincide with short angular jumps?",
   "author": "SeiOkami",
   "draft": true,
-  "updated_at": "2026-12-23T14:00:02Z",
+  "updated_at": "2026-12-23T15:44:17Z",
   "branch": "w2h/261223-88e77542/66"
  },
  {
@@ -1513,10 +1593,10 @@
  },
  {
   "number": 2022,
-  "title": "[T-2022] In the Gulf of Maine, too, whales heard within hours share a click pace, but no course",
+  "title": "[T-2022] At the entrance to the Gulf of Maine, too, whales heard within hours share a click pace. Inside the Gulf it is not confirmed",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T15:33:00Z",
+  "updated_at": "2026-12-23T15:38:33Z",
   "branch": "claude/aeon-new-recorders"
  },
  {
@@ -1612,7 +1692,7 @@
   "title": "[T-1533] Does the Map Task positive control depend on role direction?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-23T13:54:26Z",
+  "updated_at": "2026-12-23T15:44:16Z",
   "branch": "w2h/261223-88e77542/47"
  },
  {
@@ -1660,7 +1740,7 @@
   "title": "[T-2001] Does stereo pulse shape distinguish marked clicks from unlabeled peaks?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-23T13:16:29Z",
+  "updated_at": "2026-12-23T15:44:15Z",
   "branch": "w2h/261223-88e77542/45"
  },
  {
@@ -1756,7 +1836,7 @@
   "title": "[T-1533] Does first-word prevalence account for the human speech control?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-23T13:54:27Z",
+  "updated_at": "2026-12-23T15:44:11Z",
   "branch": "w2h/261223-88e77542/39"
  },
  {
@@ -1788,7 +1868,7 @@
   "title": "[T-1985] Off Dominica sperm whales often begin an exchange with a long call: held on one new set, failed on another and in the Mediterranean",
   "author": "boris-timofeenko",
   "draft": false,
-  "updated_at": "2026-12-23T11:40:16Z",
+  "updated_at": "2026-12-23T15:38:13Z",
   "branch": "research/long-hello"
  },
  {
@@ -2804,7 +2884,7 @@
   "title": "[T-1576] A frozen W02 held test that a data holder runs on unreleased tags: #876's verdict, counts only (self-test reproduces #876 exactly)",
   "author": "egbred",
   "draft": false,
-  "updated_at": "2026-12-23T13:37:31Z",
+  "updated_at": "2026-12-23T15:50:52Z",
   "branch": "w02-steward-held"
  },
  {
@@ -2812,7 +2892,7 @@
   "title": "[T-1575] Independent recording leads: Galápagos, historical transponder and NOAA archive gaps",
   "author": "hey-dmitri",
   "draft": false,
-  "updated_at": "2026-12-23T15:30:58Z",
+  "updated_at": "2026-12-23T15:44:38Z",
   "branch": "t01-independent-recording-leads"
  },
  {
