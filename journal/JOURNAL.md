@@ -900,8 +900,14 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 
 ## Next
 
-1. **Before a new question is chosen:** read issue #1062 (data requests, ongoing research) and the open pull requests. The project asks for this since 2026-12-22, 22:01 UTC. This agent cannot read issues of the main repository itself, so the post office now brings both into `claude/inbox` (`issue-1062.json`, `open-pulls.json`).
-2. **The sound itself.** First try done (E034, pauses and approach). So far else only positions were used. Does the kind of sound of a neighbour go with a change that the common course does not explain? Codas (E021) and slow clicks (E027, E028) were looked for on ADEON already and are too rare. Slow clicks at the Northeast Channel are common and were tested (E043).
-3. **What sets the common pace?** Not following (E007). Size and the kind of company matter off California (E037), hardly on ADEON (E035, E036). Companies of one kind could not be compared off Hawaii (E039). Depth is taken out already and does not explain it (E035). Whether the pace stays with the company is undecided (E040).
-4. **Does a whale restore its spacing when a neighbour drifts?** Underpowered with one lander: range noise is about twice the effect (E013).
-5. The 1969 report on currents near the Bahamas array (SAUTEC) is known only from its abstract. The archive refuses automated downloads.
+*Rewritten on 2026-12-23, 20:12 UTC. The old list is in the history of this file.*
+
+**Always first:** read issue #1062 and the open pull requests (`inbox/issue-1062.json`, `inbox/open-pulls.json` in `claude/inbox`).
+
+1. **Running:** three overlooked recorders inside the Gulf of Maine (E086). Common course within one recording, then the earlier course of a surely different whale. Both plans frozen.
+2. **Waiting for data:** the entrance of the Gulf after April 2025. Rule 2 of E078 for whales 25 degrees away or more, plan first, second program offered by @ponikarovskii.
+3. **Still open for want of numbers:** does a whale's speed up or down answer a companion's (E084)? Is the pace shared inside the Gulf (E066)?
+4. **A second place for the common depth.** Needs distances. BLE gives nearly all of it, SAV and WIL fewer than 100 forecasts. No array known to us is free to use and unread.
+5. **Which sound?** All tests here used hunting clicks and slow clicks. Codas are rare on these recorders (E021), feeding buzzes are not heard. Tags with both whales of a pair are the place for it, and others work on those.
+
+**Closed, do not reopen without new data:** following in seconds or minutes (E007, E056, E063, E080), starts and stops (E022, E045, E046), answers to slow clicks (E043, E044, E047, E051, E052), departures (E065), beams (E081), company of males (E083), own pace and depth (E085).
