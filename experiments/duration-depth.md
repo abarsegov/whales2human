@@ -47,6 +47,25 @@ I held out all of a wearer's encounters together, otherwise preserving the forec
 
 Errors are mean absolute errors in m/s. On the dense 942 calls the change switches from a 1.64% loss in ED-02 to a 1.15% gain with wearer holdout and equal encounter weights. The sign of this small change is sensitive to the split. Three wearers fall short of the five-group minimum at the individual level. The outside callers may also recur. [Per-group scores and checks](ed4.txt) · [program](duration_wearer.py). Run `python -IB duration_wearer.py .. S19A_CSV S06_DIR` as below.
 
+## Why did the other implementation gain 5.3%?
+
+After the first comment the author wrote [a separate forecast](https://github.com/AndreyBobrov/whales2human/blob/5722a31459e06bd99acbfd38f52736e6d8f47a99/experiments/exchange-state/forecast.py). I reproduced its two samples and both sets of scores, including the author's before and after correlations. With spacing, 99 calls are common, two occur only here and three only there. The differences are on sw085a (two here, one there) and sw091b (two there). The PR chooses a tag per day before grouping. ED-02 chooses one per group. Without spacing the PR reselects groups, retaining 1,027 calls in nine groups. ED-02 keeps the original five groups with 942 calls.
+
+| Spaced sample and pressure convention | Fitted history | With duration | Gain | Carry speed |
+|---|---:|---:|---:|---:|
+| Original ED-02 | 0.1110 | 0.1091 | 1.70% | **0.0977** |
+| PR forecast | 0.1098 | 0.1040 | 5.28% | **0.0956** |
+
+All errors are in m/s. ED-02 uses point samples. The PR averages pressure over one-second bins, using the whole first bin starting at or after completion for the last history value and the start of the target. It becomes available at the end of that bin. The forecasts answer slightly different timing questions.
+
+I crossed selection, pressure convention and model. With the other choices fixed, using the PR selection shifted the gain by −1.19 to −0.88 percentage points, using its pressure convention by −2.54 to −1.31 points, and using its fitted model by **+5.97 to +7.19 points**. Only the model changed which side of 5% the result fell on, in four of four comparisons.
+
+[ED-06](duration-model-plan.md) separated that last difference into variables and estimation. The PR keeps log depth and signed speeds. ED-02 adds raw depth and the three speed magnitudes. Moving to the smaller set consistently increased error without duration by 0.00329–0.00630 m/s and reduced error with duration by 0.00094–0.00559 m/s. Both changes made the percentage gain larger. **Switching the variables moved the gain across 5% in eight of eight matched comparisons.** Removing the fitting penalty did so in zero of eight.
+
+**All sixteen duration models lost to carrying speed forward.** This is a diagnostic comparison of the two known specifications. The sixteen models share the same observations. It gives no reason to choose a model for a fresh test based on the largest observed gain.
+
+[ED-05 plan](duration-reconcile-plan.md) · [cohort overlap and scores](ed5.txt) · [ED-06 scores and per-group errors](ed6.txt). Run `python -IB duration_reconcile.py .. S19A_CSV S06_DIR` and `python -IB duration_models.py .. S19A_CSV S06_DIR` as below. Keep the accompanying ed5.txt beside the programs for the eight numerical cross-checks.
+
 ## Replay
 
 Use the repository with full Git history including c1aafaac2, and change to the experiments directory. Supply local files outside the repository. S06_DIR is a directory of original pressure MAT files. Multiple directories can be passed as separate arguments. The programs check the CSV digest, 22 movement-file digests, and the two pinned Git blobs for the manifest and deployment boundaries. Assertions must be enabled. Tested with Python 3.12, NumPy 2.3.5 and SciPy 1.16.3.
