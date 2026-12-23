@@ -819,6 +819,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Pace, 745 pairs on 123 days: 0.00 (-0.06 to +0.06).** Taking over 15% would give 0.11 and was seen in 95% of tries. The most sensitive test of a reaction we have.
 - **Dive, their program with our unpublished season 2018-2019:** +0.06 (-0.12 to +0.37). Their verdict goes from undetermined to "copying of half excluded".
 - **Mistakes caught in development:** (1) halves of a recording are not at the same time for a whale that fades, this alone gave -0.11 (-0.17 to -0.04). (2) A lead at 4 to 6 minutes (-0.09) went away when the course was taken from more whales. Check first how sure a label is.
+- **Newcomer, second plan bf1b4d67a at 18:26 UTC:** does a whale that starts later take up the pace of the first? +0.03 (-0.05 to +0.08), 1,020 pairs. Not shown, 15% excluded, but not if every day counts alike (+0.05, -0.08 to +0.17). A plus would not have shown listening either.
 - **Rest:** equal mutual following gives 0.
 - Branch `claude/who-leads`, [page](https://github.com/abarsegov/whales2human/blob/claude/who-leads/theories/failed/ahead-or-behind.md), pull request text ready.
 
