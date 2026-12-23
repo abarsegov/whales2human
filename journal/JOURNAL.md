@@ -28,6 +28,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   - Reactions to single clicks and pauses: none seen, but the test is blunt (E007 corrected, inconclusive). Nor do whales come nearer after a neighbour's pause (E034, inconclusive, over three seasons less than about 0.03 m/s).
   - **Slow clicks of one whale do not change what hunting whales do in the next minute** (E043, 1,047 cases, within 3 points), nor are they answered in kind. Nor do hunting whales as a group swim towards the caller or away (E047, 0.00, -0.13 to +0.13).
   - **Whales start and stop clicking independently of each other** within about 1 in 100 for the next minute (E045, E046, 33 deployments). The lead "one falls silent, another starts" was not confirmed.
+- **Instruments at the recorder do not see what whales share** (E054): echosounder, thermometer and clock foretell neither course nor pace of the next whale. Whales heard 12 to 90 minutes earlier do for course (held), undecided for pace.
 - **What they share belongs to an hour or two, not to the moment** (E049): course, depth, pace and vertical speed. Certainly different whales up to 1.5 hours apart are alike. Same recording against the hour around it: +0.05 to +0.07 in all four, none certain.
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
 
@@ -42,6 +43,8 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
 | S05 workbook (PMC S3) | yes | one encounter |
 | S06 movement files (Mendeley, host allowed on 2026-12-22) | yes, by its official archive | spent for responses, course (E024) and compass (E025). Three files need a repair |
 | Vertical arrays (SHRU), Gulf of Mexico 2018 to 2020 (same bucket, `boem/`) | yes, 70 MB/s | **new as an array**, E048. A third of Canyon 2018 read, too few codas and near whales, dropped. The other three unopened |
+| **Echosounders of the ADEON landers** (AZFP, 38 to 455 kHz, `s3://noaa-wcsd-pds`), HAT, VAC, JAX, 2017 to 2020 | yes, 100 GB in 15 minutes | **new to the project**, E054. HAT and VAC used, JAX unopened. Bottom temperature is in the same files |
+| AEON landers inside the Gulf of Maine, 2021 to 2025 (AEON2 to AEON5, `noaa-passive-bioacoustic`) | yes | **new**, sampled for supply on 23 December. Clicks in 1 to 19% of the hours, mostly June to October |
 | OSF, Hugging Face, Zenodo, Figshare, Google Drive | no, blocked by network policy | unblock by allowing the hosts |
 
 **Split fixed before any detection was run (2026-12-21):** the 2018-2019 ADEON deployments are for
@@ -247,7 +250,7 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
   19,086 whale-minutes, and only 2 pairs of ends in one recording. No test of the lead is possible here.
 - No forecast was scored. The ends of the odd weeks stay unseen.
 
-### E019 Is the shared depth a layer of prey? (2026-12-22, blocked)
+### E019 Is the shared depth a layer of prey? (2026-12-22, blocked. For course and pace see E054)
 
 - Echosounders would show the layer directly. The ADEON landers carried one (AZFP) only at the shallow stations. BLE, SAV and WIL had none.
 
@@ -603,6 +606,27 @@ Every number was reproduced. What had to change is wording, and the pattern is t
 - #1255: whether stray clicks hide a reaction stays open.
 - #2069: "independent within 1 in 100" is now "no sign, within 3 in 100". A lead by @lwroo in our table: on opposite sides of the recorder a start comes 20 to 55 s after a stop in 57 pairs, before it in 29. Not one passing whale. Needs recordings nobody has read.
 - **Checks before the next push:** search the diff for local paths. Say the unit of every percentage. Ask of each control what it leaves in.
+
+### E054 Do instruments at the recorder see what whales share? (2026-12-23, plan frozen in 1844a4c33 at 12:22 UTC, scored once 12:36 UTC, **course held, pace undecided**)
+
+- **New source:** upward echosounders and thermometers of the ADEON landers at HAT and VAC. A reader for the raw AZFP files was written. The surface echo, the daily migration and the depth of the water come out right.
+- **Exploration, 2018-2019 only.** Hours with whales against the same clock hour within three days: the echo in the lowest 190 m does not differ (-0.1 dB). The surface echo and the temperature do, which is weather and the Gulf Stream, so detection. Course does not change with temperature. The pace at VAC goes along with the echo near the bottom over the season (+0.19) but not within a week (+0.03).
+- **Forecast, 2018-2019:** instruments 0% for pace and -1% for course, earlier whales -20% and -10%.
+- **Planted:** a pace that follows an instrument is found by the instruments (-33 to -38%), and whales then add nothing. The design tells the two apart.
+- **Test, 2017-2018 and 2019-2020:** course: instruments -0.2% (-2.8 to 2.9), whales beyond them **-16.0% (-26.0 to -5.5), held**. Pace: instruments +1.5%, whales beyond them -24.8% (-48.2 to +10.6), **undecided** by the rule.
+- **Tried to break it:** a random forest gives the same. Without any one week the course stays at 14 to 18%.
+- **Against it:** earlier whales 60 degrees away or more add nothing. So this is about whales in a similar direction, companions or partly the same whale. Two whales of one recording are as alike at the same angles.
+- **Limits:** the echosounder sees the water above the recorder, not the hunting ground. No current meter.
+- Branch `claude/whales-or-instruments`, "to open".
+
+### E055 Do whales at the entrance of the Gulf of Maine foretell whales inside it days later? (2026-12-23, exploration on 2022, **no lead**)
+
+- Daily presence at the Northeast Channel against three basins 100 to 200 km inside, one sample in eight hours there. The only correlations above noise are on the same day (+0.21 and +0.16), as shared weather would give. Nothing one to eight days later.
+- Weak: 13 to 48 days with whales inside. Look again if the hourly screens show more.
+
+### Upkeep, 2026-12-23: files above 1 MiB
+
+The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a limit of 1 MiB for a file. Seven of our tables in #1782, #1976, #1978, #2022 and #2069 were above it. They are now gzip files. Every score that reads them was run again and is the same. **Run this check on each branch before it is offered.**
 
 ## Unresolved methodological concerns
 
