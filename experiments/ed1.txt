@@ -1,0 +1,5 @@
+check hashes, on-whale seconds, sample rates 22 {10.0: 21, 12.5: 1}
+check kind, explicit nonwearer, duration agrees 2068 1246 1242
+summary 0 [(143, 180, 28), (5, 9, 47), (13, 19, 67), (5, 35, 44), (18, 10, 114)] mean increase % 57 signs 1 of 32
+summary 1 [(91, 70, 13), (10, 71, 21), (28, 253, 16), (38, 52, 19), (30, 55, 54)] mean increase % 24 signs 1 of 32
+decision source and convention reproduced
