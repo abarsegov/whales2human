@@ -1,0 +1,35 @@
+check phase zero bins hits Qonly Ronly QonlyHits RonlyHits Q Qhits 3466 166 8 0 0 0 220 28
+day 20 bins hits Q-only R-only Q-only-hits R-only-hits Q Qhits
+range 20 1751..1856 99..101 7..10 0..0 0..0 0..0 120..144 12..17
+check 20 disagreements min max, phases with any, affected anchors 0 0 0 0 sha256 1428695ddc8784483cd6f0022640b7bba2c3ec852e9017500ef16b475d1c2b52
+day 23 bins hits Q-only R-only Q-only-hits R-only-hits Q Qhits
+range 23 1541..1610 65..65 0..0 0..0 0..0 0..0 68..78 8..13
+check 23 disagreements min max, phases with any, affected anchors 0 0 0 0 sha256 25c4be49aad32a3edbca2eb63693c7a7ca5e5208d578b0fc7fbc5e99800db929
+day pooled bins hits Q-only R-only Q-only-hits R-only-hits Q Qhits
+range pooled 3292..3466 164..166 7..10 0..0 0..0 0..0 193..222 21..30
+check pooled disagreements min max, phases with any, affected anchors 0 0 0 0 sha256 92b35cce3f8cb4da04ed674bc89c845740b3243780a07cf89c3ba4638c574676
+threshold 545263 546083 max by day and pooled 0 0 0 distinct affected 0
+threshold 546084 551066 max by day and pooled 0 0 0 distinct affected 0
+threshold 551067 564516 max by day and pooled 0 0 0 distinct affected 0
+threshold 564517 590066 max by day and pooled 0 0 0 distinct affected 0
+threshold 590067 691833 max by day and pooled 0 0 0 distinct affected 0
+threshold 691834 733066 max by day and pooled 0 0 0 distinct affected 0
+threshold 733067 973650 max by day and pooled 0 0 0 distinct affected 0
+threshold 973651 1025166 max by day and pooled 0 0 0 distinct affected 0
+threshold 1025167 1110016 max by day and pooled 0 0 0 distinct affected 0
+threshold 1110017 1316966 max by day and pooled 0 0 0 distinct affected 0
+threshold 1316967 1414200 max by day and pooled 1 0 1 distinct affected 1
+threshold 1414201 1437533 max by day and pooled 1 0 1 distinct affected 1
+threshold 1437534 1568516 max by day and pooled 2 0 2 distinct affected 2
+threshold 1568517 1660350 max by day and pooled 2 0 2 distinct affected 2
+threshold 1660351 1806466 max by day and pooled 3 0 3 distinct affected 3
+threshold 1806467 1939583 max by day and pooled 3 0 3 distinct affected 3
+threshold 1939584 1990416 max by day and pooled 3 0 3 distinct affected 3
+threshold 1990417 2003666 max by day and pooled 3 0 3 distinct affected 3
+threshold 2003667 2082783 max by day and pooled 3 0 3 distinct affected 3
+threshold 2082784 2095600 max by day and pooled 3 0 3 distinct affected 3
+threshold 2095601 2145515 max by day and pooled 4 0 4 distinct affected 4
+range all g bands, combinations, support-passing combinations 21 28804554000 0
+range max hits same g and phase May20 May23 pooled 4 0 4
+range affected with free g and phase per anchor May20 May23 pooled 4 0 4
+decision default threshold phases clearing support rule 0
