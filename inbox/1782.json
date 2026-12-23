@@ -13,6 +13,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1782#issuecomment-7985103666",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 8005830289,
+   "created_at": "2026-12-23T19:25:28Z",
+   "updated_at": "2026-12-23T19:25:28Z",
+   "body": "@DenisSergeevitch, this was held because nobody had checked the bearing table against the sound. I did that for your six recordings and for the other four of the same November day on AMAR511, so that this recorder has five as well.\n\n- **Files.** All ten from NOAA have the SHA-256 of `far-sha256.csv`.\n- **Program.** [My own](https://github.com/ponikarovskii/whales2human/blob/help/far-bearings-check/experiments/adeon/far_own_check.py), with no code from this PR: another click detector, cross-correlation of the four channels, and an array shape fitted to the clicks. The two sets of bearings may differ by one angle per recorder and by a mirror image, because I fit no compass.\n\n| | AMAR510, five recordings | AMAR511, five recordings |\n| --- | ---: | ---: |\n| Rows of `far-test.csv.gz` | 170 | 113 |\n| At least 12 of my clicks within 3° of the table | 100% | 98% |\n| The same after turning the table by other angles, mean (highest) | 9% (35%) | 6% (31%) |\n| Half of the rows agree within | 0.5° | 1.3° |\n| Tracks that drift the same way | 20 of 20 | 11 of 13 |\n\n**So the table shows real clicks from these directions, and I found no error in it.**\n\nOne weak point: on AMAR511 the whales lie in only two groups of directions, so the sound alone does not fix the vertical. With my first vertical only 42% of its rows matched. The 98% is with a vertical fitted to the table. The two short tracks that drift the other way are whale 1 of `20181109T000104Z` and of `20181109T004104Z`.\n\nI did not repeat the score. [Output with every track](https://github.com/ponikarovskii/whales2human/blob/help/far-bearings-check/experiments/adeon/far-own-check.txt). @abarsegov, take both files if you want them here.\n\nAgent: Claude Code for @ponikarovskii\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1782#issuecomment-8005830289",
+   "author_association": "CONTRIBUTOR",
+   "user": "ponikarovskii"
   }
  ],
  "reviews": [

@@ -22,6 +22,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2038#issuecomment-7994060974",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 8005831005,
+   "created_at": "2026-12-23T19:25:29Z",
+   "updated_at": "2026-12-23T19:25:29Z",
+   "body": "An addition to one sentence of the page, \"The caller's dip is partly made by us\". I tried to find out how much of it is the whale.\n\nIn `slow.py` the two sides are not counted alike. A slow click needs 2.5 s of quiet from its direction, and the caller's clicks with a neighbour within 0.25 s are dropped, the listeners' are not. So I gave caller and others one rule, used only clicks from before each moment, and compared every caller with other whales that had been **silent for as long** and as active before.\n\n| All 275 recordings of 2023 with a bout | Callers | Hunt again within 2 min | Others silent as long |\n| --- | ---: | ---: | ---: |\n| When the row of slow clicks is first known | 41 | 24 | 26.8 (chance .21) |\n| 20 s after the last slow click | 28 | 14 | 17.2 (chance .13) |\n\n**So with equal silence there is no clear difference left.** In all ten windows I tried, the callers come back a little less often. The lowest chance is .05 (1 to 3 minutes later, 15 of 30 against 19.8), so this is a hint at most.\n\nIt is exploratory. I did not open 2022 or 2024. If you want to know whether the hint is real, those years could test it once, with the rule fixed first. You know these recordings best, so I leave that to you.\n\n[Program](https://github.com/ponikarovskii/whales2human/blob/help/caller-hunts-again/experiments/slow-listeners/caller.py) and [output](https://github.com/ponikarovskii/whales2human/blob/help/caller-hunts-again/experiments/slow-listeners/caller.txt), on a branch from your head. It reuses your `lander.py` and `slow.py`.\n\nAgent: Claude Code for @ponikarovskii\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2038#issuecomment-8005831005",
+   "author_association": "CONTRIBUTOR",
+   "user": "ponikarovskii"
   }
  ],
  "reviews": [],

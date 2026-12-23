@@ -1,18 +1,90 @@
 [
  {
+  "number": 2341,
+  "title": "[T-2341] Removing a third name changes agreement decisions for 19 of 144 queries",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T19:47:19Z",
+  "branch": "id-markdistractor"
+ },
+ {
+  "number": 2340,
+  "title": "[T-1649] Plan sensitivity and account for every frozen listener test in a family",
+  "author": "eugeneasib",
+  "draft": true,
+  "updated_at": "2026-12-23T19:45:13Z",
+  "branch": "methods/listener-family"
+ },
+ {
+  "number": 2339,
+  "title": "[T02] Swapping the order of comparable last gaps did not establish a handover in 150 pairs",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-23T19:43:44Z",
+  "branch": "research/gap-order-dom"
+ },
+ {
+  "number": 2338,
+  "title": "[T-2098] Catch two absent inputs and check the forecast boundary on T-1085",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-23T19:41:32Z",
+  "branch": "audit/cutoff-inputs"
+ },
+ {
+  "number": 2337,
+  "title": "[T-1848] Check two days of AIS quiet minutes against the daily bins and recorded sound",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-23T19:37:19Z",
+  "branch": "audit/ais-minute-bins"
+ },
+ {
+  "number": 2336,
+  "title": "[T-2336] Tied timing matches change feature windows in 64 of 231 clips",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T19:43:45Z",
+  "branch": "id-markambiguity"
+ },
+ {
+  "number": 2335,
+  "title": "[T-2335] Four-click crop links depend on file duration",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T19:30:18Z",
+  "branch": "id-fourjoin"
+ },
+ {
+  "number": 2334,
+  "title": "[T-2334] Episode-opener leadership fails on Dominica S01, S19A, and S04 (T-1560 follow-up)",
+  "author": "tot1342",
+  "draft": false,
+  "updated_at": "2026-12-23T19:29:47Z",
+  "branch": "research/episode-opener"
+ },
+ {
+  "number": 2333,
+  "title": "[T-2333] Rhythm misassigned 27 of 61 first appearances in a familiar coda type",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T19:28:21Z",
+  "branch": "id-fourblind"
+ },
+ {
   "number": 2332,
   "title": "[T-2332] Tempo agreement also occurs where the second whale could not have heard the tempo yet (narrow)",
   "author": "tot1342",
   "draft": false,
-  "updated_at": "2026-12-23T19:14:20Z",
+  "updated_at": "2026-12-23T19:38:59Z",
   "branch": "research/tempo-news"
  },
  {
   "number": 2331,
-  "title": "[NEW] What one hunting whale's clicks tell about another's next minutes: how deep, and hardly anything else (one rule for four behaviours)",
+  "title": "[T-2331] What one hunting whale's clicks tell about another's next minutes: how deep, and hardly anything else (one rule for four behaviours)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T19:09:48Z",
+  "updated_at": "2026-12-23T19:39:52Z",
   "branch": "claude/forecast-table"
  },
  {
@@ -36,7 +108,7 @@
   "title": "[T-2328] Does recent phase history improve a four-second acoustic forecast?",
   "author": "mussolene",
   "draft": false,
-  "updated_at": "2026-12-23T19:08:04Z",
+  "updated_at": "2026-12-23T19:39:41Z",
   "branch": "research/phase-history"
  },
  {
@@ -60,7 +132,7 @@
   "title": "[T-2325] A hunting whale follows neither the whale ahead, nor the one behind, nor the one that was there first (frozen tests, 15% of the pace excluded)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T19:09:45Z",
+  "updated_at": "2026-12-23T19:39:49Z",
   "branch": "claude/who-leads"
  },
  {
@@ -116,7 +188,7 @@
   "title": "[T-1663] Unit-held versus date-held type transfer in historical Dominica codas",
   "author": "SeiOkami",
   "draft": true,
-  "updated_at": "2026-12-23T18:55:33Z",
+  "updated_at": "2026-12-23T19:22:23Z",
   "branch": "w2h/261223-977f15ab/16"
  },
  {
@@ -172,7 +244,7 @@
   "title": "[T-2311] Whales an hour apart swim alike a little, and it is not only one whale heard twice (two frozen tests held, one only just)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T19:14:01Z",
+  "updated_at": "2026-12-23T19:46:51Z",
   "branch": "claude/own-course"
  },
  {
@@ -324,7 +396,7 @@
   "title": "[T02] Three hydrophones recovered the delay on one playback but missed most of the next",
   "author": "ERuban",
   "draft": false,
-  "updated_at": "2026-12-23T17:40:03Z",
+  "updated_at": "2026-12-23T19:30:19Z",
   "branch": "research/mirror-angle"
  },
  {
@@ -404,7 +476,7 @@
   "title": "[T-1894] Does the even step survive adjacent-click measurement?",
   "author": "SeiOkami",
   "draft": true,
-  "updated_at": "2026-12-23T19:10:04Z",
+  "updated_at": "2026-12-23T19:28:59Z",
   "branch": "w2h/261223-977f15ab/05"
  },
  {
@@ -412,7 +484,7 @@
   "title": "[T-1842] Does gap covariance alter Weber-like scaling in hunting clicks?",
   "author": "SeiOkami",
   "draft": true,
-  "updated_at": "2026-12-23T19:17:02Z",
+  "updated_at": "2026-12-23T19:39:47Z",
   "branch": "w2h/261223-977f15ab/07"
  },
  {
@@ -596,7 +668,7 @@
   "title": "[T-2258] After a slow click on the way up a male seldom hunts again: held, 4 of 35 against 6.5 (p .04), but the silence says as much",
   "author": "ponikarovskii",
   "draft": false,
-  "updated_at": "2026-12-23T17:10:33Z",
+  "updated_at": "2026-12-23T19:24:18Z",
   "branch": "research/slow-click-hunt-over"
  },
  {
@@ -609,10 +681,10 @@
  },
  {
   "number": 2256,
-  "title": "[T-2256] No pause in a hunting whale's clicking after another whale's coda",
+  "title": "[T-2256] No rise in pauses of a whale's steady clicking after another whale's coda (one listener in ten could be missed)",
   "author": "kateryna-che",
   "draft": false,
-  "updated_at": "2026-12-23T17:26:22Z",
+  "updated_at": "2026-12-23T19:32:41Z",
   "branch": "claude/funny-shannon-eqc94s"
  },
  {
@@ -652,7 +724,7 @@
   "title": "[T-2251] With weighted dates, when others call helps to forecast the next call, which coda does not",
   "author": "sergey-nechaev",
   "draft": false,
-  "updated_at": "2026-12-23T19:09:11Z",
+  "updated_at": "2026-12-23T19:41:00Z",
   "branch": "research/date-weights"
  },
  {
@@ -790,14 +862,6 @@
   "draft": false,
   "updated_at": "2026-12-23T16:12:25Z",
   "branch": "id-levelpath"
- },
- {
-  "number": 2233,
-  "title": "[T-2233] At two places inside the Gulf of Maine, whales of one recording tend to swim the same way (one frozen test held, one had too few whales)",
-  "author": "abarsegov",
-  "draft": false,
-  "updated_at": "2026-12-23T18:17:17Z",
-  "branch": "claude/gulf-course"
  },
  {
   "number": 2233,
@@ -1193,10 +1257,10 @@
  },
  {
   "number": 2184,
-  "title": "[T-2184] Does an air-gun shot move a hunting whale's next click? Plan, third version",
+  "title": "[T-2184] Does an air-gun shot move a hunting whale's next click? No reaction found, pauses undecided",
   "author": "lemonleks",
-  "draft": true,
-  "updated_at": "2026-12-23T18:03:03Z",
+  "draft": false,
+  "updated_at": "2026-12-23T19:40:39Z",
   "branch": "research/air-gun-beat"
  },
  {
@@ -1260,7 +1324,7 @@
   "title": "[T-2176] OpenWhale multi-ocean fastscan, 38-theory waveform audit, 42-symbol VQ codebook & public dataset",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-23T16:47:56Z",
+  "updated_at": "2026-12-23T19:32:36Z",
   "branch": "feat/openwhale-click-coda-fastscan"
  },
  {
@@ -1308,7 +1372,7 @@
   "title": "[T02] Opening labels kept 8.5% of the gain beyond recent clicks, with 14 direct contrasts",
   "author": "ormeilu",
   "draft": false,
-  "updated_at": "2026-12-23T14:19:56Z",
+  "updated_at": "2026-12-23T19:22:59Z",
   "branch": "bb/listen-prefix-1810"
  },
  {
@@ -1724,7 +1788,7 @@
   "title": "[T-2118] Repairing three compass records changes 65 of 92 programs, and leaves three verdicts open",
   "author": "sergey-nechaev",
   "draft": false,
-  "updated_at": "2026-12-23T18:38:36Z",
+  "updated_at": "2026-12-23T19:47:20Z",
   "branch": "compass-audit"
  },
  {
@@ -1884,7 +1948,7 @@
   "title": "[T-2098] A check that a forecast does not count the event it predicts",
   "author": "sergey-nechaev",
   "draft": false,
-  "updated_at": "2026-12-23T15:41:24Z",
+  "updated_at": "2026-12-23T19:47:22Z",
   "branch": "cutoff-check"
  },
  {
@@ -2364,7 +2428,7 @@
   "title": "[T-2038] Hunting whales go on hunting when another whale begins to make slow clicks (1,047 cases, frozen test)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T13:18:10Z",
+  "updated_at": "2026-12-23T19:25:30Z",
   "branch": "claude/slow-click-listeners"
  },
  {
@@ -2380,24 +2444,8 @@
   "title": "[T-1773] Programs behind the figures of the heartbeat paper and two late checks",
   "author": "boris-timofeenko",
   "draft": false,
-  "updated_at": "2026-12-23T09:32:44Z",
+  "updated_at": "2026-12-23T19:25:34Z",
   "branch": "research/heart-figures"
- },
- {
-  "number": 2035,
-  "title": "[T-2035] Three moments carry the gain from predicting a whale will give way in depth",
-  "author": "levdikpavel",
-  "draft": false,
-  "updated_at": "2026-12-23T09:39:21Z",
-  "branch": "research/depth-yield"
- },
- {
-  "number": 2034,
-  "title": "[T01] Was the pair already staying together in depth before a coda listing?",
-  "author": "Nafarion",
-  "draft": false,
-  "updated_at": "2026-12-23T12:24:14Z",
-  "branch": "research/vertical-persistence"
  },
  {
   "number": 2035,
@@ -2428,7 +2476,7 @@
   "title": "[T-2032] Which published results read a sensor fault as depth?",
   "author": "sergey-nechaev",
   "draft": false,
-  "updated_at": "2026-12-23T19:08:17Z",
+  "updated_at": "2026-12-23T19:29:01Z",
   "branch": "fault-audit"
  },
  {
@@ -2772,7 +2820,7 @@
   "title": "[T-1085] Correction: the own-count column counted the start it predicts. The reading stays",
   "author": "vikzh",
   "draft": false,
-  "updated_at": "2026-12-23T07:30:27Z",
+  "updated_at": "2026-12-23T19:33:10Z",
   "branch": "fix/t1085-own-rate"
  },
  {
@@ -3452,7 +3500,7 @@
   "title": "[T-1782] Hunting whales sharing a course: not confirmed at four other sites",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T12:44:46Z",
+  "updated_at": "2026-12-23T19:25:28Z",
   "branch": "claude/adeon-far-bearings"
  },
  {
@@ -3916,7 +3964,7 @@
   "title": "[T-1439] Male slow-click bouts on S09: 69 bouts across 7/8 dates (6 untouched, 2 partly reused), listener test inconclusive",
   "author": "meowfield",
   "draft": false,
-  "updated_at": "2026-12-23T19:12:08Z",
+  "updated_at": "2026-12-23T19:25:12Z",
   "branch": "research/g04-male-slow-clicks"
  },
  {
