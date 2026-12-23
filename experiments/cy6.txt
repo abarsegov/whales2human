@@ -1,0 +1,29 @@
+pair 2 1800 4200
+scores 123 0.3956 0.4131 0.4494 0.3779 0.3623 0.3488 0.3376 0.2783
+scores 165 0.1771 0.1829 0.1477 0.2630 0.5064 0.4960 0.4536 0.2879
+summary 5 count 4 4 mean +0.21635 +0.10425 direction True
+control forward reverse of 45 45 45
+scores 123 0.3956 0.4131 0.4494 0.3779 0.3623 0.3488 0.3376 0.2783
+scores 165 0.1771 0.1829 0.2047 0.3073 0.5064 0.4960 0.4536 0.2879
+summary 15 count 4 4 mean +0.19103 +0.10425 direction True
+pair 3 1800 4200
+scores 123 0.3137 0.3298 0.3100 0.2228 0.1840 0.2443 0.2155 0.2660
+scores 165 0.1821 0.2223 0.1665 0.1376 0.3123 0.2513 0.1841 0.1577
+summary 5 count 4 2 mean +0.11697 -0.00108 direction False
+check margin, shifted_max, shifted_beaten, reassigned_max, beaten, ties 0.05795 0.06157 49 0.09267 386 0
+control forward reverse of 45 45 45
+scores 123 0.3137 0.3298 0.3100 0.2228 0.2903 0.2443 0.2261 0.3004
+scores 165 0.2833 0.2513 0.2388 0.2855 0.3123 0.2513 0.1841 0.2076
+summary 15 count 3 2 mean +0.02938 -0.02643 direction False
+pair 2 1200 3600
+scores 123 0.3314 0.2980 0.3538 0.3587 0.3434 0.3822 0.2788 0.2754
+scores 165 0.1615 0.1072 0.1023 0.0920 0.3740 0.2991 0.3414 0.2776
+summary 5 count 4 3 mean +0.21973 +0.00311 direction False
+control forward reverse of 45 45 45
+pair 3 1200 3600
+scores 123 0.1827 0.2282 0.2482 0.1475 0.2093 0.2786 0.2273 0.2991
+scores 165 0.3203 0.3352 0.3279 0.1994 0.3245 0.1576 0.2157 0.1595
+summary 5 count 0 1 mean -0.09409 -0.03928 direction False
+check margin, shifted_max, shifted_beaten, reassigned_max, beaten, ties -0.06668 0.06611 2 0.00591 71 0
+control forward reverse of 45 45 45
+decision False each band pair2 directional controls, pair3 directional rivals controls True True False False True False True False False True
