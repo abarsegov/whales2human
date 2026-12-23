@@ -501,6 +501,14 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - **Trap:** the caller's own dip is partly made by the definition of a bout. Not a check of the method. Silencing listeners by hand is.
 - Own branch `claude/slow-click-listeners`, "to open".
 
+### E044 Do two slow-clicking whales keep one pace? (2026-12-23, plan frozen 08:55 UTC in b74861635, scored once, **failed, dropped**)
+
+- Found by looking at 2023: 65% of 17 pairs in one recording within 5% of each other, 25% by chance, 40% at 20 to 40 minutes, 31% at 1 to 4 hours. No echoes among them.
+- **Test, 2022 and 2024 to 2025:** 27% of 35 pairs in 26 recordings, 23% by chance, p .29.
+- Not mined further: the 11 pairs that overlap in time gave 45%, the others 15%.
+- Also looked at in 2023 only, no plan: slow clicks are about as common with one hunting whale near as with four (9, 9, 10, 8%). If every whale near made them equally often it would rise fourfold.
+- In the pull request of E043 as "a lead that fell".
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).
