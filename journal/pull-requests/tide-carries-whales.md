@@ -20,9 +20,10 @@ The README table and the progress bar are unchanged.
 - **Changed after the score, to our disadvantage:** a value below 0 now counts as 0. The first limit becomes 0.04 instead of 0.01.
 - **Sensitivity:** a planted tide of 0.09 comes back as +0.03 to +0.16 in 90% of draws, none as -0.01 to +0.02.
 - **A second prediction failed:** the swing of the course within a visit, +0.170 in development, is -0.012 (-0.153 to 0.079) in the test seasons.
+- **Added on 2026-12-23, a second planned test:** does the same tide set how deep they hunt? Plan `tide-depth-plan.md`, committed as e59e87e0b before the test depths were looked at by tide. **+30 m (3 to 57)** at the phase foretold, 2,372 whales on 127 days. Passed narrowly. Without one visit +22 m (-6 to 51). Sound bent by the layers of the water could make 6 to 21 m of it, and whales within 1.5 km, where it could not, are too few (+12 m, -31 to 56). At most about 7% of the depth that whales share. Page: `theories/current/tide-depth.md`.
 - **Range corrected** after @GusevV1987 found a fault in it: the tide is excluded from 0.04 and 0.14 up, half of the shared velocity is 0.101 and 0.219. The verdict stays.
 - **Weakest points:** tides inside the ocean can lose their phase within days, and this test would miss them. In 2017-2018 the daily tides K1 and O1 could be as strong as 0.36 and 0.23. The failed second prediction rests on one run of days. One site.
-- **Data:** `tide-development.csv` is new. `season-windows.csv` is the same file as in #1522. No audio needed.
+- **Data:** `tide-development.csv` and the three `tide-depth-*.csv` are new. `season-windows.csv` is the same file as in #1522. No audio needed.
 - **Sources:** SADEON in SOURCES.md.
 - **Replay:** `experiments/README.md#a-tide-instead-of-whales`, ten minutes. No manual step.
 

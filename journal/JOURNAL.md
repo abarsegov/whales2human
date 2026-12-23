@@ -15,7 +15,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   (#902, #1002, #1027, #929). Caller labels come from human annotation, so an assignment made
   independently of timing is the missing ingredient.
 - This program, three seasons of ADEON, nearly all data from one site (BLE):
-  - **Held twice or more under frozen plans:** whales that click at the same time share a course (E009, E017) and, in the same minute, a depth (E014, E017).
+  - **Held twice or more under frozen plans:** whales that click at the same time share a course (E009, E017) and, in the same minute, a depth (E014, E017). The depth also held at Savannah Deep and Wilmington (E099).
   - **The shared course is no longer a finding at one site.** Of two planned tests at VAC, HAT, JAX and CHB the first failed (E031, +0.06, -0.12 to 0.32, mostly VAC) and the second held (E032, +0.56, 0.22 to 0.88, 13 of 15 days at HAT). VAC stays unclear. The Gulf Stream is not ruled out at HAT.
   - **Exploratory:** they stand side by side (E010). SAV does not support it as a second site.
   - **Not confirmed:** the two-minute forecast from neighbours (E011 corrected, 4.8%, -0.3 to 8.2) and a drift towards their depth (failed in E017).
@@ -948,6 +948,40 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 
 **Found on the way: the landers recorded far more than we thought.** Between the four-channel files channel 1 went on alone, 9 minutes at 16 kHz, with one-minute files at 512 kHz in the gaps. So 47 of every 60 minutes are nearly continuous at BLE (AMAR384, AMAR705) and on the AEON landers. AMAR501 has two channel-1 files in each cycle, AMAR508 none. One channel gives no direction. We tried to follow whales there by the delay of the surface echo alone: it finds 25% of what four channels find, and 81% of its trails are no whale we know. Not good enough yet.
 
+### E096 Three looks on the way: landing depth, distances, the archive (2026-12-23, exploration, no plan made)
+
+- **Does a hunting neighbour foretell where a diving whale levels off?** Development season, forecast one minute after the whale is first heard. Its own depth, rate and time left give R² 0.77, the neighbour adds nothing. Dropped.
+- **Do whales keep a distance?** 1,907 pairs of hunting whales on 41 days: 150 to 600 m is 8 to 23 times as frequent as by chance, 2 to 3 km 0.7 times. Below 150 m the tracker sees one whale, so a smallest distance cannot be asked. Dropped.
+- **More recordings with several hydrophones?** We listed the whole NOAA archive. DCLDE 2005 is the Bahamas recording we have (E012). Nothing new and open.
+
+### E097 Does the main tide set how deep whales hunt? (2026-12-23, plan e59e87e0b, committed 22:24 UTC and scored right after it, **passed narrowly, meaning open**)
+
+- **Question:** something sets the common depth. A tide inside the ocean could, and a clock needs no whale.
+- **Development, 2018 to 2019:** +54 m (14 to 95) at 9.1 h. One of several looks, we expected it to fail.
+- **Test, 2017 to 2018 and 2019 to 2020:** +30 m (3 to 57) at that phase, 2,372 whales, 127 days. A quarter later +9 m.
+- **Tried to break it:** 1.4% of other periods and 1.5% of shifted visits do as well. Without one visit +22 m (-6 to 51).
+- **The rival we cannot exclude:** layers of water bend the sound. A whale 3 km away looks 50 to 120 m too shallow, and layers moving by 40 m would swing that by 6 to 21 m. Whales within 1.5 km, free of this, give +12 m (-31 to 56).
+- **For the goal:** the tide is at most about 7% of the depth that whales share. Added to `claude/adeon-regular-tide` (#1977), page `theories/current/tide-depth.md`.
+
+### E098 One echo in five does not fit (2026-12-23, correction, **no planned verdict changes**)
+
+- Found while breaking E097: the elevation of the echo was never compared with the one that range and depth demand. For 2,748 of 14,002 tracks it is more than 5 degrees off.
+- **Cause unknown.** Clicks of other whales were our first idea. Crowded recordings do not have clearly more of it, so that idea has no support.
+- **Everything with depth or range run again without them:** #1254, #1256, #1257, #1522, #2097, #2150, #2331 and dives in step. All planned verdicts stay. One side result goes: the drift towards the neighbours' depth, given both ranges, +0.08 to +0.03 (-0.04 to 0.11).
+- Program `echo_check.py` and page `echo-check.md` in `claude/range-fix` (#2272). **Use it before any new work with depth or range.**
+- **Lesson:** when a position rests on three measured numbers and needs two, the third is a free check.
+
+### E099 Whales that hunt together share a depth at two more places (2026-12-23, plan 5826cfb4e at 22:51 UTC, scored right after it, **held**)
+
+- **Why now:** we had believed SAV and WIL too poor in depths. The old rule took whales below 250 m only, and off Wilmington the recorder itself lies at 460 m. With 150 m there are 344 pairs on 45 days.
+- **Checked first:** BLE whales cut down to these numbers pass in 300 of 300 draws, whales of different days in 1 to 2%.
+- **Test:** +0.43 (0.27 to 0.58), less strangers at the same spot +0.37 (0.18 to 0.54). SAV +0.52, WIL +0.37. BLE by the same measure +0.44 (0.38 to 0.52).
+- **Tried to break it:** heaviest days, one whale twice, bent sound, bad echoes, distance. It stays between +0.32 and +0.50.
+- **Weak:** WIL 2019 to 2020 alone +0.08 (-0.21 to 0.23).
+- **For the goal:** with the BLE coefficient another whale's depth removes 19% (4 to 32%) of the squared error at the same time. Later in the recording +11% (-9 to 29%), not certain. The depth is of the hour: other recordings of the day +0.12.
+- Branch `claude/depth-elsewhere`, page `discoveries/shared-depth-elsewhere.md`, to open. The README row now says three sites.
+- **Lesson:** ask again whether a limit of ours (250 m) made a place look empty.
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).
@@ -961,6 +995,8 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - "A later whale from behind is another whale" (E064) is wrong. Only two whales of one recording, or a distance no whale could swim, are certain.
 - The weight of a day must stand in the plan (E073).
 - A badly measured own past leaves room for a neighbour that tells nothing (E078).
+- Echoes must fit in elevation too (E098). Before that check every fifth depth or range was wrong.
+- Straight rays put a whale 3 km away 50 to 120 m too shallow (E097). Differences between whales at one range suffer less.
 - Two whales must be compared at the same moments. Halves of a track end sooner for a whale that swims away (E080).
 
 ## Next
@@ -973,7 +1009,8 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
    **Family groups** off Hawaii and Wake: looked at, too few codas (E092).
 2. **Waiting for data:** the entrance of the Gulf after April 2025. Rule 2 of E078 for whales 25 degrees away or more, plan first, second program offered by @ponikarovskii.
 3. **Still open for want of numbers:** does a whale's speed up or down answer a companion's (E084)? Is the common course inside the Gulf real (E066, E088)?
-4. **A second place for the common depth.** Needs distances. BLE gives nearly all of it, SAV and WIL fewer than 100 forecasts. No array known to us is free to use and unread.
+4. **The common depth held at a second and a third place** (E099, 2026-12-23). A place outside this project is missing. No array known to us is free to use and unread (E096).
+   **What sets it** is open too. The main tide is at most about 7% of it (E097).
 5. **Which sound?** All tests here used hunting clicks and slow clicks. Codas are rare on these recorders (E021), feeding buzzes are not heard. Tags with both whales of a pair are the place for it, and others work on those.
 
 **Closed, do not reopen without new data:** following in seconds or minutes (E007, E056, E063, E080), starts and stops (E022, E045, E046, E095), answers to slow clicks (E043, E044, E047, E051, E052), departures (E065), beams (E081), company of males (E083), own pace and depth (E085).

@@ -1,5 +1,5 @@
-<!-- Title: [T-2272] A range projected twice: four merged pages scored again, no verdict changes -->
-## One correction
+<!-- Title: [T-2272] Two faults in our ranges: four merged pages scored again, no planned verdict changes -->
+## Two corrections
 
 - **ID:** T-2272. Corrects T-1254, T-1256, T-1257 and T-1522.
 - **Owner:** @abarsegov. **The fault was found by @GusevV1987** in review of #2150.
@@ -9,17 +9,19 @@
 
 `lander.locate` returns the horizontal range of a whale. `heading.py`, `strict.py` and `formation.py` projected it to the horizontal once more. `vertical.py` and `depth_checks.py` used it where the straight path belongs. Half of the whales came out less than 2% too near, one in twenty 13 to 44%.
 
+**Added on 2026-12-23: one echo in five does not fit.** Range and depth foretell the elevation at which the echo comes down. We measure it and never compared. For 2,748 of 14,002 tracks it is more than 5 degrees off. We do not know why. Without those tracks every planned verdict stays (`experiments/adeon/echo-check.md`), here and in #2097, #2150 and #2331. One side result goes: the drift towards the neighbours' depth is gone once both ranges are taken out, +0.03 (-0.04 to 0.11) instead of +0.08.
+
 ## Evidence
 
 The old programs, run again, gave every published number exactly. 95% intervals.
 
-| Finding | Published | Right range |
-| --- | --- | --- |
-| Shared course, 2019-2020 | +0.173 (0.062 to 0.263) | **+0.201 (0.076 to 0.308)** |
-| Its forecast, not confirmed | +0.048 (-0.003 to 0.082) | +0.056 (-0.009 to 0.102) |
-| Side by side | -0.496 (-0.602 to -0.281) | **-0.474 (-0.576 to -0.249)** |
-| Same depth in one minute | +0.357 (0.152 to 0.794) | **+0.364 (0.165 to 0.796)** |
-| Neighbours beyond the older course, 2017-2018 | +0.114 (0.045 to 0.285) | **+0.116 (0.057 to 0.255)** |
+| Finding | Published | Right range | And only echoes that fit |
+| --- | --- | --- | --- |
+| Shared course, 2019-2020 | +0.173 (0.062 to 0.263) | **+0.201 (0.076 to 0.308)** | +0.202 (0.060 to 0.309) |
+| Its forecast, not confirmed | +0.048 (-0.003 to 0.082) | +0.056 (-0.009 to 0.102) | +0.055 (-0.005 to 0.103) |
+| Side by side | -0.496 (-0.602 to -0.281) | **-0.474 (-0.576 to -0.249)** | -0.474 (-0.582 to -0.234) |
+| Same depth in one minute | +0.357 (0.152 to 0.794) | **+0.364 (0.165 to 0.796)** | +0.363 (0.170 to 0.771) |
+| Neighbours beyond the older course, 2017-2018 | +0.114 (0.045 to 0.285) | **+0.116 (0.057 to 0.255)** | +0.129 (0.059 to 0.200) |
 
 All others are in `experiments/adeon/range-fix.md`.
 
