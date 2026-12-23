@@ -357,6 +357,10 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - Now counting clicks in the first 45 s of each hour, no directions yet.
 - 2026-12-23, 00:20 UTC: the screen was cut off by a time limit while it read CHB AMAR493, at 3,000 of 3,454 hours. The file it left looked finished. It was completed before that recorder was used, and all other recorders were checked to be complete.
   Hours that pass, before any direction is computed: VAC 390 and 373, HAT 430 and 499, JAX 312 and 153.
+- 00:37 UTC: all eight recorders are screened completely. CHB passes 279 and 64 hours. Detection runs, directions follow by themselves, the score is started by hand once.
+- 00:39 UTC: code for the side reports (`far_first.py`) committed in 8d20bf93, before the score. Tried on the two seasons already known. Exploratory:
+  - Recordings of one day do not agree more with each other than recordings of different days (0.81 to 0.97 times chance, three sets). So no sign that some days are "course days" and others are not. The split of E031 may be mere noise, with the truth in between.
+  - With equal days the earlier test is +0.16 (-0.13 to 0.45) instead of +0.06, and 2019-2020 is +0.37 (0.13 to 0.60) instead of +0.61. Days with many whales pull the score both ways.
 
 ### E033 Does a tide carry the whales on their common course? (2026-12-22, **ruled out as the main cause**)
 
