@@ -674,6 +674,7 @@ Every number was reproduced. What had to change is wording, and the pattern is t
 - Pace and the way across the line of sight need no distance. ADEON 2017-2019 and three years at the Northeast Channel: **same less opposite ways +0.37 (0.24 to 0.51)**, one recording +0.33 (0.10 to 0.55), both heard at once +0.30 (0.01 to 0.59). Development ADEON 2019-2020 +0.05 (-0.22 to 0.30).
 - **Own mistake:** `--plant` added a planted part to the real paces without shuffling them. Its result (+0.43 where +0.17 was planted) gave the answer away before the plan was committed. **Lesson: a planted check must run on shuffled values, and the plan is committed before any program touches the test set, even to plant.**
 - The advantage of the same way is gone after 1.5 hours, as it would be for one whale that passes by. So only pairs of one recording count as proof.
+- **Not a current** (after the score): whales on one way meet the water the same way. But the advantage does not last for days, does not turn round with the tide at 6 hours (+0.08) and does not come back at 12 (-0.04). Same at BLE: +0.20 up to 1.5 hours, +0.03 at 1.5 to 3.
 - As a guess at the way of a whale it is weak: whales within 5% of each other in pace swim the same way in 65% of pairs, whales a third apart in 57%.
 - **Clean test:** five untracked AEON recorders inside the Gulf of Maine, `experiments/moves-together/gulf-plan.md` in `claude/opposite-ways`. Main measure: two whales of one recording. Click search started 13:52 UTC, about four hours.
 
