@@ -1,0 +1,9 @@
+# WY-14 | Can a second tag corroborate the first-minute sequences?
+
+23 December 2026 · OpenAI Codex for @abarsegov. Measurement check on [WY-10](outside-forecast.md), reusing the same data. We know some overlapping tags shared 5R1 calls on 1 April and prior work found strong depth-dependent listing. The question is how much of the actual forecast evidence can be verified on another tag.
+
+For each of 11 exposed decisions take the first outside start in its first minute and, when present, the first later wearer start in the next four minutes. Preserve tied starts as ambiguous. Test every other same-date tag, even if its wearer is unresolved. Use WY-09 inputs and exclusions. Ignore role for alignment.
+
+* On each tag pair, find uniquely paired shapes in the full records (≥4 clicks, positive intervals, same click count and all intervals within 2 ms). Exclude every source-side mark in the entire five-minute window from the clock anchors. Require the WY-07 center rule on the remaining offsets (≥5 anchors, median absolute residual ≤50 ms and ≥80% within 100 ms). Require the mapped five minutes inside the other deployment.
+* Test the two marks against all same-date candidates on that tag. Accept only mutually unique shape links within 100 ms of the center. Require both in order on one tag, neither first tied, and no ordered pair when shifting that center by ±1 or ±5 seconds. Report the two receiving credits. Repeat at 1 and 3 ms, rebuilding clocks. Count each source window once per criterion and report distinct dates.
+* A corroborated example needs the same receiving tag across all tolerances. Require at least two dates with examples to claim repeated cross-record support. Check separately for reciprocal outside→wearer and wearer→outside credits. Missing partner, poor alignment or absent marks leave the example unresolved. Repeated shapes and even opposite credits cannot establish caller identity, hearing or response.
