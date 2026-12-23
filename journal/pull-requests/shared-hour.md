@@ -7,7 +7,7 @@ Stands alone on `main`. It puts the shared course (#1254), the shared depth (#12
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code wrote the plan, scored the test once and tried to break the result. @siriusfreak and @sergey-nechaev recomputed the tables with programs of their own and got the same numbers. The wording was narrowed after that.
 - **Type:** two planned tests and an exploratory comparison, on recordings used before for other questions.
-- **After this PR a reader should believe:** at Blake Escarpment the likeness of hunting whales in course, depth and pace belongs to a place and an hour or two. Whales heard 12 to 90 minutes earlier lower the error of a forecast for the next whale by some 4 to 18%. No cue and no listener is shown.
+- **After this PR a reader should believe:** at Blake Escarpment the likeness of hunting whales in course, depth and pace belongs to a place and an hour or two. Whales heard 12 to 90 minutes earlier lower the error of a forecast for the next whale by some 4 to 18%. The forecast tells the hour, not one whale of a recording from another. No cue and no listener is shown.
 
 It adds one row to the README table. The progress bar is unchanged: a shared hour needs no listener.
 
@@ -39,8 +39,9 @@ It adds one row to the README table. The progress bar is unchanged: a shared hou
 | Down or up | -5% (-8 to -3) | -2% (-5 to 0) |
 | Pace | -15% (-21 to -11) | -6% (-12 to -2) |
 
+- **It does not tell the whales of one recording apart.** @lwroo gave all whales of a recording one forecast, the mean of theirs, and it did better: pace -16% and -7% instead of -15% and -6%. `scene.py` gives the same, and the same for depth.
 - **Why do they click alike?** Second plan, `cause-plan.md`, commit 84fc9e65b, scored once on the two test seasons. Deeper whales click faster, -0.15 (-0.28 to -0.02), held. But the likeness of pace within 1.5 hours does not come from a shared depth: +0.45 with it, +0.50 (0.36 to 0.69) without, held. Whether the time of day adds a little to pace is undecided, +0.07 (0.00 to 0.14). It does nothing visible for depth.
-- **Tagged whales agree:** @AndreyBobrov finds in #2003 that the hunting pace of a companion goes along almost as well one hunt earlier or later (+0.36) as in the same hunt (+0.45). For depth @katymyk (#2040) and @Danikanik (#1566) see more in the same dive, about half of it. So for close companions the moment does count in depth.
+- **Tagged whales agree:** @AndreyBobrov finds in #2003 that the hunting pace of a companion goes along in the same hunt (+0.35) and about two thirds as well in the hunt before or after (+0.22). Whether the same hunt adds anything is open for pace. (Corrected, we had cited +0.45 and +0.36.) For depth @katymyk (#2040) and @Danikanik (#1566) see more in the same dive, about half of it. So for close companions the moment does count in depth.
 - **Other places, one measure each and without distances:** course at Virginia canyons and Hatteras, pace in the Gulf of Maine and off California. Whales of different recordings up to 1.5 or 2 hours apart are alike everywhere. After six hours to a day it is gone, except at Hatteras in two seasons.
 - **Tried to break it:** echoes excluded by bearing, one constant distance for each whale (+0.18), the three heaviest days left out one by one (+0.18 to +0.19), the same whale heard twice (row three), distance from the recorder taken out.
 - **Weakest points:** one site gives 86 to 88% of the weight, 92 to 96% among whales too far apart to be one. The four-way comparison and the forecast came after the score. Mean of the four measures, the same recording less an hour apart, for such whales: +0.21 (0.08 to 0.41) in the test seasons, -0.04 (-0.19 to 0.09) in 2018-2019. A lead that did not repeat, and the open end for a listener.

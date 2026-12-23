@@ -587,7 +587,7 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - **Test:** odds for each other whale x1.02 (0.87 to 1.21), 421 recordings against controls one or two hours away. 2023 x0.90, 2024-2025 x1.23, the second alone undecided.
 - 16,200 real rows of slow clicks planted in crowds, 89% found.
 - With E043 and E047: no reaction, no answer, no steering, nobody drawn or driven away, no audience. Slow clicks are not shown to be meant for the hunting whales nearby.
-- Branch `claude/slow-click-audience`, builds on `claude/slow-click-listeners`, "to open".
+- [#2122](https://github.com/DenisSergeevitch/whales2human/pull/2122), branch `claude/slow-click-audience`, builds on #2038.
 
 ### E053 Do large males come after other whales, or the others after them? (2026-12-23, exploration, **neither, dropped**)
 
@@ -618,7 +618,7 @@ Every number was reproduced. What had to change is wording, and the pattern is t
 - **Tried to break it:** a random forest gives the same. Without any one week the course stays at 14 to 18%.
 - **Against it:** earlier whales 60 degrees away or more add nothing. So this is about whales in a similar direction, companions or partly the same whale. Two whales of one recording are as alike at the same angles.
 - **Limits:** the echosounder sees the water above the recorder, not the hunting ground. No current meter.
-- Branch `claude/whales-or-instruments`, "to open".
+- [#2135](https://github.com/DenisSergeevitch/whales2human/pull/2135), branch `claude/whales-or-instruments`.
 
 ### E055 Do whales at the entrance of the Gulf of Maine foretell whales inside it days later? (2026-12-23, exploration on 2022, **no lead**)
 

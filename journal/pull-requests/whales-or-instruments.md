@@ -1,9 +1,9 @@
-<!-- Title: [NEW] Earlier whales foretell the next whale's course, an echosounder and a thermometer at the same spot do not -->
+<!-- Title: [T-2135] Earlier whales foretell the next whale's course, an echosounder and a thermometer at the same spot do not -->
 Stands alone on `main`. It brings in a new source, the echosounders of the ADEON landers, and uses whale tables made for #1782, #1976 and #1978.
 
 ## One claim
 
-- **ID:** NEW. Parents: T-1254, T-1976, T-1978. Related: T-2097.
+- **ID:** T-2135. Parents: T-1254, T-1976, T-1978. Related: T-2097.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code found the echosounder files, made the rules on 2018-2019, froze them, scored two other seasons once and tried to break the result. No second person has checked it.
 - **Type:** planned test. The instruments of the test seasons were unseen. The whales in them had been used before for other questions.

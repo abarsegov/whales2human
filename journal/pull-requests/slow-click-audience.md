@@ -1,9 +1,9 @@
-<!-- Title: [NEW] Slow clicks are as common with six hunting whales around as with one (421 recordings against the hours around them, frozen test) -->
+<!-- Title: [T-2122] Slow clicks are as common with six hunting whales around as with one (421 recordings against the hours around them, frozen test) -->
 Builds on #2038. Please review that one first. Until it is merged, its commits show here too.
 
 ## One claim
 
-- **ID:** NEW. Parent: T-2038.
+- **ID:** T-2122. Parent: T-2038.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code wrote both plans, froze each before the test seasons were scored for it, scored each once and tried to break the results. No second person has checked it.
 - **Type:** two planned tests with predicted null results, and a trap for others.

@@ -26,8 +26,8 @@ BRANCHES = {                                                                # me
     "claude/slow-click-listeners": (2038, None),
     "claude/starts-and-stops": (2069, None),
     "claude/adeon-moves-together": (2097, None),
-    "claude/slow-click-audience": (None, "claude/slow-click-listeners"),        # not opened yet
-    "claude/whales-or-instruments": (None, None),                                # not opened yet
+    "claude/slow-click-audience": (2122, "claude/slow-click-listeners"),
+    "claude/whales-or-instruments": (2135, None),
     "claude/shared-reach": (None, "claude/adeon-moves-together"),                 # not opened yet
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
