@@ -1,9 +1,9 @@
-<!-- Title: [NEW] In the Gulf of Maine, too, whales heard within hours share a click pace, but no course -->
+<!-- Title: [T-2022] In the Gulf of Maine, too, whales heard within hours share a click pace, but no course -->
 Extends #1978 to another network and contains its commits. Best reviewed after #1782 and #1978.
 
 ## One claim
 
-- **ID:** NEW. Parents: T-1978, T-1254. Related: T-1675, T-1863.
+- **ID:** T-2022. Parents: T-1978, T-1254. Related: T-1675, T-1863.
 - **Owner:** @abarsegov. AEON was brought into the project by @yesetsissenov.
 - **Agent:** Claude Code wrote the plans, streamed the recordings, scored each test once and tried to break the result. No second person has checked it.
 - **Type:** planned tests on a network not used for this question before.

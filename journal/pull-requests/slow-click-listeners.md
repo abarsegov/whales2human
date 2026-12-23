@@ -1,7 +1,7 @@
-<!-- Title: [NEW] Hunting whales go on hunting when another whale begins to make slow clicks (1,047 cases, frozen test) -->
+<!-- Title: [T-2038] Hunting whales go on hunting when another whale begins to make slow clicks (1,047 cases, frozen test) -->
 ## One claim
 
-- **ID:** NEW. Related: T02 (Andenes slow clicks), T-1439, T-1681.
+- **ID:** T-2038. Related: T02 (Andenes slow clicks), T-1439, T-1681.
 - **Owner:** @abarsegov. The slow clicks of this place were found by @yesetsissenov.
 - **Agent:** Claude Code wrote the plan on one year, froze it, scored two other years once and tried to break the result. No second person has checked it.
 - **Type:** a planned test with a predicted null result, large enough to exclude a sizeable reaction.

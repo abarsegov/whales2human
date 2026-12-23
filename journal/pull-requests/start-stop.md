@@ -1,7 +1,7 @@
-<!-- Title: [NEW] Hunting whales start and stop clicking independently, within about 1 in 100 (33 deployments, two frozen tests) -->
+<!-- Title: [T-2069] Hunting whales start and stop clicking independently, within about 1 in 100 (33 deployments, two frozen tests) -->
 ## One claim
 
-- **ID:** NEW. Follows T-1523, which was inconclusive.
+- **ID:** T-2069. Follows T-1523, which was inconclusive.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code wrote both plans, froze each before its data were compared, scored each once and tried to break the results. No second person has checked it.
 - **Type:** a planned test with a predicted null result, a small lead that failed, and a trap for others.
