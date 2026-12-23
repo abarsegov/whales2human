@@ -27,7 +27,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613 and #1614. Open: #1782 (E031), #1976 (E032), #1977 (E033), #1978 (E035), #1979 (E037). #2022 (Gulf of Maine, E041, E042), #2038 (slow clicks, E043, E047), #2069 (starts and stops, E045, E046). #2097 (the shared hour, E049).
   - Reactions to single clicks and pauses: none seen, but the test is blunt (E007 corrected, inconclusive). Nor do whales come nearer after a neighbour's pause (E034, inconclusive, over three seasons less than about 0.03 m/s).
   - **Slow clicks of one whale do not change what hunting whales do in the next minute** (E043, 1,047 cases, within 3 points), nor are they answered in kind. Nor do hunting whales as a group swim towards the caller or away (E047, 0.00, -0.13 to +0.13).
-  - **Whales start and stop clicking independently of each other** within about 1 in 100 for the next minute (E045, E046, 33 deployments). The lead "one falls silent, another starts" was not confirmed.
+  - **Whales start and stop clicking independently of each other** within about 1 in 100 for the next minute (E045, E046, 33 deployments). **Nor do they change pace or loudness then** (E056, within 0.7% and 0.1 dB). The lead "one falls silent, another starts" was not confirmed.
 - **Instruments at the recorder do not see what whales share** (E054): echosounder, thermometer and clock foretell neither course nor pace of the next whale. Whales heard 12 to 90 minutes earlier do for course (held), undecided for pace.
 - **What they share belongs to an hour or two, not to the moment** (E049): course, depth, pace and vertical speed. Certainly different whales up to 1.5 hours apart are alike. Same recording against the hour around it: +0.05 to +0.07 in all four, none certain.
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
@@ -623,6 +623,21 @@ Every number was reproduced. What had to change is wording, and the pattern is t
 
 - Daily presence at the Northeast Channel against three basins 100 to 200 km inside, one sample in eight hours there. The only correlations above noise are on the same day (+0.21 and +0.16), as shared weather would give. Nothing one to eight days later.
 - Weak: 13 to 48 days with whales inside. Look again if the hourly screens show more.
+
+### E056 Does a whale change its clicks when another starts or stops? (2026-12-23, plan frozen 13:02 UTC in fa7f96553, scored once 13:06 UTC, **no reaction, as predicted**)
+
+- **Why:** a change locked to the moment is one thing the shared hour cannot fake. Until now 55 starts had been looked at (E004). T-1760 looked at depth and leaving only.
+- **Development** (Northeast Channel 2023, BLE 2018-2019): pace +0.26% (-0.42 to +1.22), loudness +0.02 dB (-0.04 to +0.08).
+- **Test, 31 deployments:** pace **-0.02% (-0.65 to +0.57)**, 4,576 cases, loudness **+0.03 dB (-0.01 to +0.08)**, 22,336 cases. Planted 1% and 0.5 dB are found.
+- **Trap:** whales seem louder in company, +0.28 dB after a start and -0.18 dB after a stop. The noise rises by 0.2 dB and hides faint clicks. Use one floor for both minutes.
+- Limits: most starts are whales that turn, the listener may have heard them all along. Reactions of a few seconds are diluted.
+- Added to [#2069](https://github.com/DenisSergeevitch/whales2human/pull/2069), as it uses the same starts and stops. No own pull request for a null result.
+
+### E057 How far does the shared state reach? (2026-12-23, exploration on 2018-2019 only, open)
+
+- BLE has distances. In the same recording two whales 3 to 5 km apart share a course (+0.46, 0.12 to 0.87) as much as two within 1.5 km (+0.32, 0.11 to 0.59). For pace the same: +0.21 (0.02 to 0.42) beyond 5 km, +0.18 (0.07 to 0.31) within 1.5 km.
+- So the likeness is not one of close companions. It reaches across the area that one recorder hears. To be tested on the two other seasons.
+- **Warning on depth:** whales of days far apart (3 days or more) are alike in depth, +0.26 (0.12 to 0.42), if their places lie within 1.5 km. So the place, or an error of ours that goes with direction, adds to the shared depth. Must be checked against [#1257](https://github.com/DenisSergeevitch/whales2human/pull/1257).
 
 ### Upkeep, 2026-12-23: files above 1 MiB
 
