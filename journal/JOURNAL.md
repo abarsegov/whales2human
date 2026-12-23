@@ -914,6 +914,18 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - @NikitaZhidkov asks whether the shared depth is one echo counted for two. Pairs 20 degrees apart or more say no, +0.19 (0.03 to 0.42), but two heavy days carried it.
 - With our 2018-2019 tables from #2325: that season +0.33 (0.09 to 0.61), all three +0.23 (0.10 to 0.41), without either heavy day still above 0. Sent as reply `2370-a`.
 
+### E092 Family groups in the Pacific: NOAA's recorders off Hawaii, Wake and Saipan (2026-12-23, supply only, **not taken further**)
+
+- **Source, new to the project:** `pifsc/audio/pipan_10` in the NOAA archive, one hydrophone at 500 to 1,300 m, 10 kHz, some 70 deployments at 15 places from 2005 to 2019, about 4 TB. Pieces can be read by the seek table of the FLAC file without fetching it, a year of samples takes two minutes.
+- **Looked at 70 s every three hours in nine deployments.** Kona, Kauai, Howland and Pagan: mostly noise of the instrument, dolphins, now and then one whale. Wake (April 2014 to May 2015): groups of sperm whales in 50 of 2,587 samples.
+- **Codas.** 415 hours of Wake searched for short even groups of clicks. One stretch looks real, 12 August 2014, 23:00, five clicks of 0.16, 0.16, 0.19, 0.28 s again and again, 13 in five minutes. Two others with a steady 0.18 s are more likely a machine. So perhaps ten such stretches in all of Wake, and it listens five minutes in thirty.
+- **Verdict:** too few codas to ask what others do after one. Hunting groups are there for some 200 hours, but one hydrophone does not tell the whales apart.
+
+### E093 A third look inside the Gulf (2026-12-23, plan d4c1eff36 at 21:24 UTC, **running**)
+
+- AEON5 AMAR378 (Wilkinson Basin, July 2021 to January 2022) and AEON4 AMAR509 (Jordan Basin, February to August 2021). Common course and pace, one held and one failed in each of the two samples so far.
+- Agreed before: what held in two of three samples counts as held twice, what held once in three is no finding any more.
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).
@@ -935,7 +947,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 **Always first:** read issue #1062 and the open pull requests (`inbox/issue-1062.json`, `inbox/open-pulls.json` in `claude/inbox`).
 
 1. **A whale against itself** (E089) is the cleanest design we have. How long it goes on and its silences were looked at and dropped (E090). Its course is left.
-   **Family groups:** all our whales are males or strangers. NOAA's recorders off Hawaii, Wake and Saipan (`pifsc/audio/pipan_10`) may hold codas and hunting together for years. Look at the supply first.
+   **Family groups** off Hawaii and Wake: looked at, too few codas (E092).
 2. **Waiting for data:** the entrance of the Gulf after April 2025. Rule 2 of E078 for whales 25 degrees away or more, plan first, second program offered by @ponikarovskii.
 3. **Still open for want of numbers:** does a whale's speed up or down answer a companion's (E084)? Is the common course inside the Gulf real (E066, E088)?
 4. **A second place for the common depth.** Needs distances. BLE gives nearly all of it, SAV and WIL fewer than 100 forecasts. No array known to us is free to use and unread.
