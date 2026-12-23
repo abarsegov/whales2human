@@ -1,0 +1,30 @@
+check M2 joined scored 399 386
+levels 2018-05-20 unclipped False cut dBFS -7.62072
+levels 2018-05-23 unclipped False cut dBFS -6.59401
+levels 2018-05-20 unclipped True cut dBFS -8.041
+levels 2018-05-23 unclipped True cut dBFS -6.68127
+proxy M2 2018-05-20 total covered agree by class 0 1 [(128, 120, 69), (131, 127, 116)] BA 0.744193
+proxy M2 2018-05-23 total covered agree by class 0 1 [(43, 42, 33), (97, 97, 79)] BA 0.800074
+proxy level 2018-05-20 total covered agree by class 0 1 [(128, 128, 96), (131, 130, 129)] BA 0.871154
+proxy level 2018-05-23 total covered agree by class 0 1 [(43, 43, 36), (97, 97, 97)] BA 0.918605
+proxy unclipped 2018-05-20 total covered agree by class 0 1 [(128, 126, 92), (131, 90, 89)] BA 0.859524
+proxy unclipped 2018-05-23 total covered agree by class 0 1 [(43, 41, 36), (97, 30, 30)] BA 0.939024
+selection [('early added', 11), ('early primary', 857), ('scheduled', 18097), ('short', 75), ('wear', 963)]
+original A bins hits Qhits overlaps Q-base Q-D [174, 3466, 166, 28, 1] +0.038762508 +0.031764355
+reversal 2018-05-20 (('sw140a_Coda_2', 13), ('sw140b_Coda_11', 22)) -0.000540139 both agree (True, True)
+filter 2018-05-20 both assignments incl baseline 1388 still reversed 0 min Q-D +0.009469102
+filter 2018-05-20 M2 assignments incl baseline 1281 still reversed 0 min Q-D +0.009469102
+filter 2018-05-20 level assignments incl baseline 137 still reversed 0 min Q-D +0.026874796
+filter 2018-05-20 unclipped-both assignments incl baseline 4022 still reversed 0 min Q-D +0.000326743
+reversal 2018-05-23 (('sw143a_Coda_7', 10), ('sw143a_Coda_7', 21)) -0.002136388 both agree (True, True)
+reversal 2018-05-23 (('sw143a_Coda_7', 12), ('sw143a_Coda_7', 21)) -0.000013096 both agree (True, True)
+filter 2018-05-23 both assignments incl baseline 354 still reversed 0 min Q-D +0.013941553
+filter 2018-05-23 M2 assignments incl baseline 302 still reversed 0 min Q-D +0.013941553
+filter 2018-05-23 level assignments incl baseline 16 still reversed 0 min Q-D +0.028665978
+filter 2018-05-23 unclipped-both assignments incl baseline 3243 still reversed 0 min Q-D +0.000589554
+case ('sw140a_Coda_2', 13) label 1 isolated clipped 5 5 level dBFS M2 unclipped dBFS -0.00027 0.93354 nan votes True True NA
+case ('sw140b_Coda_11', 22) label 1 isolated clipped 7 0 level dBFS M2 unclipped dBFS -0.19732 0.94928 -0.19732 votes True True True
+case ('sw143a_Coda_7', 10) label 1 isolated clipped 5 5 level dBFS M2 unclipped dBFS 0.0 0.85496 nan votes True True NA
+case ('sw143a_Coda_7', 12) label 1 isolated clipped 5 5 level dBFS M2 unclipped dBFS 0.0 0.86382 nan votes True True NA
+case ('sw143a_Coda_7', 21) label 1 isolated clipped 5 1 level dBFS M2 unclipped dBFS -0.39728 0.77853 -0.45463 votes True True True
+decision support True all reversals require agreement True unclipped support False
