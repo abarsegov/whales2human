@@ -1,10 +1,186 @@
 [
  {
-  "number": 2357,
-  "title": "[NEW] Can whales that only answer each other produce the joint coda starts?",
-  "author": "NikitaZhidkov",
+  "number": 2379,
+  "title": "[T-1288] Does a handoff beat the caller’s own clock?",
+  "author": "SeiOkami",
   "draft": true,
-  "updated_at": "2026-12-23T20:11:38Z",
+  "updated_at": "2026-12-23T20:44:34Z",
+  "branch": "w2h/261223-977f15ab/45"
+ },
+ {
+  "number": 2378,
+  "title": "[T-44] Does the Balearic pace ranking extend beyond the earlier release?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T20:43:57Z",
+  "branch": "w2h/261223-977f15ab/42"
+ },
+ {
+  "number": 2377,
+  "title": "[NEW] Can a post-dive coda recover the profile of the preceding dive?",
+  "author": "eugeneasib",
+  "draft": true,
+  "updated_at": "2026-12-23T20:43:41Z",
+  "branch": "research/dive-map"
+ },
+ {
+  "number": 2376,
+  "title": "[T-2376] Two of 17 marked turns returned to the original heading versus four controls",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-23T20:43:14Z",
+  "branch": "research/course-bookmark"
+ },
+ {
+  "number": 2375,
+  "title": "[T-2375] A matching reply preceded more continued turns on two of three usable dates",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-23T20:41:51Z",
+  "branch": "research/route-vote"
+ },
+ {
+  "number": 2374,
+  "title": "[T-2374] Our test for a sudden movement does not notice people who nod (yes in 1% of samples), so its failure on whales is no evidence",
+  "author": "NikitaZhidkov",
+  "draft": false,
+  "updated_at": "2026-12-23T20:43:05Z",
+  "branch": "research/nod-control"
+ },
+ {
+  "number": 2373,
+  "title": "[T-1387] [T-1376] [T-1930] [T-1351] Corrections: without whales exposed to sonar our planned verdicts stay, two unplanned leads go",
+  "author": "Danikanik",
+  "draft": false,
+  "updated_at": "2026-12-23T20:38:24Z",
+  "branch": "research/sonar-recheck"
+ },
+ {
+  "number": 2372,
+  "title": "[T-2372] Allowing a rhythm to predict opposite turns with opposite rolls raised error by 0.19°",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-23T20:39:26Z",
+  "branch": "research/roll-and-rhythm"
+ },
+ {
+  "number": 2371,
+  "title": "[T-2371] Four gaps did not recover the preceding 25 seconds of motion beyond shifted codas",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-23T20:37:12Z",
+  "branch": "research/motion-replay"
+ },
+ {
+  "number": 2370,
+  "title": "[T-2370] The shared depth of hunting whales is not one echo counted for two: pairs at least 20 degrees apart are alike too (+0.19, 0.03 to 0.42)",
+  "author": "NikitaZhidkov",
+  "draft": false,
+  "updated_at": "2026-12-23T20:35:46Z",
+  "branch": "research/one-echo-two-whales"
+ },
+ {
+  "number": 2369,
+  "title": "[T-2369] Time-reversal symmetry of Hawkes and bipolar phase-response curves",
+  "author": "tot1342",
+  "draft": false,
+  "updated_at": "2026-12-23T20:42:25Z",
+  "branch": "research/hawkes-prc-timereversal"
+ },
+ {
+  "number": 2368,
+  "title": "[T-2368] Click timing did not reliably recover magnetic direction in Norway or Dominica",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-23T20:30:40Z",
+  "branch": "research/acoustic-compass"
+ },
+ {
+  "number": 2367,
+  "title": "[T-2367] An unexpected fifth click gave no reliable warning of the next voice’s timing error",
+  "author": "venglov",
+  "draft": false,
+  "updated_at": "2026-12-23T20:37:02Z",
+  "branch": "research/fifth-uncertainty-6b27292f"
+ },
+ {
+  "number": 2366,
+  "title": "[T02] Audit opening-cue coverage across verified stereo crop joins",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T20:31:34Z",
+  "branch": "w2h/261223-977f15ab/40"
+ },
+ {
+  "number": 2365,
+  "title": "[T-754] Do the two longest interior gaps divide codas into balanced groups?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T20:33:18Z",
+  "branch": "w2h/261223-977f15ab/38"
+ },
+ {
+  "number": 2364,
+  "title": "[T-354] Compare mid-dive stroke changes in concurrent and separate dives",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T20:32:53Z",
+  "branch": "w2h/261223-977f15ab/37"
+ },
+ {
+  "number": 2363,
+  "title": "[T-841] Test whether Dominica click-count profiles recur at equal recording effort",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T20:32:26Z",
+  "branch": "w2h/261223-977f15ab/31"
+ },
+ {
+  "number": 2362,
+  "title": "[T-1662] Do unit annotations change the unseen-unit split?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T20:30:56Z",
+  "branch": "w2h/261223-977f15ab/39"
+ },
+ {
+  "number": 2361,
+  "title": "[T-1152] Do consecutive unsupported ADEON alerts add fewer review candidates than expected?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T20:27:49Z",
+  "branch": "w2h/261223-977f15ab/36"
+ },
+ {
+  "number": 2360,
+  "title": "[T-1882] Test cross-form tempo agreement within recordings",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T20:31:22Z",
+  "branch": "w2h/261223-977f15ab/33"
+ },
+ {
+  "number": 2359,
+  "title": "[T-229] Does gap order distinguish uniform spectral codes?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T20:27:27Z",
+  "branch": "w2h/261223-977f15ab/32"
+ },
+ {
+  "number": 2358,
+  "title": "[T-2358] Phrases of three different codas do not come back on other days in the Pacific",
+  "author": "crimeacs",
+  "draft": false,
+  "updated_at": "2026-12-23T20:31:05Z",
+  "branch": "phrase-return"
+ },
+ {
+  "number": 2357,
+  "title": "[T-2357] On the 2014–2016 tags whales start codas too close together to be only answering (2.37 times chance against 1.06); three other collections do not confirm it",
+  "author": "NikitaZhidkov",
+  "draft": false,
+  "updated_at": "2026-12-23T20:31:04Z",
   "branch": "research/answer-or-together"
  },
  {
@@ -108,7 +284,7 @@
   "title": "[T-2343] Test whether the previous dive's buzz fraction forecasts early buzzing on the next dive",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-23T19:59:21Z",
+  "updated_at": "2026-12-23T20:21:02Z",
   "branch": "w2h/261223-977f15ab/24"
  },
  {
@@ -132,7 +308,7 @@
   "title": "[T-1649] Plan sensitivity and account for every frozen listener test in a family",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-23T19:48:22Z",
+  "updated_at": "2026-12-23T20:39:05Z",
   "branch": "methods/listener-family"
  },
  {
@@ -148,7 +324,7 @@
   "title": "[T-2098] Catch two absent inputs and check the forecast boundary on T-1085",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-23T19:41:32Z",
+  "updated_at": "2026-12-23T20:17:19Z",
   "branch": "audit/cutoff-inputs"
  },
  {
@@ -393,10 +569,10 @@
  },
  {
   "number": 2307,
-  "title": "[T-2307] Shared tempo stays where two voices overlap in time; the body-size check was too thin (undecided)",
+  "title": "[T-2307] Two voices' shared tempo is not one whale under two labels (undecided), and no 15 s range is shown",
   "author": "maxim-k",
   "draft": false,
-  "updated_at": "2026-12-23T18:51:06Z",
+  "updated_at": "2026-12-23T20:26:04Z",
   "branch": "research/two-animals-tempo"
  },
  {
@@ -1508,7 +1684,7 @@
   "title": "[T-2168] The western dialect's codas among eastern Mediterranean sperm whales: the one-way sharing is borderline once linked units count once, and most of it is single uncertain codas",
   "author": "solucas1",
   "draft": false,
-  "updated_at": "2026-12-23T18:50:02Z",
+  "updated_at": "2026-12-23T20:37:16Z",
   "branch": "research/med-asymmetry"
  },
  {
@@ -2596,7 +2772,7 @@
   "title": "[T-2032] Which published results read a sensor fault as depth?",
   "author": "sergey-nechaev",
   "draft": false,
-  "updated_at": "2026-12-23T20:04:24Z",
+  "updated_at": "2026-12-23T20:37:01Z",
   "branch": "fault-audit"
  },
  {
@@ -3652,7 +3828,7 @@
   "title": "[T02] Test middle-gap prediction on returns",
   "author": "IvanMihienko",
   "draft": false,
-  "updated_at": "2026-12-22T22:31:24Z",
+  "updated_at": "2026-12-23T20:36:01Z",
   "branch": "research/elastic-return"
  },
  {
