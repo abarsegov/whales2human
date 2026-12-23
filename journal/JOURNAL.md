@@ -903,6 +903,17 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Not asked:** company within a few hundred metres. No distance here.
 - Branch `claude/company-pace`.
 
+### E090 Three quick looks in 2022, none taken further (2026-12-23, exploration, **dropped**)
+
+- **Pauses in company** (E038 again, with the same whale as its own control). At the entrance of the Gulf a whale has ten gaps over 8 s in ten minutes, more when it is faint (11.5) than when it is loud (8.2). Those are missed clicks and not buzzes. The same whale hours later is alike by r +0.18 only. Cannot be asked here.
+- **Is a whale chased off or drawn in?** Known males, heard again 1 to 8 hours later as often as 1 to 8 hours earlier, alone and in company (+0.4 and +2.1 points, -2.4 to +8.4). No sign.
+- **Does a whale in company stay longer?** Heard again within 3 hours +10 points (1 to 19) beyond its own past, +2 (-5 to +10) once the whales of the hours around are counted. The busy hour again, not the companion.
+
+### E091 The rival of #2370 on the third season (2026-12-23, their program, our tables)
+
+- @NikitaZhidkov asks whether the shared depth is one echo counted for two. Pairs 20 degrees apart or more say no, +0.19 (0.03 to 0.42), but two heavy days carried it.
+- With our 2018-2019 tables from #2325: that season +0.33 (0.09 to 0.61), all three +0.23 (0.10 to 0.41), without either heavy day still above 0. Sent as reply `2370-a`.
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).
@@ -923,7 +934,8 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 
 **Always first:** read issue #1062 and the open pull requests (`inbox/issue-1062.json`, `inbox/open-pulls.json` in `claude/inbox`).
 
-1. **A whale against itself** (E089) is the cleanest design we have. Next: does company change how long it goes on, its course, or its silences?
+1. **A whale against itself** (E089) is the cleanest design we have. How long it goes on and its silences were looked at and dropped (E090). Its course is left.
+   **Family groups:** all our whales are males or strangers. NOAA's recorders off Hawaii, Wake and Saipan (`pifsc/audio/pipan_10`) may hold codas and hunting together for years. Look at the supply first.
 2. **Waiting for data:** the entrance of the Gulf after April 2025. Rule 2 of E078 for whales 25 degrees away or more, plan first, second program offered by @ponikarovskii.
 3. **Still open for want of numbers:** does a whale's speed up or down answer a companion's (E084)? Is the common course inside the Gulf real (E066, E088)?
 4. **A second place for the common depth.** Needs distances. BLE gives nearly all of it, SAV and WIL fewer than 100 forecasts. No array known to us is free to use and unread.
