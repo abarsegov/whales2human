@@ -1,0 +1,14 @@
+approach-2018-2019.csv approach-2019-2020.csv
+  pull towards A after its pause               -0.015 m/s (-0.087 to +0.065), 2244 pauses, 41 station-days
+  pauses dealt to other moments: middle +0.001, 90% from -0.037 to +0.037, as high in 0.752
+approach-2018-2019.csv approach-2019-2020.csv
+  0 to 500 m apart                             +0.033 m/s (-0.069 to +0.155), 276 pauses, 22 station-days
+  500 to 1000 m apart                          -0.055 m/s (-0.166 to +0.088), 522 pauses, 30 station-days
+  1000 to 2000 m apart                         -0.004 m/s (-0.134 to +0.119), 619 pauses, 26 station-days
+  2000 to 7000 m apart                         -0.030 m/s (-0.140 to +0.060), 673 pauses, 24 station-days
+  pauses of 4 to 8 s                           -0.032 m/s (-0.105 to +0.047), 1185 pauses, 41 station-days
+  pauses of 8 to 20 s                          +0.032 m/s (-0.058 to +0.153), 985 pauses, 31 station-days
+  pauses of 20 s or more                       -0.099 m/s (-0.201 to +0.065), 74 pauses, 16 station-days
+  both below 300 m                             -0.013 m/s (-0.099 to +0.100), 1260 pauses, 30 station-days
+  without the two largest days                 -0.028 m/s (-0.109 to +0.079), 1682 pauses, 39 station-days
+  ble                                          -0.015 m/s (-0.087 to +0.065), 2244 pauses, 41 station-days
