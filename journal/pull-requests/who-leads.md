@@ -1,9 +1,9 @@
-<!-- Title: [NEW] A hunting whale follows neither the whale ahead, nor the one behind, nor the one that was there first (frozen tests, 15% of the pace excluded) -->
+<!-- Title: [T-2325] A hunting whale follows neither the whale ahead, nor the one behind, nor the one that was there first (frozen tests, 15% of the pace excluded) -->
 Builds on #2273 and contains its commits. Please review that first. New here: `theories/failed/ahead-or-behind.md` and `experiments/leaders/`.
 
 ## One claim
 
-- **ID:** NEW. Parents: T-2295, T-1978, T-2022.
+- **ID:** T-2325. Parents: T-2295, T-1978, T-2022.
 - **Owner:** @abarsegov. The comparison is the idea of @Anarh2404 in #2295.
 - **Agent:** Claude Code froze the plan, scored it once and tried to break it. No second person has checked it.
 - **Type:** three planned tests, with negative results.

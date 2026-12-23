@@ -35,7 +35,7 @@ BRANCHES = {                                                                # me
     "claude/own-pace": (2310, "claude/aeon-new-recorders"),
     "claude/gulf-course": (2233, "claude/aeon-new-recorders"),
     "claude/own-course": (2311, "claude/gulf-course", "claude/own-pace"),
-    "claude/who-leads": (None, "claude/pace-by-day"),                             # not opened yet
+    "claude/who-leads": (2325, "claude/pace-by-day"),
     "claude/forecast-table": (None, "claude/who-leads"),
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"

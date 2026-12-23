@@ -32,7 +32,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
 - **It covers at least 3 km** (E057, held at BLE): far whales are as alike in course and pace as close ones. **It does not reach the next station, 97 km away** (E059, held, pace).
 - **A common depth needs no common course, the pace partly goes with it** (E060, held at BLE).
 - **What they share belongs to an hour or two, not to the moment** (E049): course, depth, pace and vertical speed. Certainly different whales up to 1.5 hours apart are alike. Same recording against the hour around it: +0.05 to +0.07 in all four, none certain.
-- **For the pace, another whale tells nothing beyond a whale's own past** (E076, held at the Northeast Channel). For the course it foretells a little, and whether beyond the own past cannot be said (E078).
+- **For the pace, no gain from another whale is seen beyond a whale's own past** (E076, Northeast Channel). A share of 0.2 is excluded, one of 0.1 is not. For the course it foretells a little, and whether beyond the own past cannot be said (E078).
 - **Neither the whale ahead nor the whale behind takes up the pace of the other** within three minutes (E080, 15% excluded, 745 pairs). This needs no model of what they share, because that drops out.
 - **In use as a forecast, one whale's clicks tell the depth of another (21% of the error) and hardly anything else** (E082). Beside a whale's own last two minutes with its speed they add 0.1% even there.
 - **Whales click faster by day** at the Northeast Channel and off Virginia to Florida (E070), which explains little of the shared hour.
@@ -795,6 +795,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - Northeast Channel 2023 to 2025. Another whale's pace 12 to 90 minutes earlier alone +0.25 (0.02 to 0.45), its own +0.67 (0.56 to 0.77). **Both known: another's -0.05 (-0.21 to +0.15).** A planted share of 0.25 is found in 94%.
 - Six recorders inside the Gulf (plan e22e11505): another's alone -0.08 (-0.37 to +0.21), rule 2 not held. Beside the own past -0.02 (-0.17 to +0.14).
 - **The first answer to the question of the project for one behaviour:** for the pace another whale adds nothing we could find. [#2310](https://github.com/DenisSergeevitch/whales2human/pull/2310).
+- **Recount by @siriusfreak (2026-12-23), all numbers the same, wording too strong.** Checked with `recount.py`: rule 4 says "little or nothing" in 83% of trials at a true share of 0, in 40% at 0.1 and 13% at 0.15. Rule 2 hangs on the week from 9 June 2024 (+0.17, -0.02 to +0.40 without it) and on loudness (+0.14, -0.10 to +0.37). Page, title and records narrowed. **Lesson: before freezing a "nothing" verdict, tabulate how often it comes for every true size, and give a reason for the margin.**
 
 ### E077 Do males of one size hunt together? (2026-12-23, plan 51a1c5735, **not confirmed**)
 
@@ -822,7 +823,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Mistakes caught in development:** (1) halves of a recording are not at the same time for a whale that fades, this alone gave -0.11 (-0.17 to -0.04). (2) A lead at 4 to 6 minutes (-0.09) went away when the course was taken from more whales. Check first how sure a label is.
 - **Newcomer, second plan bf1b4d67a at 18:26 UTC:** does a whale that starts later take up the pace of the first? +0.03 (-0.05 to +0.08), 1,020 pairs. Not shown, 15% excluded, but not if every day counts alike (+0.05, -0.08 to +0.17). A plus would not have shown listening either.
 - **Rest:** equal mutual following gives 0.
-- Branch `claude/who-leads`, [page](https://github.com/abarsegov/whales2human/blob/claude/who-leads/theories/failed/ahead-or-behind.md), pull request text ready.
+- Pull request [#2325](https://github.com/DenisSergeevitch/whales2human/pull/2325).
 
 ### E081 Does a hunting whale point its beam at its neighbour? (2026-12-23, exploration, **cannot be asked here, control failed**)
 

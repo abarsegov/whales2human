@@ -17,6 +17,7 @@ One file per comment, named by the number of the pull request (`1254.md`, `1254-
 | [#2003](https://github.com/DenisSergeevitch/whales2human/pull/2003) | A question for their tags. Then: our premise is withdrawn |
 | [#1692](https://github.com/DenisSergeevitch/whales2human/pull/1692), [#1731](https://github.com/DenisSergeevitch/whales2human/pull/1731), [#1760](https://github.com/DenisSergeevitch/whales2human/pull/1760), [#1789](https://github.com/DenisSergeevitch/whales2human/pull/1789) | They use our tables, whose range we corrected. Their verdicts stay |
 | [#2273](https://github.com/DenisSergeevitch/whales2human/pull/2273) | Answer to a recount: planned and later analyses kept apart, the change gets an interval |
+| [#2310](https://github.com/DenisSergeevitch/whales2human/pull/2310) | Answer to a recount: "nothing" narrowed to "no share of a fifth", what the test can tell, two weak points of one rule |
 | [#2295](https://github.com/DenisSergeevitch/whales2human/pull/2295) | They lacked a season that we have. With it their open test gets a verdict |
 | [#339](https://github.com/DenisSergeevitch/whales2human/pull/339) | Independent support for their reading |
 | [#185](https://github.com/DenisSergeevitch/whales2human/pull/185) | Same encounter, placed independently. Asks for a comparison |
