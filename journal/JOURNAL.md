@@ -472,12 +472,23 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - **Course:** whales there drift slowly past the recorder, 0.22 degrees a minute at the middle against 0.5 to 0.9 at Vacapes, so the test is weaker. Planted: if every company held one course, the score would be about 0.5 to 0.6. That is ruled out. If a third of them did, about +0.17, which is not.
 - Branch `claude/aeon-new-recorders`. Note to @yesetsissenov in the queue (1863-a).
 
-### E042 Is the pace common to one side only? (2026-12-23, plan frozen 07:01 UTC in 31c557c0f, running)
+### E042 Is the pace common to one side only? (2026-12-23, plan frozen 07:01 UTC in 31c557c0f, scored 08:23 and 08:27 UTC, **failed twice, dropped; the shared pace held twice more**)
 
 - **Found by looking at E041:** whales less than 90 degrees apart +0.38, further apart 0.00. ADEON test seasons +0.55 and +0.03, development +0.43 and +0.31.
-- **Why it matters:** noise, detector, hour and season act on all whales of a recording alike. A pace common to one side only cannot come from those alone.
-- **Against it, known before the plan:** where distance can be measured (Blake Escarpment, 1,842 pairs) the likeness does not fall with distance, +0.33 at 1.0 to 1.5 km and +0.39 beyond 2.5 km.
-- **Test:** three recorders nobody has scored, Northeast Channel 2022 and 2024-2025 and the second AEON site 2023.
+- **Why it mattered:** noise, detector, hour and season act on all whales of a recording alike. A pace common to one side only could not come from those alone.
+- **First test,** Northeast Channel 2022 and the second AEON site: near minus far +0.26 (-0.01 to 0.55). Just missed. Near pairs alone +0.41 (0.23 to 0.59), held.
+- **Last test,** Northeast Channel 2024 to 2025, judged alone, plan c5db1ddd1: near minus far +0.05 (-0.26 to 0.31), far pairs +0.31 (0.12 to 0.49). By the rule the pace is common to the whole neighbourhood and the lead is dropped. Near pairs +0.37 (0.12 to 0.58), held.
+- **Array of AMAR370:** the usual fit fails when all whales are on the horizon. `flat.py` fits the ring only, checked on three other recorders (same bearings within a degree).
+- **Trap:** pairs from different recordings within hours look more alike on the same side, but they may be the same whale heard twice. Not used.
+- **All three years:** pace +0.35 (0.26 to 0.44), course +0.07 (-0.03 to 0.20), changes of pace +0.03 (-0.08 to 0.13), neighbours never improve the forecast beyond the own pace.
+- Own branch `claude/aeon-new-recorders`, "to open".
+
+### Reviews answered on 2026-12-23, 08:10 UTC
+
+- **#1978, @siriusfreak:** whales of one recording are no more alike than whales of the same day in other recordings. True, repeated with own code (-0.04, -0.13 to 0.06). Title, page and README row changed. The same holds at the Northeast Channel.
+- **#1978, @RenatBogdanov:** plan and code differ on which interval the tolerance of a fifth refers to. As worded test 1 would pass (+0.40, 0.04 to 0.66). Verdict kept as scored.
+- **#1782, @DenisSergeevitch:** SHA-256 of all 130 test recordings with two whales or more. Same lists added to #1976, #1978 and the new pull request.
+- **Lesson:** the control for "together" is the same day in another recording, not another day. Use it from the start.
 
 ## Unresolved methodological concerns
 
