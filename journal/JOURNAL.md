@@ -689,6 +689,7 @@ Every number was reproduced. What had to change is wording, and the pattern is t
 ### E064 One whale heard twice, a stricter control (2026-12-23, 14:10 UTC)
 
 - **Rule:** if the later whale is behind the first, on the side the first came from, it is another whale. Needs only bearings, so it works at every lander.
+- **CORRECTED 15:31 UTC: the rule is wrong for one case.** A whale that turned back is behind too, on the opposite course and with its own pace. So "behind" pulls the likeness of course down and pushes that of pace up. Surely two are only whales of one recording, and whales further apart than one can swim in the time. Seen when the course from behind at BLE came out below 0 (-0.07, and -0.30 for far whales), while whales of other days at the same angles give 0. Corrected in #2135, `claude/opposite-ways` and here. The numbers below stay as they were computed.
 - **It matters.** Exploratory set of E062, same way, up to 1.5 hours: later whale ahead +0.67, behind +0.32. Two whales for certain (one recording or behind): same less opposite ways **+0.19 (0.07 to 0.31)**, not +0.37. Added to the Gulf plan as measure 4 at 14:13 UTC, before any track there existed.
 - **Checked our other results.** E059 (same station against the next one) had this hole. With two whales of one recording it is +0.41 against +0.05, difference +0.36 (0.20 to 0.56), so it stands. Hole and check are now on the page. E060 and E049 already had pairs of one recording and pairs too far apart. E035, E041 use whales heard at once. #2097 has positions and whales too far apart to be one.
 - **It breaks one of ours, [#2135](https://github.com/DenisSergeevitch/whales2human/pull/2135) (E054).** Course of the next whale from earlier ones: the 16% gain comes only from pairs that may be one whale (-20.9%). With earlier whales that must be others +0.1% (2017-2018 and 2019-2020) and +0.8% (2018-2019). Likeness: one recording +0.50, behind +0.03, ahead +0.71. The check is too strict, since a company that swims on is ahead as well, so the share of the company stays open. Page, title, README row and pull request text corrected at 14:23 UTC. That instruments foretell nothing stands.
@@ -705,6 +706,20 @@ Every number was reproduced. What had to change is wording, and the pattern is t
 - **Test, 24 deployments, 3,680 station-hours:** **-0.020 (-0.042 to +0.001)**. The same with time turned round -0.031 (-0.056 to -0.006), so no forecast. The test finds -0.03 in 87% of runs, so an effect as in development is excluded.
 - Slow clicks go with slightly fewer whales, before as much as after. Branch `claude/pace-and-leaving`, no pull request.
 - `hours.csv` there has pace, noise, loudness and count for 4,352 station-hours. Useful again.
+
+### E066 The three questions of the inner Gulf of Maine, scored (2026-12-23, 15:21 UTC, plans e7de3f6cc, 6e34a87e5 with aae692563, da8ddd548)
+
+Five recorders, 3,296 hours, 9,888 recordings searched, 1,757 whales. The usual fit of the array held at all five (80 to 97%). Each program run once.
+
+| Plan | Result | We predicted |
+| --- | --- | --- |
+| Shared pace in one recording (#2022) | +0.24 (-0.08 to 0.46), **not confirmed** | held |
+| Shared course in one recording (#2022) | +0.37 (0.24 to 0.56), strangers as high in 0.05%, **held** | not confirmed |
+| Same way more alike in pace than opposite ways (`claude/opposite-ways`) | +0.50 (-0.05 to 1.24), 61 and 28 pairs, **no verdict**. With later whales from behind -0.02 (-0.29 to 0.22) | held |
+| Pace common to stations 85 km apart (`claude/shared-reach`) | +0.03 (-0.03 to 0.10), one recording +0.41, **local, held** | held |
+
+- **Lesson:** supply was judged by hours with clicks. Wilkinson Basin gave the most hours and 4 pairs, most hours hold one whale. Judge supply by recordings with two whales in a sample.
+- The course is a surprise, so it gets a second test on three more recorders: `course-plan.md`, frozen 15:25 UTC in 97e29d12b, branch `claude/gulf-course`.
 
 ### Upkeep, 2026-12-23: files above 1 MiB
 

@@ -23,14 +23,14 @@ It adds one row to the README table. The progress bar is unchanged.
 
 The two bold cells were planned. Whales three days apart: 0.00 to +0.01.
 
-- **Other stations, exploratory:** ADEON 2017-2019 and three years at the Northeast Channel, click pace, same less opposite ways +0.37 (+0.24 to +0.51), in one recording +0.33 (+0.10 to +0.55). One whale heard twice inflates the first number. With two whales for certain it is +0.19 (+0.07 to +0.31). ADEON 2019-2020, looked at first, +0.05 (-0.22 to +0.30). Not a test: we saw the answer before the plan was committed, because a planted check was run on paces that were not shuffled. The clean test on five untracked recorders in the inner Gulf of Maine is frozen in 6e34a87e5 (`gulf-plan.md`) and running. Its result will be added here, whatever it is.
+- **Other stations, exploratory:** ADEON 2017-2019 and three years at the Northeast Channel, click pace, same less opposite ways +0.37 (+0.24 to +0.51), in one recording +0.33 (+0.10 to +0.55). One whale heard twice inflates the first number. With pairs of one recording and later whales from behind it is +0.19 (+0.07 to +0.31). A whale that turned back can make that too small. ADEON 2019-2020, looked at first, +0.05 (-0.22 to +0.30). Not a test: we saw the answer before the plan was committed, because a planted check was run on paces that were not shuffled. The clean test on five untracked recorders inside the Gulf of Maine, frozen in 6e34a87e5 (`gulf-plan.md`), gave **no verdict**: +0.50 (-0.05 to +1.24) in one recording, with only 28 pairs on opposite ways. With later whales from behind added -0.02 (-0.29 to +0.22), where we had predicted a difference.
 - **Strongest rival for the pace:** one whale heard twice swims the same way and clicks the same. In one recording there are two whales for certain, and there the difference is as large, +0.23 (+0.01 to +0.53) in all three seasons. With slow whales counted too it is +0.12 (-0.02 to +0.30).
 - **Strongest rival for the depth:** an error that goes with the place. Less the usual depth at the same bearing and range, opposite ways still give +0.44 (+0.16 to +0.72).
 - **Counterexample:** in 2019-2020 alone neither result stands by itself, +0.14 (-0.09 to +0.28) for depth and +0.14 (-0.10 to +0.40) for pace.
 - **Not a current:** a steady one lasts for days and the tide comes back after 12 hours. In the Gulf of Maine the advantage of the same way is +0.46 up to 1.5 hours, -0.06 at 1.5 to 3, +0.08 around 6 and -0.04 around 12.
 - **Weakest points:** one site for the planned part. Members of one company may cross each other for a while, so opposite ways do not prove two companies. The test finds a planted company depth in only 35% of runs, so depth may still be a little more alike in a company.
 - **What would refute it:** another site with distances where whales on opposite ways do not share a depth, or click as alike as whales on the same way.
-- **Sources:** SADEON in SOURCES.md. Nothing new was read from the archive.
+- **Sources:** SADEON and S-AEONP in SOURCES.md. Five AEON recorders were read for the test in the Gulf of Maine.
 - **Replay:** `experiments/README.md#must-whales-swim-the-same-way-to-be-alike`, four minutes from the tables. No manual step.
 
 ## Before requesting review
