@@ -1,0 +1,48 @@
+selection [('early added', 11), ('early primary', 857), ('scheduled', 18097), ('short', 75), ('wear', 963)]
+screen clips rows anchors overlap short retained returns 17 399 228 1 53 174 166
+cell 2018-05-20 100 rows 18 2 hits 2 0 overlap True
+cell 2018-05-20 200 rows 18 6 hits 3 0 overlap True
+cell 2018-05-20 300 rows 15 10 hits 7 0 overlap True
+cell 2018-05-20 400 rows 9 12 hits 2 2 overlap True
+cell 2018-05-20 500 rows 8 15 hits 0 3 overlap True
+cell 2018-05-20 600 rows 1 19 hits 0 2 overlap True
+cell 2018-05-20 700 rows 0 18 hits 0 5 overlap False
+cell 2018-05-20 800 rows 0 24 hits 0 2 overlap False
+cell 2018-05-20 900 rows 0 20 hits 0 2 overlap False
+cell 2018-05-20 1000 rows 0 16 hits 0 0 overlap False
+cell 2018-05-23 100 rows 10 1 hits 1 0 overlap True
+cell 2018-05-23 200 rows 8 4 hits 0 0 overlap True
+cell 2018-05-23 300 rows 9 5 hits 0 1 overlap True
+cell 2018-05-23 400 rows 7 4 hits 0 0 overlap True
+cell 2018-05-23 500 rows 4 8 hits 1 0 overlap True
+cell 2018-05-23 600 rows 0 13 hits 0 2 overlap False
+cell 2018-05-23 700 rows 0 11 hits 0 2 overlap False
+cell 2018-05-23 800 rows 0 11 hits 0 4 overlap False
+cell 2018-05-23 900 rows 0 11 hits 0 1 overlap False
+cell 2018-05-23 1000 rows 0 10 hits 0 2 overlap False
+support pooled overlap bins 193 hits Q absent present 16 8
+support 2018-05-20 overlap bins 133 hits Q absent present 14 7
+support 2018-05-23 overlap bins 60 hits Q absent present 2 1
+coef 100 None Q -0.04646976
+gain 100 None Q pooled 0.00050727 nats overlap other 0.11580863 -0.03160222
+gain 100 None Q 2018-05-20 0.00092984 nats overlap other 0.11349662 -0.01958269
+gain 100 None Q 2018-05-23 -0.00014935 nats overlap other 0.00231200 -0.01201954
+range drop one 0.0002672757561496758 sw140b_Coda_13 0.0008385922738536253 sw140b_Coda_25
+coef 100 None D -0.06674908
+gain 100 None D pooled 0.00110773 nats overlap other 0.01073488 0.17314748
+gain 100 None D 2018-05-20 0.00093119 nats overlap other 0.00847944 0.08557062
+gain 100 None D 2018-05-23 0.00138204 nats overlap other 0.00225544 0.08757686
+coef 50 None Q -0.05476781
+gain 50 None Q pooled 0.00046790 nats overlap other 0.11757228 -0.03990155
+gain 50 None Q 2018-05-20 0.00099441 nats overlap other 0.12501418 -0.02457828
+gain 50 None Q 2018-05-23 -0.00035023 nats overlap other -0.00744190 -0.01532327
+coef 100 2015-03-02 Q 0.01136626
+gain 100 2015-03-02 Q pooled -0.00003498 nats overlap other -0.02819903 0.02239295
+gain 100 2015-03-02 Q 2018-05-20 -0.00018701 nats overlap other -0.02869509 0.00980679
+gain 100 2015-03-02 Q 2018-05-23 0.00020126 nats overlap other 0.00049606 0.01258616
+coef P None Q -0.11208018
+gain P None Q pooled -0.00002432 nats overlap other 0.20193824 -0.20597477
+gain P None Q 2018-05-20 0.00221832 nats overlap other 0.35034173 -0.12629144
+gain P None Q 2018-05-23 -0.00350903 nats overlap other -0.14840349 -0.07968333
+check max probability difference, BFGS gradient 3.88401762418944e-08 2.8248082694748433e-05
+decision overlap False score rule False pass False
