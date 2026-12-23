@@ -27,6 +27,7 @@ It adds one row to the README table. The progress bar is unchanged.
 - **The entrance is firm, the Gulf is on the edge** (checks of @ponikarovskii): with other seeds the interval reaches 0 in 0 of 500 and in 11% of 500, with one week left out in 0 of 38 and in 9 of 28. By plain count the other whale points the right way in 51% and 56%, so the likeness sits in the strong drifts.
 - **Weakest point:** other weights. With every pair alike +0.17 (-0.09 to +0.52) and +0.14 (-0.01 to +0.30), with every day alike +0.16 (-0.05 to +0.36) and +0.07 (-0.06 to +0.19).
 - **Strongest rivals:** one whale whose spacing is read wrongly when it turns its head, since whales on close bearings carry much of the result. Noise in the clicks almost never does that (none of 1,667 whales at the entrance, 0.2% of 588 inside). A current: at the entrance the tide has a part in it.
+- **Later, three more recorders inside the Gulf** ([page](https://github.com/abarsegov/whales2human/blob/claude/gulf-again/discoveries/gulf-second-look.md)): rule 2 gave +0.24 (-0.09 to +0.52), 276 whales. The same number and again open.
 - **What would decide it:** one more season at the entrance, rule 2 for whales 25 degrees away or more as the only rule. No likeness there would refute it.
 - **Sources:** S-AEONP in SOURCES.md, nothing new read.
 - **Replay:** `experiments/README.md#whose-past-foretells-the-course`, four minutes from the tables. No manual step.

@@ -1,4 +1,4 @@
-<!-- Title: [T-2022] At the entrance to the Gulf of Maine, too, whales heard within hours share a click pace. Inside the Gulf it is not confirmed -->
+<!-- Title: [T-2022] At the entrance to the Gulf of Maine, too, whales heard within hours share a click pace. Inside the Gulf the first try did not confirm it, a second one did -->
 Extends #1978 to another network and contains its commits. Best reviewed after #1782 and #1978.
 
 ## One claim
@@ -7,7 +7,7 @@ Extends #1978 to another network and contains its commits. Best reviewed after #
 - **Owner:** @abarsegov. AEON was brought into the project by @yesetsissenov.
 - **Agent:** Claude Code wrote the plans, streamed the recordings, scored each test once and tried to break the result. @siriusfreak recounted the numbers from the tables. The wording was then corrected.
 - **Type:** planned tests on a network not used for this question before.
-- **After this PR a reader should believe:** the common click pace of whales heard at one place within hours is no peculiarity of the southern recorders. At the Northeast Channel it held in each of three years. At four places inside the Gulf a planned test did not confirm it, +0.24 (-0.08 to 0.46). A common course was not confirmed at the channel, and a neighbour's clicks add nothing measurable to the forecast of a whale's next pace.
+- **After this PR a reader should believe:** the common click pace of whales heard at one place within hours is no peculiarity of the southern recorders. At the Northeast Channel it held in each of three years. At three more recorders inside the Gulf a [later planned test](https://github.com/abarsegov/whales2human/blob/claude/gulf-again/discoveries/gulf-second-look.md) held, +0.40 (0.25 to 0.52). The first one at four places inside had not confirmed it, +0.24 (-0.08 to 0.46). A common course was not confirmed at the channel, and a neighbour's clicks add nothing measurable to the forecast of a whale's next pace.
 
 It extends the README row of the shared pace. The progress bar is unchanged, because a common pace is a shared situation and no evidence that one whale listens to another.
 

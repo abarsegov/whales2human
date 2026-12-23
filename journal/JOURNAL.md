@@ -884,6 +884,23 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Lesson:** for a forecast, write down for every number at which minute it is known, and test it: replace all later minutes by nonsense, the forecast must not change.
 - Also in: the check of our bearings against the sound (#1782) and the caller's dip (#2038), both by @ponikarovskii.
 
+### E088 Second look inside the Gulf: pace, course, another whale (2026-12-23, three plans, each scored once, **pace held, course not confirmed, third open**)
+
+- **Recorders of E086:** 1,014 whales, 218 recordings with two or more, 14 weeks with a pair. AEON3 AMAR495 heard three whales only.
+- **Course** (655908d21): +0.24 (-0.08 to +0.41), 199 pairs. Not confirmed. E067 had +0.37. All inside the Gulf together +0.30 (0.14 to 0.43).
+- **Pace** (109da277b): +0.40 (0.25 to 0.52), 179 pairs. Held. E066 had +0.24 (-0.08 to +0.46). All together +0.30 (0.09 to 0.45). Against whales 2 to 24 hours away +0.06 (-0.13 to +0.27): it belongs to the day.
+- **Earlier course of a surely different whale** (64b1887ba): +0.24 (-0.09 to +0.52), 276 whales. Open again. All nine recorders +0.25 (0.05 to 0.45), 25 degrees or more +0.17 (-0.07 to +0.41).
+- **Lesson:** power worked out from a first find is too good. We had 97% for the course, and it failed.
+- Branch `claude/gulf-again`. Pages and texts of #2022, #2233 and #2311 say so now.
+
+### E089 The same whale alone and in company (2026-12-23, plan e0bd5283c at 20:18 UTC, scored 20:37, **no change of pace or loudness**)
+
+- **Idea:** compare a whale with itself, so food and hour drop out. Males known again by pulse spacing.
+- **274 whales, 407 pairs, 57 weeks:** time between clicks +0.2% (-3.4 to +3.5), loudness -0.1 dB (-1.1 to +1.1). Changes of 8% and 2 dB excluded.
+- **Tried to break it:** surer company, two companions, near bearings, one hour, other weights, each week left out. All hold 0. The changes spread 1.11 times as wide (0.93 to 1.36) as between two times alone, so mixed changes of some 10% are possible.
+- **Not asked:** company within a few hundred metres. No distance here.
+- Branch `claude/company-pace`.
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).
@@ -900,13 +917,13 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 
 ## Next
 
-*Rewritten on 2026-12-23, 20:12 UTC. The old list is in the history of this file.*
+*Rewritten on 2026-12-23, 21:15 UTC. The old list is in the history of this file.*
 
 **Always first:** read issue #1062 and the open pull requests (`inbox/issue-1062.json`, `inbox/open-pulls.json` in `claude/inbox`).
 
-1. **Running:** three overlooked recorders inside the Gulf of Maine (E086). Common course within one recording, then the earlier course of a surely different whale. Both plans frozen.
+1. **A whale against itself** (E089) is the cleanest design we have. Next: does company change how long it goes on, its course, or its silences?
 2. **Waiting for data:** the entrance of the Gulf after April 2025. Rule 2 of E078 for whales 25 degrees away or more, plan first, second program offered by @ponikarovskii.
-3. **Still open for want of numbers:** does a whale's speed up or down answer a companion's (E084)? Is the pace shared inside the Gulf (E066)?
+3. **Still open for want of numbers:** does a whale's speed up or down answer a companion's (E084)? Is the common course inside the Gulf real (E067, E088)?
 4. **A second place for the common depth.** Needs distances. BLE gives nearly all of it, SAV and WIL fewer than 100 forecasts. No array known to us is free to use and unread.
 5. **Which sound?** All tests here used hunting clicks and slow clicks. Codas are rare on these recorders (E021), feeding buzzes are not heard. Tags with both whales of a pair are the place for it, and others work on those.
 
