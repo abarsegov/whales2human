@@ -734,6 +734,21 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Rule of E064 withdrawn for course.** For one whale heard twice only two controls are sound: one recording, or a distance no whale could swim. #2135 says so now, with the program (`experiments/instruments/behind.py`).
 - **Lesson:** simulate the selection rule on the plain explanation before believing a pattern it makes. It took ten lines.
 
+### E068 Does the common course inside the Gulf hold on other seasons? (2026-12-23, plan frozen in 97e29d12b at 15:25 UTC, scored 15:53 UTC, **no verdict**)
+
+- Three recorders nobody had tracked: AEON4 AMAR679, AEON3 AMAR509, AEON3-GEB AMAR501. 219 whales, but 22 pairs on two days of one week. Course +0.16. Eight weeks were needed.
+- **Lesson, the second time:** hours that pass the screen say nothing about hours with two whales. 252 hours in Georges Basin gave 16 whales. Before a plan promises power, count two whales in a sample of 60 recordings.
+- With this no AEON recorder inside the Gulf with useful supply is left (AEON5 AMAR378 is unscreened, few expected).
+
+### E069 Does the tide carry the whales at the Northeast Channel? (2026-12-23, plan 7bb136be3 at 15:41 UTC, program and planted data a41d9f3d8, scored 15:47 UTC, **main rule missed by three minutes, second held**)
+
+- **How it began:** inside the Gulf no tide was seen in the common course (E066). A control where a tide must show was missing. The bearings at the Northeast Channel swing with 12.42 hours in all three years, 2 to 4% of their spread, chance 0.3%.
+- Against NOAA's GoMOFS model, 100 to 200 m, whales are 0.8 h early (0.1 to 1.4), 45 minutes allowed. N2, S2, K1, O1 of the model explain more, none of 2,000 shifts as good.
+- **After the score:** NECOFS, a second model with a cell at the recorder, runs 0.3 h earlier, whales 0.5 h early (-0.2 to 1.1). Near the floor +0.1 h late (-0.4 to 0.8). Moorings of 1976-78 confirm size and sense of the models (0.61 m/s at 150 m, clockwise).
+- Likeness of whales three days apart by phase: entrance +0.036 to -0.034, inside the Gulf flat. **So our measure sees water that moves whales, and it sees none inside the Gulf.** At the entrance about half of the small common course is tide (+0.09, less five tides +0.04, random hours +0.07).
+- A lead for later: whales at the entrance may hunt within 40 m of the sea floor, since only there the water turns as early as they do. Needs depth.
+- Branch `claude/gulf-course` holds E066 (course), E068 and E069 as one finding. Page `discoveries/gulf-course.md`. `claude/whales-and-tide` is merged into it and stays without a pull request.
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).

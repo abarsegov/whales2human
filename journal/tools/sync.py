@@ -30,6 +30,7 @@ BRANCHES = {                                                                # me
     "claude/whales-or-instruments": (2135, None),
     "claude/shared-reach": (None, "claude/adeon-moves-together"),                 # not opened yet
     "claude/opposite-ways": (None, "claude/shared-reach"),                        # not opened yet
+    "claude/gulf-course": (None, "claude/aeon-new-recorders"),                    # not opened yet
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")
