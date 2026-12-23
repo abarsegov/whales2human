@@ -1,0 +1,4 @@
+test · 3680 station-hours with whales, 733 blocks of two days
+  next three hours                  -0.020 (-0.042 to +0.001)
+  three hours before                -0.031 (-0.056 to -0.006)
+  forward less backward             +0.011 (-0.018 to +0.039)

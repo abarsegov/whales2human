@@ -17,3 +17,7 @@ Committed on 2026-12-23 before the pace was compared with later counts in the te
 **Prediction.** The first held, the second open.
 
 **Limits known now.** The count is of whales heard in three recordings an hour. Fewer may mean gone, silent, or out of range. The same whale is in both hours, so this is about a company and not about a reaction to another whale. Mean and spread of the pace come from the whole deployment.
+
+## Outcome, scored once at 14:19 UTC
+
+**Failed.** Next three hours -0.020 (-0.042 to +0.001), three hours before -0.031 (-0.056 to -0.006), forward less backward +0.011 (-0.018 to +0.039) ([output](test.txt)). Slow clicks go with slightly fewer whales, before as much as after. They do not foretell that whales leave. An effect as large as in 2018-2019 is excluded. Dropped.
