@@ -568,6 +568,26 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - **E050, what does the hour bring?** Plan frozen in 84fc9e65b, scored once. Shared pace is not shared depth: +0.45 with the own depth, +0.50 without, held. Deeper whales click faster, -0.15, held. The clock: nothing for depth, for pace +0.07 (0.00 to 0.14), over our limit of +0.12, so undecided. Left: prey of the hour, kind of company, or both.
 - **A lead that fell the same day: do close neighbours dive together?** On 2018-2019 pairs less than 15 degrees apart gave +0.42 (0.24 to 0.67) in vertical speed. But at the same distance from each other, under 1 km, pairs further apart in bearing gave +0.09 (-0.04 to 0.25). The bearing from our recorder means nothing to a whale, so this is our measurement and not closeness. **Trap:** keep 15 degrees for anything that uses the surface echo. Test seasons not looked at.
 
+### E051 Do slow clicks draw whales in or drive them away within hours? (2026-12-23, plan frozen in c440555ba, scored once, **neither**)
+
+- 2022: +4% (-11% to +18%). Test, 2023 and 2024-2025: **-3% (-13% to +9%)**, 428 hours with slow clicks. The rule was 25%.
+- **Trap:** the first hour with slow clicks after a pause has 24% more whales after it than before, the last 29% fewer. That is made by the choice of the hour.
+- **My mistake:** the plan said that nobody had looked at the hours around in the test seasons. The page of E043 had printed a similar count for them. Noticed after the score and written into the plan. **Before a plan says "not looked at", search our own outputs.**
+
+### E052 Does a whale make slow clicks for an audience? (2026-12-23, plan frozen in 512187e9b, scored once, **no audience effect**)
+
+- **How it came up:** in E051 it looked as if hours with slow clicks held twice as many others. That was the choice of hours. In recordings that were read, slow clicks are as common with one hunting whale as with six: 10 to 13%.
+- **Test:** odds for each other whale x1.02 (0.87 to 1.21), 421 recordings against controls one or two hours away. 2023 x0.90, 2024-2025 x1.23, the second alone undecided.
+- 16,200 real rows of slow clicks planted in crowds, 89% found.
+- With E043 and E047: no reaction, no answer, no steering, nobody drawn or driven away, no audience. Slow clicks are not shown to be meant for the hunting whales nearby.
+- Branch `claude/slow-click-audience`, builds on `claude/slow-click-listeners`, "to open".
+
+### E053 Do large males come after other whales, or the others after them? (2026-12-23, exploration, **neither, dropped**)
+
+- Whales with a click every 0.85 s or slower against those faster than 0.65 s, by hours, seven ADEON recorders of 2018-2019 and the Northeast Channel 2022. Fast ones 1 to 3 hours after a slow one less before: -0.03 (-0.09 to +0.02) of 0.50 and +0.04 (-0.07 to +0.13) of 0.89.
+- At one recorder of eight the fast ones came first (VAC -0.08, -0.13 to -0.02). One of 24 intervals or so is expected to miss 0.
+- A shared cause puts as many before as after, a search by ear need not. The test is weak: whales may have met before they reached the recorder. No plan.
+
 ### Reviews of 23 December (five by @siriusfreak, one by @lwroo)
 
 Every number was reproduced. What had to change is wording, and the pattern is the same each time: **we claimed the moment where the data only show the hour, or the whole where only a part was tested.**

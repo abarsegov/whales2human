@@ -26,6 +26,7 @@ BRANCHES = {                                                                # me
     "claude/slow-click-listeners": (2038, None),
     "claude/starts-and-stops": (2069, None),
     "claude/adeon-moves-together": (2097, None),
+    "claude/slow-click-audience": (None, "claude/slow-click-listeners"),        # not opened yet
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")
