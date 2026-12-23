@@ -1,4 +1,4 @@
-<!-- Title: [NEW] A regular tide does not carry hunting whales on their common course -->
+<!-- Title: [T-1977] A regular tide does not carry hunting whales on their common course -->
 Rules out a rival explanation of #1254. Independent of #1522 and #1782, merges in any order.
 
 ## One claim

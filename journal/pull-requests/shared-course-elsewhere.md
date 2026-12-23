@@ -15,7 +15,7 @@ The README row of the shared course now says so. The progress bar is unchanged.
 
 - **Prediction:** two whales that click at the same time drift the same way round a recorder when they are on the same side of it, and opposite ways on opposite sides. This needs directions only, no distance.
 - **Plan:** `experiments/adeon/far-plan.md`, commit 3491da4b. One change before the score, commit 05143079: the calibration now fits into memory. The result is the same to the last bit on three recorders.
-- **Data:** VAC, HAT, JAX and CHB, November 2018 to November 2019, 10,658 files, all listed with size and MD5 in `far-files.csv`.
+- **Data:** VAC, HAT, JAX and CHB, November 2018 to November 2019, 10,658 files, all listed with size and MD5 in `far-files.csv`. `far-sha256.csv` pins the 130 recordings with two whales or more by SHA-256.
 - **Result:** +0.06 (-0.12 to 0.32) from 112 pairs on 29 station-days. Whales of other days in the same directions stay below +0.19 in 95% of draws, p .31. Both planned conditions are missed. The season seen before the plan gave +0.61 (0.46 to 0.74).
 - **Could it have passed?** The same program gives +0.36 (0.30 to 0.44) and +0.33 (0.21 to 0.44) in two seasons at BLE, where the shared course is known from another method. 92% of samples of the test's size drawn from BLE pass, and 0.1% score +0.06 or less.
 - **Against us, seen after the score:** the plan left out 43 station-days that #1060 and #1152 had used. 15 of them have a pair and give +0.54 (0.31 to 0.69). All days together give +0.27 (0.07 to 0.48). The gap between the two groups of days has p .027. We do not know the reason. The animals click alike on both.

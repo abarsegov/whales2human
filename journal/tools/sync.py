@@ -18,10 +18,10 @@ MAIN = "https://github.com/DenisSergeevitch/whales2human"
 # branch: (pull request, branch it builds on)
 BRANCHES = {                                                                # merged and taken out: #1254 to #1257, #1522, #1523, #1613, #1614
     "claude/adeon-far-bearings": (1782, None),
-    "claude/adeon-far-first-season": (None, "claude/adeon-far-bearings"),       # not opened yet
-    "claude/adeon-regular-tide": (None, None),                                  # not opened yet
-    "claude/adeon-click-pace": (None, "claude/adeon-far-bearings"),             # not opened yet
-    "claude/pacific-pace": (None, None),                                        # not opened yet
+    "claude/adeon-far-first-season": (1976, "claude/adeon-far-bearings"),
+    "claude/adeon-regular-tide": (1977, None),
+    "claude/adeon-click-pace": (1978, "claude/adeon-far-bearings"),
+    "claude/pacific-pace": (1979, None),
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")

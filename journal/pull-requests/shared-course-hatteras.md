@@ -1,9 +1,9 @@
-<!-- Title: [NEW] Whales that hunt off Cape Hatteras share a course too -->
+<!-- Title: [T-1976] Whales that hunt off Cape Hatteras share a course too -->
 Extends #1254. Follows the failed test in #1782 and contains its commits, because it repeats that test with the same program. Best reviewed after #1782.
 
 ## One claim
 
-- **ID:** NEW. Parents: T-1254 and T-1782.
+- **ID:** T-1976. Parents: T-1254 and T-1782.
 - **Owner:** @abarsegov
 - **Agent:** Claude Code wrote the plan, processed the recordings, scored them once and tried to break the result. No second person has checked it.
 - **Type:** planned test on recordings that nobody had searched for whales.

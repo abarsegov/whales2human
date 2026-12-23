@@ -13,6 +13,7 @@ One file per comment, named by the number of the pull request (`1254.md`, `1254-
 | [#1254](https://github.com/DenisSergeevitch/whales2human/pull/1254), [#1255](https://github.com/DenisSergeevitch/whales2human/pull/1255), [#1256](https://github.com/DenisSergeevitch/whales2human/pull/1256), [#1257](https://github.com/DenisSergeevitch/whales2human/pull/1257) | Our own. Answers to the second review, point by point |
 | [#1710](https://github.com/DenisSergeevitch/whales2human/pull/1710) | They named when to ask again. We did, on other whales |
 | [#1863](https://github.com/DenisSergeevitch/whales2human/pull/1863) | Same recorder, another question. Says what we score, and points to a second recorder for their test |
+| [#1782](https://github.com/DenisSergeevitch/whales2human/pull/1782), [#1978](https://github.com/DenisSergeevitch/whales2human/pull/1978) | Our own. Answers to reviews |
 | [#339](https://github.com/DenisSergeevitch/whales2human/pull/339) | Independent support for their reading |
 | [#185](https://github.com/DenisSergeevitch/whales2human/pull/185) | Same encounter, placed independently. Asks for a comparison |
 

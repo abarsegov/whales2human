@@ -1,7 +1,7 @@
-<!-- Title: [NEW] Off California, too, whales heard together click at a similar pace -->
+<!-- Title: [T-1979] Off California, too, whales heard together click at a similar pace -->
 ## One claim
 
-- **ID:** NEW. Related: T-1429, T-1507.
+- **ID:** T-1979. Related: T-1429, T-1507.
 - **Owner:** @abarsegov
 - **Agent:** Claude Code wrote the plan and the programs, scored the test once and tried to break the result. No second person has checked it.
 - **Type:** planned test in a second ocean, on recordings whose paces nobody had compared. It adds a row to the README table.
