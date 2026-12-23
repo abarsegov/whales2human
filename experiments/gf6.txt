@@ -1,0 +1,124 @@
+group band 3000 16000
+control width sigma 0.4 2 recovered of 26 26 false of 52 0
+control width sigma 0.8 2 recovered of 26 18 false of 52 0
+peak 3000 2 279.8733 1 short long depth winner resolved 297 319 0.04124 319 True
+peak 3000 2 279.8733 2 short long depth winner resolved 298 317 0.09212 317 True
+peak 3000 2 279.8733 3 short long depth winner resolved 299 316 0.04052 299 True
+peak 3000 2 279.8733 4 short long depth winner resolved 300 316 0.03486 300 True
+peak 3000 2 279.8733 5 short long depth winner resolved 301 313 0.00093 301 False
+peak 3000 2 280.7191 1 short long depth winner resolved 294 - 0.00000 294 False
+peak 3000 2 280.7191 2 short long depth winner resolved 291 - 0.00000 291 False
+peak 3000 2 280.7191 3 short long depth winner resolved 293 - 0.00000 293 False
+peak 3000 2 280.7191 4 short long depth winner resolved 293 - 0.00000 293 False
+peak 3000 2 284.6353 1 short long depth winner resolved - 316 0.00000 316 False
+peak 3000 2 284.6353 2 short long depth winner resolved - 317 0.00000 317 False
+peak 3000 2 284.6353 3 short long depth winner resolved - 318 0.00000 318 False
+peak 3000 2 284.6353 4 short long depth winner resolved - 318 0.00000 318 False
+peak 3000 2 284.6353 5 short long depth winner resolved - 319 0.00000 319 False
+peak 3000 2 285.4855 1 short long depth winner resolved 294 324 0.01166 294 True
+peak 3000 2 285.4855 2 short long depth winner resolved 293 321 0.00870 293 False
+peak 3000 2 285.4855 3 short long depth winner resolved 292 - 0.00000 292 False
+peak 3000 2 285.4855 4 short long depth winner resolved 293 - 0.00000 293 False
+peak 3000 2 288.8572 1 short long depth winner resolved - 313 0.00000 313 False
+peak 3000 2 288.8572 2 short long depth winner resolved - 317 0.00000 317 False
+peak 3000 2 288.8572 3 short long depth winner resolved - 316 0.00000 316 False
+peak 3000 2 288.8572 4 short long depth winner resolved - 315 0.00000 315 False
+peak 3000 2 288.8572 5 short long depth winner resolved - 315 0.00000 315 False
+peak 3000 2 289.7028 1 short long depth winner resolved 294 - 0.00000 294 False
+peak 3000 2 289.7028 2 short long depth winner resolved 292 - 0.00000 292 False
+peak 3000 2 289.7028 3 short long depth winner resolved 291 - 0.00000 291 False
+control width sigma 0.4 5 recovered of 26 20 false of 52 0
+control width sigma 0.8 5 recovered of 26 2 false of 52 0
+peak 3000 5 279.8733 1 short long depth winner resolved - 320 0.00000 320 False
+peak 3000 5 279.8733 2 short long depth winner resolved 299 318 0.01046 318 True
+peak 3000 5 279.8733 3 short long depth winner resolved 301 314 0.00125 301 False
+peak 3000 5 279.8733 4 short long depth winner resolved 302 - 0.00000 302 False
+peak 3000 5 279.8733 5 short long depth winner resolved 303 - 0.00000 303 False
+peak 3000 5 280.7191 1 short long depth winner resolved 294 - 0.00000 294 False
+peak 3000 5 280.7191 2 short long depth winner resolved 290 - 0.00000 290 False
+peak 3000 5 280.7191 3 short long depth winner resolved 291 - 0.00000 291 False
+peak 3000 5 280.7191 4 short long depth winner resolved 291 - 0.00000 291 False
+peak 3000 5 284.6353 1 short long depth winner resolved - 316 0.00000 316 False
+peak 3000 5 284.6353 2 short long depth winner resolved - 318 0.00000 318 False
+peak 3000 5 284.6353 3 short long depth winner resolved - 318 0.00000 318 False
+peak 3000 5 284.6353 4 short long depth winner resolved - 318 0.00000 318 False
+peak 3000 5 284.6353 5 short long depth winner resolved - 319 0.00000 319 False
+peak 3000 5 285.4855 1 short long depth winner resolved 292 - 0.00000 292 False
+peak 3000 5 285.4855 2 short long depth winner resolved 292 - 0.00000 292 False
+peak 3000 5 285.4855 3 short long depth winner resolved 292 - 0.00000 292 False
+peak 3000 5 285.4855 4 short long depth winner resolved 294 - 0.00000 294 False
+peak 3000 5 288.8572 1 short long depth winner resolved - 312 0.00000 312 False
+peak 3000 5 288.8572 2 short long depth winner resolved - 316 0.00000 316 False
+peak 3000 5 288.8572 3 short long depth winner resolved - 316 0.00000 316 False
+peak 3000 5 288.8572 4 short long depth winner resolved - 315 0.00000 315 False
+peak 3000 5 288.8572 5 short long depth winner resolved - 316 0.00000 316 False
+peak 3000 5 289.7028 1 short long depth winner resolved 293 - 0.00000 293 False
+peak 3000 5 289.7028 2 short long depth winner resolved 291 - 0.00000 291 False
+peak 3000 5 289.7028 3 short long depth winner resolved 291 - 0.00000 291 False
+group band 5000 20000
+control width sigma 0.4 2 recovered of 26 26 false of 52 0
+control width sigma 0.8 2 recovered of 26 20 false of 52 0
+peak 5000 2 279.8733 1 short long depth winner resolved 297 320 0.01414 320 True
+peak 5000 2 279.8733 2 short long depth winner resolved 296 322 0.09896 322 True
+peak 5000 2 279.8733 3 short long depth winner resolved 302 - 0.00000 302 False
+peak 5000 2 279.8733 4 short long depth winner resolved 303 - 0.00000 303 False
+peak 5000 2 279.8733 5 short long depth winner resolved 304 - 0.00000 304 False
+peak 5000 2 280.7191 1 short long depth winner resolved 294 - 0.00000 294 False
+peak 5000 2 280.7191 2 short long depth winner resolved - - 0.00000 289 False
+peak 5000 2 280.7191 3 short long depth winner resolved 299 - 0.00000 287 False
+peak 5000 2 280.7191 4 short long depth winner resolved 294 - 0.00000 294 False
+peak 5000 2 284.6353 1 short long depth winner resolved - 315 0.00000 315 False
+peak 5000 2 284.6353 2 short long depth winner resolved - 316 0.00000 316 False
+peak 5000 2 284.6353 3 short long depth winner resolved - 317 0.00000 317 False
+peak 5000 2 284.6353 4 short long depth winner resolved - 318 0.00000 318 False
+peak 5000 2 284.6353 5 short long depth winner resolved - 318 0.00000 318 False
+peak 5000 2 285.4855 1 short long depth winner resolved 291 - 0.00000 291 False
+peak 5000 2 285.4855 2 short long depth winner resolved 292 322 0.00353 292 False
+peak 5000 2 285.4855 3 short long depth winner resolved 291 317 0.00173 291 False
+peak 5000 2 285.4855 4 short long depth winner resolved 293 - 0.00000 293 False
+peak 5000 2 288.8572 1 short long depth winner resolved - 315 0.00000 309 False
+peak 5000 2 288.8572 2 short long depth winner resolved - 317 0.00000 317 False
+peak 5000 2 288.8572 3 short long depth winner resolved - 316 0.00000 316 False
+peak 5000 2 288.8572 4 short long depth winner resolved - 315 0.00000 315 False
+peak 5000 2 288.8572 5 short long depth winner resolved - 314 0.00000 314 False
+peak 5000 2 289.7028 1 short long depth winner resolved 295 - 0.00000 295 False
+peak 5000 2 289.7028 2 short long depth winner resolved 294 - 0.00000 294 False
+peak 5000 2 289.7028 3 short long depth winner resolved - - 0.00000 287 False
+control width sigma 0.4 5 recovered of 26 22 false of 52 0
+control width sigma 0.8 5 recovered of 26 7 false of 52 0
+peak 5000 5 279.8733 1 short long depth winner resolved - 320 0.00000 320 False
+peak 5000 5 279.8733 2 short long depth winner resolved 297 323 0.04104 323 True
+peak 5000 5 279.8733 3 short long depth winner resolved 303 - 0.00000 303 False
+peak 5000 5 279.8733 4 short long depth winner resolved 304 - 0.00000 304 False
+peak 5000 5 279.8733 5 short long depth winner resolved 305 - 0.00000 305 False
+peak 5000 5 280.7191 1 short long depth winner resolved 294 - 0.00000 294 False
+peak 5000 5 280.7191 2 short long depth winner resolved 290 - 0.00000 290 False
+peak 5000 5 280.7191 3 short long depth winner resolved 293 - 0.00000 293 False
+peak 5000 5 280.7191 4 short long depth winner resolved 293 - 0.00000 293 False
+peak 5000 5 284.6353 1 short long depth winner resolved - 315 0.00000 315 False
+peak 5000 5 284.6353 2 short long depth winner resolved - 317 0.00000 317 False
+peak 5000 5 284.6353 3 short long depth winner resolved - 318 0.00000 318 False
+peak 5000 5 284.6353 4 short long depth winner resolved - 318 0.00000 318 False
+peak 5000 5 284.6353 5 short long depth winner resolved - 319 0.00000 319 False
+peak 5000 5 285.4855 1 short long depth winner resolved 291 - 0.00000 291 False
+peak 5000 5 285.4855 2 short long depth winner resolved 291 - 0.00000 291 False
+peak 5000 5 285.4855 3 short long depth winner resolved 291 - 0.00000 291 False
+peak 5000 5 285.4855 4 short long depth winner resolved 293 - 0.00000 293 False
+peak 5000 5 288.8572 1 short long depth winner resolved - 312 0.00000 312 False
+peak 5000 5 288.8572 2 short long depth winner resolved - 315 0.00000 315 False
+peak 5000 5 288.8572 3 short long depth winner resolved - 315 0.00000 315 False
+peak 5000 5 288.8572 4 short long depth winner resolved - 314 0.00000 314 False
+peak 5000 5 288.8572 5 short long depth winner resolved - 314 0.00000 314 False
+peak 5000 5 289.7028 1 short long depth winner resolved 293 - 0.00000 293 False
+peak 5000 5 289.7028 2 short long depth winner resolved 290 - 0.00000 290 False
+peak 5000 5 289.7028 3 short long depth winner resolved - - 0.00000 289 False
+summary 279.8733 both bands 2 heavy 1 all settings 1 n 5
+decision 279.8733 calibrated True four or more False
+summary 280.7191 both bands 0 heavy 0 all settings 0 n 4
+summary 284.6353 both bands 0 heavy 0 all settings 0 n 5
+decision 284.6353 calibrated True four or more False
+summary 285.4855 both bands 0 heavy 0 all settings 0 n 4
+summary 288.8572 both bands 0 heavy 0 all settings 0 n 5
+decision 288.8572 calibrated True four or more False
+summary 289.7028 both bands 0 heavy 0 all settings 0 n 3
+check normalized curves agree with GF-05 at 0.05 ms smoothing
