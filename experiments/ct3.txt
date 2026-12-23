@@ -1,0 +1,57 @@
+selection [('early added', 11), ('early primary', 857), ('scheduled', 18097), ('short', 75), ('wear', 963)]
+variants sw140a_Coda_15 anchors 6 candidates 0 valid 1
+variants sw140a_Coda_16 anchors 11 candidates 1 valid 2
+variants sw140a_Coda_2 anchors 12 candidates 1 valid 3
+variants sw140a_Coda_3 anchors 3 candidates 1 valid 3
+variants sw140b_Coda_11 anchors 14 candidates 0 valid 1
+variants sw140b_Coda_12 anchors 14 candidates 0 valid 1
+variants sw140b_Coda_13 anchors 6 candidates 0 valid 1
+variants sw140b_Coda_14 anchors 7 candidates 0 valid 1
+variants sw140b_Coda_25 anchors 32 candidates 3 valid 18
+variants sw143a_Coda_1 anchors 0 candidates 0 valid 1
+variants sw143a_Coda_2 anchors 14 candidates 3 valid 24
+variants sw143a_Coda_3 anchors 14 candidates 0 valid 1
+variants sw143a_Coda_4 anchors 2 candidates 0 valid 1
+variants sw143a_Coda_5 anchors 6 candidates 0 valid 1
+variants sw143a_Coda_6 anchors 4 candidates 0 valid 1
+variants sw143a_Coda_7 anchors 26 candidates 0 valid 1
+variants sw143a_Coda_9 anchors 3 candidates 0 valid 1
+check accepted valid joint assignments 7776
+check accepted - bins hits Qhits 3466 166 28 Q D Q_drop 0.03876250812354218 0.006998152760587904 0.043015591629861134
+check accepted O bins hits Qhits 3466 166 28 Q D Q_drop 0.03723406526340232 0.007748346976414027 0.0410018324919486
+range accepted pooled Q 0.035129728627769405 0.03981407512817534 min targets Qhits 166 28
+check accepted pooled min nats Q Q-D Q-.01N Q_drop 5.831534952209721 4.59247284662893 4.171534952209721 6.557723710172353
+range accepted 2018-05-20 Q 0.031180207843951275 0.035615384822646555 min targets Qhits 101 16
+check accepted 2018-05-20 min nats Q Q-D Q-.01N Q_drop 3.149200992239079 2.6868453566239747 2.1392009922390787 3.5851735836490057
+range accepted 2018-05-23 Q 0.04126667630724065 0.04633819391061238 min targets Qhits 65 12
+check accepted 2018-05-23 min nats Q Q-D Q-.01N Q_drop 2.6823339599706424 1.9056274900049557 2.0323339599706425 2.9725501265233474
+range accepted worst deletion 0.018426494438605452 sw143a_Coda_7
+decision accepted all assignments True
+variants sw140a_Coda_15 anchors 6 candidates 2 valid 9
+variants sw140a_Coda_16 anchors 11 candidates 1 valid 2
+variants sw140a_Coda_2 anchors 12 candidates 1 valid 3
+variants sw140a_Coda_3 anchors 3 candidates 1 valid 3
+variants sw140b_Coda_11 anchors 14 candidates 0 valid 1
+variants sw140b_Coda_12 anchors 14 candidates 2 valid 9
+variants sw140b_Coda_13 anchors 6 candidates 1 valid 3
+variants sw140b_Coda_14 anchors 7 candidates 0 valid 1
+variants sw140b_Coda_25 anchors 32 candidates 4 valid 36
+variants sw143a_Coda_1 anchors 0 candidates 0 valid 1
+variants sw143a_Coda_2 anchors 14 candidates 3 valid 24
+variants sw143a_Coda_3 anchors 14 candidates 0 valid 1
+variants sw143a_Coda_4 anchors 2 candidates 0 valid 1
+variants sw143a_Coda_5 anchors 6 candidates 0 valid 1
+variants sw143a_Coda_6 anchors 4 candidates 0 valid 1
+variants sw143a_Coda_7 anchors 26 candidates 0 valid 1
+variants sw143a_Coda_9 anchors 3 candidates 1 valid 3
+check all valid joint assignments 11337408
+check all - bins hits Qhits 3466 166 28 Q D Q_drop 0.03876250812354218 0.006998152760587904 0.043015591629861134
+check all O bins hits Qhits 3466 166 28 Q D Q_drop 0.037299065688041255 0.007888010263035483 0.04055235637602969
+range all pooled Q 0.03304204457707329 0.040417655845838445 min targets Qhits 166 28
+check all pooled min nats Q Q-D Q-.01N Q_drop 5.484979399794166 4.167312781268827 3.8249793997941652 6.308335460807444
+range all 2018-05-20 Q 0.027748964750727956 0.036607408576429475 min targets Qhits 101 16
+check all 2018-05-20 min nats Q Q-D Q-.01N Q_drop 2.8026454398235234 2.2616852912638716 1.7926454398235228 3.335785334284097
+range all 2018-05-23 Q 0.04126667630724065 0.04633819391061238 min targets Qhits 65 12
+check all 2018-05-23 min nats Q Q-D Q-.01N Q_drop 2.6823339599706424 1.9056274900049557 2.0323339599706425 2.9725501265233474
+range all worst deletion 0.015968653641332008 sw143a_Coda_7
+decision all all assignments True

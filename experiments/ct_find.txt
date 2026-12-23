@@ -1,0 +1,18 @@
+file sw140a_Coda_15 listed, surviving, accepted 17 2 0
+file sw140a_Coda_16 listed, surviving, accepted 22 1 1
+file sw140a_Coda_2 listed, surviving, accepted 32 1 1
+file sw140a_Coda_3 listed, surviving, accepted 16 1 1
+file sw140b_Coda_11 listed, surviving, accepted 34 0 0
+file sw140b_Coda_12 listed, surviving, accepted 28 2 0
+file sw140b_Coda_13 listed, surviving, accepted 20 1 0
+file sw140b_Coda_14 listed, surviving, accepted 10 0 0
+file sw140b_Coda_25 listed, surviving, accepted 75 4 3
+file sw143a_Coda_1 listed, surviving, accepted 8 0 0
+file sw143a_Coda_2 listed, surviving, accepted 18 3 3
+file sw143a_Coda_3 listed, surviving, accepted 24 0 0
+file sw143a_Coda_4 listed, surviving, accepted 4 0 0
+file sw143a_Coda_5 listed, surviving, accepted 15 0 0
+file sw143a_Coda_6 listed, surviving, accepted 9 0 0
+file sw143a_Coda_7 listed, surviving, accepted 50 0 0
+file sw143a_Coda_9 listed, surviving, accepted 5 1 0
+check records, candidates, accepted 17 16 9
