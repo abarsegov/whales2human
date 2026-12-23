@@ -25,6 +25,7 @@ BRANCHES = {                                                                # me
     "claude/aeon-new-recorders": (2022, "claude/adeon-click-pace"),
     "claude/slow-click-listeners": (2038, None),
     "claude/starts-and-stops": (2069, None),
+    "claude/adeon-moves-together": (None, None),                               # not opened yet
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")

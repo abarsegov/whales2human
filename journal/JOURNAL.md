@@ -24,10 +24,11 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   - **Whales heard at one place within hours click at a similar pace** (E035, E041, E042), for hours and not days. Two of three planned tests on ADEON held, the main one did not confirm it, and it held in each of three years at the Northeast Channel. Being heard together adds nothing to the same day. Body length, roughly measured from the clicks, does not explain all of it (E036). The same food may.
     Held again off California under a frozen plan (E037, +0.53, 0.32 to 0.74), but there much of it is that big companies of small whales click fast. Changes of pace within minutes do not go together (E007, r +0.002, -0.015 to 0.018), so whales share a level and do not follow each other.
   - Dive starts and silences: no sign that one whale's sets off another's, but the test is weak (E022, corrected in E030, inconclusive).
-  - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613 and #1614. Open: #1782 (E031), #1976 (E032), #1977 (E033), #1978 (E035), #1979 (E037). Waiting to be opened: the Gulf of Maine (E041, E042), slow clicks (E043, E047), starts and stops (E045, E046).
+  - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613 and #1614. Open: #1782 (E031), #1976 (E032), #1977 (E033), #1978 (E035), #1979 (E037). #2022 (Gulf of Maine, E041, E042), #2038 (slow clicks, E043, E047), #2069 (starts and stops, E045, E046). Waiting to be opened: the shared hour (E049).
   - Reactions to single clicks and pauses: none seen, but the test is blunt (E007 corrected, inconclusive). Nor do whales come nearer after a neighbour's pause (E034, inconclusive, over three seasons less than about 0.03 m/s).
   - **Slow clicks of one whale do not change what hunting whales do in the next minute** (E043, 1,047 cases, within 3 points), nor are they answered in kind. Nor do hunting whales as a group swim towards the caller or away (E047, 0.00, -0.13 to +0.13).
   - **Whales start and stop clicking independently of each other** within about 1 in 100 for the next minute (E045, E046, 33 deployments). The lead "one falls silent, another starts" was not confirmed.
+- **What they share belongs to an hour or two, not to the moment** (E049): course, depth, pace and vertical speed. Certainly different whales up to 1.5 hours apart are alike. Same recording against the hour around it: +0.05 to +0.07 in all four, none certain.
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
 
 ## Datasets
@@ -40,7 +41,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
 | S01, S19A (GitHub) | yes | heavily reused |
 | S05 workbook (PMC S3) | yes | one encounter |
 | S06 movement files (Mendeley, host allowed on 2026-12-22) | yes, by its official archive | spent for responses, course (E024) and compass (E025). Three files need a repair |
-| Vertical arrays (SHRU), Gulf of Mexico 2018 to 2020 (same bucket, `boem/`) | yes, 70 MB/s | **new as an array**, E048. Canyon 2018 development, the other three unopened |
+| Vertical arrays (SHRU), Gulf of Mexico 2018 to 2020 (same bucket, `boem/`) | yes, 70 MB/s | **new as an array**, E048. A third of Canyon 2018 read, too few codas and near whales, dropped. The other three unopened |
 | OSF, Hugging Face, Zenodo, Figshare, Google Drive | no, blocked by network policy | unblock by allowing the hosts |
 
 **Split fixed before any detection was run (2026-12-21):** the 2018-2019 ADEON deployments are for
@@ -548,6 +549,22 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - **Trap 1:** rows of clicks 0.1 to 0.17 s apart are common and come from other species. Their energy rises towards 4.7 kHz, that of sperm whales falls. Every click now carries its colour in four bands.
 - **Trap 2:** an echo from the sea floor of a whale at the surface comes 0.2 to 1 s later from below. That is just where whales are said to join each other's codas. Rows that repeat an earlier row at one lag must go.
 - Other use: depth and range of hunting whales, for the shared depth of T-1257 in another ocean.
+- **Stopped at 306 of 957 files, drawn at random (10:50 UTC).** Three uses tried, none has the supply:
+  - *Codas.* No convincing exchange in any of the 306 files, so at most about 1 file in 100 would hold one. T-1415 needs 60 bouts. Not proven: that our search would notice faint codas. No known coda is in these files to test it on.
+  - *Depth.* The echo off the surface gives the depth of the array back (150 to 200 m, true 200), so the geometry is right. But sperm whales near enough to be placed were heard in 21 minutes, two at once in one.
+  - *Ends and starts of hunts.* Whales can be followed by angle for 17 minutes in the middle, less than a hunt, so an end is mostly a fading. No pile-up near zero: ends of two whales within 1, 2, 3, 5 and 8 minutes 28, 53, 91, 159 and 228 times, in proportion to the window. **Trap:** a random shift gave ten times fewer, because our pairs had been picked for hunting at the same time.
+- Canyon 2019 and both Slope sets stay unopened.
+
+### E049 Do hunting whales move alike in the same minutes? (2026-12-23, plan frozen 10:55 UTC in 262cf06ff, scored once, **held, but it is the hour and not the moment**)
+
+- **Checked first:** spacing and steering within a rank were taken (#1954, #1999), so an idea about swept lanes was dropped.
+- **Development 2018-2019:** turns of two whales have nothing in common. Going down or up seemed shared by +0.2 to +0.3. Most of it came from pairs closer than 15 degrees, where one whale may be counted twice. Beyond 15 degrees +0.15 (0.02 to 0.33).
+- **Test, 2017-2018 and 2019-2020: +0.165 (0.067 to 0.323)**, 946 pairs, 45 station-days, strangers below +0.067. Held.
+- **The control that changed its meaning:** whales of other recordings 12 to 90 minutes away are as alike, difference -0.02 (-0.11 to +0.05).
+- **Then one yardstick for all four** shared measures. Course, depth, pace and vertical speed: about equal in the same recording and up to 1.5 hours, weak up to 6 hours, 0 after three days.
+- **Trap:** an hour later the second whale may be the first again. Only partners too far away to be the same animal: course +0.53, depth +0.38, pace +0.28 remain. For these a small part belonging to the moment is possible (+0.15 to +0.22, all intervals with 0).
+- **Rule for later work:** the control for any claim about a neighbour is another whale of the same place an hour earlier or later.
+- Branch `claude/adeon-moves-together`, "to open".
 
 ## Unresolved methodological concerns
 
