@@ -1,0 +1,9 @@
+check hashes, calendars and movement files 3933 23
+support schedule {'scheduled': 138, 'prior5R1': 9, 'unfinished': 3, 'unresolved_tags': 2} fault intersections 0
+coverage excluded 4
+prior [112, 0, 9, 1] difference 0.1 prefix without wearer [108, 0, 7, 0]
+future [97, 15, 3, 7] difference 0.566071 prefix without wearer [97, 11, 2, 5]
+equal Brier and log 0.1580367 0.1345682 0.5152262 0.4519857 gain pct and deletion range 14.8500339 9.9405213 18.8160762
+support rows exposed days outcomes days minimum training [122, 10, 6, 22, 8, 80]
+matched exposed 7 blocks 4 effects 0.5000000 0.0000000 0.4187500 1.0000000
+direction True forecast True matched insufficient
