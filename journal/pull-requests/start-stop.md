@@ -1,11 +1,11 @@
-<!-- Title: [T-2069] Hunting whales start and stop clicking independently, within about 1 in 100 (33 deployments, two frozen tests) -->
+<!-- Title: [T-2069] No sign that hunting whales start or stop clicking together: within 3 in 100 of chance (33 deployments, two frozen tests) -->
 ## One claim
 
 - **ID:** T-2069. Follows T-1523, which was inconclusive.
 - **Owner:** @abarsegov.
-- **Agent:** Claude Code wrote both plans, froze each before its data were compared, scored each once and tried to break the results. No second person has checked it.
+- **Agent:** Claude Code wrote both plans, froze each before its data were compared, scored each once and tried to break the results. @siriusfreak rebuilt both planned tests from the tables and got every number. The wording was then narrowed.
 - **Type:** a planned test with a predicted null result, a small lead that failed, and a trap for others.
-- **After this PR a reader should believe:** when one hunting whale starts or stops clicking, other whales more than 13 degrees away start or stop within the next minute as often as by chance, give or take about 1 in 100.
+- **After this PR a reader should believe:** when one hunting whale starts or stops clicking, whales in other directions start or stop within the next minute about as often as by chance, within 3 pairs in 100 events. This is an average over what the recorder hears. It is not shown for dives or for close companions.
 
 It goes to the failed theories. No README row, and the progress bar is unchanged.
 
@@ -25,7 +25,7 @@ It goes to the failed theories. No README row, and the progress bar is unchanged
 - **Could it see an effect?** One follower in 100 stops is found in 78% of trials of the second test, two in 100 in all.
 - **Common starts and stops of the second test:** they come from whales 13 to 14 degrees apart, the limit of our count, where one crowded direction spills into the next. Beyond 20 degrees: -0.1 (-0.8 to +0.6) and -0.5 (-1.1 to +0.1). Made after the score.
 - **Our guess about dives was wrong.** At most one in eight starts of the planned tests is the start of a hunt, the others are whales that turn. So we counted again, after the score, with two minutes of full silence: 3,547 likely hunt starts, -0.2 (-1.0 to +0.6).
-- **The trap:** in that count, starts after another whale's stop are 1.3 in 100 too many (+0.4 to +2.1). Mostly this is one whale that swims from one direction to the next: 69% of such pairs at 20 to 40 degrees have the same loudness, 29% in the reverse order. A remainder at 90 to 180 degrees (80 pairs, 59 by chance) is reported and not explained.
+- **The trap:** in that count, starts after another whale's stop are 1.3 in 100 too many (+0.4 to +2.1). Mostly this is one whale that swims from one direction to the next: 69% of such pairs at 20 to 40 degrees have the same loudness, 29% in the reverse order. A remainder at 90 to 180 degrees (80 pairs, 59 by chance) is not one whale passing the recorder, as a check asked for by @lwroo shows, and stays unexplained.
 - **Weakest points:** close companions within 13 degrees are not tested, and tagged companions often do begin a dive together (T-1229). Followers noticed late are lost. The distance between the whales is unknown.
 - **Replay:** `experiments/README.md#starting-and-stopping-together`, five minutes from the tables. No manual step. Four recordings read again from the audio gave the same clicks.
 

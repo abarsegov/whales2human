@@ -25,12 +25,12 @@ BRANCHES = {                                                                # me
     "claude/aeon-new-recorders": (2022, "claude/adeon-click-pace"),
     "claude/slow-click-listeners": (2038, None),
     "claude/starts-and-stops": (2069, None),
-    "claude/adeon-moves-together": (None, None),                               # not opened yet
+    "claude/adeon-moves-together": (2097, None),
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")
 # text of ours that is on main already: a branch may change it on purpose
-OUR_PAGES = ("discoveries/shared-course.md", "discoveries/shared-depth.md")
+OUR_PAGES = ("discoveries/shared-course.md", "discoveries/shared-depth.md", "theories/failed/neighbour-clicks.md")
 OUR_LINES = ("| [SADEON](", "- For [shared course](", "| [Hunting whales tend to share a course, at one site]", "| [Hunting whales tend to share a course, at two sites]")
 CONFLICT = re.compile(r"<<<<<<< [^\n]*\n(.*?)\|\|\|\|\|\|\| [^\n]*\n(.*?)=======\n(.*?)>>>>>>> [^\n]*\n", re.S)
 

@@ -24,7 +24,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   - **Whales heard at one place within hours click at a similar pace** (E035, E041, E042), for hours and not days. Two of three planned tests on ADEON held, the main one did not confirm it, and it held in each of three years at the Northeast Channel. Being heard together adds nothing to the same day. Body length, roughly measured from the clicks, does not explain all of it (E036). The same food may.
     Held again off California under a frozen plan (E037, +0.53, 0.32 to 0.74), but there much of it is that big companies of small whales click fast. Changes of pace within minutes do not go together (E007, r +0.002, -0.015 to 0.018), so whales share a level and do not follow each other.
   - Dive starts and silences: no sign that one whale's sets off another's, but the test is weak (E022, corrected in E030, inconclusive).
-  - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613 and #1614. Open: #1782 (E031), #1976 (E032), #1977 (E033), #1978 (E035), #1979 (E037). #2022 (Gulf of Maine, E041, E042), #2038 (slow clicks, E043, E047), #2069 (starts and stops, E045, E046). Waiting to be opened: the shared hour (E049).
+  - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613 and #1614. Open: #1782 (E031), #1976 (E032), #1977 (E033), #1978 (E035), #1979 (E037). #2022 (Gulf of Maine, E041, E042), #2038 (slow clicks, E043, E047), #2069 (starts and stops, E045, E046). #2097 (the shared hour, E049).
   - Reactions to single clicks and pauses: none seen, but the test is blunt (E007 corrected, inconclusive). Nor do whales come nearer after a neighbour's pause (E034, inconclusive, over three seasons less than about 0.03 m/s).
   - **Slow clicks of one whale do not change what hunting whales do in the next minute** (E043, 1,047 cases, within 3 points), nor are they answered in kind. Nor do hunting whales as a group swim towards the caller or away (E047, 0.00, -0.13 to +0.13).
   - **Whales start and stop clicking independently of each other** within about 1 in 100 for the next minute (E045, E046, 33 deployments). The lead "one falls silent, another starts" was not confirmed.
@@ -564,7 +564,7 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - **Then one yardstick for all four** shared measures. Course, depth, pace and vertical speed: about equal in the same recording and up to 1.5 hours, weak up to 6 hours, 0 after three days.
 - **Trap:** an hour later the second whale may be the first again. Only partners too far away to be the same animal: course +0.53, depth +0.38, pace +0.28 remain. For these a small part belonging to the moment is possible (+0.15 to +0.22, all intervals with 0).
 - **Rule for later work:** the control for any claim about a neighbour is another whale of the same place an hour earlier or later.
-- Branch `claude/adeon-moves-together`, "to open".
+- [#2097](https://github.com/DenisSergeevitch/whales2human/pull/2097), branch `claude/adeon-moves-together`.
 - **A lead that fell the same day: do close neighbours dive together?** On 2018-2019 pairs less than 15 degrees apart gave +0.42 (0.24 to 0.67) in vertical speed. But at the same distance from each other, under 1 km, pairs further apart in bearing gave +0.09 (-0.04 to 0.25). The bearing from our recorder means nothing to a whale, so this is our measurement and not closeness. **Trap:** keep 15 degrees for anything that uses the surface echo. Test seasons not looked at.
 
 ### Reviews of 23 December (five by @siriusfreak, one by @lwroo)
@@ -577,6 +577,7 @@ Every number was reproduced. What had to change is wording, and the pattern is t
 - #2022: "neighbours add 4 to 11% error" came from frozen weights, not from neighbours. They add nothing measurable.
 - #2038: an average, not every whale.
 - #1255: whether stray clicks hide a reaction stays open.
+- #2069: "independent within 1 in 100" is now "no sign, within 3 in 100". A lead by @lwroo in our table: on opposite sides of the recorder a start comes 20 to 55 s after a stop in 57 pairs, before it in 29. Not one passing whale. Needs recordings nobody has read.
 - **Checks before the next push:** search the diff for local paths. Say the unit of every percentage. Ask of each control what it leaves in.
 
 ## Unresolved methodological concerns

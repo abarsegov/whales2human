@@ -1,9 +1,9 @@
-<!-- Title: [NEW] What hunting whales share lasts an hour or two: one whale tells how another will hunt later, not only at that moment -->
+<!-- Title: [T-2097] What hunting whales share lasts an hour or two: one whale tells how another will hunt later, not only at that moment -->
 Stands alone on `main`. It puts the shared course (#1254), the shared depth (#1257) and the shared click pace (#1978) on one time scale.
 
 ## One claim
 
-- **ID:** NEW. Parents: T-1254, T-1257, T-1522. Related: T-1978, T-2069.
+- **ID:** T-2097. Parents: T-1254, T-1257, T-1522. Related: T-1978, T-2069.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code wrote the plan, scored the test once and tried to break the result. No second person has checked it.
 - **Type:** one planned test and an exploratory comparison, on recordings used before for other questions.
