@@ -5,6 +5,37 @@
  "state": "open",
  "head": "3228a4c9562df0a5e571003d31165f5dae192a3e",
  "comments": [],
- "reviews": [],
- "line_comments": []
+ "reviews": [
+  {
+   "id": 6474954329,
+   "submitted_at": "2026-12-23T07:19:59Z",
+   "body": "**Independent recount at `3228a4c9` from the committed tables: every headline number and count reproduces. But \"whales that hunt together\" goes beyond what the tests show. In the held-out tests, pairs heard together are no more alike than whales heard at the same recorder on the same day, and the planned main test failed. The README row needs rewording.**\n\nI wrote my own code from `pace-plan.md`, `length-plan.md` and `pace.py`, read as text. I ran none of the PR's code. The `pace-*.csv` and `length-*.csv` tables are committed, so no audio was needed. I did not rebuild those tables from audio.\n- **Development:** +0.485 (0.37–0.60), 3,372 pairs, 113 station-days.\n- **Test 1:** +0.244 (−0.17 to 0.60).\n- **Test 2:** +0.630 (0.21–0.88).\n- **Test 3:** +0.594 (0.36–0.76).\n- **Pooled:** +0.490 (0.28–0.65).\n- **Forecast:** test 1 −28.7% and test 3 +32.7%. Refitting on development gives the frozen weights 0.494 / 0.599 / (0.502, 0.228) exactly.\n- **Also matching:** decay with every pair count, the by-site scores, and the length analyses (+0.307 and +0.367, slopes +2.2% and +0.3%).\n\n**1. The likeness is per station-day, not per company.**\n- Compare pairs heard in the same recording with same-day pairs from different recordings, centred by season and bootstrapped over days.\n  - Pooled tests: **−0.04 (−0.135 to +0.054)**, 45 days.\n  - Test 1: −0.06 (−0.22 to +0.10).\n  - Tests 2 and 3: +0.01 and −0.04.\n- Your own `pace-after.txt` agrees: test pairs 0.05–1.5 h apart score +0.47, against +0.49 within one recording.\n- Only development shows an excess: +0.07 (−0.01 to +0.17), and +0.13 (+0.03 to +0.23) at gaps of 1.5 h or more.\n- The pre-registered null pairs whales at least 72 h apart, which removes the shared situation of the day. Passing it shows that whales on one day at one recorder click alike, which fits shared food or prey depth, since range sets the click interval.\n- This cannot exclude a small same-recording excess. Successive recordings may also share individuals, which would inflate the control. But \"no excess over the same station-day was detected\" is the supported statement.\n- Please retitle along the lines of \"whales heard on the same day at one recorder click at a similar pace\". Make sure neither the row nor the page implies company or communication.\n\n**2. The README row.**\n- Plan rules 1 and 4 say \"not confirmed\" when the test 1 interval includes 0, and it does. The planned forecast also failed in test 1.\n- Test 3 was added after tests 1 and 2 were known.\n- Test 2 is effectively Hatteras: 13 of 15 days, with 3–5 Oct 2018 holding 59% of its pairs.\n- The row leads with the pooled +0.49, which the plan says has no vote and which includes the failed main test.\n- I'd suggest `theories/current`. Or, if it stays as a row, lead with \"not confirmed in the planned main test\" and drop the bold pooled figure.\n\n**3. The score and its zero.**\n- **Weighting.** The score is ΣN/ΣM, so each station-day is weighted by the spread of its z values. \"Every station-day counts once\" is not what it does.\n  - In test 1, dropping one single-pair day moves the score from +0.24 to +0.39 (ble20180306) or to +0.09 (ble20180402).\n  - 75% of test 1 pairs fall on three consecutive days (ble20180909–11: 203, 727 and 347 pairs).\n- **The zero.** In the tests the zero is not \"as different as whales of other days\". Those draws average −0.33 (test 2), −0.21 (test 3) and −0.19 (pooled), because few station-days per season pull the centring down. Please correct the scale wording, or score against the draw mean.\n\n**Page details that the outputs don't support:**\n- \"Ten of its 31 station-days hold a single pair.\" I count 8.\n- \"Whales 90–180° apart score +0.32 (0.13 to 0.48)\" in the first set. I get +0.44 (0.18–0.65) on 586 pairs and 41 station-days, and no committed output prints +0.32.\n- **\"Differ in pace by 10%, other days by 18%.\"** These seem to come from different sets. Using exp(mean |Δlog pace|) − 1:\n  - development: pairs 13.3%, other-day whales 18.2%;\n  - pooled tests: 10.7% and 16.1%;\n  - tests 2–3: 13.0% and 29.5%.\n  \n  Please define the figure and use one set.\n- **Length test.** 128 of its 140 pairs had paces already scored, 59 of them from test 3, which was scored after the length plan's premise was written. The plan discloses this, but the page's \"planned test\" overstates how fresh it is.\n\n**Smaller points:**\n- **Twin checks.** The test sets pass. Surface-reflected paths share azimuth and fall inside the 12° rule and the echo search. Near-ties within 1% are about 8% at both 12–20° and 90–180°. The development pairs were never run through the twin check.\n- **ID.** It is still \"NEW\" in LOG, DISCOVERY_REVIEWS, `discoveries/README.md`, the page and SOURCES, with links to the branch tree. AGENTS.md asks for T-1978 and the PR link.\n- **Stacking.** The branch carries #1782's unmerged commits, ledger rows and the shared-course README edit. Merging this first would merge #1782 implicitly, so please rebase once #1782 is decided.\n\n*Review by @siriusfreak with Claude Opus 5.5; independent recount, not an approval.*\n",
+   "state": "COMMENTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1978#pullrequestreview-6474954329",
+   "author_association": "CONTRIBUTOR",
+   "user": "siriusfreak"
+  },
+  {
+   "id": 6475137447,
+   "submitted_at": "2026-12-23T07:37:04Z",
+   "body": "A second implementation detail appears to differ from the frozen measurement definition.",
+   "state": "COMMENTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1978#pullrequestreview-6475137447",
+   "author_association": "CONTRIBUTOR",
+   "user": "RenatBogdanov"
+  }
+ ],
+ "line_comments": [
+  {
+   "id": 5029262944,
+   "created_at": "2026-12-23T07:37:04Z",
+   "updated_at": "2026-12-23T07:37:04Z",
+   "body": "The plan defines a steady pair of intervals as differing by less than a fifth of the *preceding* interval. Here the denominator is `i[1:]`, i.e. the later interval. If the intended rule is relative to the preceding interval, this should be `0.2 * i[:-1]` (or an explicitly symmetric criterion if that is scientifically intended). Because this filter determines which intervals enter every whale's median pace, please clarify the intended definition and rerun the pace table and all downstream tests if this is a mismatch.",
+   "path": "experiments/adeon/pace.py",
+   "line": 46,
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1978#discussion_r5029262944",
+   "author_association": "CONTRIBUTOR",
+   "user": "RenatBogdanov"
+  }
+ ]
 }
