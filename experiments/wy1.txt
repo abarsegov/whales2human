@@ -1,0 +1,44 @@
+check hashes, calendars and movement files 3933 23
+check published own 5R1 [2, 240, 0, 5] [2, 29, 0, 1] True
+check published own 1+1+3 [555, 91, 117, 58] [54, 12, 17, 7] True
+check published own rest [149, 151, 42, 13] [36, 35, 15, 3] True
+check published other 5R1 [3, 242, 1, 22] [2, 25, 1, 7] True
+check published other 1+1+3 [800, 116, 278, 166] [71, 15, 22, 11] True
+check published other rest [434, 250, 95, 103] [68, 38, 15, 10] True
+summary dives original 146 34 38 24 18 21 3 11 6
+audit 5R1, all vs on whale, order shallow down up level
+tag 2015-03-02 sw061b outside 2 24 1 5 2 24 1 5
+tag 2015-03-02 sw061b own 2 40 0 0 2 40 0 0
+tag 2015-03-19 sw078c outside 0 4 0 0 0 4 0 0
+tag 2015-03-19 sw078c own 0 7 0 0 0 7 0 0
+tag 2015-03-26 sw085a outside 0 5 0 0 0 5 0 0
+tag 2015-03-31 sw090a own 0 23 0 0 0 23 0 0
+tag 2015-03-31 sw090b outside 0 19 0 0 0 19 0 0
+tag 2015-03-31 sw090b own 0 3 0 0 0 3 0 0
+tag 2015-04-01 sw091a outside 0 31 0 0 0 31 0 0
+tag 2015-04-01 sw091a own 0 35 0 0 0 35 0 0
+tag 2015-04-01 sw091b outside 0 52 0 0 0 52 0 0
+tag 2015-04-01 sw091b own 0 46 0 0 0 46 0 0
+tag 2015-04-07 sw097a outside 0 23 0 0 0 23 0 0
+tag 2015-04-07 sw097a own 0 10 0 0 0 10 0 0
+tag 2015-04-10 sw100a outside 0 7 0 0 0 7 0 0
+tag 2015-04-10 sw100b outside 1 26 0 0 1 26 0 0
+tag 2015-04-10 sw100b own 0 9 0 0 0 9 0 0
+tag 2014-04-16 sw106a outside 0 8 0 1 0 8 0 0
+tag 2014-04-16 sw106a own 0 7 0 5 0 7 0 0
+tag 2014-04-16 sw106b own 0 7 0 0 0 7 0 0
+tag 2014-04-24 sw114b own 0 7 0 0 0 7 0 0
+tag 2016-04-24 sw115b outside 0 28 0 0 0 28 0 0
+tag 2014-04-29 sw119a own 0 14 0 0 0 14 0 0
+tag 2014-04-29 sw119b own 0 14 0 0 0 14 0 0
+tag 2016-05-12 sw133a outside 0 2 0 0 0 2 0 0
+tag 2016-05-12 sw133a own 0 18 0 0 0 18 0 0
+tag 2016-05-12 sw133b unknown 0 3 0 16 0 3 0 16
+tag 2016-05-13 sw134a outside 0 10 0 0 0 10 0 0
+summary outside all 3 239 1 6 total 249
+summary outside covered 3 239 1 5 total 248
+summary unknown all 0 3 0 16 total 19
+summary unknown covered 0 3 0 16 total 19
+summary own all 2 240 0 5 total 247
+summary own covered 2 240 0 0 total 242
+summary dives explicit 146 34 38 24 18 21 3 11 6
