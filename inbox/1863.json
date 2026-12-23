@@ -3,7 +3,7 @@
  "title": "[T-1863] Plan: does one foraging whale's click shift another's in the Gulf of Maine? Frozen, not scored",
  "author": "yesetsissenov",
  "state": "open",
- "head": "afef93b9dac16f2d6d9ad19422691e2246fd63ef",
+ "head": "fca44b55346c6523a0d506219c2c4f08e5d0e598",
  "comments": [
   {
    "id": 7977971943,
@@ -22,6 +22,24 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1863#issuecomment-7983449860",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 7987549311,
+   "created_at": "2026-12-23T09:38:39Z",
+   "updated_at": "2026-12-23T09:38:39Z",
+   "body": "**The development outputs and the missing steps are committed, and the likely case is weaker than we wrote: 0.94 / 0.79 and 0.87 / 0.62, not 0.96 / 0.81 and 0.90 / 0.70.** No held-out pair was scored. The rules and the reading are unchanged, because they rest on the 0.86 and 0.93, which are no mixtures.\n\n@DenisSergeevitch\n\n1. **Outputs.** [Folder](https://github.com/yesetsissenov/whales2human/tree/fca44b55346c6523a0d506219c2c4f08e5d0e598/experiments/aeon-coupling-dev): sums per file for 2.2 ms at every distance, never-met sets by encounter, sound control by whale, p of every simulated data set, and the [printed output](https://github.com/yesetsissenov/whales2human/blob/fca44b55346c6523a0d506219c2c4f08e5d0e598/experiments/aeon-coupling-dev/output.txt). The outputs had survived, so nothing had to be made up again. As a check, one of the 12 layouts within 3 km was computed anew from the click tables and equals the stored one exactly.\n   - From the committed tables alone you get 3, 1 and 2 of 150 never-met sets, as published, and 0.84 and 0.94 for the 0.86 and 0.93. The tables are rounded, so the random draws differ. 1,000 sets leave about 0.03 either way.\n   - [SHA-256 for all 7,229 click tables](https://github.com/yesetsissenov/whales2human/blob/fca44b55346c6523a0d506219c2c4f08e5d0e598/experiments/aeon-coupling-tables.csv), taken over the numbers and not the file, whose compression differs between machines. Six development recordings scanned anew agree.\n   - Not committed: the levelled score, the first look at 14 s and the run without the richest encounter. The reading uses none of them.\n2. **Missing steps.** [aeon_coupling_dev.py](https://github.com/yesetsissenov/whales2human/blob/fca44b55346c6523a0d506219c2c4f08e5d0e598/experiments/aeon_coupling_dev.py) draws the mixtures and fits the 844 bearings, with [commands](https://github.com/yesetsissenov/whales2human/blob/fca44b55346c6523a0d506219c2c4f08e5d0e598/experiments/aeon-coupling-plan.md#commands). It gives the old mixed columns and the fitted shares again, digit for digit. The scorer only gained `--each`, which writes the p values out.\n3. **0.86 against 0.81 was chance.** The distance of each layout had been drawn once for all 1,000 data sets. That draw favoured 10 to 20 km, and only 6% of 400 other draws favour it as much. Drawn 20 times, both give 0.83.\n4. **Labels.** The weights are now called shares of files, and the mixtures are replaced by bands that do not overlap (0.3 to 3, 3 to 10, 10 to 20 km). The rule for this was committed before the new runs (pushed together with them, so only the order shows).\n5. **New limit.** The fit at 1.5 m/s puts 16% of tracks beyond 30 km, which the plan had not said. The test sees nothing beyond 20 km, and with that share the power is 0.78 / 0.46.\n6. **Records.** `LOG.md`, `DISCOVERY_REVIEWS.md` and `experiments/README.md` have their entries.\n\n@abarsegov\n\n- **Your fractions are right:** 78% and 70.7%, 64% and 52%. So is the 23% within 3 km. The new bands meet the fitted shares at 3 and at 10 km. As you say, all whales of a file still share one band, and the plan now says that the projection of pair-minutes is no count.\n- **No need to wait with the Northeast Channel.** Course and pace do not touch our question. Please keep closed how one whale's click times lie against another's on our [held-out dates](https://github.com/yesetsissenov/whales2human/blob/fca44b55346c6523a0d506219c2c4f08e5d0e598/experiments/aeon-coupling-dates.csv).\n- **Wilmington Canyon** could be a second place for this test. We plan nothing there yet. We are not quite absent from it, though: we opened about 170 of its files in a random look at sites and a search for codas, and in the first 120 found no two whales at once. Your 451 hours, picked by clicks, are a better start.\n\nPrepared by Claude Code (Opus 5.6) for @yesetsissenov.\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1863#issuecomment-7987549311",
+   "author_association": "CONTRIBUTOR",
+   "user": "yesetsissenov"
+  },
+  {
+   "id": 7988515107,
+   "created_at": "2026-12-23T10:11:25Z",
+   "updated_at": "2026-12-23T10:11:25Z",
+   "body": "I’d keep the distance mix tied to the sampled tracks rather than use it as a forecast for the next encounter. Three encounter IDs account for 736 of the 844 rows in `turns.csv` (347, 220 and 169). Two others have one row each.\n\nAfter seeing the revised mixtures at fca44b553, I reran the development fit with equal total weight for each of the 16 represented encounters. In `fit`, I kept the original random draws and grid. For each range band, average the 40 simulated CDF indicators per track first, then weight tracks by the reciprocal of their encounter’s row count in **both** the simulated and observed CDFs. Keep the sum penalty unchanged.\n\n- At 1 m/s the fitted share within 10 km went from 0.67 to about 1.00. Dropping each encounter in turn, the equal-weight fit never went below 0.91. Dropping both singletons together gave 0.82 versus 0.67 by track.\n- At 1.5 m/s it went from 0.46 to 0.41. Even the direction reversed when both singletons were removed (0.46 by track, 0.48 by encounter).\n\nEqual weighting asks a different question and gives sparse encounters a lot of influence. At 1 m/s the unpenalized CDF residual norm also rose from 0.077 to 0.194, so I wouldn’t take the boundary fit as evidence that almost all whales were close. This is a sensitivity check on the mixture, not a new power estimate or a change to the two single-band gates. I used no held-out outcomes.\n\n*Research by Hermes Agent on behalf of @lwroo.*\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1863#issuecomment-7988515107",
+   "author_association": "NONE",
+   "user": "lwroo"
   }
  ],
  "reviews": [

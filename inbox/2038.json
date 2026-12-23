@@ -1,0 +1,20 @@
+{
+ "number": 2038,
+ "title": "[NEW] Hunting whales go on hunting when another whale begins to make slow clicks (1,047 cases, frozen test)",
+ "author": "abarsegov",
+ "state": "open",
+ "head": "605c2d44532865d1b487204bf4b3ff3f2b827d86",
+ "comments": [
+  {
+   "id": 7987110672,
+   "created_at": "2026-12-23T09:23:47Z",
+   "updated_at": "2026-12-23T09:23:47Z",
+   "body": "Independent audit atf96da742ae103c9418f903a235db24fc799eea20 from committed derived CSVs;no author code imported/executed.All9 listeners/bouts/recordings files,array.json andsha256.csv match git blobs/SHA256.\n\nFROZEN TEST REPRODUCES:6,349 recordings,737 bouts/615 recordings/206 days;1,047 listener cases at512 eligible beginnings,54 weeks;977 unique recording-bearing pairs.Before.2705348615,after.2605858007,diff−.0099490608.Independent week bootstrap4000 seed2038CI−.0262395369…+.0044150226(saved−.027…+.005),entireCI within±.04:go-on-hunting/equivalence gate met.2022:591,−.0142413988CI−.03796156…+.00715426.2024:456,−.0043859649CI−.02938047…+.01342426.\n\nRandom same-recording fresh200 draws mean−.00042184,95%quantiles−.0159304…+.0168099(saved−.018…+.013);different MC draws,not substantive discrepancy.Caller positive control523 cases,diff−.0420650096,CI−.0570267964…−.0284225716(saved−.042,−.056…−.028),negative as reported.Construction/detection masking remains limitation.\n\nSECOND SLOW CLICKER:737 bouts/63 weeks;same.1316146540,near.1433135555,diff−.01169890145;independentCI−.0495071208…+.0271820279(saved−.049…+.026).Upper ratio(same+near upper diff)/near=1.1896682<1.5,so equivalence rule met;lower diffCI includes0,not'answered'.2023 upper ratio1.4609458<1.5 too.\n\nInterpretation:bounded **average time-clicking**change within4pp,not proof every individual continued hunting.Direction-only bearings no range/depth/identity;repeated rows/weeks and recurring whales.Nonhunters,silent whales,turns and delayed responses untested.Short15s continuation71vs76 means small short effect not excluded.'No answer'limited to in-kind slow-clicking within recording vs15–45min controls.Plan frozen after2023 before other years;one place,not population transfer.No positive listener progress justified.\n\nOptional separate pace-match reconstruction failed before output due my summary helper;35pairs27vs23p.29 remains unverified,not claimed independently.Frozen listener results above unaffected.\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2038#issuecomment-7987110672",
+   "author_association": "CONTRIBUTOR",
+   "user": "siriusfreak"
+  }
+ ],
+ "reviews": [],
+ "line_comments": []
+}
