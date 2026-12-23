@@ -663,6 +663,19 @@ Every number was reproduced. What had to change is wording, and the pattern is t
 - **What is left for a listener is in the pace of whales that go together,** or it is kinship, size or prey.
 - Branch `claude/opposite-ways`, builds on `claude/shared-reach`, "to open".
 
+### E061 Are companies of whales that swim the same way of one size? (2026-12-23, exploration, **too few, open**)
+
+- If they are, size could make their common pace. BLE 2018-2020 has body length from the clicks for 595 whales in our pairs. Both clearly moving: same way +0.18 (-0.02 to 0.41), 97 pairs, opposite ways -0.02 (-0.17 to 0.14), 41 pairs. With slow whales too +0.17 and +0.20. No answer.
+- The Northeast Channel has three years of whales and `length.py` can read them. That would decide it.
+
+### E062 Same way or opposite ways at stations without distances (2026-12-23, **exploratory after a leak**, clean test frozen in 6e34a87e5 at 13:53 UTC)
+
+- Pace and the way across the line of sight need no distance. ADEON 2017-2019 and three years at the Northeast Channel: **same less opposite ways +0.37 (0.24 to 0.51)**, one recording +0.33 (0.10 to 0.55), both heard at once +0.30 (0.01 to 0.59). Development ADEON 2019-2020 +0.05 (-0.22 to 0.30).
+- **Own mistake:** `--plant` added a planted part to the real paces without shuffling them. Its result (+0.43 where +0.17 was planted) gave the answer away before the plan was committed. **Lesson: a planted check must run on shuffled values, and the plan is committed before any program touches the test set, even to plant.**
+- The advantage of the same way is gone after 1.5 hours, as it would be for one whale that passes by. So only pairs of one recording count as proof.
+- As a guess at the way of a whale it is weak: whales within 5% of each other in pace swim the same way in 65% of pairs, whales a third apart in 57%.
+- **Clean test:** five untracked AEON recorders inside the Gulf of Maine, `experiments/moves-together/gulf-plan.md` in `claude/opposite-ways`. Main measure: two whales of one recording. Click search started 13:52 UTC, about four hours.
+
 ### Upkeep, 2026-12-23: files above 1 MiB
 
 The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a limit of 1 MiB for a file. Seven of our tables in #1782, #1976, #1978, #2022 and #2069 were above it. They are now gzip files. Every score that reads them was run again and is the same. **Run this check on each branch before it is offered.**
