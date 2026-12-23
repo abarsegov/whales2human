@@ -875,6 +875,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **What for:** the weak half of E078, whether the course of a surely different whale foretells inside the Gulf. Also pace (E066, not confirmed there).
 - **Order:** 45 s of every hour are screened, then whales are counted without a look at course or pace, then a plan is frozen with every limit in its text, then the score.
 - **Lesson:** a list that comes out empty is a finding about the list. Look at the folder.
+- **Plan for the common course** within one recording: `experiments/aeon/again-plan.md` on branch `claude/gulf-again`, frozen in 655908d21 at 19:51 UTC, before any whale was tracked. Every limit stands in the text. @ponikarovskii is asked to write a second program from it.
 
 ## Unresolved methodological concerns
 
