@@ -1,0 +1,7 @@
+# PF-04 | Are 49 separate five-minute companion histories even available?
+
+The #2023 author sized 49 companion departures without comparing calls. That exact selection is unavailable. Test a necessary condition for *a new design* requiring 49 nonoverlapping five-minute histories. This does not assume their design requires disjoint histories. Do not load calls.
+
+Start with the ten 2014–15 dates with a unique best daily clock in clocks.txt at 261ee6e13. Use all-day S1645B first fluke times clustered per known ID and day with successive gaps strictly below 120 s as in #2023. Exclude all listed wearers for the day. Remaining IDs are potential companions only. Include even photos taken away from tags or outside recording time. Count the largest possible number of nonoverlapping half-open windows ending at a departure, 300 s primary, 60 and 600 sensitivity. Check earliest finish against a dynamic program. Report totals, largest day deletion, windows with no wearer fluke within ±300 s, and an intentionally loose analysis keeping even wearer photos. As an observation check separately require at least one same-ID non-fluke photograph between 300 and 60 s before that fluke. This is not proof of continuous surface presence.
+
+If the maximum is below 49, no subset of those events can supply 49 separate histories at that duration. Otherwise test recording coverage next. Even disjoint windows can be dependent. No inference about power, silence or departure risk and no comparison of calls against photo times.
