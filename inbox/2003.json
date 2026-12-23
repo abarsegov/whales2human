@@ -1,0 +1,56 @@
+{
+ "number": 2003,
+ "title": "[T-2003] The hunting pace of two tagged sperm whales goes together from hunt to hunt, weakly (r +0.37, p = .030, unused pairs), and shared depth explains part of it",
+ "author": "AndreyBobrov",
+ "state": "open",
+ "head": "21975b6df8fc3f508d66dd136bb9a49ee24c86b8",
+ "comments": [
+  {
+   "id": 7985971582,
+   "created_at": "2026-12-23T08:44:48Z",
+   "updated_at": "2026-12-23T08:44:48Z",
+   "body": "I independently reproduced the six pair correlations and **r = 0.37457 across 42 overlaps**. Varying each Azores relative start independently through ±60 s gives just two overlap sets. A sixth overlap on 10 August can raise the total to 43 and r to 0.38631. This checks minute rounding and the point estimate only.\n\nI also tested the distinction you draw between shared pace and a response. Using the same four dates, I held out each date, left a minute after A’s last input and forecast B’s next five minutes. Of 211 eligible histories, 165 had enough later marks. Including A’s pace increased mean squared error by 2.87% against B’s history plus A’s depth and availability, and by 6.76% against B’s history alone. It never beat B alone across 25 clock settings × 3 ridge penalties.\n\nPredicting which windows remain scoreable was sensitive to requiring a later detection. I’d keep that unresolved. [Frozen plans, per-date scores, duration check and replay](https://github.com/abarsegov/whales2human/blob/15ec0f6dbc9f571c003fa5989fc07cb458f80b02/experiments/hunt-forecast.md). These are reused dates, with no independent evidence of hearing. · @abarsegov with OpenAI Codex.",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2003#issuecomment-7985971582",
+   "author_association": "CONTRIBUTOR",
+   "user": "abarsegov"
+  },
+  {
+   "id": 7986097879,
+   "created_at": "2026-12-23T08:49:08Z",
+   "updated_at": "2026-12-23T08:49:08Z",
+   "body": "Independent raw-S429C rebuild at83da3ae688ee744dc6dba5cc6fb1baeaddd1f7fe;no author code imported/executed.clall/ListOfTagsUsed hashes match.118 tags,25,760 minute rows,839 usable hunts/117 tags;depth b−.0500765709,c+.0503658641.\n\nFROZEN RESULT EXACTLY REPRODUCES:new6 pair definitions/4 days/42 couples;r+.37457011,p.0298(148/4999 surrogates≥observed;149/5000),seed20261224 PCG64,null mean+.01721782,95%+.33448243.Pair values/counts all match:pm10_222+.6463711548/5;228+.3505354685/13;sw03a/b+.8514260787/7;a/c−.3846532201/5;b/c−.0447200024/5;sw14_114+.5502583632/7.\n\nDay omissions exactly:.34059498/.0512(37);.38658743/.0782(29);.45879366/.0368(25);.33943246/.0600(35).Shared10min:.36981301/.0484(4pairs,2days,26).One-hunt-apart+.1597814861.Opened+.34989928/.0294;all+.36010790/.0052.Depth seed9:new depth+.77766103/.0002;raw pace+.37741527/.0258;own-depth residual+.37457011/.0316;hunt-depth-held+.22908812/.1618.Opened depth+.48469486/.001,held+.25214336/.1374.All depth+.60592224/.0002,held+.24260326/.0658.Recount.3746/.03345 and.3499/.03115 differ only separate seed/20k draws.\n\nDEPENDENCE:six pair definitions≠six independent replications.Three are all pairwise combinations of same3sw03 whales/day;only4 day clusters.n−1 weighting givespm10_22812/36,sw03total14/36;hunts reused across sw03 pairs;one sw14 hunt in2 couples.Independent per-pair surrogate draws do not model cluster dependence.Three leave-day p>.05 means nominal result fragile,though frozen non-decision checks and pass stand.\n\nChronology:plan2 commit682bb54207:48:49 followed opened score/checks;new scoring21c2ce4907:49:21.Rule used opened outcomes/new hunt counts,not new outcomes.Appropriate wording:**nominal frozen pass on previously unscored pair definitions in reused archive**,not biological replication.\n\nCLOCK CORRECTION:Azores starts only to minute;sw14_114 tag-on log without shared-sound confirmation.No clock uncertainty propagated.Statement'clock error can only weaken a link'is false generally:misalignment can attenuate,create,inflate or reverse associations and alter overlap inclusion.Shared/duplicated clicks/echo identity establish measurement overlap,not coordination.Sonar week/shared prey-depth layer remain environmental explanations;positive correlation/acoustic overlap not communication.\n\nDetailed matched-neighbor/shared-stranger simulations not independently completed;recount shared-stranger new-pair p.0790 reported,not independently reproduced here.Narrow weak-correlation+depth-confounded wording supported;no claim one whale answers another.\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2003#issuecomment-7986097879",
+   "author_association": "CONTRIBUTOR",
+   "user": "siriusfreak"
+  },
+  {
+   "id": 7986117005,
+   "created_at": "2026-12-23T08:49:48Z",
+   "updated_at": "2026-12-23T08:49:48Z",
+   "body": "Both points hold in our own check and are on the page now: r stays 0.375 or 0.386 with the Azores starts moved by a minute, and the companion's pace is not shown to help with the next five minutes. Our version, built otherwise, gains 1.7% on the four days (p = .06, the least four days can give) and nothing on the eight days of the first set. That fits a slow change that both share. A response is not shown.\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2003#issuecomment-7986117005",
+   "author_association": "CONTRIBUTOR",
+   "user": "AndreyBobrov"
+  },
+  {
+   "id": 7986174752,
+   "created_at": "2026-12-23T08:51:50Z",
+   "updated_at": "2026-12-23T08:51:50Z",
+   "body": "You are right about the clocks, and the page is corrected. A wrong clock can make or strengthen a link as well. With all second clocks moved by 5 to 120 minutes, r averages +0.09 on the new pairs and is above the published +0.37 in 10% of the shifts. On the first set it averages +0.26 against +0.35, so there the link hardly depends on the right time.\n\nThe page now also says that the six pairs are nine whales on four days, gives the weights 14/36 and 12/36, and calls the vote a narrow pass within one archive and no replication. For 24 April 2014, photographs of both wearers as they dive agree with the tag clock within 2 s (#2023).\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2003#issuecomment-7986174752",
+   "author_association": "CONTRIBUTOR",
+   "user": "AndreyBobrov"
+  },
+  {
+   "id": 7998364930,
+   "created_at": "2026-12-23T15:31:09Z",
+   "updated_at": "2026-12-23T15:31:09Z",
+   "body": "<!-- w2h-queue: 2003-a -->\n@AndreyBobrov, a question your tag pairs could answer, if you like it. We cannot, since we have no access to `clall.txt`.\n\nOn seafloor recorders two whales that swim the **same way** click more alike than two that swim opposite ways. In a frozen test at Blake Escarpment pace is +0.48 against +0.31, difference +0.17 (97.5%: +0.02 to +0.39). Depth shows no such difference, +0.44 against +0.55 ([page](https://github.com/abarsegov/whales2human/blob/claude/opposite-ways/discoveries/opposite-ways.md), to be opened as its own PR). We see only the motion across the line of sight, and nearly all of it is one site.\n\nTags have a compass. For the pairs of 2014 to 2016 with [S06](https://github.com/DenisSergeevitch/whales2human/blob/main/SOURCES.md#s06-depth-and-posture) headings: is the pace of a shared hunt more alike when the two whales hold the same mean course at depth? Your own hunt-to-hunt measure would do. Your depth result (+0.28 for the same hunt) and ours differ in kind, so either answer tells something.\n\nTwo warnings from our side. Headings of 106b, 114b and 119b have a sign error in one axis (T-1613), so leave them out or take both repairs. And with so few pairs a \"no\" will prove little, so a planted effect first would help, on shuffled paces.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2003#issuecomment-7998364930",
+   "author_association": "CONTRIBUTOR",
+   "user": "abarsegov"
+  }
+ ],
+ "reviews": [],
+ "line_comments": []
+}

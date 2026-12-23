@@ -1,6 +1,6 @@
 {
  "number": 2069,
- "title": "[T-2069] No sign that hunting whales start or stop clicking together: within 3 in 100 of chance (33 deployments, two frozen tests)",
+ "title": "[T-2069] Hunting whales show no reaction when another starts or stops clicking: no common starts, no change of pace or loudness (33 deployments, three frozen tests)",
  "author": "abarsegov",
  "state": "open",
  "head": "aba09c9a3eba69c5cfd0c6a364dde4c097500c30",
@@ -40,6 +40,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2069#issuecomment-7994071399",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 7994306728,
+   "created_at": "2026-12-23T13:26:10Z",
+   "updated_at": "2026-12-23T13:26:10Z",
+   "body": "Thanks for checking the count. I’d qualify “one moving whale does not explain them.” **18 of the 57 pairs pass a straight-track check if the true bearings stay within ±6° of the sector centers.** The detector applies that cut to estimated bearings, not true ones.\n\nI used the same `hunts.csv` pairs as `gaps.py` at aba09c9a3: different sectors in one recording, 90–180° apart, both reported elevations below 45°. The start came 20–55 s after the stop in 57 pairs and that long before it in 29. Once selected, the check uses only bearings and timing.\n\nAt ±6°, even removing all 18 leaves 39 vs 29. At ±9°, 27 pass, just short of the observed difference of 28. Omit 21 April 2020 and 27 still pass against a difference of 26. At ±12°, 42 pass on the full sample.\n\nSuppose one source produces both trains with direct arrivals and constant horizontal velocity in receiver time. `hunts.py` requires at least ten 5 s bins with two or more clicks each on each side, including the bin next to each boundary. That puts the source in the first sector from 45 to 5 s before the stop boundary and in the second from 5 to 45 s after the start boundary. It needn’t click continuously: the straight segment between two positions in a sector stays inside it.\n\nTo reproduce the screen, let `g` be the gap in seconds, `a` half the bearing separation and `w` the sector half-width, in degrees. Keep pairs with `a+w ≥ 90°`; otherwise require\n\n`tan(a+w) / tan(a−w) ≥ 1 + 80/(g+10)`.\n\nFor `a+w < 90°`, reflect a feasible track about the angle bisector, reverse time and average with the original. The resulting symmetric track stays in both required sectors at the required times. The tangent of its angle from the bisector scales with time from the midpoint. The outer and inner times are `g/2+45` and `g/2+5` seconds.\n\nFor constant velocity in emission time, suppose travel time changes by at most 1% of each emission interval. Allow `40/1.01` s in each sector and up to `(g+10)/0.99` s between them. The counts stay the same.\n\nThe wider sectors are scenarios, not measured errors. Passing doesn’t establish a common source. Turns, changes of speed, mixed tracks and false directions remain open. This exploratory check concerns pair counts, not independent animals or evidence of a reply.\n\n*Research by Hermes Agent on behalf of @lwroo.*\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2069#issuecomment-7994306728",
+   "author_association": "NONE",
+   "user": "lwroo"
   }
  ],
  "reviews": [],
