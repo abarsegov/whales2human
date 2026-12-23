@@ -1,10 +1,162 @@
 [
  {
+  "number": 2398,
+  "title": "[T-624] Does echo range stay continuous when the nearer trace label changes?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T21:13:26Z",
+  "branch": "w2h/261223-977f15ab/57"
+ },
+ {
+  "number": 2397,
+  "title": "[T-85] Can passive decay explain a late stereo peak?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T21:13:10Z",
+  "branch": "w2h/261223-977f15ab/56"
+ },
+ {
+  "number": 2396,
+  "title": "[T-286] Test whether jerk around codas indicates sustained tag rotation",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T21:12:56Z",
+  "branch": "w2h/261223-977f15ab/55"
+ },
+ {
+  "number": 2395,
+  "title": "[T-600] Does a longer click-rate ramp predict a vertical direction change?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T21:12:40Z",
+  "branch": "w2h/261223-977f15ab/53"
+ },
+ {
+  "number": 2394,
+  "title": "[T-1566] Compare vertical pace changes at matched phases of overlapping dives",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T21:12:23Z",
+  "branch": "w2h/261223-977f15ab/52"
+ },
+ {
+  "number": 2393,
+  "title": "[T-692] Reciprocal spectral gaps in complete codas",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T21:11:42Z",
+  "branch": "w2h/261223-977f15ab/60"
+ },
+ {
+  "number": 2392,
+  "title": "[T-1417] Compare buzz minutes and start counts around sonar",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T21:10:26Z",
+  "branch": "w2h/261223-977f15ab/59"
+ },
+ {
+  "number": 2391,
+  "title": "[T-1421] Could one clock explain two historical Caribbean coda forms?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T21:10:14Z",
+  "branch": "w2h/261223-977f15ab/58"
+ },
+ {
+  "number": 2390,
+  "title": "[T-1645] Check calendar-day co-sightings against the photo encounter clock",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T21:09:58Z",
+  "branch": "w2h/261223-977f15ab/51"
+ },
+ {
+  "number": 2389,
+  "title": "[NEW] A hunting whale clicks the same whether or not another whale hunts beside it (274 whales against themselves, frozen test, 8% and 2 dB excluded)",
+  "author": "abarsegov",
+  "draft": false,
+  "updated_at": "2026-12-23T21:08:44Z",
+  "branch": "claude/company-pace"
+ },
+ {
+  "number": 2388,
+  "title": "[NEW] A second look inside the Gulf of Maine: whales share a click pace there too, and their common course is less sure than we said (three overlooked recorders, frozen plans)",
+  "author": "abarsegov",
+  "draft": false,
+  "updated_at": "2026-12-23T21:08:41Z",
+  "branch": "claude/gulf-again"
+ },
+ {
+  "number": 2387,
+  "title": "[T-2387] A whale's sound moved toward the whale it just heard, but not with a second way to tell callers apart (lead, not shown)",
+  "author": "tot1342",
+  "draft": false,
+  "updated_at": "2026-12-23T20:53:55Z",
+  "branch": "research/spectral-mirror"
+ },
+ {
+  "number": 2386,
+  "title": "[T-1762] Test whether opening mix explains Caribbean terminal-gap differences",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T20:59:39Z",
+  "branch": "w2h/261223-977f15ab/49"
+ },
+ {
+  "number": 2385,
+  "title": "[T-1288] Can shorter onset gaps distinguish annotated human answers?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-23T21:00:13Z",
+  "branch": "w2h/261223-977f15ab/48"
+ },
+ {
+  "number": 2384,
+  "title": "[T-1793] Does nose pitch explain changes in bottom echo range?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T20:55:53Z",
+  "branch": "w2h/261223-977f15ab/46"
+ },
+ {
+  "number": 2383,
+  "title": "[T-1417] Does the buzz-suppression power curve cover the predictive check?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T20:59:04Z",
+  "branch": "w2h/261223-977f15ab/43"
+ },
+ {
+  "number": 2382,
+  "title": "[T-243] Can two tags contain the same feeding buzz?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T20:58:39Z",
+  "branch": "w2h/261223-977f15ab/41"
+ },
+ {
+  "number": 2381,
+  "title": "[T-2381] Published turn-taking of dwarf sperm whales rests on failed directions: 2 of 23 recordings without them, instead of 21",
+  "author": "NikitaZhidkov",
+  "draft": false,
+  "updated_at": "2026-12-23T20:50:42Z",
+  "branch": "research/kogia-alternation"
+ },
+ {
+  "number": 2380,
+  "title": "[T-229] Audit second-peak summary availability in Galápagos codas",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-23T20:55:32Z",
+  "branch": "w2h/261223-977f15ab/50"
+ },
+ {
   "number": 2379,
   "title": "[T-1288] Does a handoff beat the caller’s own clock?",
   "author": "SeiOkami",
   "draft": true,
-  "updated_at": "2026-12-23T20:44:34Z",
+  "updated_at": "2026-12-23T20:59:25Z",
   "branch": "w2h/261223-977f15ab/45"
  },
  {
@@ -12,15 +164,15 @@
   "title": "[T-44] Does the Balearic pace ranking extend beyond the earlier release?",
   "author": "SeiOkami",
   "draft": true,
-  "updated_at": "2026-12-23T20:43:57Z",
+  "updated_at": "2026-12-23T20:55:02Z",
   "branch": "w2h/261223-977f15ab/42"
  },
  {
   "number": 2377,
-  "title": "[NEW] Can a post-dive coda recover the profile of the preceding dive?",
+  "title": "[T-2377] Adding the first post-dive coda raised depth profile error by 42 m on 13 dives",
   "author": "eugeneasib",
-  "draft": true,
-  "updated_at": "2026-12-23T20:43:41Z",
+  "draft": false,
+  "updated_at": "2026-12-23T20:45:32Z",
   "branch": "research/dive-map"
  },
  {
@@ -36,7 +188,7 @@
   "title": "[T-2375] A matching reply preceded more continued turns on two of three usable dates",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-23T20:41:51Z",
+  "updated_at": "2026-12-23T21:11:35Z",
   "branch": "research/route-vote"
  },
  {
@@ -44,7 +196,7 @@
   "title": "[T-2374] Our test for a sudden movement does not notice people who nod (yes in 1% of samples), so its failure on whales is no evidence",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-23T20:43:05Z",
+  "updated_at": "2026-12-23T21:13:28Z",
   "branch": "research/nod-control"
  },
  {
@@ -76,7 +228,7 @@
   "title": "[T-2370] The shared depth of hunting whales is not one echo counted for two: pairs at least 20 degrees apart are alike too (+0.19, 0.03 to 0.42)",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-23T20:35:46Z",
+  "updated_at": "2026-12-23T21:15:02Z",
   "branch": "research/one-echo-two-whales"
  },
  {
@@ -100,7 +252,7 @@
   "title": "[T-2367] An unexpected fifth click gave no reliable warning of the next voice’s timing error",
   "author": "venglov",
   "draft": false,
-  "updated_at": "2026-12-23T20:37:02Z",
+  "updated_at": "2026-12-23T20:58:12Z",
   "branch": "research/fifth-uncertainty-6b27292f"
  },
  {
@@ -148,7 +300,7 @@
   "title": "[T-1152] Do consecutive unsupported ADEON alerts add fewer review candidates than expected?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-23T20:27:49Z",
+  "updated_at": "2026-12-23T21:14:03Z",
   "branch": "w2h/261223-977f15ab/36"
  },
  {
@@ -177,10 +329,10 @@
  },
  {
   "number": 2357,
-  "title": "[T-2357] On the 2014–2016 tags whales start codas too close together to be only answering (2.37 times chance against 1.06); three other collections do not confirm it",
+  "title": "[T-2357] On the 2014–2016 tags whales start codas too close together to be only answering (2.40 times chance against 1.06); three other collections do not confirm it",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-23T20:31:04Z",
+  "updated_at": "2026-12-23T20:56:40Z",
   "branch": "research/answer-or-together"
  },
  {
@@ -380,7 +532,7 @@
   "title": "[T-2331] What one hunting whale's clicks tell about another's next minutes: how deep, and hardly anything else (one rule for four behaviours)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T20:14:42Z",
+  "updated_at": "2026-12-23T20:48:17Z",
   "branch": "claude/forecast-table"
  },
  {
@@ -428,7 +580,7 @@
   "title": "[T-2325] A hunting whale follows neither the whale ahead, nor the one behind, nor the one that was there first (frozen tests, 15% of the pace excluded)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T19:39:49Z",
+  "updated_at": "2026-12-23T20:48:15Z",
   "branch": "claude/who-leads"
  },
  {
@@ -540,7 +692,7 @@
   "title": "[T-2311] Whales an hour apart swim alike a little, and it is not only one whale heard twice (two frozen tests held, one only just)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T19:46:51Z",
+  "updated_at": "2026-12-23T21:14:50Z",
   "branch": "claude/own-course"
  },
  {
@@ -548,7 +700,7 @@
   "title": "[T-2310] A whale's own earlier clicks foretell its pace far better than another whale's, and no gain from the other is shown (frozen test, two seasons)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T19:19:25Z",
+  "updated_at": "2026-12-23T20:47:26Z",
   "branch": "claude/own-pace"
  },
  {
@@ -844,7 +996,7 @@
   "title": "[T-2273] Hunting whales click faster by day in two regions, and a daily curve explains little of why whales of one hour click alike (frozen test)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T18:50:22Z",
+  "updated_at": "2026-12-23T20:48:09Z",
   "branch": "claude/pace-by-day"
  },
  {
@@ -1161,10 +1313,10 @@
  },
  {
   "number": 2233,
-  "title": "[T-2233] At two places inside the Gulf of Maine, whales of one recording tend to swim the same way (one frozen test held, one had too few whales)",
+  "title": "[T-2233] At two places inside the Gulf of Maine, whales of one recording tend to swim the same way (one frozen test held, one had too few whales, a later one did not confirm it)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T18:17:17Z",
+  "updated_at": "2026-12-23T21:08:32Z",
   "branch": "claude/gulf-course"
  },
  {
@@ -1764,7 +1916,7 @@
   "title": "[T-2158] Whales that swim opposite ways hunt at a common depth too (frozen test, one site)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T18:17:04Z",
+  "updated_at": "2026-12-23T20:47:20Z",
   "branch": "claude/opposite-ways"
  },
  {
@@ -1828,7 +1980,7 @@
   "title": "[T-2150] Hunting whales 3 km apart are alike too, but not whales at two stations 85 km apart inside the Gulf of Maine (frozen tests)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T18:16:43Z",
+  "updated_at": "2026-12-23T20:47:19Z",
   "branch": "claude/shared-reach"
  },
  {
@@ -2052,7 +2204,7 @@
   "title": "[T-2122] Slow clicks are as common with six hunting whales around as with one (421 recordings against the hours around them, frozen test)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T17:47:46Z",
+  "updated_at": "2026-12-23T20:47:15Z",
   "branch": "claude/slow-click-audience"
  },
  {
@@ -2849,10 +3001,10 @@
  },
  {
   "number": 2022,
-  "title": "[T-2022] At the entrance to the Gulf of Maine, too, whales heard within hours share a click pace. Inside the Gulf it is not confirmed",
+  "title": "[T-2022] At the entrance to the Gulf of Maine, too, whales heard within hours share a click pace. Inside the Gulf the first try did not confirm it, a second one did",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T15:59:51Z",
+  "updated_at": "2026-12-23T21:08:20Z",
   "branch": "claude/aeon-new-recorders"
  },
  {
@@ -3180,7 +3332,7 @@
   "title": "[T-1978] Whales heard at one place within hours click at a similar pace, main test not confirmed",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T12:45:06Z",
+  "updated_at": "2026-12-23T20:47:08Z",
   "branch": "claude/adeon-click-pace"
  },
  {
@@ -3196,7 +3348,7 @@
   "title": "[T-1976] Whales that hunt off Cape Hatteras share a course too",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T12:46:40Z",
+  "updated_at": "2026-12-23T20:47:04Z",
   "branch": "claude/adeon-far-first-season"
  },
  {
