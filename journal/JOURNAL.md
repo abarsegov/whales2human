@@ -696,6 +696,8 @@ Every number was reproduced. What had to change is wording, and the pattern is t
 
 **Also frozen for the inner Gulf, 14:21 UTC (da8ddd548):** `gulf-wide-plan.md` in `claude/shared-reach`. Is the pace of whales at two stations of the Gulf, 85 km apart or more, alike? Development (Northeast Channel and AEON2, 2023-2024): -0.03 (-0.13 to +0.05), one recording +0.39. Prediction: local again.
 
+**And 14:24 UTC (e7de3f6cc):** `experiments/aeon/inner-plan.md` in `claude/aeon-new-recorders` (#2022). Do two whales of one recording share a pace, and a course, at the four inner places? Old recorders together: pace +0.33 (0.24 to 0.43), course +0.09 (-0.00 to +0.21). Prediction: pace held, course not.
+
 ### E065 Does a slow click pace foretell that whales leave? (2026-12-23, plan frozen 14:19 UTC in 17c0c4a98, scored once, **failed, dropped**)
 
 - **Development 2018-2019:** one spread slower, 6% fewer whales in the next three hours (-0.065, -0.123 to -0.010), number now and before, noise and loudness held.
