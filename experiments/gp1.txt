@@ -1,0 +1,44 @@
+clock 0 {'anchors': 228, 'full': 174, 'short': 53, 'terminal': 2, 'overlap': 1}
+clock 1 {'anchors': 228, 'full': 158, 'terminal': 1, 'short': 69, 'overlap': 1}
+check original timeline gaps and matched ticks 127 2656
+support full-fwd pool gaps bins hits Q Qhits 174 3466 166 220 28
+support full-fwd 2018-05-20 gaps bins hits Q Qhits 105 1856 101 142 16
+support full-fwd 2018-05-23 gaps bins hits Q Qhits 69 1610 65 78 12
+support full-rev pool gaps bins hits Q Qhits 158 3305 151 196 18
+support full-rev 2018-05-20 gaps bins hits Q Qhits 92 1756 88 127 14
+support full-rev 2018-05-23 gaps bins hits Q Qhits 66 1549 63 69 4
+support matched-fwd pool gaps bins hits Q Qhits 127 2656 121 173 22
+support matched-fwd 2018-05-20 gaps bins hits Q Qhits 74 1349 71 101 12
+support matched-fwd 2018-05-23 gaps bins hits Q Qhits 53 1307 50 72 10
+support matched-rev pool gaps bins hits Q Qhits 127 2656 121 171 13
+support matched-rev 2018-05-20 gaps bins hits Q Qhits 74 1349 71 102 9
+support matched-rev 2018-05-23 gaps bins hits Q Qhits 53 1307 50 69 4
+selection [('early added', 11), ('early primary', 857), ('scheduled', 18097), ('short', 75), ('wear', 963)]
+gain full-fwd pool Q P D Q-D +0.038762508 +0.070115100 +0.006998153 +0.031764355
+gain full-fwd 2018-05-20 Q P D Q-D +0.035203011 +0.098932601 +0.004024804 +0.031178207
+gain full-fwd 2018-05-23 Q P D Q-D +0.044293419 +0.025337136 +0.011618279 +0.032675140
+gain full-rev pool Q P D Q-D -0.007025226 -0.021945644 +0.003133569 -0.010158796
+gain full-rev 2018-05-20 Q P D Q-D +0.004227884 -0.010860844 -0.002602214 +0.006830097
+gain full-rev 2018-05-23 Q P D Q-D -0.022743857 -0.037429175 +0.011145456 -0.033889313
+gain matched-fwd-all pool Q P D Q-D +0.039437171 +0.041472678 +0.008810662 +0.030626509
+gain matched-fwd-all 2018-05-20 Q P D Q-D +0.041507798 +0.075832503 -0.000672889 +0.042180688
+gain matched-fwd-all 2018-05-23 Q P D Q-D +0.036496880 -0.007318274 +0.022277305 +0.014219575
+gain matched-rev-all pool Q P D Q-D -0.020052882 -0.040669133 +0.003093430 -0.023146312
+gain matched-rev-all 2018-05-20 Q P D Q-D -0.014364915 -0.034406187 -0.005264448 -0.009100467
+gain matched-rev-all 2018-05-23 Q P D Q-D -0.028129796 -0.049562517 +0.014961618 -0.043091413
+contrast all pool forward-reverse swapped discordant bins and hits +0.059490053 +0.060643458 290 29
+contrast all 2018-05-20 forward-reverse swapped discordant bins and hits +0.055872713 +0.045378016 159 15
+contrast all 2018-05-23 forward-reverse swapped discordant bins and hits +0.064626675 +0.082320386 131 14
+deletion all min max 0.02964831662985549 sw143a_Coda_7 0.08144800030452405 sw143a_Coda_3
+decision all support False contrast gates True
+gain matched-fwd-2015-03-02 pool Q P D Q-D +0.049371544 +0.074359682 +0.003625367 +0.045746177
+gain matched-fwd-2015-03-02 2018-05-20 Q P D Q-D +0.046657125 +0.101496010 -0.016937412 +0.063594538
+gain matched-fwd-2015-03-02 2018-05-23 Q P D Q-D +0.053226019 +0.035826097 +0.032824513 +0.020401506
+gain matched-rev-2015-03-02 pool Q P D Q-D +0.006447927 -0.004021732 -0.013011644 +0.019459571
+gain matched-rev-2015-03-02 2018-05-20 Q P D Q-D +0.008008494 -0.004492807 -0.030810826 +0.038819320
+gain matched-rev-2015-03-02 2018-05-23 Q P D Q-D +0.004231921 -0.003352806 +0.012263193 -0.008031272
+contrast 2015-03-02 pool forward-reverse swapped discordant bins and hits +0.042923617 +0.045798881 290 29
+contrast 2015-03-02 2018-05-20 forward-reverse swapped discordant bins and hits +0.038648631 +0.031790149 159 15
+contrast 2015-03-02 2018-05-23 forward-reverse swapped discordant bins and hits +0.048994098 +0.065691280 131 14
+deletion 2015-03-02 min max 0.017772337975907437 sw143a_Coda_7 0.05834566198702791 sw143a_Coda_3
+decision 2015-03-02 support False contrast gates True
