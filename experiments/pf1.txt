@@ -1,0 +1,5 @@
+baseline [6, 1] [5, 0] 2 [-3450, -3451, -3451, -3451, -3451]
+step 0 hour offset 3600 150 opportunities changed 0 fits [5, 0] a before after 0 5 distinct dives 5 runner 2 changed links 0 fixed fits 5 residuals [-3450, -3451, -3451, -3451, -3451]
+step 11.23 hour offset 3600 162 opportunities changed 0 fits [6, 1] a before after 1 5 distinct dives 7 runner 2 changed links 2 fixed fits 0 residuals [-3439, -3439, -3440, -3440, -3440, -3440, -3436]
+step 11.2 hour offset 3600 162 opportunities changed 0 fits [6, 1] a before after 1 5 distinct dives 7 runner 2 changed links 2 fixed fits 0 residuals [-3439, -3439, -3440, -3440, -3440, -3440, -3436]
+step 11.27 hour offset 3600 162 opportunities changed 0 fits [6, 1] a before after 1 5 distinct dives 7 runner 2 changed links 2 fixed fits 0 residuals [-3439, -3439, -3440, -3440, -3440, -3440, -3436]
