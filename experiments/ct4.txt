@@ -1,0 +1,50 @@
+screen clips rows anchors overlap short retained returns 17 399 228 1 53 174 166
+audio sw140a_Coda_15 bins 158 prefix checked True
+audio sw140a_Coda_16 bins 277 prefix checked True
+audio sw140a_Coda_2 bins 303 prefix checked True
+audio sw140a_Coda_3 bins 112 prefix checked True
+audio sw140b_Coda_11 bins 241 prefix checked True
+audio sw140b_Coda_12 bins 270 prefix checked True
+audio sw140b_Coda_13 bins 80 prefix checked True
+audio sw140b_Coda_14 bins 99 prefix checked True
+audio sw140b_Coda_25 bins 316 prefix checked True
+audio sw143a_Coda_1 bins 0 prefix checked False
+audio sw143a_Coda_2 bins 424 prefix checked True
+audio sw143a_Coda_3 bins 282 prefix checked True
+audio sw143a_Coda_4 bins 41 prefix checked True
+audio sw143a_Coda_5 bins 122 prefix checked True
+audio sw143a_Coda_6 bins 140 prefix checked True
+audio sw143a_Coda_7 bins 483 prefix checked True
+audio sw143a_Coda_9 bins 118 prefix checked True
+check prefixes 16 bins 3466
+selection [('early added', 11), ('early primary', 857), ('scheduled', 18097), ('short', 75), ('wear', 963)]
+gain None pooled Q gated audio older 0.038762508 0.034501704 -0.253422605 -0.284170314
+flags pooled Q bins 220 hits 28
+flags pooled gated bins 189 hits 27
+flags pooled audio bins 2600 hits 129
+flags pooled both bins 208 hits 27
+flags pooled removed bins 6 hits 0
+flags pooled added bins 2417 hits 102
+check pooled nats gate, remove, add -0.7072934714235037 0.28882450921903163 -48.08425988090214
+gain None 2018-05-20 Q gated audio older 0.035203011 0.028150054 -0.137964552 -0.191968591
+flags 2018-05-20 Q bins 142 hits 16
+flags 2018-05-20 gated bins 115 hits 15
+flags 2018-05-20 audio bins 1478 hits 81
+flags 2018-05-20 both bins 136 hits 15
+flags 2018-05-20 removed bins 1 hits 0
+flags 2018-05-20 added bins 1364 hits 66
+check 2018-05-20 nats gate, remove, add -0.712348649371334 0.041545638121075174 -16.819120832194944
+gain None 2018-05-23 Q gated audio older 0.044293419 0.044371191 -0.432826658 -0.427437607
+flags 2018-05-23 Q bins 78 hits 12
+flags 2018-05-23 gated bins 74 hits 12
+flags 2018-05-23 audio bins 1122 hits 48
+flags 2018-05-23 both bins 72 hits 12
+flags 2018-05-23 removed bins 5 hits 0
+flags 2018-05-23 added bins 1053 hits 36
+check 2018-05-23 nats gate, remove, add 0.0050551779478302805 0.2472788710979565 -31.265139048707198
+range None audio after deletion -0.3436148531671428 sw140b_Coda_25 -0.2106740842906812 sw143a_Coda_2
+gain 2015-03-02 pooled Q gated audio older 0.043015592 0.039828173 -0.134166214 -0.159154440
+gain 2015-03-02 2018-05-20 Q gated audio older 0.037767997 0.032487778 -0.051398777 -0.092470830
+gain 2015-03-02 2018-05-23 Q gated audio older 0.051169546 0.051234016 -0.262774077 -0.262770512
+range 2015-03-02 audio after deletion -0.20420328001547342 sw140b_Coda_25 -0.1023524006407185 sw143a_Coda_2
+decision main, refit, pass False False False
