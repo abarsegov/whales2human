@@ -30,6 +30,7 @@ It adds one row to the README table. The progress bar is unchanged: a shared hou
 
 0 is no relation, 1 the same. "Certainly another whale" is further away than one could swim at 2 m/s in the time between.
 
+- **Other places, one measure each and without distances:** course at Virginia canyons and Hatteras, pace in the Gulf of Maine and off California. Whales of different recordings up to 1.5 or 2 hours apart are alike everywhere. After six hours to a day it is gone, except at Hatteras in two seasons.
 - **Tried to break it:** echoes excluded by bearing, one constant distance for each whale (+0.18), the three heaviest days left out one by one (+0.18 to +0.19), the same whale heard twice (row three), distance from the recorder taken out.
 - **Weakest points:** one site. The four-way comparison came after the score. Among certainly different whales the same recording scores 0.15 to 0.22 higher than an hour apart, with every interval including 0, so a small part that belongs to the moment is not ruled out.
 - **What would refute it:** at another site with distances, different whales an hour apart that are no more alike than whales of other days.

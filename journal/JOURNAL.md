@@ -565,6 +565,19 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - **Trap:** an hour later the second whale may be the first again. Only partners too far away to be the same animal: course +0.53, depth +0.38, pace +0.28 remain. For these a small part belonging to the moment is possible (+0.15 to +0.22, all intervals with 0).
 - **Rule for later work:** the control for any claim about a neighbour is another whale of the same place an hour earlier or later.
 - Branch `claude/adeon-moves-together`, "to open".
+- **A lead that fell the same day: do close neighbours dive together?** On 2018-2019 pairs less than 15 degrees apart gave +0.42 (0.24 to 0.67) in vertical speed. But at the same distance from each other, under 1 km, pairs further apart in bearing gave +0.09 (-0.04 to 0.25). The bearing from our recorder means nothing to a whale, so this is our measurement and not closeness. **Trap:** keep 15 degrees for anything that uses the surface echo. Test seasons not looked at.
+
+### Reviews of 23 December (five by @siriusfreak, one by @lwroo)
+
+Every number was reproduced. What had to change is wording, and the pattern is the same each time: **we claimed the moment where the data only show the hour, or the whole where only a part was tested.**
+
+- #1977: only the tide of 12.42 h is excluded, about a quarter of the shared velocity or half of the speed. A stray error output with local paths was deleted.
+- #1976: only whales on the same side were tested. A turning recorder and a current of some hours are open. New: likeness by hours at Hatteras and Virginia, up to 2 hours +0.27 to +0.42.
+- #1979: composition and day come first. Rule 2 rests on two crowded encounters.
+- #2022: "neighbours add 4 to 11% error" came from frozen weights, not from neighbours. They add nothing measurable.
+- #2038: an average, not every whale.
+- #1255: whether stray clicks hide a reaction stays open.
+- **Checks before the next push:** search the diff for local paths. Say the unit of every percentage. Ask of each control what it leaves in.
 
 ## Unresolved methodological concerns
 

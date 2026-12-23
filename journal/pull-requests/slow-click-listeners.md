@@ -3,9 +3,9 @@
 
 - **ID:** T-2038. Related: T02 (Andenes slow clicks), T-1439, T-1681.
 - **Owner:** @abarsegov. The slow clicks of this place were found by @yesetsissenov.
-- **Agent:** Claude Code wrote the plan on one year, froze it, scored two other years once and tried to break the result. No second person has checked it.
+- **Agent:** Claude Code wrote the plan on one year, froze it, scored two other years once and tried to break the result. @siriusfreak recounted the test from the tables and got the same verdicts.
 - **Type:** a planned test with a predicted null result, large enough to exclude a sizeable reaction.
-- **After this PR a reader should believe:** at the Northeast Channel, whales that hunt while another whale begins to make slow clicks go on hunting. In the next minute they click as much as before, within 3 points. Nor does another whale answer with slow clicks of its own within the recording. Nor do the hunting whales as a group swim towards the caller or away.
+- **After this PR a reader should believe:** at the Northeast Channel, whales that hunt while another whale begins to make slow clicks go on hunting on average. In the next minute they click as much as before, within 3 points. A single whale may still have reacted. Nor does another whale answer with slow clicks of its own within the recording. Nor do the hunting whales as a group swim towards the caller or away.
 
 It adds a README row. The progress bar is unchanged: no listener that uses the sound was found.
 
