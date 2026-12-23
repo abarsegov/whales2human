@@ -1,0 +1,58 @@
+selection [('early added', 11), ('early primary', 857), ('scheduled', 18097), ('short', 75), ('wear', 963)]
+original A bins hits Qhits overlaps Q-base Q-D [174, 3466, 166, 28, 1] +0.038762508 +0.031764355
+counts 399 7338 within-sheet pairs
+panel pool singles 399 doubles 79401 original [174, 3466, 166, 28, 1] +0.038762508 +0.031764355
+stress pool one n 325 min support 26 min Q-base Q-D +0.028417524 +0.020845714 nonpositive 0 0 failed 0
+witness pool one Q-base [173, 3470, 165, 26, 1] +0.028417524 +0.020845714 (('sw140a_Coda_2', 13),)
+witness pool one Q-D [173, 3470, 165, 26, 1] +0.028417524 +0.020845714 (('sw140a_Coda_2', 13),)
+stress pool two n 52724 min support 24 min Q-base Q-D +0.020100080 +0.012705218 nonpositive 0 0 failed 0
+witness pool two Q-base [172, 3462, 163, 24, 1] +0.020100080 +0.012705218 (('sw140a_Coda_2', 13), ('sw140b_Coda_11', 22))
+witness pool two Q-D [172, 3462, 163, 24, 1] +0.020100080 +0.012705218 (('sw140a_Coda_2', 13), ('sw140b_Coda_11', 22))
+stress pool free1 n 400 min support 26 min Q-base Q-D +0.028417524 +0.020845714 nonpositive 0 0 failed 0
+witness pool free1 Q-base [173, 3470, 165, 26, 1] +0.028417524 +0.020845714 (('sw140a_Coda_2', 13),)
+witness pool free1 Q-D [173, 3470, 165, 26, 1] +0.028417524 +0.020845714 (('sw140a_Coda_2', 13),)
+stress pool free2 n 79801 min support 24 min Q-base Q-D +0.020100080 +0.012705218 nonpositive 0 0 failed 0
+witness pool free2 Q-base [172, 3462, 163, 24, 1] +0.020100080 +0.012705218 (('sw140a_Coda_2', 13), ('sw140b_Coda_11', 22))
+witness pool free2 Q-D [172, 3462, 163, 24, 1] +0.020100080 +0.012705218 (('sw140a_Coda_2', 13), ('sw140b_Coda_11', 22))
+stress pool exchange n 2044 min support 26 min Q-base Q-D +0.024934940 +0.017194632 nonpositive 0 0 failed 0
+witness pool exchange Q-base [174, 3486, 166, 26, 1] +0.024934940 +0.017194632 (('sw140a_Coda_2', 13), ('sw140a_Coda_2', 20))
+witness pool exchange Q-D [174, 3486, 166, 26, 1] +0.024934940 +0.017194632 (('sw140a_Coda_2', 13), ('sw140a_Coda_2', 20))
+distributed pool Q-base reverse 5 [169, 3472, 160, 21, 1] -0.000103833 -0.009205224 [('sw140a_Coda_2', 13), ('sw140b_Coda_11', 22), ('sw140b_Coda_12', 12), ('sw143a_Coda_7', 21), ('sw140b_Coda_25', 25)]
+distributed pool Q-D reverse 4 [170, 3469, 161, 22, 1] +0.006413955 -0.002396590 [('sw140a_Coda_2', 13), ('sw140b_Coda_11', 22), ('sw140b_Coda_12', 12), ('sw143a_Coda_7', 10)]
+panel 2018-05-20 singles 259 doubles 33411 original [105, 1856, 101, 16, 1] +0.035203011 +0.031178207
+stress 2018-05-20 one n 201 min support 14 min Q-base Q-D +0.018098192 +0.013156588 nonpositive 0 0 failed 0
+witness 2018-05-20 one Q-base [104, 1860, 100, 14, 1] +0.018098192 +0.013156588 (('sw140a_Coda_2', 13),)
+witness 2018-05-20 one Q-D [104, 1860, 100, 14, 1] +0.018098192 +0.013156588 (('sw140a_Coda_2', 13),)
+stress 2018-05-20 two n 20158 min support 12 min Q-base Q-D +0.004053478 -0.000540139 nonpositive 0 1 failed 1
+witness 2018-05-20 two Q-base [103, 1852, 98, 12, 1] +0.004053478 -0.000540139 (('sw140a_Coda_2', 13), ('sw140b_Coda_11', 22))
+witness 2018-05-20 two Q-D [103, 1852, 98, 12, 1] +0.004053478 -0.000540139 (('sw140a_Coda_2', 13), ('sw140b_Coda_11', 22))
+stress 2018-05-20 free1 n 260 min support 14 min Q-base Q-D +0.018098192 +0.013156588 nonpositive 0 0 failed 0
+witness 2018-05-20 free1 Q-base [104, 1860, 100, 14, 1] +0.018098192 +0.013156588 (('sw140a_Coda_2', 13),)
+witness 2018-05-20 free1 Q-D [104, 1860, 100, 14, 1] +0.018098192 +0.013156588 (('sw140a_Coda_2', 13),)
+stress 2018-05-20 free2 n 33671 min support 12 min Q-base Q-D +0.004053478 -0.000540139 nonpositive 0 1 failed 1
+witness 2018-05-20 free2 Q-base [103, 1852, 98, 12, 1] +0.004053478 -0.000540139 (('sw140a_Coda_2', 13), ('sw140b_Coda_11', 22))
+witness 2018-05-20 free2 Q-D [103, 1852, 98, 12, 1] +0.004053478 -0.000540139 (('sw140a_Coda_2', 13), ('sw140b_Coda_11', 22))
+stress 2018-05-20 exchange n 1473 min support 14 min Q-base Q-D +0.012476513 +0.007231930 nonpositive 0 0 failed 0
+witness 2018-05-20 exchange Q-base [105, 1876, 101, 14, 1] +0.012476513 +0.007231930 (('sw140a_Coda_2', 13), ('sw140a_Coda_2', 20))
+witness 2018-05-20 exchange Q-D [105, 1876, 101, 14, 1] +0.012476513 +0.007231930 (('sw140a_Coda_2', 13), ('sw140a_Coda_2', 20))
+distributed 2018-05-20 Q-base reverse 3 [102, 1854, 97, 11, 1] -0.008104644 -0.013986552 [('sw140a_Coda_2', 13), ('sw140b_Coda_11', 22), ('sw140b_Coda_12', 12)]
+distributed 2018-05-20 6 already reversible within two
+panel 2018-05-23 singles 140 doubles 9730 original [69, 1610, 65, 12, 0] +0.044293419 +0.032675140
+stress 2018-05-23 one n 125 min support 11 min Q-base Q-D +0.028073273 +0.015169446 nonpositive 0 0 failed 0
+witness 2018-05-23 one Q-base [68, 1615, 64, 11, 0] +0.028073273 +0.015853757 (('sw143a_Coda_7', 21),)
+witness 2018-05-23 one Q-D [68, 1615, 64, 11, 0] +0.028418707 +0.015169446 (('sw143a_Coda_7', 10),)
+stress 2018-05-23 two n 7767 min support 10 min Q-base Q-D +0.011727358 -0.002136388 nonpositive 0 2 failed 2
+witness 2018-05-23 two Q-base [67, 1620, 63, 10, 0] +0.011727358 -0.002136388 (('sw143a_Coda_7', 10), ('sw143a_Coda_7', 21))
+witness 2018-05-23 two Q-D [67, 1620, 63, 10, 0] +0.011727358 -0.002136388 (('sw143a_Coda_7', 10), ('sw143a_Coda_7', 21))
+stress 2018-05-23 free1 n 141 min support 11 min Q-base Q-D +0.028073273 +0.015169446 nonpositive 0 0 failed 0
+witness 2018-05-23 free1 Q-base [68, 1615, 64, 11, 0] +0.028073273 +0.015853757 (('sw143a_Coda_7', 21),)
+witness 2018-05-23 free1 Q-D [68, 1615, 64, 11, 0] +0.028418707 +0.015169446 (('sw143a_Coda_7', 10),)
+stress 2018-05-23 free2 n 9871 min support 10 min Q-base Q-D +0.011727358 -0.002136388 nonpositive 0 2 failed 2
+witness 2018-05-23 free2 Q-base [67, 1620, 63, 10, 0] +0.011727358 -0.002136388 (('sw143a_Coda_7', 10), ('sw143a_Coda_7', 21))
+witness 2018-05-23 free2 Q-D [67, 1620, 63, 10, 0] +0.011727358 -0.002136388 (('sw143a_Coda_7', 10), ('sw143a_Coda_7', 21))
+stress 2018-05-23 exchange n 572 min support 10 min Q-base Q-D +0.014759088 +0.002172721 nonpositive 0 0 failed 0
+witness 2018-05-23 exchange Q-base [69, 1610, 65, 10, 0] +0.014759088 +0.002846504 (('sw143a_Coda_7', 21), ('sw143a_Coda_7', 45))
+witness 2018-05-23 exchange Q-D [69, 1610, 65, 10, 0] +0.015099207 +0.002172721 (('sw143a_Coda_7', 10), ('sw143a_Coda_7', 45))
+distributed 2018-05-23 Q-base reverse 4 [65, 1624, 61, 9, 0] -0.007354655 -0.022854378 [('sw143a_Coda_7', 21), ('sw143a_Coda_2', 5), ('sw143a_Coda_5', 7), ('sw143a_Coda_3', 14)]
+distributed 2018-05-23 6 already reversible within two
+check all minima and distributed witnesses agree with CT-01 features
