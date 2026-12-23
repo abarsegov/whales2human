@@ -1,0 +1,47 @@
+<!-- Title: [NEW] Whales that hunt together click at a similar pace -->
+Uses the whale tracks of #1782 and contains its commits. Best reviewed after #1782.
+
+## One claim
+
+- **ID:** NEW. Related: T-1254, T-1257, T-1646.
+- **Owner:** @abarsegov
+- **Agent:** Claude Code found the pattern, wrote the plans, scored each test once and tried to break the result. No second person has checked it.
+- **Type:** new finding with three planned tests on recordings whose paces nobody had compared.
+- **After this PR a reader should believe:** sperm whales that hunt at the same time click at a similar pace, and the likeness fades within a day. Two planned tests at four sites held. The main one, at Blake Escarpment, did not confirm it.
+
+It adds a row to the README table. The progress bar is unchanged, because a common pace is a shared situation and no evidence that one whale listens to another.
+
+## Evidence
+
+- **Prediction:** the clicks of one whale tell how fast another whale near it will click.
+- **Plan:** `experiments/adeon/pace-plan.md`, commit 1242d8c60, before the paces of 2017-2018 were compared. Test 3 was added after tests 1 and 2 were known, commit fb0869023, before its own paces were compared.
+- **Measure:** likeness of the interval between clicks, 1 for equal pace, 0 for as different as whales of other days. Every station-day counts once.
+
+| Recordings | Score | Pairs, station-days | |
+| --- | --- | --- | --- |
+| 2018-2020, where we found it | +0.49 (0.37 to 0.60) | 3,372 on 113 | |
+| Test 1, Blake Escarpment | +0.24 (-0.17 to 0.60) | 1,693 on 31 | **not confirmed** |
+| Test 2, Hatteras and Jacksonville | +0.63 (0.21 to 0.88) | 54 on 15 | held |
+| Test 3, Savannah Deep and Wilmington | +0.59 (0.36 to 0.76) | 160 on 30 | held |
+| Three tests together, no vote | +0.49 (0.28 to 0.65) | 1,907 on 76 | |
+
+- **The planned forecast failed** in test 1: 29% more squared error than the mean of the season. In test 3 it removed 33%.
+- **Tried to break it, after the scores:** no whale is counted twice, neither as an echo nor as a split train. Noise, loudness, missed clicks, time of day and time of year each leave +0.36 to +0.48.
+- **How long:** +0.49 in the same recording, +0.23 to +0.32 between 1.5 and 6 hours, near zero after a day, in both sets of recordings.
+- **Weakest points:** the main test. Size or food can explain a common pace. Whales at a similar depth are most alike, which speaks for food, but that was seen before it was tested.
+- **Sources:** SADEON in SOURCES.md. No audio included.
+- **Replay:** `experiments/README.md#shared-click-pace`, three minutes from the tables. No manual step.
+
+## Before requesting review
+
+- [x] I linked this PR and its owner in LOG.md and updated the open track.
+- [x] I added a dated entry in DISCOVERY_REVIEWS.md with this PR link.
+- [x] I checked the README discovery table and edited it only if a finding changed.
+- [x] I updated the SOURCES.md use log and checked researcher credit, even for reused inputs.
+- [x] I kept earlier results and linked any correction or failed theory.
+- [x] I checked that no private, sensitive or unlicensed files are in the diff.
+
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv

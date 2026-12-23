@@ -17,3 +17,4 @@ When a text file differs from the pull request, [`tools/post_office.py`](tools/p
 | [#1782](https://github.com/DenisSergeevitch/whales2human/pull/1782) | Hunting whales sharing a course: not confirmed at four other sites | `claude/adeon-far-bearings` | [shared-course-elsewhere.md](pull-requests/shared-course-elsewhere.md) | open, not reviewed yet, stands alone |
 | to open | Whales that hunt off Cape Hatteras share a course too | `claude/adeon-far-first-season` | [shared-course-hatteras.md](pull-requests/shared-course-hatteras.md) | new, contains the commits of #1782 |
 | to open | A regular tide does not carry hunting whales on their common course | `claude/adeon-regular-tide` | [tide-carries-whales.md](pull-requests/tide-carries-whales.md) | new, stands alone |
+| to open | Whales that hunt together click at a similar pace | `claude/adeon-click-pace` | [shared-pace.md](pull-requests/shared-pace.md) | new, contains the commits of #1782 |

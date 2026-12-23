@@ -21,8 +21,9 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   - **Not confirmed:** the two-minute forecast from neighbours (E011 corrected, 4.8%, -0.3 to 8.2) and a drift towards their depth (failed in E017).
   - **What a neighbour tells about a whale's next two minutes is the course that whales there had already kept** (E017, post hoc). Partial r +0.10 (0.05 to 0.16) beyond the older whales, +0.01 (-0.03 to 0.06) beyond one course pooled from them and the neighbours.
   - A current is too weak to give this course in 2017-2018 and an unlikely cause in 2019-2020 (E023). A regular tide is ruled out as the main cause (E033).
+  - **Whales that hunt together click at a similar pace** (E035), for hours and not days. Two of three planned tests held, the main one did not confirm it. Size or the same food may explain it.
   - Dive starts and silences: no sign that one whale's sets off another's, but the test is weak (E022, corrected in E030, inconclusive).
-  - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613 and #1614. Open: #1782 (E031). Waiting to be opened: the tide (E033) and Hatteras (E032).
+  - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613 and #1614. Open: #1782 (E031). Waiting to be opened: the tide (E033), Hatteras (E032) and the common pace (E035).
   - Reactions to single clicks and pauses: none seen, but the test is blunt (E007 corrected, inconclusive). Nor do whales come nearer after a neighbour's pause (E034, inconclusive, over three seasons less than about 0.03 m/s).
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
 
@@ -386,6 +387,17 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - Not checked: that a pause is a buzz. Too faint for the recorder.
 - Not a discovery, so no pull request. Branch `claude/adeon-approach`, [plan and outcome](https://github.com/abarsegov/whales2human/blob/claude/adeon-approach/experiments/adeon/approach-plan.md), a comment on #1710 is queued.
 
+### E035 Do whales that hunt together click at a similar pace? (2026-12-23, **new finding, two of three planned tests held**)
+
+- **First look, no result:** two whales do not pause in the same minutes (E034 cue). r between -0.02 and +0.02 at lags of 0 to 4 minutes, 2,243 pairs, development seasons only. This answers the open hint of T-1710 with many more whales, but it was not planned.
+- **Then the pace itself.** At BLE 2018-2020 two whales of one recording are alike (r +0.27), whales more than three days apart are not (-0.01).
+- Measure without distances, development on six recorders: +0.49 (0.37 to 0.60). An early version gave +0.62 but +0.17 for strangers, because lone whales click more slowly. Corrected before the plan.
+- Plan frozen 03:14 UTC in 1242d8c60. **Test 1, BLE 2017-2018: +0.24 (-0.17 to 0.60), not confirmed.** Test 2, HAT and JAX: +0.63 (0.21 to 0.88), held. Forecast in test 1 failed (-28.7%).
+- Test 3 added after that, frozen 03:17 UTC in fb0869023, SAV and WIL: **+0.59 (0.36 to 0.76), held.** No fourth test. Three tests together +0.49 (0.28 to 0.65).
+- It fades within a day. No echoes, no split trains. Whales at a similar depth are most alike, in both BLE sets (+0.58 and +0.57, against +0.34 and +0.28 more than 200 m apart).
+- A lesson: counting every station-day once gives ten days with a single pair as much weight as the day with 727. Test 1 lost its power there. The next plan should limit the weight of very small days.
+- Branch `claude/adeon-click-pace`, [page](https://github.com/abarsegov/whales2human/blob/claude/adeon-click-pace/discoveries/shared-pace.md), pull request text ready.
+
 ### Housekeeping (2026-12-22)
 
 - Pull requests opened by a local session of @abarsegov on 2026-12-22: #1254 shared course, #1255 neighbour clicks, #1256 side by side, #1257 shared depth. The fifth, group keeps its course, is marked "to open".
@@ -412,5 +424,6 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 
 1. **Before a new question is chosen:** read issue #1062 (data requests, ongoing research) and the open pull requests. The project asks for this since 2026-12-22, 22:01 UTC. This agent cannot read issues of the main repository itself, so the post office now brings both into `claude/inbox` (`issue-1062.json`, `open-pulls.json`).
 2. **The sound itself.** First try done (E034, pauses and approach). So far else only positions were used. Does the kind of sound (buzz, slow clicks, coda) of a neighbour go with a change that the common course does not explain?
-3. **Does a whale restore its spacing when a neighbour drifts?** Underpowered with one lander: range noise is about twice the effect (E013).
-4. The 1969 report on currents near the Bahamas array (SAUTEC) is known only from its abstract. The archive refuses automated downloads.
+3. **Why a common pace?** Read body length from the pulses inside the clicks of the same whales (E035). If size explains it, whales of one company are of one length and the likeness goes away once length is taken out.
+4. **Does a whale restore its spacing when a neighbour drifts?** Underpowered with one lander: range noise is about twice the effect (E013).
+5. The 1969 report on currents near the Bahamas array (SAUTEC) is known only from its abstract. The archive refuses automated downloads.
