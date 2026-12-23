@@ -1,0 +1,20 @@
+speed scenario km fitted one_whale both just_one difference_pp exact_marginal
+1.0 written 3 0.100000 0.226667 0.128148 0.197037 12.666667 17/75
+bounds from stated single-track share 1.0 3 0.0 0.1
+1.0 written 10 0.670000 0.780000 0.706667 0.146667 11.000000 39/50
+bounds from stated single-track share 1.0 10 0.34 0.67
+1.0 far-only-change 3 0.100000 0.226667 0.128148 0.197037 12.666667 17/75
+1.0 far-only-change 10 0.670000 0.670000 0.670000 0.000000 0.000000 67/100
+1.0 disjoint 3 0.100000 0.100000 0.100000 0.000000 0.000000 1/10
+1.0 disjoint 10 0.670000 0.670000 0.670000 0.000000 0.000000 67/100
+1.5 written 3 0.030000 0.125556 0.051235 0.148642 9.555556 113/900
+bounds from stated single-track share 1.5 3 0.0 0.03
+1.5 written 10 0.460000 0.640000 0.520000 0.240000 18.000000 16/25
+bounds from stated single-track share 1.5 10 0.0 0.46
+1.5 far-only-change 3 0.030000 0.125556 0.051235 0.148642 9.555556 113/900
+1.5 far-only-change 10 0.460000 0.460000 0.460000 0.000000 0.000000 23/50
+1.5 disjoint 3 0.030000 0.030000 0.030000 0.000000 0.000000 3/100
+1.5 disjoint 10 0.460000 0.460000 0.460000 0.000000 0.000000 23/50
+check maximum simulation error 0.000717
+detour upper when B <= 10 km 13.386881 s
+decision at least five percentage points at both speeds True
