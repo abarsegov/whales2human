@@ -420,6 +420,14 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - **Not a reflection:** in development the spacing does not go with angle, distance or depth, and is the same on the four hydrophones.
 - **Lesson:** the file lists of AMAR509 and AMAR504 were empty in the working folder and two recorders were silently skipped at first. Noticed before scoring by counting the output. Always compare the number of recordings read with the number asked for.
 
+### E037 Common pace and size in another ocean (2026-12-23, started 03:58 UTC, plan frozen 04:12 UTC in 6f51f150c)
+
+- **Question:** does the common pace of E035 hold on NOAA's drifting buoys off California (PASCAL 2016, CCES 2018), and is it size? The buoys of E020 are no use for depth, but pace needs only that whales come from different angles.
+- **Others:** T-1429 (@meowfield) tested changes of pace within seconds there and found nothing. T-1507 (@yesetsissenov) searched codas. Their random split of encounters is used, 177 files for development, 874 held out.
+- **Development:** +0.81 (0.50 to 0.96), 92 pairs, 6 encounters. Pulse spacing is much clearer than on ADEON (30% of whales, 2.5 to 9 ms). Large males click every 0.8 s in one encounter and every 1.7 s in another.
+- **Caught before the plan:** the echo filter looked only 2.6 s back. In 4 km of water a bottom echo can come after 5 s and would copy the pace. Now 6 s.
+- Branch `claude/pacific-pace`, stands alone.
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).
