@@ -1,0 +1,160 @@
+check roster, joined pairs, linked rows, deletions, changed positions 19 12 22 138 [(1918, 3), (1918, 4), (1918, 5)]
+support pipeline {'adjacent': 3910, 'timed': 1175, 'measured': 773, 'FF': 209, 'FX': 190}
+audit arm n distinct always-distinct at-least-1784/1785
+summary primary FF 128 2 2 1
+local sw085a FF 13 2 2 1
+local sw085a002_9376 FF 1 0 0 0
+local sw085a003_20590 FF 0 0 0 0
+summary primary FX 118 95 93 34
+local sw085a FX 13 7 7 3
+local sw085a002_9376 FX 3 1 1 0
+local sw085a003_20590 FX 2 2 2 2
+tag primary 01-04-2015 sw091a FF 5 0 0 0
+tag primary 01-04-2015 sw091b FF 4 0 0 0
+tag primary 01-04-2015 sw091a FX 13 9 9 5
+tag primary 01-04-2015 sw091b FX 20 15 15 0
+date primary 01-04-2015 0.000000 0.721154 +0.721154
+tag primary 02-03-2015 sw061b FF 12 0 0 0
+tag primary 02-03-2015 sw061b FX 4 4 4 4
+date primary 02-03-2015 0.000000 1.000000 +1.000000
+tag primary 02-מרץ-2015 sw061b FF 10 0 0 0
+tag primary 02-מרץ-2015 sw061b FX 20 14 13 9
+date primary 02-מרץ-2015 0.000000 0.650000 +0.650000
+tag primary 07-04-2015 sw097a FF 1 0 0 0
+tag primary 07-04-2015 sw097a FX 5 5 5 0
+date primary 07-04-2015 0.000000 1.000000 +1.000000
+tag primary 10-04-2015 sw100a FF 2 0 0 0
+tag primary 10-04-2015 sw100b FF 1 0 0 0
+tag primary 10-04-2015 sw100a FX 3 3 3 1
+tag primary 10-04-2015 sw100b FX 7 5 5 0
+date primary 10-04-2015 0.000000 0.857143 +0.857143
+tag primary 12-05-2016 sw133a FF 6 0 0 0
+tag primary 13-05-2016 sw134a FF 1 0 0 0
+tag primary 16-04-2014 sw106a FF 3 0 0 0
+tag primary 16-04-2014 sw106b FF 1 0 0 0
+tag primary 19-03-2015 sw078a FF 4 0 0 0
+tag primary 19-03-2015 sw078a FX 5 5 5 3
+date primary 19-03-2015 0.000000 1.000000 +1.000000
+tag primary 19-מרץ-2015 sw078c FF 4 0 0 0
+tag primary 24-04-2014 sw114b FF 5 0 0 0
+tag primary 24-04-2014 sw114b FX 3 3 3 3
+date primary 24-04-2014 0.000000 1.000000 +1.000000
+tag primary 26-מרץ-2015 sw085a FF 13 2 2 1
+tag primary 26-מרץ-2015 sw085a FX 13 7 7 3
+date primary 26-מרץ-2015 0.153846 0.538462 +0.384615
+tag primary 29-04-2014 sw119a FF 20 0 0 0
+tag primary 29-04-2014 sw119b FF 19 0 0 0
+tag primary 29-04-2014 sw119a FX 3 3 2 1
+tag primary 29-04-2014 sw119b FX 2 2 2 2
+date primary 29-04-2014 0.000000 0.833333 +0.833333
+tag primary 31-03-2015 sw090b FF 3 0 0 0
+tag primary 31-03-2015 sw090b FX 6 6 6 2
+date primary 31-03-2015 0.000000 1.000000 +1.000000
+tag primary 31-מרץ-2015 sw090a FF 14 0 0 0
+tag primary 31-מרץ-2015 sw090a FX 14 14 14 1
+date primary 31-מרץ-2015 0.000000 1.000000 +1.000000
+support paired primary 11 113 118 positive 11
+summary difference and omissions primary +0.858750 +0.844625 +0.906163
+decision primary same-credit counterexample True role contrast informative
+summary shared FF 209 5 5 1
+summary shared FX 190 158 154 55
+tag shared 01-04-2015 sw091a FF 8 0 0 0
+tag shared 01-04-2015 sw091b FF 9 0 0 0
+tag shared 01-04-2015 sw091a FX 25 17 16 9
+tag shared 01-04-2015 sw091b FX 33 27 27 0
+date shared 01-04-2015 0.000000 0.729091 +0.729091
+tag shared 02-03-2015 sw061b FF 19 0 0 0
+tag shared 02-03-2015 sw061b FX 9 9 9 8
+date shared 02-03-2015 0.000000 1.000000 +1.000000
+tag shared 02-מרץ-2015 sw061b FF 14 0 0 0
+tag shared 02-מרץ-2015 sw061b FX 27 19 18 11
+date shared 02-מרץ-2015 0.000000 0.666667 +0.666667
+tag shared 07-04-2015 sw097a FF 1 0 0 0
+tag shared 07-04-2015 sw097a FX 9 9 9 0
+date shared 07-04-2015 0.000000 1.000000 +1.000000
+tag shared 10-04-2015 sw100a FF 3 0 0 0
+tag shared 10-04-2015 sw100b FF 2 0 0 0
+tag shared 10-04-2015 sw100a FX 4 4 4 1
+tag shared 10-04-2015 sw100b FX 9 6 6 0
+date shared 10-04-2015 0.000000 0.833333 +0.833333
+tag shared 12-05-2016 sw133a FF 10 0 0 0
+tag shared 12-05-2016 sw133a FX 1 1 1 0
+date shared 12-05-2016 0.000000 1.000000 +1.000000
+tag shared 13-05-2016 sw134a FF 1 0 0 0
+tag shared 16-04-2014 sw106a FF 5 0 0 0
+tag shared 16-04-2014 sw106b FF 1 0 0 0
+tag shared 19-03-2015 sw078a FF 6 0 0 0
+tag shared 19-03-2015 sw078a FX 11 11 11 7
+date shared 19-03-2015 0.000000 1.000000 +1.000000
+tag shared 19-מרץ-2015 sw078c FF 6 0 0 0
+tag shared 19-מרץ-2015 sw078c FX 1 1 1 1
+date shared 19-מרץ-2015 0.000000 1.000000 +1.000000
+tag shared 24-04-2014 sw114b FF 7 0 0 0
+tag shared 24-04-2014 sw114b FX 6 6 6 6
+date shared 24-04-2014 0.000000 1.000000 +1.000000
+tag shared 26-מרץ-2015 sw085a FF 20 2 2 1
+tag shared 26-מרץ-2015 sw085a FX 19 12 12 3
+date shared 26-מרץ-2015 0.100000 0.631579 +0.531579
+tag shared 29-04-2014 sw119a FF 36 3 3 0
+tag shared 29-04-2014 sw119b FF 35 0 0 0
+tag shared 29-04-2014 sw119a FX 5 5 3 2
+tag shared 29-04-2014 sw119b FX 3 3 3 3
+date shared 29-04-2014 0.041667 0.800000 +0.758333
+tag shared 31-03-2015 sw090b FF 5 0 0 0
+tag shared 31-03-2015 sw090b FX 9 9 9 3
+date shared 31-03-2015 0.000000 1.000000 +1.000000
+tag shared 31-מרץ-2015 sw090a FF 21 0 0 0
+tag shared 31-מרץ-2015 sw090a FX 19 19 19 1
+date shared 31-מרץ-2015 0.000000 1.000000 +1.000000
+support paired shared 13 202 190 positive 13
+summary difference and omissions shared +0.886077 +0.876584 +0.915619
+decision shared same-credit counterexample True role contrast informative
+summary outside-recordings FF 127 2 2 1
+summary outside-recordings FX 113 92 90 32
+tag outside-recordings 01-04-2015 sw091a FF 5 0 0 0
+tag outside-recordings 01-04-2015 sw091b FF 4 0 0 0
+tag outside-recordings 01-04-2015 sw091a FX 13 9 9 5
+tag outside-recordings 01-04-2015 sw091b FX 20 15 15 0
+date outside-recordings 01-04-2015 0.000000 0.721154 +0.721154
+tag outside-recordings 02-03-2015 sw061b FF 12 0 0 0
+tag outside-recordings 02-03-2015 sw061b FX 4 4 4 4
+date outside-recordings 02-03-2015 0.000000 1.000000 +1.000000
+tag outside-recordings 02-מרץ-2015 sw061b FF 10 0 0 0
+tag outside-recordings 02-מרץ-2015 sw061b FX 20 14 13 9
+date outside-recordings 02-מרץ-2015 0.000000 0.650000 +0.650000
+tag outside-recordings 07-04-2015 sw097a FF 1 0 0 0
+tag outside-recordings 07-04-2015 sw097a FX 5 5 5 0
+date outside-recordings 07-04-2015 0.000000 1.000000 +1.000000
+tag outside-recordings 10-04-2015 sw100a FF 2 0 0 0
+tag outside-recordings 10-04-2015 sw100b FF 1 0 0 0
+tag outside-recordings 10-04-2015 sw100a FX 3 3 3 1
+tag outside-recordings 10-04-2015 sw100b FX 7 5 5 0
+date outside-recordings 10-04-2015 0.000000 0.857143 +0.857143
+tag outside-recordings 12-05-2016 sw133a FF 6 0 0 0
+tag outside-recordings 13-05-2016 sw134a FF 1 0 0 0
+tag outside-recordings 16-04-2014 sw106a FF 3 0 0 0
+tag outside-recordings 16-04-2014 sw106b FF 1 0 0 0
+tag outside-recordings 19-03-2015 sw078a FF 4 0 0 0
+tag outside-recordings 19-03-2015 sw078a FX 5 5 5 3
+date outside-recordings 19-03-2015 0.000000 1.000000 +1.000000
+tag outside-recordings 19-מרץ-2015 sw078c FF 4 0 0 0
+tag outside-recordings 24-04-2014 sw114b FF 5 0 0 0
+tag outside-recordings 24-04-2014 sw114b FX 3 3 3 3
+date outside-recordings 24-04-2014 0.000000 1.000000 +1.000000
+tag outside-recordings 26-מרץ-2015 sw085a FF 12 2 2 1
+tag outside-recordings 26-מרץ-2015 sw085a FX 8 4 4 1
+date outside-recordings 26-מרץ-2015 0.166667 0.500000 +0.333333
+tag outside-recordings 29-04-2014 sw119a FF 20 0 0 0
+tag outside-recordings 29-04-2014 sw119b FF 19 0 0 0
+tag outside-recordings 29-04-2014 sw119a FX 3 3 2 1
+tag outside-recordings 29-04-2014 sw119b FX 2 2 2 2
+date outside-recordings 29-04-2014 0.000000 0.833333 +0.833333
+tag outside-recordings 31-03-2015 sw090b FF 3 0 0 0
+tag outside-recordings 31-03-2015 sw090b FX 6 6 6 2
+date outside-recordings 31-03-2015 0.000000 1.000000 +1.000000
+tag outside-recordings 31-מרץ-2015 sw090a FF 14 0 0 0
+tag outside-recordings 31-מרץ-2015 sw090a FX 14 14 14 1
+date outside-recordings 31-מרץ-2015 0.000000 1.000000 +1.000000
+support paired outside-recordings 11 112 113 positive 11
+summary difference and omissions outside-recordings +0.854088 +0.839496 +0.906163
+decision outside-recordings same-credit counterexample True role contrast informative
