@@ -1,0 +1,4 @@
+test · 3680 station-hours with whales, 733 blocks of two days
+  planted +0.00: forward +0.001, below 0 in 3%; forward less backward +0.001, below 0 in 5% of 100 runs
+  planted -0.03: forward -0.029, below 0 in 87%; forward less backward -0.029, below 0 in 50% of 100 runs
+  planted -0.06: forward -0.059, below 0 in 100%; forward less backward -0.059, below 0 in 100% of 100 runs

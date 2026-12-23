@@ -1,0 +1,25 @@
+test · 3680 station-hours with whales, 733 blocks of two days
+  2017-2018/ble/AMAR501          113
+  2017-2018/ble/AMAR508          192
+  2017-2018/chb/AMAR493          2
+  2017-2018/hat/AMAR381          84
+  2017-2018/hat/AMAR509          40
+  2017-2018/jax/AMAR494          6
+  2017-2018/jax/AMAR504          6
+  2017-2018/sav/AMAR505          24
+  2017-2018/sav/AMAR510          29
+  2017-2018/wil/AMAR379          61
+  2017-2018/wil/AMAR511          40
+  2019-2020/ble/AMAR384          59
+  2019-2020/ble/AMAR705          275
+  2019-2020/chb/AMAR706          16
+  2019-2020/hat/AMAR378          186
+  2019-2020/jax/AMAR495          62
+  2019-2020/sav/AMAR679          55
+  2019-2020/vac/AMAR510          251
+  2019-2020/wil/AMAR532          36
+  2020-2025/aeon1-nec/AMAR370    519
+  2020-2025/aeon1-nec/AMAR700    710
+  2020-2025/aeon1/AMAR511        782
+  2020-2025/aeon2-ecs/AMAR705    98
+  2020-2025/wil/AMAR371          34

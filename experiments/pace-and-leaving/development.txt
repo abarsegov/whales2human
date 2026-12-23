@@ -1,0 +1,4 @@
+development · 526 station-hours with whales, 132 blocks of two days
+  next three hours                  -0.065 (-0.123 to -0.010)
+  three hours before                -0.024 (-0.096 to +0.042)
+  forward less backward             -0.041 (-0.106 to +0.024)
