@@ -749,6 +749,33 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - A lead for later: whales at the entrance may hunt within 40 m of the sea floor, since only there the water turns as early as they do. Needs depth.
 - Branch `claude/gulf-course` holds E066 (course), E068 and E069 as one finding. Page `discoveries/gulf-course.md`. `claude/whales-and-tide` is merged into it and stays without a pull request.
 
+### E070 Do hunting whales click faster by day? (2026-12-23, plan 94629d5b5 at 16:05:54 UTC, scored 16:05:58, **main test held**, one of three others held)
+
+- **How it began:** we looked for the tide in the pace at the Northeast Channel (after E069) and found the clock. 2022, exploratory: interval by day 17% shorter than in the evening (14 to 20%).
+- **Main test, 2023 to 2025 at the same place: 9% shorter (4 to 13), held.** Off Virginia to Florida 4% shorter (2 to 6, 98.33%), held, although we had predicted "not held". Inside the Gulf of Maine -4% (-12 to +5) and the Pacific +14% (-5 to +33), not confirmed.
+- **What it means for the goal: little.** The daily curve foretells 1 to 3% of the spread. Two whales of one recording are as alike without it (+0.18 to +0.16). So the clock is real, but it is not what whales of one hour share.
+- Branch `claude/pace-by-day`.
+
+### E071 Do whales hunt deeper by day? (2026-12-23, plan bb90615f0, scored 16:08 UTC, **not confirmed**)
+
+- Blake Escarpment, exploratory: 106 m deeper by day (62 to 148). Planned test at Savannah Deep and Wilmington +8 m (-80 to +50), 29 whales by day. Too few by day. In the same branch as E070.
+
+### E072 The range was projected twice (2026-12-23, correction, **no verdict changes**)
+
+- @GusevV1987 found in #2150 that `lander.locate` already gives the horizontal range, and `heading.py` projects it again. **Our fault since #1254.** We found the same in `strict.py`, `formation.py` and, the other way round, in the depth formula of `vertical.py`.
+- Half of the whales less than 2% too near, one in twenty 13 to 44%. Every planned test of #1254, #1256, #1257, #1522, #1977, #2097, #2150 and #2158 run again: all verdicts stay. So do those of four pages by others that use our tables (T-1692, T-1731, T-1760, T-1789).
+- Branch `claude/range-fix`. The published tables stay, corrected ones are beside them.
+- **Lesson:** four programs shared one misreading of a function. Write in the first line of a function what it returns, and test every formula of a position with one whale placed by hand.
+
+### E073 What does the weight of a day decide? (2026-12-23, after reviews of #2150 and #2158, **one claim withdrawn, one narrowed**)
+
+- Our programs give a day with n pairs the weight root n. The plans never said so. @siriusfreak found that this decides two results.
+- **Withdrawn (#2158):** whales on the same way click more alike at Blake Escarpment. +0.17 as planned, +0.04 (-0.05 to 0.28) if every pair counts alike. @lwroo: the mean gap of the paces is the same. A product of two scores also grows when both are far from the usual.
+- **Open now (#2150):** off the coast, whether pace reaches the next station, +0.05 (-0.02 to 0.21) with pairs alike. **Inside the Gulf of Maine it holds under every weight.**
+- **Stands:** depth and pace alike on opposite ways, course and pace alike at 3 km and more. Less the hour of the place almost nothing is left of either.
+- **Northeast Channel, exploratory:** same way less opposite ways +0.47 under every weight, and the paces are closer. The best lead left for company. New recordings needed.
+- **Rule from now on:** a plan names the weight. Every result is also given with pairs alike, days alike, and as a mean gap.
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).
@@ -758,6 +785,8 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - A missing detection is not silence: received level swings as a whale turns.
 - Whales closer than about 3 degrees in azimuth merge into one track.
 - Files are 9 or 5 minutes long with gaps between them (duty cycle).
+- "A later whale from behind is another whale" (E064) is wrong. Only two whales of one recording, or a distance no whale could swim, are certain.
+- The weight of a day must stand in the plan (E073).
 
 ## Next
 

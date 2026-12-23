@@ -1,9 +1,9 @@
-<!-- Title: [NEW] Whales inside the Gulf of Maine share a course, and the tide is not why (one frozen test held, one had too few whales) -->
+<!-- Title: [T-2233] Whales inside the Gulf of Maine share a course, and the tide is not why (one frozen test held, one had too few whales) -->
 Builds on #2022 and contains its commits. Please review that one first.
 
 ## One claim
 
-- **ID:** NEW. Parents: T-2022, T-1254, T-1977.
+- **ID:** T-2233. Parents: T-2022, T-1254, T-1977.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code froze three plans, scored each once and tried to break the results. No second person has checked it.
 - **Type:** three planned tests on recordings never tracked for this question, and checks after them.

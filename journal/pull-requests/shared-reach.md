@@ -1,13 +1,15 @@
-<!-- Title: [NEW] Hunting whales 3 km apart are as alike as close neighbours, but not whales at two stations 85 km apart or more (three frozen tests) -->
+<!-- Title: [T-2150] Hunting whales 3 km apart are alike too, but not whales at two stations 85 km apart inside the Gulf of Maine (frozen tests) -->
 Builds on #2097 and contains its commits. Please review that one first.
 
 ## One claim
 
-- **ID:** NEW. Parents: T-2097, T-1254, T-1978.
+- **ID:** T-2150. Parents: T-2097, T-1254, T-1978.
 - **Owner:** @abarsegov.
-- **Agent:** Claude Code made the rules on 2018-2019, froze them, scored two other seasons once and tried to break the result. No second person has checked it.
+- **Agent:** Claude Code made the rules on 2018-2019, froze them, scored two other seasons once and tried to break the result. @siriusfreak recounted the first two tests from the tables and got every number.
 - **Type:** three planned tests. The seasons of the first two had been used before for other questions. The likeness had never been sorted by distance in them. The whales of the third had never been tracked.
-- **After this PR a reader should believe:** at one site, whales 3 km apart or more are alike in course and in click pace, and closer whales are not shown to be more alike. So what they share is not a matter of close company. In click pace it does not reach the next station, 97 km away or more off the coast and 85 km or more in the Gulf of Maine, so it is no rhythm of the whole coast or of one sea basin either.
+- **After this PR a reader should believe:** at one site, whales 3 km apart or more are alike in course and in click pace. Whether closer whales are more alike is open. Most of the likeness is what the whole place has in common for an hour or two, which may be one group, common prey or the state of the water. Inside the Gulf of Maine the pace is not shared between stations 85 km apart or more. Off the coast a like test depends on how days are weighed and stays open.
+
+**Changed after review:** the claim is narrower, the weight of a day is checked, and the range fault that @GusevV1987 found is corrected. No planned verdict changes.
 
 It adds one row to the README table. The progress bar is unchanged.
 
@@ -39,11 +41,14 @@ One whale can be heard twice at one station but not at two. With two whales of o
 
 A rhythm of the whole Gulf that carried 20% of the spread would have been seen in 98% of planted runs, 10% in 70%.
 
-- **Could it see closeness?** For pace yes: a likeness planted in close whales only gives near less far +0.45 (+0.14 to +0.82). For course hardly.
+- **With the right range:** course +0.91 (+0.16 to +1.73), pace +0.41 (+0.16 to +0.92) for whales 3 km apart or more, near less far -0.44 (-1.30 to +0.37) and -0.06 (-0.45 to +0.21).
+- **Weight of a day.** It is root n in the frozen programs and was not named in the plans. Far whales are alike under every weight. If every pair counts alike, the second test falls to +0.05 (-0.02 to +0.21), so we no longer build on it. The third stays: +0.37 (+0.10 to +0.68).
+- **Less the hour of the place:** pace +0.06 near and +0.05 far, course +0.10 near and -0.04 far.
+- **Could it see closeness?** Poorly. One planted likeness in close whales gave near less far +0.45 (+0.14 to +0.82) for pace, a lucky draw by @siriusfreak's count (+0.32 on average). For course hardly at all.
 - **Tried to break it:** ranges a third too long, every station-day left out, far pairs 60 degrees apart or more. Pace stands in all three. For course the first leaves only 49 pairs and is open.
 - **Counterexample:** at two shallow sites without distances, whales 60 degrees away added nothing to a forecast.
 - **Also in this PR:** the shared depth of T-1257 against whales of other days at the same places. The place does not explain it in two seasons (+0.25, +0.38). In 2019-2020 nothing certain is left (+0.03, -0.16 to +0.34), as the page already warned.
-- **Weakest points:** one site for the first test. Nothing is known between 5 and 85 km. One big group and one patch of prey look the same here. No contact is shown or ruled out.
+- **Weakest points:** one site for the first test. Two days carry 62% of the course of far whales. That course shows only across the recorder, 90 degrees apart or more. Nothing is known between 5 and 85 km. One big group and one patch of prey look the same here. No contact is shown or ruled out.
 - **What would refute it:** another site with distances where whales 3 km apart are no more alike than whales of other days.
 - **Sources:** SADEON and S-AEONP in SOURCES.md. The third test uses five AEON recorders read for it, 331 recordings pinned by SHA-256.
 - **Replay:** `experiments/README.md#how-far-apart-whales-are-still-alike`, three minutes from the tables. No manual step.

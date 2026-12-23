@@ -28,9 +28,10 @@ BRANCHES = {                                                                # me
     "claude/adeon-moves-together": (2097, None),
     "claude/slow-click-audience": (2122, "claude/slow-click-listeners"),
     "claude/whales-or-instruments": (2135, None),
-    "claude/shared-reach": (None, "claude/adeon-moves-together"),                 # not opened yet
-    "claude/opposite-ways": (None, "claude/shared-reach"),                        # not opened yet
-    "claude/gulf-course": (None, "claude/aeon-new-recorders"),                    # not opened yet
+    "claude/shared-reach": (2150, "claude/adeon-moves-together"),
+    "claude/opposite-ways": (2158, "claude/shared-reach"),
+    "claude/range-fix": (None, None),                                              # not opened yet
+    "claude/gulf-course": (2233, "claude/aeon-new-recorders"),
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")
