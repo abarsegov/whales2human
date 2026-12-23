@@ -1,0 +1,75 @@
+development non-wearer calls 1507 {'1 incomplete or out of range': 77, '2 no predecessor': 265, '4 B active': 399, '5 other start': 113, '6 no unique recent B': 454, '7 early': 9, '7 no target in 5 s': 22, '7 tie': 1, '8 disputed': 1, '9 release': 3, 'kept': 163}
+later non-wearer calls 381 {'1 incomplete or out of range': 13, '2 no predecessor': 74, '4 B active': 94, '5 other start': 14, '6 no unique recent B': 140, '7 early': 2, '7 no target in 5 s': 5, '8 disputed': 2, 'kept': 37}
+development parent n / first / flags / gain pct 163 79 46 -0.011
+later parent n / first / flags / gain pct 37 25 11 -14.973
+inverted interval check passed
+development status {'covered no': 44, 'covered yes': 103, 'early evidence only': 10, 'no follow-up': 6}
+any definite / upper / extra after intervening / tied B windows 113 119 34 0
+all B membership / unique / first valid B per window / unique first 142 120 113 105
+later status {'covered no': 7, 'covered yes': 22, 'early evidence only': 5, 'no follow-up': 3}
+any definite / upper / extra after intervening / tied B windows 27 30 2 0
+all B membership / unique / first valid B per window / unique first 33 29 27 27
+primary True development intervening cases / later B / unique later B 77 33 29
+primary True later intervening cases / later B / unique later B 9 2 2
+B first same support per date n / yes / flags / Brier base and augmented
+106a 7 3 4 0.293641 0.272973
+114b 4 3 0 0.221164 0.224645
+119a 6 2 0 0.302816 0.310240
+061b 85 39 32 0.229257 0.228675
+078a 15 8 3 0.278853 0.271757
+085a 19 9 4 0.192669 0.196899
+090a 11 6 0 0.281709 0.281322
+development n y flags 147 70 43 {'gain': 0.7554008396358336, 'inside': -2.8880650671601282, 'supported': True, 'positive': 4, 'dates': 7, 'beats_shift': True}
+base / augmented / shift support, actual, shifted / drop range pct 0.25715841606820455 0.2552158392340311 83 0.2746418669964149 0.27508054099842333 -0.46929578294905294 1.4040171128676948
+091a 8 8 1 0.118360 0.126328
+097a 7 4 1 0.166612 0.154814
+100b 6 4 3 0.354868 0.403171
+103a 2 0 1 0.104454 0.036994
+115b 3 3 0 0.052795 0.043309
+133a 1 0 0 0.255463 0.282747
+134a 2 1 2 0.285444 0.469482
+later n y flags 29 20 8 {'gain': -13.366955900699452, 'inside': 0.8391534284482027, 'supported': False, 'positive': 3, 'dates': 7, 'beats_shift': True}
+base / augmented / shift support, actual, shifted / drop range pct 0.1911422481109798 0.21669214812357998 9 0.20157185667089603 0.20273258822187812 -19.967602430442067 0.4929088646884128
+slope / gains without 061b / parent rule -0.04059312875963974 -1.5353181674237382 -2.108419223081781 FAIL
+any B primary per date n / yes / flags / Brier base and augmented
+106a 7 3 4 0.356716 0.351194
+114b 4 3 0 0.164184 0.166192
+119a 6 4 0 0.170032 0.166937
+061b 85 62 32 0.217463 0.251044
+078a 15 12 3 0.273285 0.256302
+085a 19 13 4 0.214512 0.218121
+090a 11 6 0 0.243985 0.244007
+development n y flags 147 103 43 {'gain': -0.8303128166099683, 'inside': 0.05436426194946886, 'supported': True, 'positive': 3, 'dates': 7, 'beats_shift': True}
+base / augmented / shift support, actual, shifted / drop range pct 0.23431118868555337 0.2362567045159607 83 0.3105963688056283 0.3140320306238635 -2.2387933625824585 1.4030784603229929
+091a 8 8 1 0.065889 0.073637
+097a 7 4 1 0.195213 0.185101
+100b 6 5 3 0.164156 0.202407
+103a 2 0 1 0.272735 0.171634
+115b 3 3 0 0.005814 0.003119
+133a 1 1 0 0.150902 0.132274
+134a 2 1 2 0.262282 0.386611
+later n y flags 29 22 8 {'gain': -3.3832631072477692, 'inside': -2.167206059550053, 'supported': False, 'positive': 4, 'dates': 7, 'beats_shift': False}
+base / augmented / shift support, actual, shifted / drop range pct 0.1595703309178033 0.1649690150538585 9 0.12088302631374531 0.1204782124658813 -16.45141329023061 10.12481717651349
+slope / gains without 061b / parent rule -0.03844945325661414 3.7762358035620003 5.792094485791422 FAIL
+primary False development intervening cases / later B / unique later B 78 34 30
+primary False later intervening cases / later B / unique later B 9 2 2
+any B add definite positives per date n / yes / flags / Brier base and augmented
+106a 7 3 4 0.357811 0.353477
+114b 4 3 0 0.154243 0.155692
+119a 6 4 0 0.174464 0.171970
+061b 91 68 35 0.213357 0.251631
+078a 16 13 3 0.254488 0.240920
+085a 22 16 4 0.192597 0.194783
+090a 11 6 0 0.245216 0.245413
+development n y flags 157 113 46 {'gain': -1.3635357877464171, 'inside': -0.5611068644535644, 'supported': True, 'positive': 3, 'dates': 7, 'beats_shift': True}
+base / augmented / shift support, actual, shifted / drop range pct 0.22745374619769176 0.23055515942766722 91 0.31740365729637277 0.3182530865817148 -2.637243437205705 1.201348473701691
+091a 11 11 1 0.065674 0.069902
+097a 7 4 1 0.191880 0.182803
+100b 7 6 4 0.139255 0.169973
+103a 3 1 2 0.263682 0.271377
+115b 3 3 0 0.007453 0.004687
+133a 1 1 0 0.139769 0.123039
+134a 2 1 2 0.257435 0.363758
+later n y flags 34 27 10 {'gain': -11.30266331880394, 'inside': -0.1340631648161228, 'supported': True, 'positive': 3, 'dates': 7, 'beats_shift': False}
+base / augmented / shift support, actual, shifted / drop range pct 0.15216396309532423 0.16936254353653782 12 0.16333149902539745 0.15068746381330383 -14.825640234607285 -1.741653252740294
+slope / gains without 061b / parent rule -0.03509466964105075 4.081304318966272 -8.470815833496314 FAIL
