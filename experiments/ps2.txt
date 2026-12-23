@@ -1,0 +1,7 @@
+selection {'linked': 123, 'no prior': 21, 'spacing': 34}
+n longer W T L 68 37 21 31 16 errors 0.189543835659028 0.19546361022848996
+1482 change ms A B 3.1582999999999473 3.209100000000076 gain and contribution -0.11150901833419252 -0.012389890926021392
+A eligible 37 threshold 0.0084194145 DP 0.0113862378 LP 0.0113862378 worst 0.0083110095 joint ceiling 0.0113862378 positive at LP 25 2
+B eligible 37 threshold 0.0084194145 DP 0.0109620076 LP 0.0109620076 worst 0.0079489345 joint ceiling 0.0109620076 positive at LP 24 2
+ms eligible 34 threshold 0.0084194145 DP 0.0110534713 LP 0.0110534713 worst 0.0080923140 joint ceiling 0.0110534713 positive at LP 24 2
+deadband eligible 13 threshold 0.0082132076 DP 0.0085612231 LP 0.0085612231 worst 0.0044061305 joint ceiling 0.0085612231 positive at LP 10 2
