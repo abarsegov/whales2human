@@ -877,6 +877,13 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Lesson:** a list that comes out empty is a finding about the list. Look at the folder.
 - **Plan for the common course** within one recording: `experiments/aeon/again-plan.md` on branch `claude/gulf-again`, frozen in 655908d21 at 19:51 UTC, before any whale was tracked. Every limit stands in the text. @ponikarovskii is asked to write a second program from it.
 
+### E087 The forecast table had looked ahead (2026-12-23, 19:58 UTC, review)
+
+- @siriusfreak found that E082 used the bearing of the foretold minutes, and that the 3.5 km held for tracks and not for minutes. Both true. `experiments/forecast/strict.py` repairs it: depth +23.6% (10.5 to 37.2), the other three still nothing. **Verdicts of E082 stand.**
+- The learner of E084 had the same fault. Repaired, the sideways speed is +3.7% (-3.2 to 11.3) against 12.0% planted. Exclusion taken back. Depth and pace stay excluded.
+- **Lesson:** for a forecast, write down for every number at which minute it is known, and test it: replace all later minutes by nonsense, the forecast must not change.
+- Also in: the check of our bearings against the sound (#1782) and the caller's dip (#2038), both by @ponikarovskii.
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).

@@ -5,7 +5,7 @@ Builds on #2325, which builds on #2273, and contains their commits. Please revie
 
 - **ID:** T-2331. Parents: T-1254, T-1257, T-1978, T-2022.
 - **Owner:** @abarsegov.
-- **Agent:** Claude Code froze the plan, scored it once and tried to break it. No second person has checked it.
+- **Agent:** Claude Code froze the plan, scored it once and tried to break it. @siriusfreak recounted the first plan with a second program. The learner is unchecked by others.
 - **Type:** planned measurement on seasons used before for related questions. Sizes, no independent discovery.
 - **After this PR a reader should believe:** the clicks of one hunting whale take away about a fifth of the squared error in the forecast of another's depth. For its sideways speed, click pace and speed up or down no help is shown. Beside the whale's own last two minutes they add next to nothing.
 
@@ -24,7 +24,8 @@ It adds one row to the README table and qualifies the pages on shared course and
 
 - **Against our expectation:** we had foretold that course and pace would help too. They are alike between whales, but too weakly to forecast with.
 - **A reaction would have shown:** a planted whale that moves a fifth of the way to its companion adds 9.0, 8.8, 10.5 and 5.1%, in the order of the table. All upper ends lie below.
-- **Not only straight lines:** decision trees that see all numbers of all companions do no better than trees that see whales of another day in their place: -0.1% (-0.3 to 0.1), -0.1% (-7.2 to 5.6), 0.0% (-0.9 to 1.0) and -0.9% (-7.5 to 5.4), in the order of the table. Three kinds of planted reaction are excluded for the first three, the speed up or down stays open.
+- **Not only straight lines:** decision trees that see all numbers of all companions do no better than trees that see whales of another day in their place: -0.1% (-0.3 to 0.1), -0.1% (-7.2 to 5.6), 0.0% (-0.9 to 1.0) and -0.9% (-7.5 to 5.4), in the order of the table. Three kinds of planted reaction are excluded for depth and pace. The other two stay open.
+- **Corrected after review:** the frozen program had used bearings of the foretold minutes, and the 3.5 km held for whole tracks and not for each minute. Without both the depth is +23.6% (10.5 to 37.2), and no verdict of the first plan changes. The learner's exclusion for the sideways speed is taken back: +3.7% (-3.2 to 11.3) is too near the planted 12.0%.
 - **A trap:** whales heard 20 to 90 minutes earlier do help with the pace, +2.5% (1.2 to 3.8). It is the whale itself, heard before: +3.9% from the same bearing, -0.3% from the other side.
 - **Tried to break it:** the +1.4% for the depth is the whale's own movement. With its own speed up or down in the forecast 0.1% is left. With the usual depth at each distance taken out, one whale still tells +16.1% (2.7 to 28.4) of the depth. Without the heaviest day +22%, every forecast alike +21%, every day alike +35%.
 - **Counterexample:** the season 2019-2020 alone gives +19% (-7 to 41) for the depth.

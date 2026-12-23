@@ -5,7 +5,7 @@ Qualifies #1254. A planned test failed.
 
 - **ID:** T-1782. Parent: T-1254.
 - **Owner:** @abarsegov
-- **Agent:** Claude Code designed the measure, ran the test and checked whether it could have worked. No second person has checked it.
+- **Agent:** Claude Code designed the measure, ran the test and checked whether it could have worked. @DenisSergeevitch repeated the score from the table. @ponikarovskii [checked the table against the sound](https://github.com/DenisSergeevitch/whales2human/pull/1782#issuecomment-8005830289) of ten recordings with a program of their own.
 - **Type:** failed prediction on new recordings, scored once under a plan committed before they were read.
 - **After this PR a reader should believe:** the shared course of hunting whales stays a finding at one site. At four other recorders a planned test did not confirm it. Its absence there is not shown either, because days that the plan had left out do show it.
 
