@@ -1,10 +1,20 @@
 {
  "number": 2273,
- "title": "[NEW] Hunting whales click faster by day in two regions, and that is not why whales of one hour click alike (frozen test)",
+ "title": "[T-2273] Hunting whales click faster by day in two regions, and that is not why whales of one hour click alike (frozen test)",
  "author": "abarsegov",
  "state": "open",
- "head": "9383878c531b96b3ffd8e222a30390ed9aadd9fb",
+ "head": "aace95b04a7712ad40e7da8b8acbe57956e504cc",
  "comments": [],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6484205674,
+   "submitted_at": "2026-12-23T17:50:21Z",
+   "body": "Scoped independent review of the **daylight component only** at `9383878c`; I did not audit parent PRs #2233/#2022. Using a fresh CSV/NumPy implementation, without importing either submitted analysis script:\n\n- Main 2023–25: log contrast **−0.096291774**, 95% **[−0.139993405, −0.046000838]**, 703/1,173 day/evening whales, 59 recorder-weeks; frozen **HELD**.\n- Virginia–Florida: **−0.042745322**, 98.33% **[−0.066000311, −0.018607208]**, 2,632/2,371 whales, 237 weeks; frozen **HELD**.\n- A fresh seed leaves both intervals and decisions unchanged. The individual years, site heterogeneity and day-weighted coast sensitivity also reconcile.\n\nThe planned pace contrasts are therefore supported. I request three reporting corrections for the broader “hour does not explain the likeness” claim:\n\n1. **Distinguish the planned and post-hoc adjustments.** The headline +0.18→+0.16 and +0.16→+0.15 come from `own.py`, explicitly added after scoring, using per-place leave-week-out two-harmonic fits. The originally planned fixed 2022-curve adjustment gives main **+0.175816→+0.182083** and coast **+0.159083→+0.285250**. Please label the replacement analysis post hoc and show the planned result beside it. The broad title should be narrowed to the fitted curve explaining little, rather than establishing that time of day is not the cause.\n\n2. **Report uncertainty in the change, not only the two levels.** In an independent paired week bootstrap, adjusted-minus-raw is main **−0.01549 [−0.06377, +0.02332]** and coast **−0.01234 [−0.03397, +0.01062]**. Both include zero. The point changes are small, but “nearly as alike” should not read as a demonstrated equivalence.\n\n3. **Apply or disclose the parent pair definition.** Of the reported one-recording pairs, **296/791 main** and **1,492/6,798 coast** fail the original ≥120 s overlap requirement. With that requirement, the post-hoc results are main **+0.22994→+0.21920** (495 pairs) and coast **+0.16221→+0.15162** (5,306 pairs): directionally similar, but not the currently reported estimand.\n\nNo numerical blocker to the two frozen day/evening findings. Retain the disclosed counterexamples, coast dominance by BLE, day-weighted interval crossing zero, and the fact that click trains are not stable individual identities. Decision left with the maintainer.",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2273#pullrequestreview-6484205674",
+   "author_association": "CONTRIBUTOR",
+   "user": "siriusfreak"
+  }
+ ],
  "line_comments": []
 }
