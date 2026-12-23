@@ -1,0 +1,18 @@
+triples / measurable / paired / known / links / flips / hits local and swapped 1568 1019 176 174 93 23 160 147
+fixed reference maximum 159
+synthetic compatible, ordered conflict and two-direction cycle passed
+sw078 n 1 forced by order alone 0 X pairs []
+  protect local False variables / extra conflicts / min lost / max kept 4 0 0 1 drop X []
+  protect local True variables / extra conflicts / min lost / max kept 4 0 0 1 drop X []
+sw090 n 99 forced by order alone 2 X pairs [(2214, 2076), (2371, 2502)]
+  protect local False variables / extra conflicts / min lost / max kept 90 0 2 97 drop X [2214, 2502]
+  protect local True variables / extra conflicts / min lost / max kept 90 0 2 97 drop X [2214, 2502]
+sw091 n 56 forced by order alone 8 X pairs [(2650, 2734), (2725, 2726), (2733, 2724), (2778, 2773), (2792, 2777), (2794, 2775), (2796, 2799), (2798, 2797)]
+  protect local False variables / extra conflicts / min lost / max kept 48 9 10 46 drop X [2724, 2726, 2728, 2733, 2734, 2778, 2792, 2794, 2796, 2798]
+  protect local True variables / extra conflicts / min lost / max kept 48 10 10 46 drop X [2724, 2726, 2728, 2733, 2734, 2778, 2792, 2794, 2796, 2798]
+sw119 n 18 forced by order alone 1 X pairs [(3450, 3415)]
+  protect local False variables / extra conflicts / min lost / max kept 32 1 2 16 drop X [3445, 3450]
+  protect local True variables / extra conflicts / min lost / max kept 32 1 2 16 drop X [3445, 3450]
+disjoint order conflicts 11
+all protect local False min lost interval 14 14 max retained interval 160 160
+all protect local True min lost interval 14 14 max retained interval 160 160
