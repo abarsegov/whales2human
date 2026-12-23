@@ -1,0 +1,5 @@
+printed pages with explicit focal codes [42, 43, 52, 89]
+nominal common UTC 2003-06-14 18:38:00 2003-06-15 11:05:00
+recorder recovered and next switched on UTC 2003-06-14 11:04:00 2003-06-16 01:00:00
+padding minutes 0 earlier and later separation minutes [454, 835]
+padding minutes 60 earlier and later separation minutes [394, 775]
