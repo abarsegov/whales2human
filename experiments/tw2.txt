@@ -1,0 +1,18 @@
+eligible A B / candidates / top modes 314 276 161 [(-1450, 158), (-9948, 1), (2387, 1)]
+within mode / unique / displaced 158 158 0
+anchor count, interval from A, slope ppm, median error, predicted B-A 10 -126.83 26.06 0.0 0.0001 -1449.8044
+rows 2058 2343 prior (m) 5.0333 3.6551 matched -0.1792 -0.619
+eligible, both rose >=1, balanced, best error, chosen error, chosen outside clock span 27 0 0 5.2126 5.2126 False
+relaxed, balanced, vetoed by recent or current marks, best error 855 0 0 3.7622
+anchor count, interval from A, slope ppm, median error, predicted B-A 10 -122.63 -61.32 2.4283 0.000387 -1449.762431
+rows 2136 2421 prior (m) 4.2252 2.887 matched -1.0579 0.0399
+eligible, both rose >=1, balanced, best error, chosen error, chosen outside clock span 1 0 0 5.2832 5.2832 False
+relaxed, balanced, vetoed by recent or current marks, best error 855 1 0 0.7199
+anchor count, interval from A, slope ppm, median error, predicted B-A 10 -150.48 26.65 13.1183 0.00035 -1449.667726
+rows 2217 2504 prior (m) 4.8364 3.6645 matched 1.7999 1.3087
+eligible, both rose >=1, balanced, best error, chosen error, chosen outside clock span 26 3 0 3.0365 3.0365 False
+relaxed, balanced, vetoed by recent or current marks, best error 855 0 0 3.0365
+openings with no comparable controls 3 pass True
+2058 2343 predicted first second 12 17 observed 16 16 expected, observed, difference in m 5.0333 3.6551 4.6256 4.3179 -0.4078 0.6627
+2136 2421 predicted first second 15 21 observed 10 10 expected, observed, difference in m 4.2252 2.887 7.5542 7.2879 3.329 4.4009
+2217 2504 predicted first second 13 17 observed 12 12 expected, observed, difference in m 4.8364 3.6645 5.5837 5.5395 0.7473 1.875

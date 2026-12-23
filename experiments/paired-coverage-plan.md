@@ -1,39 +1,11 @@
-# T01 · Could the second annotation requirement hide the starts?
+# TP-03 · Is the lack of matched ascent just a consequence of the 15-minute limit?
 
-Exploratory audit of [#14](paired-descent-plan.md). The six eligible
-windows, the 28 continuations and several cross-tag discrepancies are
-known. We have also seen missing matches on March 19 and the coverage
-concerns in [#2](https://github.com/DenisSergeevitch/whales2human/pull/2).
-This check asks about selection into the original test. Preserve the
-original forecasts, matching and zero-pair result.
+23 December 2026 UTC · @abarsegov with OpenAI Codex
 
-Use the same S01 and S06 files. On each of the three anchored pairs
-(119a/b, 078a/c, 090a/b) count **every** wearer-labelled start with
-four positive opening gaps, in both directions. Count how many have a
-linked second opening, how many pass the original attribution checks
-and how many have no counterpart. Distinguish an absent nearby onset
-from a poorly matching or short series. Compare fast (<500 ms to
-click five) and slower openings by date. A missing annotation does
-not mean an inaudible call or silence.
+[TP-01](paired-pressure-plan.md) and [TP-02](paired-support-plan.md) use the three openings singled out by [#1821](https://github.com/DenisSergeevitch/whales2human/pull/1821). I know that zero earlier paired times matched both prior rises within 1 m under those controls. Exactly one did when other controls were removed. The middle pair later rose 3.33 and 4.40 m more than a constant-speed calculation. Determine what blocked its match and whether searching the paired recording could supply better controls. **Support only.** Do not score movement after any additional window, replace any result, or infer silence from a gap in the marks.
 
-For an intentionally generous ceiling, retain even disputed labels,
-assume every such source opening could have reached the other tag
-and ignore the 35 s separation and matched-history requirements. On
-the other tag, allow each of clicks one and five independently to
-fall anywhere within one second of its source time shifted by the
-original modal whole-second offset. Preserve their order. At 10 Hz,
-ask if **any** admissible pair of samples passes the original coverage,
-shallow depth and movement vetoes and can precede a sustained descent
-in the following 30 s. Use actual motion, with the original release
-buffers. Allow choosing the best alignment separately even for each
-outcome. This deliberately uses the future. It cannot score a forecast.
+**Prediction.** Even relaxing proximity, fewer than two openings will have any control meeting both prior-change requirements and both tags' other matching rules with local clock support. Finding at least one control for each of two openings refutes this. The relevant coverage is one date on the same two deployments. No other time or outcome search.
 
-Recheck at ±2 s and within the span of matched first arrivals.
-For every known directed opening check inclusion at its actual
-arrivals. If even the generous count cannot reach three possible
-positive openings, ten possible fast/slow pairs or three dates with
-both tempos, missing second marks alone cannot meet the original
-minimum under these assumptions. Otherwise report unresolved coverage.
-Give per-date counts and candidate locators. Whole series absent from
-the source, incorrect wearer credit, missing clock anchors, larger
-offset errors or missing sensor data remain outside the bound.
+1. Use the same sources, credits, buffers, post-selection limits and inputs as [TP-01](paired-pressure-plan.md). Explain every failed eligibility condition for the sole near-match in TP-02's earlier search. Recover that window with the original event's clock fit and confirm the near-match count. This is distinct from the local clock fits below.
+2. Consider every whole second q on A in buffered wear, excluding times less than 45 s from **any** of the three A openings. Require the same 60 s prior wear, 10 s previous gap, 2–200 m prior depth range, finite prior history and no annotated start from q to q+1 inclusive, on both tags at the corresponding times. Require wear through the decision. Use the same calipers for previous depth (40 m), four-second speed (.5 m/s) and gap ratio (fourfold) against the tested event on each tag. Additionally require both prior 20 s depth changes to agree with their respective event histories to within 1 m. Filter first on A to minimize computation.
+3. Map a candidate A time to B from the nearest ten withheld-window-free anchor pairs within 900 s of **that candidate** as in TP-01. Require three or more anchors, at least one pair separated by ≥10 s and median error ≤.1 s. Report counts with clock support and separately with a bracketing fit (an anchor each side). Also count final matches with an annotated call on both tags within the preceding 60 s as a minimum check on coverage. Count distinct runs of qualifying seconds separated by gaps ≥45 s. Do not interpret these as independent trials. Report the nearest distance in time, split earlier and later, with no later outcomes. Any candidate may be unsuitable for inference because assignments, true coverage, clock shifts and hearing remain unknown.
