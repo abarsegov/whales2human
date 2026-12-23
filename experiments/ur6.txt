@@ -1,0 +1,28 @@
+check decisions returns per-date 140 90 3 1 1 51 7 16 11
+check history actual recent 0.02723 0.02558 0.02810
+check B=77 A=32 third_role=10 no_start=21 tied=0 no_role=0
+check columns rate baseline extended single
+day sw106a -0.132231 0.2731569 0.3667475 0.3735194 0.2771501
+day sw114b -0.115477 0.1284028 0.1799038 0.1833641 0.1186264
+day sw119a +0.056681 0.3241166 0.3678315 0.3587968 0.3785744
+day sw061b -0.450970 0.2261946 0.2410068 0.2466412 0.2462174
+day sw078a -0.128795 0.2757764 0.2597236 0.2621550 0.2772179
+day sw085a +0.044229 0.1811041 0.2167774 0.2157184 0.1862595
+day sw090a -0.187963 0.2650291 0.2779524 0.2749028 0.2766037
+summary 2 equal 0.23911150 0.27284900 0.27358537 0.25152135
+summary 2 mixed 0.25756296 0.28833987 0.28862226 0.27367051
+decision 2 False negative slopes 5 min omit -0.016108 +0.009949
+summary 0.5 equal 0.23911150 0.27894664 0.28059998 0.25364411
+summary 0.5 mixed 0.25756296 0.29468748 0.29557624 0.27628213
+decision 0.5 False negative slopes 5 min omit -0.018719 +0.012797
+summary 8 equal 0.23911150 0.26230337 0.26298360 0.24727744
+summary 8 mixed 0.25756296 0.27796984 0.27878075 0.26835792
+decision 8 False negative slopes 5 min omit -0.010795 +0.006927
+support pooled pairs cases days_or_pool blocks concordance 3234 119 1 1 0.5142239
+support day pairs cases days_or_pool blocks concordance 1059 118 6 6 0.5888874
+strata day sw061b=0.441558/924 sw078a=0.250000/36 sw085a=0.968750/32 sw090a=0.428571/56 sw106a=0.444444/9 sw119a=1.000000/2
+support REC pairs cases days_or_pool blocks concordance 305 86 5 15 0.4761491
+strata REC sw061b=0.485507/276 sw078a=0.428571/7 sw085a=1.000000/6 sw090a=0.300000/10 sw106a=0.166667/6
+support roles pairs cases days_or_pool blocks concordance 45 44 3 10 0.5000000
+strata roles sw061b=0.500000/38 sw085a=1.000000/3 sw090a=0.000000/4
+decision ranking insufficient
