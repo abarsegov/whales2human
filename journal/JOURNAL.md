@@ -30,6 +30,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   - **Whales start and stop clicking independently of each other** within about 1 in 100 for the next minute (E045, E046, 33 deployments). **Nor do they change pace or loudness then** (E056, within 0.7% and 0.1 dB). The lead "one falls silent, another starts" was not confirmed.
 - **Instruments at the recorder do not see what whales share** (E054): echosounder, thermometer and clock foretell neither course nor pace of the next whale. Whales heard 12 to 90 minutes earlier do for course (held), undecided for pace.
 - **It covers at least 3 km** (E057, held at BLE): far whales are as alike in course and pace as close ones. **It does not reach the next station, 97 km away** (E059, held, pace).
+- **A common depth needs no common course, the pace partly goes with it** (E060, held at BLE).
 - **What they share belongs to an hour or two, not to the moment** (E049): course, depth, pace and vertical speed. Certainly different whales up to 1.5 hours apart are alike. Same recording against the hour around it: +0.05 to +0.07 in all four, none certain.
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
 
@@ -651,6 +652,16 @@ Every number was reproduced. What had to change is wording, and the pattern is t
 - With E057: the likeness covers 3 km and is gone at 97 km. **Season, moon and weather of the coast are out as main cause. A group or local prey remain.**
 - The plan's first line had a guessed clock time, corrected in its Outcome.
 - Same branch as E057.
+
+### E060 Must whales swim the same way to be alike? (2026-12-23, plan frozen in d80277311, 13:41 UTC, scored once, **both predictions held**)
+
+- Question: one travelling company, or the place and the hour? BLE, pairs up to 1.5 hours apart, both clearly moving across the line of sight. 2017-2018 and 2019-2020, 97.5%.
+- **Depth: opposite ways +0.55 (0.18 to 0.92)**, same way +0.44 (0.20 to 0.70). No common course needed.
+- **Pace: same way +0.48, opposite ways +0.31, difference +0.17 (0.02 to 0.39).** Partly common to all, partly to whales that go together.
+- The obvious trap, one whale heard twice, does not make it: one recording, two whales for certain, three seasons, +0.23 (0.01 to 0.53).
+- Depth less the usual depth at the same bearing and range +0.44 (0.16 to 0.72). In 2019-2020 alone neither is certain.
+- **What is left for a listener is in the pace of whales that go together,** or it is kinship, size or prey.
+- Branch `claude/opposite-ways`, builds on `claude/shared-reach`, "to open".
 
 ### Upkeep, 2026-12-23: files above 1 MiB
 
