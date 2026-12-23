@@ -1,0 +1,20 @@
+MR-01 independent role screen
+digest_manifest=inputs.sha256
+digest coverage: 30/30 S04 .xls verified; worksheets=30
+CT scored files: 17; context files: 13
+same-coda: same row size and every within-row gap differs by <= 2 ms; different tags, same date
+
+#516 wearer-to-wearer: flagged CT rows=9, context rows=9, all rows=18, matching row links=9
+sw140a_Coda_15 [CT17] lines 3,4,5
+sw140a_Coda_16 [CT17] lines 13,14,15,16,17,18
+sw140b_Coda_19 [context] lines 3,4,5
+sw140b_Coda_21 [context] lines 9,10,11,12,13,14
+
+#516 wearer-to-any: flagged CT rows=20, context rows=21, all rows=41, matching row links=21
+sw140a_Coda_15 [CT17] lines 3,4,5,7,10,13,18
+sw140a_Coda_16 [CT17] lines 11,12,13,14,15,16,17,18,19,20,21,22,24
+sw140b_Coda_19 [context] lines 3,4,5,7,8,10,14
+sw140b_Coda_21 [context] lines 7,8,9,10,11,12,13,14,15,16,17,18,20
+sw140b_Coda_27 [context] lines 58
+
+Limitations: worksheet annotations and stored click times only; no audio, relabelling, forecast scoring, or claim that a matched coda is a duplicate rather than a repetition.
