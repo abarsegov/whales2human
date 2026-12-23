@@ -6,7 +6,7 @@ Stands alone on `main`. It puts the shared course (#1254), the shared depth (#12
 - **ID:** T-2097. Parents: T-1254, T-1257, T-1522. Related: T-1978, T-2069.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code wrote the plan, scored the test once and tried to break the result. No second person has checked it.
-- **Type:** one planned test and an exploratory comparison, on recordings used before for other questions.
+- **Type:** two planned tests and an exploratory comparison, on recordings used before for other questions.
 - **After this PR a reader should believe:** at Blake Escarpment the likeness of hunting whales belongs to a place and an hour or two. Whales heard up to 1.5 hours apart, too far away from each other to be one animal, are alike in course, depth and pace. Being heard in the same minutes adds nothing certain.
 
 It adds one row to the README table. The progress bar is unchanged: a shared hour needs no listener.
@@ -30,6 +30,7 @@ It adds one row to the README table. The progress bar is unchanged: a shared hou
 
 0 is no relation, 1 the same. "Certainly another whale" is further away than one could swim at 2 m/s in the time between.
 
+- **Why do they click alike?** Second plan, `cause-plan.md`, commit 84fc9e65b, scored once on the two test seasons. Deeper whales click faster, -0.15 (-0.28 to -0.02), held. But the likeness of pace within 1.5 hours does not come from a shared depth: +0.45 with it, +0.50 (0.36 to 0.69) without, held. Whether the time of day adds a little to pace is undecided, +0.07 (0.00 to 0.14). It does nothing visible for depth.
 - **Other places, one measure each and without distances:** course at Virginia canyons and Hatteras, pace in the Gulf of Maine and off California. Whales of different recordings up to 1.5 or 2 hours apart are alike everywhere. After six hours to a day it is gone, except at Hatteras in two seasons.
 - **Tried to break it:** echoes excluded by bearing, one constant distance for each whale (+0.18), the three heaviest days left out one by one (+0.18 to +0.19), the same whale heard twice (row three), distance from the recorder taken out.
 - **Weakest points:** one site. The four-way comparison came after the score. Among certainly different whales the same recording scores 0.15 to 0.22 higher than an hour apart, with every interval including 0, so a small part that belongs to the moment is not ruled out.

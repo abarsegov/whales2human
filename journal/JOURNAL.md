@@ -565,6 +565,7 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - **Trap:** an hour later the second whale may be the first again. Only partners too far away to be the same animal: course +0.53, depth +0.38, pace +0.28 remain. For these a small part belonging to the moment is possible (+0.15 to +0.22, all intervals with 0).
 - **Rule for later work:** the control for any claim about a neighbour is another whale of the same place an hour earlier or later.
 - [#2097](https://github.com/DenisSergeevitch/whales2human/pull/2097), branch `claude/adeon-moves-together`.
+- **E050, what does the hour bring?** Plan frozen in 84fc9e65b, scored once. Shared pace is not shared depth: +0.45 with the own depth, +0.50 without, held. Deeper whales click faster, -0.15, held. The clock: nothing for depth, for pace +0.07 (0.00 to 0.14), over our limit of +0.12, so undecided. Left: prey of the hour, kind of company, or both.
 - **A lead that fell the same day: do close neighbours dive together?** On 2018-2019 pairs less than 15 degrees apart gave +0.42 (0.24 to 0.67) in vertical speed. But at the same distance from each other, under 1 km, pairs further apart in bearing gave +0.09 (-0.04 to 0.25). The bearing from our recorder means nothing to a whale, so this is our measurement and not closeness. **Trap:** keep 15 degrees for anything that uses the surface echo. Test seasons not looked at.
 
 ### Reviews of 23 December (five by @siriusfreak, one by @lwroo)
