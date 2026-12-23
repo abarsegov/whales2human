@@ -1,0 +1,4 @@
+original 3600 194 [3, 6, 3] [0, 2, 1] 1 [251, 252, 195]
+links [('sw078b', 5, 2, 13100.7), ('sw078b', 6, 3, 16330.8), ('sw078c', 4, 0, 7139.6)]
+early probes 83 probe ranges ms (best, hour, retained refit, retained fixed) [[9000, 17000, (3, 3600, 3, 3)]]
+late probes 51 probe ranges ms (best, hour, retained refit, retained fixed) [[9000, 11440, (3, 3600, 3, 2)], [11740, 17000, (2, 3600, 2, 2)]]
