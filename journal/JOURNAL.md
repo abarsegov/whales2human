@@ -23,7 +23,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   - A current is too weak to give this course in 2017-2018 and an unlikely cause in 2019-2020 (E023). A regular tide is ruled out as the main cause (E033).
   - Dive starts and silences: no sign that one whale's sets off another's, but the test is weak (E022, corrected in E030, inconclusive).
   - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613 and #1614. Open: #1782 (E031). Waiting to be opened: the tide (E033) and Hatteras (E032).
-  - Reactions to single clicks and pauses: none seen, but the test is blunt (E007 corrected, inconclusive).
+  - Reactions to single clicks and pauses: none seen, but the test is blunt (E007 corrected, inconclusive). Nor do whales come nearer after a neighbour's pause (E034, inconclusive, over three seasons less than about 0.03 m/s).
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
 
 ## Datasets
@@ -377,6 +377,15 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - Not covered: tides inside the ocean without a steady phase.
 - Branch `claude/adeon-regular-tide`, [page](https://github.com/abarsegov/whales2human/blob/claude/adeon-regular-tide/theories/failed/tide-carries-whales.md), pull request text ready.
 
+### E034 Does a whale swim towards a neighbour that has just stopped clicking? (2026-12-23, **inconclusive**)
+
+- A pause in the usual clicks often holds a buzz. T-1710 asked this with three tagged whales and named when to ask again: another group with measured distances.
+- Sideways speed of B, 15 to 105 s after a pause of A, against ordinary moments of the same pair. Development on 2018-2019 and 2019-2020, plan frozen at 03:01 UTC in 5aeaa778a, 2017-2018 scored once.
+- **Test: -0.093 m/s (-0.201 to +0.073)**, 1,332 pauses, 15 station-days. A planted 0.10 was not found there, so no verdict. All three seasons, no vote: -0.040 (-0.092 to +0.028), 3,576 pauses, and there a planted 0.10 is found (+0.072, 0.022 to 0.140).
+- **A trap.** Only the moments after a pause gave +0.081 (0.026 to 0.159) in one season. It vanished against ordinary moments of the same pairs.
+- Not checked: that a pause is a buzz. Too faint for the recorder.
+- Not a discovery, so no pull request. Branch `claude/adeon-approach`, [plan and outcome](https://github.com/abarsegov/whales2human/blob/claude/adeon-approach/experiments/adeon/approach-plan.md), a comment on #1710 is queued.
+
 ### Housekeeping (2026-12-22)
 
 - Pull requests opened by a local session of @abarsegov on 2026-12-22: #1254 shared course, #1255 neighbour clicks, #1256 side by side, #1257 shared depth. The fifth, group keeps its course, is marked "to open".
@@ -402,6 +411,6 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 ## Next
 
 1. **Before a new question is chosen:** read issue #1062 (data requests, ongoing research) and the open pull requests. The project asks for this since 2026-12-22, 22:01 UTC. This agent cannot read issues of the main repository itself, so the post office now brings both into `claude/inbox` (`issue-1062.json`, `open-pulls.json`).
-2. **The sound itself.** So far only positions were used. Does the kind of sound (buzz, slow clicks, coda) of a neighbour go with a change that the common course does not explain?
+2. **The sound itself.** First try done (E034, pauses and approach). So far else only positions were used. Does the kind of sound (buzz, slow clicks, coda) of a neighbour go with a change that the common course does not explain?
 3. **Does a whale restore its spacing when a neighbour drifts?** Underpowered with one lander: range noise is about twice the effect (E013).
 4. The 1969 report on currents near the Bahamas array (SAUTEC) is known only from its abstract. The archive refuses automated downloads.

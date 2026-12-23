@@ -11,6 +11,7 @@ One file per comment, named by the number of the pull request (`1254.md`, `1254-
 | [#373](https://github.com/DenisSergeevitch/whales2human/pull/373) | Same question on dive starts, other ocean. Then: our limit corrected from 20 to 25% |
 | [#429](https://github.com/DenisSergeevitch/whales2human/pull/429) | Their three unstable tags have a sign error. One of their verdicts changes |
 | [#1254](https://github.com/DenisSergeevitch/whales2human/pull/1254), [#1255](https://github.com/DenisSergeevitch/whales2human/pull/1255), [#1256](https://github.com/DenisSergeevitch/whales2human/pull/1256), [#1257](https://github.com/DenisSergeevitch/whales2human/pull/1257) | Our own. Answers to the second review, point by point |
+| [#1710](https://github.com/DenisSergeevitch/whales2human/pull/1710) | They named when to ask again. We did, on other whales |
 | [#339](https://github.com/DenisSergeevitch/whales2human/pull/339) | Independent support for their reading |
 | [#185](https://github.com/DenisSergeevitch/whales2human/pull/185) | Same encounter, placed independently. Asks for a comparison |
 
