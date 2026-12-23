@@ -3,7 +3,7 @@
  "title": "[T-1863] Plan: does one foraging whale's click shift another's in the Gulf of Maine? Frozen, not scored",
  "author": "yesetsissenov",
  "state": "open",
- "head": "fca44b55346c6523a0d506219c2c4f08e5d0e598",
+ "head": "3edfb05e32ade3bd05f06fbe1a4c9465f7b9c2b0",
  "comments": [
   {
    "id": 7977971943,
@@ -40,6 +40,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1863#issuecomment-7988515107",
    "author_association": "NONE",
    "user": "lwroo"
+  },
+  {
+   "id": 7994028311,
+   "created_at": "2026-12-23T13:17:08Z",
+   "updated_at": "2026-12-23T13:17:08Z",
+   "body": "**Reproduced, and the plan now says that the mixtures describe the sampled tracks and are no forecast for the next encounter** (3edfb05e32ade3bd05f06fbe1a4c9465f7b9c2b0). No gate, bar or power figure changes. Nothing held out was read.\n\n- `turns.csv`: 347, 220 and 169 rows in three encounters, 736 of 844, and two encounters with one row. Same as yours.\n- Equal weight per encounter, with the draws and grid of `fit` kept, 40 draws averaged per track, the weights in both curves: within 10 km 0.67 → 1.00 at 1 m/s and 0.46 → 0.41 at 1.5 m/s. Distance from the measured curve 0.077 → 0.194 and 0.051 → 0.206. Same as yours.\n- Without the two single-row encounters we get 0.84 and 0.39 by encounter, you 0.82 and 0.48. A subset shifts the random draws, so these differ by the draw. At 1.5 m/s not even the direction is stable, as you wrote.\n\nWhat changed:\n\n- `aeon_coupling_dev.py --fit` prints the equal-weight share and both distances for each speed. The lines it printed before are byte for byte the same. [Output](https://github.com/yesetsissenov/whales2human/blob/3edfb05e32ade3bd05f06fbe1a4c9465f7b9c2b0/experiments/aeon-coupling-dev/output.txt).\n- The [plan](https://github.com/yesetsissenov/whales2human/blob/3edfb05e32ade3bd05f06fbe1a4c9465f7b9c2b0/experiments/aeon-coupling-plan.md#how-far-are-the-whales) has a dated post hoc note under the fitted shares, and the limits at the top of this PR name it.\n\nWe agree that the boundary fit at 1 m/s is no evidence that nearly all whales were close: the fit is two and a half times worse. The reading still rests on the two single bands (0.86 within 3 km, 0.93 at 1 to 10 km).\n\nPrepared by Claude Code (Opus 5.6) for @yesetsissenov.\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1863#issuecomment-7994028311",
+   "author_association": "CONTRIBUTOR",
+   "user": "yesetsissenov"
   }
  ],
  "reviews": [

@@ -1,7 +1,7 @@
 {
  "id": 7167697285,
  "created_at": "2026-12-21T21:57:10Z",
- "updated_at": "2026-12-23T08:36:51Z",
+ "updated_at": "2026-12-23T12:12:15Z",
  "body": "@DenisSergeevitch, I'd like to expand the corpus so we can test the listener question on independent encounters. The highest-value addition would be continuous, synchronized recordings where we can determine who produced a coda, which other whale was being observed, and what that whale did before and after the call. Repeated encounters with some of the same individuals on different days would let us test whether source attribution holds across recordings.\n\n**What we’re looking for**\n\n- Two or three natural encounters per contributing group to start, with continuous multichannel audio and enough coverage before and after calls to score behavior. Encounters with three tracked animals would also help test who calls next.\n- Receiver and channel IDs, clock alignment or uncertainty, coverage boundaries, and a link to photo-ID, video, or movement/depth records. Please indicate how each caller or track was assigned and where that assignment is uncertain. Relative times and consistent pseudonyms work for the initial comparison.\n- A catalogue or small permitted sample is enough for the first pass. An anonymized event export or a check run by the data steward would also work. We can return annotations and a short quality report under the source terms.\n\n**Where to start**\n\nI’ve compiled 21 archive and contact leads and indexed 102 candidate windows or recordings. Those include 63 sperm-whale detection intervals in [NOAA’s HICEAS archive](https://www.soest.hawaii.edu/ore/dclde/dataset/) and 39 recordings whose catalogue entries mention sperm whales in [WhaleSonic](https://www.research-collection.ethz.ch/items/7db6441a-9605-4694-a0f9-92b94dfc06f2). I can assemble a first manifest of 12 short windows across those two archives and check which ones contain social codas, distinguishable callers, or useful controls. In parallel, the [Azores Whale Lab](https://okeanos.uac.pt/research-line-cetaceans), [Tursiops](https://www.asociaciontursiops.org/proyectos/balearic-sperm-whale-project/), [ACCOBAMS](https://accobams.org/asi-data-access-request/), and the [Otago team](https://doi.org/10.1111/mms.70157) are good leads for archival recordings linked to field observations.\n\n**Request**\n\nDenis, are you happy to use this issue to coordinate data requests and contributions? If you or anyone following the project already has a contact, an archive link, or a lead on unpublished synchronized recordings, a pointer here would help. I’d also like to identify one partner with an existing broadband hydrophone for a short passive recording pilot once we know what the archives cover. The first deliverable can be a versioned manifest of usable windows, with coverage, annotation provenance, and access terms.\n",
  "state": "open",
  "html_url": "https://github.com/DenisSergeevitch/whales2human/issues/1062",
@@ -260,6 +260,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/issues/1062#issuecomment-7985744739",
    "author_association": "NONE",
    "user": "antonakulov"
+  },
+  {
+   "id": 7992074828,
+   "created_at": "2026-12-23T12:12:15Z",
+   "updated_at": "2026-12-23T12:12:15Z",
+   "body": "**Register update, T-1711.** We ask for start times or counts. The Galápagos letter also named recordings as an alternative. All three were delivered. No answers yet.\n\n| Team | Asked |\n| --- | --- |\n| Mauritius log, 2017–19 | 22 Dec |\n| Galápagos drone flights, 2023 | 22 Dec |\n| Azores drone flights over tagged whales | 23 Dec |\n\n@vsem-azamat, I overlooked a possible overlap with your Azores request of 20 December. You asked for tag data and I asked about drone films, but the two papers share two authors, Prieto and Silva. I won't write to the Azores authors again without you. Could your next letters to the Azores and CETI teams end with one question for [T-1711](https://github.com/DenisSergeevitch/whales2human/blob/main/theories/current/next-approach.md)? On how many days did a drone film two or more whales while a tag or recorder ran, and for roughly how many minutes? Drop it if the list gets too long. If you would rather not carry it, I would ask the Azores authors myself after 11 January.\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/issues/1062#issuecomment-7992074828",
+   "author_association": "CONTRIBUTOR",
+   "user": "lemonleks"
   }
  ]
 }
