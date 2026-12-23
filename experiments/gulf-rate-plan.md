@@ -1,0 +1,9 @@
+# GC-06 | What if the timing error changes gradually?
+
+23 December 2026 · @abarsegov with OpenAI Codex. The [arbitrary-error test](gulf-error-plan.md) could not exclude 30 matches with ±1 second of timing error. Here constrain the *change* in error between samples instead. Same frozen [#1951](https://github.com/DenisSergeevitch/whales2human/pull/1951) histories and mark data as [GC-04](gulf-fraction-plan.md). This cannot reverse the arbitrary-error conclusion.
+
+Map each tag time s to s + constant + e(s). For all recorded times require |e(s)−e(t)| ≤ r |s−t|. Allow unrelated constants and functions on the two tags. Primary r is 50 parts per million. Report 10, 25, 100 and 200 as sensitivity only. These are illustrative bounds without evidence of calibration.
+
+Center the error range on each tag by absorbing its midpoint into the constant. The remaining error is at most half the recorded span times r. At each valid history, temporarily remove the error of its last mark as well. Relative to this mark, any mark of that 90-second history differs by at most 90r/(1−r) seconds of timing error. Use 100r for a conservative local tolerance. For the mandatory shallow-mark check, all candidates inside the putative history also lie within 100 elapsed seconds of that same last mark. Calculate the GC-05 necessary integer cells with local tolerance. Map back to one fixed grid by expanding cells in both directions by the ceiling of half the recorded span times r. Count maximal overlap over residues and offsets. This gives the clock freedom to change inconsistently between nearby histories, favoring rescue.
+
+Verify nested bounds and inclusion of the prior exact witness. Recount the primary maximum directly without polynomial multiplication. A ceiling under 30 matches rules out a timing-only rescue under that rate constraint. Otherwise leave it unresolved. No claim for timestamp jumps, changed data coverage, or a biological effect.

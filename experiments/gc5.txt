@@ -1,0 +1,10 @@
+stream marks, whole, projected, pieces, singleton tick 50517 1582 1740 1746 0
+stream marks, whole, projected, pieces, singleton tick 81511 1570 1793 1807 0
+error 0.0 cells 1758 1835 joint ceiling 12 match ceiling 12 excluded
+error 0.1 cells 2258 2203 joint ceiling 17 match ceiling 16 excluded
+error 0.5 cells 3563 4894 joint ceiling 34 match ceiling 34 unresolved
+one second direct count 68
+error 1.0 cells 5308 8247 joint ceiling 68 match ceiling 68 unresolved
+error 2.0 cells 10298 14848 joint ceiling 151 match ceiling 150 unresolved
+error 5.0 cells 21292 34786 joint ceiling 599 match ceiling 598 unresolved
+checks projection inclusion and nesting passed
