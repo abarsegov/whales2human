@@ -1,0 +1,27 @@
+check hashes, calendars and movement files 3933 23
+check sw133b tokens {'': 157}
+check exclusions {('sw106a', 'own', 'after-cutoff'): 5, ('sw106a', 'outside', 'after-cutoff'): 1}
+audit date tag IDN first all_eligible first20 first10 all20. Each vector neither new ended continuing
+tag 2015-03-02 sw061b 5586 5 32 [4, 0, 0, 1] [4, 0, 0, 1] [8, 0, 0, 24]
+tag 2015-03-19 sw078c 6070 1 4 [0, 0, 0, 1] [0, 0, 0, 1] [0, 0, 0, 4]
+tag 2015-03-26 sw085a 5151 1 5 [0, 0, 0, 1] [0, 0, 0, 1] [0, 0, 0, 5]
+tag 2015-03-31 sw090b 5151 3 19 [0, 0, 0, 3] [0, 0, 0, 3] [0, 0, 0, 19]
+tag 2015-04-01 sw091a 5759 2 31 [0, 0, 0, 2] [0, 0, 0, 2] [0, 0, 0, 31]
+tag 2015-04-01 sw091b 5726 3 52 [0, 0, 0, 3] [0, 0, 0, 3] [0, 0, 0, 52]
+tag 2015-04-07 sw097a 5759 1 23 [0, 0, 0, 1] [0, 0, 0, 1] [0, 0, 0, 23]
+tag 2015-04-10 sw100a 5981 1 7 [0, 0, 0, 1] [0, 0, 0, 1] [0, 0, 0, 7]
+tag 2015-04-10 sw100b 5979 2 27 [1, 0, 0, 0] [1, 0, 0, 0] [1, 0, 0, 26]
+tag 2014-04-16 sw106a 5720 2 8 [0, 0, 0, 0] [0, 0, 0, 0] [0, 0, 0, 8]
+tag 2016-04-24 sw115b 5712 1 28 [0, 0, 0, 0] [0, 0, 0, 0] [0, 0, 0, 28]
+tag 2016-05-12 sw133a 5987 1 2 [0, 0, 0, 1] [0, 0, 0, 1] [0, 0, 0, 2]
+tag 2016-05-13 sw134a 5981 1 10 [0, 0, 0, 1] [0, 0, 0, 1] [0, 0, 0, 10]
+support all series and filtering 24 {'kept': 20, 'left': 3, 'coverage': 1}
+summary prior for original 239 {'already': 239}
+summary first20 [5, 0, 0, 15] dates 9 tags 11 known wearers 8 all resolved new dates 0
+duplicates first20 ['2015-04-01', '2015-04-10']
+summary first10 [5, 0, 0, 15] dates 9 tags 11 known wearers 8 all resolved new dates 0
+duplicates first10 ['2015-04-01', '2015-04-10']
+summary all20 [9, 0, 0, 239] dates 11 tags 13 known wearers 10 all resolved new dates 0
+duplicates all20 ['2015-04-01', '2015-04-10']
+summary upper bound new 4 of 24
+decision common lead excluded in this roster
