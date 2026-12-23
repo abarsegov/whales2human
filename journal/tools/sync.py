@@ -15,7 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import settle  # noqa: E402
 
 MAIN = "https://github.com/DenisSergeevitch/whales2human"
-# branch: (pull request, branch it builds on)
+# branch: (pull request, branches it builds on)
 BRANCHES = {                                                                # merged and taken out: #1254 to #1257, #1522, #1523, #1613, #1614
     "claude/adeon-far-bearings": (1782, None),
     "claude/adeon-far-first-season": (1976, "claude/adeon-far-bearings"),
@@ -34,6 +34,7 @@ BRANCHES = {                                                                # me
     "claude/range-fix": (2272, None),
     "claude/own-pace": (None, "claude/aeon-new-recorders"),                      # not opened yet
     "claude/gulf-course": (2233, "claude/aeon-new-recorders"),
+    "claude/own-course": (None, "claude/gulf-course", "claude/own-pace"),         # not opened yet
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")
@@ -89,9 +90,9 @@ def main():
     git(here, "fetch", "-q", MAIN, "main:refs/remotes/upstream/main", "--force")
     git(here, "fetch", "-q", "origin")
     head = git(here, "rev-parse", "--short=8", "upstream/main").stdout.strip()
-    numbers = git(here, "ls-remote", MAIN, *(f"refs/pull/{n}/head" for n, _ in BRANCHES.values() if n)).stdout
+    numbers = git(here, "ls-remote", MAIN, *(f"refs/pull/{n}/head" for n, *_ in BRANCHES.values() if n)).stdout
     done = set()
-    for b, (n, parent) in BRANCHES.items():
+    for b, (n, *parents) in BRANCHES.items():
         where = work / b.split("/")[-1]
         if not where.exists():
             git(here, "worktree", "add", "-q", str(where), b)
@@ -103,8 +104,9 @@ def main():
             print(f"#{n} {b}: merged into main, nothing to do")
             done.add(b)
             continue
-        ref = parent if parent and parent not in done else "upstream/main"
-        trouble = merge(where, ref, f"Merge main at {head}, all rows of main kept")
+        trouble = []
+        for ref in [x for x in parents if x and x not in done] or ["upstream/main"]:
+            trouble += merge(where, ref, f"Merge main at {head}, all rows of main kept") or []
         lost = [x for x in git(where, "diff", "upstream/main", "--", "*.md", *(f":!{f}" for f in OUR_PAGES)).stdout.split("\n")
                 if re.match(r"-(?!--)\s*\S", x) and not x[1:].startswith(OUR_LINES)]
         if trouble or lost:

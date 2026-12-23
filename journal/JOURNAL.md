@@ -32,6 +32,8 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
 - **It covers at least 3 km** (E057, held at BLE): far whales are as alike in course and pace as close ones. **It does not reach the next station, 97 km away** (E059, held, pace).
 - **A common depth needs no common course, the pace partly goes with it** (E060, held at BLE).
 - **What they share belongs to an hour or two, not to the moment** (E049): course, depth, pace and vertical speed. Certainly different whales up to 1.5 hours apart are alike. Same recording against the hour around it: +0.05 to +0.07 in all four, none certain.
+- **For the pace, another whale tells nothing beyond a whale's own past** (E076, held at the Northeast Channel). For the course it foretells a little, and whether beyond the own past cannot be said (E078).
+- **Whales click faster by day** at the Northeast Channel and off Virginia to Florida (E070), which explains little of the shared hour.
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
 
 ## Datasets
@@ -776,6 +778,33 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Northeast Channel, exploratory:** same way less opposite ways +0.47 under every weight, and the paces are closer. The best lead left for company. New recordings needed.
 - **Rule from now on:** a plan names the weight. Every result is also given with pairs alike, days alike, and as a mean gap.
 
+### E074 Echoes from the surface as a ruler at the Northeast Channel (2026-12-23, **not pursued**)
+
+- 244 m deep. Echoes are visible, but most whales are more than 3 km away, where the echo comes less than 8 ms later. Summer water bends the rays. No distances from this.
+
+### E075 A whale can be known again by its pulses (2026-12-23, method, **works for large males**)
+
+- The spacing of the pulses in a click, from the mean cepstrum, 4.3 to 9 ms. Clear in half of the whales in the Gulf of Maine. One whale: less than 0.1 ms apart. Two: more than 0.3 ms and no trace of the other's.
+- Two whales in one recording agree in 8 to 15%, whales 12 to 90 minutes apart in 29 to 41%, days apart in 11 to 22%. Noise misreads 0 to 0.2% of whales. Not tested: the same whale from another side.
+- Does not work at Blake Escarpment, where the peaks lie near 3 ms and do not repeat.
+
+### E076 Its own past or another whale's: the pace (2026-12-23, plan 40f657240, scored 17:25 UTC, **held**)
+
+- Northeast Channel 2023 to 2025. Another whale's pace 12 to 90 minutes earlier alone +0.25 (0.02 to 0.45), its own +0.67 (0.56 to 0.77). **Both known: another's -0.05 (-0.21 to +0.15).** A planted share of 0.25 is found in 94%.
+- Six recorders inside the Gulf (plan e22e11505): another's alone -0.08 (-0.37 to +0.21), rule 2 not held. Beside the own past -0.02 (-0.17 to +0.14).
+- **The first answer to the question of the project for one behaviour:** for the pace another whale adds nothing we could find. Branch `claude/own-pace`.
+
+### E077 Do males of one size hunt together? (2026-12-23, plan 51a1c5735, **not confirmed**)
+
+- 2022, explored: 47% of pairs in one recording within 0.5 ms, 28% on other days. 2023 to 2025: 30.5 against 26.8%, +4 points (-4 to +12). Inside the Gulf +9 (-10 to +23). In `claude/own-pace`.
+
+### E078 Its own past or another whale's: the course (2026-12-23, plan a79052b66, scored 17:49 UTC, **held, barely**)
+
+- Asked by @siriusfreak in the review of #2233: is the common course between recordings one whale heard twice? They found that about half of the +0.37 is there between recordings of one day.
+- Surely different whales, 12 to 90 minutes: +0.27 (0.003 to 0.53) inside the Gulf, +0.21 (0.05 to 0.37) at the entrance. Its own +0.49 and +0.32. With pairs or days alike both include 0.
+- Beside the own past +0.13 (-0.04 to 0.34) and +0.25 (0.03 to 0.46). **Not claimed:** noise in the drift alone gives +0.15 and +0.14.
+- **Lesson:** "beyond its own past" needs an own past that is measured well. Work out what noise alone would give before writing the rule. Branch `claude/own-course`.
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).
@@ -787,6 +816,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - Files are 9 or 5 minutes long with gaps between them (duty cycle).
 - "A later whale from behind is another whale" (E064) is wrong. Only two whales of one recording, or a distance no whale could swim, are certain.
 - The weight of a day must stand in the plan (E073).
+- A badly measured own past leaves room for a neighbour that tells nothing (E078).
 
 ## Next
 
