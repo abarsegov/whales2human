@@ -522,6 +522,12 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - **Lesson:** a direction is not a whale. Any test of order in time needs whales far apart or a second mark of identity.
 - Pull request text ready, branch `claude/starts-and-stops`.
 
+### Supply check: feeding buzzes on the seafloor recorders (2026-12-23, **not enough, dropped before any plan**)
+
+- Question it was for: does a neighbour turn towards a whale that has just caught something? A buzz is a burst of very fast clicks before a capture.
+- In a quarter of the recordings of five deployments there are 28 to 774 rows of 15 clicks or more at 12 to 130 ms from one direction. Nearly all lie in crowds: in the 20 s before, clicks from that direction already come every 40 to 100 ms, equally loud. A real buzz follows steady clicks 0.4 to 1 s apart and is much fainter. Perhaps two in a hundred look like that.
+- So these recorders do not hear buzzes. Tags do.
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).
