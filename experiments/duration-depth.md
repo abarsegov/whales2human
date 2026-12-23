@@ -34,6 +34,19 @@ These errors are in m/s. Against the average correction, adding duration helped 
 
 Five groups are too few to rule out smaller effects. Annotations identify local roles retrospectively, with no independent caller confirmation or proof of hearing. Detection changes near the surface. Shared movement and sampling can link timing to depth. A different horizon, another type or a response other than depth could behave differently. A new evaluation needs unused encounters with matched annotations and on-animal pressure, and the same simple motion benchmark.
 
+## What changes if the same wearer cannot be in training?
+
+[ED-04](duration-wearer-plan.md) was added after the first report. The five encounters represent **three recorded wearers**. All 49 spaced calls in the sw078a, sw085a and sw090b groups were recorded on FORK (IDN 5151). Each of those groups had that wearer in its original training set. The other groups had IDNs 5586 and 5979. This follows the repeated-wearer warning in [SOURCES](../SOURCES.md).
+
+I held out all of a wearer's encounters together, otherwise preserving the forecasts and training weights. Both summaries of the same predictions miss the 5% screen and simple persistence.
+
+| Evaluation weighting | Carry speed | Fitted history | History and duration | Gain vs history | Duration correction to speed |
+|---|---:|---:|---:|---:|---:|
+| Equal encounter | 0.09773 | 0.11808 | 0.11395 | +3.50% | 0.09940 |
+| Equal wearer | 0.10619 | 0.12338 | 0.11934 | +3.27% | 0.10709 |
+
+Errors are mean absolute errors in m/s. On the dense 942 calls the change switches from a 1.64% loss in ED-02 to a 1.15% gain with wearer holdout and equal encounter weights. The sign of this small change is sensitive to the split. Three wearers fall short of the five-group minimum at the individual level. The outside callers may also recur. [Per-group scores and checks](ed4.txt) · [program](duration_wearer.py). Run `python -IB duration_wearer.py .. S19A_CSV S06_DIR` as below.
+
 ## Replay
 
 Use the repository with full Git history including c1aafaac2, and change to the experiments directory. Supply local files outside the repository. S06_DIR is a directory of original pressure MAT files. Multiple directories can be passed as separate arguments. The programs check the CSV digest, 22 movement-file digests, and the two pinned Git blobs for the manifest and deployment boundaries. Assertions must be enabled. Tested with Python 3.12, NumPy 2.3.5 and SciPy 1.16.3.
