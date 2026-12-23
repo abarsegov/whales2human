@@ -692,6 +692,13 @@ Every number was reproduced. What had to change is wording, and the pattern is t
 - **It matters.** Exploratory set of E062, same way, up to 1.5 hours: later whale ahead +0.67, behind +0.32. Two whales for certain (one recording or behind): same less opposite ways **+0.19 (0.07 to 0.31)**, not +0.37. Added to the Gulf plan as measure 4 at 14:13 UTC, before any track there existed.
 - **Checked our other results.** E059 (same station against the next one) had this hole. With two whales of one recording it is +0.41 against +0.05, difference +0.36 (0.20 to 0.56), so it stands. Hole and check are now on the page. E060 and E049 already had pairs of one recording and pairs too far apart. E035, E041 use whales heard at once.
 
+### E065 Does a slow click pace foretell that whales leave? (2026-12-23, plan frozen 14:19 UTC in 17c0c4a98, scored once, **failed, dropped**)
+
+- **Development 2018-2019:** one spread slower, 6% fewer whales in the next three hours (-0.065, -0.123 to -0.010), number now and before, noise and loudness held.
+- **Test, 24 deployments, 3,680 station-hours:** **-0.020 (-0.042 to +0.001)**. The same with time turned round -0.031 (-0.056 to -0.006), so no forecast. The test finds -0.03 in 87% of runs, so an effect as in development is excluded.
+- Slow clicks go with slightly fewer whales, before as much as after. Branch `claude/pace-and-leaving`, no pull request.
+- `hours.csv` there has pace, noise, loudness and count for 4,352 station-hours. Useful again.
+
 ### Upkeep, 2026-12-23: files above 1 MiB
 
 The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a limit of 1 MiB for a file. Seven of our tables in #1782, #1976, #1978, #2022 and #2069 were above it. They are now gzip files. Every score that reads them was run again and is the same. **Run this check on each branch before it is offered.**
