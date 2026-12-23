@@ -50,3 +50,19 @@ coincident events.
    a whole-crop all-source task. A central-coda task is a different
    estimand. The union is still incomplete and cannot authenticate
    identities, prove receipt or establish independent evaluation.
+
+## Input clarification on 23 Dec 2026
+
+The first input check stopped at the non-increasing times assertion,
+before the main program reached the overlap or scoring code. The
+duration-unique helper joins 189 clips, as reported in #748. Use
+[the sequence](join_audio.py) for all 218, verify every joined length
+and require all unique joins to agree.
+
+S19A lines 110, 156 and 182 have zero gaps followed by positive
+entries. The review's 1,310 count is achieved by stopping at the
+first nonpositive gap. Keep this as primary. Also use all positive
+gaps in column order through ICI40 if counts and durations agree, and
+drop these three rows as both sources and destinations as a sensitivity
+check. Neither convention can authenticate a click by itself.
+The independent checker was requested before this clarification.
