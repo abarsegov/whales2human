@@ -509,6 +509,19 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - Also looked at in 2023 only, no plan: slow clicks are about as common with one hunting whale near as with four (9, 9, 10, 8%). If every whale near made them equally often it would rise fourfold.
 - In the pull request of E043 as "a lead that fell".
 
+### E045 Do hunting whales start and stop clicking together? (2026-12-23, plan frozen 08:58 UTC in 6ff2f52a1, scored once, **independent as predicted**)
+
+- 2023 for the plan, 2022 and 2024 to 2025 for the test, 6,252 starts and 6,462 stops. Beyond chance for 100 events: start-start +0.2 (-0.6 to +1.1), stop-stop +0.5 (-0.5 to +1.6), stop-start **+1.9 (+0.8 to +2.9)**. All within the planned 3.
+- We had guessed that a quarter of the starts are dives. At most 13% are. The rest are whales that turn.
+
+### E046 One falls silent, another starts? (2026-12-23, plan frozen 09:08 UTC in c80f1150d, scored once, **not confirmed, dropped**)
+
+- Thirty other deployments of ADEON and AEON, about 20,000 stops. **+0.4 (-0.1 to +0.9).** One in 100 would have been found in 78% of trials.
+- In passing: start-start +1.4 and stop-stop +1.0, both from pairs 13 to 14 degrees apart, the limit of the count. Beyond 20 degrees nothing.
+- **After the score, exploratory:** events with two minutes of full silence, 1.5 an hour, about the number of hunts. Start-start -0.2 (-1.0 to +0.6) with 3,547 starts. Stop-start +1.3 looked like taking turns, strongest in recordings of 19 minutes. It is mostly one whale passing from one direction to the next: at 20 to 40 degrees 69% have the same loudness, in the reverse order 29%. 80 pairs against 59 at 90 to 180 degrees remain unexplained. Not to be mined further on these data.
+- **Lesson:** a direction is not a whale. Any test of order in time needs whales far apart or a second mark of identity.
+- Pull request text ready, branch `claude/starts-and-stops`.
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).

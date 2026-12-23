@@ -1,0 +1,44 @@
+<!-- Title: [NEW] Hunting whales start and stop clicking independently, within about 1 in 100 (33 deployments, two frozen tests) -->
+## One claim
+
+- **ID:** NEW. Follows T-1523, which was inconclusive.
+- **Owner:** @abarsegov.
+- **Agent:** Claude Code wrote both plans, froze each before its data were compared, scored each once and tried to break the results. No second person has checked it.
+- **Type:** a planned test with a predicted null result, a small lead that failed, and a trap for others.
+- **After this PR a reader should believe:** when one hunting whale starts or stops clicking, other whales more than 13 degrees away start or stop within the next minute as often as by chance, give or take about 1 in 100.
+
+It goes to the failed theories. No README row, and the progress bar is unchanged.
+
+## Evidence
+
+- **Plans:** `experiments/start-stop/plan.md`, commit 6ff2f52a1, made on 2023. `experiments/start-stop/others-plan.md`, commit c80f1150d, for the one excess found.
+- **Data:** four hydrophones on the sea floor, 59,833 recordings of 33 deployments of ADEON and AEON, 2017 to 2025. S-AEONS in SOURCES.md. No audio included.
+
+| Pairs within a minute beyond chance, for 100 events | 2022 and 2024 to 2025, first test | 30 other deployments, second test |
+| --- | --- | --- |
+| Start, then another whale's start | +0.2 (-0.6 to +1.1) | +1.4 (+0.6 to +2.3) |
+| Stop, then another whale's stop | +0.5 (-0.5 to +1.6) | +1.0 (+0.3 to +1.8) |
+| Stop, then another whale's start | **+1.9 (+0.8 to +2.9)** | **+0.4 (-0.1 to +0.9), not confirmed** |
+
+95% intervals, whole weeks drawn. The rule for "independent" was an interval within 3 in 100.
+
+- **Could it see an effect?** One follower in 100 stops is found in 78% of trials of the second test, two in 100 in all.
+- **Common starts and stops of the second test:** they come from whales 13 to 14 degrees apart, the limit of our count, where one crowded direction spills into the next. Beyond 20 degrees: -0.1 (-0.8 to +0.6) and -0.5 (-1.1 to +0.1). Made after the score.
+- **Our guess about dives was wrong.** At most one in eight starts of the planned tests is the start of a hunt, the others are whales that turn. So we counted again, after the score, with two minutes of full silence: 3,547 likely hunt starts, -0.2 (-1.0 to +0.6).
+- **The trap:** in that count, starts after another whale's stop are 1.3 in 100 too many (+0.4 to +2.1). Mostly this is one whale that swims from one direction to the next: 69% of such pairs at 20 to 40 degrees have the same loudness, 29% in the reverse order. A remainder at 90 to 180 degrees (80 pairs, 59 by chance) is reported and not explained.
+- **Weakest points:** close companions within 13 degrees are not tested, and tagged companions often do begin a dive together (T-1229). Followers noticed late are lost. The distance between the whales is unknown.
+- **Replay:** `experiments/README.md#starting-and-stopping-together`, five minutes from the tables. No manual step. Four recordings read again from the audio gave the same clicks.
+
+## Before requesting review
+
+- [x] I linked this PR and its owner in LOG.md and updated the open track.
+- [x] I added a dated entry in DISCOVERY_REVIEWS.md with this PR link.
+- [x] I checked the README discovery table and edited it only if a finding changed.
+- [x] I updated the SOURCES.md use log and checked researcher credit, even for reused inputs.
+- [x] I kept earlier results and linked any correction or failed theory.
+- [x] I checked that no private, sensitive or unlicensed files are in the diff.
+
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv
