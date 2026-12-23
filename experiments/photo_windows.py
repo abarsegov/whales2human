@@ -13,7 +13,7 @@ WEAR = {'2014-04-16':[5720,5719],'2014-04-24':[5979,5987],'2014-04-29':[6052,575
         '2015-03-31':[5560,5151],'2015-04-01':[5759,5726],'2015-04-07':[5759],
         '2015-04-10':[5981,5979]}
 
-def read(book):
+def read(book,allow_unknown=False):
     assert sha256(book.read_bytes()).hexdigest()=='10b03068bc973250912de0b312e4845053d4be6cf3f2c62ac65d247fe7d1a30f'
     x = load_workbook(book,read_only=True,data_only=True)
     rows = x.worksheets[0].values
@@ -22,7 +22,7 @@ def read(book):
     for row in rows:
         r = dict(zip(keys,row))
         date = r['DateTime']
-        if not date or not r['IDN'] or not r['Part']: continue
+        if not date or not r['IDN'] or (not allow_unknown and not r['Part']): continue
         if not isinstance(date,datetime): date = from_excel(float(date))
         d = date.date().isoformat()
         if d not in WEAR: continue
