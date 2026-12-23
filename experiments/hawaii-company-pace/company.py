@@ -52,6 +52,8 @@ def main(path):
     print(f"{path}: {len(y)} lines, {d['good'].sum()} whales, {len(k)} with company, {len(np.unique(d['encounter'][k]))} encounters")
 
     def score(name, z, p):
+        if len(p) < 2:
+            return print(f"  {name:42s} {len(p)} pairs, too few")
         s, v = Q.line(name, d, z, p), Q.strangers(d, z, p)
         if s is not None:
             print(f"  {'    whales of other encounters':42s} {v.mean():+.2f}  95% below {np.percentile(v, 95):+.2f}, p {(1 + (v >= s).sum()) / (len(v) + 1):.4f}")
@@ -66,6 +68,8 @@ def main(path):
     print("Without a vote")
     score("together, as it is", z, p)
     print(f"      pace {2 ** b[0] - 1:+.0%} when the number doubles")
+    if len(p) < 3:
+        return
     for name, c in (("noise and loudness", ("noise", "loud")), ("pitch", ("pitch",))):
         Q.line(name + " taken out", d, Q.centred(d, k, without(d, k, y, *(d[x] for x in c))[0]), p)
     q = p[(d["pace"][p] < 1.2).all(1)]

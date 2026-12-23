@@ -1,0 +1,8 @@
+held-out.csv: 107 lines, 88 whales, 2 with company, 1 encounters
+With a vote
+  1. together, number of whales taken out    1 pairs, too few
+  2. together, both small                    0 pairs, too few
+  3. half an hour to two hours apart         0 pairs, too few
+Without a vote
+  together, as it is                         1 pairs, too few
+      pace +0% when the number doubles

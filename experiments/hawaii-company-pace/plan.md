@@ -50,3 +50,13 @@ With fewer than 8 encounters there is no verdict on a rule. An interval that inc
 - **Why.** The same food, depth or place would do it. A shared situation is no evidence that whales listen to each other.
 - Whether a whale half an hour later is another whale. Rule 3 may compare a whale with itself.
 - Pulse spacing at a towed array can be disturbed by the echo from the surface. It decides only who counts as small.
+
+## Outcome (added 2026-12-23, after the score)
+
+**No verdict.** The 728 held-out windows gave [88 whales, two of them with company](held-out.txt): one pair in 24 encounters. All minutes were read and checked. The clicks per minute agree with those published in the coda data set.
+
+The five development encounters had been picked by others for their many whales, 100 to 560 clicks a minute. The held-out ones hold 5 to 200, mostly one whale or two. The published table of minutes would have shown this beforehand. We should have looked there before we froze the plan.
+
+What is left is the development output. Four big companies clicked every 0.49, 0.52, 0.56 and 0.64 s, small whales together +0.39 (0.22 to 0.52). Four companies picked before the plan are a hint and no result.
+
+After the score only a guard for too few pairs was added to `company.py`, because it stopped with an error.
