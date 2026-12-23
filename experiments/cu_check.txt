@@ -1,0 +1,5 @@
+waits 1002 short-limit eligible bins 75
+primary {'bins': 17059, 'targets': 867, 'Q bins': 1476, 'Q targets': 69} Q target dates 8 {'2014-04-16': 2, '2015-03-02': 44, '2015-03-19': 3, '2015-03-26': 10, '2015-03-31': 4, '2015-04-01': 1, '2015-04-07': 3, '2016-05-13': 2}
+sensitivity {'bins': 17071, 'targets': 868, 'Q bins': 1476, 'Q targets': 69} Q target dates 8 {'2014-04-16': 2, '2015-03-02': 44, '2015-03-19': 3, '2015-03-26': 10, '2015-03-31': 4, '2015-04-01': 1, '2015-04-07': 3, '2016-05-13': 2}
+floating round-trip {'primary': 17055, 'Q': 1472}
+changed primary windows {('gained', 'cap', 'exact horizon', True): 4} {('sw061b', 423): 1, ('sw061b', 615): 1, ('sw061b', 694): 1, ('sw061b', 1011): 1}
