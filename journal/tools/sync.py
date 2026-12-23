@@ -16,15 +16,16 @@ import settle  # noqa: E402
 
 MAIN = "https://github.com/DenisSergeevitch/whales2human"
 # branch: (pull request, branch it builds on)
-BRANCHES = {                                                                # merged and taken out: #1254 to #1257, #1523, #1613, #1614
-    "claude/adeon-first-season": (1522, None),
+BRANCHES = {                                                                # merged and taken out: #1254 to #1257, #1522, #1523, #1613, #1614
     "claude/adeon-far-bearings": (1782, None),
+    "claude/adeon-far-first-season": (None, "claude/adeon-far-bearings"),       # not opened yet
+    "claude/adeon-regular-tide": (None, None),                                  # not opened yet
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")
 # text of ours that is on main already: a branch may change it on purpose
 OUR_PAGES = ("discoveries/shared-course.md", "discoveries/shared-depth.md")
-OUR_LINES = ("| [SADEON](", "- For [shared course](", "| [Hunting whales tend to share a course, at one site]")
+OUR_LINES = ("| [SADEON](", "- For [shared course](", "| [Hunting whales tend to share a course, at one site]", "| [Hunting whales tend to share a course, at two sites]")
 CONFLICT = re.compile(r"<<<<<<< [^\n]*\n(.*?)\|\|\|\|\|\|\| [^\n]*\n(.*?)=======\n(.*?)>>>>>>> [^\n]*\n", re.S)
 
 

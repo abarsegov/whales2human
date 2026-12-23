@@ -16,13 +16,13 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   independently of timing is the missing ingredient.
 - This program, three seasons of ADEON, nearly all data from one site (BLE):
   - **Held twice or more under frozen plans:** whales that click at the same time share a course (E009, E017) and, in the same minute, a depth (E014, E017).
-  - **Not confirmed elsewhere:** the shared course at VAC, HAT, JAX and CHB (E031), +0.06 (-0.12 to 0.32). Days left out by the plan give +0.54, so a third season decides (E032).
+  - **The shared course is no longer a finding at one site.** Of two planned tests at VAC, HAT, JAX and CHB the first failed (E031, +0.06, -0.12 to 0.32, mostly VAC) and the second held (E032, +0.56, 0.22 to 0.88, 13 of 15 days at HAT). VAC stays unclear. The Gulf Stream is not ruled out at HAT.
   - **Exploratory:** they stand side by side (E010). SAV does not support it as a second site.
   - **Not confirmed:** the two-minute forecast from neighbours (E011 corrected, 4.8%, -0.3 to 8.2) and a drift towards their depth (failed in E017).
   - **What a neighbour tells about a whale's next two minutes is the course that whales there had already kept** (E017, post hoc). Partial r +0.10 (0.05 to 0.16) beyond the older whales, +0.01 (-0.03 to 0.06) beyond one course pooled from them and the neighbours.
   - A current is too weak to give this course in 2017-2018 and an unlikely cause in 2019-2020 (E023). A regular tide is ruled out as the main cause (E033).
   - Dive starts and silences: no sign that one whale's sets off another's, but the test is weak (E022, corrected in E030, inconclusive).
-  - **Pull requests merged into main on 2026-12-22:** #1254 to #1257, #1523, #1613 and #1614. Open: #1522 and #1782 (E031).
+  - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613 and #1614. Open: #1782 (E031). Waiting to be opened: the tide (E033) and Hatteras (E032).
   - Reactions to single clicks and pauses: none seen, but the test is blunt (E007 corrected, inconclusive).
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
 
@@ -348,7 +348,7 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - **Checked on the way:** HAT and CHB hold every recording twice, as FLAC and WAV. Twelve pairs are identical. The first run on VAC ran out of memory before any score, fixed without changing a bit of the result.
 - [Page](https://github.com/abarsegov/whales2human/blob/claude/adeon-far-bearings/theories/failed/shared-course-elsewhere.md), [#1782](https://github.com/DenisSergeevitch/whales2human/pull/1782), opened by the local session at 22:42 UTC.
 
-### E032 Which was unusual, the test days or the days left out? (2026-12-22, started 22:20 UTC, screening)
+### E032 Does the shared course hold at other sites in an unread season? (2026-12-22 and 23, **held, mostly at Hatteras**)
 
 - E031 contradicts itself: +0.06 on the test days, +0.54 on the days left out, +0.61 in 2019-2020. Only recordings that nobody has read can settle it.
 - VAC AMAR506, HAT AMAR381 and 509, JAX AMAR494 and 504, CHB AMAR493 and 507 of 2017-2018 are unread, at 8 kHz. 
@@ -361,6 +361,12 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - 00:39 UTC: code for the side reports (`far_first.py`) committed in 8d20bf93, before the score. Tried on the two seasons already known. Exploratory:
   - Recordings of one day do not agree more with each other than recordings of different days (0.81 to 0.97 times chance, three sets). So no sign that some days are "course days" and others are not. The split of E031 may be mere noise, with the truth in between.
   - With equal days the earlier test is +0.16 (-0.13 to 0.45) instead of +0.06, and 2019-2020 is +0.37 (0.13 to 0.60) instead of +0.61. Days with many whales pull the score both ways.
+- **02:20 UTC, scored once: +0.56 (0.22 to 0.88)**, 77 pairs on 15 station-days, strangers 95% below +0.23, p .0005. **Held**, with exactly the least number of days that the plan asks. HAT has 13 of them, VAC and CHB no pair. AMAR375 stayed out, 33% of its loud clicks fit one array shape.
+- Both planned tests together +0.25 (0.06 to 0.51). HAT is alike in three seasons (+0.62, +0.64, +0.46). VAC is not (+0.04 on test days, +0.26, +0.64).
+- Tried to break it: no whale is heard twice, pairs drift at different rates, rhythm of sperm whales. Pairs more than 30 degrees apart alone give only +0.37 (-0.33 to 0.98).
+- **Gulf Stream, plan at 02:24 UTC before its speeds were read:** inconclusive. Random swimmers in usual currents reach +0.56 in 4.2% of draws at 50 m, 0.1% deeper. Added later: a current that steady would carry whales of different days alike, and they do not swim alike. At most 0.3% of draws explain both.
+- **Lesson:** a score that only counts directions is easily raised by a strong steady current. Strangers of other days are the control for that, and the plan should have named the difference to them as the measure.
+- Branch `claude/adeon-far-first-season`, [page](https://github.com/abarsegov/whales2human/blob/claude/adeon-far-first-season/discoveries/shared-course-hatteras.md), pull request text ready.
 
 ### E033 Does a tide carry the whales on their common course? (2026-12-22, **ruled out as the main cause**)
 
@@ -395,8 +401,7 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 
 ## Next
 
-1. **E032, the deciding test of the shared course elsewhere:** season 2017-2018 at VAC, HAT, JAX and CHB. Running, VAC first. Score once under the frozen plan when every recorder is done. If it fails we stop looking at these sites.
-2. **Before a new question is chosen:** read issue #1062 (data requests, ongoing research) and the open pull requests. The project asks for this since 2026-12-22, 22:01 UTC. This agent cannot read issues of the main repository itself, so the post office now brings both into `claude/inbox` (`issue-1062.json`, `open-pulls.json`).
-3. **The sound itself.** So far only positions were used. Does the kind of sound (buzz, slow clicks, coda) of a neighbour go with a change that the common course does not explain?
-4. **Does a whale restore its spacing when a neighbour drifts?** Underpowered with one lander: range noise is about twice the effect (E013).
-5. The 1969 report on currents near the Bahamas array (SAUTEC) is known only from its abstract. The archive refuses automated downloads.
+1. **Before a new question is chosen:** read issue #1062 (data requests, ongoing research) and the open pull requests. The project asks for this since 2026-12-22, 22:01 UTC. This agent cannot read issues of the main repository itself, so the post office now brings both into `claude/inbox` (`issue-1062.json`, `open-pulls.json`).
+2. **The sound itself.** So far only positions were used. Does the kind of sound (buzz, slow clicks, coda) of a neighbour go with a change that the common course does not explain?
+3. **Does a whale restore its spacing when a neighbour drifts?** Underpowered with one lander: range noise is about twice the effect (E013).
+4. The 1969 report on currents near the Bahamas array (SAUTEC) is known only from its abstract. The archive refuses automated downloads.
