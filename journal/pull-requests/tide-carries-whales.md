@@ -3,7 +3,7 @@ Rules out a rival explanation of #1254. Independent of #1522 and #1782, merges i
 
 ## One claim
 
-- **ID:** new. Parent: T-1254.
+- **ID:** T-1977. Parent: T-1254.
 - **Owner:** @abarsegov. The question came from @yesetsissenov.
 - **Agent:** Claude Code designed the method, ran it and planted tides to see what it can find. No second person has checked it.
 - **Type:** planned test of a rival explanation, on recordings used before for the common course but never by phase of a tide.
