@@ -982,6 +982,15 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - Branch `claude/depth-elsewhere`, page `discoveries/shared-depth-elsewhere.md`, to open. It has a README row of its own.
 - **Lesson:** ask again whether a limit of ours (250 m) made a place look empty.
 
+### E100 Do whales share a depth because they are of one size? (2026-12-23, exploratory at BLE, **no**)
+
+- **Why:** the rival of E099 that needs neither food nor listening. Size from the spacing of the pulses, now measured on the tracks themselves: 1,003 of 2,336 whales at BLE 2018 to 2020, 150 of 510 at SAV and WIL.
+- **Answer:** another whale's depth takes 30% (14 to 44) off the squared error, own size 4% (-3 to 10), size beside the other whale 1%. Pairs that differ by 10% or more in spacing +0.56, others +0.58.
+- **A false lead:** at BLE whales with long spacing hunt shallower, -0.075 of the spread per 10% (-0.102 to -0.043). Inside one recording there is nothing of it, and at SAV and WIL it is +0.030 (-0.029 to 0.090). So it is which company was there, not what a big body does.
+- **No clean test:** SAV and WIL have 17 pairs with both sizes. The season 2017 to 2018 was recorded at 8 kHz, where the spacing cannot be read (checked by cutting known whales down to that band: within 0.15 ms in 4 of 10).
+- **To correct:** `shared-pace.md` (#1978) says that spacing does not go with depth. On these tracks it does, a little.
+- Part of `claude/depth-elsewhere`.
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).

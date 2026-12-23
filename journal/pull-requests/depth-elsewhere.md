@@ -22,6 +22,7 @@ The finding gets a README row of its own. The progress bar is unchanged, because
 | Blake Escarpment, same measure | +0.44 (0.38 to 0.52) | 4,621 on 88 |
 | Whales of other days | -0.01 (-0.02 to 0.00) | |
 
+- **Is it that whales of one size keep company?** Asked after the score, at Blake Escarpment: the depth of another whale takes 30% (14 to 44) off the squared error of a whale's depth, its own size 4% (-3 to 10). Whales of different size share the depth as well as whales of one size. The new places have too few pairs with both sizes.
 - **Would chance pass?** Whales of different days put side by side pass in 1 to 2% of draws. Whales of Blake Escarpment cut down to these numbers always pass.
 - **Tried to break it:** the slope of the sea floor (second row), the heaviest days (+0.47 without three), one whale counted twice (none of 347 pairs), bent sound (+0.47 nearer than 2 km), bad echoes left in (+0.34).
 - **Weakest point:** Wilmington in 2019 to 2020 shows nothing by itself, +0.08 (-0.21 to 0.23). The seasons before carry the result there.
