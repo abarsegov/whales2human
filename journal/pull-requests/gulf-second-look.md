@@ -28,6 +28,7 @@ It adds one row to the README table and qualifies the rows on the shared pace an
 - **Tried to break the pace:** without any week +0.37 to +0.43. Every pair alike +0.31 (0.14 to 0.48). Whales 60 degrees apart or more +0.33 (0.14 to 0.45). Exactly two whales +0.36 (0.18 to 0.51). Loudness, noise and bearing taken out +0.34 to +0.39.
 - **Moment or day?** Less the pace of whales 2 to 24 hours away, +0.06 (-0.13 to +0.27) is left. So it looks like a shared situation and not a reaction.
 - **Counterexample:** Jordan Basin gave no likeness of pace in 2023, +0.01 (-0.45 to +0.48).
+- **A third look came out empty:** two more recorders got a plan of their own (`experiments/aeon/third-plan.md`, d4c1eff36). 13 pairs in three weeks where ten weeks were needed, so no verdict. At one of them noise of the mooring spoiled the directions and whales were missed.
 - **Weakest point:** one basin in one year gives nearly nine of ten pairs. The recorder in Wilkinson Basin ran together with one of the first try, so some males may have been heard at both.
 - **What would refute it:** an unread year inside the Gulf with ten weeks or more and an interval below +0.2.
 - **Sources:** S-AEONP in SOURCES.md. Sizes and SHA-256 of the 218 recordings are in `experiments/aeon/again-sha256.csv`.

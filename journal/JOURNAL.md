@@ -921,10 +921,13 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Codas.** 415 hours of Wake searched for short even groups of clicks. One stretch looks real, 12 August 2014, 23:00, five clicks of 0.16, 0.16, 0.19, 0.28 s again and again, 13 in five minutes. Two others with a steady 0.18 s are more likely a machine. So perhaps ten such stretches in all of Wake, and it listens five minutes in thirty.
 - **Verdict:** too few codas to ask what others do after one. Hunting groups are there for some 200 hours, but one hydrophone does not tell the whales apart.
 
-### E093 A third look inside the Gulf (2026-12-23, plan d4c1eff36 at 21:24 UTC, **running**)
+### E093 A third look inside the Gulf (2026-12-23, plan d4c1eff36 at 21:24 UTC, scored 21:40 UTC, **no verdict**)
 
-- AEON5 AMAR378 (Wilkinson Basin, July 2021 to January 2022) and AEON4 AMAR509 (Jordan Basin, February to August 2021). Common course and pace, one held and one failed in each of the two samples so far.
-- Agreed before: what held in two of three samples counts as held twice, what held once in three is no finding any more.
+- AEON5 AMAR378 (Wilkinson Basin, July 2021 to January 2022) and AEON4 AMAR509 (Jordan Basin, February to August 2021). 90 whales, 13 pairs, 4 days, 3 weeks. Ten weeks were needed. Added to #2388.
+- **At Wilkinson Basin whales were missed.** Half of the recordings are led by one of two directions that stay the same for months, so probably the mooring. The array could not be fitted (72%, then 54% of loud clicks). An even rhythm stands out in 32 recordings, the program found 3 whales.
+- **Mine to correct:** I first wrote "nearly all loud clicks came from something other than sperm whales" without having looked. A look showed that this was half of the story. Never pushed.
+- **Lesson, now the third time (E068, E086):** the share of hours with clicks says nothing about hours with two whales. Freezing first cost little here, but the plan promised a 68 to 75% chance for a sample that never had ten weeks in it. **From now on: no plan without a count of two whales in one recording on 60 sampled files.**
+- No unread recorder inside the Gulf with useful supply is left in the archive as listed on 23 December (AEON5 AMAR501 and AMAR510 ran for few days, no clicks in 64 sampled files).
 
 ## Unresolved methodological concerns
 
