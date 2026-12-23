@@ -27,7 +27,8 @@ The two bold cells were planned. Whales three days apart: 0.00 to +0.01.
 - **Strongest rival for the pace:** one whale heard twice swims the same way and clicks the same. In one recording there are two whales for certain, and there the difference is as large, +0.23 (+0.01 to +0.53) in all three seasons. With slow whales counted too it is +0.12 (-0.02 to +0.30).
 - **Strongest rival for the depth:** an error that goes with the place. Less the usual depth at the same bearing and range, opposite ways still give +0.44 (+0.16 to +0.72).
 - **Counterexample:** in 2019-2020 alone neither result stands by itself, +0.14 (-0.09 to +0.28) for depth and +0.14 (-0.10 to +0.40) for pace.
-- **Weakest points:** one site. Members of one company may cross each other for a while, so opposite ways do not prove two companies. The test finds a planted company depth in only 35% of runs, so depth may still be a little more alike in a company.
+- **Not excluded:** whales on the same way meet a current the same way, and that alone could make them click alike. The landers do not know north.
+- **Weakest points:** one site for the planned part. Members of one company may cross each other for a while, so opposite ways do not prove two companies. The test finds a planted company depth in only 35% of runs, so depth may still be a little more alike in a company.
 - **What would refute it:** another site with distances where whales on opposite ways do not share a depth, or click as alike as whales on the same way.
 - **Sources:** SADEON in SOURCES.md. Nothing new was read from the archive.
 - **Replay:** `experiments/README.md#must-whales-swim-the-same-way-to-be-alike`, four minutes from the tables. No manual step.
