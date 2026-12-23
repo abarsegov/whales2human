@@ -1,0 +1,92 @@
+screen clips rows anchors overlap short retained returns 17 399 228 1 53 174 166
+support pooled bins 3466 no-return bins 784 early late 166 164 Q D P 220 230 327 early Q D P 28 7 44 late Q D P 20 6 34
+support 2018-05-20 bins 1856 no-return bins 392 early late 101 99 Q D P 142 166 211 early Q D P 16 5 30 late Q D P 11 3 20
+support 2018-05-23 bins 1610 no-return bins 392 early late 65 65 Q D P 78 64 116 early Q D P 12 2 14 late Q D P 9 3 14
+selection [('early added', 11), ('early primary', 857), ('scheduled', 18097), ('short', 75), ('wear', 963)]
+training omit None bins 15724 hits 847.0 857.0
+coef early Q D P 0.79732112 -0.31630887 0.94710535
+gain None early pooled Q D P 0.03876251 0.00699815 0.07011510 Q nats hits misses no-return 9.62296220 -3.18838585 0.35676359
+gain None early 2018-05-20 Q D P 0.03520301 0.00402480 0.09893260 Q nats hits misses no-return 4.79657002 -1.24106588 -0.02279193
+gain None early 2018-05-23 Q D P 0.04429342 0.01161828 0.02533714 Q nats hits misses no-return 4.82639218 -1.94731997 0.37955552
+delete None early sw140a_Coda_15 n 158 targets 5 gain 0.039831076
+delete None early sw140a_Coda_16 n 277 targets 10 gain 0.042785116
+delete None early sw140a_Coda_2 n 303 targets 10 gain 0.030480562
+delete None early sw140a_Coda_3 n 112 targets 3 gain 0.042580743
+delete None early sw140b_Coda_11 n 241 targets 14 gain 0.034396692
+delete None early sw140b_Coda_12 n 270 targets 14 gain 0.033281818
+delete None early sw140b_Coda_13 n 80 targets 6 gain 0.042823953
+delete None early sw140b_Coda_14 n 99 targets 7 gain 0.040674045
+delete None early sw140b_Coda_25 n 316 targets 32 gain 0.044527117
+delete None early sw143a_Coda_2 n 424 targets 13 gain 0.038863597
+delete None early sw143a_Coda_3 n 282 targets 14 gain 0.048077886
+delete None early sw143a_Coda_4 n 41 targets 2 gain 0.040683194
+delete None early sw143a_Coda_5 n 122 targets 6 gain 0.039017930
+delete None early sw143a_Coda_6 n 140 targets 3 gain 0.039079376
+delete None early sw143a_Coda_7 n 483 targets 25 gain 0.022703384
+delete None early sw143a_Coda_9 n 118 targets 2 gain 0.039164422
+range None early 0.022703383774054318 sw143a_Coda_7 0.048077886148412914 sw143a_Coda_3
+coef late Q D P 0.15678187 -0.32918044 0.45206742
+gain None late pooled Q D P 0.00458350 0.00912112 0.02168527 Q nats hits misses no-return 1.38087119 -0.62917797 0.07394295
+gain None late 2018-05-20 Q D P 0.00372817 0.01115779 0.01954048 Q nats hits misses no-return 0.62989200 -0.26080292 0.02051676
+gain None late 2018-05-23 Q D P 0.00588622 0.00601913 0.02495195 Q nats hits misses no-return 0.75097919 -0.36837505 0.05342619
+delete None late sw140a_Coda_15 n 158 targets 5 gain 0.004705905
+delete None late sw140a_Coda_16 n 277 targets 10 gain 0.005028507
+delete None late sw140a_Coda_2 n 303 targets 10 gain 0.005447323
+delete None late sw140a_Coda_3 n 112 targets 3 gain 0.005103929
+delete None late sw140b_Coda_11 n 241 targets 14 gain 0.004306533
+delete None late sw140b_Coda_12 n 270 targets 14 gain 0.002665219
+delete None late sw140b_Coda_13 n 80 targets 6 gain 0.005104801
+delete None late sw140b_Coda_14 n 99 targets 7 gain 0.004808205
+delete None late sw140b_Coda_25 n 316 targets 30 gain 0.004520082
+delete None late sw143a_Coda_2 n 424 targets 13 gain 0.004277614
+delete None late sw143a_Coda_3 n 282 targets 14 gain 0.005926207
+delete None late sw143a_Coda_4 n 41 targets 2 gain 0.004847477
+delete None late sw143a_Coda_5 n 122 targets 6 gain 0.005045370
+delete None late sw143a_Coda_6 n 140 targets 3 gain 0.004607602
+delete None late sw143a_Coda_7 n 483 targets 25 gain 0.001932933
+delete None late sw143a_Coda_9 n 118 targets 2 gain 0.004638495
+range None late 0.0019329326848831253 sw143a_Coda_7 0.0059262071871050565 sw143a_Coda_3
+training omit 2015-03-02 bins 9003 hits 476.0 484.0
+coef early Q D P 0.58973206 -0.80782209 0.88659991
+gain 2015-03-02 early pooled Q D P 0.04301559 0.00372210 0.09014077 Q nats hits misses no-return 8.56707638 -1.42648817 0.45077526
+gain 2015-03-02 early 2018-05-20 Q D P 0.03776800 -0.00200236 0.11462879 Q nats hits misses no-return 4.73931245 -0.92474474 -0.08896395
+gain 2015-03-02 early 2018-05-23 Q D P 0.05116955 0.01261702 0.05209017 Q nats hits misses no-return 3.82776393 -0.50174343 0.53973922
+delete 2015-03-02 early sw140a_Coda_15 n 158 targets 5 gain 0.043763125
+delete 2015-03-02 early sw140a_Coda_16 n 277 targets 10 gain 0.047080652
+delete 2015-03-02 early sw140a_Coda_2 n 303 targets 10 gain 0.037808729
+delete 2015-03-02 early sw140a_Coda_3 n 112 targets 3 gain 0.046141763
+delete 2015-03-02 early sw140b_Coda_11 n 241 targets 14 gain 0.041000007
+delete 2015-03-02 early sw140b_Coda_12 n 270 targets 14 gain 0.039866156
+delete 2015-03-02 early sw140b_Coda_13 n 80 targets 6 gain 0.046281580
+delete 2015-03-02 early sw140b_Coda_14 n 99 targets 7 gain 0.044992383
+delete 2015-03-02 early sw140b_Coda_25 n 316 targets 32 gain 0.043212787
+delete 2015-03-02 early sw143a_Coda_2 n 424 targets 13 gain 0.041829752
+delete 2015-03-02 early sw143a_Coda_3 n 282 targets 14 gain 0.050437051
+delete 2015-03-02 early sw143a_Coda_4 n 41 targets 2 gain 0.044445276
+delete 2015-03-02 early sw143a_Coda_5 n 122 targets 6 gain 0.043601850
+delete 2015-03-02 early sw143a_Coda_6 n 140 targets 3 gain 0.042574633
+delete 2015-03-02 early sw143a_Coda_7 n 483 targets 25 gain 0.030845623
+delete 2015-03-02 early sw143a_Coda_9 n 118 targets 2 gain 0.042911549
+range 2015-03-02 early 0.030845622537723247 sw143a_Coda_7 0.05043705081557893 sw143a_Coda_3
+coef late Q D P 0.04413838 -0.57862464 0.17174562
+gain 2015-03-02 late pooled Q D P 0.00198833 0.00931168 0.01414722 Q nats hits misses no-return 0.44854246 -0.12245603 0.03203549
+gain 2015-03-02 late 2018-05-20 Q D P 0.00156333 0.01398798 0.01266039 Q nats hits misses no-return 0.23084357 -0.07607406 -0.00051888
+gain 2015-03-02 late 2018-05-23 Q D P 0.00263564 0.00218931 0.01641177 Q nats hits misses no-return 0.21769889 -0.04638197 0.03255437
+delete 2015-03-02 late sw140a_Coda_15 n 158 targets 5 gain 0.002016659
+delete 2015-03-02 late sw140a_Coda_16 n 277 targets 10 gain 0.002181081
+delete 2015-03-02 late sw140a_Coda_2 n 303 targets 10 gain 0.002290349
+delete 2015-03-02 late sw140a_Coda_3 n 112 targets 3 gain 0.002156778
+delete 2015-03-02 late sw140b_Coda_11 n 241 targets 14 gain 0.001976518
+delete 2015-03-02 late sw140b_Coda_12 n 270 targets 14 gain 0.001505935
+delete 2015-03-02 late sw140b_Coda_13 n 80 targets 6 gain 0.002157251
+delete 2015-03-02 late sw140b_Coda_14 n 99 targets 7 gain 0.002069491
+delete 2015-03-02 late sw140b_Coda_25 n 316 targets 30 gain 0.001756674
+delete 2015-03-02 late sw143a_Coda_2 n 424 targets 13 gain 0.001821825
+delete 2015-03-02 late sw143a_Coda_3 n 282 targets 14 gain 0.002383959
+delete 2015-03-02 late sw143a_Coda_4 n 41 targets 2 gain 0.002064369
+delete 2015-03-02 late sw143a_Coda_5 n 122 targets 6 gain 0.002149991
+delete 2015-03-02 late sw143a_Coda_6 n 140 targets 3 gain 0.001939762
+delete 2015-03-02 late sw143a_Coda_7 n 483 targets 25 gain 0.001240733
+delete 2015-03-02 late sw143a_Coda_9 n 118 targets 2 gain 0.001973511
+range 2015-03-02 late 0.0012407328857261674 sw143a_Coda_7 0.0023839586557559515 sw143a_Coda_3
+decision support True pass True
