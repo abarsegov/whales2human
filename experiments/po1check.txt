@@ -1,0 +1,16 @@
+2ms transition (2147, 2435, 2148, 2436) target (2147, 2435) lower sw090a raw +1.180556 same-offset +1.558333 same-error +0.661111
+  all: n=171 offset=+0.008333 held-error=+1.177778
+  far: n=167 offset=+0.008333 held-error=+1.177778
+  close: n=4 offset=-0.027083 held-error=+1.189583
+2ms transition (3553, 3647, 3554, 3648) target (3554, 3648) lower sw119b raw +1.450000 same-offset +1.400000 same-error +0.050000
+  all: n=69 offset=-0.025000 held-error=+1.475000
+  far: n=55 offset=-0.033333 held-error=+1.483333
+  close: n=14 offset=+0.050000 held-error=+1.400000
+2ms transition (3554, 3648, 3555, 3649) target (3554, 3648) lower sw119b raw +1.450000 same-offset +1.400000 same-error +0.050000
+  all: n=69 offset=-0.025000 held-error=+1.475000
+  far: n=56 offset=-0.033333 held-error=+1.483333
+  close: n=13 offset=+0.008333 held-error=+1.441667
+1ms transition (2687, 2757, 2688, 2758) target (2688, 2758) lower sw091a raw +0.841667 same-offset +1.700000 same-error +0.858333
+  all: n=52 offset=-0.008333 held-error=+0.850000
+  far: n=31 offset=-0.025000 held-error=+0.866667
+  close: n=21 offset=+0.008333 held-error=+0.833333

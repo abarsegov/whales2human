@@ -1,0 +1,72 @@
+check error columns unchanged double replace3 add1.50
+links 2 reciprocal 308 supported 305 kept 305
+unscored both 2015-091 2688 2758 2689 2759
+unscored both 2015-091 2689 2759 2690 2760
+unscored both 2014-119 3512 3607 3513 3608
+unscored both 2014-119 3513 3608 3514 3609
+check tolerance 2 transitions 171 scored 3 known 2 published errors agree
+case 2147 2435 trigger 2 of 3 raw double selective 1.180556 1.213889 0.122222
+case 3554 3648 trigger 2 of 2 raw double selective 1.450000 0.241667 0.241667
+tolerance 2 even both short indices 0
+day 2014-119 links 6 forecasts 11 1.813889 0.538194 0.207639 0.330556
+day 2015-078 links 2 forecasts 2 2.004167 0.779167 0.229167 0.504167
+day 2015-090 links 11 forecasts 16 1.858712 0.638258 0.398106 0.450758
+day 2015-091 links 5 forecasts 7 1.622500 0.151667 0.113333 0.122500
+summary full dates links forecasts 4 24 36 MAE 1.824817 0.526821 0.237061 0.351995
+exclude one date full min 1.765034 0.442706 0.183380 0.301271 max 1.892256 0.651873 0.278304 0.428493
+summary other dates links forecasts 1 2 2 MAE 2.004167 0.779167 0.229167 0.504167
+decision inconclusive
+tolerance 2 all both short indices 0
+day 2014-119 links 9 forecasts 29 1.700370 0.565000 0.164630 0.318889
+day 2015-078 links 2 forecasts 3 1.977083 0.729167 0.225000 0.477083
+day 2015-090 links 18 forecasts 35 1.879868 0.633843 0.366210 0.437817
+day 2015-091 links 8 forecasts 19 1.556094 0.280052 0.104531 0.168385
+summary full dates links forecasts 4 37 86 MAE 1.778354 0.552015 0.215093 0.350544
+exclude one date full min 1.712111 0.492965 0.164720 0.308364 max 1.852440 0.642670 0.251947 0.411263
+summary other dates links forecasts 1 2 3 MAE 1.977083 0.729167 0.225000 0.477083
+decision inconclusive
+tolerance 2 odd both short indices 0
+day 2014-119 links 8 forecasts 18 1.668056 0.550694 0.168056 0.305556
+day 2015-078 links 1 forecasts 1 2.075000 0.908333 0.241667 0.575000
+day 2015-090 links 12 forecasts 19 1.847801 0.596528 0.339352 0.412384
+day 2015-091 links 8 forecasts 12 1.532812 0.329167 0.102778 0.187674
+summary full dates links forecasts 4 29 50 MAE 1.780917 0.596180 0.212963 0.370153
+exclude one date full min 1.682890 0.492130 0.170833 0.301871 max 1.863619 0.685185 0.249691 0.430980
+summary other dates links forecasts 1 1 1 MAE 2.075000 0.908333 0.241667 0.575000
+decision inconclusive
+links 1 reciprocal 315 supported 313 kept 313
+unscored both 2015-091 2688 2758 2689 2759
+unscored both 2015-091 2689 2759 2690 2760
+unscored both 2015-091 2692 2762 2693 2763
+unscored both 2015-091 2697 2767 2698 2768
+unscored both 2014-119 3512 3607 3513 3608
+unscored both 2014-119 3513 3608 3514 3609
+check tolerance 1 transitions 190 scored 3 known 2 published errors agree
+case 2688 2758 trigger 1 of 2 raw double selective 0.841667 1.483333 0.091667
+tolerance 1 even both short indices 0
+day 2014-119 links 3 forecasts 5 1.733333 0.519444 0.108333 0.266667
+day 2015-078 links 2 forecasts 2 2.004167 0.779167 0.229167 0.504167
+day 2015-090 links 7 forecasts 8 1.900595 0.614286 0.389286 0.400595
+day 2015-091 links 6 forecasts 9 1.613194 0.168750 0.104861 0.129861
+summary full dates links forecasts 4 18 24 MAE 1.812822 0.520412 0.207912 0.325322
+exclude one date full min 1.749041 0.434160 0.147454 0.265708 max 1.879365 0.637632 0.242262 0.390476
+summary other dates links forecasts 1 2 2 MAE 2.004167 0.779167 0.229167 0.504167
+decision inconclusive
+tolerance 1 all both short indices 0
+day 2014-119 links 5 forecasts 13 1.554000 0.512667 0.108667 0.267333
+day 2015-078 links 2 forecasts 3 1.977083 0.729167 0.225000 0.477083
+day 2015-090 links 13 forecasts 19 1.868654 0.580385 0.349231 0.384679
+day 2015-091 links 9 forecasts 24 1.582824 0.242454 0.100324 0.154306
+summary full dates links forecasts 4 29 59 MAE 1.745640 0.516168 0.195805 0.320850
+exclude one date full min 1.668493 0.445168 0.144664 0.268773 max 1.809520 0.607406 0.227632 0.376365
+summary other dates links forecasts 1 2 3 MAE 1.977083 0.729167 0.225000 0.477083
+decision inconclusive
+tolerance 1 odd both short indices 0
+day 2014-119 links 4 forecasts 8 1.455556 0.461111 0.108333 0.230556
+day 2015-078 links 1 forecasts 1 2.075000 0.908333 0.241667 0.575000
+day 2015-090 links 8 forecasts 11 1.827951 0.530556 0.316319 0.353993
+day 2015-091 links 9 forecasts 15 1.586574 0.251852 0.099383 0.157562
+summary full dates links forecasts 4 22 35 MAE 1.736270 0.537963 0.191426 0.329278
+exclude one date full min 1.623360 0.414506 0.149794 0.247370 max 1.829842 0.633333 0.222106 0.386516
+summary other dates links forecasts 1 1 1 MAE 2.075000 0.908333 0.241667 0.575000
+decision inconclusive
