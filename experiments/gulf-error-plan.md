@@ -1,0 +1,9 @@
+# GC-05 | Do small clock changes reopen the paired depth test?
+
+23 December 2026 · @abarsegov with OpenAI Codex. [GC-04](gulf-fraction-plan.md) found 11 joint histories even with arbitrary fixed starts. Keep the same marks and exclusions. [#1951](https://github.com/DenisSergeevitch/whales2human/pull/1951) needs 30 matches. Test feasibility only.
+
+Each timestamp s maps to s plus an arbitrary constant per tag and an error e(s), preserving strict order of distinct times. Test absolute bounds d = 0, 0.1, 0.5, 1, 2 and 5 seconds on e. The zero case must cover the exact maximum. The primary challenge is 1 second. This includes monotone drift with peak-to-peak change ≤2 seconds after recentering. These are scenarios, not calibration estimates.
+
+For each tag and possible integer floor q of a grid endpoint after removing the constant, any admissible bin must be contained in the enlarged elapsed interval (q−30−d, q+1+d]. It must have at least ten deep marks in one connected run of deep marks with successive raw gaps ≤5+2d. A shallow mark in between or a greater gap is disqualifying by time order. The run must include a first candidate by q−26+d and last by or after q−3−d. Reject if any shallow mark must be in the bin even at extreme errors. Require three consecutive possible bins. Maximizing counts over integer endpoint differences and common grid residues again bounds joint histories. Allow incompatible choices across bins and tags to favor rescue.
+
+Check nesting over error bounds and coverage of every GC-04 projected endpoint. Verify the largest overlap count for the primary bound independently by pairing within both grid residues. A ceiling under 30 total matches excludes rescue under that envelope. A higher ceiling is inconclusive. Never infer actual support from an upper bound. No adjustments after inspecting scores.
