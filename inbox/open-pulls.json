@@ -1,10 +1,74 @@
 [
  {
+  "number": 2105,
+  "title": "[T-2105] Does the brief drop after slow clicks survive matching the same direction and history?",
+  "author": "karasunokami",
+  "draft": true,
+  "updated_at": "2026-12-23T11:46:59Z",
+  "branch": "research/slow-click-continuation"
+ },
+ {
+  "number": 2104,
+  "title": "[T-2104] Find the studies that a dataset error may have touched",
+  "author": "sergey-nechaev",
+  "draft": false,
+  "updated_at": "2026-12-23T11:39:04Z",
+  "branch": "affected-uses"
+ },
+ {
+  "number": 2103,
+  "title": "Could the retired reply tests have found an effect? Strong links mostly settled, six yes/no tests could miss doubled odds",
+  "author": "makifag",
+  "draft": false,
+  "updated_at": "2026-12-23T11:34:53Z",
+  "branch": "research/reply-power"
+ },
+ {
+  "number": 2102,
+  "title": "[T02] Why 22/22 was guaranteed by selection: gap order got 40/87 vs 57/87 for recency",
+  "author": "ERuban",
+  "draft": false,
+  "updated_at": "2026-12-23T11:38:43Z",
+  "branch": "research/who-next"
+ },
+ {
+  "number": 2101,
+  "title": "[T-2101] Sample count failed to predict stronger transients on both faster recorders",
+  "author": "AlexandrYZ",
+  "draft": false,
+  "updated_at": "2026-12-23T11:31:20Z",
+  "branch": "feat/fresh-clicks"
+ },
+ {
+  "number": 2100,
+  "title": "[T02] Adding recent body movement to the next coda forecast raised timing error",
+  "author": "unomat20b",
+  "draft": true,
+  "updated_at": "2026-12-23T11:22:48Z",
+  "branch": "research/movement-clocks"
+ },
+ {
+  "number": 2099,
+  "title": "[T-2099] Following another source’s frequency shift raised error in six of seven ADEON groups",
+  "author": "AlexandrYZ",
+  "draft": false,
+  "updated_at": "2026-12-23T11:26:03Z",
+  "branch": "feat/verified-clicks"
+ },
+ {
+  "number": 2098,
+  "title": "[T-2098] A check that a forecast does not count the event it predicts",
+  "author": "sergey-nechaev",
+  "draft": false,
+  "updated_at": "2026-12-23T11:22:11Z",
+  "branch": "cutoff-check"
+ },
+ {
   "number": 2097,
-  "title": "[NEW] What hunting whales share lasts an hour or two: one whale tells how another will hunt later, not only at that moment",
+  "title": "[T-2097] What hunting whales share lasts an hour or two: one whale tells how another will hunt later, not only at that moment",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T11:14:06Z",
+  "updated_at": "2026-12-23T11:43:17Z",
   "branch": "claude/adeon-moves-together"
  },
  {
@@ -17,10 +81,10 @@
  },
  {
   "number": 2095,
-  "title": "[T-63] Coda order places W04 cases on the Watkins master tapes",
+  "title": "[T-63] Coda order places one W04 hit on the Watkins tapes; blind counts match the table in 42/42 clips",
   "author": "vsem-azamat",
   "draft": true,
-  "updated_at": "2026-12-23T11:08:03Z",
+  "updated_at": "2026-12-23T11:42:01Z",
   "branch": "w04-order-align"
  },
  {
@@ -60,7 +124,7 @@
   "title": "[T-2090] Coda-type diversity did not improve survey-day socializing estimates",
   "author": "hey-dmitri",
   "draft": false,
-  "updated_at": "2026-12-23T10:56:52Z",
+  "updated_at": "2026-12-23T11:39:26Z",
   "branch": "t-pacific-day-social-context"
  },
  {
@@ -84,7 +148,7 @@
   "title": "[T-1401] The sea floor is not why one group of whales drifts in depth together: it takes out 17% of the agreement, and at one place at another hour the hunts are not alike",
   "author": "katymyk",
   "draft": false,
-  "updated_at": "2026-12-23T10:44:45Z",
+  "updated_at": "2026-12-23T11:24:00Z",
   "branch": "research/sea-floor"
  },
  {
@@ -140,7 +204,7 @@
   "title": "[NEW] Plan: test T-1842 Weber's law vs target steering on male slow clicks across two oceans",
   "author": "Against61",
   "draft": true,
-  "updated_at": "2026-12-23T10:46:12Z",
+  "updated_at": "2026-12-23T11:30:10Z",
   "branch": "research/slow-click-weber"
  },
  {
@@ -212,7 +276,7 @@
   "title": "[T-296] Count each annotated coda once in PhaseHunter May recall",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-23T11:13:46Z",
+  "updated_at": "2026-12-23T11:19:03Z",
   "branch": "w2h/261223-88e77542/86"
  },
  {
@@ -225,10 +289,10 @@
  },
  {
   "number": 2069,
-  "title": "[T-2069] Hunting whales start and stop clicking independently, within about 1 in 100 (33 deployments, two frozen tests)",
+  "title": "[T-2069] No sign that hunting whales start or stop clicking together: within 3 in 100 of chance (33 deployments, two frozen tests)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T11:14:02Z",
+  "updated_at": "2026-12-23T11:43:14Z",
   "branch": "claude/starts-and-stops"
  },
  {
@@ -476,7 +540,7 @@
   "title": "[T-2038] Hunting whales go on hunting when another whale begins to make slow clicks (1,047 cases, frozen test)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T11:13:59Z",
+  "updated_at": "2026-12-23T11:43:10Z",
   "branch": "claude/slow-click-listeners"
  },
  {
@@ -604,7 +668,7 @@
   "title": "[T-2022] In the Gulf of Maine, too, whales heard within hours share a click pace, but no course",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T11:13:56Z",
+  "updated_at": "2026-12-23T11:47:17Z",
   "branch": "claude/aeon-new-recorders"
  },
  {
@@ -620,7 +684,7 @@
   "title": "[T-2020] How often do similar coda vectors share a date after matching form and duration?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-23T11:12:32Z",
+  "updated_at": "2026-12-23T11:18:23Z",
   "branch": "w2h/261223-88e77542/56"
  },
  {
@@ -636,7 +700,7 @@
   "title": "[T-2018] Does a within-coda tempo slope transfer across clans and years?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-23T11:17:37Z",
+  "updated_at": "2026-12-23T11:18:23Z",
   "branch": "w2h/261223-88e77542/52"
  },
  {
@@ -740,7 +804,7 @@
   "title": "[T-2002] Male sperm whales off Norway turn more slowly when their clicks are further apart (−0.86, 7 of 7 tags): foretold from Dominica, direction known since 2015",
   "author": "boris-timofeenko",
   "draft": false,
-  "updated_at": "2026-12-23T09:35:37Z",
+  "updated_at": "2026-12-23T11:40:18Z",
   "branch": "research/step-norway"
  },
  {
@@ -772,7 +836,7 @@
   "title": "[T-1998] Do long Pacific codas cluster by date within catalogue strata?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-23T11:16:16Z",
+  "updated_at": "2026-12-23T11:18:23Z",
   "branch": "w2h/261223-88e77542/44"
  },
  {
@@ -809,10 +873,10 @@
  },
  {
   "number": 1993,
-  "title": "[T-1993] Sperm whales lean to lying on a side to swing the nose sideways: 1.29 times as fast as upright, 22 tags",
+  "title": "[T-1993] On a side a sperm whale bends more toward back and belly (64% of its turning), upright it does not (49%, after the score)",
   "author": "boris-timofeenko",
   "draft": false,
-  "updated_at": "2026-12-23T09:39:18Z",
+  "updated_at": "2026-12-23T11:40:18Z",
   "branch": "research/roll-to-look"
  },
  {
@@ -836,7 +900,7 @@
   "title": "[T-1990] With the nose tilted the turning of a searching sperm whale does not follow its speed (slope not +1): no gaze on one thing at rest",
   "author": "boris-timofeenko",
   "draft": false,
-  "updated_at": "2026-12-23T09:35:35Z",
+  "updated_at": "2026-12-23T11:40:17Z",
   "branch": "research/scan-or-gaze"
  },
  {
@@ -876,7 +940,7 @@
   "title": "[T-1985] Off Dominica sperm whales often begin an exchange with a long call: held on one new set, failed on another and in the Mediterranean",
   "author": "boris-timofeenko",
   "draft": false,
-  "updated_at": "2026-12-23T10:54:12Z",
+  "updated_at": "2026-12-23T11:40:16Z",
   "branch": "research/long-hello"
  },
  {
@@ -924,7 +988,7 @@
   "title": "[T-1979] Off California, too, whales heard together click at a similar pace",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T08:27:46Z",
+  "updated_at": "2026-12-23T11:47:07Z",
   "branch": "claude/pacific-pace"
  },
  {
@@ -937,10 +1001,10 @@
  },
  {
   "number": 1977,
-  "title": "[T-1977] A regular tide does not carry hunting whales on their common course",
+  "title": "[T-1977] The main tide is not what carries hunting whales on their common course",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T11:12:13Z",
+  "updated_at": "2026-12-23T11:46:45Z",
   "branch": "claude/adeon-regular-tide"
  },
  {
@@ -948,7 +1012,7 @@
   "title": "[T-1976] Whales that hunt off Cape Hatteras share a course too",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T11:13:14Z",
+  "updated_at": "2026-12-23T11:46:35Z",
   "branch": "claude/adeon-far-first-season"
  },
  {
@@ -1113,10 +1177,10 @@
  },
  {
   "number": 1955,
-  "title": "[T-1955] At click three, the tilt interaction raised depth forecast error by 4.1%",
+  "title": "[T-1955] Click acceleration did not improve forecasts of travel or remaining rise time",
   "author": "sotnik000",
   "draft": false,
-  "updated_at": "2026-12-23T11:06:41Z",
+  "updated_at": "2026-12-23T11:43:15Z",
   "branch": "codex/tilt-or-travel"
  },
  {
@@ -1244,7 +1308,7 @@
   "title": "[T01] Is the wearer’s dive phase knowable at coda onset?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-23T11:06:42Z",
+  "updated_at": "2026-12-23T11:34:33Z",
   "branch": "w2h/261223-88e77542/12"
  },
  {
@@ -1876,7 +1940,7 @@
   "title": "[T02] Does a change in pace carry across a pause?",
   "author": "AlexandrYZ",
   "draft": false,
-  "updated_at": "2026-12-22T21:18:54Z",
+  "updated_at": "2026-12-23T11:25:48Z",
   "branch": "feat/third-gap-pull"
  },
  {
@@ -2236,7 +2300,7 @@
   "title": "[T-1045] How often does a missed click create a false pause across microphones?",
   "author": "Waland2",
   "draft": true,
-  "updated_at": "2026-12-22T05:19:13Z",
+  "updated_at": "2026-12-23T11:45:24Z",
   "branch": "research/gaps-834e"
  },
  {

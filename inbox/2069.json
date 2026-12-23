@@ -1,9 +1,9 @@
 {
  "number": 2069,
- "title": "[T-2069] Hunting whales start and stop clicking independently, within about 1 in 100 (33 deployments, two frozen tests)",
+ "title": "[T-2069] No sign that hunting whales start or stop clicking together: within 3 in 100 of chance (33 deployments, two frozen tests)",
  "author": "abarsegov",
  "state": "open",
- "head": "33f881fb0518031ea6a8243e3956356c970712bf",
+ "head": "3d66ba7b632cdf8edec0ebebfaef5a85e1ab4c07",
  "comments": [
   {
    "id": 7989617432,
