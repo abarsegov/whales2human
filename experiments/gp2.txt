@@ -1,0 +1,54 @@
+clock 0 {'anchors': 228, 'full': 174, 'short': 53, 'terminal': 2, 'overlap': 1}
+clock 1 {'anchors': 228, 'full': 158, 'terminal': 1, 'short': 69, 'overlap': 1}
+selection [('early added', 11), ('early primary', 857), ('scheduled', 18097), ('short', 75), ('wear', 963)]
+check GP-01 and 127 gaps at phases 0 1 8999 17999
+pool bins min median max 2535.0 2599.0 2656.0
+pool hits min median max 119.0 119.0 121.0
+pool fw min median max 152.0 159.0 174.0
+pool rw min median max 151.0 161.0 172.0
+pool fw hits min median max 15.0 18.0 24.0
+pool rw hits min median max 13.0 15.0 17.0
+pool forward min median max -0.002469133 0.019874023 0.053272488
+pool reverse min median max -0.022273747 -0.006094118 0.009727682
+pool exchanged min median max 0.002924269 0.026395168 0.075353607
+pool gap min median max 0.000209736 0.024818254 0.075396069
+phase counts pool nonpositive gap 0 below .010 2370
+2018-05-20 bins min median max 1278.0 1314.0 1349.0
+2018-05-20 hits min median max 69.0 69.0 71.0
+2018-05-20 fw min median max 86.0 91.0 102.0
+2018-05-20 rw min median max 93.0 98.0 106.0
+2018-05-20 fw hits min median max 8.0 10.0 13.0
+2018-05-20 rw hits min median max 9.0 10.0 12.0
+2018-05-20 forward min median max 0.001586505 0.029795681 0.053810642
+2018-05-20 reverse min median max -0.019040655 0.004650739 0.02538754
+2018-05-20 exchanged min median max -0.012861942 0.013540844 0.060603452
+2018-05-20 gap min median max -0.005526338 0.021970511 0.071797711
+phase counts 2018-05-20 nonpositive gap 1541 below .010 3918
+2018-05-23 bins min median max 1257.0 1285.0 1307.0
+2018-05-23 hits min median max 50.0 50.0 50.0
+2018-05-23 fw min median max 62.0 68.0 73.0
+2018-05-23 rw min median max 58.0 62.0 69.0
+2018-05-23 fw hits min median max 6.0 8.0 11.0
+2018-05-23 rw hits min median max 4.0 5.0 5.0
+2018-05-23 forward min median max -0.021755552 0.018492319 0.053735935
+2018-05-23 reverse min median max -0.029127462 -0.018720487 -0.011202163
+2018-05-23 exchanged min median max 0.00500183 0.047550732 0.096827369
+2018-05-23 gap min median max -0.006844753 0.034684406 0.082425669
+phase counts 2018-05-23 nonpositive gap 671 below .010 3880
+delete sw140a_Coda_15 minimum -0.00030103 nonpositive 109
+delete sw140a_Coda_16 minimum +0.00303779 nonpositive 0
+delete sw140a_Coda_2 minimum +0.01019623 nonpositive 0
+delete sw140a_Coda_3 minimum +0.00444877 nonpositive 0
+delete sw140b_Coda_11 minimum -0.00373334 nonpositive 1576
+delete sw140b_Coda_12 minimum -0.00524902 nonpositive 1037
+delete sw140b_Coda_13 minimum +0.00022648 nonpositive 0
+delete sw140b_Coda_14 minimum +0.00011066 nonpositive 0
+delete sw140b_Coda_25 minimum -0.00871399 nonpositive 542
+delete sw143a_Coda_2 minimum -0.00212597 nonpositive 584
+delete sw143a_Coda_3 minimum +0.02008091 nonpositive 0
+delete sw143a_Coda_5 minimum +0.00273996 nonpositive 0
+delete sw143a_Coda_6 minimum +0.00015946 nonpositive 0
+delete sw143a_Coda_7 minimum -0.02718794 nonpositive 11274
+delete sw143a_Coda_9 minimum +0.00025977 nonpositive 0
+phase counts all 18000 support 10196 direction 14310 positive forward 12137 delete positive 6726 joint 146
+decision phase robustness False
