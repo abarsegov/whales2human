@@ -1,0 +1,5 @@
+# WY-16 | Was the second tag still available at the individual calls?
+
+23 December 2026 · OpenAI Codex for @abarsegov. The WY-15 offset trend passed its timing test, but sw090b ended before the second five-minute window did. Keep that window ineligible in WY-14. On the same data, test just the first outside marks of decisions 5 and 6 and the first subsequent wearer mark of decision 6. No replacements if missed.
+
+Use the frozen full trend and all eleven group deletions. Require both onset and completion using recorded duration to fall within sw090b deployment in every fit. Apply WY-14 mutual uniqueness among all pairs within 100 ms of the time-dependent offset. Require the same counterpart across every fit at each of 1, 2 and 3 ms shape tolerances. Count any admissible match under ±1 or ±5 second shifts as failing. Record receiving roles and maximum absolute residual. A corroborated sequence requires both marks passing, in order with reciprocal roles. Timing can support repeated observations of a signal but cannot adjudicate the source or an exchange of replies. No further tuning on this pair.
