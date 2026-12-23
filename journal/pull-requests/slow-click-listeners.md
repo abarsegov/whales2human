@@ -5,7 +5,7 @@
 - **Owner:** @abarsegov. The slow clicks of this place were found by @yesetsissenov.
 - **Agent:** Claude Code wrote the plan on one year, froze it, scored two other years once and tried to break the result. No second person has checked it.
 - **Type:** a planned test with a predicted null result, large enough to exclude a sizeable reaction.
-- **After this PR a reader should believe:** at the Northeast Channel, whales that hunt while another whale begins to make slow clicks go on hunting. In the next minute they click as much as before, within 3 points. Nor does another whale answer with slow clicks of its own within the recording.
+- **After this PR a reader should believe:** at the Northeast Channel, whales that hunt while another whale begins to make slow clicks go on hunting. In the next minute they click as much as before, within 3 points. Nor does another whale answer with slow clicks of its own within the recording. Nor do the hunting whales as a group swim towards the caller or away.
 
 It adds a README row. The progress bar is unchanged: no listener that uses the sound was found.
 
@@ -24,8 +24,9 @@ It adds a README row. The progress bar is unchanged: no listener that uses the s
 
 - **Could it see a reaction?** One listener in ten silenced by hand for a minute is found in every trial, already with the 559 cases of 2023.
 - **Tried to break it:** clear bouts only -0.7 (-3.5 to +1.5), loud callers -1.2 (-3.4 to +0.9), two minutes +0.1 (-1.5 to +1.6), listeners near the direction of the caller +0.4 (-1.7 to +2.3). Of whales clicking just before, 71% clicked in the next 15 s, at random moments 76%. A small, short effect is not excluded.
+- **Do they swim to him?** Frozen in `steer-plan.md`, commit 585e97e60. 356 listeners followed by direction: 0.00 (-0.13 to +0.13), +1 if all head his way. One in five doing so would be found in 84% of trials, one in ten in 31%.
 - **A lead that failed:** in 2023 two callers in one recording seemed to keep one pace (65% within 5%, 25% by chance). Frozen in `match-plan.md`, commit b74861635, and tested on 35 new pairs: 27% against 23%, p .29. Dropped.
-- **Weakest points:** the distance between caller and listener is unknown, so we infer that the listener could hear it. Up to a third of the bouts may be chance rows, therefore the check with clear bouts. Turns and depth cannot be seen. Whales that do not hunt are not tested. One place.
+- **Weakest points:** the distance between caller and listener is unknown, so we infer that the listener could hear it. Up to a third of the bouts may be chance rows, therefore the check with clear bouts. Depth and short turns cannot be seen. Whales that do not hunt are not tested. One place.
 - **Replay:** `experiments/README.md#slow-clicks-and-hunting-whales`, five minutes from the tables. No manual step. Three recordings read again from the audio gave identical clicks.
 
 ## Before requesting review

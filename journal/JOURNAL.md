@@ -528,6 +528,15 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - In a quarter of the recordings of five deployments there are 28 to 774 rows of 15 clicks or more at 12 to 130 ms from one direction. Nearly all lie in crowds: in the 20 s before, clicks from that direction already come every 40 to 100 ms, equally loud. A real buzz follows steady clicks 0.4 to 1 s apart and is much fainter. Perhaps two in a hundred look like that.
 - So these recorders do not hear buzzes. Tags do.
 
+### E047 Do hunting whales swim towards a slow-clicking male? (2026-12-23, plan frozen 09:41 UTC in 585e97e60, scored once, **no strong steering**)
+
+- **Why:** E043 looked only at whether listeners go on clicking. Direction gives a second answer of a listener, and needs no range: a whale that swims to the caller always drifts to his side.
+- 2023 (plan): +0.15 (-0.04 to +0.34), 169 cases, p .06. **2022 and 2024: 0.00 (-0.13 to +0.13)**, 356 cases, 47 weeks. Whales of other days -0.01.
+- Power: a fifth of the listeners 84%, a tenth 31%.
+- Not to be mined: clear bouts only +0.18 (-0.05 to +0.39), and +0.14 in 2023. Same sign twice, but chosen among several looks, and there are no unread bouts left to test it on at this place.
+- Added to `claude/slow-click-listeners` before its pull request is opened, because it is the same question.
+- **Exploration, no plan, no result:** two whales at almost the same pace do not avoid each other's pace. Pairs with paces within 2% are at most a tenth rarer than expected.
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).
