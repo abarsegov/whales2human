@@ -1,0 +1,29 @@
+votes / calls runs hours encounters joins waits 2 108 26 20 19 3 6
+class rows kinds lag_ms pulse_diff_ms remaining_at_B1_ms B2_ms ABAB stable_lag stable_spacing
+join 2639 2641 coda coda 719.4 0.41 -356.4 -489.7 False True True
+join 2645 2646 coda coda 328.1 0.22 411.9 374.6 True True True
+join 3019 3020 coda coda 850.2 0.26 -453.1 -545.7 False True True
+join distinct rows, hours, encounters 6 2 2 {'B1': 1, 'B2': 1, 'coda pairs': 3, 'alternating': 1, 'B1 certain': 1, 'B1 possible': 1, 'B2 certain': 1, 'B2 possible': 1, 'stable both': 3}
+two or more B2 before A ends fail
+wait 2634 2635 run coda 2844.1 0.34 -2204.6 -2302.3 False True True
+wait 2637 2641 coda coda 2616.9 0.41 -2286.3 -2419.6 False True True
+wait 3013 3014 coda coda 1756.2 0.21 -1476.3 -1565.0 False True True
+wait 3049 3050 coda coda 2938.3 0.27 -2555.9 -2672.2 False True True
+wait 3069 3071 coda coda 2889.3 0.47 -2622.5 -2709.6 False True True
+wait 3070 3071 coda coda 1350.1 0.58 -801.9 -889.0 False True True
+wait distinct rows, hours, encounters 11 2 2 {'B1': 0, 'B2': 0, 'coda pairs': 5, 'alternating': 0, 'B1 certain': 0, 'B1 possible': 0, 'B2 certain': 0, 'B2 possible': 0, 'stable both': 6}
+votes / calls runs hours encounters joins waits 1 169 39 31 30 3 6
+class rows kinds lag_ms pulse_diff_ms remaining_at_B1_ms B2_ms ABAB stable_lag stable_spacing
+join 2639 2641 coda coda 719.4 0.41 -356.4 -489.7 False True True
+join 2645 2646 coda coda 328.1 0.22 411.9 374.6 True True True
+join 3019 3020 coda coda 850.2 0.26 -453.1 -545.7 False True True
+join distinct rows, hours, encounters 6 2 2 {'B1': 1, 'B2': 1, 'coda pairs': 3, 'alternating': 1, 'B1 certain': 1, 'B1 possible': 1, 'B2 certain': 1, 'B2 possible': 1, 'stable both': 3}
+two or more B2 before A ends fail
+wait 2634 2635 run coda 2844.1 0.34 -2204.6 -2302.3 False True True
+wait 2637 2641 coda coda 2616.9 0.41 -2286.3 -2419.6 False True True
+wait 3013 3014 coda coda 1756.2 0.21 -1476.3 -1565.0 False True True
+wait 3049 3050 coda coda 2938.3 0.27 -2555.9 -2672.2 False True True
+wait 3069 3071 coda coda 2889.3 0.47 -2622.5 -2709.6 False True True
+wait 3070 3071 coda coda 1350.1 0.58 -801.9 -889.0 False True True
+wait distinct rows, hours, encounters 11 2 2 {'B1': 0, 'B2': 0, 'coda pairs': 5, 'alternating': 0, 'B1 certain': 0, 'B1 possible': 0, 'B2 certain': 0, 'B2 possible': 0, 'stable both': 6}
+same pair IDs after relaxing votes True
