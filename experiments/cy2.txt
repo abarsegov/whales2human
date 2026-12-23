@@ -1,0 +1,17 @@
+window 1800 4200 0 peaks slots score 44 0 0 0 -inf
+window 1800 4200 13 peaks slots score 40 0 0 0 -inf
+window 1800 4200 26 peaks slots score 29 0 0 0 -inf
+window 1800 4200 39 peaks slots score 19 0 0 0 -inf
+window 1800 4200 52 peaks slots score 10 0 0 0 -inf
+window 1800 4200 65 peaks slots score 19 0 0 0 -inf
+window 1800 4200 78 peaks slots score 21 0 0 0 -inf
+window 1800 4200 102 peaks slots score 32 1 1 1 -inf
+window 1200 3600 0 peaks slots score 30 0 0 0 -inf
+window 1200 3600 13 peaks slots score 32 0 0 0 -inf
+window 1200 3600 26 peaks slots score 11 0 0 0 -inf
+window 1200 3600 39 peaks slots score 7 0 0 0 -inf
+window 1200 3600 52 peaks slots score 3 0 0 0 -inf
+window 1200 3600 65 peaks slots score 9 0 0 0 -inf
+window 1200 3600 78 peaks slots score 10 0 0 0 -inf
+window 1200 3600 102 peaks slots score 18 0 0 0 -inf
+decision primary False sensitivity False
