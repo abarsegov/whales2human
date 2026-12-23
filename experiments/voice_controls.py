@@ -1,6 +1,7 @@
 """PV-01 | python -IB voice_controls.py S01_CSV S19A_CSV [PAIRED_STARTS_CSV]"""
 from collections import Counter,defaultdict
 from csv import DictReader
+from datetime import date as day
 from decimal import Decimal as D
 from hashlib import sha1,sha256
 from itertools import pairwise
@@ -25,7 +26,15 @@ def read(path,key):
     else:
         digest = sha256(raw).hexdigest()
     assert digest==PINS[key],path
-    return {i:r for i,r in enumerate(DictReader(raw.decode('utf-8-sig').splitlines()),2)}
+    records = {i:r for i,r in enumerate(DictReader(raw.decode('utf-8-sig').splitlines()),2)}
+    if key==1:
+        months = {'מרץ':'03','מאי':'05'}
+        for r in records.values():
+            d,m,y = r['Date'].split('-')
+            iso = day(int(y),int(months.get(m,m)),int(d))
+            assert iso.strftime('%j')==r['Tag'][2:5]
+            r['Date'] = iso.isoformat()
+    return records
 
 
 def pulses(r):
@@ -187,6 +196,9 @@ def report(rows,name):
         drops = {d:mean(v for k,v in deltas.items() if k!=d) for d in deltas}
         low,high = min(drops.values()),max(drops.values())
         print('summary difference and omissions',name,f'{mean(deltas.values()):+.6f}',f'{low:+.6f}',f'{high:+.6f}')
+    if name=='primary':
+        assert n==9
+        assert [round(t,5) for t in [mean(deltas.values()),low,high]]==[.83384,.81307,.89000]
     if n<5 or min(support['FF'],support['FX'])<30:
         status = 'insufficient support'
     else:
@@ -201,7 +213,13 @@ def run(s01,s19a,roster=Path(__file__).with_name('paired-starts.csv')):
     pairs = list(controls(data,linked))
     print('audit arm n distinct always-distinct at-least-1784/1785')
     for name,shared,exclude in [('primary',False,[]),('shared',True,[]),('outside-recordings',False,TARGET)]:
-        report(evaluate(data,pairs,cut,shared,exclude),name)
+        rows = evaluate(data,pairs,cut,shared,exclude)
+        report(rows,name)
+        expected = {'primary':[[128,2,2,1],[118,95,93,34]],
+                    'shared':[[209,5,5,1],[190,158,154,55]],
+                    'outside-recordings':[[127,2,2,1],[113,92,90,32]]}
+        assert [tally([r for r in rows if r[3]==arm]) for arm in ['FF','FX']]==expected[name]
+    print('check all calendar days match tag, retained votes unchanged, primary agrees with recount')
 
 
 if __name__=='__main__':

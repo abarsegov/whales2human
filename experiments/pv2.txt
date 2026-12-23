@@ -1,0 +1,21 @@
+check roster, joined pairs, linked rows, deletions, changed positions 19 12 22 138 [(1918, 3), (1918, 4), (1918, 5)]
+support references 52 34
+audit set n deletion_stable width_ok S19_same S01_same S01_missing near_complete near_agree near_outlying_endpoints cross_outlying_endpoints all_pass
+support pipeline {'adjacent': 3910, 'timed': 1175, 'measured': 773, 'FF': 209, 'FX': 190}
+summary other 11 0 11 11 11 0 7 5 0 0 0
+votes other {'same': 563, 'ambiguous': 53}
+profile other 4 same same False True False False 0 0
+profile other 2 same same False True True False 0 0
+profile other 5 same same False True True True 0 0
+summary exceptions 2 2 1 2 2 0 2 1 1 1 0
+votes exceptions {'distinct': 112}
+profile exceptions 1 same same True False True True 1 1
+profile exceptions 1 same same True True True False 0 0
+decision strict exceptions 0 of 2
+summary 1784 1 1 0 0 0 0 1 1 1 1 0
+votes 1784 {'distinct': 56}
+profile 1784 1 different different True False True True 1 1
+summary 1917 1 0 1 0 0 0 1 1 0 0 0
+votes 1917 {'ambiguous': 44, 'distinct': 12}
+profile 1917 1 different different False True True True 0 0
+check omit and retain subset counts agree
