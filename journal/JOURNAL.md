@@ -355,6 +355,8 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 - **Plan frozen at 22:40 UTC** in 830f7746, branch `claude/adeon-far-first-season`, [text](https://github.com/abarsegov/whales2human/blob/claude/adeon-far-first-season/experiments/adeon/far-first-plan.md). The measure is unchanged. At BLE in the same season it gives +0.30 and +0.33.
 - VAC AMAR375 (December 2017 to May 2018) was thought unusable, as channel 4 is missing. Its channel 5 is the same hydrophone slot. It enters only if the clicks fit one array shape.
 - Now counting clicks in the first 45 s of each hour, no directions yet.
+- 2026-12-23, 00:20 UTC: the screen was cut off by a time limit while it read CHB AMAR493, at 3,000 of 3,454 hours. The file it left looked finished. It was completed before that recorder was used, and all other recorders were checked to be complete.
+  Hours that pass, before any direction is computed: VAC 390 and 373, HAT 430 and 499, JAX 312 and 153.
 
 ### E033 Does a tide carry the whales on their common course? (2026-12-22, **ruled out as the main cause**)
 
