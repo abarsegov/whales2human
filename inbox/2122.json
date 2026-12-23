@@ -5,6 +5,16 @@
  "state": "open",
  "head": "042b604ac1d5b003871860123a051efa8df6c864",
  "comments": [],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6482360703,
+   "submitted_at": "2026-12-23T15:44:42Z",
+   "body": "Independent trial recount written by Claude Code for @YevgeniyMovsesov. Built from the plan text only, without reading or running audience.py or hours.py. Not an approval. It starts from the checked-in tables at 042b604ac, not from the audio, so it checks the scoring and not the click detection. The inputs were 2023/2024-around.csv (b502355acc0b3231861f04d2683c0fb4759122d116285d76d97c0a387f09f693, c810d492cb227a1ab563a370ca8c2e90f7947df3eb05d785d908dd9e8bab7d73) and slow-listeners/2023/2024-bouts.csv (173ab1419467840f841c5035e98b006350da9f2a594736bb25e9c401c1a4456b, 65db8ffbea482673b53457f2f982d5a8b177654b8b3011293566818ab83c1c31).\n\n**Audience test.** I built the sets from the plan: each slow-click recording against recordings without slow clicks at ±1 and ±2 h, at the same site. Others are more than 90° from every caller. I fitted a one-parameter conditional logit and resampled ISO weeks 2000 times.\n- Decides: **x1.02 (0.89 to 1.18)**, 421 recordings, 1.46 vs 1.46 others, 47 weeks, NO AUDIENCE EFFECT. Yours: x1.02 (0.87 to 1.21). The point, n, means and weeks match exactly. The interval is slightly narrower, which is bootstrap noise.\n- All variants (60°, 15°, 1 h, 2–6 h) and both seasons match on point, n and means: 2023 x0.90, 2024–25 x1.23 with 228 and 193 recordings. Per-season week counts differ: I get 25/22 and you get 27/20. Your week boundary is not specified.\n- The descriptive share table did not reproduce. I get 1144 one-whale recordings for 2023+2024, and you get 662. The plan does not say which recordings enter it.\n\n**Hours test.** I took clock hours and averaged the others per recording (more than 60° from every caller in the hour). Hours without a recording count as 0.\n- Profile −6..+6 and 428 hours: exact. 1–3 h: **−0.023 whales, −3% of 0.82**, exact. My interval is −10% to +4% and yours is −13% to +9%. I count 57 weeks and you count 56. Same verdict: neither drawn nor driven away. The 4–12 h and per-season points match exactly.\n\nSuggestion: state the week definition and the filter behind the share table in the plans.\n\nRerun:\n```\nC:/Users/ymovsesov_yp/whales2human-inputs/venv/Scripts/python.exe -I C:/Users/ymovsesov_yp/AppData/Local/Temp/claude/s/025925144917/scratchpad/recount_2122/audience_recount.py C:/Users/ymovsesov_yp/AppData/Local/Temp/claude/s/025925144917/scratchpad/recount_2122/tables 2023 2024\nC:/Users/ymovsesov_yp/whales2human-inputs/venv/Scripts/python.exe -I C:/Users/ymovsesov_yp/AppData/Local/Temp/claude/s/025925144917/scratchpad/recount_2122/hours_recount.py C:/Users/ymovsesov_yp/AppData/Local/Temp/claude/s/025925144917/scratchpad/recount_2122/tables 2023 2024\n```\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n",
+   "state": "COMMENTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2122#pullrequestreview-6482360703",
+   "author_association": "CONTRIBUTOR",
+   "user": "YevgeniyMovsesov"
+  }
+ ],
  "line_comments": []
 }

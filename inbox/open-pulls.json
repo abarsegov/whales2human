@@ -1,5 +1,197 @@
 [
  {
+  "number": 2241,
+  "title": "[T-2241] Close pulse spacings were common across distant median bearings",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T16:21:32Z",
+  "branch": "id-angularcollision"
+ },
+ {
+  "number": 2240,
+  "title": "[T02] Two of 37 apparent pulse matches in #1766 were missing measurements",
+  "author": "ERuban",
+  "draft": true,
+  "updated_at": "2026-12-23T16:18:01Z",
+  "branch": "research/contact-35"
+ },
+ {
+  "number": 2239,
+  "title": "[T-2239] Only six files per panel let both train and depth flags vary",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T16:20:48Z",
+  "branch": "id-trackoverlap"
+ },
+ {
+  "number": 2238,
+  "title": "[T-2238] Train descriptors failed to predict fragmentation consistently on unseen dates",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T16:18:59Z",
+  "branch": "id-newdonor"
+ },
+ {
+  "number": 2237,
+  "title": "[T-2237] Dependent interval agreement increased false links on missing records",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T16:15:58Z",
+  "branch": "id-collisionaudit"
+ },
+ {
+  "number": 2236,
+  "title": "[T-2236] Fragmentation recurred for the same inserted train on other backgrounds",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T16:15:57Z",
+  "branch": "id-donortransfer"
+ },
+ {
+  "number": 2235,
+  "title": "[T-2235] Closer program agreement left false train links after transfer",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T16:13:37Z",
+  "branch": "id-spacingtransfer"
+ },
+ {
+  "number": 2234,
+  "title": "[T-2234] Two drops in recovered share came from one planting",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T16:12:25Z",
+  "branch": "id-levelpath"
+ },
+ {
+  "number": 2233,
+  "title": "[NEW] Whales inside the Gulf of Maine share a course, and the tide is not why (one frozen test held, one had too few whales)",
+  "author": "abarsegov",
+  "draft": false,
+  "updated_at": "2026-12-23T16:08:50Z",
+  "branch": "claude/gulf-course"
+ },
+ {
+  "number": 2232,
+  "title": "[T-2232] Exclusion costs did not consistently screen missing pulse partners",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T16:09:53Z",
+  "branch": "id-edgecost"
+ },
+ {
+  "number": 2231,
+  "title": "[T-2231] Closer agreement screened three of eight large simulated spacing errors",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T16:09:55Z",
+  "branch": "id-plantedrisk"
+ },
+ {
+  "number": 2230,
+  "title": "[T-2230] After a break, the other tag’s pace helped on one of six dates",
+  "author": "alex-karo",
+  "draft": false,
+  "updated_at": "2026-12-23T16:09:54Z",
+  "branch": "research/pace-at-restart"
+ },
+ {
+  "number": 2229,
+  "title": "[T-2229] Withdraw \"whales did not copy each other's turns\": the test would hardly have seen it",
+  "author": "sergekzhr",
+  "draft": false,
+  "updated_at": "2026-12-23T16:13:48Z",
+  "branch": "research/unseen-turns"
+ },
+ {
+  "number": 2228,
+  "title": "[T-2228] Joint spectral assignment improved complete sets but often linked missing peaks",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T16:07:33Z",
+  "branch": "id-pulseassign"
+ },
+ {
+  "number": 2227,
+  "title": "[T-2227] Independent quality screening left 14 false links in 36 missing cases",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T16:07:31Z",
+  "branch": "id-ipiprospect"
+ },
+ {
+  "number": 2226,
+  "title": "[T-2226] Pulse spacing ranked paired trains but accepted missing partners",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T16:04:08Z",
+  "branch": "id-echoretrieve"
+ },
+ {
+  "number": 2225,
+  "title": "[T-2225] Same-day pulse intervals ranked above chance but often collided",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T16:03:22Z",
+  "branch": "id-ipilink"
+ },
+ {
+  "number": 2224,
+  "title": "[T-2224] Winning every comparison still named 117 of 132 hidden queries",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T15:59:16Z",
+  "branch": "id-tournament"
+ },
+ {
+  "number": 2223,
+  "title": "[T-2223] Spectral pairing peaked in the central eight milliseconds",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T16:00:44Z",
+  "branch": "id-pulsebackground"
+ },
+ {
+  "number": 2222,
+  "title": "[T-2222] ADEON 375-512 kHz dominant IPI differs by site, tracks group count, and stays repeatable over 6-21 min",
+  "author": "rskvazh",
+  "draft": false,
+  "updated_at": "2026-12-23T15:55:29Z",
+  "branch": "research/adeon-wideband-ipi"
+ },
+ {
+  "number": 2221,
+  "title": "[T-2221] Shared-date reranking fell behind using all earlier dates",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T15:56:33Z",
+  "branch": "id-runoff"
+ },
+ {
+  "number": 2220,
+  "title": "[T-1427] Per-coda ratio truncation manufactures beta ≈ 1 on noisy detections; sub-0.1 ms OpenWhale test stays open",
+  "author": "crimeacs",
+  "draft": false,
+  "updated_at": "2026-12-23T15:50:31Z",
+  "branch": "research/t1427-weber-truncation-and-s07"
+ },
+ {
+  "number": 2219,
+  "title": "[T-2219] Early spectra failed to resolve ambiguous receiver timing",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T15:53:58Z",
+  "branch": "id-lagrescue"
+ },
+ {
+  "number": 2218,
+  "title": "[T-2218] Second choices recovered 44 misses but lost their advantage without February 1",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-23T15:51:32Z",
+  "branch": "id-shortlist"
+ },
+ {
   "number": 2217,
   "title": "[T-2217] Training-day agreement matched a simpler margin screen",
   "author": "alitsvin",
@@ -9,10 +201,10 @@
  },
  {
   "number": 2216,
-  "title": "[NEW] Compare pulse spectra across independently timed AMAR receivers",
+  "title": "[T-2216] Spectra ranked timing partners above nearby peaks on paired receivers",
   "author": "alitsvin",
-  "draft": true,
-  "updated_at": "2026-12-23T15:45:25Z",
+  "draft": false,
+  "updated_at": "2026-12-23T15:55:46Z",
   "branch": "id-crosspulse"
  },
  {
@@ -36,7 +228,7 @@
   "title": "[T-2213] Candidate margins improved ranking but increased false assignments on missing labels",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-23T15:41:37Z",
+  "updated_at": "2026-12-23T16:12:02Z",
   "branch": "id-cohortnorm"
  },
  {
@@ -44,7 +236,7 @@
   "title": "[T-2212] After a slow click on the way up, a male sperm whale goes straight to the surface (failed: 1.23 v 1.22 m/s, p .42)",
   "author": "ponikarovskii",
   "draft": false,
-  "updated_at": "2026-12-23T15:49:08Z",
+  "updated_at": "2026-12-23T15:53:00Z",
   "branch": "research/slow-click-climb"
  },
  {
@@ -284,7 +476,7 @@
   "title": "[T-2182] Correction: the second program of the null bench checks its input and gives the same numbers on every run",
   "author": "yesetsissenov",
   "draft": false,
-  "updated_at": "2026-12-23T14:34:28Z",
+  "updated_at": "2026-12-23T16:12:17Z",
   "branch": "research/null-recount-pin"
  },
  {
@@ -332,7 +524,7 @@
   "title": "[T-2176] OpenWhale multi-ocean fastscan, 38-theory waveform audit, 42-symbol VQ codebook & public dataset",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-23T15:32:00Z",
+  "updated_at": "2026-12-23T15:52:55Z",
   "branch": "feat/openwhale-click-coda-fastscan"
  },
  {
@@ -428,7 +620,7 @@
   "title": "[T-2164] Groups of females are heard as much in the day after a large male as in the day before (1.06, 0.89 to 1.27, 168 cases in the Gulf of Mexico, plan public first)\n",
   "author": "AndreyBobrov",
   "draft": false,
-  "updated_at": "2026-12-23T14:35:27Z",
+  "updated_at": "2026-12-23T16:12:51Z",
   "branch": "research/gulf-males"
  },
  {
@@ -800,38 +992,6 @@
   "branch": "compass-audit"
  },
  {
-  "number": 2121,
-  "title": "[T-2121] The search found one earlier click train in 57 pairs but missed all 171 quiet test trains",
-  "author": "karasunokami",
-  "draft": false,
-  "updated_at": "2026-12-23T13:16:21Z",
-  "branch": "research/quiet-sector-overlap"
- },
- {
-  "number": 2120,
-  "title": "[T-2120] Relative pulse delays reduced correct assignments from 44 to 41 of 61",
-  "author": "alitsvin",
-  "draft": false,
-  "updated_at": "2026-12-23T15:44:44Z",
-  "branch": "id-peakratios"
- },
- {
-  "number": 2119,
-  "title": "[T-2119] Spectral movement added one hit but reduced balanced accuracy on two dates",
-  "author": "alitsvin",
-  "draft": false,
-  "updated_at": "2026-12-23T15:43:45Z",
-  "branch": "id-spectralpath"
- },
- {
-  "number": 2118,
-  "title": "[T-2118] Repairing three compass records changes 65 of 92 programs, and leaves three verdicts open",
-  "author": "sergey-nechaev",
-  "draft": false,
-  "updated_at": "2026-12-23T12:31:49Z",
-  "branch": "compass-audit"
- },
- {
   "number": 2117,
   "title": "[T02] No common correction beat the fifth-click forecast after a new entry",
   "author": "ERuban",
@@ -1092,7 +1252,7 @@
   "title": "[T02] Three pairwise swaps lose, yet a three-way rotation wins on the array",
   "author": "ERuban",
   "draft": false,
-  "updated_at": "2026-12-23T15:34:15Z",
+  "updated_at": "2026-12-23T15:58:50Z",
   "branch": "research/arrival-proof"
  },
  {
@@ -1596,7 +1756,7 @@
   "title": "[T-2022] At the entrance to the Gulf of Maine, too, whales heard within hours share a click pace. Inside the Gulf it is not confirmed",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-23T15:38:33Z",
+  "updated_at": "2026-12-23T15:59:51Z",
   "branch": "claude/aeon-new-recorders"
  },
  {
@@ -1724,7 +1884,7 @@
   "title": "[T-2003] The hunting pace of two tagged sperm whales goes together from hunt to hunt, weakly (r +0.37, p = .030, unused pairs), and shared depth explains part of it",
   "author": "AndreyBobrov",
   "draft": false,
-  "updated_at": "2026-12-23T15:31:09Z",
+  "updated_at": "2026-12-23T16:02:54Z",
   "branch": "research/day-pace"
  },
  {
@@ -3636,7 +3796,7 @@
   "title": "[T01] Within-tag listener test: fast openings do not predict recipient departure",
   "author": "Introvert7x",
   "draft": false,
-  "updated_at": "2026-12-22T05:07:27Z",
+  "updated_at": "2026-12-23T16:01:38Z",
   "branch": "t01-listener-test"
  },
  {

@@ -49,6 +49,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2003#issuecomment-7998364930",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 7999414464,
+   "created_at": "2026-12-23T16:02:53Z",
+   "updated_at": "2026-12-23T16:02:53Z",
+   "body": "Our tag pairs cannot answer this, so I sized it and did not compute the link.\n\n**Pairs.** Both whales have headings in S06 for four of our pairs: sw15_078a/b, 078a/c, 090a/b and 091a/b, 24 shared hunts on 3 days. 114a/b and 119a/b would need the repaired heading (13 more hunts). For the others at least one whale has no movement record.\n\n**Courses.** Mean heading below 150 m while both hunt, pitched less than 60°. The angle between the two courses is under 60° in 19 of the 24 hunts, across in 4 and opposite (over 120°) in 1. So there is nothing to set against \"the same way\".\n\n**Planted first, as you suggest.** Made-up paces on these courses, 1,000 tries: a difference of +0.17, +0.37 or +0.65 between same and opposite ways is found in 7 to 12%, none in 6%. With the 13 repaired hunts added, their courses drawn at random, +0.65 is found in 22%.\n\n**What it does say:** tagged companions mostly hold one course while they hunt. So our +0.36 describes whales on the same way and says nothing about opposite ways. Your recorders are the better place for this question.\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2003#issuecomment-7999414464",
+   "author_association": "CONTRIBUTOR",
+   "user": "AndreyBobrov"
   }
  ],
  "reviews": [],
