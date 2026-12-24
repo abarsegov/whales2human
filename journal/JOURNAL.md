@@ -24,7 +24,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   - **Whales heard at one place within hours click at a similar pace** (E035, E041, E042), for hours and not days. Two of three planned tests on ADEON held, the main one did not confirm it, and it held in each of three years at the Northeast Channel. Being heard together adds nothing to the same day. Body length, roughly measured from the clicks, does not explain all of it (E036). The same food may.
     Held again off California under a frozen plan (E037, +0.53, 0.32 to 0.74), but there much of it is that big companies of small whales click fast. Changes of pace within minutes do not go together (E007, r +0.002, -0.015 to 0.018), so whales share a level and do not follow each other.
   - Diving in step: no habit of 15 whales in 100 to leave the surface with another, 10 at the limit (E095, corrected 2026-12-24). Silences: no sign, weak test (E022, E030).
-  - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613, #1614, #1977 (E033), #2038 (slow clicks, E043, E047), #1782 (E031), #1978 (E035), #2069 (starts and stops, E045, E046), #2097 (the shared hour, E049), #2122 (slow clicks and company, E052) and #2135 (instruments, E054), the last eight on 2026-12-24. Open: #1976 (E032), #1979 (E037), #2564 (E114). #2022 (Gulf of Maine, E041, E042). Opened on 2026-12-24: #2558 (diving in step, E095), #2559 (depth at two more places, E099, E101), #2560 (pace of the hour, Gulf of Mexico, E109 to E113). #2666 (hours apart at the deep recorders, E119). To open: repeated recordings (E123). The full list is in [open-pull-requests.md](open-pull-requests.md).
+  - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613, #1614, #1977 (E033), #2038 (slow clicks, E043, E047), #1782 (E031), #1978 (E035), #2069 (starts and stops, E045, E046), #2097 (the shared hour, E049), #2122 (slow clicks and company, E052), #2135 (instruments, E054), #2558 (diving in step, E095) and #2559 (depth at two more places, E099, E101), the last ten on 2026-12-24. Open: #1976 (E032), #1979 (E037), #2564 (E114). #2022 (Gulf of Maine, E041, E042). Opened on 2026-12-24: #2560 (pace of the hour, Gulf of Mexico, E109 to E113). #2666 (hours apart at the deep recorders, E119). #2700 (repeated recordings, E123). Nothing waits to be opened. The full list is in [open-pull-requests.md](open-pull-requests.md).
   - Reactions to single clicks and pauses: none seen, but the test is blunt (E007 corrected, inconclusive). Nor do whales come nearer after a neighbour's pause (E034, inconclusive, over three seasons less than about 0.03 m/s).
   - **Slow clicks of one whale do not change what hunting whales do in the next minute** (E043, 1,047 cases, within 3 points), nor are they answered in kind. Nor do hunting whales as a group swim towards the caller or away (E047, 0.00, -0.13 to +0.13).
   - **Whales start and stop clicking independently of each other** within about 1 in 100 for the next minute (E045, E046, 33 deployments). **Nor do they change pace or loudness then** (E056, within 0.7% and 0.1 dB). The lead "one falls silent, another starts" was not confirmed.
@@ -1242,7 +1242,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 
 - When a branch and the one it builds on had both changed a row, `sync.py` kept both versions. Eleven branches showed doubled rows in README, LOG or SOURCES and three pages a doubled paragraph, for about half an hour. All are repaired. `sync.py` now stops at a branch with two versions of a row.
 
-### E123 Two months of S9 in 2020 are S7 in 2018, stored again backwards (2026-12-24, 15:50 UTC, **source fix, to open**)
+### E123 Two months of S9 in 2020 are S7 in 2018, stored again backwards (2026-12-24, 15:50 UTC, **source fix, #2700**)
 
 - **How it came up:** @siriusfreak asked for the metadata of #2666. In the same folder lay a note on one disc of S9: rescued without times, times made up again, "Maybe data was recovered from a previous deployment? Do not trust data after 2020-04-02!" We had used these files.
 - **Test:** the header of a FLAC file holds the length and the MD5 of the decoded sound. Read for all 74,482 files of the 19 deployments. **1,547 pairs, all between S7 of 11 June to 23 September 2018 and S9 of 2 April to 8 June 2020,** hour by hour backwards. No other sound is stored twice. File checksums differ, so they had shown nothing.
@@ -1257,6 +1257,22 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **#2022: a program of ours stopped on a missing file.** `after.py` still asked for tables that we had packed. Repaired, output the same to the byte. **Lesson:** after packing or renaming a table, run every command of the section in a fresh clone.
 - **#2666:** see the correction in E119. Denis reproduced all four results and checked six trains against the sound. It waits for #2560.
 - **#2560:** @solucas1 took back a claim of their own about the Slope recorder, nothing to do for us.
+
+### Reviews of 24 December, 16:30 to 16:56 UTC (read at 16:58 UTC)
+
+- **Merged: #2558 and #2559.** All others without an open request wait only for #2022, #2272 and #2560. No pushes are wanted before that.
+- **#2559, a limit found by Denis for the next test of the common depth:** at the new sites the likeness comes mostly from whales at similar ranges. For 105 pairs whose ranges differ by 500 m or more it is +0.16 (0.01 to 0.36), +0.03 (-0.14 to 0.22) less strangers. Blake Escarpment does not show this drop. A depth error that grows with range could do this. **Plan range apart as a condition next time.**
+- **#2666:** the 295 trains in the repeated files of S9 have exact twins in S7 of 2018, found by Denis without the checksums. The list is in #2700, `SOURCES.md` now links it.
+
+### E124 Is one whale ever read as two, because it turned? (2026-12-24, plan f98a42435e9 at 17:00 UTC, test recordings still being read)
+
+- **Why:** #2310, #2311 and what builds on them tell males apart by the spacing of their pulses. @solucas1 (#2671) asks if one whale that turned counts as two. Their audit ended undecided: misreading could make a third to two fifths of the link between whales, +0.30.
+- **Idea:** one whale followed without a break is one whale. Read the spacing in the first and the last third of its clicks, and in the quietest and the loudest third, and apply our own rule for two whales.
+- **How much matters:** misreading makes a quarter of the link if 9.9% of true pairs are misread, half of it at 19.6%.
+- **Mistake caught on the development season:** we first read only tracks with a clear spacing as a whole. A whale that turns halfway shows two spacings and is unclear as a whole, so it would have been left out. With all tracks the cases rose from 3 to 8.
+- **What the 8 are:** in the five followed click by click the direction moves with the spacing and clicks come within 0.3 s of each other. So two whales on one bearing, not a turn. A rule from the click times alone now keeps such tracks out.
+- **Development (2022):** 1 of 78 by time, 2 of 88 by loudness.
+- **Test:** the entrance in 2023 to 2025 and six recorders inside the Gulf. Branch `claude/turned-whale`, built on #2310.
 
 ## Unresolved methodological concerns
 
