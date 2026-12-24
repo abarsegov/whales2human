@@ -1,0 +1,15 @@
+day 0.2 hour 0.15 fading in 2.0 h, moment 0.00: found +0.006 sd 0.035, above 0 in 4%, below 0 in 2%, upper end in the middle +0.071, holds the truth 94%, hour +0.33 -0.058/h
+day 0.2 hour 0.15 fading in 2.0 h, moment 0.03: found +0.029 sd 0.038, above 0 in 18%, below 0 in 1%, upper end in the middle +0.095, holds the truth 92%, hour +0.33 -0.061/h
+day 0.2 hour 0.15 fading in 2.0 h, moment 0.05: found +0.057 sd 0.038, above 0 in 36%, below 0 in 0%, upper end in the middle +0.123, holds the truth 92%, hour +0.33 -0.059/h
+day 0.2 hour 0.15 fading in 2.0 h, moment 0.08: found +0.085 sd 0.035, above 0 in 69%, below 0 in 0%, upper end in the middle +0.154, holds the truth 94%, hour +0.33 -0.060/h
+day 0.2 hour 0.15 fading in 2.0 h, moment 0.12: found +0.121 sd 0.039, above 0 in 91%, below 0 in 0%, upper end in the middle +0.193, holds the truth 92%, hour +0.33 -0.058/h
+day 0.2 hour 0.15 fading in 0.5 h, moment 0.00: found +0.059 sd 0.036, above 0 in 43%, below 0 in 0%, upper end in the middle +0.126, holds the truth 57%, hour +0.27 -0.057/h
+day 0.2 hour 0.15 fading in 0.5 h, moment 0.03: found +0.086 sd 0.035, above 0 in 75%, below 0 in 0%, upper end in the middle +0.150, holds the truth 64%, hour +0.27 -0.059/h
+day 0.2 hour 0.15 fading in 0.5 h, moment 0.05: found +0.114 sd 0.034, above 0 in 94%, below 0 in 0%, upper end in the middle +0.181, holds the truth 56%, hour +0.27 -0.056/h
+day 0.2 hour 0.15 fading in 0.5 h, moment 0.08: found +0.140 sd 0.034, above 0 in 98%, below 0 in 0%, upper end in the middle +0.204, holds the truth 56%, hour +0.27 -0.060/h
+day 0.2 hour 0.15 fading in 0.5 h, moment 0.12: found +0.185 sd 0.035, above 0 in 100%, below 0 in 0%, upper end in the middle +0.253, holds the truth 52%, hour +0.27 -0.059/h
+day 0.1 hour 0.3 fading in 1.0 h, moment 0.00: found +0.058 sd 0.032, above 0 in 40%, below 0 in 0%, upper end in the middle +0.119, holds the truth 60%, hour +0.33 -0.115/h
+day 0.1 hour 0.3 fading in 1.0 h, moment 0.03: found +0.089 sd 0.034, above 0 in 74%, below 0 in 0%, upper end in the middle +0.154, holds the truth 56%, hour +0.33 -0.115/h
+day 0.1 hour 0.3 fading in 1.0 h, moment 0.05: found +0.111 sd 0.036, above 0 in 86%, below 0 in 0%, upper end in the middle +0.174, holds the truth 52%, hour +0.32 -0.110/h
+day 0.1 hour 0.3 fading in 1.0 h, moment 0.08: found +0.140 sd 0.036, above 0 in 98%, below 0 in 0%, upper end in the middle +0.202, holds the truth 58%, hour +0.32 -0.113/h
+day 0.1 hour 0.3 fading in 1.0 h, moment 0.12: found +0.178 sd 0.034, above 0 in 100%, below 0 in 0%, upper end in the middle +0.240, holds the truth 60%, hour +0.32 -0.115/h

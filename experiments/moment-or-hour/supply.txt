@@ -1,0 +1,6 @@
+15 degrees: at once 6506 pairs 457 days 6613 whales; other recordings 86455 pairs 840 days; both kinds 440 days; heaviest day 0.057
+30 degrees: at once 4350 pairs 362 days 4934 whales; other recordings 61555 pairs 692 days; both kinds 352 days; heaviest day 0.068
+60 degrees: at once 2390 pairs 262 days 2984 whales; other recordings 35989 pairs 524 days; both kinds 257 days; heaviest day 0.076
+90 degrees: at once 1494 pairs 221 days 1972 whales; other recordings 23154 pairs 415 days; both kinds 213 days; heaviest day 0.083
+(array([   0, 2725, 3018, 2958, 3034, 2976, 3893, 3096, 3374, 3297, 3401,
+       4217]), array([  0,  10,  20,  30,  40,  50,  60,  70,  80,  90, 100, 110, 120]))
