@@ -1351,6 +1351,13 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Done:** `comments/1976-e.md` (#1976 was merged at 19:24 UTC, before the comment went out) and `comments/2311-f.md`. The open branches stay as they are, as the maintainer asked. The title of #2311 becomes "Whales an hour apart may swim alike a little: clear only with both places together" with its next merge of main.
 - **Rule from now on:** a plan names the units, prints what they are worth, and uses the widened interval for its verdict.
 
+### E130 Are our click trains in the Gulf of Mexico machines? (2026-12-24, 20:00 to 20:15 UTC, check, **no**)
+
+- **Why:** @crimeacs ([#2727](https://github.com/DenisSergeevitch/whales2human/pull/2727)) finds exact machine beats on 34 of 240 days of the deep recorders, many at 0.4 to 0.8 s, the pace of hunting clicks. Our pages #2560, #2564, #2666 and #2719 rest on trains from the Gulf. The old guard of #2666 only looked for intervals even to 1%. A propeller heard with an error of 10 ms would pass it.
+- **Method:** distance of a train's clicks from an even grid, against the same intervals in random order (`tools/clock.py`). Clocks with the same unevenness were planted.
+- **Result:** 41 of 16,872 trains (0.24%) of the Rockhopper recorders and 15 of 2,745 windows (0.55%) of 877 whales at the arrays are as steady as a clock. Chance alone gives 1%. Planted clocks are found in 98% and 94.5%. **Our findings stand as they are.**
+- **Back to the author:** in two of their recordings the "machine" is mostly one long train that wanders, so likely a whale (`comments/2727-a.md`).
+
 ### Reviews of 19:54 UTC (2026-12-24)
 
 - **Merged:** #1976, #1979 and #2022. The maintainer compared 11 recordings off Hatteras with our table: the sound gives +0.54 (0.22 to 0.85) for the course.
