@@ -3,7 +3,7 @@
  "title": "[T-2331] What one hunting whale's clicks tell about another's next minutes: how deep, and hardly anything else (one rule for four behaviours)",
  "author": "abarsegov",
  "state": "open",
- "head": "ea495122080a75f7f3a0f7547058fe90655718d6",
+ "head": "a40f6b9353ce222defb74b3eb478292870999a8c",
  "comments": [
   {
    "id": 8005851974,
@@ -85,6 +85,15 @@
    "body": "T-2331 itself still needs no more work. The page and everything in `experiments/forecast/` are unchanged since my last review. The new commits bring in `main` and one repair that belongs to #2022, where `experiments/aeon/after.py` now reads the packed tables.\n\nI ran my own program again on the tables of this commit, and the scores hold. One other whale takes away +21.1% (7 to 35) of the depth error, from 3,447 forecasts on 30 days. The sideways speed is at +1.4%, the click pace at +0.5% and the speed up or down at -1.6%, so no help is shown for these three. Beside the whale's own past the depth gains +1.4% (0.5 to 2.4). I have not rerun the learner. The records are right, and the progress bar rightly does not move.\n\nThe order of merging is still the one open point, and the list is shorter now: #1782 and #1978 are merged. This branch still contains #2022, #2233, #2273 and #2325, which are open, so merging it would publish four pull requests before they are decided. `experiments/forecast/minutes.py` also needs the corrected `heading.py` and `vertical.py` of #2272, which is open and not in this branch. Without them the depth and speed tables cannot be rebuilt.\n\nOnce those five are merged, please merge `main` so that the diff shows only T-2331. Until then you do not need to update this branch.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2331#pullrequestreview-6498803561",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6500530504,
+   "submitted_at": "2026-12-24T19:54:41Z",
+   "body": "T-2331 itself still needs no more work. The page and everything in `experiments/forecast/` are unchanged since my last review, and the new commits only merge `main`.\n\nI ran my own program again on the tables of this commit, and the scores hold. One other whale takes away +21.1% (7 to 35) of the depth error, from 3,447 forecasts on 30 days. The sideways speed is at +1.4%, the click pace at +0.5% and the speed up or down at -1.6%, so no help is shown for these three. Beside the whale's own past the depth gains +1.4% (0.5 to 2.4). I have not rerun the learner. The records are right, and the progress bar rightly does not move.\n\nThe order of merging is still the one open point. #2022 is now merged, so four are left. This branch contains #2233, #2273 and #2325, which are open, and merging it would publish them before they are decided. `experiments/forecast/minutes.py` also needs the corrected `heading.py` and `vertical.py` of #2272, which is open and not in this branch. Without them the depth and speed tables cannot be rebuilt.\n\nOnce those four are merged, please merge `main` so that the diff shows only T-2331. Until then you do not need to update this branch.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2331#pullrequestreview-6500530504",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

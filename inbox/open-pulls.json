@@ -1,5 +1,21 @@
 [
  {
+  "number": 2734,
+  "title": "[T-2734] Do sperm whales fall silent when killer whales call? Plan for 3,725 days off Monterey, before any of them is opened",
+  "author": "lemonleks",
+  "draft": true,
+  "updated_at": "2026-12-24T20:18:46Z",
+  "branch": "research/killer-whales-monterey"
+ },
+ {
+  "number": 2733,
+  "title": "[T-2733] Quick and slow kinds of call keep to different recordings: off Greece, and by a second planned test off Dominica",
+  "author": "makifag",
+  "draft": false,
+  "updated_at": "2026-12-24T20:11:46Z",
+  "branch": "research/two-forms-apart"
+ },
+ {
   "number": 2732,
   "title": "[T-2732] Sperm whales of the Gulf keep no human week (+1.0% and +0.7% at weekends) and are heard as usual in magnetic storms and under lightning",
   "author": "boris-timofeenko",
@@ -20,15 +36,15 @@
   "title": "[T-2730] Surface echoes later than 90 ms slip into click counts: 1.3% of separate clicks in busy Gulf stretches",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-24T19:49:03Z",
+  "updated_at": "2026-12-24T20:16:03Z",
   "branch": "echo-lines"
  },
  {
   "number": 2729,
-  "title": "[T-2729] Does neighbouring hunt depth survive counting time instead of clicks?",
+  "title": "[T-2729] Do neighbouring hunts still look alike when each second counts equally?",
   "author": "weals-theater",
-  "draft": true,
-  "updated_at": "2026-12-24T19:41:52Z",
+  "draft": false,
+  "updated_at": "2026-12-24T20:01:39Z",
   "branch": "research/hunt-clock-24dec-bb0d"
  },
  {
@@ -44,7 +60,7 @@
   "title": "[T-2727] On 34 of 240 days the deep Gulf recordings hold an exact machine beat, often near the pace of hunting clicks",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-24T19:18:30Z",
+  "updated_at": "2026-12-24T20:21:16Z",
   "branch": "gulf-beats"
  },
  {
@@ -68,7 +84,7 @@
   "title": "[T-1978] With body length taken out the shared click pace is on the line: no verdict once few and uneven days are allowed for",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-24T19:39:20Z",
+  "updated_at": "2026-12-24T20:18:14Z",
   "branch": "research/pace-length-days"
  },
  {
@@ -84,7 +100,7 @@
   "title": "[T-1978] With noise, loudness, gaps and clock taken out, one shared click pace is left, unless days are very uneven",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-24T19:39:16Z",
+  "updated_at": "2026-12-24T20:18:14Z",
   "branch": "research/pace-taken-out"
  },
  {
@@ -92,7 +108,7 @@
   "title": "[T-1978] Both confirmed tests of the shared click pace hold when few days are allowed for, with wide ranges",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-24T19:39:10Z",
+  "updated_at": "2026-12-24T20:18:14Z",
   "branch": "research/pace-few-days"
  },
  {
@@ -100,7 +116,7 @@
   "title": "[T-2720] Can simulated replies happen together? Test one timeline across 19 reply models",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-24T19:05:00Z",
+  "updated_at": "2026-12-24T19:55:35Z",
   "branch": "research/reply-witness-24dec-7fa31"
  },
  {
@@ -108,7 +124,7 @@
   "title": "[T-2719] A whale that starts to click does not take up the pace of the one already heard, in the Gulf of Mexico (655 newcomers, frozen test, a tenth excluded)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-24T19:35:11Z",
+  "updated_at": "2026-12-24T20:21:06Z",
   "branch": "claude/newcomers-gulf"
  },
  {
@@ -116,7 +132,7 @@
   "title": "[T-2718] Eight of ten hunting findings hold when a stay of several days has one vote, two end on the line",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-24T19:39:11Z",
+  "updated_at": "2026-12-24T20:15:53Z",
   "branch": "research/days-in-a-row"
  },
  {
@@ -132,7 +148,7 @@
   "title": "[T-2716] When two days carry half the weight, our 95% intervals hold the truth in 83 to 93% of cases; one planned interval then reaches zero",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-24T19:39:09Z",
+  "updated_at": "2026-12-24T20:15:52Z",
   "branch": "research/day-intervals"
  },
  {
@@ -140,7 +156,7 @@
   "title": "[T-2715] Autumn is not shown to explain why hunting whales shared a depth in two seasons and not in the third",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-24T19:39:03Z",
+  "updated_at": "2026-12-24T20:18:14Z",
   "branch": "research/depth-by-month"
  },
  {
@@ -148,7 +164,7 @@
   "title": "[T-1522] Neighbours go with a whale's next two minutes on a usual day too (5.8% less error on left-out days), as a shared course would",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-24T19:39:04Z",
+  "updated_at": "2026-12-24T20:18:14Z",
   "branch": "research/forecast-equal-days"
  },
  {
@@ -156,7 +172,7 @@
   "title": "[T-1257] Hunting whales share a depth on a usual day too, +0.29 (0.13 to 0.44) over three seasons, but not in the planned season alone",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-24T19:39:01Z",
+  "updated_at": "2026-12-24T20:15:45Z",
   "branch": "research/depth-equal-days"
  },
  {
@@ -164,7 +180,7 @@
   "title": "[T-2712] A shared pace passed both tempo tests without copying in 359 of 1,000 simulations",
   "author": "nekutsy",
   "draft": false,
-  "updated_at": "2026-12-24T17:46:39Z",
+  "updated_at": "2026-12-24T20:17:52Z",
   "branch": "research/shared-tempo-audit"
  },
  {
@@ -172,7 +188,7 @@
   "title": "[T-1254] The shared course of 2017-2018 holds with every day alike, +0.47 (0.17 to 0.79), smaller at the one well-covered site",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-24T19:38:56Z",
+  "updated_at": "2026-12-24T20:18:14Z",
   "branch": "research/course-equal-days"
  },
  {
@@ -180,7 +196,7 @@
   "title": "[T-1256] Side by side in 2017-2018, against whales that never met: it leans the same way (−0.28, mostly two days)",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-24T19:38:56Z",
+  "updated_at": "2026-12-24T20:15:39Z",
   "branch": "research/rank-third-season"
  },
  {
@@ -188,7 +204,7 @@
   "title": "[T-1443] The type a whale just heard still does not predict its own next type on corrected input; copying above about 22% excluded",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-24T19:38:55Z",
+  "updated_at": "2026-12-24T20:15:38Z",
   "branch": "research/heard-type-audit"
  },
  {
@@ -252,7 +268,7 @@
   "title": "[T-2699] The unrun listener test would find an effect like T-1606's in 68% of tries, as T-2023 said, and 33 to 84% within its uncertainty",
   "author": "vectorvp",
   "draft": false,
-  "updated_at": "2026-12-24T19:39:09Z",
+  "updated_at": "2026-12-24T20:09:40Z",
   "branch": "research/photo-departures"
  },
  {
@@ -276,7 +292,7 @@
   "title": "[T-2696] Source ledger: two Virginia days and one Azores day with tags on two whales",
   "author": "lari4",
   "draft": false,
-  "updated_at": "2026-12-24T18:58:50Z",
+  "updated_at": "2026-12-24T20:01:08Z",
   "branch": "ledger/tag-days-virginia-azores"
  },
  {
@@ -332,7 +348,7 @@
   "title": "[T-2688] The next-click test (T-429) notices frogs that time their calls on each other; the whales' next click still shows nothing",
   "author": "solucas1",
   "draft": false,
-  "updated_at": "2026-12-24T19:39:27Z",
+  "updated_at": "2026-12-24T20:10:46Z",
   "branch": "claude/project-thread-hofc1f"
  },
  {
@@ -348,7 +364,7 @@
   "title": "[T-2686] The pulses inside the clicks tell which of two sperm whales we hear, checked by direction",
   "author": "gulldan",
   "draft": false,
-  "updated_at": "2026-12-24T19:41:12Z",
+  "updated_at": "2026-12-24T20:13:59Z",
   "branch": "research/who-clicks"
  },
  {
@@ -468,7 +484,7 @@
   "title": "[T-2671] Is the \"other\" whale only the same whale, read wrongly? Undecided, and the seasons disagree",
   "author": "solucas1",
   "draft": false,
-  "updated_at": "2026-12-24T19:51:39Z",
+  "updated_at": "2026-12-24T20:20:44Z",
   "branch": "claude/project-thread-fvuth2"
  },
  {
@@ -484,7 +500,7 @@
   "title": "[T-2669] Which published results change when the drifting posture is put right?",
   "author": "sergey-nechaev",
   "draft": false,
-  "updated_at": "2026-12-24T19:41:35Z",
+  "updated_at": "2026-12-24T19:59:10Z",
   "branch": "posture-audit"
  },
  {
@@ -508,7 +524,7 @@
   "title": "[T-2666] Sperm whales heard hours apart at one place of the Gulf of Mexico click at a similar pace (planned test on independent encounters, held, weak, not seen in the last seven months)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-24T18:35:21Z",
+  "updated_at": "2026-12-24T20:13:10Z",
   "branch": "claude/deep-gulf-pace"
  },
  {
@@ -540,7 +556,7 @@
   "title": "[T-2662] Does coda spectral class predict the next annotated other-role coda's timing?",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-24T18:24:24Z",
+  "updated_at": "2026-12-24T20:03:02Z",
   "branch": "research/spectral-reply-latency"
  },
  {
@@ -556,7 +572,7 @@
   "title": "[T-2660] The last hunting buzz of a dive is Type B more often than the motion before it predicts; whether that is more than the ascent cannot be resolved",
   "author": "solucas1",
   "draft": false,
-  "updated_at": "2026-12-24T19:26:55Z",
+  "updated_at": "2026-12-24T19:57:58Z",
   "branch": "claude/project-thread-dmug97"
  },
  {
@@ -716,7 +732,7 @@
   "title": "[T-2626] Audit: the printed link between two whales' pauses",
   "author": "solucas1",
   "draft": false,
-  "updated_at": "2026-12-24T18:54:07Z",
+  "updated_at": "2026-12-24T20:13:55Z",
   "branch": "claude/project-thread-9krvzs"
  },
  {
@@ -832,22 +848,6 @@
   "branch": "hear-30-one-pulse-photo"
  },
  {
-  "number": 2587,
-  "title": "[T-2587] First-pulse stereo filters beat an equal split in only 9 of 91 constructed collisions",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-24T17:15:28Z",
-  "branch": "hear-28-coincident-stereo"
- },
- {
-  "number": 2586,
-  "title": "[T-2586] At +30 dB injection, 18 dB loss gave false gaps in 2/18 and 0/17 trials, below target",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-24T17:20:15Z",
-  "branch": "hear-27-masked-middle-peak"
- },
- {
   "number": 2585,
   "title": "[T-2585] Shifting ONECAT channel five preserved the apparent pulse matches",
   "author": "Shalimov04",
@@ -862,14 +862,6 @@
   "draft": false,
   "updated_at": "2026-12-24T17:21:20Z",
   "branch": "hear-26-blind-clip-edges"
- },
- {
-  "number": 2583,
-  "title": "[T-2583] Delay gave 22 correct, 9 tied and 1 wrong. Passing required half credit for ties",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-24T17:22:46Z",
-  "branch": "hear-25-close-delay-pairs"
  },
  {
   "number": 2581,
@@ -888,14 +880,6 @@
   "branch": "research/sideways-reversal"
  },
  {
-  "number": 2573,
-  "title": "[T-2573] Do humpbacks answer each other? A planned vote passed (104 of 742 runs, 45 by chance), planned claim withdrawn, callers unresolved",
-  "author": "boris-timofeenko",
-  "draft": false,
-  "updated_at": "2026-12-24T19:27:51Z",
-  "branch": "research/hump-answer"
- },
- {
   "number": 2572,
   "title": "[T-2572] Correction: six tags came off 3 to 288 s later than our label table said (#1632), corrected in a second version beside the unchanged first",
   "author": "yesetsissenov",
@@ -912,27 +896,11 @@
   "branch": "research/slow-bout-bearing-change"
  },
  {
-  "number": 2565,
-  "title": "[T-2565] Hunting sperm whales keep their beat when air guns fire",
-  "author": "lemonleks",
-  "draft": false,
-  "updated_at": "2026-12-24T17:00:57Z",
-  "branch": "research/air-gun-pause"
- },
- {
-  "number": 2564,
-  "title": "[T-2564] Where more sperm whales hunt they click faster off Virginia to Florida, less surely in the Gulf of Mexico (frozen tests, not confirmed at two other places)",
-  "author": "abarsegov",
-  "draft": false,
-  "updated_at": "2026-12-24T19:35:07Z",
-  "branch": "claude/crowd-pace"
- },
- {
   "number": 2555,
   "title": "[T-2555] Wild dolphins react about 30 s longer to a team mate's whistle than to another ally's; how much a female nearby adds is not settled",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-24T16:37:21Z",
+  "updated_at": "2026-12-24T20:03:14Z",
   "branch": "research/who-calls"
  },
  {
@@ -942,14 +910,6 @@
   "draft": false,
   "updated_at": "2026-12-24T08:53:50Z",
   "branch": "lab/monaco-tracks"
- },
- {
-  "number": 2546,
-  "title": "[T-2546] Pooled late energy can reflect bout trends and group differences",
-  "author": "mussolene",
-  "draft": false,
-  "updated_at": "2026-12-24T16:13:31Z",
-  "branch": "research/late-tail"
  },
  {
   "number": 2515,
@@ -1004,7 +964,7 @@
   "title": "[T-2494] One pair of blue whales lunges in step (91%), one set of neighbours within 500 m does not (10%, chance 12%): planned contrast, company not told apart from shared prey",
   "author": "boris-timofeenko",
   "draft": false,
-  "updated_at": "2026-12-24T19:22:31Z",
+  "updated_at": "2026-12-24T20:00:48Z",
   "branch": "research/lunge-together"
  },
  {
@@ -1022,22 +982,6 @@
   "draft": false,
   "updated_at": "2026-12-24T10:36:52Z",
   "branch": "w2h/261223-977f15ab/84"
- },
- {
-  "number": 2476,
-  "title": "[T-2476] The method that found a beat in resting sperm whales reads the known heart of a blue whale: right within 10% in 33 of 41 stretches (planned)",
-  "author": "boris-timofeenko",
-  "draft": false,
-  "updated_at": "2026-12-24T19:26:56Z",
-  "branch": "research/heart-control"
- },
- {
-  "number": 2474,
-  "title": "[T-2474] Resting humpbacks are not shown to lie along the magnetic field (+0.28, p .14), and a difference from travel is not shown either",
-  "author": "boris-timofeenko",
-  "draft": false,
-  "updated_at": "2026-12-24T19:22:26Z",
-  "branch": "research/rest-compass"
  },
  {
   "number": 2450,
@@ -1060,7 +1004,7 @@
   "title": "[T-2447] No calls are marked while a sperm whale rests: 0 in 8.6 hours on eight tags, about 530 by chance (exploratory, four dates)",
   "author": "boris-timofeenko",
   "draft": false,
-  "updated_at": "2026-12-24T19:25:13Z",
+  "updated_at": "2026-12-24T19:56:40Z",
   "branch": "research/silent-sleep"
  },
  {
@@ -1070,14 +1014,6 @@
   "draft": false,
   "updated_at": "2026-12-24T01:37:06Z",
   "branch": "research/paired-effort-woken"
- },
- {
-  "number": 2439,
-  "title": "[T-2439] The push of a resting sperm whale does not have the shape of a heartbeat on other tags: three planned tests failed",
-  "author": "boris-timofeenko",
-  "draft": false,
-  "updated_at": "2026-12-24T19:26:53Z",
-  "branch": "research/lub-dub"
  },
  {
   "number": 2437,
@@ -1148,7 +1084,7 @@
   "title": "[T-2389] On average a hunting whale clicks the same whether or not another whale hunts beside it (274 appearances of males against themselves, frozen test, 8% and 2 dB excluded)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-24T19:26:55Z",
+  "updated_at": "2026-12-24T19:57:25Z",
   "branch": "claude/company-pace"
  },
  {
@@ -1156,16 +1092,8 @@
   "title": "[T-2388] A second look inside the Gulf of Maine: whales share a click pace there too, and their common course is less sure than we said (three overlooked recorders, frozen plans)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-24T19:26:44Z",
+  "updated_at": "2026-12-24T19:57:20Z",
   "branch": "claude/gulf-again"
- },
- {
-  "number": 2386,
-  "title": "[T-1762] Test whether opening mix explains Caribbean terminal-gap differences",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-24T18:31:45Z",
-  "branch": "w2h/261223-977f15ab/49"
  },
  {
   "number": 2378,
@@ -1244,7 +1172,7 @@
   "title": "[T-2331] What one hunting whale's clicks tell about another's next minutes: how deep, and hardly anything else (one rule for four behaviours)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-24T19:26:30Z",
+  "updated_at": "2026-12-24T19:57:15Z",
   "branch": "claude/forecast-table"
  },
  {
@@ -1260,7 +1188,7 @@
   "title": "[T-2325] A hunting whale is not shown to follow the whale ahead, the one behind or the one that was there first (frozen tests, 15% of the pace excluded under the planned weighting only)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-24T19:26:19Z",
+  "updated_at": "2026-12-24T19:57:11Z",
   "branch": "claude/who-leads"
  },
  {
@@ -1284,7 +1212,7 @@
   "title": "[T-2311] Whales an hour apart swim alike a little, and it is not only one whale heard twice: two planned tests, one only just",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-24T19:50:52Z",
+  "updated_at": "2026-12-24T19:57:05Z",
   "branch": "claude/own-course"
  },
  {
@@ -1292,7 +1220,7 @@
   "title": "[T-2310] A whale's own earlier clicks foretell its pace far better than another whale's, and no gain from the other is shown (frozen test, two seasons)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-24T17:39:34Z",
+  "updated_at": "2026-12-24T20:09:15Z",
   "branch": "claude/own-pace"
  },
  {
@@ -1412,7 +1340,7 @@
   "title": "[T-2273] Hunting whales click faster by day at the entrance of the Gulf of Maine and at Blake Escarpment, and a daily curve explains little of why whales of one hour click alike (frozen test)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-24T19:25:28Z",
+  "updated_at": "2026-12-24T20:09:10Z",
   "branch": "claude/pace-by-day"
  },
  {
@@ -1420,7 +1348,7 @@
   "title": "[T-2272] Two faults in our ranges: four merged pages scored again, no planned verdict changes",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-24T19:38:05Z",
+  "updated_at": "2026-12-24T20:18:12Z",
   "branch": "claude/range-fix"
  },
  {
@@ -1476,7 +1404,7 @@
   "title": "[T-2233] At two places inside the Gulf of Maine, whales of one recording tended to swim the same way in one planned test",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-24T19:25:18Z",
+  "updated_at": "2026-12-24T20:09:13Z",
   "branch": "claude/gulf-course"
  },
  {
@@ -1540,7 +1468,7 @@
   "title": "[T-2150] Hunting whales 3 km apart click at a similar pace too, but not whales at two stations 85 km apart inside the Gulf of Maine (frozen tests)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-24T12:22:15Z",
+  "updated_at": "2026-12-24T19:55:54Z",
   "branch": "claude/shared-reach"
  },
  {
@@ -1598,6 +1526,14 @@
   "draft": false,
   "updated_at": "2026-12-24T06:54:04Z",
   "branch": "w2h/261223-88e77542/66"
+ },
+ {
+  "number": 2039,
+  "title": "[T-2039] Can ADEON worksheet flags support a joint detector comparison?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-24T06:54:04Z",
+  "branch": "w2h/261223-88e77542/64"
  },
  {
   "number": 2031,
@@ -2244,7 +2180,7 @@
   "title": "[T-480] Matching search-click tempos worsened the other whale’s turn forecast on three of four dates",
   "author": "Waland2",
   "draft": false,
-  "updated_at": "2026-12-24T11:57:45Z",
+  "updated_at": "2026-12-24T20:10:45Z",
   "branch": "research/beam-e671"
  },
  {

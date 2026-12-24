@@ -3,7 +3,7 @@
  "title": "[T-2311] Whales an hour apart swim alike a little, and it is not only one whale heard twice: two planned tests, one only just",
  "author": "abarsegov",
  "state": "open",
- "head": "bfe77a448449770b163fc7c0801064c5a3d5bb9f",
+ "head": "70143269f770e3404794776912517030793ba7c1",
  "comments": [
   {
    "id": 8004859676,
@@ -103,6 +103,15 @@
    "body": "#1782 and #1978 are merged, so two of the five PRs this one was waiting for are done.\n\nThe T-2311 page, programs and tables have not changed since my last review. I scored them again at this commit with my own program. Another whale's earlier course gives +0.270 (0.004 to 0.526, 259 whales) inside the Gulf and +0.213 (0.044 to 0.367, 401 whales) at the entrance. The whale's own gives +0.491 and +0.318. With 12 degrees or more between the whales I get +0.240 (-0.04 to 0.52) and +0.157 (-0.05 to 0.37), as the page says. The records for #2311 and the unchanged progress bar are right.\n\nOne point still blocks the merge. This branch contains the current versions of #2022, #2233 and #2310, and all three are open. Merging here would publish their pages and README rows before they are decided. Once they are merged, please merge `main`. Nothing in the T-2311 analysis or its page needs to change.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2311#pullrequestreview-6498801965",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6500529673,
+   "submitted_at": "2026-12-24T19:54:34Z",
+   "body": "#2022 is merged, so two of the five PRs this one was waiting for are left: #2233 and #2310.\n\nThe T-2311 page, programs and tables are the same as at my last review. I scored the tables again at this commit with my own program. Another whale's earlier course gives +0.270 (0.004 to 0.526, 259 whales) inside the Gulf and +0.213 (0.044 to 0.367, 401 whales) at the entrance. The whale's own gives +0.491 and +0.318. With 12 degrees or more between the whales I get +0.240 (-0.04 to 0.52) and +0.157 (-0.05 to 0.37), as the page says. The records for #2311 and the unchanged progress bar are right.\n\nOne point still blocks the merge. This branch contains the current versions of #2233 and #2310, and both are open. Merging here would publish `discoveries/gulf-course.md` and `discoveries/own-pace.md`, with their README rows and records, before they are decided. Once both are merged, please merge `main`. In the README table, keep both the row on the pace off California, which is on `main`, and your row on the course inside the Gulf. Nothing in the T-2311 analysis or its page needs to change.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2311#pullrequestreview-6500529673",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

@@ -3,7 +3,7 @@
  "title": "[T-2388] A second look inside the Gulf of Maine: whales share a click pace there too, and their common course is less sure than we said (three overlooked recorders, frozen plans)",
  "author": "abarsegov",
  "state": "open",
- "head": "f1be2423131f72189346c0c06917368d7245f2c5",
+ "head": "e73cbf8af4900275e6a0e176fae266cebc437762",
  "comments": [
   {
    "id": 8009239055,
@@ -67,6 +67,15 @@
    "body": "Two of the six parent PRs, #1782 and #1978, are now merged. Since my last review this branch has merged `main` and taken over the repair of `experiments/aeon/after.py` from #2022, which now opens the packed track tables. I read that change but did not run the program. The tables, programs and page behind your own result are the same.\n\nI recomputed your main scores from the tables at this commit and they are unchanged. The pace is +0.399 (0.24 to 0.53) from 179 pairs, and the common course +0.243 (-0.08 to 0.41) from 199 pairs, both on 24 days in 14 weeks. With one partner replaced by a whale heard 2 to 24 hours away I get +0.40 against +0.32 for the real pairs, on 165 pairs. This matches your page and your verdicts: the pace held, the course was not confirmed. The three records are in order and the unchanged progress bar is right.\n\nOne blocker remains. The branch still contains #2022, #2310, #2233 and #2311, and all four are open. Merging this PR would publish them before they are decided. Please wait until they are merged, then merge `main` here. I have no open request on your own analysis or text.\n\nThe bearings and paces of the new recorders have still not been compared with the recordings. That check is mine, and you need not do anything for it.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2388#pullrequestreview-6498804359",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6500530924,
+   "submitted_at": "2026-12-24T19:54:44Z",
+   "body": "#2022 is now merged, which leaves three open parents. Since my last review this branch has only merged `main`. The tables, programs, plans and pages behind your own result are the same.\n\nI recomputed your main scores from the tables at this commit and they are unchanged. The pace is +0.399 (0.24 to 0.53) from 179 pairs, and the common course +0.243 (-0.08 to 0.41) from 199 pairs, both on 24 days in 14 weeks. With one partner replaced by a whale heard 2 to 24 hours away I get +0.40 against +0.32 for the real pairs, on 165 pairs. This matches your page and your verdicts: the pace held, the course was not confirmed. The three records are in order and the unchanged progress bar is right.\n\nOne blocker remains. The branch still contains #2310, #2233 and #2311, and all three are open. Merging this PR would publish them before they are decided. Please wait until they are merged, then merge `main` here. In the `README.md` table, please keep both the row on the click pace off California, which is new on `main`, and your row on the common course inside the Gulf. I have no open request on your own analysis or text.\n\nThe bearings and paces of the new recorders have still not been compared with the recordings. That check is mine, and you need not do anything for it.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2388#pullrequestreview-6500530924",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

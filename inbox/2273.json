@@ -3,7 +3,7 @@
  "title": "[T-2273] Hunting whales click faster by day at the entrance of the Gulf of Maine and at Blake Escarpment, and a daily curve explains little of why whales of one hour click alike (frozen test)",
  "author": "abarsegov",
  "state": "open",
- "head": "041ca2fa74cc8b086c61d6022354ee588646e5c0",
+ "head": "eef970cc3e2fcf0f9c201dafa9bb65ac624e40f5",
  "comments": [
   {
    "id": 8004725490,
@@ -76,6 +76,15 @@
    "body": "#1782 and #1978 are now merged, so that part of my last review is settled. The analysis and the T-2273 page have not changed since then.\n\nI recalculated the scores from your tables at this commit, and they hold. The main test at the entrance of the Gulf gives -9.2% (-13 to -5) on 703 day and 1,173 evening whales, with both periods below zero. Off Virginia to Florida it is -4.2% (-6 to -2), and -1.4% (-5 to +2) without Blake Escarpment. Inside the Gulf and in the Pacific nothing is confirmed. For two whales heard together, the daily curve moves the likeness from +0.23 to +0.22 and from +0.16 to +0.15. The planned depth test gives +2 m (-96 to +51). The records are right, and the progress bar correctly stays unchanged.\n\nOne blocker is left, and it is not in your analysis. This branch still contains the current heads of #2022 and #2233, and both are open. Merging it now would publish `discoveries/shared-pace-north.md`, `discoveries/gulf-course.md` and their README changes before they are decided. Once both are merged, please merge `main` here so that the diff shows only T-2273. No new scoring is needed, and there is nothing else to change until then.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2273#pullrequestreview-6498800556",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6500529292,
+   "submitted_at": "2026-12-24T19:54:30Z",
+   "body": "#2022 is now merged, so that part of my last review is settled. The analysis and the T-2273 page have not changed since then.\n\nI recalculated the scores from your tables at this commit, and they hold. The main test at the entrance of the Gulf gives -9.2% (-13 to -5) on 703 day and 1,173 evening whales, with both periods below zero. Off Virginia to Florida it is -4.2% (-6 to -2), and -1.4% (-5 to +2) without Blake Escarpment. Inside the Gulf and in the Pacific nothing is confirmed. For two whales heard together, the daily curve moves the likeness from +0.23 to +0.22 and from +0.16 to +0.15. The planned depth test gives +2 m (-96 to +51). The records are right, and the progress bar correctly stays unchanged.\n\nOne blocker is left, and it is not in your analysis. This branch still contains the current head of #2233 (`513d4301`), which is open. Merging it now would publish `discoveries/gulf-course.md`, the tide files and the README row of #2233 before that PR is decided. Once #2233 is merged, please merge `main` here so that the diff shows only T-2273. No new scoring is needed, and there is nothing else to change until then.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2273#pullrequestreview-6500529292",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }
