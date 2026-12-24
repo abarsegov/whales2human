@@ -1170,6 +1170,21 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Lesson:** draw days that differ in how alike their whales are. The real error was 0.048, the planned one 0.035.
 - Not a finding and no new recordings, so no pull request. Branch `claude/moment-or-hour` (fce74d645f7), told on #2097.
 
+### E119 Different whales, hours apart, at five deep places of the Gulf of Mexico (2026-12-24, plan c507ffd666 at 08:29 UTC, **reading the test recorders**)
+
+- **How it came up:** a sweep of the NOAA archive for several synchronous recorders. The new moorings off New England (BOEM-LGL 2023) lie 30 km apart in 55 m of water, no sperm whales. But the Rockhoppers of the Gulf (19 deployments, 77,000 hours, 197 kHz, one hydrophone) had been read for codas at one place only.
+- **What they give that the arrays cannot:** independent encounters over two years at five places, and the size of a whale from the pulses of its click. Both are the gaps of E109 and E110.
+- **Development, S6, summer 2018:** the likeness of pace is there again: +0.18 one hour apart, 0 after six hours. Whales of different spacing are as alike as whales of like spacing. Large ones (4.4 ms or more) click every 0.62 s, the others every 0.47 s.
+- **Limits known before the test:** one hydrophone cannot part whales in a crowd. A planted whale is found with a wrong pace in 10 to 40% of tries. So nothing is asked about whales heard at once.
+- Branch `claude/deep-gulf-pace`, built on #2560.
+
+### Reviews of 2026-12-24, 08:20 UTC
+
+- **#2560, a recount by @siriusfreak:** every number the same, and most points right. Our title had been the comparison found after the score. One day (17 September 2018) carries half of the forecast: +0.23 (0.00 to 0.38) without it. Page, README row, LOG and PR text changed, `review.py` added.
+- **Lesson:** the check without the heaviest day must be planned for every score, by the weight in that score. And show all the models we drew, not the one that fits.
+- **#2564, recount by the same:** the same numbers, one label corrected. **#1782, @YevgeniyMovsesov:** the control with strangers rebuilt from 912 recordings, it fails there too.
+- main changed a discovery row that #2272 changes as well, and the order of the rows. `sync.py` now merges the table row by row and word by word.
+
 ### Rows doubled by our own merges (2026-12-24, 07:20 UTC)
 
 - When a branch and the one it builds on had both changed a row, `sync.py` kept both versions. Eleven branches showed doubled rows in README, LOG or SOURCES and three pages a doubled paragraph, for about half an hour. All are repaired. `sync.py` now stops at a branch with two versions of a row.
