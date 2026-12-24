@@ -1433,4 +1433,9 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
    **What sets it** is open too. The main tide is at most about 7% of it (E097).
 5. **Which sound?** All tests here used hunting clicks and slow clicks. Codas are rare on these recorders (E021) and in the Gulf of Mexico (E111), feeding buzzes are not heard. Tags with both whales of a pair are the place for it, and others work on those.
 
+**State on 2026-12-24, 20:15 UTC.** Looked for a next question in the recordings we have. Depth of whales already silent (E104) and pace against depth (E050) turned out to be done, so no new plan was made. **What restarts the work:**
+- #2272 merged: open `claude/interval-width` and `claude/lander-moved`. #2310 merged: open `claude/turned-whale`. #2666 merged: open `claude/who-comes-first`.
+- The check of ADEON and AEON for repeated sounds ends: score our findings again if there are any.
+- Food at the place and hour of the hunt (echosounder with depth, E019), or a new season of any array: ask what sets the common depth and pace.
+
 **Closed, do not reopen without new data:** following in seconds or minutes (E007, E056, E063, E080), starts and stops (E022, E045, E046, E095), answers to slow clicks (E043, E044, E047, E051, E052), departures (E065), beams (E081), company of males (E083), own pace and depth (E085).
