@@ -14,7 +14,7 @@ One README row is added. The progress bar is unchanged.
 ## Evidence
 
 - **Plan:** `experiments/deep-gulf/plan.md`, commit c507ffd666. Counts and power, still before the score: ea401d848f. The plan calls two whales different if the time between the pulses of their clicks, a sign of size, differs by 0.15 ms or more. [Times of the pushes](https://github.com/abarsegov/whales2human/activity?ref=claude/deep-gulf-pace).
-- **Corrected after the score:** 1,551 files of S9 from April 2020 on repeat or may repeat recordings of 2018 and are left out. They had one pair in A. No verdict changed, and the first score is kept.
+- **Corrected after the score:** 1,551 files of S9 from April 2020 on are left out: 1,547 repeat recordings of 2018 (#2700), and the archive doubts the time of the other four too. They had one pair in A. No verdict changed, and the first score is kept.
 
 | | Fourteen new deployments, November 2018 to June 2020, four stations with enough pairs | Verdict |
 | --- | --- | --- |

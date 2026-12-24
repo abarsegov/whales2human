@@ -1,9 +1,9 @@
-<!-- Title: [NEW] Source fix: 1,547 recordings that NOAA names S9, April to June 2020, are recordings of S7 from summer 2018 -->
+<!-- Title: [T-2700] Source fix: 1,547 recordings that NOAA names S9, April to June 2020, are recordings of S7 from summer 2018 -->
 Stands alone. Related: #2666, #1765.
 
 ## One claim
 
-- **ID:** new, source fix.
+- **ID:** T-2700, source fix.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code read the archive's own note on one disc, found the same trains of clicks under two names, and then compared the sound of all files of the 19 deployments by the checksum in their headers.
 - **Type:** correction of a source.
@@ -20,7 +20,7 @@ No discovery changes and the progress bar stays.
 - **Who is touched:** by our search of `main` and of the open pull requests on Gulf recorders, only our own test in #2666. Without these files its four verdicts stay the same.
 - **Weakest point:** twelve files have no length or checksum in the header and were not compared. Four files of S9 on 2 April 2020 have no twin, and the note does not trust their time either.
 - **Sources:** SRHGOM in SOURCES.md. No audio included.
-- **Replay:** `experiments/README.md#recordings-stored-twice`, one command, six minutes, no packages. It takes any folder of FLAC files in the bucket. No manual step.
+- **Replay:** `experiments/README.md#t-2700-recordings-stored-twice`, one command, six minutes, no packages. It takes any folder of FLAC files in the bucket. No manual step.
 
 ## Before requesting review
 

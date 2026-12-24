@@ -21,7 +21,7 @@ import settle  # noqa: E402
 
 MAIN = "https://github.com/DenisSergeevitch/whales2human"
 # branch: (pull request, branches it builds on)
-BRANCHES = {                                                                # merged and taken out: #1254 to #1257, #1522, #1523, #1613, #1614, #1782, #1977, #1978, #2038, #2069, #2097, #2122, #2135
+BRANCHES = {                                                                # merged and taken out: #1254 to #1257, #1522, #1523, #1613, #1614, #1782, #1977, #1978, #2038, #2069, #2097, #2122, #2135, #2558, #2559
     "claude/adeon-far-first-season": (1976, None),
     "claude/pacific-pace": (1979, None),
     "claude/aeon-new-recorders": (2022, None),
@@ -36,12 +36,10 @@ BRANCHES = {                                                                # me
     "claude/forecast-table": (2331, "claude/who-leads"),
     "claude/gulf-again": (2388, "claude/own-course"),
     "claude/company-pace": (2389, "claude/gulf-again"),
-    "claude/dive-in-step": (2558, None),
-    "claude/depth-elsewhere": (2559, None),
     "claude/gulf-of-mexico-pace": (2560, None),
     "claude/crowd-pace": (2564, "claude/gulf-of-mexico-pace"),
     "claude/deep-gulf-pace": (2666, "claude/gulf-of-mexico-pace"),
-    "claude/repeated-recordings": (0, None),                                # no number yet
+    "claude/repeated-recordings": (2700, None),
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")
