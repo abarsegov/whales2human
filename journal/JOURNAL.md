@@ -1042,6 +1042,13 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **It does not stand:** with every night of equal weight -0.06 (-0.24 to 0.13). On bright nights the depth is the same with the moon up or down (-0.42, -0.43). A few nights with many whales made it.
 - **What is left:** the moon explains less than a tenth of the depth. The seasons of the test were not looked at.
 
+### E107 Pace and course five minutes ahead, beside the own past (2026-12-24, 01:50 UTC, exploration at BLE, **depth is the only one that gains**)
+
+- **Why:** five minutes ahead the depth of others adds 7% beside a whale's own past (E104). Do pace and course gain as well, now that the own past has more time to fade?
+- **Pace, AMAR508 (files of 19 minutes, 156 whales, 9 days): no.** Others -0.03 (-0.21 to 0.09) after 5 minutes, -0.02 after 8, -0.11 (-0.34 to 0.10) after 10. Written down before the test of E105 is scored, where the third prediction asks the same in the Gulf of Mexico. It speaks against that prediction.
+- **Course, all three recorders (511 whales, 45 days): hardly.** Sideways speed of the others +0.18 (0.07 to 0.25), but only 1.2% (-1 to 2%) of the error left. Our speeds are too noisy for more: the own past takes 8%.
+- Not taken further.
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).
