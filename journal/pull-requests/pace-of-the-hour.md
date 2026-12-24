@@ -19,7 +19,7 @@ One README row is added. The progress bar is unchanged.
 | --- | --- | --- |
 | Whales heard at once click at a similar pace | **+0.52 (0.30 to 0.69)**, 1,598 pairs on 30 days | held |
 | They do not take up each other's changes within five minutes | +0.09 (-0.02 to 0.19), limit 0.15 | not confirmed |
-| Others foretell a whale's pace 15 minutes ahead beside its own past | **+0.30 (0.06 to 0.44)**, 7.5% of the squared error | held |
+| Others foretell a whale's pace 15 minutes ahead beside its own past | +0.30 (0.06 to 0.44), 7.5% of the squared error. On the 8 days without a pair in the first files +0.07 (-0.23 to 0.25) | held by its rule, not relied on |
 | C without 17 September 2018, asked in review | +0.23 (0.00 to 0.38), 3.6% of the squared error | no vote |
 | The first plan, season of 2019 to 2020 only | 5 days with two whales at once, 15 needed | no verdict |
 
