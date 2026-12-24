@@ -1301,6 +1301,16 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Lesson:** a calibration made once for a season must be checked by date. Two instruments at one place are the best test there is, look for them first.
 - **Page:** `experiments/adeon/lander-moved.md`, branch `claude/lander-moved`, commit 7c996ac0249, built on #2272. **Hold until #2272 is merged**, then add the records and open it.
 
+### E127 Do whales go up and down together in the moment, after all? (2026-12-24, 18:14 to 18:30 UTC, exploratory, all seasons seen before, **no, the seasons disagree**)
+
+- **Why:** with the corrected tracks of AMAR384 (E126) whales of one recording moved up or down more alike than whales of the same hour, +0.09 (0.02 to 0.18). That would have been the first sign of a moment and not an hour.
+- **All three seasons:** 2018-2019 +0.09 (0.02 to 0.18), 2017-2018 +0.09 (0.00 to 0.30), 2019-2020 **-0.14 (-0.35 to -0.02)**, together **+0.04 (-0.02 to 0.10)**. More than 0.10 is excluded, as far as such intervals hold (#2716 shows ours are somewhat too narrow).
+- **Delay:** as alike three minutes apart (+0.17) as in the same minute (+0.16). A reaction or a common moment would fall off.
+- **By whole whales** the difference is +0.15 (0.02 to 0.33), with surely different whales +0.10 (-0.09 to 0.36). The two yardsticks weigh whales differently, so the first is not taken as support.
+- **Kept:** one row and one paragraph on the page of E126, so that nobody takes the corrected tables for a finding. No page of its own.
+- **Also there now:** corrected tables of 2018-2019 for others (`experiments/lander-moved/tables`). With them the equal-day depth of #2713 is +0.30 (0.14 to 0.45) in place of +0.29, by a program of ours written anew. The group course (#1522) in all seasons +0.12 (0.06 to 0.18) in place of +0.10 beside the older course, still nothing beside the pooled one.
+- **Lesson:** a corrected season is not a new season.
+
 ### The queue of comments stood still (2026-12-24, noticed by the owner, 10:50 UTC)
 
 Eleven replies asked for a thread under a review or an ordinary comment. GitHub threads replies under line comments on code only, answers 404 to the rest, and the posting script stopped there. So nothing went out and no reviews came in after 08:23 UTC. The marks are removed, eight replies name and link the review they answer, and the script now posts such a reply as an ordinary comment. **Rule: `reply-to` only with the number of a `discussion_r…` link.** The script has no `--help`: any call without `--dry` is a real run.

@@ -1,4 +1,4 @@
-<!-- Title: [NEW] A whale that starts to click does not take up the pace of the one already heard, in the Gulf of Mexico (655 newcomers, frozen test, a tenth excluded) -->
+<!-- Title: [T-2719] A whale that starts to click does not take up the pace of the one already heard, in the Gulf of Mexico (655 newcomers, frozen test, a tenth excluded) -->
 Builds on #2560 (merged). It closes a hint of #2325.
 
 ## One claim
