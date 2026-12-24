@@ -1264,7 +1264,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **#2559, a limit found by Denis for the next test of the common depth:** at the new sites the likeness comes mostly from whales at similar ranges. For 105 pairs whose ranges differ by 500 m or more it is +0.16 (0.01 to 0.36), +0.03 (-0.14 to 0.22) less strangers. Blake Escarpment does not show this drop. A depth error that grows with range could do this. **Plan range apart as a condition next time.**
 - **#2666:** the 295 trains in the repeated files of S9 have exact twins in S7 of 2018, found by Denis without the checksums. The list is in #2700, `SOURCES.md` now links it.
 
-### E124 Is one whale ever read as two, because it turned? (2026-12-24, plan f98a42435e9 at 17:00 UTC, test recordings still being read)
+### E124 Is one whale ever read as two, because it turned? (2026-12-24, plan f98a42435e9 at 17:00 UTC, scored 17:42 UTC, **excluded as planned, a quarter of the link just not at the entrance alone**)
 
 - **Why:** #2310, #2311 and what builds on them tell males apart by the spacing of their pulses. @solucas1 (#2671) asks if one whale that turned counts as two. Their audit ended undecided: misreading could make a third to two fifths of the link between whales, +0.30.
 - **Idea:** one whale followed without a break is one whale. Read the spacing in the first and the last third of its clicks, and in the quietest and the loudest third, and apply our own rule for two whales.
@@ -1273,6 +1273,10 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **What the 8 are:** in the five followed click by click the direction moves with the spacing and clicks come within 0.3 s of each other. So two whales on one bearing, not a turn. A rule from the click times alone now keeps such tracks out.
 - **Development (2022):** 1 of 78 by time, 2 of 88 by loudness.
 - **Test:** the entrance in 2023 to 2025 and six recorders inside the Gulf. Branch `claude/turned-whale`, built on #2310.
+- **Result:** first against last third 231 one, 18 neither, 9 two, **r = 3.9% (1.7 to 6.6)**. Quietest against loudest third 242, 11, 2, **0.8% (0.0 to 2.2)**. Two whales of one recording: 6, 58, 92, so the program can say two.
+- **The nine are probably second whales:** the bearing moved by 3.2 degrees between the parts, in the other 231 by 0.6.
+- **Weak:** the entrance alone 5.5% (1.7 to 10.2) by time, so there a quarter of the link is just not excluded, half of it is. With twice as many quick clicks allowed 7.0% (4.2 to 10.3). The thirds are three minutes apart, the pairs of the link 12 to 90.
+- **Page:** `discoveries/turned-whale.md`. **Hold until #2310 is merged**, then add the records and open it. Reply to the audit: `comments/2671-a.md`.
 
 ### E125 Is the common depth an error of range? (2026-12-24, 17:03 UTC, exploratory, all seasons seen before, **no**)
 
@@ -1282,6 +1286,20 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Would we have seen it?** Made-up depths with nothing but such an error give +0.31 to +0.55, and even the strong ones make a likeness of only +0.33 to +0.39 where +0.45 is seen.
 - **Not settled for Savannah and Wilmington alone:** 44 pairs with unlike ranges, +0.16 (-0.29 to +0.50).
 - **Program:** `journal/tools/range_or_distance.py`. No pull request, it supports pages that are merged. Comment for #2559.
+- **Rider (E126):** made with the depths of AMAR384 before its correction. To be run again.
+
+### E126 One of our landers moved, and we used one vertical for its whole season (2026-12-24, 17:00 to 18:00 UTC, **our error, conclusions stand**)
+
+- **How it came up:** two landers, AMAR384 and AMAR705, stood 280 m apart at Blake Escarpment from 28 October to 16 November 2019. We looked for whales on both to check our depths. The clocks in the file names differ by about 51 s, so a first match by time found nothing.
+- **260 whales on both.** The depths differed by more than 200 m in 30% of them, mostly beyond 2.5 km.
+- **Cause:** AMAR384 leans another way in autumn than before. Three ways agree: echoes fitted in two periods (8.8 degrees between them, gain 200 against 49 for days in random order), whales on both landers (5.6 degrees off the season's vertical), and sounds from below the horizon, which no whale can make (with the vertical of the summer up to 58% of the sounds of 29 October).
+- **When:** after 28 August 2019, and most likely in more than one step. On 3 and 15 October the summer's vertical still breaks fewer sounds than the last one, from 28 October on it is the other way round. Hurricane Dorian passed on 4 and 5 September. That is a coincidence in time, not a cause we can show.
+- **The array itself kept its shape** within 2%, so the whole lander moved. A turn about the upright axis cannot be seen.
+- **Others:** AMAR705 stood still. WIL AMAR532 may have moved by 9 degrees between January and April 2020, by echoes (gain 43 against 35) and by the horizon. WIL AMAR504 is unclear. The rest show nothing beyond chance.
+- **What changes** (AMAR384 alone, published, then with two, three and horizon verticals): shared depth +0.42, then +0.52, +0.51, +0.46. With the two landers checked against each other under 4 km: more than 100 m apart in 18% of whales before, in 9% after.
+- **All four seasons at Blake Escarpment:** shared depth +0.44 (0.38 to 0.52), now +0.48 (0.41 to 0.57). Forecast to a later whale +0.30, now +0.37 in the first seasons, +0.29 and +0.28 in the test. Beside a whale's own past, five minutes ahead: 7% (3 to 12) of the error, now 6% (3 to 9). Fading with distance +0.47, now +0.36 (0.18 to 0.56), still not confirmed in the test (+0.14). Newcomers: no verdict changes. Two other places +0.43, now +0.41. Course: +0.158, now +0.152, side by side -0.26, now -0.22 (-0.44 to -0.01).
+- **Lesson:** a calibration made once for a season must be checked by date. Two instruments at one place are the best test there is, look for them first.
+- **Next:** a correction of its own, then the depth tests that were too weak.
 
 ## Unresolved methodological concerns
 
