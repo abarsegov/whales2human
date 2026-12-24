@@ -22,12 +22,13 @@ The track of one whale is cut in two and the parts are judged as if they were tw
 
 - **The test can say "two":** parts of two real whales give 92 as two and 6 as one. Noise alone gives 0 of 430.
 - **Weakest point:** at the entrance alone, where the link was found, the upper end is 10.2%, just over the limit.
+- **Second count:** @solucas1 judged the parts again from our table in the merged #2671 and gets the same counts. The reading of the sound has no second check.
 - **Not covered:** 20 minutes. Lonely whales in the next recording leave 4 to 8% of errors by the count of @solucas1, on both sides of what we could tell.
 - **Made on 2022, before the test:** the rule that leaves out tracks with many quick clicks. Without it the first line is 8.1% (5.2 to 11.6).
 - **Sources:** S-AEON in SOURCES.md. The same recordings as T-2310, the parts were new.
 - **Replay:** `python3 turned.py score test` in `experiments/turned`, a minute, no audio.
 
-The README table and the progress bar are unchanged.
+The README table and the progress bar are unchanged. The hygiene script reports `gaps.csv` and `parts.csv.gz`: they are our own tables, listed by checksum in #2671 (`experiments/surely-other/turned.sha256`).
 
 ## Before requesting review
 

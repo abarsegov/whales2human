@@ -1,5 +1,5 @@
 <!-- Title: [T-2273] Hunting whales click faster by day at the entrance of the Gulf of Maine and at Blake Escarpment, and a daily curve explains little of why whales of one hour click alike (frozen test) -->
-Builds on #2233 and contains its commits. Please review that one first.
+Builds on #2233, merged.
 
 ## One claim
 

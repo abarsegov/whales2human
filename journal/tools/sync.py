@@ -25,9 +25,7 @@ import settle  # noqa: E402
 
 MAIN = "https://github.com/DenisSergeevitch/whales2human"
 # branch: (pull request, branches it builds on)
-BRANCHES = {                                                                # merged and taken out: #1254 to #1257, #1522, #1523, #1613, #1614, #1782, #1977, #1978, #2038, #2069, #2097, #2122, #2135, #2558, #2559, #2560
-    "claude/adeon-far-first-season": (1976, None),
-    "claude/pacific-pace": (1979, None),
+BRANCHES = {                                                                # merged and taken out: #1254 to #1257, #1522, #1523, #1613, #1614, #1782, #1977, #1978, #2038, #2069, #2097, #2122, #2135, #1976, #1979, #2558, #2559, #2560, #2564, #2666, #2719
     "claude/aeon-new-recorders": (2022, None),
     "claude/shared-reach": (2150, None),
     "claude/opposite-ways": (2158, "claude/shared-reach"),
@@ -40,11 +38,9 @@ BRANCHES = {                                                                # me
     "claude/forecast-table": (2331, "claude/range-fix", "claude/who-leads"),
     "claude/gulf-again": (2388, "claude/own-course"),
     "claude/company-pace": (2389, "claude/gulf-again"),
-    "claude/crowd-pace": (2564, None),
-    "claude/deep-gulf-pace": (2666, None),
     "claude/repeated-recordings": (2700, None),
-    "claude/newcomers-gulf": (2719, None),
     "claude/who-comes-first": (0, None),
+    "claude/turned-whale": (-1, None),
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")
@@ -206,7 +202,7 @@ def main():
     git(here, "fetch", "-q", MAIN, "main:refs/remotes/upstream/main", "--force")
     git(here, "fetch", "-q", "origin")
     head = git(here, "rev-parse", "--short=8", "upstream/main").stdout.strip()
-    numbers = git(here, "ls-remote", MAIN, *(f"refs/pull/{n}/head" for n, *_ in BRANCHES.values() if n)).stdout
+    numbers = git(here, "ls-remote", MAIN, *(f"refs/pull/{n}/head" for n, *_ in BRANCHES.values() if n > 0)).stdout
     done = set()
     for b, (n, *parents) in BRANCHES.items():
         where = work / b.split("/")[-1]

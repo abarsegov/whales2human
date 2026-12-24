@@ -191,6 +191,7 @@ Branches: `claude/adeon-shared-heading`, `claude/adeon-abreast` (builds on it), 
 
 - Speed of approach to a neighbour by distance: -0.12 m/s (-0.41 to 0.04) below 200 m, +0.09 (-0.04 to 0.24) at 2.5 to 4 km. A line in log distance has slope +0.033 (-0.023 to 0.104). Not established.
 - If whales keep their distance, this is the first candidate for a movement response to a neighbour at depth. It needs its own plan and recordings not yet used.
+- **Closed on 24 December 2026:** others asked it of our tables, T-1999 and #1954, and found nothing. Our own look at a third season agrees (E131).
 
 ### E014 Shared depth, and a whale drifts towards its neighbours' depth (2026-12-21, frozen in f7ca0487, then scored)
 
@@ -1483,7 +1484,7 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 5. **Which sound?** All tests here used hunting clicks and slow clicks. Codas are rare on these recorders (E021) and in the Gulf of Mexico (E111), feeding buzzes are not heard. Tags with both whales of a pair are the place for it, and others work on those.
 
 **State on 2026-12-24, 20:15 UTC.** Looked for a next question in the recordings we have. Depth of whales already silent (E104) and pace against depth (E050) turned out to be done, so no new plan was made. **What restarts the work:**
-- #2272 merged: open `claude/interval-width` and `claude/lander-moved`. #2310 merged: open `claude/turned-whale`. #2666 merged: open `claude/who-comes-first`.
+- #2272 merged: open `claude/interval-width` and `claude/lander-moved`. (`turned-whale` and `who-comes-first` are marked to open since 23:47 UTC.)
 - The check of ADEON and AEON for repeated sounds ends: score our findings again if there are any.
 - Food at the place and hour of the hunt (echosounder with depth, E019), or a new season of any array: ask what sets the common depth and pace.
 
@@ -1497,3 +1498,21 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **So "one in five excluded" is wrong, "two in five excluded, three in ten not" is right.** Page, title, records and text corrected. The verdict of the plan, no order, stays.
 - **Lesson:** power has to be planted before the reading of the animals, not after it. A whale that is not read can still be followed. To be looked at in other tests of ours that plant an effect among whales already chosen.
 - Row "to open" added. `places.json` and `headings.json` now know #2700, #2719 and this branch. #2272 and #2719 merged with main at f4174c56 and pushed.
+
+### E131 Does a hunting whale swim back to its companions? (2026-12-24, 23:00 to 23:45 UTC, development only, **stopped before a plan: @apodgaiko and @AndreyBobrov had tested it**)
+
+- **Question:** whales that wander on their own drift apart. Do they steer back to the group while they click at depth?
+- **Looked at:** 2018-2019 only (BLE, SAV, WIL, 348 recordings, 41 days worth 15). Sideways speed of a whale against the way to the middle of its companions 0 to 2 minutes earlier.
+- **Seen:** +0.031 m/s for each km away (-0.014 to +0.072, widened -0.028 to +0.086). Strangers in place of the companions -0.001 (-0.026 to +0.025). At most a pull that takes three hours or more to bring a whale back.
+- **Then found, while writing the plan:** [T-1999](https://github.com/DenisSergeevitch/whales2human/blob/main/theories/failed/gap-keeping.md) by @apodgaiko asked nearly the same of 2017-2018 and 2019-2020, the very seasons kept for our test: -0.016 (-0.053 to +0.035). #1954 by @AndreyBobrov with the nearest neighbour: -0.002 (-0.103 to +0.078). Our plan would have been a third analysis of the same recordings.
+- **So stopped.** The test seasons were used for counts and planted speeds only, their real speeds were not scored. No branch, no pull request. The 2018-2019 season was not in either test. It is a look without a plan and points the same way as theirs: no strong steering.
+- **Two traps on the way:** (1) taking the common speed of a recording from its whole length makes a pull out of nothing (-0.067 m/s at 5 minutes), because a whale's place holds its own past. With speeds of the same 30 s it is gone. (2) Whales that do not steer at all give a small negative score, not 0, because the place holds the drift.
+- **Lesson:** this question stood as "next test" on our own page side-by-side.md, with a link to its answer. Our search used the words apart, together and drift, theirs were gap and steer. **Before a new question read what our own pages say about their next test, and the list of `theories/failed`, by title.** That comes before the first look at data.
+- Program: [`tools/together.py`](tools/together.py).
+
+### Six pull requests of ours merged, and what followed (2026-12-24, 23:47 UTC)
+
+- @DenisSergeevitch merged #2150, #2233, #2310 and #2719 between 23:14 and 23:31 UTC, after #1976 and #2666 earlier in the evening.
+- **#2272** merged with main, rows of the discovery table joined with those of #2710 and #2713 word by word. **#2158** merged with main, and `elsewhere_certain.py` now asks for whales heard at once: +0.17 (0.05 to 0.30) in place of +0.19, inner Gulf -0.11 (-0.38 to 0.12) in place of -0.02. No verdict changes. The planned number stays on the page and in the plan. **#2311** carries the widened intervals, a new title and text.
+- **`claude/turned-whale`** merged with main and marked "to open". @solucas1 counted it again in the merged #2671 with the same result, now credited.
+- Waiting: `interval-width` and `lander-moved` for #2272.
