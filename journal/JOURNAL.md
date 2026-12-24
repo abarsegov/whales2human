@@ -1226,7 +1226,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - A window around a click needs smooth edges far from it (E110). A hard edge looks like a second pulse.
 - Two whales must be compared at the same moments. Halves of a track end sooner for a whale that swims away (E080).
 
-### The queue of comments stood still (2026-12-24, noticed by the owner at about 11:00 UTC)
+### The queue of comments stood still (2026-12-24, noticed by the owner, 10:50 UTC)
 
 Eleven replies asked for a thread under a review or an ordinary comment. GitHub threads replies under line comments on code only, answers 404 to the rest, and the posting script stopped there. So nothing went out and no reviews came in after 08:23 UTC. The marks are removed, eight replies name and link the review they answer, and the script now posts such a reply as an ordinary comment. **Rule: `reply-to` only with the number of a `discussion_r…` link.** The script has no `--help`: any call without `--dry` is a real run.
 
