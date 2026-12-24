@@ -1187,6 +1187,8 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **#2564, recount by the same:** the same numbers, one label corrected. **#1782, @YevgeniyMovsesov:** the control with strangers rebuilt from 912 recordings, it fails there too.
 - main changed a discovery row that #2272 changes as well, and the order of the rows. `sync.py` now merges the table row by row and word by word.
 
+*12:35 UTC:* ten of the fourteen test deployments read. Development (S6, to 25 September 2018) and test (S6 from 3 November 2018) share no date at any place, checked after the fault of E095. Inventory with checksums in `inputs.csv`. No pace of the test looked at. Next, in this order: `table`, `count`, `power`, publish, `score`.
+
 ### E120 Do newcomers take up the pace of the whale already heard? Gulf of Mexico (2026-12-24, plan c1a7f6a5b at 08:52 UTC, **not shown, 10% excluded**)
 
 - **How it came up:** the review of #2325 asked for both ways to weigh days alike. One gave +0.11 (0.02 to 0.19) for newcomers in the Atlantic. A hint, one of four readings.
