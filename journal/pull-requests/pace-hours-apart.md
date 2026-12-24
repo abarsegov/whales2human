@@ -1,9 +1,9 @@
-<!-- Title: [NEW] Different sperm whales heard hours apart at one place of the Gulf of Mexico click at a similar pace (planned test on independent encounters, held, weak, not seen in the last seven months) -->
+<!-- Title: [T-2666] Different sperm whales heard hours apart at one place of the Gulf of Mexico click at a similar pace (planned test on independent encounters, held, weak, not seen in the last seven months) -->
 Builds on #2560 (the pace of the hour) and contains its commits. New here: `discoveries/pace-hours-apart.md` and `experiments/deep-gulf/`.
 
 ## One claim
 
-- **ID:** NEW, the number of this pull request once it exists. Related: #2560, #2150, #1765.
+- **ID:** T-2666. Related: #2560, #2150, #1765.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code froze the plan, read the recordings, published counts and power, scored once, and tried to break it. A second program that shares no code gives A, B and D again from the table of trains. It is by the same agent. Nobody has rebuilt the trains from the sound.
 - **Type:** planned test on recordings nobody here had used. The question came from one recorder in summer 2018.
