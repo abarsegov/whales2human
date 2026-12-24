@@ -26,7 +26,7 @@ One README row is added. The progress bar is unchanged.
 - **Strongest rival, other whales and other days and not company itself: it fits better.** Against whales of the same day -1.1% (-2.5 to -0.2) and off the coast -0.3% (-1.0 to 0.2). Large slow males are often alone. Without intervals above 0.8 s the coast has -1.0% (-1.8 to -0.2) left.
 - **It hardly explains the shared pace of an hour:** with the number of whales taken out, whales heard at once are alike by +0.49 against +0.52.
 - **Tried to break it:** clicks of two whales mixed up, noise, lost clicks, season, hour of the day, single places. Fast whales are easier to count, which adds to the effect: put right, -2.8% (-4.0 to -1.7) is left, and -1.7% (-2.7 to -0.7) in the worst case.
-- **Weakest point:** nobody was seen, so the size of the whales is a guess. Most whales of the main test are from one season, partly the groups that shaped the question.
+- **Weakest point:** nobody was seen, so the size of the whales is a guess. Most whales of the main test are from one season, partly the groups that shaped the question: 27 of 52 test days of 2018, 64% of its whales. Without those dates, a check after the score, it is -4.1% (-6.0 to -2.9) for 449 whales on 72 days.
 - **Not shown:** why. Good food may bring both company and pace.
 - **What would refute it:** a season in the Gulf of Mexico with 200 whales or more in which the interval does not fall with the number of whales.
 - **Sources:** S1812G, SADEON and S-AEON in SOURCES.md, paces measured before, nothing new read.

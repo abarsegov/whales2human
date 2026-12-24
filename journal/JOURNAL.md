@@ -1185,6 +1185,15 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **#2564, recount by the same:** the same numbers, one label corrected. **#1782, @YevgeniyMovsesov:** the control with strangers rebuilt from 912 recordings, it fails there too.
 - main changed a discovery row that #2272 changes as well, and the order of the rows. `sync.py` now merges the table row by row and word by word.
 
+### Reviews of 2026-12-24, 08:37 UTC, answered by 10:00 UTC
+
+- **#2560: the forecast is not reliable.** @DenisSergeevitch split its days: +0.47 on 11 days with a pair in the first files, +0.07 (-0.23 to 0.25) on 8 others. We get the same. Our own split by days with any whale of the first files had given +0.12 and we had not drawn the conclusion. The title now carries only the shared pace. **Lesson:** a "new hours" test needs its verdict on the days that share nothing with the development, planned as the main score.
+- **#2564: the same split makes the finding stronger.** Without the 27 shared dates -4.1% against -3.2%.
+- **#2325: "every day alike" had two meanings.** With both, 15% stays possible in both tests, and the newcomer leans to following in one of the four readings, +0.11 (0.02 to 0.19). Not a finding. If newcomers are ever tested again, the weight of a day belongs in the plan.
+- **#2389: a sentence of ours was false**, "every interval holds 0". Two checks did not. Before writing "every", read the output from top to bottom.
+- **#2331 and #2233: checked against the sound by Denis**, depths within 38 m in the middle, bearings within 0.25 degrees.
+- **Order of merging:** #1782 and #2272 first, then #1976, #1978, #2022, #2233, #2310, #2311, #2273, #2325, #2331, #2388, #2389. Almost all the rest waits for these.
+
 ### Rows doubled by our own merges (2026-12-24, 07:20 UTC)
 
 - When a branch and the one it builds on had both changed a row, `sync.py` kept both versions. Eleven branches showed doubled rows in README, LOG or SOURCES and three pages a doubled paragraph, for about half an hour. All are repaired. `sync.py` now stops at a branch with two versions of a row.

@@ -29,7 +29,7 @@ It adds one row to the README table. The progress bar is unchanged.
 - **Strongest rivals:** one whale whose spacing is read wrongly when it turns its head, since whales on close bearings carry much of the result. Noise in the clicks almost never does that (none of 1,667 whales at the entrance, 0.2% of 588 inside). A current: at the entrance the tide has a part in it.
 - **Later, three more recorders inside the Gulf** (#2388, not reviewed yet): rule 2 gave +0.24 (-0.09 to +0.52), 276 whales. The same number and again open.
 - **What would decide it:** one more season at the entrance, rule 2 for whales 25 degrees away or more as the only rule. No likeness there would refute it.
-- **Sources:** S-AEON in SOURCES.md, nothing new read.
+- **Sources:** S-AEON in SOURCES.md, nothing new read. `experiments/who/way-recordings.csv` lists the 1,267 recordings behind rules 1 and 2, all with the MD5 of the archive, 632 with our SHA-256 too.
 - **Replay:** `experiments/README.md#whose-past-foretells-the-course`, four minutes from the tables. No manual step.
 
 ## Before requesting review
