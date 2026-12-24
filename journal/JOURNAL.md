@@ -34,7 +34,8 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
 - **What they share belongs to an hour or two, not to the moment** (E049): course, depth, pace and vertical speed. Certainly different whales up to 1.5 hours apart are alike. Same recording against the hour around it: +0.05 to +0.07 in all four, none certain.
 - **For the pace, no gain from another whale is seen beyond a whale's own past** (E076, Northeast Channel). A share of 0.2 is excluded, one of 0.1 is not. For the course it foretells a little, and whether beyond the own past cannot be said (E078).
 - **Neither the whale ahead nor the whale behind takes up the pace of the other** within three minutes (E080, 15% excluded, 745 pairs). This needs no model of what they share, because that drops out.
-- **In use as a forecast, one whale's clicks tell the depth of another (21% of the error) and hardly anything else** (E082). Beside a whale's own last two minutes with its speed they add 0.1% even there.
+- **In use as a forecast, one whale's clicks tell the depth of another (21% of the error) and hardly anything else** (E082). Beside a whale's own last two minutes with its speed they add 0.1% even there. **Five minutes ahead they add 7%** (3 to 12%, exploratory, one site, E104).
+- **The depth of hunting whales foretells how deep another whale hunts up to 45 minutes later** (E104, held in a planned test, +0.29, 0.23 to 0.42). It is the first forecast ahead of time here. It fits a slow layer of food and shows no listening.
 - **Whales click faster by day** at the Northeast Channel and off Virginia to Florida (E070), which explains little of the shared hour.
 - **The same male clicks at the same pace and loudness alone and in company** (E089, 8% and 2 dB excluded).
 - **Inside the Gulf of Maine** the common pace held on a second try, the common course did not (E088). Both stand at +0.30 there.
@@ -1016,6 +1017,17 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **By the echo on channel 1:** a path of the echo delay is followed from click to click. Inside four-channel files, with only channel 1, it ends within 4 ms of the true delay after 4 to 6 minutes in 52% of cases, a straight line in 17%.
 - **Next:** bridge the pauses, judge the links by pulse spacing only, never by depth, then ask whether another whale's depth foretells a whale's own depth 20 minutes later.
 
+### E104 Does the depth of hunting whales foretell how deep another whale hunts later? (2026-12-24, plan 46780b675 at 01:14:53 UTC, scored once at 01:14:57, **held**)
+
+- **Question:** a whale is first heard 1 to 45 minutes after the last click of others, and is farther from them than 2.5 m/s for that time and 300 m. Does it hunt at a depth like theirs? First seen at BLE 2018 to 2020, tested on all other seasons.
+- **All three votes held:** +0.29 (0.23 to 0.42), 634 later whales on 50 days. Without the two heaviest days +0.32 (0.17 to 0.46). Less the course of the day and strangers at the spot +0.29 (0.22 to 0.43). Whales of other days -0.02.
+- **As a forecast:** 12% (7 to 18%) off the squared error, with the coefficient of the first seasons.
+- **Tried to break it:** a speed limit of 5 m/s, bearings 45 degrees apart, the three heaviest days out, near whales only, a second program. It stands.
+- **Beside the own past (exploratory, BLE only):** five minutes ahead the others add +0.15, +0.14 and +0.14 in three seasons, 7% (3 to 12%) of the error left. Whales of recordings 15 to 45 minutes away say as much, and the others of the moment add nothing beside those (0%, -1 to 1%). So it is the hour and not the company, and nothing here points to listening.
+- **Correction to E082:** "nothing beside the own past" holds for two minutes ahead, not for five.
+- **Limits:** nearly all from BLE. SAV alone +0.16 (-0.18 to 0.55). How long it lasts is not settled.
+- Branch `claude/depth-ahead`, [text](pull-requests/depth-ahead.md), waits to be opened.
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).
@@ -1043,7 +1055,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
    **Family groups** off Hawaii and Wake: looked at, too few codas (E092).
 2. **Waiting for data:** the entrance of the Gulf after April 2025. Rule 2 of E078 for whales 25 degrees away or more, plan first, second program offered by @ponikarovskii.
 3. **Still open for want of numbers:** does a whale's speed up or down answer a companion's (E084)? Is the common course inside the Gulf real (E066, E088)?
-4. **The common depth held at a second and a third place** (E099, 2026-12-23). Whether it can be used ahead of time is open (E101, not confirmed). Size does not explain it (E100). A place outside this project is missing. No array known to us is free to use and unread (E096).
+4. **The common depth held at a second and a third place** (E099, 2026-12-23). It can be used ahead of time (E104, held), though not for the place where a newcomer stops (E101, not confirmed). Size does not explain it (E100). A place outside this project is missing. No array known to us is free to use and unread (E096).
    **What sets it** is open too. The main tide is at most about 7% of it (E097).
 5. **Which sound?** All tests here used hunting clicks and slow clicks. Codas are rare on these recorders (E021), feeding buzzes are not heard. Tags with both whales of a pair are the place for it, and others work on those.
 
