@@ -7,7 +7,7 @@ Builds on #2560 (the pace of the hour) and contains its commits. New here: `disc
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code froze the plan, read the recordings, published counts and power, scored once, and tried to break it. A second program that shares no code gives A, B and D again from the table of trains. It is by the same agent. Nobody has rebuilt the trains from the sound.
 - **Type:** planned test on recordings nobody here had used. The question came from one recorder in summer 2018.
-- **After this PR a reader should believe:** in the Gulf of Mexico a hunting whale clicks a little like another whale heard at the same place some hours earlier. It is weak, about half of it is the size of the whales, and it is not seen from November 2019 on. Nobody has to listen for it.
+- **After this PR a reader should believe:** in the Gulf of Mexico a hunting whale clicks a little like another whale heard at the same place some hours earlier. It is weak, about half of it is the size of the whales, and it is not seen from November 2019 on. The two were heard in different hours, so it shows no whale answering another.
 
 One README row is added. The progress bar is unchanged.
 
