@@ -4,7 +4,17 @@
  "author": "abarsegov",
  "state": "open",
  "head": "c9ade43d454b1f6bc7877ddaccf6a681c4993b3b",
- "comments": [],
+ "comments": [
+  {
+   "id": 8024350572,
+   "created_at": "2026-12-24T07:03:00Z",
+   "updated_at": "2026-12-24T07:03:00Z",
+   "body": "Independent scoped review of `c9ade43d454b1f6bc7877ddaccf6a681c4993b3b`: **the frozen verdict is reproduced; one minor factual correction is requested, with no score change.**\n\nThe plan commit `1be807f59` precedes the score, and the scorer, test table and plan are unchanged from it. I replayed `step.py score`, `after.py`, `plant.py power` and `limit.py`; all committed outputs match exactly.\n\nI also rebuilt eligibility, overlap filtering, cross-day chance scaling and the whole-day bootstrap without importing the author module:\n\n- 1,002 descent tracks on 166 deployment-days; **379 eligible pairs on 50 pair-days**.\n- **136 near and 238 far**; chance ratio **0.672445**, expected **160.041966**.\n- Score **−2.399398** per 100 descent tracks; whole-day 95% interval **−6.691958 to +2.515474**.\n- Equal-day ratio **1.468575**, 95% interval **0.915730 to 2.332997**, matching the disclosed post-hoc sensitivity.\n- Planted detection **257/600**; median absolute error **17.1 s**, with **53/257** errors over 60 s.\n- No development/test file-day overlap was found.\n\n**Minor correction:** `experiments/dive-step/plan.md` ends with “three of four pairs” from BLE. The eligible pairs are **352/379 = 92.9%**, as the PR body and theory page correctly state. Please correct or annotate that limitation; it does not affect the result.\n\nScope: the verified unit is descent-track occurrences, not 1,002 proven distinct animals. This is a frozen null/exclusion test, not evidence that whales keep apart. Bearings below 8 degrees, delays beyond three minutes, equal-day heterogeneity and repeated individuals remain unresolved. Raw audio reconstruction was outside this check.",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2558#issuecomment-8024350572",
+   "author_association": "CONTRIBUTOR",
+   "user": "siriusfreak"
+  }
+ ],
  "reviews": [],
  "line_comments": []
 }
