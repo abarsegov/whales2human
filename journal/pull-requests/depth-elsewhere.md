@@ -26,10 +26,11 @@ The finding gets a README row of its own. The progress bar is unchanged, because
 - **Would chance pass?** Whales of different days put side by side pass in 1 to 2% of draws. Whales of Blake Escarpment cut down to these numbers always pass.
 - **Tried to break it:** the slope of the sea floor (second row), the heaviest days (+0.47 without three), one whale counted twice (none of 347 pairs), bent sound (+0.47 nearer than 2 km), bad echoes left in (+0.34).
 - **Weakest point:** Wilmington in 2019 to 2020 shows nothing by itself, +0.08 (-0.21 to 0.23). The seasons before carry the result there.
+- **A forecast built on it failed its own planned test** (plan 93fe0f783, `theories/failed/newcomer-depth.md`): the depth of whales that hunt already does not surely foretell where the next one on its way down stops. Slope +0.17 (-0.11 to 0.51) on 143 newcomers, after +0.50 (0.21 to 0.69) in the first seasons. One day gave almost half of that test.
 - **Not shown:** that a whale attends to another. One layer of food would do the same. As a forecast in time it is not certain here, 11% of the squared error (-9 to 29%).
 - **What would refute it:** a new season at these places with a correlation below +0.1, bounds below +0.25.
 - **Sources:** SADEON in SOURCES.md, nothing new read. Tracks went through the check of echoes in #2272.
-- **Replay:** `experiments/README.md#the-common-depth-at-other-places`, two minutes from the published tables. No manual step.
+- **Replay:** `experiments/README.md#the-common-depth-at-other-places`, and `#the-stop-of-a-newcomer`, three minutes from the published tables. No manual step.
 
 ## Before requesting review
 

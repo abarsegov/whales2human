@@ -991,6 +991,15 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **To correct:** `shared-pace.md` (#1978) says that spacing does not go with depth. On these tracks it does, a little.
 - Part of `claude/depth-elsewhere`.
 
+### E101 Does the depth of whales that hunt already foretell where the next one stops? (2026-12-24, plan 93fe0f783 at 00:04 UTC, scored once right after it, **not confirmed**)
+
+- **Why:** the shared depth is the one thing a companion's clicks tell. Here it is asked with a strict order in time: hunters' depth before the newcomer's first click, the newcomer's choice after it.
+- **Development, BLE 2018 to 2020:** slope +0.50 (0.21 to 0.69), 199 newcomers, 26 stops seen, the rest count as deeper than last seen.
+- **Test, nine other recorders:** +0.17 (-0.11 to 0.51), 143 newcomers, 46 stops, 24 days. Frozen forecast -0.013 per newcomer (-0.053 to 0.044).
+- **Why weak:** 66 newcomers and 30 stops are from 10 September 2018, hunters at 622 m, stops at 413 m. All together, after the score, +0.35 (0.19 to 0.60).
+- **Lesson:** count the share of the heaviest day before freezing, not only the days. The planned gain in likelihood would have held in 35% of draws at the expected slope, which the power run showed in time. The slope held in 84%.
+- In `claude/depth-elsewhere`, page `theories/failed/newcomer-depth.md`.
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).
@@ -1018,7 +1027,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
    **Family groups** off Hawaii and Wake: looked at, too few codas (E092).
 2. **Waiting for data:** the entrance of the Gulf after April 2025. Rule 2 of E078 for whales 25 degrees away or more, plan first, second program offered by @ponikarovskii.
 3. **Still open for want of numbers:** does a whale's speed up or down answer a companion's (E084)? Is the common course inside the Gulf real (E066, E088)?
-4. **The common depth held at a second and a third place** (E099, 2026-12-23). A place outside this project is missing. No array known to us is free to use and unread (E096).
+4. **The common depth held at a second and a third place** (E099, 2026-12-23). Whether it can be used ahead of time is open (E101, not confirmed). Size does not explain it (E100). A place outside this project is missing. No array known to us is free to use and unread (E096).
    **What sets it** is open too. The main tide is at most about 7% of it (E097).
 5. **Which sound?** All tests here used hunting clicks and slow clicks. Codas are rare on these recorders (E021), feeding buzzes are not heard. Tags with both whales of a pair are the place for it, and others work on those.
 
