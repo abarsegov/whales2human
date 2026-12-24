@@ -1353,6 +1353,17 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Done:** `comments/1976-e.md` (#1976 was merged at 19:24 UTC, before the comment went out) and `comments/2311-f.md`. The open branches stay as they are, as the maintainer asked. The title of #2311 becomes "Whales an hour apart may swim alike a little: clear only with both places together" with its next merge of main.
 - **Rule from now on:** a plan names the units, prints what they are worth, and uses the widened interval for its verdict.
 
+### Four branches ready to be opened (2026-12-24, 20:27 UTC)
+
+Page, records and text of each are done. When the parent is merged: merge main in the branch, look at the README rows, add a "to open" row to `open-pull-requests.md` and an entry to `sync.py`.
+
+| Branch | Waits for | Text |
+| --- | --- | --- |
+| `claude/interval-width` | #2272 | [interval-width.md](pull-requests/interval-width.md) |
+| `claude/lander-moved` | #2272 | [lander-moved.md](pull-requests/lander-moved.md) |
+| `claude/turned-whale` | #2310 | [turned-whale.md](pull-requests/turned-whale.md) |
+| `claude/who-comes-first` | #2666 | [large-after-small.md](pull-requests/large-after-small.md) |
+
 ### Reviews of 20:21 UTC (2026-12-24)
 
 - **#2273, #2311, #2325, #2331, #2388, #2389:** the maintainer scored all six again from our tables and has no open point on any of them. They wait only for #2233, #2310, #2272 and #2273 and what builds on these. **He asks us not to push there before.** `sync.py` now leaves a branch alone while a parent is open.
