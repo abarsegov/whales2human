@@ -12,6 +12,7 @@ import sys
 from pathlib import Path
 
 PLACES = Path(__file__).with_name("places.json")
+NEW = {"claude/dive-in-step": 90014, "claude/depth-elsewhere": 90015}          # branches without a pull request number yet
 PRS = (1254, 1255, 1256, 1257, 1522, 1523, 1613, 1614, 0, 1, 2, 3)          # 0 to 3 are spare places for later pull requests
 
 
@@ -67,10 +68,12 @@ def main_end(main):
     return "\n" * n
 
 
-def number(name, block, headings):
+def number(name, block, headings, where="."):
     if name == "experiments/README.md":
         return headings[block[0]]
     m = re.search(r"T-(\d+)|pull/(\d+)\)", block[0]) if name != "DISCOVERY_REVIEWS.md" else re.search(r"(?:on|in) \[#(\d+)\]", block[0])
+    if m is None or "[NEW" in block[0] or block[0].startswith("| NEW"):
+        return NEW[git(where, "rev-parse", "--abbrev-ref", "HEAD").strip()]
     return int(next(x for x in m.groups() if x))
 
 
@@ -97,7 +100,7 @@ def place(where, name, blocks, text):
     places = json.loads(PLACES.read_text())
     heads = json.loads(PLACES.with_name("headings.json").read_text())
     for k, b in blocks:
-        n = number(name, b, heads)
+        n = number(name, b, heads, where)
         at = places[f"{name} {k}"].get(str(n))
         if at is None or text.count(at) != 1:
             raise SystemExit(f"{where}: no place for {name} {k} #{n}")
