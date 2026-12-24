@@ -1107,6 +1107,17 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Left as causes of the hour:** food, depth, company. None can be measured with these arrays.
 - **Slope 2018 stays unread:** 26 days with many breaks, one weak hydrophone, and the Slope had 47 whales in 149 days in 2019. Some eight whales could be expected.
 
+### E114 Do whales click faster when more of them hunt around? (2026-12-24, plan 6fe98f8789 public at 06:23 UTC, scored right after, **main test held, new PR**)
+
+- **Why:** company was the last cause of the pace of an hour that these arrays can measure (E113). Off California large companies were fast (E037).
+- **Gulf of Mexico, new hours: -3.2% of the interval for each doubling (-4.5 to -2.1).** Whales with nobody else at the same time -5.1% (-8.2 to -2.1), so it is no mix-up of clicks. Off Virginia to Florida -2.3% (-3.6 to -1.2), held against our expectation. Northeast Channel and inside the Gulf of Maine not confirmed.
+- **What it is:** within one day -1.1% and -0.3%. So days and kinds of whales, no reaction to company. Large slow males hunt alone.
+- **For the goal:** it hardly explains the shared pace (+0.52 to +0.49). Clock, ships, air guns and company are out as main causes. Food and depth are left.
+- **Trap found:** a program finds fast whales more easily, 0.5 to 1.9% more for each 1%. That adds to any link between pace and number. Correct for it.
+- **First look at a forecast of company:** a first whale that is followed by another within an hour clicks faster than one that is not in 62% of comparisons (50 to 73), 127 whales. The later one may be the same whale. Not followed up: too weak to be of use.
+- **Slip:** the plan was committed with the message "x". It was pushed before the score, so it stays as it is.
+- Branch `claude/crowd-pace`, built on `claude/gulf-of-mexico-pace`, [text](pull-requests/crowd-pace.md).
+
 ### A gap in the sparing merges (2026-12-24, 05:05 UTC)
 
 - Two branches (#2150, #2158) conflicted with main and were refused: `sync.py` merged only the branch they build on, which is behind main itself now. It merges main as well from now on. Both are clean.
