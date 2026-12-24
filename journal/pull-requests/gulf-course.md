@@ -1,5 +1,5 @@
 <!-- Title: [T-2233] At two places inside the Gulf of Maine, whales of one recording tended to swim the same way in one planned test -->
-Builds on #2022 and contains its commits. Please review that one first.
+Builds on #2022, which is merged. Current `main` is in this branch.
 
 ## One claim
 

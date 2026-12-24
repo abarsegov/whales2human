@@ -1,5 +1,5 @@
 <!-- Title: [T-2310] A whale's own earlier clicks foretell its pace far better than another whale's, and no gain from the other is shown (frozen test, two seasons) -->
-Builds on #2022 and contains its commits. Please review that one first.
+Builds on #2022, which is merged. Current `main` is in this branch.
 
 ## One claim
 

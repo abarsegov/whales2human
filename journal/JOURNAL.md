@@ -1351,6 +1351,15 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Done:** `comments/1976-e.md` (#1976 was merged at 19:24 UTC, before the comment went out) and `comments/2311-f.md`. The open branches stay as they are, as the maintainer asked. The title of #2311 becomes "Whales an hour apart may swim alike a little: clear only with both places together" with its next merge of main.
 - **Rule from now on:** a plan names the units, prints what they are worth, and uses the widened interval for its verdict.
 
+### Reviews of 19:54 UTC (2026-12-24)
+
+- **Merged:** #1976, #1979 and #2022. The maintainer compared 11 recordings off Hatteras with our table: the sound gives +0.54 (0.22 to 0.85) for the course.
+- **#2272 is found ready.** It conflicted with main again in one README row. Merged as 95a4da392cf, answer `comments/2272-f.md`. No program or table changed since the review.
+- **#2233 and #2310 no longer wait for a parent.** Main is merged in both, texts brought up to date.
+- **#2700:** @siriusfreak confirmed all 1,547 repeats with a program of their own. Nothing to change.
+- **Turned whales (E124), @solucas1 counted our table anew** and gets the same. Their estimate at 20 minutes, 4 to 8% of errors against a mark of 9.9%, leaves the hour open. Now on the page (`claude/turned-whale`), answer `comments/2671-b.md`.
+- **`sync.py`** asked for a person where a branch changes our own lines of `shared-pace-north.md` on purpose. These lines are named in it now.
+
 ### Reviews of 19:32 UTC (2026-12-24, read at 19:33 UTC)
 
 - **#2564, @DenisSergeevitch is right again:** slower clicks of lone whales were not only reported on six recorders, they could be read in our published outputs of 14 others. Corrected in 67a9efb0b30, answer `comments/2564-g.md`. **Lesson:** "seen before" means every output we had printed, not only what we had remarked on.

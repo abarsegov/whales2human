@@ -44,8 +44,8 @@ BRANCHES = {                                                                # me
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")
 # text of ours that is on main already: a branch may change it on purpose
-OUR_PAGES = ("discoveries/shared-course.md", "discoveries/shared-depth.md", "theories/failed/neighbour-clicks.md")
-OUR_LINES = ("| [SADEON](", "| [At some sites whales heard within hours click at a similar pace", "| [Hunting whales share a depth, at one site]", "- For [shared course](", "| [Hunting whales tend to share a course, at one site]", "| [Hunting whales tend to share a course, at two sites]")
+OUR_PAGES = ("discoveries/shared-pace-north.md", "discoveries/shared-course.md", "discoveries/shared-depth.md", "theories/failed/neighbour-clicks.md")
+OUR_LINES = ("- **Checked for these:** [size and SHA-256 of the 611 recordings", "*Reviewed 2026-12-23 on [#2022](", "| [SADEON](", "| [At some sites whales heard within hours click at a similar pace", "| [Hunting whales share a depth, at one site]", "- For [shared course](", "| [Hunting whales tend to share a course, at one site]", "| [Hunting whales tend to share a course, at two sites]")
 CONFLICT = re.compile(r"<<<<<<< [^\n]*\n(.*?)\|\|\|\|\|\|\| [^\n]*\n(.*?)=======\n(.*?)>>>>>>> [^\n]*\n", re.S)
 
 
