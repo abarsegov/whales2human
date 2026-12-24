@@ -150,7 +150,7 @@ def main():
             print(f"#{n} {b}: merges cleanly into main {head}, left alone, {'pull request found' if f'refs/pull/{n}/' in numbers else 'NO PULL REQUEST'}")
             continue
         trouble = []
-        for ref in [x for x in parents if x and x not in done] or ["upstream/main"]:
+        for ref in [*(x for x in parents if x and x not in done), "upstream/main"]:             # a branch it builds on may be behind main itself
             trouble += merge(where, ref, f"Merge main at {head}, all rows of main kept") or []
         lost = [x for x in git(where, "diff", "upstream/main", "--", "*.md", *(f":!{f}" for f in OUR_PAGES)).stdout.split("\n")
                 if re.match(r"-(?!--)\s*\S", x) and not x[1:].startswith(OUR_LINES)]
