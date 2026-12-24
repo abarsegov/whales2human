@@ -1238,6 +1238,22 @@ Eleven replies asked for a thread under a review or an ordinary comment. GitHub 
 
 Nineteen reviews by @DenisSergeevitch. Every number was recomputed and agrees. Most pull requests wait only for #1782, #1978, #2022 and #2272. Corrected: one sentence in #1782 and #1978 (24c9439294a), the planted closeness in #2150 (200 runs, seen in 84% for pace, 30% for course, 7ce2d279d3d), "100 to 160 males" in #2389 (b22bee35d98), "the hour is enough" and the index row in #2560 (4473848856a), the diving test #2558 with what followed from it (E095, E097). Four replies that the new reviews had settled were taken out of the queue.
 
+### Tracks that are no whales (2026-12-24, 13:40 UTC)
+
+- **Asked by @solucas1 in #2560:** what does the filter "louder at 2 to 3 kHz than at 4 to 4.7 kHz" drop? It was in the program from the start, chosen on 2026-12-23 in the search for codas, and in no plan and on no page.
+- **Without it** the shared pace rises from +0.52 to +0.80. That is no support: half of the added tracks are chance rhythms in swarms of dolphin clicks. New measure, evenness: how much one interval differs from the next, as a share of the interval. Sperm whales about 3%, clicks at random 17%.
+- **Some pass the filter.** 3 to 4% of the tracks of 2018, 42% and 36% in the two arrays of 2019, 15% off Virginia to Florida, none at the Northeast Channel, 3% inside the Gulf of Maine.
+- **What moves with even tracks only (limit 10%, set after the scores):**
+  - #2560: shared pace +0.48 (0.22 to 0.68), forecast +0.30 (0.02 to 0.44). Held.
+  - **#2564: Gulf of Mexico -2.3% (-3.6 to -1.2) in place of -3.2%. Whales heard alone -2.8% (-5.9 to 0.2), so the second planned condition just fails.** Page, title and figure changed. Off Virginia to Florida -2.6%, unchanged.
+  - #1978 (shared pace off the coast) and #2273 (faster by day): the same within 0.03 and 0.1%.
+- **Lessons:** every filter of a program belongs in the plan and on the page. A whale "heard alone" is where a false track hides best, so a control made of lone whales needs its own check that they are whales. A program that looks for a steady pace finds one in noise.
+
+### Reviews of 12:58 UTC answered (2026-12-24, 13:40 UTC)
+
+- **#1782: "no planned variation changes the verdict" was wrong.** One of the six wrong verticals passes both conditions, +0.25 (0.06 to 0.54). Corrected in 3594c7a3521, also in #1976 (all six pass there) and #1978.
+- **#2558: `kinds.py` did not run on Python 3.11.** Repaired in b4119365b05, both outputs identical on 3.11.18. All programs of the open branches were then parsed with 3.11, one more had the fault (`far_current.py`, #1976).
+
 **False alarm of the hygiene check:** it fails for #2389 and its parents since main has `experiments/faster-side.sha256`, which lists our own derived tables of `experiments/who/` as inputs. The same as with #2069 and `quiet-sectors`.
 
 ## Next
