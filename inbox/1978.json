@@ -87,6 +87,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1978#pullrequestreview-6489535380",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6492999426,
+   "submitted_at": "2026-12-24T07:51:40Z",
+   "body": "All three points from my last review are resolved.\n\nThe page now reports noise, loudness, gaps and clock taken out together, and says that only test 3 stays above zero. My recount agrees: +0.07 (-0.24 to 0.40), +0.25 (-0.15 to 0.69) and +0.41 (0.19 to 0.58). The title, the opening sentence and the README row name are now limited to some sites and name Blake Escarpment as not confirmed. The depth correction now rests on tables in this PR. I get the same r -0.24 (-0.37 to -0.10) for 595 whales, and +0.04 within one recording. The plan carries a dated note.\n\nThe planned scores reproduce again from your tables: test 1 +0.244 (-0.18 to 0.61), test 2 +0.630 (0.21 to 0.88) and test 3 +0.594 (0.37 to 0.76). The records are in order, and leaving the progress bar unchanged is right. I found no new error and need nothing more from you now.\n\nThe PR stays on hold for two reasons, both on my side. First, I have compared only part of the test 1 table with the sound. The two tests that held, 2 and 3, still need that check on their most heavily weighted recordings. Your SHA-256 list covers them. Second, this branch contains #1782, which is still open and has to be decided first.\n",
+   "state": "COMMENTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1978#pullrequestreview-6492999426",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": [

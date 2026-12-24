@@ -87,6 +87,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1782#pullrequestreview-6492334285",
    "author_association": "CONTRIBUTOR",
    "user": "YevgeniyMovsesov"
+  },
+  {
+   "id": 6492997541,
+   "submitted_at": "2026-12-24T07:51:32Z",
+   "body": "Both wording points from the last review are fixed. The page now says that the 98% on AMAR511 came after fitting the vertical to your table, and `experiments/README.md` labels the 130 recordings correctly. The analysis files and tables have not changed.\n\nI repeated the score from the table: +0.059 (-0.13 to 0.32), 112 pairs on 29 station-days. Both planned conditions are missed. The days left out give +0.544 on 15 station-days, and all days +0.272. The records and the unchanged progress bar are right.\n\nI also compared the table with four AMAR510 recordings from the excluded days, using my own click detection. All five tracks lie within about 2° of the table after one rotation for the recorder, and all drift the same way. VAC carries 91% of the weight in the test, so this supports the table.\n\n**The PR stays on hold on my side only.** None of those four is from a test day. I still have to compare the six pinned recordings you listed. You owe nothing here.\n\nTwo optional corrections meanwhile:\n\n1. @YevgeniyMovsesov's recount from the audio is worth adding to the page. It reports +0.15 (-0.04 to 0.42) for the test, which also fails, but only 19% of the AMAR511 rows matched there. That disagrees with the quoted 98%. JAX has 5% of the weight. Setting it to their +0.82 gives +0.11 (-0.08 to 0.41), so the verdict stands.\n2. The PR description still says the 130 are \"with two whales or more\".\n",
+   "state": "COMMENTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1782#pullrequestreview-6492997541",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

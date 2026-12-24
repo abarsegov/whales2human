@@ -23,6 +23,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2389#pullrequestreview-6490024297",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6493006828,
+   "submitted_at": "2026-12-24T07:52:12Z",
+   "body": "The first two points of my last review are resolved. The page, README row, records and title now say \"274 appearances\", \"received level\" and \"on average\". The page also says that the plan's minimum of 100 whales is not established.\n\nI recomputed the test from the tables at this commit: 407 pairs, 57 weeks, pace +0.2% (-3.4 to +3.5) and received level -0.08 dB (-1.08 to +1.09). The new check by groups agrees too: 159, 137 and 106 groups, the last with pace +3.3% (-0.9 to +8.0) in my count, just inside the limit. The unchanged progress bar is right.\n\nTwo things remain.\n\n1. The description says that in the checks after the score \"every interval holds 0\" and that the level stays between -0.6 and +0.5 dB. Your own `company-after.txt` shows otherwise. With a louder companion the received level is -1.8 dB (-3.4 to -0.0), and with no louder companion +1.0 dB (+0.1 to +1.9). My recount agrees. The table on the page leaves both rows out. This split uses the whale's own level in company, so it can produce such a pattern by selection alone, and it does not overturn the main result. Please add both rows to the page with that explanation, and correct the sentence in the description.\n\n2. This branch still contains #1782, #1978, #2022, #2233, #2310, #2311 and #2388, which are all open. Merging it would publish them before they are decided. Please wait for them, then merge `main`.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2389#pullrequestreview-6493006828",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

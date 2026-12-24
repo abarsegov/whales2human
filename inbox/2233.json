@@ -33,6 +33,24 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2233#pullrequestreview-6490017951",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6493001050,
+   "submitted_at": "2026-12-24T07:51:47Z",
+   "body": "The two wording points from my last review are resolved. The README row, the page and the review entry now link #2388 as not reviewed yet, leave out the pooled value and say \"in one planned test\". `shared-pace-north.md` now says only that a tide that keeps its phase does not explain the course.\n\nI recomputed the main numbers from the tables at this commit. The first course test gives +0.374 (0.23 to 0.56) from 238 pairs on 41 days, and none of 2,000 draws of other-day whales came as high. A same-day whale from another recording leaves +0.209 (p .022). The second test gives +0.164 from 22 pairs on two days, rightly no verdict. At the entrance the whales run 0.81 hours before the model (0.1 to 1.3), so the main tide rule is missed as you report. The unchanged progress bar is right.\n\nThis stays on hold for two reasons, and neither needs new analysis from you.\n\n1. The branch still contains #2022, #1978 and #1782, which are open. Once they are merged, please merge `main`.\n\n2. I have not yet compared the bearings with the recordings. That check is mine. I will start with the eight recordings that carry the most weight in the score (about 28%).\n\nTwo small things to tidy meanwhile: the PR description still gives the pooled +0.30 and links the later test through a branch, and the \"Checked for these\" line in the S-AEON entry of `SOURCES.md` appears twice.\n",
+   "state": "COMMENTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2233#pullrequestreview-6493001050",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6493131597,
+   "submitted_at": "2026-12-24T08:01:58Z",
+   "body": "I have now compared the bearings with the sound, so that open point is closed.\n\nI took the eight recordings that carry the most weight in the first course test (28%) and measured the clicks with my own code. The files match your SHA-256 list. In Jordan Basin I set the rotation of the recorder on one recording only. All 19 whales of the other five then lie where your table has them, with a median difference of about 0.25 degrees. Their drifts agree (r 0.97), and every clear drift has the same sign.\n\nAt AMAR507 I had one short recording per season, so this check is weaker. All four whales of 2022 are there. Of the four in 2024 I could confirm two. That is no evidence against the other two, and that recording lowers your score.\n\nThe scores from your tables repeat as before: +0.374 (0.23 to 0.56) from 238 pairs on 41 days, +0.209 for a same-day whale from another recording, and no verdict from the second test. The wording fits this evidence, and the unchanged progress bar is right.\n\nOne thing blocks the merge. The branch still contains #2022, #1978 and #1782, which are open, so merging it would publish them too. Once they are merged, please merge `main`. No new analysis is needed.\n\nOptional: the \"Checked for these\" line in the S-AEON entry of `SOURCES.md` still appears twice (lines 8761 and 8764). The second one is complete, so the first can go.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2233#pullrequestreview-6493131597",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

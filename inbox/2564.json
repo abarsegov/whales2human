@@ -15,6 +15,16 @@
    "user": "siriusfreak"
   }
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6493013747,
+   "submitted_at": "2026-12-24T07:52:39Z",
+   "body": "I recomputed the planned scores from your committed tables with my own code, and all five agree: Gulf of Mexico -3.18% (-4.48 to -2.12), nobody else at the same time -5.11% (-8.12 to -2.15), off Virginia to Florida -2.32%, Northeast Channel +0.24%, inside the Gulf of Maine -0.90%. Within one day I get -1.15% and -0.34%, so your reading that no reaction to company is shown is right. The unchanged progress bar is right too.\n\nTwo things remain.\n\n1. This branch contains #2560, which is open and undecided. Merging would also publish its page and README row. That row's title is a comparison your page says was found after the score. The Atlantic paces also come from #1978, #2022, #2233 and #2273, all open, and the loader for `atlantic.csv.gz` is only in #2273. Once these PRs are merged, merge `main` here so that only the crowd work remains.\n\n2. The Gulf test shares dates with the files that shaped the question: 27 of the 52 test days in 2018, with 64% of that season's test whales. The README row, `LOG.md` and `DISCOVERY_REVIEWS.md` do not say so. Please add that, and the result without those dates. I get -4.13% (-5.86 to -2.87) for 449 whales on 72 days, and -6.46% (-11.01 to -1.91) for the 124 with nobody else at the same time. This supports your claim. Label it as added after the score.\n\nSmall point: `after.txt` gives a 95% interval off Virginia to Florida, the plan 98.33%. Please label it.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2564#pullrequestreview-6493013747",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }

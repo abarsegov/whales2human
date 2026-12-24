@@ -51,6 +51,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2311#pullrequestreview-6490020390",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6493003367,
+   "submitted_at": "2026-12-24T07:51:57Z",
+   "body": "Thank you, both wording points from my last review are resolved. The page title and README row now say \"two planned tests, one only just\" and give the 12-degree result. #2388 is linked as not reviewed yet.\n\nThe numbers still reproduce from the tables in this revision with my own program. Another whale's earlier course gives +0.270 (0.004 to 0.526, 259 whales) inside the Gulf and +0.213 (0.044 to 0.367, 401 whales) at the entrance. The whale's own gives +0.491 and +0.318. The share beside the own past is +0.130 (-0.04 to 0.34) and +0.247 (0.03 to 0.46), and you rightly do not claim it. With 12 degrees or more between the whales I get +0.240 (-0.04 to 0.52) and +0.157 (-0.05 to 0.37). The unchanged progress bar is right. I have not checked the bearings or spacings against the sound.\n\nOne point still blocks this PR. The branch contains #1782, #1978, #2022, #2233 and #2310, and all five are still open. Merging here would publish their pages and README rows before they are decided. Nothing to change now. Once they are merged, please merge `main`.\n\nTwo small things, neither blocking. The PR description still links the second look through your branch; please link #2388 there and say it is not reviewed yet. By my count the scores of rules 1 and 2 use 1,267 recordings, and the checksum lists cover 632 of them. SHA-256 values for the rest would help a later check against the sound.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2311#pullrequestreview-6493003367",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

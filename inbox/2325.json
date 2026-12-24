@@ -23,6 +23,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2325#pullrequestreview-6490021280",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6493004140,
+   "submitted_at": "2026-12-24T07:52:01Z",
+   "body": "Points 1 and 2 of the last review are resolved. The titles and LOG now say following is not shown, both contrary subsets are on the page, and the dive test is marked as mostly a repeat. My own code again gives -0.002 (-0.06 to +0.06) for front and rear, about +0.03 (-0.05 to +0.08) for the newcomer and +0.061 (-0.12 to +0.38) for the dives.\n\nTwo things remain.\n\n1. The 15% limit depends on the weighting for front and rear too. I missed this last time. Line 36 of `theories/failed/ahead-or-behind.md` gives \"Every day alike, -0.03\" without an interval. Drawing days, I get -0.13 to +0.06. With the weighting used for the newcomer in `newcomer_after.py` it is 0.00 (-0.12 to +0.12). Taking over 15% would give about 0.1, so with equal days it stays possible here too.\n\nFor the newcomer, \"every day alike\" is +0.05 on line 57, but `newcomer-test.txt` prints +0.106 under the same name, as a mean of daily indices. That is the calculation behind the -0.03 on line 36. My interval for it is about +0.01 to +0.19.\n\nPlease show both calculations with intervals for both tests, and say in the title, the opening paragraph, LOG, the failed-theories row and the review entry that 15% is excluded under the planned weighting only. The planned verdicts stand.\n\n2. #1782, #1978, #2022, #2233 and #2273 are still open, and their pages and README rows are in this diff. Please wait until they are merged, then merge `main`.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2325#pullrequestreview-6493004140",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

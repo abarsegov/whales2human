@@ -14,6 +14,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2560#pullrequestreview-6492783771",
    "author_association": "CONTRIBUTOR",
    "user": "siriusfreak"
+  },
+  {
+   "id": 6493011223,
+   "submitted_at": "2026-12-24T07:52:29Z",
+   "body": "I recomputed the planned scores from the committed tables. A is +0.517 (0.30 to 0.70) on 1,598 pairs, B +0.087 (not confirmed) and C +0.304 (0.06 to 0.44) on 527 moments, all matching yours. One track checked against the audio agreed within 7%. A looks sound. Four things need fixing.\n\n1. **Headline.** The PR title, README row and `discoveries/pace-of-the-hour.md:1` lead with the comparison found after scoring. It depends on the horizon: at 5 minutes the whale's own pace is better by 0.10 (0.03 to 0.24). Please lead with planned result A and label the ten-minute comparison exploratory.\n\n2. **C rests on the days that shaped the question.** On days that also have scored pairs in the first files, C is +0.47 (11 days). On the other 8 days it is +0.07 (-0.24 to 0.26) and the forecast gets 2.7% worse. Without 2018-09-17, C falls to +0.22 (0.00 to 0.39). Please report this and qualify C in the README, LOG and review entry.\n\n3. **\"The hour is enough.\"** The page omits the three models in `hours.txt`, which give C only +0.05 to +0.10. The model it cites gives a self-likeness of 0.68 after ten minutes, against 0.44 observed. Report both and say the hour is a possible explanation.\n\n4. **Unstated rule.** `tracks.py` drops pairs with `repeats` above 0.2, but neither plan says so. Without it A is +0.60 on 1,638 pairs. Add the rule and this count to the page.\n\nPlease also name the authors of the 2019 report in SOURCES.md.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2560#pullrequestreview-6493011223",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

@@ -24,6 +24,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2388#pullrequestreview-6490023896",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6493005892,
+   "submitted_at": "2026-12-24T07:52:08Z",
+   "body": "Points 2 and 3 of my last review are resolved. The fork links are gone, the recount by @ponikarovskii is credited with its replaced-partner result, and the plan has a dated note on which whales set the middle and the line.\n\nI recomputed the main scores from your tables at this commit. The pace is +0.399 (0.24 to 0.53) from 179 pairs on 24 days in 14 weeks. The course is +0.243 (-0.08 to 0.41) from 199 pairs. All recorders inside the Gulf together give +0.300 for pace and +0.297 for course. These match your page, and the unchanged progress bar is right.\n\nTwo things remain.\n\n1. `discoveries/shared-pace-north.md` now has two versions of the same paragraph. Line 5 says that inside the Gulf the pace \"was not confirmed\" and that #2388 is \"not reviewed yet\". Line 6 says that the second try did confirm it, +0.40 (0.25 to 0.52). The page contradicts itself on the result this PR adds. It looks like a leftover from merging the parent branch. Please delete line 5 here and keep line 6.\n\n2. The branch still contains #2311, #2233, #2310, #2022, #1978 and #1782, and all six are open. Merging this PR would publish them undecided. Please wait until they are merged, then merge `main`. Please check for doubled paragraphs again after that merge.\n\nThe bearings and paces have not yet been compared with the recordings. That check is still mine, and you need not do anything for it.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2388#pullrequestreview-6493005892",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

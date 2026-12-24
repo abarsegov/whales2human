@@ -42,6 +42,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1976#pullrequestreview-6488406932",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6492998377,
+   "submitted_at": "2026-12-24T07:51:35Z",
+   "body": "Thank you, both wording points are resolved in fac1bcc. The title of `discoveries/shared-course.md` and the last section of the #1782 page now carry the same limit as the README row, and the argument about the current is marked as withdrawn with its date. The two corrections from #1782 are here too.\n\nI recomputed the score at this commit from your bearing table, which has not changed: +0.557 (0.23 to 0.87) from 77 pairs on 15 station-days, 12 above 0. Strangers stay below +0.24 in 95% of draws, p .0005. Hatteras gives +0.619 on 13 days. Both planned tests together give +0.254, and without Hatteras +0.012. The measure is the one frozen before the score. The records and the unchanged progress bar are right, and I have no open request on the text.\n\nThe PR stays on hold for two reasons, and you owe nothing on either:\n\n- The bearings of this season have not been compared with the sound. The published checks cover recordings of #1782 only. I need the four channel files of seven recordings that carry about half of the weight, beginning with `AMAR381.20181005T142050Z` and `AMAR509.20180412T104456Z`. All are pinned in `experiments/adeon/far-first-sha256.csv`.\n- This branch contains #1782, which is still open and has to be settled first.\n",
+   "state": "COMMENTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1976#pullrequestreview-6492998377",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

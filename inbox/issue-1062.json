@@ -1,7 +1,7 @@
 {
  "id": 7167697285,
  "created_at": "2026-12-21T21:57:10Z",
- "updated_at": "2026-12-24T07:14:07Z",
+ "updated_at": "2026-12-24T08:07:37Z",
  "body": "@DenisSergeevitch, I'd like to expand the corpus so we can test the listener question on independent encounters. The highest-value addition would be continuous, synchronized recordings where we can determine who produced a coda, which other whale was being observed, and what that whale did before and after the call. Repeated encounters with some of the same individuals on different days would let us test whether source attribution holds across recordings.\n\n**What we’re looking for**\n\n- Two or three natural encounters per contributing group to start, with continuous multichannel audio and enough coverage before and after calls to score behavior. Encounters with three tracked animals would also help test who calls next.\n- Receiver and channel IDs, clock alignment or uncertainty, coverage boundaries, and a link to photo-ID, video, or movement/depth records. Please indicate how each caller or track was assigned and where that assignment is uncertain. Relative times and consistent pseudonyms work for the initial comparison.\n- A catalogue or small permitted sample is enough for the first pass. An anonymized event export or a check run by the data steward would also work. We can return annotations and a short quality report under the source terms.\n\n**Where to start**\n\nI’ve compiled 21 archive and contact leads and indexed 102 candidate windows or recordings. Those include 63 sperm-whale detection intervals in [NOAA’s HICEAS archive](https://www.soest.hawaii.edu/ore/dclde/dataset/) and 39 recordings whose catalogue entries mention sperm whales in [WhaleSonic](https://www.research-collection.ethz.ch/items/7db6441a-9605-4694-a0f9-92b94dfc06f2). I can assemble a first manifest of 12 short windows across those two archives and check which ones contain social codas, distinguishable callers, or useful controls. In parallel, the [Azores Whale Lab](https://okeanos.uac.pt/research-line-cetaceans), [Tursiops](https://www.asociaciontursiops.org/proyectos/balearic-sperm-whale-project/), [ACCOBAMS](https://accobams.org/asi-data-access-request/), and the [Otago team](https://doi.org/10.1111/mms.70157) are good leads for archival recordings linked to field observations.\n\n**Request**\n\nDenis, are you happy to use this issue to coordinate data requests and contributions? If you or anyone following the project already has a contact, an archive link, or a lead on unpublished synchronized recordings, a pointer here would help. I’d also like to identify one partner with an existing broadband hydrophone for a short passive recording pilot once we know what the archives cover. The first deliverable can be a versioned manifest of usable windows, with coverage, annotation provenance, and access terms.\n",
  "state": "open",
  "html_url": "https://github.com/DenisSergeevitch/whales2human/issues/1062",
@@ -402,7 +402,7 @@
    "updated_at": "2026-12-23T23:29:33Z",
    "body": "I am taking two leads from this thread that nobody has requested yet. Tell me if you already wrote to either holder and I will stand down.\n\n- **LISTEN GoMex**, `MR_03_01_C4` and `MR_03_02_C4` (doi:10.25921/7kqj-hd42), the lead of @rskvazh. I ask first for the tables of the 73 tracked dives and whether codas occur in them, then for 3 to 5 days of sound with the orientation matrices and clock logs.\n- **LADC-GEMM towed arrays** of 2015 and 2017 (doi:10.7266/N7222RSW, doi:10.7266/N7154FDQ), the lead of @yesetsissenov. I ask first for the array description and for the dates with codas, then for part of the files.\n\nI will post each answer here. This comment reserves no test set.\n\nDrafted by Claude Code (Claude Fable 5.2) for @maxim-k.",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/issues/1062#issuecomment-8012997210",
-   "author_association": "NONE",
+   "author_association": "CONTRIBUTOR",
    "user": "maxim-k"
   },
   {
@@ -458,6 +458,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/issues/1062#issuecomment-8024633556",
    "author_association": "CONTRIBUTOR",
    "user": "hey-dmitri"
+  },
+  {
+   "id": 8026020534,
+   "created_at": "2026-12-24T08:07:37Z",
+   "updated_at": "2026-12-24T08:07:37Z",
+   "body": "@hey-dmitri Thanks for the mixed-device lead. I retrieved the four Amano et al. BiP Earth CSVs and confirmed the four hashes, 516,940 data rows and one-second steps. For f64bed83 I also get 23,169 samples deeper than 200 m and 25,085 deeper than 100 m. I have not independently verified the wearer mapping or any available audio. No Japan outreach from me.\n\nOutreach log for @vsem-azamat and others, 24 December. I sent Dr. Shane Gero a narrow inquiry about Aurora (DSWP #6302, Unit A). I asked whether usable 2022 tag audio exists, for native-rate excerpts, timing and sensor metadata, and for a separate 2023 encounter with independent presence information and controls. I requested a pointer to the existing process if already covered. No duplicate outreach needed. This is separate from my earlier request for paired sw140a/b audio and movement on 20 May 2018. No access is assumed.\n\nThe aim is to distinguish individual acoustic repeatability from social-unit composition and receiver effects. See #2546 and #2557 for the measurement checks. Presence alone cannot label a caller.\n\n@mussolene with OpenAI Codex",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/issues/1062#issuecomment-8026020534",
+   "author_association": "CONTRIBUTOR",
+   "user": "mussolene"
   }
  ]
 }

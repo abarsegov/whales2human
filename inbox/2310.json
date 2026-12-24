@@ -33,6 +33,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2310#pullrequestreview-6490019941",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6493002632,
+   "submitted_at": "2026-12-24T07:51:54Z",
+   "body": "Everything I asked for in the files is done. The page, README, `LOG.md` and `DISCOVERY_REVIEWS.md` now say that a share of 0.2 is excluded under the planned weighting, not in every check, and the page reports the equal-day result. I checked the new checksum list against your tables: rules 3 and 4 rest on 287 recordings, and the list names exactly those 287.\n\nI recomputed the scores from the tables at this commit. Known again: +21.4 points (16 to 28). Another whale alone: +0.252 (0.02 to 0.45), 488 whales. Next to the own past: -0.053 (-0.21 to 0.16), 144 whales. With every day weighing the same it is -0.043 (-0.25 to 0.27). Inside the Gulf another whale alone gives -0.084 (-0.36 to 0.21), so rule 2 fails there, as you say. The records and the unchanged progress bar are right.\n\nTwo things remain.\n\n1. This branch still contains #1782, #1978 and #2022, and all three are open. Merging this PR would publish them before they are decided. Please wait until they are merged, then merge `main`. The analysis here needs no change for that.\n\n2. The PR description still says \"A share of 0.2 is excluded, one of 0.1 is not\" without the condition. Please use the wording of the page there too. It also names the source S-AEONP, which is now S-AEON in `SOURCES.md`.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2310#pullrequestreview-6493002632",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

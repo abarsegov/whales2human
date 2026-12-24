@@ -96,6 +96,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1863#pullrequestreview-6492439324",
    "author_association": "NONE",
    "user": "chatgpt-codex-connector[bot]"
+  },
+  {
+   "id": 6493146719,
+   "submitted_at": "2026-12-24T08:03:28Z",
+   "body": "The plan is sound, and no pair of whales at the same moment has been scored. I recounted the main development numbers from your committed tables with separate code. Never-met sets pass in 3, 1 and 2 of 150, none of the 60 sets with shared pauses do, and the held-out supply is 4,951 files and 52,128 ordered pairs, as you report.\n\nA second check found two points to fix before this merges. Neither changes a result.\n\n1. `experiments/aeon-coupling-plan.md`, step 1 (line 106), leaves out the click filters that `clicks()` applies in `experiments/aeon_coupling.py` (lines 47-48): arm length 4.6 to 5.9 samples, fit error at most 0.2 samples, correlation at least 0.45, and repeats dropped within 25 ms and 8 degrees. The plan says another program following it gives the same numbers, and the frozen method is what this PR contributes. Please write every one of these thresholds into the plan.\n\n2. `experiments/aeon_coupling_lag.py --test` (lines 565 and 590) takes every 60th click table in the folder without reading the split, and it runs before the held-out guard (lines 501 and 503). If held-out tables lie there too, as the order of the plan's commands allows, most sampled files are held out (85 of 121 in our check). It prints no score, but it forms turned pairs from held-out files, which the plan says was not done. Your count of 2,022 pairs fits a folder with development tables only. Please limit the test to the development list and confirm how it was run.\n\nOnce both are in, this can merge.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1863#pullrequestreview-6493146719",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": [

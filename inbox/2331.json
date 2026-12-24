@@ -33,6 +33,24 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2331#pullrequestreview-6490021670",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6493005011,
+   "submitted_at": "2026-12-24T07:52:05Z",
+   "body": "The wording points from my last review are resolved. The README row and the page now say that only the straight-line test excludes the reaction for all four behaviours, and that the learner leaves it open for both speeds. The page also gives the 3,445 of 3,447 forecasts from Blake Escarpment.\n\nThe numbers reproduce again from your tables. One other whale takes away +21.1% (7 to 35) of the depth error, +1.4% for the sideways speed, -1.6% for the speed up or down and +0.5% for the click pace. Beside the whale's own past the depth gains +1.4% (0.5 to 2.4). With past bearings and the 3.5 km limit I get +23.4% (9 to 37) for depth. I did not rerun the learner.\n\nI also compared your minute tables with the corrected ones in #2272. All 8,540 depths that appear in both are identical. The records and the unchanged progress bar are right.\n\nThe PR stays on hold for two reasons, and neither needs new analysis from you.\n\n1. It still contains #1782, #1978, #2022, #2233, #2273 and #2325, which are open, and `experiments/forecast/minutes.py` needs the programs of #2272, also open. Once all seven are merged, please merge `main`.\n\n2. I have not yet compared the depths with the recordings. That check is mine. I will start with the recordings that carry the most weight in the depth score.\n",
+   "state": "COMMENTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2331#pullrequestreview-6493005011",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6493131843,
+   "submitted_at": "2026-12-24T08:02:00Z",
+   "body": "The check I still owed is done: the depths agree with the recordings.\n\nI took seven of the twelve recordings that carry the most weight in the depth score, three from 2018 and four from June 2020. With my own click detection and array calibration I measured the depth again from the direct click and its surface echo. Over 87 whale-minutes the median difference from your table is 38 m, 78 are within 100 m, and the correlation is 0.90. Several larger gaps come from two whales on almost the same bearing. I rechecked eight of those nine at the elevation your table implies. There your echo delay is the most common one, or close to it. Differences of this size are small beside the 202 m spread that the forecast has to explain.\n\nThe scores reproduce again from your tables: depth +21.1% (7 to 35) from one other whale, and +1.4% (0.5 to 2.4) beside the whale's own past. The other three behaviours show no help. I did not rerun the learner. The records and the unchanged progress bar are right.\n\nOne thing remains, and it needs no new analysis. The branch still contains #1782, #1978, #2022, #2233, #2273 and #2325, which are open, so merging it would publish them before they are decided. `experiments/forecast/minutes.py` also needs the programs of #2272, which is open too. Once all seven are merged, please merge `main`, so that the diff shows only T-2331.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2331#pullrequestreview-6493131843",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

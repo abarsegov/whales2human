@@ -33,6 +33,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2273#pullrequestreview-6490019007",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6493001796,
+   "submitted_at": "2026-12-24T07:51:50Z",
+   "body": "The first point of my last review is resolved. The page title and opening, the README row, both `LOG.md` rows and the `DISCOVERY_REVIEWS.md` entry now say that the coastal result comes mainly from Blake Escarpment. The README row, the dated `LOG.md` row, the review entry and the page also say that four other places show nothing. The planned pooled score is kept.\n\nI recomputed the figures from your tables at this commit. The main test gives -9.2% (-13 to -5) on 703 day and 1,173 evening whales, with both periods below zero. Off Virginia to Florida it is -4.2% (-6 to -2). Without Blake Escarpment, which has 3,534 of the 5,003 whales, it is -1.4% (-5 to +2), as in your new `coast.txt`. Inside the Gulf it stays unconfirmed, and the depth test gives +2 m (-90 to +51). For two whales heard together, the daily curve moves the likeness from +0.23 to +0.22 and from +0.16 to +0.15. The records and the unchanged progress bar are right.\n\nThe PR stays on hold for one reason, and it needs no new analysis from you. The branch still contains #1782, #1978, #2022 and #2233, which are all open, so merging it would publish their pages and README rows before they are decided. Once they are merged, please merge `main`, so that the diff shows only T-2273.\n\nOne small thing meanwhile: the PR title still says \"in two regions\". Please match it to the page title.\n",
+   "state": "COMMENTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2273#pullrequestreview-6493001796",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []
