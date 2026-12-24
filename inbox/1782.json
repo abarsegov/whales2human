@@ -114,6 +114,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1782#pullrequestreview-6492997541",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6496104644,
+   "submitted_at": "2026-12-24T12:22:02Z",
+   "body": "The planned score reproduces from your bearing table: +0.059 (-0.12 to 0.32), 112 pairs on 29 station-days, below the strangers' 95% level of about +0.19. I also compared the table with the five pinned AMAR510 recordings, using my own click detection: 168 of 170 rows match within 3° and 19 of 20 tracks drift the same way. The planned verdict, not confirmed, stands.\n\nOne new sentence is not right. `theories/failed/shared-course-elsewhere.md`, line 26, says \"No planned variation changes the verdict\" and gives the six wrong verticals as +0.03 to +0.25. One of the six does change it. The fifth (tilt 5 in `experiments/adeon/far-test.csv.gz`, the +0.25 in `far-test.txt` line 15) scores +0.251 with a 95% interval of 0.05 to 0.52 (107 pairs, 28 station-days) and is above the strangers' 95% level of +0.24 under the same vertical (p .04). It therefore meets both planned conditions for \"held\".\n\nPlease give the interval and the strangers' level for each of the six wrong verticals, and say on the page that one of them would have passed. The main result at the fitted vertical does not change.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1782#pullrequestreview-6496104644",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

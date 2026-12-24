@@ -96,6 +96,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2150#pullrequestreview-6493619368",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6496106716,
+   "submitted_at": "2026-12-24T12:22:14Z",
+   "body": "The planted-closeness point is resolved. In 150 plants of my own on the two test seasons with the right range, near less far for pace averages +0.37 and is detected in 83% of runs. For course it is detected in 34%, and in 3% with nothing planted. That matches your 84% and 30%, and the page now says that the test hardly sees closeness in course.\n\nI recomputed the three tests again at this commit and every number still matches: far pace +0.41 (0.16 to 0.88, 425 pairs), far course +0.91 (210 pairs), coast difference +0.28, Gulf +0.41 in one recording against +0.03 between stations. I have no open point on the claim, its wording or the records.\n\nWhat remains is the order of merging, as you wrote.\n\n1. `stations.py` needs the five pace tables of #1978, and the two Gulf tables need `experiments/adeon/pace.py` and the recorder set-up of #2022. None of these files is on `main` or in this branch. I compared the tables with the current heads: all 8,459 rows of `pace-stations.csv` follow from #1978, and all 5,247 rows of `gulf-known-pace.csv` are in the three tables of #2022. Both pull requests are still open, so the second and third test cannot yet be rebuilt from the repository.\n\n2. This branch contains all of #2097, which is also open. Merging this one would merge that one with it.\n\nOnce #2097, #1978 and #2022 are on `main`, please merge `main` here. The analysis needs no further change.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2150#pullrequestreview-6496106716",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

@@ -3,7 +3,7 @@
  "title": "[T-1976] Whales that hunt off Cape Hatteras shared a course too, in one season (planned test)",
  "author": "abarsegov",
  "state": "open",
- "head": "c63d44e1ce674e96fa733e0bbbf8fbe591f9d287",
+ "head": "dc19822dd53611f0412ed6a47606e03d100fb99b",
  "comments": [
   {
    "id": 7991325246,
@@ -49,6 +49,15 @@
    "body": "Thank you, both wording points are resolved in fac1bcc. The title of `discoveries/shared-course.md` and the last section of the #1782 page now carry the same limit as the README row, and the argument about the current is marked as withdrawn with its date. The two corrections from #1782 are here too.\n\nI recomputed the score at this commit from your bearing table, which has not changed: +0.557 (0.23 to 0.87) from 77 pairs on 15 station-days, 12 above 0. Strangers stay below +0.24 in 95% of draws, p .0005. Hatteras gives +0.619 on 13 days. Both planned tests together give +0.254, and without Hatteras +0.012. The measure is the one frozen before the score. The records and the unchanged progress bar are right, and I have no open request on the text.\n\nThe PR stays on hold for two reasons, and you owe nothing on either:\n\n- The bearings of this season have not been compared with the sound. The published checks cover recordings of #1782 only. I need the four channel files of seven recordings that carry about half of the weight, beginning with `AMAR381.20181005T142050Z` and `AMAR509.20180412T104456Z`. All are pinned in `experiments/adeon/far-first-sha256.csv`.\n- This branch contains #1782, which is still open and has to be settled first.\n",
    "state": "COMMENTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1976#pullrequestreview-6492998377",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6496105243,
+   "submitted_at": "2026-12-24T12:22:06Z",
+   "body": "One thing blocks the merge, and it comes from #1782, which this branch contains. `theories/failed/shared-course-elsewhere.md`, line 26, says \"No planned variation changes the verdict\". One of the six wrong verticals does change it: the fifth (tilt 5 in `experiments/adeon/far-test.csv.gz`) scores +0.251 with a 95% interval of 0.05 to 0.52 (107 pairs, 28 station-days), above the strangers' 95% level of +0.24 under the same vertical. It meets both planned conditions for \"held\".\n\nOnce that sentence is corrected on #1782 (or here, saying the same thing), please merge it into this branch. I found no other blocker in what this branch adds, and no new analysis is needed.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1976#pullrequestreview-6496105243",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

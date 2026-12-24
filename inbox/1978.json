@@ -114,6 +114,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1978#pullrequestreview-6494269016",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6496105955,
+   "submitted_at": "2026-12-24T12:22:10Z",
+   "body": "One thing blocks the merge, and it comes from #1782, which this branch contains. `theories/failed/shared-course-elsewhere.md`, line 26, says \"No planned variation changes the verdict\". One of the six wrong verticals does change it: the fifth (tilt 5 in `experiments/adeon/far-test.csv.gz`) scores +0.251 with a 95% interval of 0.05 to 0.52 (107 pairs, 28 station-days), above the strangers' 95% level of +0.24 under the same vertical. It meets both planned conditions for \"held\".\n\nOnce that sentence is corrected on #1782 (or here, saying the same thing), please merge it into this branch. I found no other blocker in what this branch adds, and no new analysis is needed.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1978#pullrequestreview-6496105955",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": [
