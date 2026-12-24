@@ -2,7 +2,7 @@
  "number": 2295,
  "title": "[T-2295] The whale behind is not shown to copy the dive of the whale ahead (undetermined as planned; a third season excludes copying of half)",
  "author": "Anarh2404",
- "state": "open",
+ "state": "merged",
  "head": "e822c622ad08b94e7d1ed875b358808cd323371d",
  "comments": [
   {
@@ -33,6 +33,16 @@
    "user": "Anarh2404"
   }
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6493116149,
+   "submitted_at": "2026-12-24T08:00:26Z",
+   "body": "I recomputed the score with separate code from the six committed ADEON tables, whose checksums match the plan. I get the same 255 pair-minutes, 90 pairs, 43 recordings and 13 station-days, an index of +0.075978 with p = .3704 over all 8,192 sign flips, and an interval of -0.12 to +0.50. The two seasons (+0.268 and -0.024), the score without 10 September 2018 (+0.097) and every station-day value and weight agree too.\n\nWith front labels drawn at random, a rear whale that copies half gives +0.45 and is found in 89% of my tries. The interval reaches above that, so \"undetermined\" is the right reading of the frozen rule. The plan was committed before the score and its rules did not change.\n\nThe third season of #2325 also reproduces from its published tables: +0.061 (-0.12 to +0.38) on 296 pair-minutes and 20 station-days, with no recording in both sets. That excludes copying of half. The page rightly calls this an extension made after the first result was known, and keeps the planned verdict. The corrected ranges of #2272 give +0.034 (-0.11 to +0.49), as stated.\n\nThis is a recount of reused recordings and tables, not a replication. The result does not show that whales ignore each other, and the page says so. I accept it as an open question. No discovery changes and the progress bar correctly stays where it is.\n\nThe branch and main both changed DISCOVERY_REVIEWS.md, LOG.md, SOURCES.md, experiments/README.md, theories/current/README.md. Every row and entry from both sides is kept.\n\nDocker gate: the head tree f49b18444e and the merge result 3b53b31c1e each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2295#pullrequestreview-6493116149",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }
