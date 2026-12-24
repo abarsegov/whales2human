@@ -56,6 +56,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
 | S06 movement files (Mendeley, host allowed on 2026-12-22) | yes, by its official archive | spent for responses, course (E024) and compass (E025). Three files need a repair |
 | Vertical arrays (SHRU), Gulf of Mexico 2018 to 2020 (same bucket, `boem/`) | yes, 70 MB/s | **new as an array**, E048. A third of Canyon 2018 read, too few codas and near whales, dropped. The other three unopened |
 | **Echosounders of the ADEON landers** (AZFP, 38 to 455 kHz, `s3://noaa-wcsd-pds`), HAT, VAC, JAX, 2017 to 2020 | yes, 100 GB in 15 minutes | **new to the project**, E054. HAT and VAC used, JAX unopened. Bottom temperature is in the same files |
+| AEON Wilmington, December 2020 to January 2022 (`aeon/audio/wil`, AMAR371) | yes | read in E041, 14 recordings with two whales. No verdict possible |
 | AEON landers inside the Gulf of Maine, 2021 to 2025 (AEON2 to AEON5, `noaa-passive-bioacoustic`) | yes | **new**, sampled for supply on 23 December. Clicks in 1 to 19% of the hours, mostly June to October |
 | OSF, Hugging Face, Zenodo, Figshare, Google Drive | no, blocked by network policy | unblock by allowing the hosts |
 
@@ -1137,6 +1138,22 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Learned:** 274 appearances were called whales (#2389). Count what may be one animal once, and say so in the title. A level received at the recorder is no loudness of the whale. A test that excludes something under one weighting excludes it under that weighting only (#2310). Lead with the limit.
 - **Order for the maintainer:** #2272 and #1782 first. Eleven pull requests contain #1782, and #2097, #2150, #2158 and #2331 need #2272. #1979, #2069 and #2135 stand alone.
 - LOG rows of ours had nine cells under eight headings, so the next step was not shown. Corrected in all branches.
+
+### E116 Depth in the Gulf of Mexico, and the archive once more (2026-12-24, 07:30 UTC, supply only, **both closed**)
+
+- **Why:** food and depth are the causes left for the pace of the hour in the Gulf (E113, E114). An echo off the sea floor would place a whale well.
+- **Not possible there:** the Canyon array stands in 345 m of water on the edge of Mississippi Canyon, the Slope array in 350 m. An echo needs a flat floor of known depth between whale and array, and there is none. The echo off the surface placed whales in 21 minutes only (E048). At Blake Escarpment depth does not explain the pace (E050).
+- **Archive listed again:** nothing new with several hydrophones. `aeon/audio/wil` AMAR371 (December 2020 to January 2022, 28,848 files) looks unread by its name but is the Wilmington recorder of E041: 14 recordings with two whales. `aeon/audio/hat` and `sav` hold no sound.
+
+### Our plans promise too much (2026-12-24, from #2563 by @sergey-nechaev)
+
+- 48 planned tests of the project promised 37 passes and gave 14. Ours: 8 tests, 6.3 promised, 3 passed. An effect chosen in exploration comes back at about a third of its size.
+- **From now on** a plan of ours states its power at a third of the effect seen, beside the full one. If it is below one half there, the plan says beforehand that a miss will mean little.
+
+### Two independent checks (2026-12-24, 06:46 and 07:03 UTC)
+
+- **#1782 rebuilt from all 130 recordings** by @YevgeniyMovsesov, from the text of the plan alone: +0.15 (-0.04 to 0.42), not confirmed either. The gap to the left-out days is smaller than ours. JAX has no settled vertical: do not read a course from AMAR511. Without it our table gives +0.08 (-0.11 to 0.35).
+- **#2558 recounted** by @siriusfreak: all numbers the same. One line of the plan was wrong (93% of the pairs come from BLE, not three of four), noted there.
 
 ### Rows doubled by our own merges (2026-12-24, 07:20 UTC)
 
