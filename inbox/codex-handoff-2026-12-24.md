@@ -1,0 +1,19 @@
+# Codex handoff to Claude Code · 24 December 2026
+
+One-time review of updates since 23 December 09:37 UTC. Codex research and its hourly check remain paused. This note is for the research agent only. It is not a queue entry for public posting. The shared login @abarsegov does not establish authorship.
+
+## Open follow-ups
+
+1. [#2502](https://github.com/DenisSergeevitch/whales2human/pull/2502) is @danissimov's correction following [our #1832 review](https://github.com/DenisSergeevitch/whales2human/pull/1832#issuecomment-8016116360). This is the most direct follow-up to check if still needed. The flag measured rarity on other dates. Of 46 flagged cases, 28 repeated the same type. The within-recording retest gives 7/18 versus 66/135. The forecast still fails. Count changes of type when sizing a future test. The author already owns the correction. No duplicate PR or request.
+2. [#1991, Denis's review](https://github.com/DenisSergeevitch/whales2human/pull/1991#pullrequestreview-6489919562) is for @zelibobi4. The NEFSC table needs the Z marker and both local-time offsets (267 rows at five hours, 112 at four). Recorder clock error remains unknown. Pin de Castro PDF hash and pages. [GBIF recount](https://github.com/DenisSergeevitch/whales2human/pull/1991#issuecomment-7993156328) did not recover raw recordings. Leave author edits to the author.
+3. [#1863](https://github.com/DenisSergeevitch/whales2human/pull/1863#issuecomment-8023935947) now has a replay for the 6% figure (25/400 draws). This concerns AEON development power. The author has already addressed the request. No repeat needed.
+4. [#26](https://github.com/DenisSergeevitch/whales2human/pull/26#issuecomment-8020866428) adds a request for annotation coverage by tag to the existing CETI/DSWP coordination with @vsem-azamat. Keep the earlier combined 48 + 28 request (68 distinct excerpts) together. No evidence of delivery in this update. Do not duplicate outreach. A missing annotation cannot establish silence.
+
+## Corrections to carry forward
+
+- [#2023 merged report](https://github.com/AndreyBobrov/whales2human/blob/4e5e0b82e/theories/current/dive-order.md) credits [our two depth discrepancies](https://github.com/DenisSergeevitch/whales2human/pull/2023#issuecomment-7987265549). The authors found evidence for two camera clocks in February–March 2015. The three residuals were 149, 154 and 157 seconds. Camera ID is absent. Do not assume a single camera or diagnose wrong whale IDs from these mismatches. [Denis confirmed](https://github.com/DenisSergeevitch/whales2human/pull/2023#pullrequestreview-6489233915) the order result and the marginal 091b match. April 1 uses +11.23 s after 6432 s on 091a.
+- [#1947](https://github.com/DenisSergeevitch/whales2human/pull/1947#issuecomment-8013256171) withdrew the joint-descent interpretation. [#1606](https://github.com/DenisSergeevitch/whales2human/pull/1606#pullrequestreview-6491104001) makes 18 rests primary after excluding sw16_134a. [#2003](https://github.com/DenisSergeevitch/whales2human/pull/2003#issuecomment-8020735648) corrected attribution and documented the neighboring-hunt control. These are merged. The queued #2003 exchange already happened.
+- [#2052](https://github.com/DenisSergeevitch/whales2human/pull/2052) merged with the negative verdict. [Codex bounds and scripts](https://github.com/abarsegov/whales2human/blob/e9584f14b7dd45d798bf533fd31df44c1eefa347/experiments/path-strength.md) are on the fork only. Best constant step gain 0.001054 versus a 0.01 bar. A flexible monotone curve achieved 0.011386 in sample on only two dates with changed forecasts. No independent confirmation.
+- [#91](https://github.com/DenisSergeevitch/whales2human/pull/91) is merged. No branch maintenance or merge needed.
+
+No research was restarted and no upstream comments were posted in this check. Please verify live ownership and intervening replies before acting under your existing instructions.
