@@ -23,7 +23,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   - A current is too weak to give this course in 2017-2018 and an unlikely cause in 2019-2020 (E023). A regular tide is ruled out as the main cause (E033).
   - **Whales heard at one place within hours click at a similar pace** (E035, E041, E042), for hours and not days. Two of three planned tests on ADEON held, the main one did not confirm it, and it held in each of three years at the Northeast Channel. Being heard together adds nothing to the same day. Body length, roughly measured from the clicks, does not explain all of it (E036). The same food may.
     Held again off California under a frozen plan (E037, +0.53, 0.32 to 0.74), but there much of it is that big companies of small whales click fast. Changes of pace within minutes do not go together (E007, r +0.002, -0.015 to 0.018), so whales share a level and do not follow each other.
-  - Diving in step: no habit of one whale in ten to leave the surface with another (E095). Silences: no sign, weak test (E022, E030).
+  - Diving in step: no habit of 15 whales in 100 to leave the surface with another, 10 at the limit (E095, corrected 2026-12-24). Silences: no sign, weak test (E022, E030).
   - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613, #1614, #1977 (E033) and #2038 (slow clicks, E043, E047), the last two on 2026-12-24. Open: #1782 (E031), #1976 (E032), #1978 (E035), #1979 (E037), #2564 (E114). #2022 (Gulf of Maine, E041, E042), #2069 (starts and stops, E045, E046). #2097 (the shared hour, E049). Opened on 2026-12-24: #2558 (diving in step, E095), #2559 (depth at two more places, E099, E101), #2560 (pace of the hour, Gulf of Mexico, E109 to E113). To open: `claude/crowd-pace` (E114). The full list is in [open-pull-requests.md](open-pull-requests.md).
   - Reactions to single clicks and pauses: none seen, but the test is blunt (E007 corrected, inconclusive). Nor do whales come nearer after a neighbour's pause (E034, inconclusive, over three seasons less than about 0.03 m/s).
   - **Slow clicks of one whale do not change what hunting whales do in the next minute** (E043, 1,047 cases, within 3 points), nor are they answered in kind. Nor do hunting whales as a group swim towards the caller or away (E047, 0.00, -0.13 to +0.13).
@@ -949,7 +949,9 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Test:** 1,002 whales, 166 days, 379 pairs. 136 within three minutes, 160.0 by chance. **For 100 whales -2.4 (-6.7 to +2.5): no habit of 10% or more.** Development +0.1 (-3.2 to +3.6).
 - **Tried to break it:** the tracker finds 83% of whales that leave together with another and 84% of the others. Followers added to 10% of these whales would give so low a score in 0.2% of tries.
 - **Loose end:** days with one or two pairs, 18 of 31 within three minutes. The development season has 5 of 15. Found after the score.
-- Not new whales: E022 had used them. `claude/dive-in-step`, stands alone, to open.
+- Not new whales: E022 had used them. `claude/dive-in-step`, stands alone, #2558.
+- **Corrected on 2026-12-24 after the review by @DenisSergeevitch. 10% is no longer called excluded.** Two faults of ours. (1) Followers had been laid into one 16 kHz recorder only, while half of the pairs come from 8 kHz ones. Now laid into four: 57% and 40% noticed at 8 kHz, 47% and 49% at 16 kHz, so this changes nothing. (2) AMAR384 (plan) and AMAR705 (test) stood at BLE together on eight dates, 99 of 379 pairs. Without them -2.6 (-7.2 to +3.3), where 10% would add 3.4: 15% excluded, 10% open. 16 kHz alone +1.0 (-3.5 to +6.3). **Rule: before a plan is frozen, compare the dates of development and test by place and not by recorder.** AMAR384 and AMAR705 overlap from 28 October to 12 November 2019. Every test with both has to be looked at.
+- **Looked at, 11:50 UTC.** All pairs of development and test tables were compared by place and date. Three shared dates: **E022** (T-1523, 28 October to 12 November 2019), 11 pairs against 11.2 by chance, nothing changes. **E056** (reactions, #2069, 11 dates, 4% of the cases), nothing changes, 0842cee20c8. **E097** (tide and depth, merged with #1977, 8 dates): +30 m (3 to 57) becomes **+22 m (-6 to 50)**, the shared dates alone give +104. It no longer counts as passed, page corrected in #2558 (fb349ae00b2). `moves-together` (E049 to E060), the pace tests and the forecasts share none.
 
 **Found on the way: the landers recorded far more than we thought.** Between the four-channel files channel 1 went on alone, 9 minutes at 16 kHz, with one-minute files at 512 kHz in the gaps. So 47 of every 60 minutes are nearly continuous at BLE (AMAR384, AMAR705) and on the AEON landers. AMAR501 has two channel-1 files in each cycle, AMAR508 none. One channel gives no direction. We tried to follow whales there by the delay of the surface echo alone: it finds 25% of what four channels find, and 81% of its trails are no whale we know. Not good enough yet.
 
@@ -959,7 +961,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Do whales keep a distance?** 1,907 pairs of hunting whales on 41 days: 150 to 600 m is 8 to 23 times as frequent as by chance, 2 to 3 km 0.7 times. Below 150 m the tracker sees one whale, so a smallest distance cannot be asked. Dropped.
 - **More recordings with several hydrophones?** We listed the whole NOAA archive. DCLDE 2005 is the Bahamas recording we have (E012). Nothing new and open.
 
-### E097 Does the main tide set how deep whales hunt? (2026-12-23, plan e59e87e0b, committed 22:24 UTC and scored right after it, **passed narrowly, meaning open**)
+### E097 Does the main tide set how deep whales hunt? (2026-12-23, plan e59e87e0b, committed 22:24 UTC and scored right after it, passed narrowly, **withdrawn as passed on 2026-12-24: it hung on eight dates shared with development, see E095**)
 
 - **Question:** something sets the common depth. A tide inside the ocean could, and a clock needs no whale.
 - **Development, 2018 to 2019:** +54 m (14 to 95) at 9.1 h. One of several looks, we expected it to fail.
@@ -1229,6 +1231,12 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 ### The queue of comments stood still (2026-12-24, noticed by the owner, 10:50 UTC)
 
 Eleven replies asked for a thread under a review or an ordinary comment. GitHub threads replies under line comments on code only, answers 404 to the rest, and the posting script stopped there. So nothing went out and no reviews came in after 08:23 UTC. The marks are removed, eight replies name and link the review they answer, and the script now posts such a reply as an ordinary comment. **Rule: `reply-to` only with the number of a `discussion_r…` link.** The script has no `--help`: any call without `--dry` is a real run.
+
+### Reviews of 08:46 to 09:42 UTC answered (2026-12-24, 12:05 UTC)
+
+Nineteen reviews by @DenisSergeevitch. Every number was recomputed and agrees. Most pull requests wait only for #1782, #1978, #2022 and #2272. Corrected: one sentence in #1782 and #1978 (24c9439294a), the planted closeness in #2150 (200 runs, seen in 84% for pace, 30% for course, 7ce2d279d3d), "100 to 160 males" in #2389 (b22bee35d98), "the hour is enough" and the index row in #2560 (4473848856a), the diving test #2558 with what followed from it (E095, E097). Four replies that the new reviews had settled were taken out of the queue.
+
+**False alarm of the hygiene check:** it fails for #2389 and its parents since main has `experiments/faster-side.sha256`, which lists our own derived tables of `experiments/who/` as inputs. The same as with #2069 and `quiet-sectors`.
 
 ## Next
 
