@@ -1274,6 +1274,15 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Development (2022):** 1 of 78 by time, 2 of 88 by loudness.
 - **Test:** the entrance in 2023 to 2025 and six recorders inside the Gulf. Branch `claude/turned-whale`, built on #2310.
 
+### E125 Is the common depth an error of range? (2026-12-24, 17:03 UTC, exploratory, all seasons seen before, **no**)
+
+- **Why:** Denis on #2559: at the new sites the likeness comes mostly from pairs at similar ranges. An error of depth that depends on range would do that.
+- **What tells them apart:** two whales at one range can be far from each other. So we hold the distance between the whales equal and compare pairs whose ranges are alike with pairs whose ranges differ by 500 m or more. An error of range must favour the first. A common food layer or company goes with the distance.
+- **Answer, 2,915 pairs of all seasons:** ranges alike less not alike +0.04 (-0.08 to +0.16), +0.03 (-0.08 to +0.14) less strangers. With the ranges held equal, near whales less far ones +0.28 (+0.15 to +0.44).
+- **Would we have seen it?** Made-up depths with nothing but such an error give +0.31 to +0.55, and even the strong ones make a likeness of only +0.33 to +0.39 where +0.45 is seen.
+- **Not settled for Savannah and Wilmington alone:** 44 pairs with unlike ranges, +0.16 (-0.29 to +0.50).
+- **Program:** `journal/tools/range_or_distance.py`. No pull request, it supports pages that are merged. Comment for #2559.
+
 ## Unresolved methodological concerns
 
 - Plant the effect in the very measure of the headline, and in the way it could hide: another direction at another place (E115).
