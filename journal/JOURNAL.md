@@ -1346,8 +1346,16 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 | #2666 pace hours apart | +0.15 (0.08 to 0.21) | 193, 70.0 | 0.07 to 0.22 |
 
 - **Published at 97.5%** and widened from there: #2150. #2158 widened from its 95% interval.
-- **Done:** `comments/1976-e.md` (before the merge) and `comments/2311-f.md`. The branches stay as they are, as the maintainer asked. The title of #2311 becomes "Whales an hour apart may swim alike a little: clear only with both places together" with its next merge of main.
+- **The merged results** then went through one program with nine sets of made-up worlds (branch `claude/interval-width`, commit 8b916225c92). Two of six that had held come down to the edge: course off Hatteras (+0.01 to 1.08) and pace off Hatteras and Jacksonville in #1978 (-0.01 to 1.02), both from 2017-2018. Clear of 0: pace and depth at Savannah Deep and Wilmington, pace in the Gulf of Mexico, down or up at Blake Escarpment. On fresh worlds the published kind of interval holds the truth in 81 to 94%, the widened one in 94.5 to 98.8%. The numbers of the table above came from one set of worlds and move by a few hundredths.
+- **Hold:** the pull request (`pull-requests/interval-width.md`) edits the same README row as #2272. **Open it once #2272 is merged:** merge main, add the "to open" row and the entry in `sync.py`.
+- **Done:** `comments/1976-e.md` (#1976 was merged at 19:24 UTC, before the comment went out) and `comments/2311-f.md`. The open branches stay as they are, as the maintainer asked. The title of #2311 becomes "Whales an hour apart may swim alike a little: clear only with both places together" with its next merge of main.
 - **Rule from now on:** a plan names the units, prints what they are worth, and uses the widened interval for its verdict.
+
+### Reviews of 19:32 UTC (2026-12-24, read at 19:33 UTC)
+
+- **#2564, @DenisSergeevitch is right again:** slower clicks of lone whales were not only reported on six recorders, they could be read in our published outputs of 14 others. Corrected in 67a9efb0b30, answer `comments/2564-g.md`. **Lesson:** "seen before" means every output we had printed, not only what we had remarked on.
+- **#2719, a wrong sentence:** files do cut tracks. 69 of 1,365 usable tracks begin within a minute of the start of a file, 42 of 655 newcomers within ten. Without the 42 the result is the same, -0.019 (-0.069 to +0.018). Corrected in 20db2247ba8, with a dated note under the frozen plan. Answer `comments/2719-a.md`, also to the audit of @siriusfreak, who found no fault in the numbers. **The same sentence must not be used for the Gulf arrays elsewhere** (E121 is to be checked before it is opened).
+- **#1976 is merged.** #2272 had a conflict with it in one README row, resolved and pushed (701d13aaadc).
 
 ### The queue of comments stood still (2026-12-24, noticed by the owner, 10:50 UTC)
 

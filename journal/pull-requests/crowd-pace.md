@@ -6,7 +6,7 @@ Builds on #2560 (the pace of the hour) and contains its commits. New here: `disc
 - **ID:** T-2564. Related: #2560, #1979, #2273, #2310, #2389.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code froze the plan, counted the whales, showed the power, scored once, and tried to break it. A second program that shares no code gives the same five results, but it is by the same agent. No second person has checked it.
-- **Type:** planned test. Shaped with the first files of the Gulf of Mexico. All paces had been used before for other questions, and off Virginia to Florida the direction had been seen on six of 22 recorders.
+- **Type:** planned test. Shaped with the first files of the Gulf of Mexico. All paces had been used before for other questions, and off Virginia to Florida the direction had been reported on six of 22 recorders and could be seen in our published outputs of 14 others.
 - **After this PR a reader should believe:** where more sperm whales hunt they click a little faster off Virginia to Florida, and probably in the Gulf of Mexico. It belongs to days and to kinds of whales. No whale is shown to speed up because others come.
 
 One README row is added. The progress bar is unchanged.
