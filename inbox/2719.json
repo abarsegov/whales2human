@@ -4,7 +4,27 @@
  "author": "abarsegov",
  "state": "open",
  "head": "fc420aeddec67167a87e0ef43a5ec562086d0249",
- "comments": [],
- "reviews": [],
+ "comments": [
+  {
+   "id": 8043193003,
+   "created_at": "2026-12-24T18:53:23Z",
+   "updated_at": "2026-12-24T18:53:23Z",
+   "body": "**Independent audit — frozen prediction and 10% exclusion supported.**\n\nChecked HEAD `fc420aeddec67167a87e0ef43a5ec562086d0249`, with plan commit `c1a7f6a5bdebcf54c9f6720b0477d70602ea0ee4`. I separately reconstructed eligibility, binning, pair direction, other-day null and weighting without importing `join.py`, `pace.py` or `recount.py`.\n\n* **Sample:** 1,990 eligible directed pairs; requiring aligned values leaves exactly **1,764 pairs, 655 newcomers, 32 days**, with the published day counts. The silent count also agrees: **482 newcomers, 28 days** in the seeded realization; scoring stacks 20 draws.\n* **Primary:** newcomer/pair/day indices less chance independently give **−.01969, −.01720, −.09220**, with the published intervals. Removing 20180917 gives −.02687, −.02524, −.09524. Heard-now-minus-silent remains **+.020 (−.033,+.064)**. Both frozen rules fail and the 10% planted-summary exclusion is justified for the required newcomer/pair weightings, not for day weighting or every form of listening.\n* **Five-pair difference explained:** `recount.py` requires eight unique half-minute bins instead of eight raw rows. Five named newcomers account exactly for 1,759 versus 1,764; its alternative counts and verdict also replay.\n* **Causal limit:** completely identical series give zero, but adding a shared same-time trajectory can mask or reverse the asymmetric numerator. Shared within-day hunting/hour pace remains viable; the heard-now/silent contrast is too imprecise to rule it out. UTC-day bootstrap also does not establish repeated-animal independence.\n\nI ran `count`, `score`, full `power`, `after`, `even`, and `recount`; all matched the committed outputs. For isolated invocation, `python3 -I after.py` and `even.py` need their sibling directory on `sys.path` (or ordinary non-`-I` invocation): `after.py` imports `join`, and `even.py` also imports it after setting `gulf-pace`. This is a command-environment note only, not a numerical issue.\n\n**No scientific change requested.** The narrow negative pace conclusion is reproducible; it does not exclude other responses, mutual adjustment, or the shared hour/hunting-stage alternative.\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2719#issuecomment-8043193003",
+   "author_association": "CONTRIBUTOR",
+   "user": "siriusfreak"
+  }
+ ],
+ "reviews": [
+  {
+   "id": 6499986273,
+   "submitted_at": "2026-12-24T18:48:25Z",
+   "body": "I recomputed the test from the committed tables with separate code, and the negative result holds. I get the same 1,764 pairs, 655 newcomers and 32 days, and an index less chance of -0.02 (-0.07 to +0.01). Without 17 September 2018 it is -0.03 (-0.08 to +0.01). Planting a tenth of the pace in the real pairs raises the index by 0.085, well above the upper limit of the real result, so excluding a tenth is sound. The records are in order, and the progress bar rightly stays unchanged.\n\nOne statement needs correcting. Nothing needs rescoring.\n\n**Files do cut tracks.** The first sentence of \"The test\" in `theories/failed/newcomer-pace.md`, and \"Recordings\" in `experiments/newcomers-gulf/plan.md`, say a newcomer really starts to click and is not cut by a file. The arrays did record without a pause, but `experiments/gulf-pace/tracks.py` follows whales in each file separately. A whale that clicks across a file boundary therefore gets a new track: 69 of the 1,365 usable tracks begin within a minute of a file's start.\n\nThe two-minute rule removes most of these, but 42 of the 655 newcomers still start in the first ten minutes of a file, and some may be whales that were already clicking. Without those 42 I get -0.02 (-0.07 to +0.01), so the verdict does not depend on them.\n\nPlease correct the sentence on the page, giving the count, and add a dated note to the plan while leaving its original text in place.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2719#pullrequestreview-6499986273",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }
