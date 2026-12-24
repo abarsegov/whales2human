@@ -1353,6 +1353,12 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Done:** `comments/1976-e.md` (#1976 was merged at 19:24 UTC, before the comment went out) and `comments/2311-f.md`. The open branches stay as they are, as the maintainer asked. The title of #2311 becomes "Whales an hour apart may swim alike a little: clear only with both places together" with its next merge of main.
 - **Rule from now on:** a plan names the units, prints what they are worth, and uses the widened interval for its verdict.
 
+### Reviews of 20:21 UTC (2026-12-24)
+
+- **#2273, #2311, #2325, #2331, #2388, #2389:** the maintainer scored all six again from our tables and has no open point on any of them. They wait only for #2233, #2310, #2272 and #2273 and what builds on these. **He asks us not to push there before.** `sync.py` now leaves a branch alone while a parent is open.
+- **At the next merge of #2311 and #2388:** keep both README rows, the pace off California and the course inside the Gulf. Both are there now.
+- **#2727:** the maintainer found the same as we did, that a whale can pass for a machine there. Nothing left for us.
+
 ### E123, continued: ADEON and AEON (2026-12-24, 20:15 UTC, 3.3 million files read, VAC and JAX of ADEON still to end)
 
 - **No recording passes for another place or time so far.** 49 recordings of CHB (AMAR493, June and July 2018, and AMAR507, 2 April 2018) lie in two folders of the same recorder under the same name. Our tables hold six of them, each once.

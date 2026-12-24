@@ -7,6 +7,10 @@
 A branch that still merges cleanly is left alone. The maintainer merges the very commit that was reviewed (REVIEW.md), so every new
 commit of ours can cost a review. Before 2026-12-24, 03:55 UTC, all branches were renewed at every run, 12 times in one night.
 
+A branch that builds on another open one is not touched before that one is merged. The maintainer asked for this on 2026-12-24: such a
+branch cannot be merged earlier anyway, and five of them had been read again only because main was merged in. Keep a merged parent in the
+list as long as a branch names it.
+
 LOG.md, SOURCES.md and the other shared tables grow at the end, so almost every merge conflicted there. settle.py keeps our entries at
 quiet places instead. A conflict that is left is solved by keeping every line of main and adding ours. The script stops at a branch, without pushing, if main would lose a line or if one of
 our edits replaced a line of main, because that needs a person."""
@@ -33,7 +37,7 @@ BRANCHES = {                                                                # me
     "claude/own-pace": (2310, "claude/aeon-new-recorders"),
     "claude/own-course": (2311, "claude/gulf-course", "claude/own-pace"),
     "claude/who-leads": (2325, "claude/pace-by-day"),
-    "claude/forecast-table": (2331, "claude/who-leads"),
+    "claude/forecast-table": (2331, "claude/range-fix", "claude/who-leads"),
     "claude/gulf-again": (2388, "claude/own-course"),
     "claude/company-pace": (2389, "claude/gulf-again"),
     "claude/crowd-pace": (2564, None),
@@ -214,6 +218,10 @@ def main():
         if git(where, "merge-base", "--is-ancestor", b, "upstream/main", check=False).returncode == 0:
             print(f"#{n} {b}: merged into main, nothing to do")
             done.add(b)
+            continue
+        wait = [x for x in parents if x and x not in done]
+        if wait and "--all" not in sys.argv:
+            print(f"#{n} {b}: waits for {', '.join(wait)}, left alone")
             continue
         if "--all" not in sys.argv and not needed(where, b, [x for x in parents if x and x not in done]):
             if not dry:
