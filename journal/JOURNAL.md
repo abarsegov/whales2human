@@ -1057,6 +1057,12 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Do hunts begin together in the Gulf?** Exploration on the first files, 2,998 pairs of first clicks: 37 per minute of lag within one minute, 29 to 42 up to eight minutes, 33 to 30 up to twenty. No sign of it. Ends the same. First clicks of a track are inexact, so only a strong habit would show. Not taken further.
 - Nobody else works on the pace there (heads of all pull requests up to #2538 checked).
 
+### Fewer merges, and a full disk (2026-12-24, 03:55 UTC)
+
+- **Why does the maintainer pass our pull requests?** Between 22:00 and 05:00 Amsterdam time some 190 others were merged, up to #2191, and ours from #1782 on were not. We do not know the reason: reviews reach us only through `claude/inbox`, silent since 21:15 UTC. One possible cause is our own: REVIEW.md merges only the commit that was reviewed, and we renewed every branch 12 times that night. Most needed it once or twice.
+- **From now on `sync.py` touches a branch only if it would conflict with main,** or lacks work of a branch it builds on.
+- Trial merges of `collide.sh` had filled the disk with 28 GB of loose objects, and one download failed for it. Pruned, all references unchanged. The trials now use a store that is removed. All click tables checked: no truncated file.
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).

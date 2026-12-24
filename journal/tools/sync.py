@@ -2,6 +2,10 @@
 
     python3 -I journal/tools/sync.py WORKDIR            merge, check, push
     python3 -I journal/tools/sync.py WORKDIR --dry      merge and check only
+    python3 -I journal/tools/sync.py WORKDIR --all      merge also where it is not needed
+
+A branch that still merges cleanly is left alone. The maintainer merges the very commit that was reviewed (REVIEW.md), so every new
+commit of ours can cost a review. Before 2026-12-24, 03:55 UTC, all branches were renewed at every run, 12 times in one night.
 
 LOG.md, SOURCES.md and the other shared tables grow at the end, so almost every merge conflicted there. settle.py keeps our entries at
 quiet places instead. A conflict that is left is solved by keeping every line of main and adding ours. The script stops at a branch, without pushing, if main would lose a line or if one of
@@ -113,6 +117,13 @@ def merge(where, ref, message):
     return []
 
 
+def needed(where, b, parents):
+    """does the branch conflict with main, or lack work of a branch it builds on?"""
+    if git(where, "merge-tree", "--write-tree", "upstream/main", b, check=False).returncode:
+        return True
+    return any(git(where, "rev-list", "--no-merges", "-n", "1", x, "--not", b, "upstream/main").stdout for x in parents)
+
+
 def main():
     work, dry = Path(sys.argv[1]).resolve(), "--dry" in sys.argv
     here = git(".", "rev-parse", "--show-toplevel").stdout.strip()
@@ -132,6 +143,11 @@ def main():
         if git(where, "merge-base", "--is-ancestor", b, "upstream/main", check=False).returncode == 0:
             print(f"#{n} {b}: merged into main, nothing to do")
             done.add(b)
+            continue
+        if "--all" not in sys.argv and not needed(where, b, [x for x in parents if x and x not in done]):
+            if not dry:
+                git(where, "push", "-q", "origin", b)
+            print(f"#{n} {b}: merges cleanly into main {head}, left alone, {'pull request found' if f'refs/pull/{n}/' in numbers else 'NO PULL REQUEST'}")
             continue
         trouble = []
         for ref in [x for x in parents if x and x not in done] or ["upstream/main"]:
