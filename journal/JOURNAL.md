@@ -1316,12 +1316,14 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **#2564, changes requested by @DenisSergeevitch, he is right.** Our plan said nothing about slower clicks of lone whales off Virginia to Florida, though `shared-pace.md` and `pace-plan.md` had them, on six recorders with 5,013 of the 8,459 whales. "Held against our expectation" made the result look stronger than it was. Page, README row, LOG and DISCOVERY_REVIEWS corrected. Without the six recorders the effect stays: -2.29% (-4.64 to -0.60). Answer: `comments/2564-f.md`.
 - **Lesson, the second time after E104:** before a plan says what was seen, search our own pages for the *direction* of the effect and not only for the measure.
 
-### E128 Do sperm whales of the Indian Ocean share a click pace too? (2026-12-24, from 18:20 UTC, **open, supply being counted**)
+### E128 Do sperm whales of the Indian Ocean share a click pace too? (2026-12-24, 18:20 to 19:25 UTC, **closed: these recordings cannot tell it**)
 
 - **Source nobody in the project has used:** the IMOS loggers of the Perth Canyon, 2008 to 2017, one hydrophone at 390 to 436 m, 6 kHz, five minutes in every fifteen, open (CC BY 4.0, credit IMOS and Curtin CMST).
 - **First look:** steady trains in about one recording in a hundred, with the usual paces of sperm whales. The pulse spacing cannot be read at 6 kHz (its peak is only 1.0 to 1.2 times the next), so size cannot tell two whales apart.
 - **One hydrophone cannot separate two whales that click at once well enough.** Clicks of two files of different days were laid over one another, 400 times. If the trains of one file were different whales, pairs from one file and pairs from two files should outlast this alike. Pairs from one file came through in 228 of 320 cases, pairs from two files in 21 of 368, and none of those was pure. So two trains of one recording are mostly one whale and its echo, or one whale cut in two. Their likeness (+0.41 in the first deployment, falling to +0.18 as echoes are taken out) is worth nothing. **The planned main test is dropped before any test data were scored.**
-- **What is left:** two loggers 2.4 km apart in the canyon, 23 September to 30 December 2016. The same whale is heard by both, so this needs a check of the clicks' order in time first. All recordings of these months are being read.
+- **What is left:** two loggers 2.4 km apart in the canyon, 23 September to 30 December 2016. Read: 23 September to about 11 November, all recordings. Steady trains at one of them in 77 quarters of an hour, at both in 5, on 3 of 24 days. In at most 3 of these one delay gathers clearly more clicks than chance. That is far too few for any test, and a second half of the season would only double it.
+- **Verdict:** nothing about whales is claimed, for or against. Nobody needs to try the shared pace on single 6 kHz loggers again. No page and no pull request of its own.
+- **Of use to others:** the source is open and has sperm whales, but it suits questions of presence, not of two whales.
 
 ### E129 Are our intervals too narrow, as #2716 says? (2026-12-24, 18:58 to 19:08 UTC, exploratory, **yes: two planned results come down to the edge, the others stay**)
 
