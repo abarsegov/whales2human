@@ -3,7 +3,7 @@
  "title": "[T-2700] Source fix: 1,547 recordings that NOAA names S9, April to June 2020, are recordings of S7 from summer 2018",
  "author": "abarsegov",
  "state": "open",
- "head": "cb03ce3f42dda0565ec4941a9a3f7b449d2df5da",
+ "head": "27b5dcea2a3e8bf4b1af05639955439bf811a046",
  "comments": [
   {
    "id": 8040591741,
@@ -15,6 +15,16 @@
    "user": "crimeacs"
   }
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6499244368,
+   "submitted_at": "2026-12-24T17:25:32Z",
+   "body": "The main point holds and is a useful catch. I checked it against the train table in your #2666: all 295 click trains found in S9 files from 2 April 2020 on match an S7 train of 2018 in all 12 measured columns, in exactly the file your list names. Moving the pairing by one file gives no match, and none of the 1,022 earlier S9 trains matches an S7 train. I did not read the archive's file headers or its note, so the count over all 74,482 files rests on your output.\n\nOne correction is needed, without new analysis. The order is not simply backwards, as @crimeacs also found. `experiments/repeated-recordings.md:5` says \"the later the name, the earlier the recording\", `SOURCES.md:9554` says \"hour by hour backwards\" and `LOG.md:2684` says \"backwards\".\n\nIn `repeated.csv`, sorted by S9 name, 1,344 of 1,546 steps go back one hour, 142 go back further and 60 jump forward. For example, S9 `20200410_092636` is S7 `20180903_133342`, but the next file, `20200410_102637`, is S7 `20180923_024303`, almost three weeks later. Anyone who restored dates by turning the block round would get most of them wrong.\n\nPlease say in all three places that the files run backwards only in short stretches, that the stretches are out of order, and that only the list gives the true pairing. Please also say that the S7 range has two long gaps: the list has no S7 file between 1 and 20 July, or between 13 August and 1 September 2018.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2700#pullrequestreview-6499244368",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }
