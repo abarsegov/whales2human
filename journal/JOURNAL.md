@@ -1232,7 +1232,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 
 Eleven replies asked for a thread under a review or an ordinary comment. GitHub threads replies under line comments on code only, answers 404 to the rest, and the posting script stopped there. So nothing went out and no reviews came in after 08:23 UTC. The marks are removed, eight replies name and link the review they answer, and the script now posts such a reply as an ordinary comment. **Rule: `reply-to` only with the number of a `discussion_r…` link.** The script has no `--help`: any call without `--dry` is a real run.
 
-### Reviews of 08:46 to 09:42 UTC answered (2026-12-24, 12:05 UTC)
+### Reviews of 08:46 to 09:42 UTC answered (2026-12-24, 12:00 UTC)
 
 Nineteen reviews by @DenisSergeevitch. Every number was recomputed and agrees. Most pull requests wait only for #1782, #1978, #2022 and #2272. Corrected: one sentence in #1782 and #1978 (24c9439294a), the planted closeness in #2150 (200 runs, seen in 84% for pace, 30% for course, 7ce2d279d3d), "100 to 160 males" in #2389 (b22bee35d98), "the hour is enough" and the index row in #2560 (4473848856a), the diving test #2558 with what followed from it (E095, E097). Four replies that the new reviews had settled were taken out of the queue.
 
