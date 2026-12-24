@@ -1027,6 +1027,21 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Addition to E082:** "nothing beside the own past" holds for two minutes ahead, not for five.
 - **Limits:** one site. SAV alone +0.16 (-0.18 to 0.55).
 
+### E105 Do hunting whales of the Gulf of Mexico share a click pace, and do they take it up from each other? (2026-12-24, plan 92ca10918 at 01:35 UTC, **under way**)
+
+- **Why here:** two vertical arrays recorded without a pause (E048), so whales can be followed for 17 minutes and more. Everywhere else our files end after 5 to 20 minutes, and we had never seen how the pace of two whales develops within a hunt. Another population too, mostly females with young.
+- **Shaped on** Canyon 2018, 321 files at random: at once +0.40 (0.12 to 0.62), up to half an hour apart +0.28, a day apart 0.00. Changes over five minutes +0.04 (-0.03 to 0.13). Beside the own past the others tell a little 15 minutes ahead, +0.20 (0.04 to 0.28).
+- **Trap, solved before the plan:** the echo off the sea floor of a moving whale comes at a lag that drifts, and our old filter waited for a fixed lag. New filter lets it drift by up to 3 ms/s. Trains of different files set its limit.
+- **Test:** Canyon and Slope, September 2019 to February 2020, 1,830 files, unread. Slope 2018 is left out, one hydrophone was damaged. Three separate predictions. Checks and a second program were committed before the score.
+- Branch `claude/gulf-of-mexico-pace`.
+
+### E106 Does moonlight set the common depth? (2026-12-24, exploration on BLE 2018 to 2020, **dropped**)
+
+- **Why:** what sets the depth that whales of an hour share is open. Prey layers follow the light.
+- **First look:** at night deeper with a dark moon, correlation with the lit part -0.22 (-0.37 to -0.03), by day -0.05. The opposite of what light should do to a layer.
+- **It does not stand:** with every night of equal weight -0.06 (-0.24 to 0.13). On bright nights the depth is the same with the moon up or down (-0.42, -0.43). A few nights with many whales made it.
+- **What is left:** the moon explains less than a tenth of the depth. The seasons of the test were not looked at.
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).
