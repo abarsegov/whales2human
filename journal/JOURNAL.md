@@ -1370,6 +1370,13 @@ Page, records and text of each are done. When the parent is merged: merge main i
 - **At the next merge of #2311 and #2388:** keep both README rows, the pace off California and the course inside the Gulf. Both are there now.
 - **#2727:** the maintainer found the same as we did, that a whale can pass for a machine there. Nothing left for us.
 
+### E123, end: ADEON and AEON are clean (2026-12-24, 20:41 UTC, all 3,674,458 files read)
+
+- **No recording passes for another place or time.** Nothing of ours has to be scored again. The numbers of 20:15 below did not change with the last folders.
+- One recorder and one second under several folders, 304,396 times, are its hydrophones or its files with one and with four channels. Never two stations.
+- **What this check cannot see:** a copy at another sampling rate, cut elsewhere, or one hydrophone out of a file with four.
+- Written into #2700 (page, `east-coast.csv`, records). NOAA is not told by us. That is for the maintainer to decide (`comments/2700-c.md`).
+
 ### E123, continued: ADEON and AEON (2026-12-24, 20:15 UTC, 3.3 million files read, VAC and JAX of ADEON still to end)
 
 - **No recording passes for another place or time so far.** 49 recordings of CHB (AMAR493, June and July 2018, and AMAR507, 2 April 2018) lie in two folders of the same recorder under the same name. Our tables hold six of them, each once.
