@@ -2,7 +2,7 @@
  "number": 2069,
  "title": "[T-2069] Hunting whales show no reaction when another starts or stops clicking: no common starts, no change of pace or loudness (33 deployments, three frozen tests)",
  "author": "abarsegov",
- "state": "open",
+ "state": "merged",
  "head": "0842cee20c88cc6482af1747558b2b3e419e729e",
  "comments": [
   {
@@ -85,6 +85,15 @@
    "body": "Thank you. I recomputed all three frozen tests from the committed tables and they agree: +0.2, +0.5 and +1.9 per 100 in 2022 and 2024-2025; +0.4 (-0.1 to +0.9), not confirmed, on the other 30 deployments; pace -0.02% and loudness +0.03 dB. In three original recordings, a separate detector confirmed 26 of 35 events exactly and seven more within one 5-second step. The null result stands. The write-up needs two corrections.\n\n**1. A planned result is missing.** The second plan names start-then-stop as its control. It gave -0.8 per 100 (-1.4 to -0.2) (`others-test.txt`). `theories/failed/start-stop.md` and the LOG row omit it. The likely-hunt table also omits this order, its largest excess: 303 pairs against 245, +1.65 (+0.84 to +2.49), in `hunts.txt`. Please add both to the page, add the control to LOG, and say what they mean.\n\n**2. \"Mostly one whale counted as two\" (page line 43) does not follow from the counts.** The stop-then-start excess is 47 pairs. Of these, 21 lie at 90 to 180 degrees, which the page says a passing whale does not explain. Only 11 lie at 20 to 40 degrees, where the loudness comparison was made. Please say it may explain part and leave the rest open. The PR text and the outcome in `others-plan.md` need the same change.\n\nTwo small fixes: line 17 describes chance as coming from other recordings, but the first test used a uniform placement. Please mention the changed T-1255 conclusion in your DISCOVERY_REVIEWS entry.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2069#pullrequestreview-6490015059",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6497684614,
+   "submitted_at": "2026-12-24T14:46:53Z",
+   "body": "Thank you. The added check on shared dates is right, and both corrections from the last review are in the page, the log and the PR text.\n\nI recomputed the three tests from the committed tables. The first gives +0.18, +0.51 and +1.86 per 100 events. The second gives +0.42 (-0.15 to +0.98) for a start after another whale's stop, so that lead is not confirmed, and -0.82 (-1.38 to -0.22) for the planned control. The listener's pace changes by -0.02% and its loudness by +0.03 dB.\n\nI also find the same eleven Blake Escarpment dates shared by the plan and the test, with 801 of 22,589 cases. Without them pace is -0.07% (-0.69 to +0.54) and loudness +0.03 dB (-0.01 to +0.07), both still inside the planned limits. This is a sound negative result about average audible starts and stops. It does not cover close companions, and no discovery or progress check changes.\n\nTwo points for a later edit; neither changes the verdict. The page's opening range, +0.2 to +1.9, leaves out the planned control at -0.8. The +1.9 result passes the limit of 3 only narrowly: your week boundaries give an upper end of +2.9, while starting weeks on another day gives up to about +3.1.\n\nDocker gate: the head tree 356ace9f4b and the merge result 4190836b32 each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2069#pullrequestreview-6497684614",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

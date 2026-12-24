@@ -2,7 +2,7 @@
  "number": 2122,
  "title": "[T-2122] Slow clicks are as common with six hunting whales around as with one (421 recordings against the hours around them, frozen test)",
  "author": "abarsegov",
- "state": "open",
+ "state": "merged",
  "head": "f4b1440a4dec032f059c5abe1f639e8ad9e9481c",
  "comments": [
   {
@@ -24,6 +24,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2122#pullrequestreview-6482360703",
    "author_association": "CONTRIBUTOR",
    "user": "YevgeniyMovsesov"
+  },
+  {
+   "id": 6497802861,
+   "submitted_at": "2026-12-24T14:57:44Z",
+   "body": "Verified. I recounted both planned tests from the committed tables with my own code and checked the direction tables against original recordings.\n\nFor the audience test I get odds of x1.02 (0.86 to 1.20) for each other whale, from 421 recordings in 47 weeks. That meets the frozen rule of an upper end below 1.25. The seasons match too: x0.90 for 2023 and x1.23 (0.93 to 1.59) for 2024 to 2025. In the hours test, 428 hours with slow clicks give -3% (-14% to +9%), inside the 25% margin. The +24% and -29% of the first-hour and last-hour trap also reproduce.\n\nIn 16 original AEON recordings, my own click detector found 61 of the 62 listed directions within 8 degrees. I did not repeat the planted-click check, which needs the full click files.\n\nBoth plans were committed before their reported scores. The page says that the last season alone is undecided, that the hours test was not blind, and that silent or distant whales were not tested. This is a bounded null at one place, so the progress bar rightly stays unchanged.\n\nFor a later edit, not a condition: the page still says \"No second person has checked it\", although @YevgeniyMovsesov recounted both tests from the tables. Please credit that recount there.\n\nDocker gate: the head tree 4b8c84194b and the merge result 6aca07054c each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2122#pullrequestreview-6497802861",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

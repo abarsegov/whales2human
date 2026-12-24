@@ -2,7 +2,7 @@
  "number": 1782,
  "title": "[T-1782] Hunting whales sharing a course: not confirmed at four other sites",
  "author": "abarsegov",
- "state": "open",
+ "state": "merged",
  "head": "3594c7a352143ac4506ab22069abb5691c37dfb6",
  "comments": [
   {
@@ -130,6 +130,15 @@
    "body": "The planned score reproduces from your bearing table: +0.059 (-0.12 to 0.32), 112 pairs on 29 station-days, below the strangers' 95% level of about +0.19. I also compared the table with the five pinned AMAR510 recordings, using my own click detection: 168 of 170 rows match within 3° and 19 of 20 tracks drift the same way. The planned verdict, not confirmed, stands.\n\nOne new sentence is not right. `theories/failed/shared-course-elsewhere.md`, line 26, says \"No planned variation changes the verdict\" and gives the six wrong verticals as +0.03 to +0.25. One of the six does change it. The fifth (tilt 5 in `experiments/adeon/far-test.csv.gz`, the +0.25 in `far-test.txt` line 15) scores +0.251 with a 95% interval of 0.05 to 0.52 (107 pairs, 28 station-days) and is above the strangers' 95% level of +0.24 under the same vertical (p .04). It therefore meets both planned conditions for \"held\".\n\nPlease give the interval and the strangers' level for each of the six wrong verticals, and say on the page that one of them would have passed. The main result at the fitted vertical does not change.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1782#pullrequestreview-6496104644",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6497457451,
+   "submitted_at": "2026-12-24T14:28:00Z",
+   "body": "The open point is resolved. The page now gives the interval and the strangers' level for all six wrong verticals, says that the fifth would have passed, and says that the earlier sentence was wrong. The log, the review entry and the list of failed theories say it too.\n\nI recomputed all six from your bearing table with my own script. The scores and the numbers of pairs and days are the same. Only the fifth meets both planned conditions: +0.251 (0.06 to 0.52), against a strangers' 95% level of +0.25 in my draws and +0.24 in yours (p about .04 to .05). The margin over strangers is very small.\n\nThe planned score at the fitted vertical reproduces: +0.059 (-0.13 to 0.32), 112 pairs on 29 station-days, below the strangers' level of about +0.20. Both conditions are missed. The days left out give +0.544 on 15 station-days, which the page rightly marks as seen after the score. The bearing table is unchanged since I compared it with the five pinned AMAR510 recordings, where 168 of 170 rows matched my own clicks within 3°.\n\nThe wording fits the evidence: not confirmed at the other sites, not proof against an error of 10 degrees in the vertical, and not shown to be absent. The records and the unchanged progress bar are right.\n\nDocker gate: the head tree 566db70e42 and the merge result 149d2142ca each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1782#pullrequestreview-6497457451",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

@@ -2,7 +2,7 @@
  "number": 2097,
  "title": "[T-2097] What hunting whales share lasts an hour or two, and whales heard earlier foretell the next one a little (one site)",
  "author": "abarsegov",
- "state": "open",
+ "state": "merged",
  "head": "def3f9a96af11e0e73753f190696a10a65031920",
  "comments": [
   {
@@ -112,6 +112,15 @@
    "body": "From the committed tables I recomputed the planned test (+0.165, 0.07 to 0.32, 946 pairs on 45 station-days), the time-scale table, the forecast and the frozen depth repeat (+0.29, 634 later whales; +0.32 without the two heavy days). All match. Four points remain.\n\n1. README.md:72, DISCOVERY_REVIEWS.md:1271 and the page credit the rise from 4% to 12% for depth to a stricter rule. The time window also changed, from 12-90 minutes to 1-45. Of the 3,081 pairs, 1,358 are under 5 minutes apart and 858 come from the same recording. With your 0.34 weight, waits of 12 minutes or more give 2% (-4 to 18). Pairs from different recordings give 9% (4 to 18). Please show the waiting times on the page and say in these records that the windows differ.\n\n2. README.md:72 and the 23 December LOG row still give the forecast from the faulty range: -10%, -4% and -6% for far whales. Your corrected tables give -8%, -3% and -6%, and the planned test becomes +0.15 (0.06 to 0.30). Please use the corrected values there and in the page's opening.\n\n3. The page links to `experiments/adeon/range-fix.md` on main, which does not exist. The depth table also needs `echo_check.py` from open #2272, but the replay section does not say so. Pin both to a commit and state the dependency.\n\n4. LOG.md:2777 has nine cells under eight headings, so its next step is not displayed. Put it in the decision cell. Line 2776 needs a next step too.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2097#pullrequestreview-6490015536",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6497736227,
+   "submitted_at": "2026-12-24T14:51:03Z",
+   "body": "The four points from the last review are resolved. The page now splits the depth repeat by waiting time, the records state that the windows differ, the forecast uses the corrected range, the links are pinned, and both LOG rows show a next step.\n\nI recomputed the results from the committed tables with separate code. The planned down-or-up test gives +0.165 (0.07 to 0.32) on 946 pairs and 45 station-days, and the four-measure table matches at every time gap. With the corrected range, whales too far away to be the same animal lower the squared error by 8.3% for course, 2.7% for depth and 6.1% for pace. For down or up the 1.5% gain is uncertain, as the page says.\n\nAll three votes of the frozen depth repeat hold: +0.29, +0.32 without the two heavy days, and +0.29 after removing the daily course and strangers at the spot. Its 12% gain falls to 2% (-4 to 16) at waits of 12 minutes or more, and to 9% for pairs from different recordings. The second plan also matches: the likeness of pace is +0.45, and +0.50 with depth taken out.\n\nThis merges as a pattern of place and hour, nearly all from one site and from recordings used before. It gives no evidence that whales listen to each other, and the progress bar correctly stays put. The tables were checked as committed and were not rebuilt from the audio.\n\nDocker gate: the head tree 499ecdc985 and the merge result 01635b93f1 each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2097#pullrequestreview-6497736227",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

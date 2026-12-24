@@ -33,6 +33,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2370#pullrequestreview-6489443476",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6498120800,
+   "submitted_at": "2026-12-24T15:28:06Z",
+   "body": "The points from the last review are resolved, and the result reproduces.\n\nFrom the committed tables I get 2,361 pair-minutes on 35 days at 20 degrees and more, +0.186 beyond whales of other days (+0.03 to +0.42). With 2018–2019 it is +0.234 (+0.09 to +0.41). Without the two heaviest days these fall to +0.06 (−0.03 to +0.16) and +0.17 (+0.05 to +0.33), and the page, the README row and the records now say so.\n\nUnder the 4-degree echo rule an echo could be lent in 79 of 3,268 pair-minutes, at most 7.6 degrees apart, and in none of the wide ones. Against whales of the same day I also get +0.10 (−0.01 to +0.21), so about half of the likeness may belong to the day.\n\nThe single high draw of +0.49 is replaced by averages over 500 plantings, with detection rates. My recount uses the stranger averages of the main program instead of the second program's random draws. A 30% error then averages +0.36 and is seen in 7% of plantings, against the page's +0.39 and 16%. Both say that the comparison of close with wide pairs is a weak test, and the page now rests on the geometry and the wide pairs. The label for pairs under 10 degrees is corrected.\n\nThis is an exploratory check on seasons that were scored before. It rules out one error for the wide pairs and does not say why the whales are alike. The progress bar stays unchanged.\n\nThat revision (8013824) is verified and I would merge it as it stands. Since I checked it, other PRs were merged (most recently #2274, #2275, #2318, #2350, #2358 and #2359), and the branch now conflicts with main in DISCOVERY_REVIEWS.md, LOG.md, README.md, SOURCES.md, discoveries/README.md. Please merge current main, keep every row and entry that is already there, and add yours once after them. Nothing else needs to change. Once the branch is clean I only need to confirm that the analysis files are untouched.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2370#pullrequestreview-6498120800",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []
