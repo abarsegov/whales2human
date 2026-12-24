@@ -1,9 +1,9 @@
 {
  "number": 2325,
- "title": "[T-2325] A hunting whale follows neither the whale ahead, nor the one behind, nor the one that was there first (frozen tests, 15% of the pace excluded)",
+ "title": "[T-2325] A hunting whale is not shown to follow the whale ahead, the one behind or the one that was there first (frozen tests, 15% of the pace excluded for front and rear)",
  "author": "abarsegov",
  "state": "open",
- "head": "012094c1cc2c05b4990e724eeb989b952bcc9970",
+ "head": "1ec8dddd729e153f2b473f64ef1429f8fb3c7346",
  "comments": [],
  "reviews": [
   {

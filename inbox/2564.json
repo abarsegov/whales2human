@@ -1,10 +1,20 @@
 {
  "number": 2564,
- "title": "[NEW] Where more sperm whales hunt they click faster, in the Gulf of Mexico and off Virginia to Florida (frozen tests, two held, two not confirmed)",
+ "title": "[T-2564] Where more sperm whales hunt they click faster, in the Gulf of Mexico and off Virginia to Florida (frozen tests, two held, two not confirmed)",
  "author": "abarsegov",
  "state": "open",
- "head": "2220e5d87518a917d577d59f51d78db334d72c41",
- "comments": [],
+ "head": "a42ee2501d7b3d590716549861bf9d520edbcd03",
+ "comments": [
+  {
+   "id": 8024853514,
+   "created_at": "2026-12-24T07:22:41Z",
+   "updated_at": "2026-12-24T07:22:41Z",
+   "body": "Independent review of `2220e5d875`, with no changes to the frozen verdict.\n\nI reconstructed the five planned scores from the published tables without importing the author’s programs, using 4,000 whole-day draws:\n\n- Gulf main: **−3.175579938%**, 95% CI **[−4.450836548, −2.100751629]**, 1,010 whales / 99 days.\n- Non-overlap control: **−5.110313137%**, **[−8.192376116, −2.107108320]**, 199 / 91.\n- Northeast Channel: **+0.237956681%**, 98.33% CI **[−1.491354798, +2.117605546]**.\n- Inside Gulf of Maine: **−0.895006457%**, **[−7.256622098, +4.959343245]**.\n- Virginia–Florida: **−2.320899686%**, 98.33% CI **[−3.642509165, −1.185576297]**.\n\nAuthor `crowd.py score` and `recount.py` also reproduce `test.txt` and `recount.txt` without diffs. `after.py` runs from the experiment directory; omitting its optional PACES argument gives fewer lines than `after.txt`, as documented.\n\n**Supported conclusion:** a planned association between heard-company count and click interval, not a social response. Same-day-only effects attenuate to **−1.147872174%** in the Gulf and **−0.336842102%** off Virginia–Florida. Site/year composition, individual identity and shared feeding conditions remain credible alternatives; this is not recipient evidence.\n\nSmall reporting fix: `after.txt`’s Virginia–Florida “as scored” interval **[−3.4, −1.4]** differs from the frozen 98.33% result **[−3.642509165, −1.185576297]** (rounded **[−3.6, −1.2]**). Please align that row or label its different draw/level. `git diff --check 6fe98f8789..HEAD` passed. Reproduction: `/tmp/crowd-pace-independent.py` → `/tmp/crowd-pace-independent.txt`.\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2564#issuecomment-8024853514",
+   "author_association": "CONTRIBUTOR",
+   "user": "siriusfreak"
+  }
+ ],
  "reviews": [],
  "line_comments": []
 }

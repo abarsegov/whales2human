@@ -1,9 +1,9 @@
 {
  "number": 2389,
- "title": "[T-2389] A hunting whale clicks the same whether or not another whale hunts beside it (274 whales against themselves, frozen test, 8% and 2 dB excluded)",
+ "title": "[T-2389] On average a hunting whale clicks the same whether or not another whale hunts beside it (274 appearances of males against themselves, frozen test, 8% and 2 dB excluded)",
  "author": "abarsegov",
  "state": "open",
- "head": "c400943d2cd652406d7f4dc7c1307e893a94c5d2",
+ "head": "7f3f8ba4766369512eb7c97431e4d76327497671",
  "comments": [],
  "reviews": [
   {
