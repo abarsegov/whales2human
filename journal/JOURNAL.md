@@ -1340,6 +1340,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 | #2311 another whale's course, inside | +0.27 (0.00 to 0.53) | 28, 8.8 | **-0.13 to 0.66** |
 | #2311 the same, entrance | +0.21 (0.04 to 0.37) | 38, 18.0 | **0.00 to 0.41, just below 0** |
 | #2311 both together, not planned | +0.24 (0.09 to 0.39) | 66, 25.0 | 0.05 to 0.43 |
+| #2388 pace inside the Gulf, new recorders | +0.40 (0.25 to 0.52) | 14, 7.4 | 0.16 to 0.60 |
 | #2666 pace hours apart | +0.15 (0.08 to 0.21) | 193, 70.0 | 0.07 to 0.22 |
 
 - **Published at 97.5%** and widened from there: #2150. #2158 widened from its 95% interval.
