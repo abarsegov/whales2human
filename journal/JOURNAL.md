@@ -1189,7 +1189,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
   - A second program without shared code gives A, B and D again.
 - **For the goal:** a whale that clicked hours ago foretells the pace of another a little, 2.9% (-0.6 to 6.2) of the squared error, so nearly nothing. A claim that one whale's clicks change another's pace has to beat this.
 - Branch `claude/deep-gulf-pace` (bc3976db616), built on #2560, page `discoveries/pace-hours-apart.md`, opened as #2666.
-- **Left out of the page so far:** three deployments of summer 2018 (S1, S3, S7), still being read. By the plan they have no vote, because they share weeks with the development recorder.
+- **Summer 2018 at S1, S3 and S7** (9,298 files, read at 14:09 UTC, no vote by the plan, same weeks as the development recorder): A +0.35 and B +0.24 agree, C +0.09 (-0.01 to 0.18) does not, nor does D, +0.14 (0.01 to 0.28), which comes from S1 and S3 and is 0.00 with S6 added. On the page.
 
 ### Reviews of 2026-12-24, 08:20 UTC
 

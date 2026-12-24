@@ -24,12 +24,13 @@ One README row is added. The progress bar is unchanged.
 
 - **Strongest rival, whales of one size come in the same hours: about half of it.** With size taken out +0.08 (0.03 to 0.13) is left. With all conditions out, whales hours apart are no longer surely more alike than whales days apart, +0.02 (-0.03 to 0.07).
 - **Strongest counterexample:** November 2019 to June 2020 gives +0.01 (-0.07 to 0.12), 682 pairs in 48 weeks, against +0.17 (0.10 to 0.25) before. We do not know why.
+- **Summer 2018 at three of the places, read last, no vote by the plan:** A +0.35 (0.12 to 0.53) and B +0.24 (0.05 to 0.43) agree. C +0.09 (-0.01 to 0.18) and D +0.14 (0.01 to 0.28) do not. D comes from two of the places and is 0.00 with the fourth of that summer added.
 - **Tried to break it, after the score:** one whale taken for two (likeness does not fall as sizes move apart), blends of whales (purer trains are more alike, +0.29), chance rhythms in dolphin clicks, time of day, every week and every place left out, ranks.
 - **As a forecast it is nearly useless:** 2.9% (-0.6 to 6.2) of the squared error.
 - **Weakest point:** "different" rests on size alone, and one hydrophone cannot part whales in a crowd. A group that stays for hours, food and depth remain as causes.
 - **What would refute it:** two more years at these places with a likeness as low as in the last seven months.
 - **Of use to others:** a claim that one whale's clicks change another's pace has to beat a whale that clicked there hours before.
-- **Sources:** SRHGOM in SOURCES.md, 63,603 hourly files of BOEM and Cornell University, the first 30 seconds to two minutes of each. @ponikarovskii pointed the project to these recorders in #1062. No audio included.
+- **Sources:** SRHGOM in SOURCES.md, 72,901 hourly files of BOEM and Cornell University, the first 30 seconds to two minutes of each. @ponikarovskii pointed the project to these recorders in #1062. No audio included.
 - **Replay:** `experiments/README.md#hours-apart`, one minute from the published table. No manual step.
 
 ## Before requesting review
