@@ -1316,6 +1316,36 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **#2564, changes requested by @DenisSergeevitch, he is right.** Our plan said nothing about slower clicks of lone whales off Virginia to Florida, though `shared-pace.md` and `pace-plan.md` had them, on six recorders with 5,013 of the 8,459 whales. "Held against our expectation" made the result look stronger than it was. Page, README row, LOG and DISCOVERY_REVIEWS corrected. Without the six recorders the effect stays: -2.29% (-4.64 to -0.60). Answer: `comments/2564-f.md`.
 - **Lesson, the second time after E104:** before a plan says what was seen, search our own pages for the *direction* of the effect and not only for the measure.
 
+### E128 Do sperm whales of the Indian Ocean share a click pace too? (2026-12-24, from 18:20 UTC, **open, supply being counted**)
+
+- **Source nobody in the project has used:** the IMOS loggers of the Perth Canyon, 2008 to 2017, one hydrophone at 390 to 436 m, 6 kHz, five minutes in every fifteen, open (CC BY 4.0, credit IMOS and Curtin CMST).
+- **First look:** steady trains in about one recording in a hundred, with the usual paces of sperm whales. The pulse spacing cannot be read at 6 kHz (its peak is only 1.0 to 1.2 times the next), so size cannot tell two whales apart.
+- **One hydrophone cannot separate two whales that click at once well enough.** Clicks of two files of different days were laid over one another: of 196 pairs of trains found there only 1 consisted of two pure trains of two files, and the median train had one click in ten from the other whale. In 163 of the 196 both trains followed the same file, so one whale was split in two. Two trains of one recording are therefore no two whales, and their likeness (+0.41 in the first deployment, falling to +0.18 as echoes are taken out) is worth nothing. **The planned main test is dropped before any test data were scored.**
+- **What is left:** two loggers 2.4 km apart in the canyon, 23 September to 30 December 2016. The same whale is heard by both, so this needs a check of the clicks' order in time first. All recordings of these months are being read.
+
+### E129 Are our intervals too narrow, as #2716 says? (2026-12-24, 18:58 to 19:10 UTC, exploratory, **yes: two planned results come down to the edge, the others stay**)
+
+- **Method:** #2716 by @cheack written anew (`tools/intervals.py`). Units are the weeks, days or encounters that the published interval draws. Worth in equal units = (sum of weights) squared / sum of squared weights. An interval is widened until it holds the truth in 95% of the worst of six kinds of made-up worlds.
+
+| Planned result | Published | Units, worth | Widened |
+| --- | --- | --- | --- |
+| #1976 course at Hatteras | +0.56 (0.22 to 0.88) | 15, 7.2 | **-0.01 to 1.09** |
+| the same, every day alike | +0.59 (0.22 to 0.90) | 15, 15 | 0.07 to 1.03 |
+| #1979 pace off California | +0.53 (0.32 to 0.74) | 10, 6.8 | 0.15 to 0.92 |
+| #2022 pace, north-east side | +0.26 (0.15 to 0.40) | 22, 10.7 | 0.10 to 0.47 |
+| #2022 pace, other side | +0.39 (0.26 to 0.53) | 28, 16.8 | 0.22 to 0.56 |
+| #2150 pace, 3 km apart or more | +0.41 (0.16 to 0.92) | 22, 12.6 | 0.02 to 1.19 |
+| #2158 depth, opposite ways | +0.55 (0.18 to 0.92) | 28, 13.6 | 0.12 to 0.96 |
+| #2233 course inside the Gulf | +0.37 (0.24 to 0.56) | 25, 5.9 | 0.18 to 0.65 |
+| #2311 another whale's course, inside | +0.27 (0.00 to 0.53) | 28, 8.8 | **-0.13 to 0.66** |
+| #2311 the same, entrance | +0.21 (0.04 to 0.37) | 38, 18.0 | **0.00 to 0.41, just below 0** |
+| #2311 both together, not planned | +0.24 (0.09 to 0.39) | 66, 25.0 | 0.05 to 0.43 |
+| #2666 pace hours apart | +0.15 (0.08 to 0.21) | 193, 70.0 | 0.07 to 0.22 |
+
+- **Published at 97.5%** and widened from there: #2150. #2158 widened from its 95% interval.
+- **Done:** `comments/1976-e.md` (before the merge) and `comments/2311-f.md`. The branches stay as they are, as the maintainer asked. The title of #2311 becomes "Whales an hour apart may swim alike a little: clear only with both places together" with its next merge of main.
+- **Rule from now on:** a plan names the units, prints what they are worth, and uses the widened interval for its verdict.
+
 ### The queue of comments stood still (2026-12-24, noticed by the owner, 10:50 UTC)
 
 Eleven replies asked for a thread under a review or an ordinary comment. GitHub threads replies under line comments on code only, answers 404 to the rest, and the posting script stopped there. So nothing went out and no reviews came in after 08:23 UTC. The marks are removed, eight replies name and link the review they answer, and the script now posts such a reply as an ordinary comment. **Rule: `reply-to` only with the number of a `discussion_r…` link.** The script has no `--help`: any call without `--dry` is a real run.
