@@ -3,7 +3,7 @@
  "title": "[T-2272] Two faults in our ranges: four merged pages scored again, no planned verdict changes",
  "author": "abarsegov",
  "state": "open",
- "head": "cbc4018815c2352561f97c9dd408af8d3bbcb016",
+ "head": "5b403ccf4090797011a107de02b28685d68a4d74",
  "comments": [
   {
    "id": 8002112524,

@@ -1,10 +1,20 @@
 {
  "number": 2559,
- "title": "[NEW] Whales that hunt at the same time share a depth at two more places (planned test, 344 pairs, held)",
+ "title": "[T-2559] Whales that hunt at the same time share a depth at two more places (planned test, 344 pairs, held)",
  "author": "abarsegov",
  "state": "open",
- "head": "8272b79faeb6c686260c5d95626cbd1ddba01b30",
- "comments": [],
+ "head": "c9bb6a0ae27740934d201118a38bae9f3ef41c7b",
+ "comments": [
+  {
+   "id": 8023809899,
+   "created_at": "2026-12-24T06:40:52Z",
+   "updated_at": "2026-12-24T06:40:52Z",
+   "body": "Independent scoped review of `c9bb6a0ae27740934d201118a38bae9f3ef41c7b`: **no changes requested for the planned depth test.**\n\nThe plan commit `5826cfb4e` precedes the score. `elsewhere.py` and `elsewhere.csv` are unchanged from it; only the disclosed post-score note in `plan.md` changed.\n\nI replayed the planned score, `after.py` checks, the minute-4 analysis and the power comparison. All scientific values match the committed reports. I then independently rebuilt the station-level residualization, pair selection and weights, stranger adjustment and deployment-day bootstrap without importing the author module.\n\n- 667 tracks, 344 bearing-separated pairs in 70 recordings on **45 deployment-days**.\n- Plain: **0.4332298920**, whole-day bootstrap **0.272328 to 0.583949**.\n- Less strangers: **0.3722988694**, bootstrap **0.184654 to 0.535027**, 318 pairs on 43 days.\n- **34/45** deployment-days have positive within-recording products.\n- Omitting each deployment separately leaves a positive estimate and bootstrap interval in all eight cases (**0.390 to 0.539**).\n\nThe correct independent unit is **deployment + recording date**; date alone would merge different deployments. The raw unadjusted depth score is **0.9388**, so the deployment/range/bearing adjustment is essential and the small residual association should not be read as a social signal.\n\nScope: this verifies a contemporaneous within-recording depth association on reused ADEON tracks. It does not verify a directional forecast, listening, independent biological replication or a social cause. A shared prey layer, site conditions, same-day effects and movement of individuals between deployments remain plausible; Wilmington 2019-2020 remains weak as disclosed. Audio reconstruction and the post-hoc size analysis were outside this scoped check.",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2559#issuecomment-8023809899",
+   "author_association": "CONTRIBUTOR",
+   "user": "siriusfreak"
+  }
+ ],
  "reviews": [],
  "line_comments": []
 }

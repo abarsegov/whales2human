@@ -1,34 +1,66 @@
 [
  {
-  "number": 2561,
-  "title": "[NEW] After another whale's coda a clicking whale off Hawaii does not sound louder or fainter (one listener in five could be missed)",
-  "author": "kateryna-che",
+  "number": 2565,
+  "title": "[T-2565] Do hunting sperm whales pause after air-gun shots? Eleven minutes at a time",
+  "author": "lemonleks",
   "draft": true,
-  "updated_at": "2026-12-24T06:31:29Z",
+  "updated_at": "2026-12-24T06:44:48Z",
+  "branch": "research/air-gun-pause"
+ },
+ {
+  "number": 2564,
+  "title": "[NEW] Where more sperm whales hunt they click faster, in the Gulf of Mexico and off Virginia to Florida (frozen tests, two held, two not confirmed)",
+  "author": "abarsegov",
+  "draft": false,
+  "updated_at": "2026-12-24T06:39:29Z",
+  "branch": "claude/crowd-pace"
+ },
+ {
+  "number": 2563,
+  "title": "[T-2563] Do our tests pass as often as their plans promised?",
+  "author": "sergey-nechaev",
+  "draft": true,
+  "updated_at": "2026-12-24T06:46:39Z",
+  "branch": "promised-power"
+ },
+ {
+  "number": 2562,
+  "title": "[T-2562] The deeper whale’s own descent beat following its neighbour in 2018",
+  "author": "levdikpavel",
+  "draft": false,
+  "updated_at": "2026-12-24T06:39:58Z",
+  "branch": "research/descent-asymmetry"
+ },
+ {
+  "number": 2561,
+  "title": "[T-2561] After another whale's coda a clicking whale off Hawaii does not sound louder or fainter (one listener in five could be missed)",
+  "author": "kateryna-che",
+  "draft": false,
+  "updated_at": "2026-12-24T06:37:06Z",
   "branch": "claude/w2h-20261223-side-arrays"
  },
  {
   "number": 2560,
-  "title": "[NEW] In the Gulf of Mexico another whale's clicks foretell a whale's pace as well as its own do (planned test, held on new hours, too few new days)",
+  "title": "[T-2560] In the Gulf of Mexico another whale's clicks foretell a whale's pace as well as its own do (planned test, held on new hours, too few new days)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-24T06:30:30Z",
+  "updated_at": "2026-12-24T06:39:26Z",
   "branch": "claude/gulf-of-mexico-pace"
  },
  {
   "number": 2559,
-  "title": "[NEW] Whales that hunt at the same time share a depth at two more places (planned test, 344 pairs, held)",
+  "title": "[T-2559] Whales that hunt at the same time share a depth at two more places (planned test, 344 pairs, held)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-24T06:30:27Z",
+  "updated_at": "2026-12-24T06:40:52Z",
   "branch": "claude/depth-elsewhere"
  },
  {
   "number": 2558,
-  "title": "[NEW] When one sperm whale leaves the surface, no other one leaves with it (1,002 whales on their way down, frozen test, a habit of 10% excluded)",
+  "title": "[T-2558] When one sperm whale leaves the surface, no other one leaves with it (1,002 whales on their way down, frozen test, a habit of 10% excluded)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-24T06:30:23Z",
+  "updated_at": "2026-12-24T06:39:21Z",
   "branch": "claude/dive-in-step"
  },
  {
@@ -2300,7 +2332,7 @@
   "title": "[T-2272] Two faults in our ranges: four merged pages scored again, no planned verdict changes",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-24T06:21:51Z",
+  "updated_at": "2026-12-24T06:39:02Z",
   "branch": "claude/range-fix"
  },
  {
@@ -2676,7 +2708,7 @@
   "title": "[T-2184] Does an air-gun shot move a hunting whale's next click? No reaction found, pauses undecided",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-24T06:08:02Z",
+  "updated_at": "2026-12-24T06:41:48Z",
   "branch": "research/air-gun-beat"
  },
  {
@@ -2732,7 +2764,7 @@
   "title": "[T-2158] Whales that swim opposite ways hunt at a common depth too (frozen test, one site)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-24T05:05:33Z",
+  "updated_at": "2026-12-24T06:44:14Z",
   "branch": "claude/opposite-ways"
  },
  {
@@ -2748,7 +2780,7 @@
   "title": "[T-2150] Hunting whales 3 km apart are alike too, but not whales at two stations 85 km apart inside the Gulf of Maine (frozen tests)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-24T05:05:27Z",
+  "updated_at": "2026-12-24T06:44:10Z",
   "branch": "claude/shared-reach"
  },
  {
@@ -2784,28 +2816,12 @@
   "branch": "research/weber-mediterranean"
  },
  {
-  "number": 2123,
-  "title": "[T-2123] Predicting quieter movement after every call beat using more even click gaps",
-  "author": "loglapa",
-  "draft": false,
-  "updated_at": "2026-12-23T22:12:38Z",
-  "branch": "research/paired-braking-contrast"
- },
- {
   "number": 2122,
   "title": "[T-2122] Slow clicks are as common with six hunting whales around as with one (421 recordings against the hours around them, frozen test)",
   "author": "abarsegov",
   "draft": false,
   "updated_at": "2026-12-24T03:49:27Z",
   "branch": "claude/slow-click-audience"
- },
- {
-  "number": 2112,
-  "title": "[T-1711] The page links the shared list of requests instead of naming teams",
-  "author": "lemonleks",
-  "draft": false,
-  "updated_at": "2026-12-24T05:20:29Z",
-  "branch": "docs/t-1711-requests"
  },
  {
   "number": 2110,
@@ -2840,28 +2856,12 @@
   "branch": "research/movement-clocks"
  },
  {
-  "number": 2099,
-  "title": "[T-2099] Following another source’s frequency shift raised error in six of seven ADEON groups",
-  "author": "AlexandrYZ",
-  "draft": false,
-  "updated_at": "2026-12-23T11:26:03Z",
-  "branch": "feat/verified-clicks"
- },
- {
   "number": 2097,
   "title": "[T-2097] What hunting whales share lasts an hour or two, and whales heard earlier foretell the next one a little (one site)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-24T06:28:12Z",
+  "updated_at": "2026-12-24T06:39:21Z",
   "branch": "claude/adeon-moves-together"
- },
- {
-  "number": 2096,
-  "title": "[T-2096] Holding speed steady beat following the caller’s speed change after a shorter repeat",
-  "author": "loglapa",
-  "draft": false,
-  "updated_at": "2026-12-23T22:12:38Z",
-  "branch": "research/paired-speed-match"
  },
  {
   "number": 2095,
@@ -2870,38 +2870,6 @@
   "draft": true,
   "updated_at": "2026-12-24T05:01:06Z",
   "branch": "w04-order-align"
- },
- {
-  "number": 2094,
-  "title": "[T02] Eight returns in new Australian stereo audio left the pace forecast inconclusive",
-  "author": "alexalexalex333000-ctrl",
-  "draft": false,
-  "updated_at": "2026-12-23T12:11:23Z",
-  "branch": "research/stereo-spacing"
- },
- {
-  "number": 2091,
-  "title": "[T-2091] Shorter repeats raised forecast error for back-and-forth movement on all three dates",
-  "author": "loglapa",
-  "draft": false,
-  "updated_at": "2026-12-23T22:12:39Z",
-  "branch": "research/paired-recurrence"
- },
- {
-  "number": 2090,
-  "title": "[T-2090] Coda-type diversity did not improve survey-day socializing estimates",
-  "author": "hey-dmitri",
-  "draft": false,
-  "updated_at": "2026-12-24T05:38:44Z",
-  "branch": "t-pacific-day-social-context"
- },
- {
-  "number": 2088,
-  "title": "[T-2088] Quick repeats failed to predict when movement would keep the same axes better than two controls",
-  "author": "loglapa",
-  "draft": false,
-  "updated_at": "2026-12-23T22:12:38Z",
-  "branch": "research/paired-axis-memory"
  },
  {
   "number": 2087,
@@ -2918,14 +2886,6 @@
   "draft": false,
   "updated_at": "2026-12-24T04:18:54Z",
   "branch": "research/arrival-proof"
- },
- {
-  "number": 2081,
-  "title": "[T01] How completely do S01 and S19A catalogue records align?",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-24T05:52:05Z",
-  "branch": "w2h/261223-88e77542/95"
  },
  {
   "number": 2080,
@@ -3092,7 +3052,7 @@
   "title": "[T-1979] Off California, too, whales heard together click at a similar pace",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-24T03:49:00Z",
+  "updated_at": "2026-12-24T06:35:07Z",
   "branch": "claude/pacific-pace"
  },
  {
@@ -3100,7 +3060,7 @@
   "title": "[T-1978] Whales heard at one place within hours click at a similar pace, main test not confirmed",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-24T05:05:12Z",
+  "updated_at": "2026-12-24T06:35:03Z",
   "branch": "claude/adeon-click-pace"
  },
  {
@@ -3108,7 +3068,7 @@
   "title": "[T-1976] Whales that hunt off Cape Hatteras share a course too",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-24T05:05:07Z",
+  "updated_at": "2026-12-24T06:35:00Z",
   "branch": "claude/adeon-far-first-season"
  },
  {
@@ -3227,8 +3187,8 @@
   "number": 1863,
   "title": "[T-1863] Plan: does one foraging whale's click shift another's in the Gulf of Maine? Frozen, not scored",
   "author": "yesetsissenov",
-  "draft": true,
-  "updated_at": "2026-12-23T23:19:21Z",
+  "draft": false,
+  "updated_at": "2026-12-24T06:46:14Z",
   "branch": "research/aeon-coupling"
  },
  {
@@ -3244,7 +3204,7 @@
   "title": "[T-1782] Hunting whales sharing a course: not confirmed at four other sites",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-24T05:05:03Z",
+  "updated_at": "2026-12-24T06:46:30Z",
   "branch": "claude/adeon-far-bearings"
  },
  {
@@ -3324,7 +3284,7 @@
   "title": "[T-1684] 257 different codas marked in 69 stretches of the public Watkins cuts, 75 of them on tapes the Caribbean table does not list",
   "author": "yesetsissenov",
   "draft": false,
-  "updated_at": "2026-12-23T23:19:13Z",
+  "updated_at": "2026-12-24T06:42:46Z",
   "branch": "research/watkins-table"
  },
  {
