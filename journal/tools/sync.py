@@ -21,19 +21,11 @@ import settle  # noqa: E402
 
 MAIN = "https://github.com/DenisSergeevitch/whales2human"
 # branch: (pull request, branches it builds on)
-BRANCHES = {                                                                # merged and taken out: #1254 to #1257, #1522, #1523, #1613, #1614
-    "claude/adeon-far-bearings": (1782, None),
-    "claude/adeon-far-first-season": (1976, "claude/adeon-far-bearings"),
-    "claude/adeon-regular-tide": (1977, None),
-    "claude/adeon-click-pace": (1978, "claude/adeon-far-bearings"),
+BRANCHES = {                                                                # merged and taken out: #1254 to #1257, #1522, #1523, #1613, #1614, #1782, #1977, #1978, #2038, #2069, #2097, #2122, #2135
+    "claude/adeon-far-first-season": (1976, None),
     "claude/pacific-pace": (1979, None),
-    "claude/aeon-new-recorders": (2022, "claude/adeon-click-pace"),
-    "claude/slow-click-listeners": (2038, None),
-    "claude/starts-and-stops": (2069, None),
-    "claude/adeon-moves-together": (2097, None),
-    "claude/slow-click-audience": (2122, "claude/slow-click-listeners"),
-    "claude/whales-or-instruments": (2135, None),
-    "claude/shared-reach": (2150, "claude/adeon-moves-together"),
+    "claude/aeon-new-recorders": (2022, None),
+    "claude/shared-reach": (2150, None),
     "claude/opposite-ways": (2158, "claude/shared-reach"),
     "claude/gulf-course": (2233, "claude/aeon-new-recorders"),
     "claude/pace-by-day": (2273, "claude/gulf-course"),
@@ -49,6 +41,7 @@ BRANCHES = {                                                                # me
     "claude/gulf-of-mexico-pace": (2560, None),
     "claude/crowd-pace": (2564, "claude/gulf-of-mexico-pace"),
     "claude/deep-gulf-pace": (2666, "claude/gulf-of-mexico-pace"),
+    "claude/repeated-recordings": (0, None),                                # no number yet
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")

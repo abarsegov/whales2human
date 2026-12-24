@@ -24,7 +24,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   - **Whales heard at one place within hours click at a similar pace** (E035, E041, E042), for hours and not days. Two of three planned tests on ADEON held, the main one did not confirm it, and it held in each of three years at the Northeast Channel. Being heard together adds nothing to the same day. Body length, roughly measured from the clicks, does not explain all of it (E036). The same food may.
     Held again off California under a frozen plan (E037, +0.53, 0.32 to 0.74), but there much of it is that big companies of small whales click fast. Changes of pace within minutes do not go together (E007, r +0.002, -0.015 to 0.018), so whales share a level and do not follow each other.
   - Diving in step: no habit of 15 whales in 100 to leave the surface with another, 10 at the limit (E095, corrected 2026-12-24). Silences: no sign, weak test (E022, E030).
-  - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613, #1614, #1977 (E033), #2038 (slow clicks, E043, E047), #1782 (E031) and #1978 (E035), the last four on 2026-12-24. Open: #1976 (E032), #1979 (E037), #2564 (E114). #2022 (Gulf of Maine, E041, E042), #2069 (starts and stops, E045, E046). #2097 (the shared hour, E049). Opened on 2026-12-24: #2558 (diving in step, E095), #2559 (depth at two more places, E099, E101), #2560 (pace of the hour, Gulf of Mexico, E109 to E113). #2666 (hours apart at the deep recorders, E119). Nothing waits to be opened. The full list is in [open-pull-requests.md](open-pull-requests.md).
+  - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613, #1614, #1977 (E033), #2038 (slow clicks, E043, E047), #1782 (E031), #1978 (E035), #2069 (starts and stops, E045, E046), #2097 (the shared hour, E049), #2122 (slow clicks and company, E052) and #2135 (instruments, E054), the last eight on 2026-12-24. Open: #1976 (E032), #1979 (E037), #2564 (E114). #2022 (Gulf of Maine, E041, E042). Opened on 2026-12-24: #2558 (diving in step, E095), #2559 (depth at two more places, E099, E101), #2560 (pace of the hour, Gulf of Mexico, E109 to E113). #2666 (hours apart at the deep recorders, E119). To open: repeated recordings (E123). The full list is in [open-pull-requests.md](open-pull-requests.md).
   - Reactions to single clicks and pauses: none seen, but the test is blunt (E007 corrected, inconclusive). Nor do whales come nearer after a neighbour's pause (E034, inconclusive, over three seasons less than about 0.03 m/s).
   - **Slow clicks of one whale do not change what hunting whales do in the next minute** (E043, 1,047 cases, within 3 points), nor are they answered in kind. Nor do hunting whales as a group swim towards the caller or away (E047, 0.00, -0.13 to +0.13).
   - **Whales start and stop clicking independently of each other** within about 1 in 100 for the next minute (E045, E046, 33 deployments). **Nor do they change pace or loudness then** (E056, within 0.7% and 0.1 dB). The lead "one falls silent, another starts" was not confirmed.
@@ -40,7 +40,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
 - **The same male clicks at the same pace and loudness alone and in company** (E089, 8% and 2 dB excluded).
 - **Inside the Gulf of Maine** the common pace held on a second try, the common course did not (E088). Both stand at +0.30 there.
 - **In the Gulf of Mexico the pace belongs to the hour** (E109). Ten minutes ahead another whale's clicks foretell a whale's pace as well as its own do (+0.48 and +0.44, exploratory), and whales that have fallen silent foretell as well. No listening is needed for that. At Blake Escarpment a whale's own past is somewhat better.
-- **It holds for independent encounters there too, weakly** (E119): different whales up to three hours apart at five deep places, +0.15 (0.08 to 0.21), and not at other places in the same hour. It is not seen from November 2019 on.
+- **It holds for independent encounters there too, weakly** (E119): whales whose size reads differently, up to three hours apart at four deep stations, +0.15 (0.08 to 0.21), and not at other places in the same hour. It is not seen from November 2019 on. Some pairs may be one whale heard again (corrected 2026-12-24).
 - **What sets this pace is half found.** At the deep recorders about half of it is the size of the whales that come in the same hours (E119). Clock (E112), ships and air guns (E113) and the number of whales around (E114) hardly lower the likeness. Food and depth are left.
 - **Where more whales hunt they click faster** (E114): 3.2% less interval for each doubling in the Gulf of Mexico, 2.3% off Virginia to Florida, both frozen tests. Not confirmed at two places of the Gulf of Maine. Little is left within one day, so it is no reaction to company.
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
@@ -1189,6 +1189,11 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
   - A second program without shared code gives A, B and D again.
 - **For the goal:** a whale that clicked hours ago foretells the pace of another a little, 2.9% (-0.6 to 6.2) of the squared error, so nearly nothing. A claim that one whale's clicks change another's pace has to beat this.
 - Branch `claude/deep-gulf-pace` (bc3976db616), built on #2560, page `discoveries/pace-hours-apart.md`, opened as #2666.
+- **CORRECTED 2026-12-24, 16:05 UTC, two faults:**
+  - **"Different whales" was too strong** (@siriusfreak). The two halves of one train differ by more than our limit of 0.15 ms in 34%, a lone whale followed for 20 minutes in up to 38% of slices. With sure sizes only: A +0.13 (0.02 to 0.24), B +0.08 (-0.03 to 0.19). Title, row and page changed.
+  - **1,551 files of S9 repeat or may repeat recordings of 2018** (E123). Without them A +0.15 (0.08 to 0.21), B +0.12 (0.05 to 0.19), C +0.06 (0.01 to 0.10), D +0.01 (-0.02 to 0.05). No verdict changed. First score kept.
+  - Four stations carry the pairs, not five, and three of them were moved by 45 to 53 km after the first half year.
+  - 102 of 102 trains came out the same when 30 random files were read from the archive again.
 - **Summer 2018 at S1, S3 and S7** (9,298 files, read at 14:09 UTC, no vote by the plan, same weeks as the development recorder): A +0.35 and B +0.24 agree, C +0.09 (-0.01 to 0.18) does not, nor does D, +0.14 (0.01 to 0.28), which comes from S1 and S3 and is 0.00 with S6 added. On the page.
 
 ### Reviews of 2026-12-24, 08:20 UTC
@@ -1215,6 +1220,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - Together more than days apart: ratio 1.40 (0.98 to 1.97), not shown.
 - **Limit:** one hydrophone hears some kilometres. They may have met before.
 - Branch `claude/who-comes-first`, page `theories/failed/large-after-small.md`, built on #2666. **Hold until #2666 is merged,** like E120, so that the queue does not grow by results without a finding.
+- **Scored again 2026-12-24, 16:20 UTC, without the repeated files of S9** (E123), in which time runs backwards, so before and after were swapped there: +0.04 (-0.06 to +0.13), ratio 1.40 (0.98 to 2.02). Verdict unchanged. With both halves of a train within the limits of size: +0.05 (-0.06 to +0.16).
 
 ### E122 Slow clicks of males among females, deep Gulf of Mexico (2026-12-24, 14:15 UTC, supply only, **none found, closed**)
 
@@ -1235,6 +1241,22 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 ### Rows doubled by our own merges (2026-12-24, 07:20 UTC)
 
 - When a branch and the one it builds on had both changed a row, `sync.py` kept both versions. Eleven branches showed doubled rows in README, LOG or SOURCES and three pages a doubled paragraph, for about half an hour. All are repaired. `sync.py` now stops at a branch with two versions of a row.
+
+### E123 Two months of S9 in 2020 are S7 in 2018, stored again backwards (2026-12-24, 15:50 UTC, **source fix, to open**)
+
+- **How it came up:** @siriusfreak asked for the metadata of #2666. In the same folder lay a note on one disc of S9: rescued without times, times made up again, "Maybe data was recovered from a previous deployment? Do not trust data after 2020-04-02!" We had used these files.
+- **Test:** the header of a FLAC file holds the length and the MD5 of the decoded sound. Read for all 74,482 files of the 19 deployments. **1,547 pairs, all between S7 of 11 June to 23 September 2018 and S9 of 2 April to 8 June 2020,** hour by hour backwards. No other sound is stored twice. File checksums differ, so they had shown nothing.
+- **Reach:** by our search nobody else here has used these files. In ours: E119 (one pair of 3,251 in the main number) and E121. Verdicts unchanged.
+- **Lesson:** read the notes and the metadata of an archive before the sound. And look for repeats by the checksum of the sound before splitting anything by date. `check.py` does it for any FLAC folder of the bucket in minutes.
+- Branch `claude/repeated-recordings`, page `experiments/repeated-recordings.md`.
+- The archive has not been told. That is a letter to people outside, so it needs @abarsegov's word.
+
+### Reviews of 24 December, 14:30 to 16:03 UTC (answered at 16:25 UTC)
+
+- **Merged: #2069, #2097, #2122, #2135.** #1976 is approved. #1979 and #2272 would be merged as they stand, `main` is merged into both.
+- **#2022: a program of ours stopped on a missing file.** `after.py` still asked for tables that we had packed. Repaired, output the same to the byte. **Lesson:** after packing or renaming a table, run every command of the section in a fresh clone.
+- **#2666:** see the correction in E119. Denis reproduced all four results and checked six trains against the sound. It waits for #2560.
+- **#2560:** @solucas1 took back a claim of their own about the Slope recorder, nothing to do for us.
 
 ## Unresolved methodological concerns
 
