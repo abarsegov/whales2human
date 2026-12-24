@@ -1,4 +1,4 @@
-<!-- Title: [NEW] Where whales hunt now foretells how deep another whale hunts up to 45 minutes later (planned test, 634 later whales, held) -->
+<!-- WITHDRAWN before it was opened, 2026-12-24. The comparison was not new, see E104 in the journal. Do not open. -->
 Stands alone. It builds on #1257, which found that whales heard in the same minute hunt at similar depths.
 
 ## One claim
