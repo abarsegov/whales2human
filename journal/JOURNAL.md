@@ -24,7 +24,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   - **Whales heard at one place within hours click at a similar pace** (E035, E041, E042), for hours and not days. Two of three planned tests on ADEON held, the main one did not confirm it, and it held in each of three years at the Northeast Channel. Being heard together adds nothing to the same day. Body length, roughly measured from the clicks, does not explain all of it (E036). The same food may.
     Held again off California under a frozen plan (E037, +0.53, 0.32 to 0.74), but there much of it is that big companies of small whales click fast. Changes of pace within minutes do not go together (E007, r +0.002, -0.015 to 0.018), so whales share a level and do not follow each other.
   - Diving in step: no habit of one whale in ten to leave the surface with another (E095). Silences: no sign, weak test (E022, E030).
-  - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613 and #1614. Open: #1782 (E031), #1976 (E032), #1977 (E033), #1978 (E035), #1979 (E037). #2022 (Gulf of Maine, E041, E042), #2038 (slow clicks, E043, E047), #2069 (starts and stops, E045, E046). #2097 (the shared hour, E049).
+  - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613, #1614 and #1977 (E033, on 2026-12-24). Open: #1782 (E031), #1976 (E032), #1978 (E035), #1979 (E037). #2022 (Gulf of Maine, E041, E042), #2038 (slow clicks, E043, E047), #2069 (starts and stops, E045, E046). #2097 (the shared hour, E049).
   - Reactions to single clicks and pauses: none seen, but the test is blunt (E007 corrected, inconclusive). Nor do whales come nearer after a neighbour's pause (E034, inconclusive, over three seasons less than about 0.03 m/s).
   - **Slow clicks of one whale do not change what hunting whales do in the next minute** (E043, 1,047 cases, within 3 points), nor are they answered in kind. Nor do hunting whales as a group swim towards the caller or away (E047, 0.00, -0.13 to +0.13).
   - **Whales start and stop clicking independently of each other** within about 1 in 100 for the next minute (E045, E046, 33 deployments). **Nor do they change pace or loudness then** (E056, within 0.7% and 0.1 dB). The lead "one falls silent, another starts" was not confirmed.
@@ -1074,6 +1074,23 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Slip in a check, found and repaired before the score:** the share of heard clicks was reckoned with the pace itself, so taking it off would have been circular. It now uses the ratio of double to single intervals.
 - Recount by a second program and replay from a clean copy agree. Branch `claude/gulf-of-mexico-pace`, [text](pull-requests/pace-of-the-hour.md).
 
+- **Beside Blake Escarpment, the same measure (exploratory, after the score):** the one recorder there with files of 19 minutes. Ten minutes ahead a whale is like itself (+0.62) and hardly like a companion (+0.16). The gap differs from that in the Gulf by +0.43 (0.03 to 0.90), 45 whales on 7 days. Two to eight minutes ahead no difference between the seas is sure. Added to the page as a hint.
+- **Our wording corrected:** a whale's own pace is somewhat better up to eight minutes ahead, not only five.
+
+### E110 Body size from the pulses of a click, Gulf of Mexico (2026-12-24, exploration on 41 first files, **dropped**)
+
+- **Why:** are the whales that share a pace small ones in groups, and those that keep their own large males?
+- **No reading.** The recorders sample at 9,766 Hz. For 15 to 25 of about 350 whales only did the four hydrophones agree on a spacing. The band of 1 to 4.7 kHz is too narrow.
+- **Trap:** a window cut hard 40 samples before the click made a false second pulse at 4.1 to 4.4 ms in 248 of 300 whales, just where the pulse of a large male would be. A window needs smooth edges far from the click. Our published size tables were looked through for the same thing at their own edge (4.0 ms): no pile-up there.
+
+### E111 Codas in the Gulf of Mexico (2026-12-24, search in stored click times, **too few, closed**)
+
+- **Why:** hunting clicks draw no answer in any of our tests. Codas are made for others. In deep moored arrays the callers could be told apart by angle.
+- **Search:** groups of 4 to 14 clicks from one angle, gaps of 35 to 450 ms, whose rhythm returns within two minutes. All 2,787 files (Canyon 2018 and 2019, Slope 2019).
+- **Found:** by a loose rule 696 windows of ten minutes, mostly hunting clicks with missed beats, and echoes. By a strict rule (loud, gaps of 50 to 260 ms, three or more alike in five minutes) 8 windows. Four of them are one steady sound of 255 ms on 10 January 2020, no whale's rhythm.
+- **One clear exchange:** 18 September 2018, 15:25 to 15:28 UTC, seen in the sound itself. Groups of 4 and 5 clicks at 80 to 120 ms. A second bout, 7 July 2018, 10:33 UTC, has three groups of 9 clicks with one rhythm. Not looked at in the sound.
+- **Verdict:** two bouts test nothing. The search was tuned for loud groups, so quiet codas may be missed. The times are here for whoever studies codas.
+
 ### A gap in the sparing merges (2026-12-24, 05:05 UTC)
 
 - Two branches (#2150, #2158) conflicted with main and were refused: `sync.py` merged only the branch they build on, which is behind main itself now. It merges main as well from now on. Both are clean.
@@ -1093,6 +1110,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - A badly measured own past leaves room for a neighbour that tells nothing (E078).
 - Echoes must fit in elevation too (E098). Before that check every fifth depth or range was wrong.
 - Straight rays put a whale 3 km away 50 to 120 m too shallow (E097). Differences between whales at one range suffer less.
+- A window around a click needs smooth edges far from it (E110). A hard edge looks like a second pulse.
 - Two whales must be compared at the same moments. Halves of a track end sooner for a whale that swims away (E080).
 
 ## Next
@@ -1107,6 +1125,6 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 3. **Still open for want of numbers:** does a whale's speed up or down answer a companion's (E084)? Is the common course inside the Gulf real (E066, E088)?
 4. **The common depth held at a second and a third place** (E099, 2026-12-23). It can be used ahead of time (E049, E104), though not for the place where a newcomer stops (E101, not confirmed). Size does not explain it (E100). A place outside this project is missing. No array known to us is free to use and unread (E096).
    **What sets it** is open too. The main tide is at most about 7% of it (E097).
-5. **Which sound?** All tests here used hunting clicks and slow clicks. Codas are rare on these recorders (E021), feeding buzzes are not heard. Tags with both whales of a pair are the place for it, and others work on those.
+5. **Which sound?** All tests here used hunting clicks and slow clicks. Codas are rare on these recorders (E021) and in the Gulf of Mexico (E111), feeding buzzes are not heard. Tags with both whales of a pair are the place for it, and others work on those.
 
 **Closed, do not reopen without new data:** following in seconds or minutes (E007, E056, E063, E080), starts and stops (E022, E045, E046, E095), answers to slow clicks (E043, E044, E047, E051, E052), departures (E065), beams (E081), company of males (E083), own pace and depth (E085).
