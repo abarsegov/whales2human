@@ -1091,6 +1091,13 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **One clear exchange:** 18 September 2018, 15:25 to 15:28 UTC, seen in the sound itself. Groups of 4 and 5 clicks at 80 to 120 ms. A second bout, 7 July 2018, 10:33 UTC, has three groups of 9 clicks with one rhythm. Not looked at in the sound.
 - **Verdict:** two bouts test nothing. The search was tuned for loud groups, so quiet codas may be missed. The times are here for whoever studies codas.
 
+### E112 Do whales in the Gulf of Mexico click faster by day? (2026-12-24, plan 0824d23ac9 at 05:51 UTC, scored right after, **not confirmed**)
+
+- **Why:** something sets a pace for all whales of an hour there (E109). The clock is a candidate, and E070 found it in two of four regions.
+- **Rule and measure as in E070.** By day against the evening -2% (-5 to 0), 305 and 558 whales, 30 and 22 weeks. We had expected it to hold. It could find 9% in 99% of draws and 4% in 57%. So 9% is out and 4% stays open.
+- **For the goal:** with a curve of the day taken out whales heard at once are as alike as before (+0.27, +0.26). What they share is the hour and not the time of day.
+- In `claude/gulf-of-mexico-pace`. #2273 gets a line on its page once the maintainer asks for a change there, not before.
+
 ### A gap in the sparing merges (2026-12-24, 05:05 UTC)
 
 - Two branches (#2150, #2158) conflicted with main and were refused: `sync.py` merged only the branch they build on, which is behind main itself now. It merges main as well from now on. Both are clean.
