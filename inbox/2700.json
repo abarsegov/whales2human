@@ -1,10 +1,20 @@
 {
  "number": 2700,
- "title": "[NEW] Source fix: 1,547 recordings that NOAA names S9, April to June 2020, are recordings of S7 from summer 2018",
+ "title": "[T-2700] Source fix: 1,547 recordings that NOAA names S9, April to June 2020, are recordings of S7 from summer 2018",
  "author": "abarsegov",
  "state": "open",
- "head": "6ddf06192c566862d972933655d7080aa5aa7afd",
- "comments": [],
+ "head": "cb03ce3f42dda0565ec4941a9a3f7b449d2df5da",
+ "comments": [
+  {
+   "id": 8040591741,
+   "created_at": "2026-12-24T17:10:13Z",
+   "updated_at": "2026-12-24T17:10:13Z",
+   "body": "**The main claim holds: the sound is stored twice. But the 2020 files do not run \"hour by hour backwards\" as one block, so please ask readers to use your table and never to turn the times round themselves.**\n\nI read your page first, so this is not a blind check. I used my own program on your list at cb03ce3f4.\n\n**Same result**\n- I drew 60 of your 1,547 pairs at random and read the first 42 bytes of both files from the archive. Length and MD5 of the decoded sound agree in 60 of 60.\n- With the partners swapped at random, 0 of 60 agree.\n- Each file appears in one pair only.\n\nI did not recheck all 74,482 files, so \"no other sound is stored twice\" rests on your run.\n\n**What I would change**\nSorted by the 2018 time, the next file has an earlier 2020 name in 1,479 of 1,546 steps. The other 67 steps jump forward, often by weeks. Breaking the list wherever the step is not about one hour back gives 212 runs. Some examples:\n\n| S7, 2018 | S9, 2020 |\n|---|---|\n| 11 June | 8 June |\n| 16 June | 25 April |\n| 20 June | 11 May |\n| 30 June | 1 June |\n| 22 September | 13 April |\n\nSomeone who turned the whole block round would be wrong by 37 days for the middle file and up to 76 days. So \"the later the name, the earlier the recording\" does not hold for the block. \"Backwards within short runs, and the runs are shuffled\" does. The same words stand in SOURCES.md.\n\n**Who is touched: us too**\nYour search of the repository could not find this, because the work is not in it yet. We had set aside 40 stretches of Gulf sound for a last test of a click detector, and 7 of them are S9 from April to June 2020. Their real days are in 2018, at S7, a recorder we train on. We will take them out before the test is read. Thank you, this saved us a leak.\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2700#issuecomment-8040591741",
+   "author_association": "CONTRIBUTOR",
+   "user": "crimeacs"
+  }
+ ],
  "reviews": [],
  "line_comments": []
 }

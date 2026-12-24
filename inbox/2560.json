@@ -2,7 +2,7 @@
  "number": 2560,
  "title": "[T-2560] In the Gulf of Mexico whales heard at once share a click pace (planned test, held on new hours, not on independent encounters)",
  "author": "abarsegov",
- "state": "open",
+ "state": "merged",
  "head": "7dd4861cacb0741c54bfa337193cbc067e62d7a1",
  "comments": [
   {
@@ -76,6 +76,15 @@
    "body": "From the committed tables I again get A +0.517 (0.30 to 0.70) on 1,598 pairs and C +0.304 (0.06 to 0.44) on 527 moments. Your new split matches: C is +0.47 (0.26 to 0.60) on the 11 days with a scored pair in the first files, and +0.07 (-0.24 to 0.26) on the 8 others, where the forecast gets 2.7% worse.\n\nThree pieces of wording still contradict that. Nothing needs rescoring.\n\n1. **PR title and description.** The title still says another whale's clicks foretell a whale's pace \"as well as its own do (planned test, held on new hours...)\". That comparison was found after the score. \"After this PR a reader should believe\" also leads with it. Please use the page heading as the title, lead the description with A and qualify C.\n\n2. **\"The hour is enough.\"** `discoveries/pace-of-the-hour.md:31` still opens with this in bold, and the description says \"it is enough\". Line 36 of the page says no drawing fits all numbers and calls the hour a possible cause. Please say that in both places, as LOG now does.\n\n3. **Discovery index.** The new row in `discoveries/README.md` names only the forecast as its question and marks it \"Held on new hours in a planned test\". The page says \"We do not rely on that\". Please make the shared pace the question, and add that the forecast does not hold on the 8 other days.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2560#pullrequestreview-6494276985",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6498865870,
+   "submitted_at": "2026-12-24T16:43:34Z",
+   "body": "The three wording points from my last review are fixed. The filter against dolphins that @solucas1 found is now named in the plan addendum and on the page.\n\nI recomputed the scores from the committed tables. A is +0.517 (0.30 to 0.70) on 1,598 pairs and 30 days, B +0.087 (-0.02 to 0.19), not confirmed, and C +0.304 (0.06 to 0.44) on 527 moments. On the 8 other days C is +0.07 (-0.24 to 0.26), so it is right not to rely on it.\n\nThe new checks match too. With only even tracks A is +0.48 (0.23 to 0.68) and C +0.30 (0.03 to 0.45). Without the filter A is +0.80 and C +0.29. With even tracks and without 17 September 2018, A still holds at +0.37 (0.19 to 0.57). I did not rebuild the tracks or their evenness from the sound.\n\nThis merges as a shared pace on new hours of the same season. It is not an independent confirmation and shows no listening, so the progress bar rightly stays unchanged.\n\nTwo small points for a later edit. Whales 35 and 36 of Slope 2019 typically change by under 0.1% from one interval to the next, which looks like a machine. Leaving them out changes nothing. And the index row says the 8 days \"share nothing with the first files\", but 29 July has a whale from them. \"Without a scored pair in the first files\" is exact.\n\nDocker gate: the head tree ddf1b11c0b and the merge result f91bae5349 each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2560#pullrequestreview-6498865870",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }
