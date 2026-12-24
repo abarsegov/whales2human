@@ -1049,6 +1049,14 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Course, all three recorders (511 whales, 45 days): hardly.** Sideways speed of the others +0.18 (0.07 to 0.25), but only 1.2% (-1 to 2%) of the error left. Our speeds are too noisy for more: the own past takes 8%.
 - Not taken further.
 
+### E108 A second plan for the Gulf, and hunts that begin together there (2026-12-24, 03:20 UTC)
+
+- **The first test (E105) will have too few whales.** Canyon 2019: 90 whales in 889 files, against 355 in 321 files of 2018. Slope 2019, first 413 files: 22. Two whales at once on 5 days so far, the plan asks for 15. Only numbers were looked at.
+- **Not a fault of the instrument:** the four hydrophones agree on one angle as in 2018 (78% within 0.05 in sine, 70% before). The sea is 1.7 times as loud, clicks per hour are 2.7 times fewer.
+- **Second plan, `5580e92d64`, before any pace of the new hours or of 2019 was compared:** the 636 files of Canyon 2018 that were never searched, with both arrays of 2019. New hours lie between the old ones, often with the same groups. So "new hours" and "new days" get separate results, and only the second would be independent.
+- **Do hunts begin together in the Gulf?** Exploration on the first files, 2,998 pairs of first clicks: 37 per minute of lag within one minute, 29 to 42 up to eight minutes, 33 to 30 up to twenty. No sign of it. Ends the same. First clicks of a track are inexact, so only a strong habit would show. Not taken further.
+- Nobody else works on the pace there (heads of all pull requests up to #2538 checked).
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).
