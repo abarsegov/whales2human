@@ -1370,6 +1370,24 @@ Page, records and text of each are done. When the parent is merged: merge main i
 - **At the next merge of #2311 and #2388:** keep both README rows, the pace off California and the course inside the Gulf. Both are there now.
 - **#2727:** the maintainer found the same as we did, that a whale can pass for a machine there. Nothing left for us.
 
+### Reviews of 20:50 UTC (2026-12-24), two mistakes of ours
+
+- **#2150, found by the maintainer: "two whales for certain" was not certain.** The second and third test took every two rows of one recording for two whales. A whale that pauses gives two rows. With whales heard at the same time (b0f943d57ba):
+
+| | Published | Certain pairs |
+| --- | --- | --- |
+| Gulf of Maine, one recording | +0.41 (0.21 to 0.63), 452 pairs | +0.22 (-0.15 to 0.58), 208 pairs |
+| less another station | +0.38 (0.18 to 0.58), held | **+0.18 (-0.17 to 0.53), not confirmed** |
+| Off the coast, less another station | +0.36 (0.20 to 0.56) | +0.28 (0.12 to 0.48) |
+| The 84 Gulf pairs never at once and less than 12 degrees apart | | +0.80 (0.57 to 1.07) |
+
+- **Looked for the same mistake everywhere.** The programs `pace.py`, `far.py`, `heading.py` and the tables of `hour.py` ask for common time, so T-1254, T-1782, T-1976, T-1978, T-2097 and the first test of #2150 are not touched. It was in `after.py` and `again.py` of the merged T-2135: course in one recording +0.50, with certain pairs **+0.67 (0.44 to 0.93)**, no verdict changes. Corrected in #2150 too.
+- **Lesson:** two rows of one recording are two whales only if they were heard at the same time. A label in a program needs a check like a number does. And we had the right count of the same whales in #2022 and did not set the two side by side.
+- **#2719: a row of `discoveries/README.md` was lost** when main was merged by hand. Back in 5ba2fb28ed8. After every merge by hand: compare with main for removed rows. No other branch had lost one.
+- **#2311: widened intervals now in page, records and a program** (`way_width.py`), 2940e3f99b0. Inside -0.14 to 0.67, entrance -0.01 to 0.41, both together 0.06 to 0.42 (random signs p 0.075, 0.021, 0.004). The maintainer wants it pushed with the next merge of main. Until then it is on `claude/own-course-widened`, text in `pull-requests/own-course-next.md`. **When #2233 and #2310 are merged:** merge that branch and main into `claude/own-course`, put the text in the place of `own-course.md`.
+- **#2671:** the cut tracks as a small table for @solucas1, `judged.csv` in `claude/turned-whale` (35b4dedfeae).
+- **#2273, #2325, #2331, #2388, #2389:** no open point, they wait for their parents.
+
 ### E123, end: ADEON and AEON are clean (2026-12-24, 20:41 UTC, all 3,674,458 files read)
 
 - **No recording passes for another place or time.** Nothing of ours has to be scored again. The numbers of 20:15 below did not change with the last folders.
