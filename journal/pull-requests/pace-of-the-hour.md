@@ -22,10 +22,11 @@ One README row is added. The progress bar is unchanged.
 | Others foretell a whale's pace 15 minutes ahead beside its own past | **+0.30 (0.06 to 0.44)**, 7.5% of the squared error | held |
 | The first plan, season of 2019 to 2020 only | 5 days with two whales at once, 15 needed | no verdict |
 
-- **After the score:** ten minutes ahead a companion's present pace gives +0.48 (0.18 to 0.68), the whale's own +0.44 (0.13 to 0.67). Difference -0.04 (-0.12 to 0.05), 140 whales on 19 days. Five minutes ahead its own is better by 0.10 (0.03 to 0.23).
+- **After the score:** ten minutes ahead a companion's present pace gives +0.48 (0.18 to 0.68), the whale's own +0.44 (0.13 to 0.67). Difference -0.04 (-0.12 to 0.05), 140 whales on 19 days. Up to eight minutes ahead its own is somewhat better, by 0.10 (0.03 to 0.23) after five.
 - **Strongest rival, a shared hour: it is enough.** Whales that had fallen silent before this one was heard foretell as well, +0.59 (0.18 to 0.78). Whales that hunt one after the other are as alike as whales heard at once for about an hour. Paces drawn with a pace of the hour and nobody minding another give the same forecast.
 - **Tried to break it:** whales swapped where their angles cross, echoes, clicks lost in noise, the heaviest days, odd paces.
 - **Weakest point:** new hours are not new encounters. The files lie between those that shaped the question, partly with the same groups on the same days. The independent days are 12, too few for a vote.
+- **Another sea, exploratory:** off Blake Escarpment a whale ten minutes later is like itself (+0.62) and hardly like a companion (+0.16). The gap differs from that in the Gulf of Mexico by 0.43 (0.03 to 0.90), 45 whales on 7 days only.
 - **Not shown:** that a whale attends to another. Why large males at the entrance of the Gulf of Maine keep a pace of their own (#2310) and these whales do not.
 - **What would refute it:** a season with 15 days or more in which a whale's own pace ten minutes before is closer to its next one than a companion's by 0.2 or more, bounds above 0.
 - **Sources:** S1812G in SOURCES.md, 2,787 files of three deployments, size and MD5 of each listed. @ponikarovskii pointed the project to these arrays in #1062.
