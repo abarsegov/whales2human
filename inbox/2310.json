@@ -69,6 +69,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2310#pullrequestreview-6497374207",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6498801226,
+   "submitted_at": "2026-12-24T16:37:04Z",
+   "body": "#1782 and #1978 are merged and no longer show in the diff, so two of the three open points are gone. The analysis tables in `experiments/who` and the page `discoveries/own-pace.md` have not changed since my last review.\n\nI ran the scores again at this commit and they match: known again +21.4 points (16 to 28), a whale's own earlier pace alone +0.67 (0.55 to 0.76), another whale alone +0.252 (0.02 to 0.45, 488 whales), and next to the own past -0.053 (-0.21 to 0.16, 144 whales). Inside the Gulf another whale alone gives -0.084 (-0.36 to 0.21), so rule 2 fails there, as you say. The records and the unchanged progress bar are right.\n\nOne thing remains, and it is only the order of merging. The branch still contains #2022, which is open. Merging this PR now would also publish `experiments/aeon`, `discoveries/shared-pace-north.md`, the new README text on shared pace and the record entries of #2022 before that PR is decided. The repair of `experiments/aeon/after.py` that I asked for there has arrived here too, and it will be judged in #2022.\n\nOnce #2022 is merged, please merge `main` here, so that the diff shows only T-2310. I have no request on T-2310 itself, and nothing is needed from you on this PR before then.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2310#pullrequestreview-6498801226",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

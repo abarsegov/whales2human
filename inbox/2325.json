@@ -69,6 +69,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2325#pullrequestreview-6497375643",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6498802729,
+   "submitted_at": "2026-12-24T16:37:13Z",
+   "body": "The result still holds, and I have no open point on T-2325 itself. Its page, plans, programs and tables are unchanged since my last review.\n\nI repeated the scores from your tables at this commit. Front and rear give -0.002 (-0.06 to +0.06), 745 pairs on 123 days. The newcomer gives about +0.02 (-0.06 to +0.07), 1,020 pairs on 128 days. The dives give +0.06 (-0.12 to +0.38), 296 pair-minutes on 20 station-days. With every day alike, 15% stays possible in both pace tests, as the page says. The records are right, and so is the unchanged progress bar.\n\n#1782 and #1978 are merged now and no longer appear in this diff. One blocker is left: the branch still contains #2022, #2233 and #2273, which are all open. Merging it now would publish `discoveries/shared-pace-north.md`, `discoveries/gulf-course.md` and `discoveries/pace-by-day.md`, one changed README row and two new ones before those PRs are decided.\n\nThe only analysis file that changed since my last review is `experiments/aeon/after.py`, which belongs to #2022. I will judge that repair there.\n\nOnce the three are merged, please merge `main` here so that the diff shows only T-2325. No new scoring is needed, and there is no need to keep merging `main` until then.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2325#pullrequestreview-6498802729",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

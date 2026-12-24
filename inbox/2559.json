@@ -2,7 +2,7 @@
  "number": 2559,
  "title": "[T-2559] Whales that hunt at the same time share a depth at two more places (planned test, 344 pairs, held)",
  "author": "abarsegov",
- "state": "open",
+ "state": "merged",
  "head": "6766315fdc560afd6f0e68e0a7de51795bf6fb2f",
  "comments": [
   {
@@ -15,6 +15,16 @@
    "user": "siriusfreak"
   }
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6498852047,
+   "submitted_at": "2026-12-24T16:42:02Z",
+   "body": "This revision (6766315) only merges current main into the revision I verified (250d31c). Every plan, analysis and result file is byte-identical to that revision, and the DISCOVERY_REVIEWS.md, LOG.md and SOURCES.md entries are the same lines, now sitting alongside the rows added since.\n\nI recomputed the planned test from the committed table of 667 whales with a separate program. The two correlations match: +0.433 (0.273 to 0.593) on 344 pairs and 45 deployment-days, and +0.372 (0.192 to 0.538) after taking off other whales at the same spot. Grouping by calendar date changes little. The plan, code and table were committed before the score and only the disclosed note was added later.\n\nWithout the echo filter, which still sits in #2272, both comparisons stay above zero: +0.34 (0.17 to 0.50) and +0.26 (0.05 to 0.45). In the few recordings I could check against the audio, the expected surface-echo delay stood out for 11 of 19 whales.\n\nThe two failed predictions are reported correctly. I get +0.128 (-0.03 to 0.54) for the change with distance, and a newcomer slope of +0.17 with an interval that includes zero. In the exploratory size comparison, another whale's depth removes about 32% of the squared error and own size about 6%, close to your figures.\n\nOne limit for the next test, found after the score: at the new sites the likeness comes mostly from whales at similar ranges. For the 105 pairs whose ranges differ by 500 m or more it is +0.16 (0.01 to 0.36), and +0.03 (-0.14 to 0.22) less strangers. Blake Escarpment does not show this drop. The sample is small, so it does not overturn the planned result.\n\nThe page claims a shared situation, not listening, so the progress bar rightly stays put.\n\nDocker gate: the head tree 8869441c74 and the merge result 8f8246b7d9 each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2559#pullrequestreview-6498852047",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }

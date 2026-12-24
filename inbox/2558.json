@@ -2,7 +2,7 @@
  "number": 2558,
  "title": "[T-2558] Sperm whales are not shown to leave the surface together (1,002 whales on their way down, frozen test, a habit of 15% excluded, 10% at the limit)",
  "author": "abarsegov",
- "state": "open",
+ "state": "merged",
  "head": "b4119365b054f7fb68f82b549988381dad217949",
  "comments": [
   {
@@ -58,6 +58,15 @@
    "body": "Both points from the last review are resolved, and the numbers hold. I recomputed them from the committed tables with my own code: 136 near pairs against 160.0, score -2.40 (-6.7 to +2.8 with my draws). Without the eight shared dates it is -2.58 (-7.2 to +3.2), with 97 pairs against 118.6. A habit of 10% then adds about 3.4 and one of 15% about 5.5, so \"15% excluded, 10% open\" is right.\n\nThe new follower table gives 57% and 40% noticed at 8 kHz, 47% and 49% at 16 kHz, as stated. I read that table as committed and did not repeat the planting from audio. The tide correction also reproduces: +30 m (3 to 57) becomes +22 m (-6 to 50). So does the note on T-1523: 11 pairs against 11.2.\n\nOne thing is left. The replay does not run as documented. `experiments/README.md`, \"Diving in step\", asks for Python 3.11, and the page as a whole promises 3.11 or newer. `experiments/dive-step/kinds.py` line 107 puts double quotes inside a double-quoted f-string (`{\", \".join(...)}`), which Python accepts only from 3.12. On 3.11 the file stops with a SyntaxError, so neither `kinds.py power` nor `kinds.py days` starts. Those two commands produce the 15% and 10% verdicts that the title now rests on.\n\nPlease build the joined string before the print, or use single quotes inside it, and confirm that both commands run on 3.11. No number or wording needs to change.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2558#pullrequestreview-6496346571",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6498822679,
+   "submitted_at": "2026-12-24T16:39:10Z",
+   "body": "The last open point is resolved. `kinds.py` line 107 now uses single quotes inside the f-string, and the file parses on Python 3.11. That line is the only change since the previous review. I checked the syntax and did not run the program itself.\n\nI recomputed the main numbers from the committed tables with my own code. The planned score is -2.40 for 100 whales (-6.5 to +2.5 with my draws): 136 pairs within three minutes against 160.0 by chance, from 379 pairs and 1,002 tracks. Without the eight shared dates it is -2.58 (-7.0 to +3.3), 97 pairs against 118.6. In my own smaller simulation a habit of 15% adds about 5 and one of 10% between 3 and 4, which supports \"15% excluded, 10% open\".\n\nThe tide correction holds as well: +30 m (3 to 57) becomes +22 m (-6 to 50) without the shared dates, so calling that theory open again is right.\n\nThe limits are stated on the page: 5% stays open, companions within 8 degrees are not counted, 93% of the pairs come from one site, and the recordings had been used before. The tracks and the planted followers were checked from the committed tables, not rebuilt from audio. This is a sound negative result. No discovery changes and the progress bar rightly stays where it is.\n\nDocker gate: the head tree a28cbc487e and the merge result 57ed7def84 each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2558#pullrequestreview-6498822679",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }
