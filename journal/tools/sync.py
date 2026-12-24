@@ -64,11 +64,40 @@ def git(where, *a, check=True):
     return r
 
 
+def by_row(ours, base, main):
+    """rows of the discovery table, merged one by one and inside a row word by word. None if that is not possible"""
+    key = lambda x: (re.search(r"\]\(((?:discoveries|theories)/[^)]*)\)", x) or [None, None])[1]
+    if not all(x.startswith("| ") and key(x) for x in ours + base + main):
+        return None
+    A, B, C = ({key(x): x for x in v} for v in (ours, base, main))
+    out = []
+    for k in [*C, *[k for k in A if k not in C]]:
+        a, b, c = A.get(k), B.get(k), C.get(k)
+        if b is not None and (a is None or c is None):
+            return None                                                    # a row was removed on one side
+        if a is not None and c is not None and a != c and a != b and c != b:
+            if b is None:
+                return None
+            with tempfile.TemporaryDirectory() as d:
+                f = [Path(d) / n for n in "abc"]
+                for q, x in zip(f, (a, b, c)):
+                    q.write_text("\n".join(re.split(r"(?<= )", x)) + "\n")
+                r = subprocess.run(["git", "merge-file", "-p", *map(str, f)], capture_output=True, text=True)
+            if r.returncode:
+                return None                                                # both changed the same words
+            out.append(r.stdout.replace("\n", ""))
+        else:
+            out.append(c if a is None or a == b else a)
+    return out
+
+
 def union(where, name):
     trouble = []
 
     def solve(m):
         ours, base, main = (m.group(k).split("\n")[:-1] for k in (1, 2, 3))
+        if name == "README.md" and (rows := by_row(ours, base, main)) is not None:
+            return "\n".join(rows) + "\n"
         gone = [x for x in base if x.strip() and x not in ours]
         both = [x for x in gone if x not in main]                           # changed on both sides, fine only if the change is the same
         same = [x for x in ours if len(x) > 60 and x in main and x not in base]     # short lines such as code fences may repeat
