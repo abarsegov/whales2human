@@ -1,9 +1,9 @@
-<!-- Title: [NEW] In the Gulf of Mexico another whale's clicks foretell a whale's pace as well as its own do (planned test, held on new hours, too few new days) -->
+<!-- Title: [T-2560] In the Gulf of Mexico another whale's clicks foretell a whale's pace as well as its own do (planned test, held on new hours, too few new days) -->
 Stands alone. It takes the shared click pace of #1978, #1979 and #2022 to a fourth region and for the first time through whole hunts.
 
 ## One claim
 
-- **ID:** NEW. Related: #1978, #2022, #2310.
+- **ID:** T-2560. Related: #1978, #2022, #2310.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code froze four plans, counted the whales, showed the power, scored each plan once, and tried to break it. A second program that shares no code gives the same numbers, but it is by the same agent. No second person has checked it.
 - **Type:** planned test on new hours of a known season. The comparison in the title was found after the score.

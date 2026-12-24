@@ -1,9 +1,9 @@
-<!-- Title: [NEW] Whales that hunt at the same time share a depth at two more places (planned test, 344 pairs, held) -->
+<!-- Title: [T-2559] Whales that hunt at the same time share a depth at two more places (planned test, 344 pairs, held) -->
 Stands alone. It carries #1257 to two new places.
 
 ## One claim
 
-- **ID:** NEW. Parent: T-1257.
+- **ID:** T-2559. Parent: T-1257.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code froze the plan, showed beforehand that the numbers are enough, scored it once and tried to break it. No second person has checked it.
 - **Type:** planned test of a known finding at other places. The recordings had served other questions, but whales of one recording were never compared in depth off Wilmington, and only over 33 pair-minutes at Savannah Deep.

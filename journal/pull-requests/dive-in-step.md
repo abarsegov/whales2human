@@ -1,9 +1,9 @@
-<!-- Title: [NEW] When one sperm whale leaves the surface, no other one leaves with it (1,002 whales on their way down, frozen test, a habit of 10% excluded) -->
+<!-- Title: [T-2558] When one sperm whale leaves the surface, no other one leaves with it (1,002 whales on their way down, frozen test, a habit of 10% excluded) -->
 Stands alone. It settles what #1523 left open.
 
 ## One claim
 
-- **ID:** NEW. Parent: T-1523.
+- **ID:** T-2558. Parent: T-1523.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code froze the plan, checked its power with the answer hidden, scored it once and tried to break it. No second person has checked it.
 - **Type:** planned test, a failed prediction. T-1523 had used the same recordings with its own starts, so the whales are not new. The measure is.
