@@ -1185,6 +1185,14 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **#2564, recount by the same:** the same numbers, one label corrected. **#1782, @YevgeniyMovsesov:** the control with strangers rebuilt from 912 recordings, it fails there too.
 - main changed a discovery row that #2272 changes as well, and the order of the rows. `sync.py` now merges the table row by row and word by word.
 
+### E120 Do newcomers take up the pace of the whale already heard? Gulf of Mexico (2026-12-24, plan c1a7f6a5b at 08:52 UTC, **not shown, 10% excluded**)
+
+- **How it came up:** the review of #2325 asked for both ways to weigh days alike. One gave +0.11 (0.02 to 0.19) for newcomers in the Atlantic. A hint, one of four readings.
+- **Test:** the tables of #2560, where recording never stopped and nobody had looked at who came first. 655 newcomers on 32 days. **-0.02 (-0.07 to +0.02)**, the hinted reading -0.09 (-0.19 to 0.00). 10% would have been seen in 96% of tries.
+- **New control:** the same newcomers with whales that had fallen silent up to two hours before, moved in time as if they clicked now. Heard now less silent +0.02 (-0.03 to +0.06). Use this control in every later test in which one whale seems to answer another.
+- Branch `claude/newcomers-gulf`, page `theories/failed/newcomer-pace.md`. **Hold until #2560 is merged**, then add the records and open it.
+- **Listener tests so far, all without an answer:** starts, stops, pauses, slow clicks, whale ahead or behind, newcomers (two oceans), company against alone.
+
 ### Reviews of 2026-12-24, 08:37 UTC, answered at 08:47 UTC
 
 - **#2560: the forecast is not reliable.** @DenisSergeevitch split its days: +0.47 on 11 days with a pair in the first files, +0.07 (-0.23 to 0.25) on 8 others. We get the same. Our own split by days with any whale of the first files had given +0.12 and we had not drawn the conclusion. The title now carries only the shared pace. **Lesson:** a "new hours" test needs its verdict on the days that share nothing with the development, planned as the main score.
