@@ -1220,7 +1220,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - Together more than days apart: ratio 1.40 (0.98 to 1.97), not shown.
 - **Limit:** one hydrophone hears some kilometres. They may have met before.
 - Branch `claude/who-comes-first`, page `theories/failed/large-after-small.md`, built on #2666. **Hold until #2666 is merged,** like E120, so that the queue does not grow by results without a finding.
-- **Scored again 2026-12-24, 16:20 UTC, without the repeated files of S9** (E123), in which time runs backwards, so before and after were swapped there: +0.04 (-0.06 to +0.13), ratio 1.40 (0.98 to 2.02). Verdict unchanged. With both halves of a train within the limits of size: +0.05 (-0.06 to +0.16).
+- **Scored again 2026-12-24, 16:09 UTC, without the repeated files of S9** (E123), in which time runs backwards, so before and after were swapped there: +0.04 (-0.06 to +0.13), ratio 1.40 (0.98 to 2.02). Verdict unchanged. With both halves of a train within the limits of size: +0.05 (-0.06 to +0.16).
 
 ### E122 Slow clicks of males among females, deep Gulf of Mexico (2026-12-24, 14:15 UTC, supply only, **none found, closed**)
 
@@ -1251,7 +1251,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - Branch `claude/repeated-recordings`, page `experiments/repeated-recordings.md`.
 - The archive has not been told. That is a letter to people outside, so it needs @abarsegov's word.
 
-### Reviews of 24 December, 14:30 to 16:03 UTC (answered at 16:25 UTC)
+### Reviews of 24 December, 14:30 to 16:03 UTC (answered at 16:10 UTC)
 
 - **Merged: #2069, #2097, #2122, #2135.** #1976 is approved. #1979 and #2272 would be merged as they stand, `main` is merged into both.
 - **#2022: a program of ours stopped on a missing file.** `after.py` still asked for tables that we had packed. Repaired, output the same to the byte. **Lesson:** after packing or renaming a table, run every command of the section in a fresh clone.
