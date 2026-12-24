@@ -1289,6 +1289,16 @@ Nineteen reviews by @DenisSergeevitch. Every number was recomputed and agrees. M
 - **#2158:** every number reproduced by @DenisSergeevitch with separate code, no open point, waits only for #2097 and #2150. Nothing to answer.
 - #2666 opened by the local session.
 
+### Reviews of 24 December, 14:20 UTC (read at 14:40 UTC)
+
+Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hatteras and at the first test of #1782 also from the sound with a detector of their own. Eleven pull requests have no open request and **wait only for the order of merging: #1782 first**, then #1978, #2022, #2233 and so on. No pushes are wanted there before that.
+
+- **#2564, corrected:** dolphins are shown for the Gulf of Mexico only. Off Virginia to Florida the uneven share grows with company, 8% to 27%, as mixed-up clicks would.
+- **#1976, corrected:** a fixed route is judged by whales more than 240 hours apart.
+- **To do when #1782 is merged:** in `theories/failed/shared-course-elsewhere.md` and its LOG row replace "unread" by "not yet scored for drift", in the branch of #1978.
+- **Lesson:** a cause shown at one place is not shown at another, though the same measure flags the tracks.
+- #1062: @mussolene has asked for the Gulf of Alaska and Saya de Malha data. Do not ask again.
+
 ## Next
 
 *Rewritten on 2026-12-23, 21:15 UTC. The old list is in the history of this file.*
