@@ -24,7 +24,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   - **Whales heard at one place within hours click at a similar pace** (E035, E041, E042), for hours and not days. Two of three planned tests on ADEON held, the main one did not confirm it, and it held in each of three years at the Northeast Channel. Being heard together adds nothing to the same day. Body length, roughly measured from the clicks, does not explain all of it (E036). The same food may.
     Held again off California under a frozen plan (E037, +0.53, 0.32 to 0.74), but there much of it is that big companies of small whales click fast. Changes of pace within minutes do not go together (E007, r +0.002, -0.015 to 0.018), so whales share a level and do not follow each other.
   - Diving in step: no habit of 15 whales in 100 to leave the surface with another, 10 at the limit (E095, corrected 2026-12-24). Silences: no sign, weak test (E022, E030).
-  - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613, #1614, #1977 (E033) and #2038 (slow clicks, E043, E047), the last two on 2026-12-24. Open: #1782 (E031), #1976 (E032), #1978 (E035), #1979 (E037), #2564 (E114). #2022 (Gulf of Maine, E041, E042), #2069 (starts and stops, E045, E046). #2097 (the shared hour, E049). Opened on 2026-12-24: #2558 (diving in step, E095), #2559 (depth at two more places, E099, E101), #2560 (pace of the hour, Gulf of Mexico, E109 to E113). To open: `claude/crowd-pace` (E114). The full list is in [open-pull-requests.md](open-pull-requests.md).
+  - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613, #1614, #1977 (E033) and #2038 (slow clicks, E043, E047), the last two on 2026-12-24. Open: #1782 (E031), #1976 (E032), #1978 (E035), #1979 (E037), #2564 (E114). #2022 (Gulf of Maine, E041, E042), #2069 (starts and stops, E045, E046). #2097 (the shared hour, E049). Opened on 2026-12-24: #2558 (diving in step, E095), #2559 (depth at two more places, E099, E101), #2560 (pace of the hour, Gulf of Mexico, E109 to E113). To open: `claude/deep-gulf-pace` (E119). The full list is in [open-pull-requests.md](open-pull-requests.md).
   - Reactions to single clicks and pauses: none seen, but the test is blunt (E007 corrected, inconclusive). Nor do whales come nearer after a neighbour's pause (E034, inconclusive, over three seasons less than about 0.03 m/s).
   - **Slow clicks of one whale do not change what hunting whales do in the next minute** (E043, 1,047 cases, within 3 points), nor are they answered in kind. Nor do hunting whales as a group swim towards the caller or away (E047, 0.00, -0.13 to +0.13).
   - **Whales start and stop clicking independently of each other** within about 1 in 100 for the next minute (E045, E046, 33 deployments). **Nor do they change pace or loudness then** (E056, within 0.7% and 0.1 dB). The lead "one falls silent, another starts" was not confirmed.
@@ -40,7 +40,8 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
 - **The same male clicks at the same pace and loudness alone and in company** (E089, 8% and 2 dB excluded).
 - **Inside the Gulf of Maine** the common pace held on a second try, the common course did not (E088). Both stand at +0.30 there.
 - **In the Gulf of Mexico the pace belongs to the hour** (E109). Ten minutes ahead another whale's clicks foretell a whale's pace as well as its own do (+0.48 and +0.44, exploratory), and whales that have fallen silent foretell as well. No listening is needed for that. At Blake Escarpment a whale's own past is somewhat better.
-- **What sets this pace is not found.** Clock (E112), ships and air guns (E113) and the number of whales around (E114) hardly lower the likeness. Food and depth are left.
+- **It holds for independent encounters there too, weakly** (E119): different whales up to three hours apart at five deep places, +0.15 (0.08 to 0.21), and not at other places in the same hour. It is not seen from November 2019 on.
+- **What sets this pace is half found.** At the deep recorders about half of it is the size of the whales that come in the same hours (E119). Clock (E112), ships and air guns (E113) and the number of whales around (E114) hardly lower the likeness. Food and depth are left.
 - **Where more whales hunt they click faster** (E114): 3.2% less interval for each doubling in the Gulf of Mexico, 2.3% off Virginia to Florida, both frozen tests. Not confirmed at two places of the Gulf of Maine. Little is left within one day, so it is no reaction to company.
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
 
@@ -1172,13 +1173,23 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Lesson:** draw days that differ in how alike their whales are. The real error was 0.048, the planned one 0.035.
 - Not a finding and no new recordings, so no pull request. Branch `claude/moment-or-hour` (fce74d645f7), told on #2097.
 
-### E119 Different whales, hours apart, at five deep places of the Gulf of Mexico (2026-12-24, plan c507ffd666 at 08:29 UTC, **reading the test recorders**)
+### E119 Different whales, hours apart, at five deep places of the Gulf of Mexico (2026-12-24, plan c507ffd666 at 08:29 UTC, scored 13:28 UTC, **all four predictions held, weak, new PR**)
 
 - **How it came up:** a sweep of the NOAA archive for several synchronous recorders. The new moorings off New England (BOEM-LGL 2023) lie 30 km apart in 55 m of water, no sperm whales. But the Rockhoppers of the Gulf (19 deployments, 77,000 hours, 197 kHz, one hydrophone) had been read for codas at one place only.
 - **What they give that the arrays cannot:** independent encounters over two years at five places, and the size of a whale from the pulses of its click. Both are the gaps of E109 and E110.
 - **Development, S6, summer 2018:** the likeness of pace is there again: +0.18 one hour apart, 0 after six hours. Whales of different spacing are as alike as whales of like spacing. Large ones (4.4 ms or more) click every 0.62 s, the others every 0.47 s.
 - **Limits known before the test:** one hydrophone cannot part whales in a crowd. A planted whale is found with a wrong pace in 10 to 40% of tries. So nothing is asked about whales heard at once.
-- Branch `claude/deep-gulf-pace`, built on #2560.
+- **Read:** fourteen deployments that nobody here had used, S1, S3, S6, S7 and S9, November 2018 to June 2020, 60,539 files, no read errors. Counts and power public in ea401d848f, seconds before the one score.
+- **Held, all four:** different whales 0.5 to 3.1 hours apart are alike by **+0.15 (0.08 to 0.21)**, 3,251 pairs in 194 weeks. More than whales 1 to 3 days apart by +0.11 (0.04 to 0.19). Without size and listening conditions +0.06 (0.02 to 0.11). Other places in the same hour +0.01 (-0.02 to 0.05).
+- **Tried to break it (after the score):**
+  - **Size is about half of it:** without it +0.08 (0.03 to 0.13). Whales of one size come in the same hours, and large ones click more slowly.
+  - With everything taken out, hours are no longer surely better than days, +0.02 (-0.03 to 0.07).
+  - **November 2019 to June 2020 shows nothing,** +0.01 (-0.07 to 0.12), against +0.17 before. Not explained by size, pace or number of clicks.
+  - Clock, single weeks, single places, one whale taken for two, uneven trains: none of them carries it. Purer trains are more alike, +0.29.
+  - A second program without shared code gives A, B and D again.
+- **For the goal:** a whale that clicked hours ago foretells the pace of another a little, 2.9% (-0.6 to 6.2) of the squared error, so nearly nothing. A claim that one whale's clicks change another's pace has to beat this.
+- Branch `claude/deep-gulf-pace` (bc3976db616), built on #2560, page `discoveries/pace-hours-apart.md`, waiting for the local session to open it.
+- **Left out of the page so far:** three deployments of summer 2018 (S1, S3, S7), still being read. By the plan they have no vote, because they share weeks with the development recorder.
 
 ### Reviews of 2026-12-24, 08:20 UTC
 
