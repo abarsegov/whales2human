@@ -1216,7 +1216,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Limit:** one hydrophone hears some kilometres. They may have met before.
 - Branch `claude/who-comes-first`, page `theories/failed/large-after-small.md`, built on #2666. **Hold until #2666 is merged,** like E120, so that the queue does not grow by results without a finding.
 
-### E122 Slow clicks of males among females, deep Gulf of Mexico (2026-12-24, 14:20 UTC, supply only, **none found, closed**)
+### E122 Slow clicks of males among females, deep Gulf of Mexico (2026-12-24, 14:15 UTC, supply only, **none found, closed**)
 
 - **Why:** all our tests of slow clicks (E043, E044, E047, E051, E052) come from places with few females. The Gulf has them.
 - **Looked for** a steady rhythm of one click in 4 to 9 s in all 72,901 readings. 93 hours have twelve or more such clicks in a row, 1 by chance. They are slow ordinary clicks or **machines**: exactly 6.00 s on the days a recorder was laid or lifted, exactly 4.00 and 4.50 s at S1, S3 and S9 from May to August 2019.
