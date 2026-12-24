@@ -11,6 +11,11 @@ def factor(w,runs=1500,draws=800):
             v=e*np.sqrt(kind+(1-kind)*inv/inv.mean()); m=v@w/w.sum(); q=np.percentile(v@K.T,[2.5,97.5],axis=1)
             r=np.where(m>0,m/np.maximum(m-q[0],1e-12),-m/np.maximum(q[1]-m,1e-12)); worst=max(worst,np.quantile(r,.95))
     return worst
+def flip(N,reps=200000):
+    """two-sided p if the sum of every unit is as likely to lie on the other side of 0. No interval, no made-up worlds"""
+    g,c,s=np.random.default_rng(0),0,abs(N.sum())-1e-12
+    for _ in range(reps//10000): c+=(abs(g.choice([-1.,1.],(10000,len(N)))@N)>=s).sum()
+    return c/reps
 seen={}
 def report(N,M,lo,hi):
     N,M=np.asarray(N,float),np.asarray(M,float); k=M>0; N,M=N[k],M[k]
@@ -18,7 +23,7 @@ def report(N,M,lo,hi):
     key=(round(N.sum(),6),round(M.sum(),6))
     if key in seen: return
     seen[key]=1; s=N.sum()/M.sum(); f=factor(M)
-    a,b=s-f*(s-lo),s+f*(hi-s); print(f"      [eff] {s:+.3f} ({lo:+.3f} to {hi:+.3f}); {len(M)} units worth {M.sum()**2/(M**2).sum():.1f}; x{f:.2f}: ({a:+.3f} to {b:+.3f}){'   <-- no longer clear of 0' if lo*hi>0 and a*b<=0 else ''}",flush=True)
+    a,b=s-f*(s-lo),s+f*(hi-s); print(f"      [eff] {s:+.3f} ({lo:+.3f} to {hi:+.3f}); {len(M)} units worth {M.sum()**2/(M**2).sum():.1f}; x{f:.2f}: ({a:+.3f} to {b:+.3f}); random signs p {flip(N):.4f}{'   <-- no longer clear of 0' if lo*hi>0 and a*b<=0 else ''}",flush=True)
 if __name__=='__main__':
     folder,mod,fun,kind,script,*args=sys.argv[1:]; os.chdir(folder); sys.path.insert(0,folder); m=importlib.import_module(mod); old=getattr(m,fun)
     if kind=='interval':

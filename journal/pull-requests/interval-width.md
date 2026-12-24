@@ -1,4 +1,4 @@
-<!-- Title: [NEW] Our intervals are too narrow where few days count: two merged planned results come down to the edge of 0 -->
+<!-- Title: [NEW] Our intervals are too narrow where few days count: two merged planned results are weaker than we said, not gone -->
 Builds on #2272 (merged first). New here: `experiments/interval-width/`.
 
 ## One claim
@@ -7,7 +7,7 @@ Builds on #2272 (merged first). New here: `experiments/interval-width/`.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code wrote the rule of #2716 anew, ran it over our merged planned results away from Blake Escarpment, and tested it on fresh made-up worlds.
 - **Type:** correction of our own intervals, made after all scores. No new recordings, no new claim about whales.
-- **After this PR a reader should believe:** the common course off Hatteras and one of the two held tests of the common click pace are weaker than their intervals said. The other planned results stand.
+- **After this PR a reader should believe:** the common course off Hatteras and one of the two held tests of the common click pace are weaker than their intervals said, and not gone. The other planned results stand.
 
 Two README rows are qualified. The progress bar is unchanged.
 
@@ -24,12 +24,14 @@ We draw whole days again and take the middle 95%. When few days carry the weight
 | Pace in the Gulf of Mexico (#2560) | +0.52 (0.30 to 0.69) | 30, 12.2 | 0.21 to 0.76 |
 | Down or up together, Blake Escarpment (#2097) | +0.17 (0.07 to 0.32) | 45, 15.8 | 0.03 to 0.38 |
 
-- **What still speaks for the two weak ones:** 12 of 15 days are above 0 in both, and both beat whales of other days (p 0.0005). With every day alike the course stays clear, +0.59 (0.06 to 1.03).
+- **Without an interval both still differ from 0.** When the sum of every day gets a random sign, p is 0.013 for the course and 0.030 for the pace (two-sided). For all the others that held it is 0.002 or less. Asked after seeing the table.
+- **For the pace @cheack had asked first,** in #2721, with made-up whales: unrelated ones reach +0.63 in 1.2% of the worst worlds. The ways disagree by a hair about 0 and agree that the result is weak.
+- **Also for the two:** 12 of 15 days are above 0 in both, and both beat whales of other days (p 0.0005).
 - **The verdicts by the plans stand.** They named the drawn interval.
 - **Weakest point:** the worst of six made-up kinds is a cautious choice, and real days may differ in other ways. Groups that stay for days are not covered.
 - **Not covered:** forecasts from fitted slopes, and our open pull requests. The affected one, #2311, has a comment of its own.
 - **Sources:** SADEON and S1812G in SOURCES.md. Published tables only.
-- **Replay:** `python3 width.py` in `experiments/interval-width`, three minutes, numpy.
+- **Replay:** `python3 width.py` in `experiments/interval-width`, three minutes, numpy. `--flip` for the random signs.
 
 ## Before requesting review
 
