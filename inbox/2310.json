@@ -60,6 +60,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2310#pullrequestreview-6494272879",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6497374207,
+   "submitted_at": "2026-12-24T14:20:07Z",
+   "body": "The analysis, its tables and the page `discoveries/own-pace.md` have not changed since my last review. I ran the scores again at this commit and they match: known again +21.4 points (16 to 28), a whale's own earlier pace alone +0.67 (0.55 to 0.76), another whale alone +0.252 (0.02 to 0.45, 488 whales), and next to the own past -0.053 (-0.21 to 0.16, 144 whales). Inside the Gulf another whale alone gives -0.084 (-0.36 to 0.21), so rule 2 fails there, as you say. The records and the unchanged progress bar are right.\n\nThe correction from #1782 has arrived here too. `theories/failed/shared-course-elsewhere.md` now shows all six wrong verticals and says that the fifth would have passed. I get the same six scores from the table, with +0.251 (0.05 to 0.52) for the fifth.\n\nI have no open request on T-2310 itself. Only the order of merging blocks it: the branch contains #1782, #1978 and #2022, and all three are still open. Merging this PR now would publish their pages, tables and README rows before they are decided.\n\nOnce they are merged, please merge `main` here, so that the diff shows only T-2310. Nothing is needed from you on this PR before then.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2310#pullrequestreview-6497374207",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

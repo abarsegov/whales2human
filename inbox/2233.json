@@ -78,6 +78,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2233#pullrequestreview-6494271354",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6497372685,
+   "submitted_at": "2026-12-24T14:19:59Z",
+   "body": "The analysis files and the page for this PR have not changed since my last review. The scores repeat from your tables at this commit. The first course test gives +0.374 (0.23 to 0.56) from 238 pairs on 41 days, and none of 2,000 draws of other-day whales came as high. A same-day whale from another recording leaves +0.209 (p .022). The second test has 22 pairs on two days and gives no verdict. At the entrance the whales run 0.81 hours before the model (0.1 to 1.3), so the main tide rule is missed, as you report. My comparison of the bearings with the sound still stands, because the tables are the same. The wording fits this evidence, and the unchanged progress bar is right.\n\nThe branch now also carries the corrected `theories/failed/shared-course-elsewhere.md` from #1782. I repeated its table of six wrong verticals. Only the fifth meets both planned conditions, at +0.251 (0.05 to 0.52), as the page now says.\n\nOne thing still blocks the merge. The branch contains the current heads of #2022, #1978 and #1782, and all three are open, so merging this would publish them too. Once they are merged, please merge `main`. Until then there is nothing for you to do here, and no new analysis is needed.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2233#pullrequestreview-6497372685",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

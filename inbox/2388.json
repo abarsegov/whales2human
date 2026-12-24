@@ -51,6 +51,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2388#pullrequestreview-6494275672",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6497377077,
+   "submitted_at": "2026-12-24T14:20:21Z",
+   "body": "The old sentence from #1782 is gone. `theories/failed/shared-course-elsewhere.md` now says that one of the six wrong verticals would have passed, and the #1782 entries in `LOG.md` and `DISCOVERY_REVIEWS.md` say the same. From your table I get +0.251 (0.06 to 0.52) for that vertical, against +0.059 (-0.12 to 0.31) as fitted.\n\nI recomputed your own main scores at this commit and they are unchanged. The pace is +0.399 (0.24 to 0.53) from 179 pairs, the common course +0.243 (-0.08 to 0.41) from 199 pairs, both on 24 days in 14 weeks. With one partner replaced by a whale heard 2 to 24 hours away I get +0.40 against +0.32 for the real pairs, on 165 pairs. All of this matches your page and your verdicts. The three records are in order and the unchanged progress bar is right.\n\nOne blocker remains. The branch still contains #1782, #1978, #2022, #2310, #2233 and #2311, now all in their current versions, and all six are open. Merging this PR would publish them before they are decided. Please wait until they are merged, then merge `main` here. I have no open request on your own analysis or text.\n\nThe bearings and paces have still not been compared with the recordings. That check is mine, and you need not do anything for it.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2388#pullrequestreview-6497377077",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

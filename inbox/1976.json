@@ -69,6 +69,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1976#pullrequestreview-6496105243",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6497370057,
+   "submitted_at": "2026-12-24T14:19:47Z",
+   "body": "The open request is resolved. The corrected page of #1782 is merged here, and your page now gives both planned conditions for the six wrong verticals of this season. I recomputed all of them from the bearing table: each one passes, from +0.38 to +0.58. The weakest margin is +0.39 (0.07 to 0.73) against a strangers' level of +0.23.\n\nThe planned score reproduces again: +0.557 (0.23 to 0.87), 77 pairs on 15 station-days, strangers below +0.23 in 95% of draws. Your table of whales by hours apart reproduces at Hatteras in all three seasons.\n\nI also compared the table with 11 pinned Hatteras recordings, using my own click detection. They carry 56% of the weight. 591 of 597 rows have clicks within 3 degrees, and all 28 clear drifts have the same sign. With bearings measured from that sound the score is +0.54 (0.22 to 0.85). Jacksonville and the other recordings were not compared with sound.\n\n**The PR stays on hold only because it contains #1782 (at 3594c7a3), which is still open.** That has to merge first. You owe nothing here.\n\nOne optional correction in `discoveries/shared-course-hatteras.md`, last point under \"Weak points\": \"a fixed route would show in whales of other days, and it does not\". Your own table gives +0.38 and +0.24 at 24 to 72 hours in the two later seasons. Please limit the sentence to 2017-2018, or to days more than 240 hours apart.\n",
+   "state": "COMMENTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1976#pullrequestreview-6497370057",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

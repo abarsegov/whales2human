@@ -60,6 +60,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2325#pullrequestreview-6494274379",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6497375643,
+   "submitted_at": "2026-12-24T14:20:14Z",
+   "body": "The numbers hold and the wording points of my earlier reviews are resolved. The title, the description and the records say that 15% is excluded under the planned weighting only. The T-2325 page, its plans and its analysis files have not changed since my last review.\n\nI repeated the scores from your tables at this commit. Front and rear give -0.002 (-0.06 to +0.06), 745 pairs on 123 days. The newcomer gives about +0.02 (-0.05 to +0.07), 1,020 pairs on 128 days. The dives give +0.06 (-0.12 to +0.38), 296 pair-minutes on 20 station-days. With every day alike, 15% stays possible in both pace tests, as the page says. The unchanged progress bar is right.\n\nOne blocker is left, and it is not in your analysis. This branch still contains #1782, #1978, #2022, #2233 and #2273, and all five are open. Merging it now would publish their pages, one changed README row and three new ones before they are decided.\n\nThe branch now carries the corrected page of #1782, with the wrong vertical that would have passed, so nothing needs to change there.\n\nOnce the five are merged, please merge `main` here so that the diff shows only T-2325. No new scoring is needed, and there is no need to keep merging `main` until then.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2325#pullrequestreview-6497375643",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

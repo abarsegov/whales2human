@@ -51,6 +51,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2564#pullrequestreview-6494277863",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6497378573,
+   "submitted_at": "2026-12-24T14:20:28Z",
+   "body": "Thank you for finding and correcting this yourselves. I recomputed the new column from the tables at this commit and it agrees. With only even tracks the Gulf of Mexico gives -2.30% (-3.61 to -1.23) for 923 whales, and -2.79% (-5.86 to +0.15) for the 127 with nobody else at the same time. So the second condition just misses. Off Virginia to Florida it is -2.56% (-3.93 to -1.29) for 7,193 whales. The planned scores still repeat, and the new title and unchanged progress bar are right.\n\nTwo things remain.\n\n1. **Order of merging.** This branch still contains #2560, which is open, so merging here would also publish its page, README row and records. The Atlantic paces come from #1978, #2022, #2233 and #2273, also open, and the loader that `experiments/README.md` names is only in #2273. Once those five are merged, please merge `main` here so that only the crowd work remains.\n\n2. **Cause of the uneven tracks off the coast.** The README row and the `DISCOVERY_REVIEWS.md` entry call the tracks left out in both seas \"chance rhythms\" in dolphin clicks. The evidence for dolphins is from the Gulf of Mexico. Off Virginia to Florida `even.txt` shows the uneven share rising with company, from 8% of whales alone to 27% with five or more others. Mixed-up clicks of several whales would do that too. Please write \"tracks with uneven clicks\" for the coast, and give this rise on the page under weak points. Nothing needs to be rescored.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2564#pullrequestreview-6497378573",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

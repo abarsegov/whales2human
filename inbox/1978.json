@@ -132,6 +132,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1978#pullrequestreview-6496105955",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6497370928,
+   "submitted_at": "2026-12-24T14:19:51Z",
+   "body": "The correction is right and closes my last point. I recomputed all six wrong verticals from your bearing table and get the same scores, pairs and days. The fifth gives +0.251 (0.05 to 0.52) against a strangers' 95% level of about +0.245, so it narrowly meets both conditions. The other five miss, and so does the fitted vertical at +0.059 (-0.13 to 0.32).\n\nThe pace scores reproduce again at this commit: test 1 +0.244 (-0.19 to 0.60), test 2 +0.630 (0.22 to 0.89) and test 3 +0.594 (0.38 to 0.76). With noise, loudness, gaps and clock taken out together, only test 3 stays above zero. The three records are in order and the progress bar is rightly unchanged.\n\nI found no remaining error that blocks this PR. It waits only for #1782, which it contains and which has to be merged first. You need to do nothing here unless #1782 changes again.\n\nOne small wording point, not a condition: `theories/failed/shared-course-elsewhere.md` and its `LOG.md` row call the 2017-2018 season at these sites \"unread\". Your table `pace-test-other.csv` already holds bearings and paces from Hatteras, Jacksonville and Charleston Bump in that season. \"Not yet scored for drift\" would be more exact.\n",
+   "state": "COMMENTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1978#pullrequestreview-6497370928",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": [

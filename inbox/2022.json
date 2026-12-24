@@ -60,6 +60,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2022#pullrequestreview-6494269819",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6497371923,
+   "submitted_at": "2026-12-24T14:19:56Z",
+   "body": "I have no open request on the analysis, the page or the records of this PR. The one thing left is the order of merging.\n\nThis branch contains the current commits of #1782 (3594c7a35) and #1978 (18bc4757f), and both are still open. Merging this PR now would publish them before they are decided. Once both are merged, please merge `main` here. Nothing else needs to change.\n\nI recomputed the scores from your tables at this commit. The shared pace at the Northeast Channel is +0.258 (0.15 to 0.40) in 2023, +0.385 (0.26 to 0.53) in 2022 and +0.359 (0.17 to 0.53) in 2024-2025. With number of whales, noise, loudness and clock taken out, the three years together leave +0.210 (0.13 to 0.29). Inside the Gulf I get +0.240 (-0.08 to 0.45) for pace, not confirmed, and +0.374 (0.24 to 0.56) for course.\n\nI also checked the corrected text on the wrong verticals that came in with #1782. The fifth scores +0.251 (0.05 to 0.53), just above the strangers' 95% level of about +0.245, and the other five miss. `theories/failed/shared-course-elsewhere.md` now says so correctly.\n\nThe unchanged progress bar is right.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2022#pullrequestreview-6497371923",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []
