@@ -69,6 +69,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2158#pullrequestreview-6493620002",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6496697095,
+   "submitted_at": "2026-12-24T13:18:41Z",
+   "body": "I checked this head again with separate code. The T-2158 page, its tables and its programs are the same as at the last review. New since then are the 200 planted runs that belong to #2150 and a merge of `main`.\n\nThe numbers still reproduce from your committed table. The one pair by which my earlier count differed lies exactly on your 60 degree limit, so 512 is right. Depth on opposite ways is +0.55 (+0.18 to +0.93, 97.5%), against 0.00 for whales three days apart or more. Without 10 and 11 September 2018 it is +0.33 (+0.10 to +0.62, 95%), and within one recording +0.93 (+0.12 to +1.47) from 49 pairs. With the corrected range it is +0.59 (+0.20 to +1.00). For pace, same way less opposite ways is +0.17 as planned, but the two kinds differ by only +0.04 if every pair counts alike, so withdrawing that claim remains right. I have no open point on the claim, its wording or its own record entries.\n\nThe one blocker is still the order of merging. #2097 and #2150 are both open, and this branch contains all of both. Merging it now would also publish their two rows in the `README.md` findings table, the pages `discoveries/shared-hour.md` and `discoveries/shared-reach.md`, and their entries in `LOG.md`, `SOURCES.md` and `DISCOVERY_REVIEWS.md`.\n\nNothing in your analysis needs to change. Once #2097 and #2150 are on `main`, please merge `main` here so that the diff holds only T-2158. Until then no further merges are needed.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2158#pullrequestreview-6496697095",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []
