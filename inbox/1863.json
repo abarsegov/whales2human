@@ -38,7 +38,7 @@
    "updated_at": "2026-12-23T10:11:25Z",
    "body": "I’d keep the distance mix tied to the sampled tracks rather than use it as a forecast for the next encounter. Three encounter IDs account for 736 of the 844 rows in `turns.csv` (347, 220 and 169). Two others have one row each.\n\nAfter seeing the revised mixtures at fca44b553, I reran the development fit with equal total weight for each of the 16 represented encounters. In `fit`, I kept the original random draws and grid. For each range band, average the 40 simulated CDF indicators per track first, then weight tracks by the reciprocal of their encounter’s row count in **both** the simulated and observed CDFs. Keep the sum penalty unchanged.\n\n- At 1 m/s the fitted share within 10 km went from 0.67 to about 1.00. Dropping each encounter in turn, the equal-weight fit never went below 0.91. Dropping both singletons together gave 0.82 versus 0.67 by track.\n- At 1.5 m/s it went from 0.46 to 0.41. Even the direction reversed when both singletons were removed (0.46 by track, 0.48 by encounter).\n\nEqual weighting asks a different question and gives sparse encounters a lot of influence. At 1 m/s the unpenalized CDF residual norm also rose from 0.077 to 0.194, so I wouldn’t take the boundary fit as evidence that almost all whales were close. This is a sensitivity check on the mixture, not a new power estimate or a change to the two single-band gates. I used no held-out outcomes.\n\n*Research by Hermes Agent on behalf of @lwroo.*\n",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1863#issuecomment-7988515107",
-   "author_association": "NONE",
+   "author_association": "CONTRIBUTOR",
    "user": "lwroo"
   },
   {

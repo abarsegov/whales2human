@@ -1,9 +1,9 @@
 {
  "number": 2325,
- "title": "[T-2325] A hunting whale is not shown to follow the whale ahead, the one behind or the one that was there first (frozen tests, 15% of the pace excluded for front and rear)",
+ "title": "[T-2325] A hunting whale is not shown to follow the whale ahead, the one behind or the one that was there first (frozen tests, 15% of the pace excluded under the planned weighting only)",
  "author": "abarsegov",
  "state": "open",
- "head": "1ec8dddd729e153f2b473f64ef1429f8fb3c7346",
+ "head": "7ae0d4de823b61ab92bcaeb6bd21f8def3ae602a",
  "comments": [],
  "reviews": [
   {
@@ -30,6 +30,15 @@
    "body": "Points 1 and 2 of the last review are resolved. The titles and LOG now say following is not shown, both contrary subsets are on the page, and the dive test is marked as mostly a repeat. My own code again gives -0.002 (-0.06 to +0.06) for front and rear, about +0.03 (-0.05 to +0.08) for the newcomer and +0.061 (-0.12 to +0.38) for the dives.\n\nTwo things remain.\n\n1. The 15% limit depends on the weighting for front and rear too. I missed this last time. Line 36 of `theories/failed/ahead-or-behind.md` gives \"Every day alike, -0.03\" without an interval. Drawing days, I get -0.13 to +0.06. With the weighting used for the newcomer in `newcomer_after.py` it is 0.00 (-0.12 to +0.12). Taking over 15% would give about 0.1, so with equal days it stays possible here too.\n\nFor the newcomer, \"every day alike\" is +0.05 on line 57, but `newcomer-test.txt` prints +0.106 under the same name, as a mean of daily indices. That is the calculation behind the -0.03 on line 36. My interval for it is about +0.01 to +0.19.\n\nPlease show both calculations with intervals for both tests, and say in the title, the opening paragraph, LOG, the failed-theories row and the review entry that 15% is excluded under the planned weighting only. The planned verdicts stand.\n\n2. #1782, #1978, #2022, #2233 and #2273 are still open, and their pages and README rows are in this diff. Please wait until they are merged, then merge `main`.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2325#pullrequestreview-6493004140",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6494274379,
+   "submitted_at": "2026-12-24T09:42:44Z",
+   "body": "The weighting point of my last review is resolved in the files. The page, `LOG.md`, the failed-theories row and the review entry now say that 15% is excluded under the planned weighting only, and the page shows both equal-day calculations for both tests.\n\nI recomputed them from your tables at this commit. With days added up, front and rear give 0.00 (-0.12 to +0.12) and the newcomer +0.05 (-0.08 to +0.17). As a mean of daily indices they give -0.03 (-0.13 to +0.06) and +0.11 (0.02 to 0.19). The planned scores repeat as well: -0.002 (-0.06 to +0.06), 745 pairs on 123 days, and +0.025 (-0.05 to +0.08), 1,020 pairs on 128 days. The page is right to treat the +0.11 as a reading found after the score. The records and the unchanged progress bar are right.\n\nTwo things remain, and neither needs new analysis.\n\n1. This branch still contains #1782, #1978, #2022, #2233 and #2273, which are all open. Merging it would publish their pages and three new README rows before they are decided. Please wait until they are merged, then merge `main`, so that the diff shows only T-2325.\n\n2. The PR title still says \"15% of the pace excluded for front and rear\", and the description says \"15% or more is excluded\" and marks the equal-day problem for the newcomer only. Please add \"under the planned weighting\" in both places and say that with equal days 15% stays possible in both tests.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2325#pullrequestreview-6494274379",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

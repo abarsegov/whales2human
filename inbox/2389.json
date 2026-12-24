@@ -3,7 +3,7 @@
  "title": "[T-2389] On average a hunting whale clicks the same whether or not another whale hunts beside it (274 appearances of males against themselves, frozen test, 8% and 2 dB excluded)",
  "author": "abarsegov",
  "state": "open",
- "head": "7f3f8ba4766369512eb7c97431e4d76327497671",
+ "head": "8c37c1953f7aeda16ff412ba9aaced14f4a150fd",
  "comments": [],
  "reviews": [
   {
@@ -30,6 +30,15 @@
    "body": "The first two points of my last review are resolved. The page, README row, records and title now say \"274 appearances\", \"received level\" and \"on average\". The page also says that the plan's minimum of 100 whales is not established.\n\nI recomputed the test from the tables at this commit: 407 pairs, 57 weeks, pace +0.2% (-3.4 to +3.5) and received level -0.08 dB (-1.08 to +1.09). The new check by groups agrees too: 159, 137 and 106 groups, the last with pace +3.3% (-0.9 to +8.0) in my count, just inside the limit. The unchanged progress bar is right.\n\nTwo things remain.\n\n1. The description says that in the checks after the score \"every interval holds 0\" and that the level stays between -0.6 and +0.5 dB. Your own `company-after.txt` shows otherwise. With a louder companion the received level is -1.8 dB (-3.4 to -0.0), and with no louder companion +1.0 dB (+0.1 to +1.9). My recount agrees. The table on the page leaves both rows out. This split uses the whale's own level in company, so it can produce such a pattern by selection alone, and it does not overturn the main result. Please add both rows to the page with that explanation, and correct the sentence in the description.\n\n2. This branch still contains #1782, #1978, #2022, #2233, #2310, #2311 and #2388, which are all open. Merging it would publish them before they are decided. Please wait for them, then merge `main`.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2389#pullrequestreview-6493006828",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6494276329,
+   "submitted_at": "2026-12-24T09:42:54Z",
+   "body": "The page now shows both rows that leave out 0, with the selection explanation. That part of my last review is resolved.\n\nI recomputed the test from the tables at this commit and it holds: 407 pairs, 274 appearances, 57 weeks, pace +0.2% (-3.4 to +3.5) and received level -0.08 dB (-1.08 to +1.09). The unchanged progress bar is right.\n\nThree things remain.\n\n1. The description was not corrected. It still says that the received level stays between -0.6 and +0.5 dB and that \"every interval holds 0\". Your page gives -1.8 dB (-3.4 to 0.0) with a louder companion and +1.0 dB (+0.1 to +1.9) without one. Please name this exception there.\n\n2. The README row says \"some 100 to 160 males\" and line 3685 of `DISCOVERY_REVIEWS.md` says \"some 100 to 160\". Your page says the number is not known, and it is right. The 106 and 159 are groups linked within a week or three hours, so a male that returns later counts again. Without a time limit I get 60 groups, also inside your limits: pace -0.1% (-4.2 to +4.5), level +0.2 dB (-0.8 to +1.2). I should have raised this earlier. Please replace both phrases with \"the number of males is not known\".\n\n3. The branch still contains #1978, #2022, #2233, #2310, #2311 and #2388, which are open. Merging it would publish them before they are decided. Please wait for them, then merge `main`. #1782 does not hold this up.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2389#pullrequestreview-6494276329",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

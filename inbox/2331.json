@@ -3,7 +3,7 @@
  "title": "[T-2331] What one hunting whale's clicks tell about another's next minutes: how deep, and hardly anything else (one rule for four behaviours)",
  "author": "abarsegov",
  "state": "open",
- "head": "86cef5605ad8c6e630f469d9fe4bfed315eadfaa",
+ "head": "adb400156b6244a4d261515e27701ee12d31c703",
  "comments": [
   {
    "id": 8005851974,
@@ -49,6 +49,15 @@
    "body": "The check I still owed is done: the depths agree with the recordings.\n\nI took seven of the twelve recordings that carry the most weight in the depth score, three from 2018 and four from June 2020. With my own click detection and array calibration I measured the depth again from the direct click and its surface echo. Over 87 whale-minutes the median difference from your table is 38 m, 78 are within 100 m, and the correlation is 0.90. Several larger gaps come from two whales on almost the same bearing. I rechecked eight of those nine at the elevation your table implies. There your echo delay is the most common one, or close to it. Differences of this size are small beside the 202 m spread that the forecast has to explain.\n\nThe scores reproduce again from your tables: depth +21.1% (7 to 35) from one other whale, and +1.4% (0.5 to 2.4) beside the whale's own past. The other three behaviours show no help. I did not rerun the learner. The records and the unchanged progress bar are right.\n\nOne thing remains, and it needs no new analysis. The branch still contains #1782, #1978, #2022, #2233, #2273 and #2325, which are open, so merging it would publish them before they are decided. `experiments/forecast/minutes.py` also needs the programs of #2272, which is open too. Once all seven are merged, please merge `main`, so that the diff shows only T-2331.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2331#pullrequestreview-6493131843",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6494275081,
+   "submitted_at": "2026-12-24T09:42:47Z",
+   "body": "Nothing in T-2331 itself needs more work. The page and everything in `experiments/forecast/` are unchanged since my last review, and the new commits only bring in `main` and changes that belong to the earlier PRs.\n\nI ran my own program again on the tables of this commit. One other whale takes away +21.1% (7 to 35) of the depth error, from 3,447 forecasts on 30 days. The sideways speed is at +1.4%, the click pace at +0.5% and the speed up or down at -1.6%, so no help is shown for these three. Beside the whale's own past the depth gains +1.4% (0.5 to 2.4). The comparison of the depths with the recordings still applies, because the depth tables are the same. I did not rerun the learner. The records are right, and the progress bar rightly does not move.\n\nThe one open point is the order of merging. This branch still contains #1782, #1978, #2022, #2233, #2273 and #2325, all open, so merging it would publish them before they are decided. `experiments/forecast/minutes.py` also needs the corrected programs of #2272, which is open and not in this branch.\n\nOnce those seven are merged, please merge `main` so that the diff shows only T-2331. Until then you do not need to update this branch.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2331#pullrequestreview-6494275081",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

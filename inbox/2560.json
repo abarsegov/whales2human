@@ -1,9 +1,9 @@
 {
  "number": 2560,
- "title": "[T-2560] In the Gulf of Mexico another whale's clicks foretell a whale's pace as well as its own do (planned test, held on new hours, too few new days)",
+ "title": "[T-2560] In the Gulf of Mexico whales heard at once share a click pace (planned test, held on new hours, not on independent encounters)",
  "author": "abarsegov",
  "state": "open",
- "head": "fa43f34cdddd29cfba50b690ac712f4e0bd2ba3e",
+ "head": "eed6ecf1f14bfc1aa59ae4d3f09a69bfe5494892",
  "comments": [],
  "reviews": [
   {
@@ -21,6 +21,15 @@
    "body": "I recomputed the planned scores from the committed tables. A is +0.517 (0.30 to 0.70) on 1,598 pairs, B +0.087 (not confirmed) and C +0.304 (0.06 to 0.44) on 527 moments, all matching yours. One track checked against the audio agreed within 7%. A looks sound. Four things need fixing.\n\n1. **Headline.** The PR title, README row and `discoveries/pace-of-the-hour.md:1` lead with the comparison found after scoring. It depends on the horizon: at 5 minutes the whale's own pace is better by 0.10 (0.03 to 0.24). Please lead with planned result A and label the ten-minute comparison exploratory.\n\n2. **C rests on the days that shaped the question.** On days that also have scored pairs in the first files, C is +0.47 (11 days). On the other 8 days it is +0.07 (-0.24 to 0.26) and the forecast gets 2.7% worse. Without 2018-09-17, C falls to +0.22 (0.00 to 0.39). Please report this and qualify C in the README, LOG and review entry.\n\n3. **\"The hour is enough.\"** The page omits the three models in `hours.txt`, which give C only +0.05 to +0.10. The model it cites gives a self-likeness of 0.68 after ten minutes, against 0.44 observed. Report both and say the hour is a possible explanation.\n\n4. **Unstated rule.** `tracks.py` drops pairs with `repeats` above 0.2, but neither plan says so. Without it A is +0.60 on 1,638 pairs. Add the rule and this count to the page.\n\nPlease also name the authors of the 2019 report in SOURCES.md.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2560#pullrequestreview-6493011223",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6494276985,
+   "submitted_at": "2026-12-24T09:42:58Z",
+   "body": "From the committed tables I again get A +0.517 (0.30 to 0.70) on 1,598 pairs and C +0.304 (0.06 to 0.44) on 527 moments. Your new split matches: C is +0.47 (0.26 to 0.60) on the 11 days with a scored pair in the first files, and +0.07 (-0.24 to 0.26) on the 8 others, where the forecast gets 2.7% worse.\n\nThree pieces of wording still contradict that. Nothing needs rescoring.\n\n1. **PR title and description.** The title still says another whale's clicks foretell a whale's pace \"as well as its own do (planned test, held on new hours...)\". That comparison was found after the score. \"After this PR a reader should believe\" also leads with it. Please use the page heading as the title, lead the description with A and qualify C.\n\n2. **\"The hour is enough.\"** `discoveries/pace-of-the-hour.md:31` still opens with this in bold, and the description says \"it is enough\". Line 36 of the page says no drawing fits all numbers and calls the hour a possible cause. Please say that in both places, as LOG now does.\n\n3. **Discovery index.** The new row in `discoveries/README.md` names only the forecast as its question and marks it \"Held on new hours in a planned test\". The page says \"We do not rely on that\". Please make the shared pace the question, and add that the forecast does not hold on the 8 other days.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2560#pullrequestreview-6494276985",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

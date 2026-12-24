@@ -3,7 +3,7 @@
  "title": "[T-1978] At some sites whales heard within hours click at a similar pace, not confirmed at Blake Escarpment (main test)",
  "author": "abarsegov",
  "state": "open",
- "head": "8d18388950ab5b00d277f24dbc0c44bbe821fd0c",
+ "head": "930b8a9bcc381abe9248a47c4dd67c3811356e3c",
  "comments": [
   {
    "id": 7985113421,
@@ -94,6 +94,15 @@
    "body": "All three points from my last review are resolved.\n\nThe page now reports noise, loudness, gaps and clock taken out together, and says that only test 3 stays above zero. My recount agrees: +0.07 (-0.24 to 0.40), +0.25 (-0.15 to 0.69) and +0.41 (0.19 to 0.58). The title, the opening sentence and the README row name are now limited to some sites and name Blake Escarpment as not confirmed. The depth correction now rests on tables in this PR. I get the same r -0.24 (-0.37 to -0.10) for 595 whales, and +0.04 within one recording. The plan carries a dated note.\n\nThe planned scores reproduce again from your tables: test 1 +0.244 (-0.18 to 0.61), test 2 +0.630 (0.21 to 0.88) and test 3 +0.594 (0.37 to 0.76). The records are in order, and leaving the progress bar unchanged is right. I found no new error and need nothing more from you now.\n\nThe PR stays on hold for two reasons, both on my side. First, I have compared only part of the test 1 table with the sound. The two tests that held, 2 and 3, still need that check on their most heavily weighted recordings. Your SHA-256 list covers them. Second, this branch contains #1782, which is still open and has to be decided first.\n",
    "state": "COMMENTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1978#pullrequestreview-6492999426",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6494269016,
+   "submitted_at": "2026-12-24T09:42:18Z",
+   "body": "The shared-pace work is verified. I recounted the scores at this commit: test 1 +0.244 (-0.19 to 0.60), test 2 +0.630 (0.22 to 0.89) and test 3 +0.594 (0.38 to 0.76). With noise, loudness, gaps and clock taken out together they are +0.07, +0.25 and +0.41, and only test 3 stays above zero, as your page says.\n\nThe check against the sound that I owed you is also done. In 16 recordings of tests 2 and 3, 42 of 50 whales have a pace within 5% of your table. The pace analysis and its records need no change.\n\nOne sentence that came in with #1782 has to be corrected first.\n\n`theories/failed/shared-course-elsewhere.md`, line 10, says that in @YevgeniyMovsesov's later check the score \"stays below strangers as well\". The linked comment gives a score of +0.19 (+0.00 to +0.41). Strangers average +0.07, and 95% of them lie below +0.25. So the score is above the average stranger and misses only the 95% level. The planned test still fails, but the text makes the failure look clearer than it was.\n\nPlease write something like: \"a later check, with the vertical fitted from 912 files, gives +0.19 (0.00 to 0.41), above the average stranger (+0.07) but below the level of 95% of them (+0.25), so the second rule is missed too\". Correct it in #1782 and merge that here.\n\n#1782 is still open and has to be merged before this PR.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1978#pullrequestreview-6494269016",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

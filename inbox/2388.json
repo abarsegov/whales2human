@@ -3,7 +3,7 @@
  "title": "[T-2388] A second look inside the Gulf of Maine: whales share a click pace there too, and their common course is less sure than we said (three overlooked recorders, frozen plans)",
  "author": "abarsegov",
  "state": "open",
- "head": "13635f4175868b9ab1f423c9a5677f0b994ff2e9",
+ "head": "998c9e0ca0a45569293a9de585bfae17cb9b4889",
  "comments": [
   {
    "id": 8009239055,
@@ -31,6 +31,15 @@
    "body": "Points 2 and 3 of my last review are resolved. The fork links are gone, the recount by @ponikarovskii is credited with its replaced-partner result, and the plan has a dated note on which whales set the middle and the line.\n\nI recomputed the main scores from your tables at this commit. The pace is +0.399 (0.24 to 0.53) from 179 pairs on 24 days in 14 weeks. The course is +0.243 (-0.08 to 0.41) from 199 pairs. All recorders inside the Gulf together give +0.300 for pace and +0.297 for course. These match your page, and the unchanged progress bar is right.\n\nTwo things remain.\n\n1. `discoveries/shared-pace-north.md` now has two versions of the same paragraph. Line 5 says that inside the Gulf the pace \"was not confirmed\" and that #2388 is \"not reviewed yet\". Line 6 says that the second try did confirm it, +0.40 (0.25 to 0.52). The page contradicts itself on the result this PR adds. It looks like a leftover from merging the parent branch. Please delete line 5 here and keep line 6.\n\n2. The branch still contains #2311, #2233, #2310, #2022, #1978 and #1782, and all six are open. Merging this PR would publish them undecided. Please wait until they are merged, then merge `main`. Please check for doubled paragraphs again after that merge.\n\nThe bearings and paces have not yet been compared with the recordings. That check is still mine, and you need not do anything for it.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2388#pullrequestreview-6493005892",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6494275672,
+   "submitted_at": "2026-12-24T09:42:51Z",
+   "body": "The doubled paragraph in `discoveries/shared-pace-north.md` is gone, and the page now says one thing about the Gulf: the first try did not confirm the pace, the second did. I found no other doubled paragraph on the discovery pages this branch changes. The tables and programs behind this PR's scores are the same as at my last review.\n\nI recomputed the two main scores from your tables at this commit. The pace is +0.399 (0.24 to 0.53) from 179 pairs on 24 days in 14 weeks. The common course is +0.243 (-0.08 to 0.41) from 199 pairs on 24 days in 14 weeks. Both match your page, and the intervals fit your verdicts: the pace held, the course was not confirmed. The three records are in order and the unchanged progress bar is right.\n\nOne blocker remains. The branch still contains #1782, #1978, #2022, #2310, #2233 and #2311, and all six are open. Merging this PR would publish them before they are decided. Please wait until they are merged, then merge `main` here. Nothing else in the text needs to change.\n\nThe bearings and paces have still not been compared with the recordings. That check is mine, and you need not do anything for it.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2388#pullrequestreview-6494275672",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

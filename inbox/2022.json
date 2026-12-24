@@ -3,7 +3,7 @@
  "title": "[T-2022] At the entrance to the Gulf of Maine, too, whales heard within hours share a click pace. Inside the Gulf it is not confirmed",
  "author": "abarsegov",
  "state": "open",
- "head": "19a4d35969406024bb0ff65b5a8d30c98fcf9ea0",
+ "head": "f8403ceedd22f6e5b982fb3a440133d90ece8123",
  "comments": [
   {
    "id": 7991345049,
@@ -49,6 +49,15 @@
    "body": "The first point of my last review is resolved. The README row, `discoveries/shared-pace-north.md` and the `DISCOVERY_REVIEWS.md` entry no longer use the +0.40 from #2388, and the page says that #2388 is not reviewed yet.\n\nI recomputed the scores from your tables at this commit. The shared pace at the Northeast Channel is +0.258 (0.15 to 0.40) in 2023, +0.385 (0.26 to 0.53) in 2022 and +0.359 (0.17 to 0.53) in 2024-2025. With number of whales, noise, loudness and clock taken out, the three years together leave +0.210 (0.13 to 0.29). Inside the Gulf the pace is +0.240 (-0.08 to 0.45), not confirmed, and the course +0.374 (0.24 to 0.56). All agree with your page. The records and the unchanged progress bar are right.\n\nTwo things remain.\n\n1. This branch still contains #1978 and #1782, which are both open. Merging this PR would publish them before they are decided. Please wait until both are merged, then merge `main`. Nothing in the analysis here needs to change for that.\n\n2. The PR title still ends with \"a second one did\", and the description still gives +0.40 (0.25 to 0.52) from your other branch as a confirmation. Please bring both in line with the files: inside the Gulf the pace was not confirmed, and #2388 is not reviewed yet.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2022#pullrequestreview-6493000239",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6494269819,
+   "submitted_at": "2026-12-24T09:42:22Z",
+   "body": "The title and the description now agree with the files: the pace held at the entrance to the Gulf and was not confirmed inside it, and #2388 is named only as not reviewed yet. That point is resolved.\n\nI recomputed the scores from your tables at this commit, and they are unchanged. The shared pace at the Northeast Channel is +0.258 (0.15 to 0.40) in 2023, +0.385 (0.26 to 0.53) in 2022 and +0.359 (0.17 to 0.53) in 2024-2025. With number of whales, noise, loudness and clock taken out, the three years together leave +0.210 (0.13 to 0.29). Inside the Gulf I get +0.240 (-0.08 to 0.45) for pace and +0.374 (0.24 to 0.56) for course. The records and the unchanged progress bar are right.\n\nOne thing remains, and it is only the order of merging. This branch still contains #1978 and #1782, and both are open. Merging this PR now would publish them with it, including the page and README row of #1978. Once both are merged, please merge `main` here. I have no open request on the analysis, the page or the records of this PR.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2022#pullrequestreview-6494269819",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

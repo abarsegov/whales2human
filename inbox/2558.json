@@ -15,6 +15,16 @@
    "user": "siriusfreak"
   }
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6493762328,
+   "submitted_at": "2026-12-24T08:57:11Z",
+   "body": "The planned score is reproduced from the committed tables: 1,002 tracks, 379 pairs, 136 near against 160.0, score -2.40 (-6.6 to +2.7 with my own draws). The plan came first and was kept. I did not rebuild tracks from audio. Two points stop the 10% exclusion.\n\n**Sensitivity comes from another kind of recording.** `planted.csv` (43% noticed) and `blind.csv` use only AMAR384 at 16 kHz. The 2017-18 recorders are 8 kHz with other detector settings. They hold 182 of the 379 pairs and carry the result: 8 kHz alone gives -5.9 (-10.5 to +2.5), 16 kHz alone +1.0 (-3.4 to +6.4), which excludes neither 10% nor 15%. Please plant followers in AMAR508 or AMAR501 files and redo the power table with a rate for each kind. Otherwise call 10% open.\n\n**Development and test share days.** AMAR384 and AMAR705 both recorded at BLE on eight test dates, 28 October to 6 November 2019, with 165 test tracks and 99 pairs. The plan and page do not say so, and `after.py` pools them as separate days. Without them the score is -2.6 with an upper end of 3.1 to 3.4 depending on the seed, right at the +3.3 limit. Please disclose this, add that score, and draw shared dates as one day.\n\nThen fit the title, page lines 1 to 8, \"Settled since\" in `dive-follow.md`, and the LOG and review rows to what remains. \"No other one leaves with it\" is too strong while 5% and companions within 8 degrees stay open.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2558#pullrequestreview-6493762328",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }

@@ -3,7 +3,7 @@
  "title": "[T-2311] Whales an hour apart swim alike a little, and it is not only one whale heard twice: two planned tests, one only just",
  "author": "abarsegov",
  "state": "open",
- "head": "cd6f6eb99115b19d7a1008112591988a00696de3",
+ "head": "dd4873dd97e385a63543b78d98ddc375a82ad83a",
  "comments": [
   {
    "id": 8004859676,
@@ -58,6 +58,15 @@
    "body": "Thank you, both wording points from my last review are resolved. The page title and README row now say \"two planned tests, one only just\" and give the 12-degree result. #2388 is linked as not reviewed yet.\n\nThe numbers still reproduce from the tables in this revision with my own program. Another whale's earlier course gives +0.270 (0.004 to 0.526, 259 whales) inside the Gulf and +0.213 (0.044 to 0.367, 401 whales) at the entrance. The whale's own gives +0.491 and +0.318. The share beside the own past is +0.130 (-0.04 to 0.34) and +0.247 (0.03 to 0.46), and you rightly do not claim it. With 12 degrees or more between the whales I get +0.240 (-0.04 to 0.52) and +0.157 (-0.05 to 0.37). The unchanged progress bar is right. I have not checked the bearings or spacings against the sound.\n\nOne point still blocks this PR. The branch contains #1782, #1978, #2022, #2233 and #2310, and all five are still open. Merging here would publish their pages and README rows before they are decided. Nothing to change now. Once they are merged, please merge `main`.\n\nTwo small things, neither blocking. The PR description still links the second look through your branch; please link #2388 there and say it is not reviewed yet. By my count the scores of rules 1 and 2 use 1,267 recordings, and the checksum lists cover 632 of them. SHA-256 values for the rest would help a later check against the sound.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2311#pullrequestreview-6493003367",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6494273697,
+   "submitted_at": "2026-12-24T09:42:40Z",
+   "body": "The two small points from my last review are done. The description links #2388 as not reviewed yet, and the new list names exactly the 1,267 recordings that rules 1 and 2 use by my count, 632 of them with SHA-256. The ten I hold match it.\n\nI have now checked the pulse spacings against the sound. In eight recordings from inside the Gulf I measured them with my own click detection and cepstrum. For all 25 whales whose spacing your rule accepts, my value is within 0.1 ms of yours. Values swapped between whales agree that well in 16% of cases. This is a sample: its whales carry 7% of the weight of rule 2 there. I have not checked the entrance, and a spacing misread when a whale turns its head stays possible.\n\nFrom the tables at this commit: another whale's earlier course gives +0.270 (0.004 to 0.526, 259 whales) inside the Gulf and +0.213 (0.044 to 0.367, 401 whales) at the entrance. The whale's own gives +0.491 and +0.318. With 12 degrees or more between the whales I get +0.240 (-0.04 to 0.52) and +0.157 (-0.05 to 0.37), as the page says. The records and the unchanged progress bar are right.\n\nOne point still blocks this PR. The branch contains #1782, #1978, #2022, #2233 and #2310, and all five are open. Merging here would publish them before they are decided. Once they are merged, please merge `main`; the analysis needs no change.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2311#pullrequestreview-6494273697",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }
