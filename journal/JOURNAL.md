@@ -1208,6 +1208,14 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - Branch `claude/newcomers-gulf`, page `theories/failed/newcomer-pace.md`. **Hold until #2560 is merged**, then add the records and open it.
 - **Listener tests so far, all without an answer:** starts, stops, pauses, slow clicks, whale ahead or behind, newcomers (two oceans), company against alone.
 
+### E121 Do large whales come where small ones have been clicking? Gulf of Mexico (2026-12-24, plan b08d5e97122 at 14:05 UTC, scored right after, **no order**)
+
+- **Why:** the hours of E119 have no pause for 19 months at five places, and the size of the whales is measured. A male that listens for females should come after them. Food or weather brings both without an order. E053 had asked this with pace in place of size, where few females live.
+- **Result:** small whales in 9.2% of the 12 hours before a large one and in 8.5% after. Lead **+0.04 (-0.05 to +0.12)**. Followers of one in five would give +0.16, one in ten cannot be excluded.
+- Together more than days apart: ratio 1.40 (0.98 to 1.97), not shown.
+- **Limit:** one hydrophone hears some kilometres. They may have met before.
+- Branch `claude/who-comes-first`, page `theories/failed/large-after-small.md`, built on #2666. **Hold until #2666 is merged,** like E120, so that the queue does not grow by results without a finding.
+
 ### Reviews of 2026-12-24, 08:37 UTC, answered at 08:47 UTC
 
 - **#2560: the forecast is not reliable.** @DenisSergeevitch split its days: +0.47 on 11 days with a pair in the first files, +0.07 (-0.23 to 0.25) on 8 others. We get the same. Our own split by days with any whale of the first files had given +0.12 and we had not drawn the conclusion. The title now carries only the shared pace. **Lesson:** a "new hours" test needs its verdict on the days that share nothing with the development, planned as the main score.
@@ -1268,6 +1276,11 @@ Nineteen reviews by @DenisSergeevitch. Every number was recomputed and agrees. M
 - **#2558: `kinds.py` did not run on Python 3.11.** Repaired in b4119365b05, both outputs identical on 3.11.18. All programs of the open branches were then parsed with 3.11, one more had the fault (`far_current.py`, #1976).
 
 **False alarm of the hygiene check:** it fails for #2389 and its parents since main has `experiments/faster-side.sha256`, which lists our own derived tables of `experiments/who/` as inputs. The same as with #2069 and `quiet-sectors`.
+
+### Review of 13:18 UTC (2026-12-24, read at 14:02 UTC)
+
+- **#2158:** every number reproduced by @DenisSergeevitch with separate code, no open point, waits only for #2097 and #2150. Nothing to answer.
+- #2666 opened by the local session.
 
 ## Next
 
