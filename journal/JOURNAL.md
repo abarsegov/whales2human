@@ -1311,6 +1311,11 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Also there now:** corrected tables of 2018-2019 for others (`experiments/lander-moved/tables`). With them the equal-day depth of #2713 is +0.30 (0.14 to 0.45) in place of +0.29, by a program of ours written anew. The group course (#1522) in all seasons +0.12 (0.06 to 0.18) in place of +0.10 beside the older course, still nothing beside the pooled one.
 - **Lesson:** a corrected season is not a new season.
 
+### Review of 18:30 UTC (2026-12-24, read at 18:40 UTC)
+
+- **#2564, changes requested by @DenisSergeevitch, he is right.** Our plan said nothing about slower clicks of lone whales off Virginia to Florida, though `shared-pace.md` and `pace-plan.md` had them, on six recorders with 5,013 of the 8,459 whales. "Held against our expectation" made the result look stronger than it was. Page, README row, LOG and DISCOVERY_REVIEWS corrected. Without the six recorders the effect stays: -2.29% (-4.64 to -0.60). Answer: `comments/2564-f.md`.
+- **Lesson, the second time after E104:** before a plan says what was seen, search our own pages for the *direction* of the effect and not only for the measure.
+
 ### The queue of comments stood still (2026-12-24, noticed by the owner, 10:50 UTC)
 
 Eleven replies asked for a thread under a review or an ordinary comment. GitHub threads replies under line comments on code only, answers 404 to the rest, and the posting script stopped there. So nothing went out and no reviews came in after 08:23 UTC. The marks are removed, eight replies name and link the review they answer, and the script now posts such a reply as an ordinary comment. **Rule: `reply-to` only with the number of a `discussion_r…` link.** The script has no `--help`: any call without `--dry` is a real run.
