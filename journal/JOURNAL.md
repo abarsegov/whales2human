@@ -1027,7 +1027,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Addition to E082:** "nothing beside the own past" holds for two minutes ahead, not for five.
 - **Limits:** one site. SAV alone +0.16 (-0.18 to 0.55).
 
-### E105 Do hunting whales of the Gulf of Mexico share a click pace, and do they take it up from each other? (2026-12-24, plan 92ca10918 at 01:35 UTC, **under way**)
+### E105 Do hunting whales of the Gulf of Mexico share a click pace, and do they take it up from each other? (2026-12-24, plan 92ca10918 at 01:35 UTC, **too few days in 2019, result in E109**)
 
 - **Why here:** two vertical arrays recorded without a pause (E048), so whales can be followed for 17 minutes and more. Everywhere else our files end after 5 to 20 minutes, and we had never seen how the pace of two whales develops within a hunt. Another population too, mostly females with young.
 - **Shaped on** Canyon 2018, 321 files at random: at once +0.40 (0.12 to 0.62), up to half an hour apart +0.28, a day apart 0.00. Changes over five minutes +0.04 (-0.03 to 0.13). Beside the own past the others tell a little 15 minutes ahead, +0.20 (0.04 to 0.28).
@@ -1062,6 +1062,21 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Why does the maintainer pass our pull requests?** Between 22:00 and 05:00 Amsterdam time some 190 others were merged, up to #2191, and ours from #1782 on were not. We do not know the reason: reviews reach us only through `claude/inbox`, silent since 21:15 UTC. One possible cause is our own: REVIEW.md merges only the commit that was reviewed, and we renewed every branch 12 times that night. Most needed it once or twice.
 - **From now on `sync.py` touches a branch only if it would conflict with main,** or lacks work of a branch it builds on.
 - Trial merges of `collide.sh` had filled the disk with 28 GB of loose objects, and one download failed for it. Pruned, all references unchanged. The trials now use a store that is removed. All click tables checked: no truncated file.
+
+### E109 The pace of the hour in the Gulf of Mexico (2026-12-24, scored 05:27 UTC, **held on new hours, new PR**)
+
+- **First plan (season of 2019):** two whales at once on 5 days, 15 needed. No verdict, as expected. Seen: +0.65 (0.43 to 0.92), 59 pairs.
+- **Second plan, new hours (636 files of 2018 and both arrays of 2019):** shared pace +0.52 (0.30 to 0.69), 1,598 pairs on 30 days, **held**. Changes within five minutes +0.09 (-0.02 to 0.19), limit 0.15, **not confirmed**. Others beside the own past 15 minutes ahead +0.30 (0.06 to 0.44), 7.5% of the squared error, 149 whales on 19 days, **held**. New days: 12, no vote.
+- **Most telling, found after the score:** ten minutes ahead a whale's pace is as close to a companion's present pace as to its own, +0.48 against +0.44, difference -0.04 (-0.12 to 0.05). The first files say the same, +0.25 against +0.34 with wide bounds.
+- **Why:** whales that fell silent before foretell as well (+0.59, 0.18 to 0.78), and whales that hunt one after the other are alike for about an hour. Drawn paces with a pace of the hour, own changes over ten minutes and no lasting pace of the whale give +0.29 (0.11 to 0.44) for the forecast. With a lasting pace of its own +0.06. So the hour is enough again.
+- **Contrast to follow:** large males at the entrance of the Gulf of Maine do keep a pace of their own (#2310: +0.67 against +0.25). Females in groups against males alone? Needs size or sex of the whales in the Gulf of Mexico.
+- **False trail:** the largest changes looked shared (+0.23, 0.08 to 0.54). On 7 July three whales began their hunts within minutes, and every hunt begins with slow clicks.
+- **Slip in a check, found and repaired before the score:** the share of heard clicks was reckoned with the pace itself, so taking it off would have been circular. It now uses the ratio of double to single intervals.
+- Recount by a second program and replay from a clean copy agree. Branch `claude/gulf-of-mexico-pace`, [text](pull-requests/pace-of-the-hour.md).
+
+### A gap in the sparing merges (2026-12-24, 05:05 UTC)
+
+- Two branches (#2150, #2158) conflicted with main and were refused: `sync.py` merged only the branch they build on, which is behind main itself now. It merges main as well from now on. Both are clean.
 
 ## Unresolved methodological concerns
 

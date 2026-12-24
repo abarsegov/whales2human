@@ -46,6 +46,7 @@ BRANCHES = {                                                                # me
     "claude/company-pace": (2389, "claude/gulf-again"),
     "claude/dive-in-step": (None, None),                                    # not opened yet
     "claude/depth-elsewhere": (None, None),                                 # not opened yet
+    "claude/gulf-of-mexico-pace": (None, None),                             # not opened yet
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")

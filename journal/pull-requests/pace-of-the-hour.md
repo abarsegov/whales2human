@@ -1,0 +1,45 @@
+<!-- Title: [NEW] In the Gulf of Mexico another whale's clicks foretell a whale's pace as well as its own do (planned test, held on new hours, too few new days) -->
+Stands alone. It takes the shared click pace of #1978, #1979 and #2022 to a fourth region and for the first time through whole hunts.
+
+## One claim
+
+- **ID:** NEW. Related: #1978, #2022, #2310.
+- **Owner:** @abarsegov.
+- **Agent:** Claude Code froze two plans, counted the whales, showed the power, scored each plan once, and tried to break it. A second program that shares no code gives the same numbers, but it is by the same agent. No second person has checked it.
+- **Type:** planned test on new hours of a known season. The comparison in the title was found after the score.
+- **After this PR a reader should believe:** in the Gulf of Mexico the click pace of a hunting whale ten minutes ahead can be told from a companion's clicks about as well as from its own. The whales share a pace of the hour. No listening is shown.
+
+One README row is added. The progress bar is unchanged.
+
+## Evidence
+
+- **Plans:** `experiments/gulf-pace/plan.md`, commit 92ca10918c, and `plan-more.md`, commit 5580e92d64.
+
+| | New hours, planned | Verdict |
+| --- | --- | --- |
+| Whales heard at once click at a similar pace | **+0.52 (0.30 to 0.69)**, 1,598 pairs on 30 days | held |
+| They do not take up each other's changes within five minutes | +0.09 (-0.02 to 0.19), limit 0.15 | not confirmed |
+| Others foretell a whale's pace 15 minutes ahead beside its own past | **+0.30 (0.06 to 0.44)**, 7.5% of the squared error | held |
+| The first plan, season of 2019 to 2020 only | 5 days with two whales at once, 15 needed | no verdict |
+
+- **After the score:** ten minutes ahead a companion's present pace gives +0.48 (0.18 to 0.68), the whale's own +0.44 (0.13 to 0.67). Difference -0.04 (-0.12 to 0.05), 140 whales on 19 days. Five minutes ahead its own is better by 0.10 (0.03 to 0.23).
+- **Strongest rival, a shared hour: it is enough.** Whales that had fallen silent before this one was heard foretell as well, +0.59 (0.18 to 0.78). Whales that hunt one after the other are as alike as whales heard at once for about an hour. Paces drawn with a pace of the hour and nobody minding another give the same forecast.
+- **Tried to break it:** whales swapped where their angles cross, echoes, clicks lost in noise, the heaviest days, odd paces.
+- **Weakest point:** new hours are not new encounters. The files lie between those that shaped the question, partly with the same groups on the same days. The independent days are 12, too few for a vote.
+- **Not shown:** that a whale attends to another. Why large males at the entrance of the Gulf of Maine keep a pace of their own (#2310) and these whales do not.
+- **What would refute it:** a season with 15 days or more in which a whale's own pace ten minutes before is closer to its next one than a companion's by 0.2 or more, bounds above 0.
+- **Sources:** S1812G in SOURCES.md, 2,787 files of three deployments, size and MD5 of each listed. @ponikarovskii pointed the project to these arrays in #1062.
+- **Replay:** `experiments/README.md#the-pace-of-the-hour`, two minutes from the published tables. Run again from a clean copy of the branch, every output was the same. No manual step.
+
+## Before requesting review
+
+- [x] I linked this PR and its owner in LOG.md and updated the open track.
+- [x] I added a dated entry in DISCOVERY_REVIEWS.md with this PR link.
+- [x] I checked the README discovery table and edited it only if a finding changed.
+- [x] I updated the SOURCES.md use log and checked researcher credit, even for reused inputs.
+- [x] I kept earlier results and linked any correction or failed theory.
+- [x] I checked that no private, sensitive or unlicensed files are in the diff.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv
