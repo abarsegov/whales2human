@@ -1155,6 +1155,21 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **#1782 rebuilt from all 130 recordings** by @YevgeniyMovsesov, from the text of the plan alone: +0.15 (-0.04 to 0.42), not confirmed either. The gap to the left-out days is smaller than ours. JAX has no settled vertical: do not read a course from AMAR511. Without it our table gives +0.08 (-0.11 to 0.35).
 - **#2558 recounted** by @siriusfreak: all numbers the same. One line of the plan was wrong (93% of the pairs come from BLE, not three of four), noted there.
 
+### E117 Does one whale's click shift another's next click, in the Gulf of Mexico? (2026-12-24, development files only, **too faint, dropped**)
+
+- **Why:** the lead of T-1171, a push of 2 ms off Hawaii, waits for a larger group. The arrays in the Gulf have 34,000 pair-minutes, Hawaii 2,189.
+- **Why not:** of the clicks a whale should make, the tables hold 14% in a chain that can be followed. 2,527 of 10,352 pair-minutes of the first files were of use. The error of the squared push is 4.6 ms², worse than off Hawaii (2.1). A planted push of 3 ms was not seen. All files together would reach about 3 ms.
+- **Trap worth keeping:** if clicks of two whales arrive together, one is lost, and that alone makes a push of about 2 ms locked to the recorder's clock. A real one has a phase that differs from pair to pair.
+- @yesetsissenov has the question in hand on the AEON landers (#1863), sealed and with better power. Not ours.
+
+### E118 Does the moment add anything to the hour? (2026-12-24, plan 9b139d46933 public at 07:41 UTC, scored right after, **open by a hair**)
+
+- **Why:** E049 saw +0.05 to +0.07 in four measures for whales of one moment beyond whales of the hour, none certain. That addition is all a listener could make. So all Atlantic recorders together, 16,337 whales, 39 deployments, 60 degrees apart or more.
+- **Pace: +0.015 (-0.077 to +0.111).** The plan asked for an end below +0.10. A second program agrees. The likeness does not fade in two hours (+0.18 at once, +0.14 to +0.21 later).
+- **For the goal:** a whale takes up less than about 11% of another's deviation in pace. The +0.05 to +0.07 of E049 did not come back in the sum.
+- **Lesson:** draw days that differ in how alike their whales are. The real error was 0.048, the planned one 0.035.
+- Not a finding and no new recordings, so no pull request. Branch `claude/moment-or-hour` (fce74d645f7), told on #2097.
+
 ### Rows doubled by our own merges (2026-12-24, 07:20 UTC)
 
 - When a branch and the one it builds on had both changed a row, `sync.py` kept both versions. Eleven branches showed doubled rows in README, LOG or SOURCES and three pages a doubled paragraph, for about half an hour. All are repaired. `sync.py` now stops at a branch with two versions of a row.
