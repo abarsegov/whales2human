@@ -1353,6 +1353,11 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Done:** `comments/1976-e.md` (#1976 was merged at 19:24 UTC, before the comment went out) and `comments/2311-f.md`. The open branches stay as they are, as the maintainer asked. The title of #2311 becomes "Whales an hour apart may swim alike a little: clear only with both places together" with its next merge of main.
 - **Rule from now on:** a plan names the units, prints what they are worth, and uses the widened interval for its verdict.
 
+### E123, continued: ADEON and AEON (2026-12-24, 20:15 UTC, 3.3 million files read, VAC and JAX of ADEON still to end)
+
+- **No recording passes for another place or time so far.** 49 recordings of CHB (AMAR493, June and July 2018, and AMAR507, 2 April 2018) lie in two folders of the same recorder under the same name. Our tables hold six of them, each once.
+- 444 more files share one of seven sounds. They are empty: tens of millions of samples in 114 to 122 kB (WIL AMAR504, AEON4 AMAR509, AEON5 AMAR501, AEON WIL AMAR371).
+
 ### E130 Are our click trains in the Gulf of Mexico machines? (2026-12-24, 20:00 to 20:07 UTC, check, **no**)
 
 - **Why:** @crimeacs ([#2727](https://github.com/DenisSergeevitch/whales2human/pull/2727)) finds exact machine beats on 34 of 240 days of the deep recorders, many at 0.4 to 0.8 s, the pace of hunting clicks. Our pages #2560, #2564, #2666 and #2719 rest on trains from the Gulf. The old guard of #2666 only looked for intervals even to 1%. A propeller heard with an error of 10 ms would pass it.
