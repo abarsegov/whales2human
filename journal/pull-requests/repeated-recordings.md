@@ -7,7 +7,7 @@ Stands alone. Related: #2666, #1765.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code read the archive's own note on one disc, found the same trains of clicks under two names, and then compared the sound of all files of the 19 deployments by the checksum in their headers.
 - **Type:** correction of a source.
-- **After this PR a reader should believe:** in the deep Gulf of Mexico recordings of NOAA (SRHGOM), the files of S9 from 2 April 2020 on must not be used as recordings of that place and time. They are S7 from 11 June to 23 September 2018, hour by hour backwards.
+- **After this PR a reader should believe:** in the deep Gulf of Mexico recordings of NOAA (SRHGOM), the files of S9 from 2 April 2020 on must not be used as recordings of that place and time. They are S7 from 11 June to 23 September 2018, in mixed order: 203 stretches that each run back hour by hour. True times come from the list, never from turning the block round.
 
 No discovery changes and the progress bar stays.
 
@@ -17,7 +17,9 @@ No discovery changes and the progress bar stays.
 - **Result:** both agree in 1,547 pairs, all between `dep01_s7` and `dep04_s9`. No other sound is stored twice. The files themselves differ in name, size and file checksum, so comparing file checksums finds nothing.
 - **Independent hint:** the archive's note on this disc says that its times were made up again after a rescue, "Maybe data was recovered from a previous deployment? Do not trust data after 2020-04-02!"
 - **Why it matters:** a split by date that has S7 of 2018 on one side and S9 of 2020 on the other has the same sound on both.
-- **Who is touched:** by our search of `main` and of the open pull requests on Gulf recorders, only our own test in #2666. Without these files its four verdicts stay the same.
+- **Order (corrected after review):** in the order of the names of 2020, 1,344 of 1,546 steps go back by about one hour, 142 further back and 60 forward, by up to 101 days. Turning the whole block round is wrong by 38 days for the middle file. @crimeacs and @DenisSergeevitch found this.
+- **Checked by another program:** @crimeacs compared 60 pairs drawn at random, 60 agree.
+- **Who is touched:** our own test in #2666, whose four verdicts stay the same without these files, and 7 stretches that @crimeacs had set aside for the test of a click detector. We found no other use in `main` or in the open pull requests on Gulf recorders.
 - **Weakest point:** twelve files have no length or checksum in the header and were not compared. Four files of S9 on 2 April 2020 have no twin, and the note does not trust their time either.
 - **Sources:** SRHGOM in SOURCES.md. No audio included.
 - **Replay:** `experiments/README.md#t-2700-recordings-stored-twice`, one command, six minutes, no packages. It takes any folder of FLAC files in the bucket. No manual step.

@@ -1210,7 +1210,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **How it came up:** the review of #2325 asked for both ways to weigh days alike. One gave +0.11 (0.02 to 0.19) for newcomers in the Atlantic. A hint, one of four readings.
 - **Test:** the tables of #2560, where recording never stopped and nobody had looked at who came first. 655 newcomers on 32 days. **-0.02 (-0.07 to +0.02)**, the hinted reading -0.09 (-0.19 to 0.00). 10% would have been seen in 96% of tries.
 - **New control:** the same newcomers with whales that had fallen silent up to two hours before, moved in time as if they clicked now. Heard now less silent +0.02 (-0.03 to +0.06). Use this control in every later test in which one whale seems to answer another.
-- Branch `claude/newcomers-gulf`, page `theories/failed/newcomer-pace.md`. **Hold until #2560 is merged**, then add the records and open it.
+- Branch `claude/newcomers-gulf`, page `theories/failed/newcomer-pace.md`. #2560 was merged on 24 December, the records are written and the pull request waits to be opened.
 - **Listener tests so far, all without an answer:** starts, stops, pauses, slow clicks, whale ahead or behind, newcomers (two oceans), company against alone.
 
 ### E121 Do large whales come where small ones have been clicking? Gulf of Mexico (2026-12-24, plan b08d5e97122 at 14:05 UTC, scored right after, **no order**)
@@ -1220,7 +1220,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - Together more than days apart: ratio 1.40 (0.98 to 1.97), not shown.
 - **Limit:** one hydrophone hears some kilometres. They may have met before.
 - Branch `claude/who-comes-first`, page `theories/failed/large-after-small.md`, built on #2666. **Hold until #2666 is merged,** like E120, so that the queue does not grow by results without a finding.
-- **Scored again 2026-12-24, 16:09 UTC, without the repeated files of S9** (E123), in which time runs backwards, so before and after were swapped there: +0.04 (-0.06 to +0.13), ratio 1.40 (0.98 to 2.02). Verdict unchanged. With both halves of a train within the limits of size: +0.05 (-0.06 to +0.16).
+- **Scored again 2026-12-24, 16:09 UTC, without the repeated files of S9** (E123), in which time runs backwards for hours at a stretch, so before and after were swapped there: +0.04 (-0.06 to +0.13), ratio 1.40 (0.98 to 2.02). Verdict unchanged. With both halves of a train within the limits of size: +0.05 (-0.06 to +0.16).
 
 ### E122 Slow clicks of males among females, deep Gulf of Mexico (2026-12-24, 14:15 UTC, supply only, **none found, closed**)
 
@@ -1242,10 +1242,10 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 
 - When a branch and the one it builds on had both changed a row, `sync.py` kept both versions. Eleven branches showed doubled rows in README, LOG or SOURCES and three pages a doubled paragraph, for about half an hour. All are repaired. `sync.py` now stops at a branch with two versions of a row.
 
-### E123 Two months of S9 in 2020 are S7 in 2018, stored again backwards (2026-12-24, 15:50 UTC, **source fix, #2700**)
+### E123 Two months of S9 in 2020 are S7 in 2018, stored again in mixed order (2026-12-24, 15:50 UTC, **source fix, #2700**)
 
 - **How it came up:** @siriusfreak asked for the metadata of #2666. In the same folder lay a note on one disc of S9: rescued without times, times made up again, "Maybe data was recovered from a previous deployment? Do not trust data after 2020-04-02!" We had used these files.
-- **Test:** the header of a FLAC file holds the length and the MD5 of the decoded sound. Read for all 74,482 files of the 19 deployments. **1,547 pairs, all between S7 of 11 June to 23 September 2018 and S9 of 2 April to 8 June 2020,** hour by hour backwards. No other sound is stored twice. File checksums differ, so they had shown nothing.
+- **Test:** the header of a FLAC file holds the length and the MD5 of the decoded sound. Read for all 74,482 files of the 19 deployments. **1,547 pairs, all between S7 of 11 June to 23 September 2018 and S9 of 2 April to 8 June 2020.** No other sound is stored twice. File checksums differ, so they had shown nothing.
 - **Reach:** by our search nobody else here has used these files. In ours: E119 (one pair of 3,251 in the main number) and E121. Verdicts unchanged.
 - **Lesson:** read the notes and the metadata of an archive before the sound. And look for repeats by the checksum of the sound before splitting anything by date. `check.py` does it for any FLAC folder of the bucket in minutes.
 - Branch `claude/repeated-recordings`, page `experiments/repeated-recordings.md`.
