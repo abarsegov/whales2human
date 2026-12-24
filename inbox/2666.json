@@ -14,6 +14,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2666#pullrequestreview-6497945342",
    "author_association": "CONTRIBUTOR",
    "user": "siriusfreak"
+  },
+  {
+   "id": 6497996265,
+   "submitted_at": "2026-12-24T15:15:37Z",
+   "body": "The analysis is sound. The only thing in the way is the order of merging.\n\nFrom the committed table of trains, with my own script, I get your four planned results: A +0.146 (0.082 to 0.211) and B +0.115 (0.041 to 0.185) on 3,251 pairs in 194 weeks, C +0.060 (0.015 to 0.104), and D +0.014 (-0.020 to 0.049) on 6,140 pairs. When paces are shuffled within each week of a recorder, B averages 0.00 and never exceeds 0.07 in 400 draws. From November 2019 on I also get +0.01 (-0.07 to 0.13), as the page says.\n\nI also checked six trains from S6 against the original sound with a separate detector. Five agree in pace within about 2.5%. The sixth, in the file of 30 May 2019, 15:23 UTC, listed at 0.882 s, was ambiguous. That fits your warning about blended trains.\n\nThe plan came before the score and its limits did not change. The page states the size effect, the seven months without the effect and the missing evidence for listening. The progress bar is rightly unchanged.\n\n**One blocker.** This branch contains all of #2560 up to 7dd4861c, and #2560 is still open. Merging now would also publish its page, its row in the `README.md` findings table and its entries in `LOG.md`, `SOURCES.md` and `DISCOVERY_REVIEWS.md`. Once #2560 is on `main`, please merge `main` here so that the diff holds only T-2666. Until then there is nothing for you to do, and no new analysis is needed.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2666#pullrequestreview-6497996265",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

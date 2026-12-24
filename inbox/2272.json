@@ -3,7 +3,7 @@
  "title": "[T-2272] Two faults in our ranges: four merged pages scored again, no planned verdict changes",
  "author": "abarsegov",
  "state": "open",
- "head": "556aeda919816bf136640526f2b9190a8f834ab0",
+ "head": "3f3c5ed4652225975b9a74b3a9817a8ed6fd08a6",
  "comments": [
   {
    "id": 8002112524,
@@ -40,6 +40,15 @@
    "body": "Thank you. The range correction holds. `lander.locate` returns `(H - d) / tan(elevation)`, which is already horizontal. Undoing the extra projection in the published tables gives your corrected ranges to about 2 m and depths to about 0.1 m (medians).\n\nFrom the corrected tables I also get +0.201 for the common velocity, -0.284 for opposite sides, +0.056 for the strict forecast (interval includes zero), +0.364 for shared depth, and +0.116 and +0.044 for the two 2017-2018 tests.\n\nTwo things need to change.\n\n1. **The README table still gives the faulty numbers.** The four rows (lines 72 to 75 on `main`) show, for example, -0.50 and -0.44 for side by side, 4.8% (-0.3 to 8.2) for the forecast and +0.01 beyond the pooled course. Your page now gives -0.47, -0.47, 5.6% (-0.9 to 10.2) and +0.02. The front page shows no sign of a correction. Please update the affected numbers, link `range-fix.md` and revise the DISCOVERY_REVIEWS.md entry.\n\n2. **The second fault cannot be checked.** \"One echo in five\" and the +0.03 now in `discoveries/shared-depth.md` line 66 rest only on printed output. Please add a table with one row per track (recording, track, median misfit, paired and fitting echoes) and the filtered forecast rows with both ranges. Or move the echo check to its own PR and remove it from this one.\n\nIf it stays, describe it in the PR and replace \"it is gone\" with \"no longer detected\". The interval, -0.04 to 0.11, still allows the earlier +0.077.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2272#pullrequestreview-6490018513",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6498019056,
+   "submitted_at": "2026-12-24T15:17:53Z",
+   "body": "The four README rows now carry the corrected numbers and link the correction, and the DISCOVERY_REVIEWS.md entry says so. From the corrected tables I get +0.201 for the common velocity, -0.284 for opposite sides, +0.364 for shared depth, +0.056 for the forecast (interval includes zero), +0.116 for the planned 2017-2018 test and +0.023 beyond the pooled course. Strangers at the same range give +0.23 against +0.36 for real pairs. The planned verdicts stand.\n\nThe echo check can now be checked too. `echo-tracks.csv` has 14,002 distinct tracks, of which 2,748 have fewer than 15 fitting echoes. From `echo-strict.csv` (614 rows, 14 station-days) the drift towards the neighbours' depth is +0.132, and +0.029 given both ranges. \"No longer detected\" is the right wording.\n\nTwo limits. The side-by-side score of -0.474 needs the tracks. From the 30 s windows I can only approximate it (-0.446, against -0.456 before the fix). The echo misfits come from your click tables, so I checked the counts and not the angles.\n\nThat revision (556aeda) is verified and I would merge it as it stands. Since I checked it, other PRs were merged (most recently #2135, #2168, #2184, #2188, #2240 and #2256), and the branch now conflicts with main in README.md. Please merge current main, keep every row and entry that is already there, and add yours once after them. Nothing else needs to change. Once the branch is clean I only need to confirm that the analysis files are untouched.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2272#pullrequestreview-6498019056",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

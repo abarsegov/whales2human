@@ -78,6 +78,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2022#pullrequestreview-6497371923",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6498106952,
+   "submitted_at": "2026-12-24T15:26:37Z",
+   "body": "The numbers hold. From your tables the shared pace at the Northeast Channel is +0.258, +0.385 and +0.359 in the three years, +0.349 together and +0.210 with number of whales, noise, loudness and clock taken out. Inside the Gulf the pace is +0.240 (-0.08 to 0.45), not confirmed, and the course +0.374 (0.23 to 0.56). In seven pinned recordings the sound gives the same bearings, and most paces agree within 5%.\n\nOne thing needs repair before this merges. `experiments/aeon/after.py` line 25 still opens `tracks.csv`, `sides-tracks.csv` and `last-tracks.csv`. Commit `8e9fcaac04` replaced those three tables with `.csv.gz` files and did not change the program, and no `tracks.csv` exists at this commit. `main()` reads them first (line 116), so the documented commands `python3 after.py`, `python3 after.py plant` and `after.py figure` stop on a missing file, and the pooled +0.35 quoted in `README.md` cannot be replayed. I found this by reading the code.\n\nPlease make `tables()` read the `.csv.gz` files, rerun, and confirm that `after.txt` and `plant.txt` come out unchanged.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2022#pullrequestreview-6498106952",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []
