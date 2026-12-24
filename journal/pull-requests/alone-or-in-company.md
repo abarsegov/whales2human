@@ -1,13 +1,13 @@
-<!-- Title: [T-2389] A hunting whale clicks the same whether or not another whale hunts beside it (274 whales against themselves, frozen test, 8% and 2 dB excluded) -->
+<!-- Title: [T-2389] On average a hunting whale clicks the same whether or not another whale hunts beside it (274 appearances of males against themselves, frozen test, 8% and 2 dB excluded) -->
 Builds on #2310 and #2388 and contains their commits. Please review those first.
 
 ## One claim
 
 - **ID:** T-2389. Parents: T-2310, T-1979.
 - **Owner:** @abarsegov.
-- **Agent:** Claude Code froze the plan, checked its power with the answer hidden, scored it once and tried to break it. No second person has checked it.
+- **Agent:** Claude Code froze the plan, checked its power with the answer hidden, scored it once and tried to break it. @siriusfreak and @DenisSergeevitch rebuilt the pairs with own programs and got the same numbers.
 - **Type:** planned test. The paces and spacings had been used before for likeness between whales. Nobody had looked at the change between alone and in company outside the development year.
-- **After this PR a reader should believe:** a large male in the Gulf of Maine keeps the pace and the loudness of its hunting clicks when another whale hunts at the same place. On average it does not hurry, slow down or raise its voice.
+- **After this PR a reader should believe:** a large male in the Gulf of Maine on average keeps the pace of its hunting clicks when another whale hunts at the same place, and is heard as loud. Whether it raises its voice is not known, because its distance is not.
 
 It adds one row to the README table. The progress bar is unchanged.
 
@@ -19,17 +19,19 @@ It adds one row to the README table. The progress bar is unchanged.
 | In company less alone | Change, 95% | Limit | By the rule |
 | --- | ---: | ---: | --- |
 | Time between clicks | **+0.2% (-3.4 to +3.5)** | 8% | **no change beyond the limit** |
-| Loudness at the recorder | **-0.1 dB (-1.1 to +1.1)** | 2 dB | **no change beyond the limit** |
+| Received level at the recorder | **-0.1 dB (-1.1 to +1.1)** | 2 dB | **no change beyond the limit** |
 
-274 whales in company, 407 pairs, 57 weeks, nine recorders. Whole weeks are drawn.
+274 appearances in company, 407 pairs, 57 weeks, nine recorders. Whole weeks are drawn.
+
+- **274 is no number of whales.** Appearances that may be one male counted once: 159 groups +2.0% (-1.6 to +5.8), 137 groups +1.9% (-1.9 to +6.2), 106 groups +3.1% (-1.0 to +7.9), all inside the limits, the last only just. The plan's minimum of 100 whales is not established (`company_groups.py`).
 
 - **Would it have been seen?** A true change of 8% was found in 97% of tries, 2 dB in 90%.
-- **Tried to break it:** companion surely another whale by its pulses, two companions or more, companion within 45 degrees, whale still at the same bearing, recordings within one hour, closer spacings, other weights, any week left out. The pace stays between -2.8% and +2.9%, the loudness between -0.6 and +0.5 dB, and every interval holds 0.
+- **Tried to break it:** companion surely another whale by its pulses, two companions or more, companion within 45 degrees, whale still at the same bearing, recordings within one hour, closer spacings, other weights, any week left out. The pace stays between -2.8% and +2.9%, the received level between -0.6 and +0.5 dB, and every interval holds 0.
 - **Weakest point:** a mean hides changes in both directions. The changes spread 1.11 times as wide (0.93 to 1.36) as between two times alone, so mixed changes of some 10% are not excluded.
 - **Not in this test:** company within a few hundred metres, because the recorder gives no distance. Turns, dives and rare sounds.
 - **"Alone" may not be alone** to the whale. A silent or a far one would not be seen.
 - **What would refute it:** tags on two males that hunt together and apart on one day, with a pace more than 8% apart in one direction on most days.
-- **Sources:** S-AEONP in SOURCES.md, nothing new read.
+- **Sources:** S-AEON in SOURCES.md, nothing new read.
 - **Replay:** `experiments/README.md#alone-or-in-company`, three minutes from the published tables. No manual step.
 
 ## Before requesting review

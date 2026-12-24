@@ -1,11 +1,11 @@
-<!-- Title: [T-1979] Off California, too, whales heard together click at a similar pace -->
+<!-- Title: [T-1979] Off California whales heard together click at a similar pace -->
 ## One claim
 
 - **ID:** T-1979. Related: T-1429, T-1507.
 - **Owner:** @abarsegov
 - **Agent:** Claude Code wrote the plan and the programs, scored the test once and tried to break the result. @siriusfreak recounted every number from the tables. Page and row were then reordered and narrowed.
 - **Type:** planned test in a second ocean, on recordings whose paces nobody had compared. It adds a row to the README table.
-- **After this PR a reader should believe:** sperm whales heard together off California click at a similar pace. Much of it seems to be the kind of company: many small whales click fast, a few whales, often larger, click slowly. Whales of other recordings of the same day are nearly as alike, so nothing shows that the moment matters.
+- **After this PR a reader should believe:** sperm whales heard together off California click at a similar pace. Much of it seems to be the kind of company: many small whales click fast, a few whales, often larger, click slowly. Whales of other recordings within about 1.5 hours are nearly as alike, so nothing shows that the moment matters. Later the same day no likeness is seen.
 
 The progress bar is unchanged, because this is a shared situation and no evidence that one whale listens to another.
 
@@ -24,7 +24,8 @@ The progress bar is unchanged, because this is a shared situation and no evidenc
 1 means equal pace, 0 as different as whales of other encounters (+0.04).
 
 - **Strongest objection, seen after the score:** with the number of whales in the recording taken out, +0.20 (-0.13 to 0.49) is left. Between two small whales the likeness is not certain either, +0.12 (-0.14 to 0.32). The page and the README row say so.
-- **Same recording against another recording of that day**, with the same least difference in delay: +0.07 (-0.09 to 0.22) at 0.3 ms, +0.15 (0.00 to 0.28) at 1 ms. Not certain, and too weak to exclude a small part.
+- **Same recording against another recording of that day**, with the same least difference in delay: +0.07 (-0.09 to 0.22) at 0.3 ms, +0.15 (0.00 to 0.28) at 1 ms. Not certain, and too weak to exclude a small part. 6,896 of the 7,350 pairs of different recordings are at most 1.5 hours apart. The other 454 give +0.05 (-0.37 to 0.55). From 6 to 24 hours apart: -0.32 (-0.57 to -0.08).
+- **In the western Atlantic** (#1978, still open) the main planned test of a common pace was not confirmed, +0.24 (-0.17 to 0.60). Two others were.
 - **Rule 2 rests on two crowded encounters.** Without them +0.29 (-0.05 to 0.48). Rule 1 stays, +0.46 (0.16 to 0.69).
 - **Size is not ruled out.** If 40% of the spread in measured length were error, the neighbours would add nothing certain. The plan says we then may not rule size out.
 - **Tried to break it:** shuffled delays give 47 whales instead of 652. Ten pairs are one whale and its drifting echo, without them +0.51. Leaving out any one encounter gives +0.44 to +0.60.

@@ -26,7 +26,7 @@ It adds one row to the README table. The progress bar is unchanged.
 | Only earlier whales that this one comes from behind, 95%, not planned | +0.1% (0.0 to +0.2), 341 whales | |
 | Earlier whales that may be the same, 95%, not planned | -20.9% (-30.8 to -10.5), 540 whales | |
 
-- **Could the instruments have been found?** Yes. An effect of the echo or the temperature, planted as strongly as whales really resemble each other, takes off 33 to 38%, and earlier whales then add nothing in 30 of 30 runs.
+- **Could the instruments have been found?** For pace yes: an effect of the echo or the temperature, planted as strongly as whales really resemble each other, takes off 33 to 38%. For course only if a reading means the same direction at both places (-16 to -30%, half as strong -3 to -12%). If it means another direction in each season the planned program would mostly miss it. So we gave each place its own answer, after the score: planted effects are found (-26 to -29%, half as strong -8 to -12%), and the real instruments give **+0.5% (-2.0 to +3.6)**.
 - **Tried to break it:** a forest of trees instead of lines (instruments again nothing), every week left out in turn (course -14 to -18%), two whales of one recording, which are surely two.
 - **Two for certain:** whales of one recording share a course, likeness +0.50 (+0.29 to +0.73). Whales of two recordings with the later one behind do not, +0.03 (-0.11 to +0.21). Companions that swim on are ahead, like the whale itself. In a simulated company with no whale counted twice those behind give -0.10, so this check cannot tell a company from one whale, and how much of the 16% is company stays open.
 - **Counterexample:** beyond the instruments, earlier whales 60 degrees away or more and at most 45 minutes before add nothing, -0.5% (-7 to +9) for course. Over the whole 12 to 90 minutes this is open, as @lwroo showed.
@@ -34,7 +34,7 @@ It adds one row to the README table. The progress bar is unchanged.
 - **Weakest points:** the echosounder sees the water above the recorder and not where the whales hunt. Currents were not measured.
 - **What would refute it:** an instrument nearer to the whales that foretells their course as well as earlier whales do.
 - **Of use to others:** an hourly table of echo strength, echo depth and bottom temperature, and a small reader for the raw files.
-- **Sources:** SADEON, and new SADEONE, in SOURCES.md. No raw files included.
+- **Sources:** SADEON, and new SADEONE, in SOURCES.md. No raw files included. SHA-256 of the 3,977 raw files behind the hours and of the two XML files in `experiments/instruments/inputs-sha256.csv`.
 - **Replay:** `experiments/README.md#earlier-whales-or-instruments`, two minutes from the tables. No manual step.
 
 ## Before requesting review

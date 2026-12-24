@@ -1,4 +1,4 @@
-<!-- Title: [T-1976] Whales that hunt off Cape Hatteras share a course too -->
+<!-- Title: [T-1976] Whales that hunt off Cape Hatteras shared a course too, in one season (planned test) -->
 Extends #1254. Follows the failed test in #1782 and contains its commits, because it repeats that test with the same program. Best reviewed after #1782.
 
 ## One claim

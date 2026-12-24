@@ -1,4 +1,4 @@
-<!-- Title: [T-2022] At the entrance to the Gulf of Maine, too, whales heard within hours share a click pace. Inside the Gulf the first try did not confirm it, a second one did -->
+<!-- Title: [T-2022] At the entrance to the Gulf of Maine, too, whales heard within hours share a click pace. Inside the Gulf it is not confirmed -->
 Extends #1978 to another network and contains its commits. Best reviewed after #1782 and #1978.
 
 ## One claim
@@ -7,7 +7,7 @@ Extends #1978 to another network and contains its commits. Best reviewed after #
 - **Owner:** @abarsegov. AEON was brought into the project by @yesetsissenov.
 - **Agent:** Claude Code wrote the plans, streamed the recordings, scored each test once and tried to break the result. @siriusfreak recounted the numbers from the tables. The wording was then corrected.
 - **Type:** planned tests on a network not used for this question before.
-- **After this PR a reader should believe:** the common click pace of whales heard at one place within hours is no peculiarity of the southern recorders. At the Northeast Channel it held in each of three years. At three more recorders inside the Gulf a [later planned test](https://github.com/abarsegov/whales2human/blob/claude/gulf-again/discoveries/gulf-second-look.md) held, +0.40 (0.25 to 0.52). The first one at four places inside had not confirmed it, +0.24 (-0.08 to 0.46). A common course was not confirmed at the channel, and a neighbour's clicks add nothing measurable to the forecast of a whale's next pace.
+- **After this PR a reader should believe:** the common click pace of whales heard at one place within hours is no peculiarity of the southern recorders. At the Northeast Channel it held in each of three years. At four places inside the Gulf it is not confirmed, +0.24 (-0.08 to 0.46). A later test there is in #2388, not reviewed yet. A common course was not confirmed at the channel, and a neighbour's clicks add nothing measurable to the forecast of a whale's next pace.
 
 It extends the README row of the shared pace. The progress bar is unchanged, because a common pace is a shared situation and no evidence that one whale listens to another.
 
@@ -38,7 +38,7 @@ Jordan Basin gives two thirds of the pairs of pace and shows none (+0.01, -0.45 
 - **No verdict:** Wilmington 2021 and the second AEON site have too few recordings with two whales.
 - **Tried to break it:** noise, loudness, number of whales and time of day all taken out leave +0.21 (0.13 to 0.29). Only slow clickers +0.29 (0.19 to 0.40), a weak check against pilot whales. As in #1978, being heard together adds nothing: -0.02 (-0.08 to 0.06) against whales of other recordings up to 1.5 hours away, both 12 degrees apart or more. After six hours the likeness is gone.
 - **Weakest points:** one place holds the finding, four others did not confirm it. The same food would explain a common pace. The course is hard to see for far whales: a common course in half of the recordings would have shown, in a third not. The array of 2024 needed a simpler fit, checked on the other recorders.
-- **Sources:** S-AEONP in SOURCES.md. No audio included. The dates overlap with those held out in #1863, which asks about single clicks. We did not look at that.
+- **Sources:** S-AEON in SOURCES.md. No audio included. The dates overlap with those held out in #1863, which asks about single clicks. We did not look at that.
 - **Replay:** `experiments/README.md#click-pace-in-the-gulf-of-maine`, ten minutes from the tables. No manual step.
 
 ## Before requesting review

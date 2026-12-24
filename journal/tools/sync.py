@@ -47,7 +47,7 @@ BRANCHES = {                                                                # me
     "claude/dive-in-step": (2558, None),
     "claude/depth-elsewhere": (2559, None),
     "claude/gulf-of-mexico-pace": (2560, None),
-    "claude/crowd-pace": (None, "claude/gulf-of-mexico-pace"),               # not opened yet
+    "claude/crowd-pace": (2564, "claude/gulf-of-mexico-pace"),
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")
@@ -103,6 +103,40 @@ def again(where, name, ref, bases):
         (Path(where) / name).write_text(parts[0].read_text())
 
 
+def record(name, x):
+    """what a row or an entry is about, None for any other line. Two lines about the same thing are two versions of one row"""
+    if name in ("README.md", "discoveries/README.md", "theories/failed/README.md", "theories/current/README.md"):
+        m = re.match(r"\| \[.*?\]\(([a-z0-9/-]+\.md)\) \|", x)
+    elif name in ("LOG.md", "SOURCES.md"):
+        m = re.match(r"\| (2026-\d\d-\d\d) \|", x) and re.search(r"\[(T-\d+ · [^\]]*)\]", x) or re.match(r"\| (T-\d+ · [^|]*)\|", x)
+        return m and (x[:12], m.group(1))
+    elif name == "DISCOVERY_REVIEWS.md":
+        m = re.match(r"\*Reviewed (\S+ (?:on|in) \[#\d+\])", x)
+    else:
+        return x[:34] if len(x) > 60 and not x.startswith("|") else None      # a page: two versions of a paragraph below each other
+    return m and m.group(1)
+
+
+def twice(where, ref):
+    """rows that a merge left in two versions, unless main has them so"""
+    out = []
+    for name in git(where, "diff", "--cached", "--name-only", "HEAD", "--", "*.md").stdout.split():
+        p = Path(where) / name
+        if not p.exists() or name == "experiments/README.md":
+            continue
+        known, seen, last = set(git(where, "show", f"upstream/main:{name}", check=False).stdout.split("\n")), {}, None
+        for x in p.read_text().split("\n"):
+            k = record(name, x)
+            table = name.endswith("README.md") or name in ("LOG.md", "SOURCES.md", "DISCOVERY_REVIEWS.md")
+            before = seen.get(k) if table else last if last and record(name, last) == k else None
+            if k and before is not None and not (x in known and before in known):
+                out.append(f"two versions in {name}: {x[:110]}")
+            if k:
+                seen[k] = x
+            last = x if x else last
+    return out
+
+
 def merge(where, ref, message):
     bases = git(where, "merge-base", "--all", "HEAD", ref).stdout.split()
     git(where, "-c", "merge.conflictStyle=diff3", "merge", "--no-commit", "--no-ff", ref, check=False)
@@ -114,6 +148,9 @@ def merge(where, ref, message):
     git(where, "add", "-A")
     if trouble or git(where, "grep", "-nE", "^(<<<<<<<|>>>>>>>|[|]{7})( |$)", "--", "*.md", check=False).stdout:
         return trouble or ["conflict markers left"]
+    double = twice(where, ref)
+    if double:
+        return double
     if git(where, "status", "--porcelain").stdout or git(where, "rev-parse", "-q", "--verify", "MERGE_HEAD", check=False).stdout:
         git(where, "commit", "-qm", message + TRAILER)
     return []

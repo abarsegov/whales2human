@@ -1,9 +1,9 @@
-<!-- Title: [NEW] Where more sperm whales hunt they click faster, in the Gulf of Mexico and off Virginia to Florida (frozen tests, two held, two not confirmed) -->
+<!-- Title: [T-2564] Where more sperm whales hunt they click faster, in the Gulf of Mexico and off Virginia to Florida (frozen tests, two held, two not confirmed) -->
 Builds on #2560 (the pace of the hour) and contains its commits. New here: `discoveries/crowd-pace.md` and `experiments/crowd-pace/`.
 
 ## One claim
 
-- **ID:** NEW. Related: #2560, #1979, #2273, #2310, #2389.
+- **ID:** T-2564. Related: #2560, #1979, #2273, #2310, #2389.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code froze the plan, counted the whales, showed the power, scored once, and tried to break it. A second program that shares no code gives the same five results, but it is by the same agent. No second person has checked it.
 - **Type:** planned test. Shaped with the first files of the Gulf of Mexico. All paces had been used before for other questions.

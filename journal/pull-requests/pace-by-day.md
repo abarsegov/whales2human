@@ -1,4 +1,4 @@
-<!-- Title: [T-2273] Hunting whales click faster by day in two regions, and a daily curve explains little of why whales of one hour click alike (frozen test) -->
+<!-- Title: [T-2273] Hunting whales click faster by day at the entrance of the Gulf of Maine and at Blake Escarpment, and a daily curve explains little of why whales of one hour click alike (frozen test) -->
 Builds on #2233, which builds on #2022, and contains their commits. Please review those first.
 
 ## One claim
@@ -7,7 +7,7 @@ Builds on #2233, which builds on #2022, and contains their commits. Please revie
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code found the pattern in one year, froze the test, scored it once and tried to break it. @siriusfreak recomputed both tests with an own program, same numbers and verdicts.
 - **Type:** planned test. The paces had been used before for other questions, never by the hour of the day.
-- **After this PR a reader should believe:** at the entrance of the Gulf of Maine and off Virginia to Florida hunting sperm whales leave less time between clicks by day than in the evening. A daily curve explains little of why two whales of the same hour click alike.
+- **After this PR a reader should believe:** at the entrance of the Gulf of Maine and at Blake Escarpment hunting sperm whales leave less time between clicks by day than in the evening. The planned test off Virginia to Florida held as a whole, but without Blake Escarpment -1.4% (-5 to +2) is left, and four other places there show nothing. A daily curve explains little of why two whales of the same hour click alike.
 
 It adds one row to the README table. The progress bar is unchanged.
 
@@ -31,7 +31,7 @@ It adds one row to the README table. The progress bar is unchanged.
 - **A second planned test failed:** whales at Blake Escarpment hunt 106 m deeper by day (explored). At two other places it is +2 m (-93 to +50), with 29 whales by day.
 - **Weakest points:** a recorder knows no individuals, so whales that change their pace and others that take their place look the same. The cause is unknown.
 - **What would refute it:** two more years at the entrance of the Gulf without a difference, or tagged whales that keep their pace through day and night.
-- **Sources:** S-AEONP, SADEON, S285P and S279A in SOURCES.md. No new audio read.
+- **Sources:** S-AEON, SADEON, S285P and S279A in SOURCES.md. No new audio read.
 - **Replay:** `experiments/README.md#click-pace-by-day`, three minutes from the tables. No manual step.
 
 ## Before requesting review

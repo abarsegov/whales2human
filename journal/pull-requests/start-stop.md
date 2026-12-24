@@ -19,6 +19,7 @@ It goes to the failed theories. No README row, and the progress bar is unchanged
 | Start, then another whale's start | +0.2 (-0.6 to +1.1) | +1.4 (+0.6 to +2.3) |
 | Stop, then another whale's stop | +0.5 (-0.5 to +1.6) | +1.0 (+0.3 to +1.8) |
 | Stop, then another whale's start | **+1.9 (+0.8 to +2.9)** | **+0.4 (-0.1 to +0.9), not confirmed** |
+| Start, then another whale's stop, planned control | | -0.8 (-1.4 to -0.2) |
 
 95% intervals, whole weeks drawn. The rule for "independent" was an interval within 3 in 100.
 
@@ -27,7 +28,8 @@ It goes to the failed theories. No README row, and the progress bar is unchanged
 - **Could it see an effect?** One follower in 100 stops is found in 78% of trials of the second test, two in 100 in all.
 - **Common starts and stops of the second test:** they come from whales 13 to 14 degrees apart, the limit of our count, where one crowded direction spills into the next. Beyond 20 degrees: -0.1 (-0.8 to +0.6) and -0.5 (-1.1 to +0.1). Made after the score.
 - **Our guess about dives was wrong.** At most one in eight starts of the planned tests is the start of a hunt, the others are whales that turn. So we counted again, after the score, with two minutes of full silence: 3,547 likely hunt starts, -0.2 (-1.0 to +0.6).
-- **The trap:** in that count, starts after another whale's stop are 1.3 in 100 too many (+0.4 to +2.1). Mostly this is one whale that swims from one direction to the next: 69% of such pairs at 20 to 40 degrees have the same loudness, 29% in the reverse order. A remainder at 90 to 180 degrees (80 pairs, 59 by chance) is not one whale passing the recorder, as a check asked for by @lwroo shows, and stays unexplained.
+- **The trap:** in that count, starts after another whale's stop are 1.3 in 100 too many (+0.4 to +2.1). One whale that swims from one direction to the next may explain part: 69% of such pairs at 20 to 40 degrees have the same loudness, 29% in the reverse order. But only 11 of the 47 pairs too many lie there. 21 lie at 90 to 180 degrees and are not one whale passing the recorder, as a check asked for by @lwroo shows. They stay unexplained.
+- **The reverse order:** a stop after another whale's start is 1.65 in 100 too many (+0.84 to +2.49, 303 pairs against 245), all of it from whales 13 to 20 degrees apart. Beyond 20 degrees it is 145 against 171. We count it as a limit of the measure.
 - **Weakest points:** close companions within 13 degrees are not tested, and tagged companions often do begin a dive together (T-1229). Followers noticed late are lost. The distance between the whales is unknown.
 - **Replay:** `experiments/README.md#starting-and-stopping-together`, five minutes from the tables. No manual step. Four recordings read again from the audio gave the same clicks.
 

@@ -9,7 +9,7 @@
 
 `lander.locate` returns the horizontal range of a whale. `heading.py`, `strict.py` and `formation.py` projected it to the horizontal once more. `vertical.py` and `depth_checks.py` used it where the straight path belongs. Half of the whales came out less than 2% too near, one in twenty 13 to 44%.
 
-**Added on 2026-12-23: one echo in five does not fit.** Range and depth foretell the elevation at which the echo comes down. We measure it and never compared. For 2,748 of 14,002 tracks it is more than 5 degrees off. We do not know why. Without those tracks every planned verdict stays (`experiments/adeon/echo-check.md`), here and in #2097, #2150 and #2331. One side result goes: the drift towards the neighbours' depth is gone once both ranges are taken out, +0.03 (-0.04 to 0.11) instead of +0.08.
+**Added on 2026-12-23: one echo in five does not fit.** Range and depth foretell the elevation at which the echo comes down. We measure it and never compared. For 2,748 of 14,002 tracks it is more than 5 degrees off. We do not know why. Without those tracks every planned verdict stays (`experiments/adeon/echo-check.md`), here and in #2097, #2150 and #2331. One side result is no longer detected: the drift towards the neighbours' depth once both ranges are taken out, +0.03 (-0.04 to 0.11) instead of +0.08. That interval still allows the earlier value. Every track is in `corrected/echo-tracks.csv` with its misfit and echoes, and the rows of that forecast in `corrected/echo-strict.csv`.
 
 ## Evidence
 
@@ -27,13 +27,13 @@ All others are in `experiments/adeon/range-fix.md`.
 
 - **Pages of others that use our tables** (T-1692, T-1731, T-1760, T-1789): we ran their programs on the corrected tables. Their verdicts stay too.
 - **The published tables are untouched**, because other pages pin their checksums. The corrected ones are in `experiments/adeon/corrected/`.
-- **Weakest point:** the four pages still show the numbers as first scored in their text and figures. Each has a note at the top with the corrected main number.
+- **Weakest point:** the four pages still show the numbers as first scored in their text and figures. Each has a note at the top with the corrected main number, and the README table has the corrected ones.
 - **Not affected:** everything that uses directions alone, and the clicks answered by neighbours (#1255).
 - **Open pull requests with the same fault** (#1977, #2097, #2150, #2158) get the corrected numbers in their own branches.
 - **Sources:** SADEON in SOURCES.md. No audio read.
 - **Replay:** the commands in `experiments/README.md` are the same. They need the tracks, which take the audio to make. The checks of the other pages run from the tables.
 
-It changes no row of the README table. The progress bar is unchanged.
+Four rows of the README table now show the corrected numbers and link the correction. No finding is added or withdrawn. The progress bar is unchanged.
 
 ## Before requesting review
 

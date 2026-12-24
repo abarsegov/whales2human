@@ -1,4 +1,4 @@
-<!-- Title: [T-1978] Whales heard at one place within hours click at a similar pace, main test not confirmed -->
+<!-- Title: [T-1978] At some sites whales heard within hours click at a similar pace, not confirmed at Blake Escarpment (main test) -->
 Uses the whale tracks of #1782 and contains its commits. Best reviewed after #1782.
 
 ## One claim
@@ -28,7 +28,7 @@ It adds a row to the README table. The progress bar is unchanged, because a comm
 - **The planned forecast failed** in test 1: 29% more squared error than the mean of the season. In test 3 it removed 33%.
 - **Being together adds nothing we can see:** one recording minus the same day in other recordings -0.04 (-0.13 to 0.06), 45 station-days. Found by @siriusfreak.
 - **Plan and code differ in one detail,** found by @RenatBogdanov: which of two intervals the tolerance of a fifth refers to. With the plan's wording test 1 gives +0.40 (0.04 to 0.66) and would pass. We keep the verdict of the frozen code.
-- **Tried to break it, after the scores:** no whale is counted twice, neither as an echo nor as a split train. Noise, loudness, missed clicks, time of day and time of year each leave +0.36 to +0.48.
+- **Tried to break it, after the scores:** no whale is counted twice, neither as an echo nor as a split train. Noise, loudness, missed clicks, time of day and time of year each leave +0.36 to +0.48. **Noise, loudness, gaps and clock taken out together, as planned, leave +0.07 (-0.24 to 0.40) in test 1, +0.25 (-0.15 to 0.69) in test 2 and +0.41 (0.18 to 0.58) in test 3.** Only test 3 stays above zero.
 - **How long:** +0.49 in the same recording, +0.23 to +0.32 between 1.5 and 6 hours, near zero after a day, in both sets of recordings.
 - **Is it size?** Planned separately, `experiments/adeon/length-plan.md`, commit 144d23433, before any length outside Blake Escarpment was computed. Body length is read from the pulses inside the clicks. With length taken out +0.37 (0.11 to 0.60) remains at other sites (140 pairs, 46 station-days, 128 of them with paces scored before), +0.31 (0.13 to 0.47) at Blake Escarpment. That rule is met. Two others are **not confirmed**: similar length within a company (+0.29, -0.03 to 0.61) and slower clicks of longer whales (+0.3%, -1.8 to 3.0 per 10%).
 - **Weakest points:** the main test. The measure of length is rough, and at the other sites it told almost nothing about pace, so size keeps some room. The same food can explain a common pace. Whales at a similar depth are most alike, which speaks for food, but that was seen before it was tested.

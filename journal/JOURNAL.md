@@ -24,7 +24,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
   - **Whales heard at one place within hours click at a similar pace** (E035, E041, E042), for hours and not days. Two of three planned tests on ADEON held, the main one did not confirm it, and it held in each of three years at the Northeast Channel. Being heard together adds nothing to the same day. Body length, roughly measured from the clicks, does not explain all of it (E036). The same food may.
     Held again off California under a frozen plan (E037, +0.53, 0.32 to 0.74), but there much of it is that big companies of small whales click fast. Changes of pace within minutes do not go together (E007, r +0.002, -0.015 to 0.018), so whales share a level and do not follow each other.
   - Diving in step: no habit of one whale in ten to leave the surface with another (E095). Silences: no sign, weak test (E022, E030).
-  - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613, #1614, #1977 (E033) and #2038 (slow clicks, E043, E047), the last two on 2026-12-24. Open: #1782 (E031), #1976 (E032), #1978 (E035), #1979 (E037). #2022 (Gulf of Maine, E041, E042), #2069 (starts and stops, E045, E046). #2097 (the shared hour, E049). Opened on 2026-12-24: #2558 (diving in step, E095), #2559 (depth at two more places, E099, E101), #2560 (pace of the hour, Gulf of Mexico, E109 to E113). To open: `claude/crowd-pace` (E114). The full list is in [open-pull-requests.md](open-pull-requests.md).
+  - **Pull requests merged into main:** #1254 to #1257, #1522, #1523, #1613, #1614, #1977 (E033) and #2038 (slow clicks, E043, E047), the last two on 2026-12-24. Open: #1782 (E031), #1976 (E032), #1978 (E035), #1979 (E037), #2564 (E114). #2022 (Gulf of Maine, E041, E042), #2069 (starts and stops, E045, E046). #2097 (the shared hour, E049). Opened on 2026-12-24: #2558 (diving in step, E095), #2559 (depth at two more places, E099, E101), #2560 (pace of the hour, Gulf of Mexico, E109 to E113). To open: `claude/crowd-pace` (E114). The full list is in [open-pull-requests.md](open-pull-requests.md).
   - Reactions to single clicks and pauses: none seen, but the test is blunt (E007 corrected, inconclusive). Nor do whales come nearer after a neighbour's pause (E034, inconclusive, over three seasons less than about 0.03 m/s).
   - **Slow clicks of one whale do not change what hunting whales do in the next minute** (E043, 1,047 cases, within 3 points), nor are they answered in kind. Nor do hunting whales as a group swim towards the caller or away (E047, 0.00, -0.13 to +0.13).
   - **Whales start and stop clicking independently of each other** within about 1 in 100 for the next minute (E045, E046, 33 deployments). **Nor do they change pace or loudness then** (E056, within 0.7% and 0.1 dB). The lead "one falls silent, another starts" was not confirmed.
@@ -1125,8 +1125,27 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 
 - Two branches (#2150, #2158) conflicted with main and were refused: `sync.py` merged only the branch they build on, which is behind main itself now. It merges main as well from now on. Both are clean.
 
+### E115 Would the instruments have been found for the course? (2026-12-24, 07:05 UTC, asked by Denis on #2135, **the result stands, a gap closed**)
+
+- **The gap:** effects had been planted in the pace only. A planted course is found if a reading means one direction at both places (-16 to -30%, half as strong -3 to -12%). If it means another direction in each season, the planned program finds it in 1 to 8 of 20 runs. It fits one answer for all places.
+- **Closed:** with an own answer for each place planted effects are found in 20 of 20 runs (-26 to -29%), half as strong in 11 to 20. The real instruments give **+0.5% (-2.0 to +3.6)**, the earlier whales beyond them -16.5% (-27.0 to -5.7).
+- All 3,977 raw echosounder files behind the table were read again. Each gave its line. SHA-256 are in #2135.
+
+### Reviews of 24 December, 19 pull requests (2026-12-24, 06:30 to 08:00 UTC)
+
+- Every point is corrected and every reply is queued. Nothing had to be withdrawn. Titles and rows had said more than the tests showed in #1978, #2150, #2273, #2325 and #2389.
+- **Learned:** 274 appearances were called whales (#2389). Count what may be one animal once, and say so in the title. A level received at the recorder is no loudness of the whale. A test that excludes something under one weighting excludes it under that weighting only (#2310). Lead with the limit.
+- **Order for the maintainer:** #2272 and #1782 first. Eleven pull requests contain #1782, and #2097, #2150, #2158 and #2331 need #2272. #1979, #2069 and #2135 stand alone.
+- LOG rows of ours had nine cells under eight headings, so the next step was not shown. Corrected in all branches.
+
+### Rows doubled by our own merges (2026-12-24, 07:20 UTC)
+
+- When a branch and the one it builds on had both changed a row, `sync.py` kept both versions. Eleven branches showed doubled rows in README, LOG or SOURCES and three pages a doubled paragraph, for about half an hour. All are repaired. `sync.py` now stops at a branch with two versions of a row.
+
 ## Unresolved methodological concerns
 
+- Plant the effect in the very measure of the headline, and in the way it could hide: another direction at another place (E115).
+- Repeated appearances of one animal are no independent whales. Give the result with each group counted once (#2389).
 - A control built from other recordings must stop at the time of the forecast (E014, E015).
 - Files repeat a noise step near 340 to 416 s. Gate starts, ends and pauses on the per-second noise floor.
 - One whale can appear twice through different echo paths. Drop pairs with a constant click-to-click lag.

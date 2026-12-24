@@ -5,7 +5,7 @@ Builds on #2311, which builds on #2233 and #2310, and contains their commits. Pl
 
 - **ID:** T-2388. Parents: T-2022, T-2233, T-2311.
 - **Owner:** @abarsegov.
-- **Agent:** Claude Code found that four recorders stored as WAV had been overlooked, froze three plans, scored each once and tried to break the results. No second person has checked it.
+- **Agent:** Claude Code found that four recorders stored as WAV had been overlooked, froze three plans, scored each once and tried to break the results. @ponikarovskii recounted the pace from the table with an own program and got the same number, and so did @DenisSergeevitch for all three. Clicks and bearings have not been checked by a second person.
 - **Type:** planned tests on recordings nobody here had read. Two of them repeat earlier tests by the old rules.
 - **After this PR a reader should believe:** hunting whales of one recording share a click pace inside the Gulf of Maine too. Their common course there did not hold in a new sample, so the first number was probably too high. Taken together both likenesses are about equally strong.
 
@@ -31,7 +31,8 @@ It adds one row to the README table and qualifies the rows on the shared pace an
 - **A third look came out empty:** two more recorders got a plan of their own (`experiments/aeon/third-plan.md`, d4c1eff36). 13 pairs in three weeks where ten weeks were needed, so no verdict. At one of them noise of the mooring spoiled the directions and whales were missed.
 - **Weakest point:** one basin in one year gives nearly nine of ten pairs. The recorder in Wilkinson Basin ran together with one of the first try, so some males may have been heard at both.
 - **What would refute it:** an unread year inside the Gulf with ten weeks or more and an interval below +0.2.
-- **Sources:** S-AEONP in SOURCES.md. Sizes and SHA-256 of the 218 recordings are in `experiments/aeon/again-sha256.csv`.
+- **It does not need the two to be heard together** (@ponikarovskii): with one whale of each pair replaced by a whale heard 2 to 24 hours away the likeness is +0.40 against +0.32 for the real pairs, 165 pairs.
+- **Sources:** S-AEON in SOURCES.md. Sizes and SHA-256 of the 218 recordings are in `experiments/aeon/again-sha256.csv`.
 - **Replay:** `experiments/README.md#second-look-inside-the-gulf`, three minutes from the tables, about an hour from the audio. No manual step.
 
 ## Before requesting review

@@ -7,7 +7,7 @@ Builds on #2022 and contains its commits. Please review that one first.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code found the pattern in one year, froze the plan, scored it once and tried to break it. @siriusfreak recounted every number from the tables and found the same. The wording is narrowed after that review.
 - **Type:** planned test. The paces were known before. Which whale is which was not known to anyone when the plan was frozen.
-- **After this PR a reader should believe:** at the entrance of the Gulf of Maine a whale's own click pace foretells its pace an hour later far better than another whale's does. Next to the own past no gain from the other is seen. A share of 0.2 is excluded, one of 0.1 is not.
+- **After this PR a reader should believe:** at the entrance of the Gulf of Maine a whale's own click pace foretells its pace an hour later far better than another whale's does. Next to the own past no gain from the other is seen. A share of 0.2 is excluded under the planned weighting, not in every check (every day once +0.25, the strictest limit for one whale +0.27, usual pace from the past only +0.21), one of 0.1 is not.
 
 This is the question of the project, what a whale's sound tells beyond the other whale's own past, for one behaviour at one place. It adds one row to the README table. It shows no listener and does not exclude one, so the progress bar is unchanged.
 
@@ -34,7 +34,7 @@ This is the question of the project, what a whale's sound tells beyond the other
 - **A third plan, six recorders inside the Gulf of Maine:** whales are known again there too, but another whale's earlier pace alone foretells nothing, -0.08 (-0.37 to +0.21). Rule 2 failed, so rules 3 and 4 get no verdict there. Read all the same, another whale adds -0.02 (-0.17 to +0.14) to the own past.
 - **Weakest points:** half of the whales have no clear spacing and are left out. Of two whales with one spacing 20 to 30% agree by chance. One place, large males only. A forecast is no proof that nobody listens.
 - **What would refute it:** recognised or tagged whales whose pace moves towards a neighbour's, beyond their own earlier pace.
-- **Sources:** S-AEONP in SOURCES.md, NOAA audio read again. None included.
+- **Sources:** S-AEON in SOURCES.md, NOAA audio read again. None included. Size and SHA-256 of the 287 recordings behind rules 3 and 4: `experiments/who/sha256.csv`.
 - **Replay:** `experiments/README.md#whose-past-foretells-the-pace`, three minutes from the tables. No manual step.
 
 ## Before requesting review
