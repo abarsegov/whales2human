@@ -1288,38 +1288,17 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Program:** `journal/tools/range_or_distance.py`. No pull request, it supports pages that are merged. Comment for #2559.
 - **Rider (E126):** made with the depths of AMAR384 before its correction. To be run again.
 
-### E126 One of our landers moved, and we used one vertical for its whole season (2026-12-24, 17:00 to 18:00 UTC, **our error, conclusions stand**)
+### E126 One of our landers moved, and we used one vertical for its whole season (2026-12-24, 17:00 to 18:20 UTC, exploratory, **our error, no planned verdict changes, and our depths now have a judge**)
 
 - **How it came up:** two landers, AMAR384 and AMAR705, stood 280 m apart at Blake Escarpment from 28 October to 16 November 2019. We looked for whales on both to check our depths. The clocks in the file names differ by about 51 s, so a first match by time found nothing.
-- **260 whales on both.** The depths differed by more than 200 m in 30% of them, mostly beyond 2.5 km.
-- **Cause:** AMAR384 leans another way in autumn than before. Three ways agree: echoes fitted in two periods (8.8 degrees between them, gain 200 against 49 for days in random order), whales on both landers (5.6 degrees off the season's vertical), and sounds from below the horizon, which no whale can make (with the vertical of the summer up to 58% of the sounds of 29 October).
-- **When:** after 28 August 2019, and most likely in more than one step. On 3 and 15 October the summer's vertical still breaks fewer sounds than the last one, from 28 October on it is the other way round. Hurricane Dorian passed on 4 and 5 September. That is a coincidence in time, not a cause we can show.
-- **The array itself kept its shape** within 2%, so the whole lander moved. A turn about the upright axis cannot be seen.
-- **Others:** AMAR705 stood still. WIL AMAR532 may have moved by 9 degrees between January and April 2020, by echoes (gain 43 against 35) and by the horizon. WIL AMAR504 is unclear. The rest show nothing beyond chance.
-- **What changes** (AMAR384 alone, published, then with two, three and horizon verticals): shared depth +0.42, then +0.52, +0.51, +0.46. With the two landers checked against each other under 4 km: more than 100 m apart in 18% of whales before, in 9% after.
-- **All four seasons at Blake Escarpment:** shared depth +0.44 (0.38 to 0.52), now +0.48 (0.41 to 0.57). Forecast to a later whale +0.30, now +0.37 in the first seasons, +0.29 and +0.28 in the test. Beside a whale's own past, five minutes ahead: 7% (3 to 12) of the error, now 6% (3 to 9). Fading with distance +0.47, now +0.36 (0.18 to 0.56), still not confirmed in the test (+0.14). Newcomers: no verdict changes. Two other places +0.43, now +0.41. Course: +0.158, now +0.152, side by side -0.26, now -0.22 (-0.44 to -0.01).
+- **Result:** 264 whales on both. Within 4 km the two depths differ by more than 100 m in 18% with the published vertical, in **6%** with one from the echoes of these weeks alone. Half of the whales then lie within **12 m**.
+- **Cause:** AMAR384 leaned another way in autumn. Echoes: best step 9.0 degrees between 26 August and 3 October 2019, gain 204 against at most 86 for days in random order. Horizon: 24% to 30% of the sounds after 28 October would come from below the sea floor with the vertical of the summer, 4% to 5% with their own.
+- **One step or several:** open. October is mixed.
+- **Eleven other landers:** no step beyond chance. An earlier look had AMAR532 slightly above chance, the clean program has it slightly below (43 against 45).
+- **What changes** (one vertical, then three): shared depth +0.44 to +0.47 (0.40 to 0.56), forecast of a later whale +0.30 to +0.36, beside the own past 7% to 6%, up and down together on AMAR384 +0.12 (0.00 to 0.29) to **+0.16 (0.07 to 0.28)**, which now agrees with the planned test on other landers. Same minute +0.41 to +0.34. All planned verdicts stay.
+- **A slip of ours on the way:** the clean program first gave the common plane of sound and echo a tenth of its weight and dated the step to October. Found because it did not give the numbers of the first look.
 - **Lesson:** a calibration made once for a season must be checked by date. Two instruments at one place are the best test there is, look for them first.
-- **Next:** a correction of its own, then the depth tests that were too weak.
-
-## Unresolved methodological concerns
-
-- Plant the effect in the very measure of the headline, and in the way it could hide: another direction at another place (E115).
-- Repeated appearances of one animal are no independent whales. Give the result with each group counted once (#2389).
-- A control built from other recordings must stop at the time of the forecast (E014, E015).
-- Files repeat a noise step near 340 to 416 s. Gate starts, ends and pauses on the per-second noise floor.
-- One whale can appear twice through different echo paths. Drop pairs with a constant click-to-click lag.
-- The vertical is known to about 4 degrees, so ranges beyond 2 km are uncertain by some 10 to 20%.
-- A missing detection is not silence: received level swings as a whale turns.
-- Whales closer than about 3 degrees in azimuth merge into one track.
-- Four-channel files are 9 or 5 minutes long. The minutes between them are recorded on channel 1 alone (E095, corrected on 2026-12-23: we had written "gaps").
-- An extrapolated moment is better than a first click: any event that lies outside the recording may still be read from the way there (E095).
-- "A later whale from behind is another whale" (E064) is wrong. Only two whales of one recording, or a distance no whale could swim, are certain.
-- The weight of a day must stand in the plan (E073).
-- A badly measured own past leaves room for a neighbour that tells nothing (E078).
-- Echoes must fit in elevation too (E098). Before that check every fifth depth or range was wrong.
-- Straight rays put a whale 3 km away 50 to 120 m too shallow (E097). Differences between whales at one range suffer less.
-- A window around a click needs smooth edges far from it (E110). A hard edge looks like a second pulse.
-- Two whales must be compared at the same moments. Halves of a track end sooner for a whale that swims away (E080).
+- **Page:** `experiments/adeon/lander-moved.md`, branch `claude/lander-moved`, commit 7c996ac0249, built on #2272. **Hold until #2272 is merged**, then add the records and open it.
 
 ### The queue of comments stood still (2026-12-24, noticed by the owner, 10:50 UTC)
 
