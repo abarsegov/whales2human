@@ -44,6 +44,7 @@ BRANCHES = {                                                                # me
     "claude/deep-gulf-pace": (2666, None),
     "claude/repeated-recordings": (2700, None),
     "claude/newcomers-gulf": (2719, None),
+    "claude/who-comes-first": (0, None),
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")

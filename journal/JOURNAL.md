@@ -1488,3 +1488,12 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - Food at the place and hour of the hunt (echosounder with depth, E019), or a new season of any array: ask what sets the common depth and pace.
 
 **Closed, do not reopen without new data:** following in seconds or minutes (E007, E056, E063, E080), starts and stops (E022, E045, E046, E095), answers to slow clicks (E043, E044, E047, E051, E052), departures (E065), beams (E081), company of males (E083), own pace and depth (E085).
+
+### E121 before it was opened: the limit was twice too strong (2026-12-24, 23:05 UTC)
+
+- #2666 was merged at 21:15 UTC, so `claude/who-comes-first` could be opened. Read again as a reviewer would.
+- **Weak point found:** the plan's power planted followers only behind small whales whose size was read. A clear size exists for 5,507 of 24,151 trains (23%), and a large whale can follow the others too.
+- **`unread.py`:** every unread train gets the size of a clear one near it in time, a share of all large whales is moved to 2 to 8 hours after any small one, 15% of the clear large ones never follow, and only clear trains are scored. One in five gives +0.08 (seen in 45%), three in ten +0.12, two in five +0.15 (91%). The upper end of the score is +0.13.
+- **So "one in five excluded" is wrong, "two in five excluded, three in ten not" is right.** Page, title, records and text corrected. The verdict of the plan, no order, stays.
+- **Lesson:** power has to be planted before the reading of the animals, not after it. A whale that is not read can still be followed. To be looked at in other tests of ours that plant an effect among whales already chosen.
+- Row "to open" added. `places.json` and `headings.json` now know #2700, #2719 and this branch. #2272 and #2719 merged with main at f4174c56 and pushed.
