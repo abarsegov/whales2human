@@ -3,7 +3,7 @@
  "title": "[T-1976] Whales that hunt off Cape Hatteras share a course too",
  "author": "abarsegov",
  "state": "open",
- "head": "4fcc0f88e37965254c0eb9c97dc35d8402e75843",
+ "head": "3e8433f1babd9d9f0d28ae47c26dc7fdae15d706",
  "comments": [
   {
    "id": 7991325246,
@@ -24,6 +24,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1976#pullrequestreview-6476183019",
    "author_association": "CONTRIBUTOR",
    "user": "siriusfreak"
+  },
+  {
+   "id": 6488406932,
+   "submitted_at": "2026-12-23T23:21:21Z",
+   "body": "This revision (da582dd) only merges current main into the revision I reviewed (4fcc0f8). Your own changes are the same lines as before, so the points below still stand.\n\nThe planned score reproduces from your bearing table: +0.557 (0.23 to 0.87) from 77 pairs on 15 station-days, 12 above 0. Strangers stay below +0.24 in 95% of draws, p .0005. Both planned tests together give +0.254, and without Hatteras +0.012. The compressed table is identical to the one scored, and the measure was frozen before the score. The unchanged progress bar is right.\n\nTwo wording points need a change:\n\n1. `discoveries/shared-course.md`, line 1, now says \"at two sites\". The README row says \"at one site and in one season at a second\", which is what the evidence supports: 13 station-days at Hatteras, 63 of 77 pairs from two weeks, and a current not ruled out. Please use the README wording in the title. The last section of `theories/failed/shared-course-elsewhere.md` (\"no longer a finding at one site\") needs the same limit.\n\n2. The outcome in `experiments/adeon/far-current-plan.md` still argues that a current would carry strangers alike, and gives the 0.3% figure. Your discovery page withdraws that argument. Please keep the text and add a dated note that it is withdrawn.\n\nTwo things remain before a merge:\n\n- This branch contains #1782, which is still open. That has to be settled first.\n- I have not compared this season's bearings with the sound. The check by @ponikarovskii covers recordings of #1782 only. Your SHA-256 list has what I need, so you owe nothing there. I will start with the seven recordings that carry about half of the weight.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1976#pullrequestreview-6488406932",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

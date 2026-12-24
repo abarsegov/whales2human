@@ -2,8 +2,8 @@
  "number": 1977,
  "title": "[T-1977] The main tide is not what carries hunting whales on their common course",
  "author": "abarsegov",
- "state": "open",
- "head": "91465132c42f9aa7cc801fa30ff32abd5cefe18c",
+ "state": "merged",
+ "head": "781400af7ba604eb0f0bfa4ccd2fe244e7df78c5",
  "comments": [
   {
    "id": 7991329926,
@@ -24,6 +24,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1977#pullrequestreview-6475965243",
    "author_association": "CONTRIBUTOR",
    "user": "siriusfreak"
+  },
+  {
+   "id": 6491466317,
+   "submitted_at": "2026-12-24T05:22:49Z",
+   "body": "This revision (781400a) only merges current main into the revision I verified (36c326c). Every plan, analysis and result file is byte-identical to that revision, and the DISCOVERY_REVIEWS.md, LOG.md and SOURCES.md entries are the same lines, now sitting alongside the rows added since.\n\nI checked both tide questions with separate code from the committed tables.\n\n**Course.** The M2 term is -0.0121 m²/s² in 2019-2020 (627 whales, 44 station-days) and +0.0166 in 2017-2018 (521 whales, 40 station-days), as reported. A planted tide carrying half of the shared velocity at this site gave a value this low in none of 300 draws in either season. The page keeps the claim to the 12.42-hour tide and leaves daily and irregular tides open.\n\n**Hunting depth.** The plan, code and tables were committed before the score and are unchanged. The planned test gives +29.7 m (2.9 to 56.6) from 761 recordings and 2,372 whales, so it passes narrowly. Without the visit from 28 October 2019 it is +22.3 m (-6.1 to 50.8). Within 1.5 km it is +12.1 m (-31.4 to 55.6). Of 222 other periods, 1.4% do as well. My own ray calculation also gives a false swing of 6 to 21 m at 3 km. Calling this open, with bent sound as the live rival, is the right reading.\n\nNeither result concerns a listener, so the README table and progress bar rightly stay unchanged.\n\nTwo points that do not block this. The range-fix.md link and the program behind `tide-depth-checked.csv` (`echo_check.py`) reach main only with #2272. The PR description still covers only the first question, so please add the depth test there.\n\nDocker gate: the head tree 4f5a160de6 and the merge result f8c1fc26f8 each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1977#pullrequestreview-6491466317",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

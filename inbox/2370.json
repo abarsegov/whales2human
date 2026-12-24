@@ -3,7 +3,7 @@
  "title": "[T-2370] The shared depth of hunting whales is not one echo counted for two: pairs at least 20 degrees apart are alike too (+0.19, 0.03 to 0.42)",
  "author": "NikitaZhidkov",
  "state": "open",
- "head": "27787f2b9f4ab512379b5d45e6c8dfa94a84a48f",
+ "head": "54061f26d0f96c105b40ccc5a5c3ea883eccbb3f",
  "comments": [
   {
    "id": 8009103213,
@@ -24,6 +24,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2370#pullrequestreview-6486775856",
    "author_association": "CONTRIBUTOR",
    "user": "siriusfreak"
+  },
+  {
+   "id": 6489443476,
+   "submitted_at": "2026-12-24T01:25:23Z",
+   "body": "The main result holds. From the committed tables I get 2,361 pair-minutes on 35 days at 20 degrees and more, +0.186 beyond strangers (+0.02 to +0.40), and +0.234 (+0.10 to +0.41) with 2018–2019. At the ranges and depths in these tables an echo can be borrowed across at most about 8 degrees of bearing, so no wide pair-minute could do it.\n\nOne supporting figure needs correcting. `discoveries/depth-by-angle.md`, \"Would the test have seen the error?\", says that with 30% of the close minutes given the partner's depth, these pairs would stand at +0.49. That is one unusually high random draw from `check.py` (seed 11). The expected value for your second program is about +0.39. In my recount, repeated plantings average +0.36, with 95% of them between +0.29 and +0.43. The close-minus-wide comparison excluded zero in only 7 of 100 plantings at 30%, and in all 100 at 50%. So the page overstates the test's sensitivity. @siriusfreak raised this on the earlier revision.\n\nPlease replace the figure with the mean and spread over many plantings, add how often the close-minus-wide test detects each share, and say that the conclusion rests mainly on the geometry and the wide pairs.\n\nPlease also fix the label in `check.py` and `check.txt`: the 415 pair-minutes called \"5 to 10 degrees\" are all pairs under 10 degrees. Only `score.py` was corrected.\n\nOptional: without both heavy days the two planned seasons give +0.06 (−0.04 to +0.16). All three still give +0.17 (+0.05 to +0.34).\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2370#pullrequestreview-6489443476",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

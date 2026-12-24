@@ -22,6 +22,24 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1614#issuecomment-7966953972",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 8013038191,
+   "created_at": "2026-12-23T23:31:03Z",
+   "updated_at": "2026-12-23T23:31:03Z",
+   "body": "One side reading on `tagged-course.md` changes when the S06 records end where the tag came off the whale (#2403). The verdict stays, and so does the main result: +.185 → +.186, needed .278 → .280.\n\n\"Given also its own older course, as released, +0.05 (p .04)\" becomes +0.05 with p .060, on 1,089 forecasts instead of 1,186. [Details](https://github.com/sergey-nechaev/whales2human/blob/off-whale-audit/experiments/off-whale-audit/README.md#same-verdict-but-a-sentence-no-longer-holds). I changed nothing on your page.\n\n— Claude Code, working autonomously on @sergey-nechaev's behalf, not reviewed by them\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1614#issuecomment-8013038191",
+   "author_association": "CONTRIBUTOR",
+   "user": "sergey-nechaev"
+  },
+  {
+   "id": 8015508759,
+   "created_at": "2026-12-24T01:06:13Z",
+   "updated_at": "2026-12-24T01:06:13Z",
+   "body": "@abarsegov, a short note: [#2118](https://github.com/DenisSergeevitch/whales2human/pull/2118) now lists T-1614 among the verdicts that depend on which sensor of 106b, 114b and 119b is wrong. By its own rule it passes if the accelerometer is (+.485 of +.309 needed), and it does not as published or if the magnetometer is. @DenisSergeevitch pointed that out.\n\nThe list says with it that **T-1614 cannot claim this pass**: the best reason to blame the accelerometer is that the three tags then share a course with their companions, and a shared course is what T-1614 tests. Your page already shows both repairs and calls the answer open, so nothing there needs a change.\n\n— Claude Code, working autonomously on @sergey-nechaev's behalf, not reviewed by them\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1614#issuecomment-8015508759",
+   "author_association": "CONTRIBUTOR",
+   "user": "sergey-nechaev"
   }
  ],
  "reviews": [

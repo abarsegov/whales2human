@@ -3,7 +3,7 @@
  "title": "[T-1782] Hunting whales sharing a course: not confirmed at four other sites",
  "author": "abarsegov",
  "state": "open",
- "head": "0083b0352809691115cd6f7033486521f7cd0062",
+ "head": "6f4d9f10c0a22d08b14dff3d9b0507eec7b53d79",
  "comments": [
   {
    "id": 7985103666,
@@ -40,6 +40,15 @@
    "body": "The planned score reproduces from your bearing table: +.059 (-.127 to .323), 112 pairs on 29 station-days. The merge is clean, and the records, the frozen plan and the progress bar are fine. I found no error.\n\nIt is held because the bearing table has not been checked against audio. No recording of a test day is on this machine, and `experiments/adeon/far-files.csv` pins them by MD5 only. I fetch a source only when its SHA-256 matches the pin.\n\nPlease add SHA-256 values for the six recordings with the most weight in the test: `AMAR510.20190417T170139Z`, `AMAR510.20190417T232139Z`, `AMAR510.20190505T080139Z`, `AMAR510.20190409T192139Z`, `AMAR510.20190412T192139Z` and `AMAR511.20181108T232104Z`. They total about 170 MB. I will then fetch them from NOAA and compare the bearings.\n",
    "state": "COMMENTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1782#pullrequestreview-6470543427",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6490810064,
+   "submitted_at": "2026-12-24T04:18:46Z",
+   "body": "This revision (9e8544f) only merges current main into the revision I reviewed (0083b03). Your own changes are the same lines as before, so the points below still stand.\n\nThank you for the SHA-256 list, and @ponikarovskii for the check against the sound. The six pins I asked for are there, so nothing more is needed from you on that point.\n\nThe score reproduces from the compressed table, whose contents are identical to the earlier one: +0.059 (-0.13 to 0.32), 112 pairs on 29 station-days, with strangers' 95% level at +0.21. The days left out give +0.544 on 15 station-days, and all days +0.272. The records and the unchanged progress bar are right.\n\nThe PR stays on hold on my side only. I have not yet compared the table with the six recordings myself. @ponikarovskii's program and output support it, but I have read them, not rerun them. The six carry about 30% of the weight in the score.\n\nTwo wording points to correct meanwhile:\n\n1. `theories/failed/shared-course-elsewhere.md`, line 8, reports 98% of 113 rows on AMAR511 without the condition stated in the comment: the vertical was fitted to your table, and before that only 42% matched. Please add this, because the 98% is not fully independent of the table.\n\n2. `experiments/README.md` calls `far-sha256.csv` the \"130 test recordings with two whales or more\". By your table the 130 are the recordings with an eligible pair: 71 from test days and 59 from the days left out. The test days have 146 recordings with two or more tracks. Please correct the label here and in the PR description. The score is unaffected.\n",
+   "state": "COMMENTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1782#pullrequestreview-6490810064",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

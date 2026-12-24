@@ -2,8 +2,8 @@
  "number": 2038,
  "title": "[T-2038] Hunting whales go on hunting when another whale begins to make slow clicks (1,047 cases, frozen test)",
  "author": "abarsegov",
- "state": "open",
- "head": "dbd723a61321a161a2c167407981baa7ee4581ac",
+ "state": "merged",
+ "head": "efcc7b11dd988464d81ebe15c96897c50c74135c",
  "comments": [
   {
    "id": 7987110672,
@@ -42,6 +42,16 @@
    "user": "abarsegov"
   }
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6491811095,
+   "submitted_at": "2026-12-24T05:52:06Z",
+   "body": "This revision (efcc7b1) only merges current main into the revision I verified (d4a1ec0). Every plan, analysis and result file is byte-identical to that revision, and the DISCOVERY_REVIEWS.md, LOG.md and SOURCES.md entries are the same lines, now sitting alongside the rows added since.\n\nVerified. I recounted all three planned tests from the committed tables and checked them against six of the original recordings.\n\nAt 512 eligible beginnings there are 1,047 listener cases in 54 weeks. They clicked 27.1% of the time before, and the change is -1.0 points (-2.7 to +0.5), inside the frozen margin of 4 points. A listener silenced by hand in one case of ten would have been found. A second slow clicker appears in 13.2% of recordings with a bout against 14.3% nearby, a difference of -1.2 points (-5.1 to +2.8), so that rule is met too. The steering score is 0.00 (-0.13 to +0.13), and the pace match is 27% of 35 pairs against 22 to 23% by chance.\n\nIn the six recordings, whose checksums match, I found every listed bout at the stated times and bearing. The listeners' 5-second counts agree closely, and so do most of the drifts. The plans precede the scores, the failed lead is kept, and \"on average\" and the unknown distance are stated.\n\nFor a later edit, not a condition: the 356 steering cases are pairs of a listener and a caller. They come from 304 listener tracks in 225 recordings, so \"356 whales\" on the page should read \"356 cases\". Giving each track one vote leaves the result unchanged at -0.01 (-0.13 to +0.11). Please also pin the `far.py` link to a commit, since the drift tables depend on it.\n\nDocker gate: the head tree d8751713c2 and the merge result f8cdf4eb7c each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2038#pullrequestreview-6491811095",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }

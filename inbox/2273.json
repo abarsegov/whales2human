@@ -3,7 +3,7 @@
  "title": "[T-2273] Hunting whales click faster by day in two regions, and a daily curve explains little of why whales of one hour click alike (frozen test)",
  "author": "abarsegov",
  "state": "open",
- "head": "b8fbedc394fbf14daf6f916af104d3990ab96e86",
+ "head": "712eecd524bc16ee94d35f6fdd036e108b74bef4",
  "comments": [
   {
    "id": 8004725490,
@@ -24,6 +24,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2273#pullrequestreview-6484205674",
    "author_association": "CONTRIBUTOR",
    "user": "siriusfreak"
+  },
+  {
+   "id": 6490019007,
+   "submitted_at": "2026-12-24T02:38:52Z",
+   "body": "The planned pace tests reproduce. My own calculation from the committed tables gives -9.2% (-13 to -5) for the main test on 703 day and 1,173 evening whales, with both periods below zero, and -4.2% (-6 to -2) off Virginia to Florida. The Gulf interior stays unconfirmed. The depth test gives +2 m (-90 to +51). The likeness figures with and without the daily curve also match. Two points remain.\n\n1. \"In two regions\" is wider than the evidence. Blake Escarpment supplies 3,534 of the 5,003 coastal whales. Without it the difference is -1.4% (-5 to +2). Counting each day once, your own output for the coast reaches zero (-3%, -6 to 0). The page names the four places that show nothing, but its title and opening, the README row, the LOG row and the DISCOVERY_REVIEWS entry do not. Please keep the planned pooled result, and say in each of these that it comes mainly from Blake Escarpment and that four other places show nothing.\n\n2. This branch contains #1782, #1978, #2022 and #2233, which are all still open. Merging it would publish their pages and README rows too, including results quoted from a fork branch that has not been reviewed here (+0.40 and +0.24 in README lines 75 and 76). Please settle those pull requests first, then merge main here so that the diff shows only T-2273.\n\nNo new scoring is needed.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2273#pullrequestreview-6490019007",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

@@ -3,7 +3,7 @@
  "title": "[T-2069] Hunting whales show no reaction when another starts or stops clicking: no common starts, no change of pace or loudness (33 deployments, three frozen tests)",
  "author": "abarsegov",
  "state": "open",
- "head": "60bff839aa570277b9706808211a59e87a6a2227",
+ "head": "385231cf298126367e5f8681b4e83a1b3b2259b1",
  "comments": [
   {
    "id": 7989617432,
@@ -60,6 +60,16 @@
    "user": "abarsegov"
   }
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6490015059,
+   "submitted_at": "2026-12-24T02:38:27Z",
+   "body": "Thank you. I recomputed all three frozen tests from the committed tables and they agree: +0.2, +0.5 and +1.9 per 100 in 2022 and 2024-2025; +0.4 (-0.1 to +0.9), not confirmed, on the other 30 deployments; pace -0.02% and loudness +0.03 dB. In three original recordings, a separate detector confirmed 26 of 35 events exactly and seven more within one 5-second step. The null result stands. The write-up needs two corrections.\n\n**1. A planned result is missing.** The second plan names start-then-stop as its control. It gave -0.8 per 100 (-1.4 to -0.2) (`others-test.txt`). `theories/failed/start-stop.md` and the LOG row omit it. The likely-hunt table also omits this order, its largest excess: 303 pairs against 245, +1.65 (+0.84 to +2.49), in `hunts.txt`. Please add both to the page, add the control to LOG, and say what they mean.\n\n**2. \"Mostly one whale counted as two\" (page line 43) does not follow from the counts.** The stop-then-start excess is 47 pairs. Of these, 21 lie at 90 to 180 degrees, which the page says a passing whale does not explain. Only 11 lie at 20 to 40 degrees, where the loudness comparison was made. Please say it may explain part and leave the rest open. The PR text and the outcome in `others-plan.md` need the same change.\n\nTwo small fixes: line 17 describes chance as coming from other recordings, but the first test used a uniform placement. Please mention the changed T-1255 conclusion in your DISCOVERY_REVIEWS entry.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2069#pullrequestreview-6490015059",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }

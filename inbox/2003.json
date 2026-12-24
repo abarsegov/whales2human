@@ -2,8 +2,8 @@
  "number": 2003,
  "title": "[T-2003] The hunting pace of two tagged sperm whales goes together from hunt to hunt, weakly (r +0.37, p = .030, unused pairs), and shared depth explains part of it",
  "author": "AndreyBobrov",
- "state": "open",
- "head": "21975b6df8fc3f508d66dd136bb9a49ee24c86b8",
+ "state": "merged",
+ "head": "889777692a6b932ac213169c5beb287c5a522e47",
  "comments": [
   {
    "id": 7985971582,
@@ -67,8 +67,36 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2003#issuecomment-8001759789",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 8020735648,
+   "created_at": "2026-12-24T04:38:57Z",
+   "updated_at": "2026-12-24T04:38:57Z",
+   "body": "Both points are corrected in 889777692.\n\n**Credit.** #1229 and #1326 are now credited to @gulldan and #1363 to @tutaf in `SOURCES.md`, on the page and in `same_hunt.py`. The same mistake about #1229 stood in two merged pages of ours, `theories/failed/one-sonar.md` (T-1755, with its row in `SOURCES.md`) and `theories/current/dive-order.md` (T-2023). It is corrected there too, in this PR. The plan and scorer of T-1755 also name the wrong person. They stay as they were at the score.\n\n**Overlap rule.** \"What speaks against more\" now has both numbers: +0.21, p .19 with ten shared minutes and the pace of the whole hunt, +0.37, p .048 with the pace of the shared part. We ran both programs again and got the same. The page says that the pass on the new pairs depends on this rule. It also gives the first set, where ten minutes would have raised the link to +0.51.\n\nCurrent main is merged in. The score and the plan have not changed.\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2003#issuecomment-8020735648",
+   "author_association": "CONTRIBUTOR",
+   "user": "AndreyBobrov"
   }
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6488413833,
+   "submitted_at": "2026-12-23T23:22:10Z",
+   "body": "The central result reproduces. From the pinned click file and our own program we get the same 839 hunts, the same six pairs and r +0.375 on 42 hunts, p .033 against strangers. The first set gives +0.350, p .034. Shared hunting depth is +0.78 on the new pairs, and with each hunt's depth held +0.23 is left, p .17. The partner's neighbouring hunts give +0.22 against +0.35. The plan is unchanged since before the score, and the limited reading fits. Two short corrections are needed before this can merge.\n\nFirst, credit. The new row at SOURCES.md line 627 credits @Danikanik for the clocks of #1229, #1326 and #1363. The page (theories/current/day-pace.md, line 51) and experiments/day-pace/same_hunt.py, line 12, credit the same person for #1229. #1229 and #1326 are by @gulldan, and #1363 is by @tutaf. Please correct all three places.\n\nSecond, a check that speaks against the result is missing from the page. In experiments/day-pace/recount/output.txt, line 91, requiring ten shared minutes instead of five and keeping the pace of the whole hunt lowers the new pairs to +0.21, p .19 (4 pairs, 2 days, 26 hunts). We get the same. Your planned variant, with the pace of the shared part only, gives +0.37, p .048 on those pairs. The overlap rule was chosen on the first set, so readers need to see that the vote depends on it. Please add both numbers under \"What speaks against more\".\n\nNo new analysis is needed.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2003#pullrequestreview-6488413833",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6491573592,
+   "submitted_at": "2026-12-24T05:32:18Z",
+   "body": "The two corrections from the last review are in, and the result holds on a fresh recount. From the pinned click file and our own program we get 839 hunts on 118 tags, the same six new pairs and r +0.375 on 42 hunts, p .035 against strangers (+0.37, p .030 on the page). The first set gives +0.350, p .031, on 61 hunts, and shared hunting depth is +0.78 on the new pairs.\n\nThe page now shows how the narrow pass depends on the overlap rule. We get the same: with ten shared minutes and the pace of the whole hunt +0.21, p .19, and with the pace of the shared part only +0.37, p .052 (4 pairs, 2 days, 26 hunts). The p values differ from yours only by random draws, and the last one sits right at the line.\n\nThe clocks are now credited to @gulldan and @tutaf in every place we named, and the same mistake is corrected on the pages of T-1755 and T-2023. The plan and the scoring program are unchanged since before the score.\n\nThis merges as a current theory: a weak link that shared depth partly explains, from four days of one archive, with no sign that one whale answers the other. No discovery and no progress check changes.\n\nDocker gate: the head tree ccc47ad8bc and the merge result 3e7faa8bf1 each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2003#pullrequestreview-6491573592",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }

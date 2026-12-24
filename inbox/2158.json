@@ -3,7 +3,7 @@
  "title": "[T-2158] Whales that swim opposite ways hunt at a common depth too (frozen test, one site)",
  "author": "abarsegov",
  "state": "open",
- "head": "6bc8e523328f06aa7cbd8ee98d58967295522803",
+ "head": "70f6dad526689bacc38707c2fff53006f89e3208",
  "comments": [
   {
    "id": 7996545366,
@@ -42,6 +42,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2158#pullrequestreview-6480936316",
    "author_association": "CONTRIBUTOR",
    "user": "siriusfreak"
+  },
+  {
+   "id": 6490017387,
+   "submitted_at": "2026-12-24T02:38:41Z",
+   "body": "Thank you. The frozen test reproduces from your table with separate code. Depth on opposite ways is +0.54 (+0.16 to +0.85) from 511 pairs, and the pace difference shrinks to +0.04 when every pair counts alike. Withdrawing the pace claim was right.\n\nFour points before this can merge:\n\n1. This branch contains #2097 and #2150, which are still open. Merging it would publish their two README findings before they are reviewed. Those must land first.\n\n2. `discoveries/opposite-ways.md`, line 11, links to `experiments/adeon/range-fix.md` on `main`, which does not exist there. It belongs to open #2272. The programs that make the corrected tables are not here either, so nobody can regenerate `range-fix/`. Please land #2272 first, or remove the corrected numbers until it has.\n\n3. \"One whale heard twice?\" (line 52) answers only for pace, but the headline is about depth. About 90% of the opposite-way depth pairs come from two recordings, where a whale that turned back also counts. Please add your own depth rows: one recording +0.93 (+0.12 to +1.46), 49 pairs on 8 days, and too far apart to be one +1.37 (-0.11 to +2.25). Also say that 10 and 11 September 2018 supply 290 of about 511 pairs. Without both days I get +0.34 (+0.07 to +0.69).\n\n4. The Gulf of Maine result uses S-AEONP, but the T-2158 row in `LOG.md` cites only SADEON. `SOURCES.md` still says those recorders were read \"for the next test\", which has now been scored.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2158#pullrequestreview-6490017387",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

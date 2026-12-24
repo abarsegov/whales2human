@@ -3,7 +3,7 @@
  "title": "[T-2135] An echosounder, a thermometer and a clock at the recorder do not foretell the course of hunting whales. Whales heard earlier do, but may be the same whales",
  "author": "abarsegov",
  "state": "open",
- "head": "a5feb383342de41277cf45073c9aedff6430d8c1",
+ "head": "543aac9b0151021037b2e8affea4d3b772a9a887",
  "comments": [
   {
    "id": 7994976462,
@@ -42,6 +42,16 @@
    "user": "abarsegov"
   }
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6490016102,
+   "submitted_at": "2026-12-24T02:38:34Z",
+   "body": "The planned score reproduces from your tables. For course, 655 whales in 64 weeks: instruments -0.2% (-2.7 to +2.9), earlier whales beyond them -16.0% (-26.0 to -5.4). So do the pace scores and the check for one whale heard twice. All 1,417 course rows also match the bearing tables of #1782 and #1976. The unchanged progress bar is right.\n\nPlease change four things:\n\n1. `SOURCES.md`, SADEONE, has no checksum or file version, and I have no raw echosounder file to compare with your hourly table. Please commit names and SHA-256 values of the raw files behind these hours in `hours-other.csv`, plus the CONFIG XML files used: hat17 423845, 426187, 427467; hat19 437315, 439969, 441616; vac19 438617, 439287, 441171.\n\n2. `discoveries/whales-or-instruments.md`, line 44, answers \"Could the instruments have been found?\" with effects planted only in pace, while the headline is about course. In my trial with planted courses the instruments took off about 20 to 26% at your strength, but only 7 to 10% at half of it. Please add a course version and this limit.\n\n3. Line 50 of that page ends \"So the same whale is not needed\". The next bullet says this is open. Please remove that sentence. The `LOG.md` row still says whales 60 degrees away or more \"add nothing\", without \"at most 45 minutes before\".\n\n4. The README row should say that the echosounder sees only the water above the recorder, that currents were not measured, and that the pace test is undecided.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2135#pullrequestreview-6490016102",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }

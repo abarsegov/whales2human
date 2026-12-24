@@ -3,7 +3,7 @@
  "title": "[T-2233] At two places inside the Gulf of Maine, whales of one recording tend to swim the same way (one frozen test held, one had too few whales, a later one did not confirm it)",
  "author": "abarsegov",
  "state": "open",
- "head": "5b91c4437db2ec8d49b406c9ee41d00e9c733a9e",
+ "head": "70854d974de122b28627a629fb8289d7686a1ee5",
  "comments": [
   {
    "id": 8003688220,
@@ -24,6 +24,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2233#pullrequestreview-6483641163",
    "author_association": "CONTRIBUTOR",
    "user": "siriusfreak"
+  },
+  {
+   "id": 6490017951,
+   "submitted_at": "2026-12-24T02:38:45Z",
+   "body": "The numbers hold up from your tables. For the first course test I get +0.374 (0.23 to 0.56), 238 pairs on 41 days, and no draw of other-day whales from the same recorder came as high. The second gives +0.164 from 22 pairs, rightly no verdict. A same-day whale from another recording leaves +0.209 (p .022). At the entrance the whales run 0.81 hours before the model (0.1 to 1.3). The plans came before the scores, and the unchanged progress bar is right.\n\nThree things need to change.\n\n1. `README.md` line 76, `discoveries/gulf-course.md` line 5 and the #2233 entry in `DISCOVERY_REVIEWS.md` quote a third test through links to a branch. That evidence is in #2388, which is not reviewed, and the pooled +0.30 (0.14 to 0.43) cannot be recomputed from the tables here. Please link #2388 instead, mark its result as not reviewed yet, and leave the pooled value to that PR. Please also add \"in one planned test\" to the page title and the README row name.\n\n2. `discoveries/shared-pace-north.md` line 46 still says \"The tide is not the reason\" and links to a branch for a page that this PR contains. Please use the wording you agreed on here, that a tide that keeps its phase does not explain it, and link `gulf-course.md` directly.\n\n3. This branch contains #2022, #1978 and #1782, which are still open. Please wait until they are merged, then merge `main`.\n\nI have not yet compared the bearings with the recordings. That check is mine.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2233#pullrequestreview-6490017951",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

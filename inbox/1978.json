@@ -3,7 +3,7 @@
  "title": "[T-1978] Whales heard at one place within hours click at a similar pace, main test not confirmed",
  "author": "abarsegov",
  "state": "open",
- "head": "293aacb1f952db1203d28eb0808233b8eeb62dbc",
+ "head": "8c008aa73c8e9a5f946878c480affc6409265765",
  "comments": [
   {
    "id": 7985113421,
@@ -60,6 +60,24 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1978#pullrequestreview-6475594213",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 6488407827,
+   "submitted_at": "2026-12-23T23:21:27Z",
+   "body": "This revision (f533f2a) only merges current main into the revision I reviewed (293aacb). Your own changes are the same lines as before, so the points below still stand.\n\nThank you for narrowing the claim. From your pace tables I get the same scores: test 1 +0.244 (-0.20 to 0.60), test 2 +0.630 (0.20 to 0.90), test 3 +0.594 (0.37 to 0.76), and same recording minus same day -0.039 (-0.13 to 0.05). I also compared part of the test 1 table with the original sound: in four recordings, 23 of 27 whales had a pace within 5% of yours.\n\nTwo points need changing.\n\n1. `discoveries/shared-pace.md`, \"Tried to break it\", says each nuisance \"taken out alone leaves +0.36 to +0.48\". The plan listed a check with noise and the rest taken out together. `pace-test.txt` and `pace-test-3.txt` give +0.07 (-0.24 to 0.40) in test 1, +0.25 (-0.15 to 0.69) in test 2 and +0.41 (0.18 to 0.58) in test 3. I reproduce all three. So test 2 no longer clears zero, and the page does not say so. Please report these results and say that only test 3 survives this check.\n\n2. The page title, its bold opening sentence and the README row name state the likeness as a general fact. Rule 4 of the plan says the claim is not confirmed when test 1 includes 0, and it does. Please qualify all three, for example \"at some sites, not confirmed at Blake Escarpment\".\n\nThis branch contains #1782, which is still open and has to be decided first. I also still have to compare the tables of tests 2 and 3 with the sound. Your SHA-256 list is enough for that.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1978#pullrequestreview-6488407827",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6489535380,
+   "submitted_at": "2026-12-24T01:36:55Z",
+   "body": "The merges of `main` and one corrected line are the only changes since my last review. The three test scores still reproduce from your tables: +0.244, +0.630 and +0.594. Both earlier points are open, and the corrected line adds one.\n\n1. `discoveries/shared-pace.md`, \"Tried to break it\", still reports each nuisance only when \"taken out alone\". With noise, loudness, gaps and clock taken out together, as the plan listed, your outputs and my recount give +0.07 (-0.25 to 0.40) in test 1, +0.25 (-0.17 to 0.70) in test 2 and +0.41 (0.19 to 0.59) in test 3. Please add these and say that only test 3 stays above zero.\n\n2. The page title, its bold opening sentence and the README row name still state the likeness as a general fact. Test 1 includes 0, so rule 4 says not confirmed. Please qualify all three, for example \"at some sites\".\n\n3. The correction on line 65 rests on 1,003 whales whose figures are only on another branch of your fork. Your tables in this PR already show the depth relation: r -0.24 between log spacing and depth, for 595 Blake Escarpment whales with a clear spacing. Please use a figure that can be repeated from this PR, or commit the table behind yours. Also note the correction in `length-plan.md`, where line 25 still gives -0.05 for depth.\n\n#1782 still has to be decided first. The check of tests 2 and 3 against the sound remains with me.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1978#pullrequestreview-6489535380",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": [

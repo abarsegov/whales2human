@@ -3,7 +3,7 @@
  "title": "[T-2331] What one hunting whale's clicks tell about another's next minutes: how deep, and hardly anything else (one rule for four behaviours)",
  "author": "abarsegov",
  "state": "open",
- "head": "694083b2c025e546b9221a13ceace5ad34327033",
+ "head": "88bfdf7a112707b8a3a72eea7e73424976b89ae2",
  "comments": [
   {
    "id": 8005851974,
@@ -24,6 +24,16 @@
    "user": "abarsegov"
   }
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6490021670,
+   "submitted_at": "2026-12-24T02:39:12Z",
+   "body": "The numbers of the new table hold up. With my own program on your tables I get the same scores for one other whale: depth +21.1% (7 to 35), sideways speed +1.4%, speed up or down -1.6%, click pace +0.5%. With past bearings and the 3.5 km limit I get +23.4% (9 to 37) for depth. The plans came before the scores, and the unchanged progress bar is right.\n\nThree things need to change.\n\n1. `README.md` line 78 says a whale that moves a fifth of the way to its companion \"is excluded for all four\", and `discoveries/neighbour-forecast.md` says the same in bold. Your second plan tested that reaction too (\"20% of the gap, always\") and leaves it open for both speeds: up or down reaches +5.4% against a planted +4.1%, and you withdrew the sideways exclusion. Please say in both places that only the straight-line test excludes it for all four.\n\n2. `experiments/forecast/minutes.py` needs `heading.py` and `vertical.py` from #2272, which is open. This branch has the uncorrected versions, so the depth and speed tables cannot be rebuilt from it. Please wait for #2272, then merge `main`.\n\n3. This branch contains #1782, #1978, #2022, #2233, #2273 and #2325, all open. #1978, #2022 and #2233 still need changes. Please wait until all six are merged.\n\nA smaller point: 3,445 of the 3,447 depth forecasts come from Blake Escarpment. Please give that number instead of \"nearly all\".\n\nI have not compared the minute tables with the recordings. That check is mine.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2331#pullrequestreview-6490021670",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }

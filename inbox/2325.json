@@ -3,7 +3,7 @@
  "title": "[T-2325] A hunting whale follows neither the whale ahead, nor the one behind, nor the one that was there first (frozen tests, 15% of the pace excluded)",
  "author": "abarsegov",
  "state": "open",
- "head": "bd9d1ac508cc7c3249f8350b2a2fefdda52c32d3",
+ "head": "b723cad0aa0ad15e0b5d3387cfb33002caeaa792",
  "comments": [],
  "reviews": [
   {
@@ -14,6 +14,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2325#pullrequestreview-6485263240",
    "author_association": "CONTRIBUTOR",
    "user": "siriusfreak"
+  },
+  {
+   "id": 6490021280,
+   "submitted_at": "2026-12-24T02:39:09Z",
+   "body": "The numbers hold up. With separate code on your tables I get -0.002 (-0.06 to +0.06) for front and rear, 745 pairs on 123 days, and +0.024 (-0.05 to +0.07) for the newcomer, 1,020 pairs on 128 days. The dives give +0.061 (-0.12 to +0.38), 296 pair-minutes on 20 station-days. The plans came before the scores and did not change. The unchanged progress bar is right.\n\nThree things need to change.\n\n1. The title of `theories/failed/ahead-or-behind.md`, the PR title and \"None follows\" in `LOG.md` state an absence. The page itself says that equal mutual following gives 0, and that 15% stays possible for a newcomer if every day counts alike. Please write \"is not shown to follow\", as #2295 does, and limit the 15% exclusion to front and rear in the title.\n\n2. The newcomer section leaves out the results that point the other way. `newcomer-test.txt` gives +0.11 (0.02 to 0.25), p .008, for the other ADEON sites, 60 pairs. `newcomer-after.txt` gives +0.07 (0.02 to 0.15), p .010, for recordings with five whales or more. Please report both, marked as two of several subsets that decide nothing. Please also say that 255 of the 296 dive pair-minutes were already scored in #2295, so \"scored once\" does not fit that part.\n\n3. This branch contains #1782, #1978, #2022, #2233 and #2273, all still open. #1978 and #2022 have open change requests, and the README rows and pages concerned are in this diff. Please wait until they are merged, then merge `main`.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2325#pullrequestreview-6490021280",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

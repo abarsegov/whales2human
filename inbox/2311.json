@@ -3,7 +3,7 @@
  "title": "[T-2311] Whales an hour apart swim alike a little, and it is not only one whale heard twice (two frozen tests held, one only just)",
  "author": "abarsegov",
  "state": "open",
- "head": "79a83a03471fd3ed8b7a4605310a11eebe7916f0",
+ "head": "805a84292952456d13cc16866d2e8810b9206110",
  "comments": [
   {
    "id": 8004859676,
@@ -42,6 +42,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2311#pullrequestreview-6485057446",
    "author_association": "CONTRIBUTOR",
    "user": "siriusfreak"
+  },
+  {
+   "id": 6490020390,
+   "submitted_at": "2026-12-24T02:39:02Z",
+   "body": "The numbers hold up from your tables. With my own program I get +0.270 (0.004 to 0.526, 259 whales) inside the Gulf and +0.213 (0.044 to 0.367, 401 whales) at the entrance for another whale's course, and +0.491 and +0.318 for the whale's own. Replacing the other whale by whales heard 2 to 21 days away gives -0.05 and +0.05, and reaches your values in fewer than 2.5% of draws. The plan came before the scores, and the unchanged progress bar is right. I have not checked the spacings or bearings against the sound.\n\nThree things need to change.\n\n1. The page title and README row name (line 72) say it \"is not only one whale heard twice\". With the other whale 12 degrees away or more I get +0.24 (-0.04 to 0.52) and +0.16 (-0.05 to 0.37), as your page says. The README row leaves this out, and the `DISCOVERY_REVIEWS.md` entry calls the entrance \"firm\". Please add \"in two planned tests, one only just\" to both names, give the 12-degree result in the row, and say in the entry that \"firm\" refers only to other seeds and left-out weeks.\n\n2. `discoveries/own-course.md` line 8 quotes +0.24 (-0.09 to 0.52) through a link to a branch. Please link #2388 and mark it as not reviewed yet. In the `SOURCES.md` row, please replace \"our branch `claude/own-pace`\" with #2310.\n\n3. This branch contains #1782, #1978, #2022, #2233 and #2310, all open. Please wait for them, then merge `main`.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2311#pullrequestreview-6490020390",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

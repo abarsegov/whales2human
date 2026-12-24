@@ -3,7 +3,7 @@
  "title": "[T-2022] At the entrance to the Gulf of Maine, too, whales heard within hours share a click pace. Inside the Gulf the first try did not confirm it, a second one did",
  "author": "abarsegov",
  "state": "open",
- "head": "dc0ed9a4ae51086f08ee2621a2e54f53dce6ba0a",
+ "head": "03e1bc403809f82bed92534ebb0a8c63d079bc61",
  "comments": [
   {
    "id": 7991345049,
@@ -24,6 +24,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2022#pullrequestreview-6476600893",
    "author_association": "CONTRIBUTOR",
    "user": "siriusfreak"
+  },
+  {
+   "id": 6489635248,
+   "submitted_at": "2026-12-24T01:49:48Z",
+   "body": "This revision (81e834c) only merges current main into the revision I reviewed (17f30af). Your own changes are the same lines as before, so the points below still stand.\n\nThe numbers from the Northeast Channel hold up. From your tables I get a shared pace of +0.258 (0.15 to 0.40) in 2023, +0.385 (0.26 to 0.53) in 2022 and +0.359 (0.17 to 0.53) in 2024-2025. With number of whales, noise, loudness and clock taken out, all three years leave +0.210 (0.13 to 0.29). Inside the Gulf I get +0.240 (-0.08 to 0.45) for pace and +0.374 (0.24 to 0.56) for course, as you report. I also measured four whales in three recordings from the sound. Their paces agree with your table within about 2%.\n\nTwo things need to change.\n\n1. `README.md` line 75, `discoveries/shared-pace-north.md` line 5 and the #2022 entry in `DISCOVERY_REVIEWS.md` say that three more recorders confirmed the pace inside the Gulf, +0.40 (0.25 to 0.52). That evidence is in #2388, which is not reviewed, and the links go to a branch. The same page reports that the common course was not confirmed there, +0.24 (-0.08 to 0.41), and calls it \"less sure than we said\". None of the three places here mentions that. Please take the +0.40 out of all three and let #2388 bring both results together.\n\n2. This branch contains #1978, which still has open change requests on its page and README row, and #1782, which is not decided. Merging this PR would publish both. Please wait until they are merged, then merge `main`.\n\nThe plans came before their scores, and the unchanged progress bar is right.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2022#pullrequestreview-6489635248",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

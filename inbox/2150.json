@@ -3,7 +3,7 @@
  "title": "[T-2150] Hunting whales 3 km apart are alike too, but not whales at two stations 85 km apart inside the Gulf of Maine (frozen tests)",
  "author": "abarsegov",
  "state": "open",
- "head": "419889f8ffc86e54578a044f64346ac3b6e359d2",
+ "head": "88e6fa4e937c39e039a16196e32035276f3f596e",
  "comments": [
   {
    "id": 7995004031,
@@ -60,6 +60,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2150#pullrequestreview-6481278882",
    "author_association": "CONTRIBUTOR",
    "user": "siriusfreak"
+  },
+  {
+   "id": 6490016814,
+   "submitted_at": "2026-12-24T02:38:38Z",
+   "body": "I recomputed all three tests from your committed tables. Far course is +0.96 and far pace +0.41 (214 and 419 pairs), the coast difference +0.28, and the Gulf +0.41 against +0.03 (452 and 17,500 pairs). With the corrected tables, far course is +0.91 and pace +0.41. All match. Four things need fixing.\n\n1. The range correction is not in the repository. `shared-reach.md` line 39 and `shared-hour.md` link `experiments/adeon/range-fix.md` on `main`, which does not exist, and say \"corrected in all our work\". `heading.py` line 26 still projects the range twice, so the code here cannot rebuild the `range-fix/` tables. Please land #2272 first or include the fix, and lead the page, README and LOG with the corrected numbers.\n\n2. The course claim is too broad. With the corrected ranges, my far pairs under 90 degrees apart give -0.86 (-2.70 to +0.13, 74 pairs), those at 90 or more +1.14. Without 11 September and 4 October 2018 it is +0.42 (-0.08 to +0.71). \"Alike under every weight\" also fails for course: your equal-day interval starts at 0.00. Please state these limits in the opening and README row, or lead with pace.\n\n3. The pace inputs are missing. `stations.py` needs five pace tables from #1978, and `gulf-pace.csv` needs `experiments/adeon/pace.py`. Neither is in this branch. Add them or wait for #1978 and #2022.\n\n4. `S-AEONP` repeats `S-AEON`, already in SOURCES.md with the same DOI. Please extend that entry.\n\nThis branch also carries #2097, so that one has to land first.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2150#pullrequestreview-6490016814",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

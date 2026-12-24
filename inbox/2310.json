@@ -3,7 +3,7 @@
  "title": "[T-2310] A whale's own earlier clicks foretell its pace far better than another whale's, and no gain from the other is shown (frozen test, two seasons)",
  "author": "abarsegov",
  "state": "open",
- "head": "95558a94fec6692d783092d71de226ff16915413",
+ "head": "0de02426218415754c3cef3dc9ed28813a84b58a",
  "comments": [
   {
    "id": 8005640307,
@@ -24,6 +24,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2310#pullrequestreview-6484733722",
    "author_association": "CONTRIBUTOR",
    "user": "siriusfreak"
+  },
+  {
+   "id": 6490019941,
+   "submitted_at": "2026-12-24T02:38:59Z",
+   "body": "Your planned test reproduces from the tables. Known again: +21.4 points (16 to 28). Another whale alone: +0.252 (0.02 to 0.45), 488 whales. Next to the own past: -0.053 (-0.21 to +0.16), 144 whales. Inside the Gulf rule 2 fails (-0.084), as you say. I also measured pulse spacings from the sound of five test recordings. In each, clicks from one direction gave your spacing within 0.06 ms. The plan came before the score, and the unchanged progress bar is right.\n\nTwo points remain.\n\n1. The README row says \"A share of 0.2 is excluded\", and `discoveries/own-pace.md` line 11 says the same in bold. That holds with the planned weights, but not in several of your own checks on the two test seasons. `after.txt` gives an upper end of +0.25 with every day weighing the same, a check named in the plan that the page does not report. It gives +0.27 with the 0.05 ms limit, and `recount.txt` gives +0.21 with the usual pace from the past only. Please add the equal-day result, and write \"excluded under the planned weighting, not in every check\" on the page and in the README, `LOG.md` and `DISCOVERY_REVIEWS.md`.\n\n2. This branch contains #1782, #1978 and #2022. The first is undecided and the other two have open change requests, including the README row on shared pace. Please wait until they are merged, then merge `main`.\n\nIf you can, also add SHA-256 values for the 287 recordings behind rules 3 and 4. I count 98 pinned.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2310#pullrequestreview-6490019941",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

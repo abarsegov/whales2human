@@ -1,10 +1,29 @@
 {
  "number": 2389,
- "title": "[NEW] A hunting whale clicks the same whether or not another whale hunts beside it (274 whales against themselves, frozen test, 8% and 2 dB excluded)",
+ "title": "[T-2389] A hunting whale clicks the same whether or not another whale hunts beside it (274 whales against themselves, frozen test, 8% and 2 dB excluded)",
  "author": "abarsegov",
  "state": "open",
- "head": "7f9cca7a0ddf84cb3af637d42afdc976ca237111",
+ "head": "5844e73be70a0804e45c4e1149b74b960cd7f89a",
  "comments": [],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6487281372,
+   "submitted_at": "2026-12-23T21:33:16Z",
+   "body": "## Independent company-test recount: arithmetic holds, but 274 is not a resolved whale count\n\nScope: only the new alone-versus-company layer, not the parent PR verdicts. I independently reconstructed the pairs from the pace, peak and track tables without importing `company.py`, `who.py` or `way.py`.\n\n### What matches\n\n- **407 pairs, 274 company occurrences, 57 weeks**; 188 company-later and 219 company-earlier. The observed gaps are strictly 0.33–2.67 h.\n- Pace **+0.002159818707 log ICI**, 95% interval **−0.033655951824 to +0.034962780415**.\n- Level **−0.078807785888 dB**, interval **−1.078795987370 to +1.092148215339**.\n- Orientation, week resampling and all rounded per-recorder results match. The documented test, development, power and post-score programs also replayed without a diff.\n\n### Requested corrections\n\n1. **Do not call the 274 units 274 whales.** In `company.py:pairs()`, the weighting key is `name + company row index`; repeated company appearances of one IPI therefore become new whales. Direct company-to-company IPI links give **125 components / 149 repeated occurrences**. Allowing bridges through other eligible rows gives **96 components / 178 repeats**. These components are not resolved animal IDs either: chaining and same-recording conflicts remain.\n\n   Equal-component sensitivities are:\n   - direct-company components: pace **+0.018177 (−0.022658 to +0.063332)**, level **+0.343190 (−0.405936 to +1.151325)**;\n   - all-row components: pace **+0.023573 (−0.021040 to +0.070968)**, level **+0.153870 (−0.547446 to +0.926596)**. At **96 < 100**, the frozen support rule would give **no verdict** under that interpretation.\n\n   Please relabel 274 as **company occurrences**, report the unresolved identity support, and do not claim that 274 individual whales or the biological 100-whale requirement are established. These are diagnostics, not a request to replace the frozen score with a favorable post hoc variant.\n\n2. **Narrow the loudness claim.** The measured quantity is `snr + noise`, a **received level at the recorder**, not source level. Range, orientation, propagation and calibration are uncontrolled. The near-zero received-level contrast does not by itself show that whales do not “raise their voice.” Please use the received-level wording in the claim and generalization.\n\nThe equivalence arithmetic itself needs no correction. Mean equivalence also remains narrower than evidence about every individual whale, as the PR already notes.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2389#pullrequestreview-6487281372",
+   "author_association": "CONTRIBUTOR",
+   "user": "siriusfreak"
+  },
+  {
+   "id": 6490024297,
+   "submitted_at": "2026-12-24T02:39:33Z",
+   "body": "I rebuilt the test from your committed tables. It agrees: 407 pairs, 57 weeks, pace +0.2% (-3.4 to +3.5) and received level -0.08 dB (-1.08 to +1.09). The plan came before the score. Three things need to change.\n\n1. 274 is not a number of whales. `company.py`, `pairs()`, counts every company row as a new whale, even when it is the same male again. @siriusfreak raised this too. Linking company rows of one recorder with spacings within 0.1 ms leaves 159 groups when they are under 3 hours apart and 106 when under a week apart. The result stays inside your limits: pace +2.1% (-1.4 to +5.9) and +3.3% (-0.9 to +8.0, right at the limit). Please write \"274 appearances in company\", say that the plan's minimum of 100 whales is not established, and add such a check. This affects the page (lines 16, 18 and 33), README, LOG, DISCOVERY_REVIEWS and the PR title.\n\n2. The loudness is `snr + noise`, the level received at the sea floor. The whale's distance is unknown, so \"do not raise their voice\" (page, line 10) does not follow. Please say \"received level\" there and in the records. Please also say \"on average\" in the page title and README row, since you do not exclude mixed changes of some 10%.\n\n3. This branch contains #1782, #1978, #2022, #2233, #2310, #2311 and #2388, all still open. Merging it would publish them all. Please wait until they are decided, then merge `main`.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2389#pullrequestreview-6490024297",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }

@@ -3,7 +3,7 @@
  "title": "[T-1979] Off California, too, whales heard together click at a similar pace",
  "author": "abarsegov",
  "state": "open",
- "head": "25e4aa9a79ceb9e4f026b8ec405feee92e2edd44",
+ "head": "29eb3b4dbe53f686f2f7971af6d2a24c75a89c53",
  "comments": [
   {
    "id": 7991340386,
@@ -24,6 +24,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1979#pullrequestreview-6475752989",
    "author_association": "CONTRIBUTOR",
    "user": "siriusfreak"
+  },
+  {
+   "id": 6488408442,
+   "submitted_at": "2026-12-23T23:21:32Z",
+   "body": "This revision (dee0941) only merges current main into the revision I reviewed (25e4aa9). Your own changes are the same lines as before, so the points below still stand.\n\nI recounted the test with my own code and the numbers hold. Rule 1 gives +0.53 (0.32 to 0.75) on 1,762 pairs, 21 days and 10 encounters. Rule 3 gives +0.36 and rule 2 gives +0.42, falling to +0.29 (-0.05 to 0.48) without encounters 24 and 29. From the original audio of 46 held-out recordings, my own version of your method found all 292 whales in your table at the same pace. Shuffled delays left 16 lines against 325.\n\nTwo statements need changing before this can merge.\n\n1. The page says a whale's clicks tell how \"another whale of that day\" will click (discoveries/pacific-pace.md). The data show this only up to about 1.5 hours. Of the 7,350 same-day pairs at 0.3 ms, 6,896 are within 1.5 hours. The other 454 score +0.06 (-0.37 to 0.55). Your after.txt also has -0.32 (-0.57 to -0.08) at 6 to 24 hours within an encounter, which the page leaves out. Please limit the same-day wording to about 1.5 hours on the page and in all records, and report the 6 to 24 hour result.\n\n2. The page says Atlantic whales \"had shown a common pace before, +0.49\". That is #1978, still open, and its main planned test was not confirmed (+0.24, -0.17 to 0.60). Please state both facts, and drop \"too\" from the title and README row while #1978 is open.\n\nOptional: beside +0.74 for the most regular lines, give +0.47 and +0.51 for the two looser cut-offs.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1979#pullrequestreview-6488408442",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

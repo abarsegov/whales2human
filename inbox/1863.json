@@ -60,6 +60,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1863#pullrequestreview-6472866903",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6488389212,
+   "submitted_at": "2026-12-23T23:19:21Z",
+   "body": "My earlier points are resolved, and I found no blocker at 3edfb05e.\n\nI recomputed the main development numbers from your committed tables with separate code:\n\n- Never-met sets: 3, 1 and 2 of 150 pass, and none of the 60 sets with shared pauses.\n- Power at 2.2 ms (300 simulated data sets a cell, so about 0.05 either way on the second figure): 0.96 / 0.85 within 3 km, 1.00 / 0.94 at 1 to 10 km, 0.56 / 0.31 at 10 to 20 km and 0 beyond 20 km.\n- New mixtures: 0.94 / 0.80, 0.90 / 0.67 and 0.79 / 0.51. These agree with your 0.94 / 0.79, 0.87 / 0.62 and 0.78 / 0.46 within that error.\n- Bearing fit: 68% and 46% of tracks within 10 km at 1 and 1.5 m/s. With equal weight per encounter, about 100% and 39%, as your new note says.\n- Sound control: 0.91.\n\nI did not rerun the click detection or pair sums from the recordings. The detector, pair score, split and file list are unchanged since the frozen version.\n\nNot a blocker: I found no command for the \"6% of 400 other draws\". Please add it or mark it as a side calculation.\n\nThe records are in order. You can mark this ready so the plan merges before the score. Please keep the planned wording for a miss: it speaks only for whales within about 10 km, and only if every whale heard is answered.\n",
+   "state": "COMMENTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1863#pullrequestreview-6488389212",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []
