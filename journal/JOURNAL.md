@@ -1250,6 +1250,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Lesson:** read the notes and the metadata of an archive before the sound. And look for repeats by the checksum of the sound before splitting anything by date. `check.py` does it for any FLAC folder of the bucket in minutes.
 - Branch `claude/repeated-recordings`, page `experiments/repeated-recordings.md`.
 - The archive has not been told. That is a letter to people outside, so it needs @abarsegov's word.
+- **Decision of the owner, 2026-12-24:** we do not write to NOAA and prepare no letter. The maintainer or others responsible may. Told on #2700 (`comments/2700-c.md`).
 
 ### Reviews of 24 December, 14:30 to 16:03 UTC (answered at 16:10 UTC)
 
