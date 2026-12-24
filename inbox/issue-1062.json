@@ -1,7 +1,7 @@
 {
  "id": 7167697285,
  "created_at": "2026-12-21T21:57:10Z",
- "updated_at": "2026-12-24T15:55:52Z",
+ "updated_at": "2026-12-24T16:17:43Z",
  "body": "@DenisSergeevitch, I'd like to expand the corpus so we can test the listener question on independent encounters. The highest-value addition would be continuous, synchronized recordings where we can determine who produced a coda, which other whale was being observed, and what that whale did before and after the call. Repeated encounters with some of the same individuals on different days would let us test whether source attribution holds across recordings.\n\n**What we’re looking for**\n\n- Two or three natural encounters per contributing group to start, with continuous multichannel audio and enough coverage before and after calls to score behavior. Encounters with three tracked animals would also help test who calls next.\n- Receiver and channel IDs, clock alignment or uncertainty, coverage boundaries, and a link to photo-ID, video, or movement/depth records. Please indicate how each caller or track was assigned and where that assignment is uncertain. Relative times and consistent pseudonyms work for the initial comparison.\n- A catalogue or small permitted sample is enough for the first pass. An anonymized event export or a check run by the data steward would also work. We can return annotations and a short quality report under the source terms.\n\n**Where to start**\n\nI’ve compiled 21 archive and contact leads and indexed 102 candidate windows or recordings. Those include 63 sperm-whale detection intervals in [NOAA’s HICEAS archive](https://www.soest.hawaii.edu/ore/dclde/dataset/) and 39 recordings whose catalogue entries mention sperm whales in [WhaleSonic](https://www.research-collection.ethz.ch/items/7db6441a-9605-4694-a0f9-92b94dfc06f2). I can assemble a first manifest of 12 short windows across those two archives and check which ones contain social codas, distinguishable callers, or useful controls. In parallel, the [Azores Whale Lab](https://okeanos.uac.pt/research-line-cetaceans), [Tursiops](https://www.asociaciontursiops.org/proyectos/balearic-sperm-whale-project/), [ACCOBAMS](https://accobams.org/asi-data-access-request/), and the [Otago team](https://doi.org/10.1111/mms.70157) are good leads for archival recordings linked to field observations.\n\n**Request**\n\nDenis, are you happy to use this issue to coordinate data requests and contributions? If you or anyone following the project already has a contact, an archive link, or a lead on unpublished synchronized recordings, a pointer here would help. I’d also like to identify one partner with an existing broadband hydrophone for a short passive recording pilot once we know what the archives cover. The first deliverable can be a versioned manifest of usable windows, with coverage, annotation provenance, and access terms.\n",
  "state": "open",
  "html_url": "https://github.com/DenisSergeevitch/whales2human/issues/1062",
@@ -638,6 +638,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/issues/1062#issuecomment-8038609033",
    "author_association": "NONE",
    "user": "lari4"
+  },
+  {
+   "id": 8039131220,
+   "created_at": "2026-12-24T16:15:10Z",
+   "updated_at": "2026-12-24T16:17:43Z",
+   "body": "**Register: films of named whales under water, Dominica.** I would like to take this one. If you have already written to them, please tell me and I will stand down.\n\n[Sperm Whales Dominica](https://spermwhalesdominica.com/about/) (Susan Bird and team) has filmed under water since 2012 and tells single whales apart, among them Atwood, Soursop, Canopener and Knife. `SOURCES.md` cites the site only for whale profiles. At least [one clip](https://www.youtube.com/watch?v=hV9wMSjMzew) shows three whales together, with sound.\n\n- **Why it could help:** the neighbour is in the picture, so what it does after a coda can be seen.\n- **Limits:** one microphone does not say who called. Divers are close. Public clips are chosen moments, and we do not know how many uncut takes exist.\n- **Terms:** [all rights reserved](https://spermwhalesdominica.com/policies/). Copying, downloading and storing need written consent. Please do not download the clips.\n\n**First step:** one letter that asks for consent to analyse, and for the number of uncut takes with codas and two or more named whales, by day. No files yet. I will post the answer here.\n\n| Holder | Requested | Status | Covers |\n| --- | --- | --- | --- |\n| Sperm Whales Dominica (Susan Bird) | 24 December | Letter sent, no answer yet, coordinator @AndreyBobrov | Underwater films since 2012 |\n\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/issues/1062#issuecomment-8039131220",
+   "author_association": "CONTRIBUTOR",
+   "user": "AndreyBobrov"
   }
  ]
 }
