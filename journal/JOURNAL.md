@@ -1365,6 +1365,7 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Merged:** #1976, #1979 and #2022. The maintainer compared 11 recordings off Hatteras with our table: the sound gives +0.54 (0.22 to 0.85) for the course.
 - **#2272 is found ready.** It conflicted with main again in one README row. Merged as 95a4da392cf, answer `comments/2272-f.md`. No program or table changed since the review.
 - **#2233 and #2310 no longer wait for a parent.** Main is merged in both, texts brought up to date.
+- **#2564 was merged at 20:04 UTC**, with the correction of the evening. #2719 then differed from main in one index row of the pace of the hour. The newer wording is kept ("without a scored pair in the first files"), merged as 46a813bc637.
 - **#2700:** @siriusfreak confirmed all 1,547 repeats with a program of their own. Nothing to change.
 - **Turned whales (E124), @solucas1 counted our table anew** and gets the same. Their estimate at 20 minutes, 4 to 8% of errors against a mark of 9.9%, leaves the hour open. Now on the page (`claude/turned-whale`), answer `comments/2671-b.md`.
 - **`sync.py`** asked for a person where a branch changes our own lines of `shared-pace-north.md` on purpose. These lines are named in it now.
