@@ -1098,6 +1098,15 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **For the goal:** with a curve of the day taken out whales heard at once are as alike as before (+0.27, +0.26). What they share is the hour and not the time of day.
 - In `claude/gulf-of-mexico-pace`. #2273 gets a line on its page once the maintainer asks for a change there, not before.
 
+### E113 Do ships or air guns set the pace of the hour? (2026-12-24, plan f623619f1d at 06:02 UTC, scored 06:20, **not the sound, and air guns not confirmed**)
+
+- **Why:** the hour has a pace (E109) and the clock does not set it (E112). All whales near the array hear the same ships and seismic surveys.
+- **Read again:** the 224 files with whales, six bands from 20 to 1,800 Hz every 0.1 s, and the regularity of pulses that return after 6 to 30 s. Surveys show clearly, every 26 s in September 2018.
+- **Test 1, held:** with the sound taken out the likeness of whales heard at once goes from +0.52 to +0.54, loss -0.03 (-0.07 to 0.01). The sound foretells nothing of the pace (-3.6% of the squared error). It would clear a sound that sets half of the spread in 1% of planted draws, a quarter in 21%.
+- **Test 2, not confirmed:** with regular pulses the interval is 0% (-6 to 10) different, 191 whales, 15 days, 13 spells. The first files had said -10% (-12 to -1), nearly all from one survey. A good example why a hint from one spell must be tested.
+- **Left as causes of the hour:** food, depth, company. None can be measured with these arrays.
+- **Slope 2018 stays unread:** 26 days with many breaks, one weak hydrophone, and the Slope had 47 whales in 149 days in 2019. Some eight whales could be expected.
+
 ### A gap in the sparing merges (2026-12-24, 05:05 UTC)
 
 - Two branches (#2150, #2158) conflicted with main and were refused: `sync.py` merged only the branch they build on, which is behind main itself now. It merges main as well from now on. Both are clean.

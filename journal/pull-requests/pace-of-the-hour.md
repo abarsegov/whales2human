@@ -5,7 +5,7 @@ Stands alone. It takes the shared click pace of #1978, #1979 and #2022 to a four
 
 - **ID:** NEW. Related: #1978, #2022, #2310.
 - **Owner:** @abarsegov.
-- **Agent:** Claude Code froze three plans, counted the whales, showed the power, scored each plan once, and tried to break it. A second program that shares no code gives the same numbers, but it is by the same agent. No second person has checked it.
+- **Agent:** Claude Code froze four plans, counted the whales, showed the power, scored each plan once, and tried to break it. A second program that shares no code gives the same numbers, but it is by the same agent. No second person has checked it.
 - **Type:** planned test on new hours of a known season. The comparison in the title was found after the score.
 - **After this PR a reader should believe:** in the Gulf of Mexico the click pace of a hunting whale ten minutes ahead can be told from a companion's clicks about as well as from its own. The whales share a pace of the hour. No listening is shown.
 
@@ -25,6 +25,7 @@ One README row is added. The progress bar is unchanged.
 - **After the score:** ten minutes ahead a companion's present pace gives +0.48 (0.18 to 0.68), the whale's own +0.44 (0.13 to 0.67). Difference -0.04 (-0.12 to 0.05), 140 whales on 19 days. Up to eight minutes ahead its own is somewhat better, by 0.10 (0.03 to 0.23) after five.
 - **Strongest rival, a shared hour: it is enough.** Whales that had fallen silent before this one was heard foretell as well, +0.59 (0.18 to 0.78). Whales that hunt one after the other are as alike as whales heard at once for about an hour. Paces drawn with a pace of the hour and nobody minding another give the same forecast.
 - **The clock does not set it.** A third plan, `plan-day.md`, commit 0824d23ac9, asked whether these whales click faster by day, as in two other regions (#2273). Not confirmed: -2% (-5 to 0). Without a curve of the day whales heard at once are as alike as before.
+- **Nor do ships or air guns.** A fourth plan, `plan-sound.md`, commit f623619f1d, frozen before the low sound of the test hours was read. With that sound taken out the likeness of whales heard at once does not fall (-0.03, -0.07 to 0.01, of +0.52). The interval between clicks is the same with regular air-gun pulses, 0% (-6 to 10). The first files had hinted at -10%. What sets the hour stays open.
 - **Tried to break it:** whales swapped where their angles cross, echoes, clicks lost in noise, the heaviest days, odd paces.
 - **Weakest point:** new hours are not new encounters. The files lie between those that shaped the question, partly with the same groups on the same days. The independent days are 12, too few for a vote.
 - **Another sea, exploratory:** off Blake Escarpment a whale ten minutes later is like itself (+0.62) and hardly like a companion (+0.16). The gap differs from that in the Gulf of Mexico by 0.43 (0.03 to 0.90), 45 whales on 7 days only.
