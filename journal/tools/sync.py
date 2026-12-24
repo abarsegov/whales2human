@@ -54,7 +54,7 @@ TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")
 # text of ours that is on main already: a branch may change it on purpose
 OUR_PAGES = ("discoveries/shared-course.md", "discoveries/shared-depth.md", "theories/failed/neighbour-clicks.md")
-OUR_LINES = ("| [SADEON](", "| [Hunting whales share a depth, at one site]", "- For [shared course](", "| [Hunting whales tend to share a course, at one site]", "| [Hunting whales tend to share a course, at two sites]")
+OUR_LINES = ("| [SADEON](", "| [At some sites whales heard within hours click at a similar pace", "| [Hunting whales share a depth, at one site]", "- For [shared course](", "| [Hunting whales tend to share a course, at one site]", "| [Hunting whales tend to share a course, at two sites]")
 CONFLICT = re.compile(r"<<<<<<< [^\n]*\n(.*?)\|\|\|\|\|\|\| [^\n]*\n(.*?)=======\n(.*?)>>>>>>> [^\n]*\n", re.S)
 
 
@@ -193,6 +193,17 @@ def needed(where, b, parents):
     return any(git(where, "rev-list", "--no-merges", "-n", "1", x, "--not", b, "upstream/main").stdout for x in parents)
 
 
+def missing(where, before):
+    """lines that main gained since this branch last met it and that the merge does not have. Rows that we change on purpose were in main before"""
+    base = git(where, "merge-base", before, "upstream/main").stdout.strip()
+    out = []
+    for name in git(where, "diff", "--name-only", "--diff-filter=d", base, "upstream/main", "--", "*.md", *(f":!{f}" for f in OUR_PAGES)).stdout.split():
+        gained = [x[1:] for x in git(where, "diff", "-U0", base, "upstream/main", "--", name).stdout.split("\n") if re.match(r"\+(?!\+\+)\s*\S", x)]
+        have = set((Path(where) / name).read_text().split("\n")) if (Path(where) / name).exists() else set()
+        out += [f"{name}: {x}" for x in gained if x not in have and not x.startswith(OUR_LINES)]
+    return out
+
+
 def main():
     work, dry = Path(sys.argv[1]).resolve(), "--dry" in sys.argv
     here = git(".", "rev-parse", "--show-toplevel").stdout.strip()
@@ -218,11 +229,10 @@ def main():
                 git(where, "push", "-q", "origin", b)
             print(f"#{n} {b}: merges cleanly into main {head}, left alone, {'pull request found' if f'refs/pull/{n}/' in numbers else 'NO PULL REQUEST'}")
             continue
-        trouble = []
+        trouble, before = [], git(where, "rev-parse", "HEAD").stdout.strip()
         for ref in [*(x for x in parents if x and x not in done), "upstream/main"]:             # a branch it builds on may be behind main itself
             trouble += merge(where, ref, f"Merge main at {head}, all rows of main kept") or []
-        lost = [x for x in git(where, "diff", "upstream/main", "--", "*.md", *(f":!{f}" for f in OUR_PAGES)).stdout.split("\n")
-                if re.match(r"-(?!--)\s*\S", x) and not x[1:].startswith(OUR_LINES)]
+        lost = missing(where, before)
         if trouble or lost:
             print(f"#{n} {b}: NEEDS A PERSON, not pushed", *(t[:160] for t in (trouble + lost)[:5]), sep="\n    ")
             if git(where, "rev-parse", "-q", "--verify", "MERGE_HEAD", check=False).stdout:
