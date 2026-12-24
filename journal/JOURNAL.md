@@ -1000,6 +1000,22 @@ The project has a check for pull requests, `tools/check_pr_hygiene.py`, with a l
 - **Lesson:** count the share of the heaviest day before freezing, not only the days. The planned gain in likelihood would have held in 35% of draws at the expected slope, which the power run showed in time. The slope held in 84%.
 - In `claude/depth-elsewhere`, page `theories/failed/newcomer-depth.md`.
 
+### E102 Does the shared depth fade with distance? (2026-12-24, plan f33e3e041 at 00:38 UTC, scored once right after it, **not confirmed**)
+
+- **Why:** a wide layer of food makes far whales as alike as near ones, a small patch or the whales themselves do not.
+- **Development, BLE 2018 to 2020:** pairs under 2 km less pairs over 3 km +0.47 (0.32 to 0.63), a smooth fall from +0.69 to +0.11.
+- **Test, all other seasons:** +0.13 (-0.03 to 0.55), less strangers at the spot +0.08 (-0.10 to 0.52), 1,234 pairs on 52 days. Second program +0.128.
+- **Why:** 349 of the 385 far pairs are from 10 and 11 September 2018. On these days far whales were as alike as near ones, and all moved from 332 m to 835 m within hours. The reach of the common depth seems to differ from day to day.
+- **Found while planning:** in recordings of 20 minutes one whale can be heard twice and pass for a near pair (170 of 1,170). Only pairs that click at the same time count now. The planned result of E099 stays with such pairs: +0.43 (0.25 to 0.60), 123 pairs.
+- In `claude/depth-elsewhere`, page `theories/failed/depth-by-distance.md`.
+
+### E103 Can a whale be followed from one file to the next? (2026-12-24, method, **under way**)
+
+- **Why:** a forecast ahead of time needs a whale's own later behaviour. At BLE 2018 to 2020 files with four channels start at :06 (9 min), :26 (5 min) and :46 (9 min). Between them channel 1 goes on alone, so 45 minutes of each hour have no pause.
+- **By place alone:** 37% of whales have a whale within 500 m of the foreseen place 20 minutes later, 5% if the places are turned about the recorder. **But it is often another whale:** the pulse spacing agrees within 2% in 25 to 50% of such pairs, 14% among strangers. So a whale at the right place is no proof of the same whale.
+- **By the echo on channel 1:** a path of the echo delay is followed from click to click. Inside four-channel files, with only channel 1, it ends within 4 ms of the true delay after 4 to 6 minutes in 52% of cases, a straight line in 17%.
+- **Next:** bridge the pauses, judge the links by pulse spacing only, never by depth, then ask whether another whale's depth foretells a whale's own depth 20 minutes later.
+
 ## Unresolved methodological concerns
 
 - A control built from other recordings must stop at the time of the forecast (E014, E015).
