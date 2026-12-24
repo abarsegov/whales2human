@@ -96,6 +96,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2389#pullrequestreview-6500531343",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6500775679,
+   "submitted_at": "2026-12-24T20:28:26Z",
+   "body": "The new commits only merge `main`. The page, programs, tables and outputs of T-2389 are the same as in the version I reviewed last.\n\nI recomputed the test from your tables at this commit: 407 pairs, 274 appearances, 57 weeks, pace +0.2% (-3.4 to +3.5) and received level -0.08 dB (-1.08 to +1.09). Counting linked appearances once gives 159, 137 and 106 groups, all inside your limits, the last only just. These numbers rest on the committed tables, which I have not compared with the sound. The wording fits the evidence, the records of T-2389 are in order, and the unchanged progress bar is right.\n\nThe one remaining blocker is the same as before and is not about this analysis. The branch contains the current versions of #2233, #2310, #2311 and #2388, all still open. Merging this PR would publish them before they are decided.\n\nI have no open request on T-2389 itself. There is no need to push again until these four are merged. Then please merge `main` here.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2389#pullrequestreview-6500775679",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

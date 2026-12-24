@@ -3,7 +3,7 @@
  "title": "[T-2671] Is the \"other\" whale only the same whale, read wrongly? Undecided, and the seasons disagree",
  "author": "solucas1",
  "state": "open",
- "head": "fdbcd1d4dde153df53ee6b69e9c2755b256f0787",
+ "head": "3163f2e2cb9fc3d038a62670ae3878bd71011b16",
  "comments": [
   {
    "id": 8041217204,
@@ -51,6 +51,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2671#pullrequestreview-6499128165",
    "author_association": "CONTRIBUTOR",
    "user": "siriusfreak"
+  },
+  {
+   "id": 6500776433,
+   "submitted_at": "2026-12-24T20:28:33Z",
+   "body": "I recomputed the core of this revision with my own program from the tables at `36414cc2`. All 17 checksums match, and `other.py` is unchanged since the second version of the plan.\n\nThe planned result holds. There are 1,515 pairs, 510 of them anchored on 79 dates. The link is +0.30 (0.16 to 0.43) over all pairs, +0.37 (0.15 to 0.57) anchored and +0.25 (0.11 to 0.37) otherwise. The two estimates of misreading are +0.10 and +0.12, so \"undecided\" is right. The split by season (+0.42, +0.02, +0.49) and the +0.18 left without hour and loudness also reproduce. So does the new count of lone whales in the next recording: 85 read as one and 16 as two under 3 degrees, 40 and 5 from 3 to 6.\n\nOne part is still unchecked: the tracks cut in two (231 as one, 9 as two, 3.9%). The page and LOG.md conclude from it that changes within minutes are too few to make half of the link. It rests on `parts.csv.gz` (SHA-256 `26223b8f...`) and `gaps.csv` (`d74f7e59...`) at `475cec12403` in a fork. I do not have these files.\n\nPlease commit the judged tracks as a small table, with season, recording, track, split, the peaks of both parts and the share of quick clicks, if @abarsegov agrees. Add both checksums to `inputs.sha256`. Alternatively, mark the section and the LOG.md sentence as reported and not checked here, without the bold conclusion. I found nothing else to change. The next step is yours, and the usual one-month inactivity rule applies.\n",
+   "state": "COMMENTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2671#pullrequestreview-6500776433",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

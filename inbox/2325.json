@@ -87,6 +87,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2325#pullrequestreview-6500530089",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6500774377,
+   "submitted_at": "2026-12-24T20:28:15Z",
+   "body": "Only `main` was merged since my last review. The T-2325 page, plans, programs and tables are unchanged, and I have no open point on them.\n\nI repeated the scores from your tables at this commit. Front and rear give -0.002 (-0.06 to +0.06), 745 pairs on 123 days. The newcomer gives +0.02 (-0.05 to +0.07), 1,020 pairs on 128 days. The dives give +0.06 (-0.12 to +0.38), 296 pair-minutes on 20 station-days. The records and the unchanged progress bar are right.\n\nThe one blocker is the same: #2233 and #2273 are still open, and this branch contains both. Merging it now would publish `discoveries/gulf-course.md`, `discoveries/pace-by-day.md` and their two README rows before those PRs are decided.\n\nOnce both are merged, please merge `main` here so that the diff shows only T-2325. Nothing else is needed, and there is no need to merge `main` before that.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2325#pullrequestreview-6500774377",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

@@ -78,6 +78,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2388#pullrequestreview-6500530924",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6500775280,
+   "submitted_at": "2026-12-24T20:28:23Z",
+   "body": "The merge with `main` is in order. The `README.md` table keeps both the row on the click pace off California and your row on the course inside the Gulf. Since my last review the branch has only merged `main` and the newer versions of its parents. The tables, programs, plans and pages behind your own result are the same.\n\nI recomputed your main scores from the tables at this commit and they are unchanged. The pace is +0.399 (0.24 to 0.53) from 179 pairs, and the common course +0.243 (-0.08 to 0.41) from 199 pairs, both on 24 days in 14 weeks. With one partner replaced by a whale heard 2 to 24 hours away I get +0.40 against +0.32 for the real pairs, on 165 pairs. This matches your page and your verdicts: the pace held, the course was not confirmed. The three records are in order and the unchanged progress bar is right.\n\nOne blocker remains. The branch still contains #2310, #2233 and #2311, and all three were open when I checked. Merging this PR would publish them before they are decided. Once they are merged, please merge `main` here, so that the diff shows only T-2388. I have no open request on your own analysis or text.\n\nThe bearings and paces of the new recorders have still not been compared with the recordings. That check is mine, and you need not do anything for it.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2388#pullrequestreview-6500775280",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

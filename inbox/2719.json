@@ -33,6 +33,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2719#pullrequestreview-6499986273",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6500777049,
+   "submitted_at": "2026-12-24T20:28:39Z",
+   "body": "The result is verified, and both corrections from the last review are in. One slip in the latest merge of main has to be fixed first.\n\n**A row of another finding was lost.** In `discoveries/README.md`, main has the row \"[Clicks and company](crowd-pace.md)\" on line 22, directly below \"Pace of the hour\". Commit 46a813bc drops it: the diff against main removes two rows and adds back only your reworded \"Pace of the hour\" row. Merging would take the finding of #2564 out of the index. Please restore that row exactly as it is on main and keep your rewording of the row above it. Nothing else on main is lost.\n\nThe analysis needs no change. With separate code on the committed tables I get the same 1,764 pairs, 655 newcomers and 32 days, and -0.02 (-0.07 to +0.01) of the pace with every newcomer alike. Planting a tenth of the pace in the real pairs gives +0.06 (0.01 to 0.10), so excluding a tenth is sound for every newcomer alike and every pair alike. The file counts are right too: 69 of 1,365 usable tracks begin within a minute of a file's start, and 42 of the 655 newcomers within ten minutes. Without those 42 the index still includes zero and stays well below a tenth.\n\nOnce the row is back, this can merge as a failed prediction, with the progress bar unchanged.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2719#pullrequestreview-6500777049",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

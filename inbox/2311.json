@@ -114,6 +114,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2311#pullrequestreview-6500529673",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6500773843,
+   "submitted_at": "2026-12-24T20:28:10Z",
+   "body": "Thank you for correcting your own intervals. I checked this from the tables at this commit, and it holds for the test inside the Gulf.\n\nThe frozen numbers still reproduce: another whale's earlier course gives +0.270 (0.004 to 0.526) inside the Gulf and +0.213 (0.044 to 0.367) at the entrance. But I also get your week counts: 28 weeks worth 8.8 equal ones inside, 38 worth 18.0 at the entrance, 66 worth 25.0 together. With a standard error suited to so few weeks, my intervals are -0.11 to +0.65 inside, +0.04 to +0.39 at the entrance and +0.07 to +0.41 together. Your stricter widening puts the entrance just below 0 too. The whale's own course stays clear of 0 at both places.\n\nTwo points block the merge.\n\n1. The correction is only in your comment. The title and lines 8, 23 to 24 and 34 of `discoveries/own-course.md` (\"The entrance is firm\"), README line 77, the `LOG.md` and `DISCOVERY_REVIEWS.md` entries and `discoveries/README.md` still give the narrow intervals alone. Please put the widened intervals beside the planned ones in each, say that the frozen rule was met but was too easy, and mark the joint result as chosen after the scores. Please also commit the widening program and its output. Your planned title is fine.\n\n2. #2233 and #2310 are contained here and still open. Once both are merged, please merge `main` and push this correction with it.\n\nThe progress bar is rightly unchanged, and the scoring itself needs no change.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2311#pullrequestreview-6500773843",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

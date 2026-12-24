@@ -87,6 +87,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2273#pullrequestreview-6500529292",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6500773435,
+   "submitted_at": "2026-12-24T20:28:05Z",
+   "body": "Only merges of `main` came in since my last review. The analysis and the T-2273 page have not changed.\n\nI recalculated the scores from your tables at this commit, and they hold. The main test at the entrance of the Gulf gives -9.2% (-13 to -5) on 703 day and 1,173 evening whales, with both periods below zero. Off Virginia to Florida it is -4.2% (-6 to -2), and -1.4% (-5 to +2) without Blake Escarpment. Inside the Gulf and in the Pacific nothing is confirmed, as the page says. The likeness of two whales heard together and the planned depth test also match your figures. The records are right, and the progress bar correctly stays unchanged.\n\nThe one blocker is the same as before, and it is not in your analysis. This branch contains the current head of #2233 (`54a3269e`), which is still open. Merging it now would publish `discoveries/gulf-course.md`, the tide files and the README row of #2233 before that PR is decided. #2233 has to be merged first, so that this diff shows only T-2273. No new scoring is needed, and there is nothing else for you to change until then.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2273#pullrequestreview-6500773435",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []
