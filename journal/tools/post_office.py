@@ -118,9 +118,11 @@ def post(talks):
             print("more texts wait for the next run")
             break
         sent += 1
-        print(f"comment on #{n}: {m.group(1)}" + (f" in reply to {m.group(2)}" if m.group(2) else ""))
+        # GitHub threads replies under line comments only. A reply to anything else goes out as an ordinary comment.
+        line = m.group(2) if m.group(2) in {str(x["id"]) for x in talks[n]["line_comments"]} else None
+        print(f"comment on #{n}: {m.group(1)}" + (f" in reply to {line}" if line else ""))
         if not DRY:
-            where = f"pulls/{n}/comments/{m.group(2)}/replies" if m.group(2) else f"issues/{n}/comments"
+            where = f"pulls/{n}/comments/{line}/replies" if line else f"issues/{n}/comments"
             print("  ", send("POST", f"repos/{UP}/{where}", body=text.strip())["html_url"])
             talks[n] = discussion(n)
 
