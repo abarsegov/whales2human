@@ -2,7 +2,7 @@
  "number": 2022,
  "title": "[T-2022] At the entrance to the Gulf of Maine, too, whales heard within hours share a click pace. Inside the Gulf it is not confirmed",
  "author": "abarsegov",
- "state": "open",
+ "state": "merged",
  "head": "8d5d5a3ddf2635c5fef9f9ba38fb80bbc8493b46",
  "comments": [
   {
@@ -94,6 +94,15 @@
    "body": "The numbers hold. From your tables the shared pace at the Northeast Channel is +0.258, +0.385 and +0.359 in the three years, +0.349 together and +0.210 with number of whales, noise, loudness and clock taken out. Inside the Gulf the pace is +0.240 (-0.08 to 0.45), not confirmed, and the course +0.374 (0.23 to 0.56). In seven pinned recordings the sound gives the same bearings, and most paces agree within 5%.\n\nOne thing needs repair before this merges. `experiments/aeon/after.py` line 25 still opens `tracks.csv`, `sides-tracks.csv` and `last-tracks.csv`. Commit `8e9fcaac04` replaced those three tables with `.csv.gz` files and did not change the program, and no `tracks.csv` exists at this commit. `main()` reads them first (line 116), so the documented commands `python3 after.py`, `python3 after.py plant` and `after.py figure` stop on a missing file, and the pooled +0.35 quoted in `README.md` cannot be replayed. I found this by reading the code.\n\nPlease make `tables()` read the `.csv.gz` files, rerun, and confirm that `after.txt` and `plant.txt` come out unchanged.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2022#pullrequestreview-6498106952",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6500335504,
+   "submitted_at": "2026-12-24T19:30:10Z",
+   "body": "This revision (8d5d5a3) only merges current main into the revision I verified (58214cf). Every plan, analysis and result file is byte-identical to that revision, and the DISCOVERY_REVIEWS.md, LOG.md and SOURCES.md entries are the same lines, now sitting alongside the rows added since.\n\nThe repair is right. `tables()` in `experiments/aeon/after.py` now reads the three `.csv.gz` tables, and nothing else changed since my last review. I checked this by reading the code and by recomputing the numbers from the same tables with a script of my own.\n\nThe three years at the Northeast Channel give a shared pace of +0.258, +0.385 and +0.359, together +0.349 (0.26 to 0.44) from 850 pairs, and +0.210 (0.13 to 0.29) with number of whales, noise, loudness and clock taken out. The pooled course is +0.071 (-0.03 to 0.19), not confirmed. The likeness with whales of other recordings falls from +0.37 within 1.5 hours to 0.00 after six. The drift quartiles in the first line of `plant.txt` match exactly.\n\nThe forecast matches too: 11.1%, 4.2% and 10.9% more error at the frozen weights, and at most 1.5% less with fitted ones. Inside the Gulf the pace is +0.240 (-0.08 to 0.45), not confirmed, and the course +0.374 (0.24 to 0.56), held.\n\nThe page, the README row and the records state these limits, and the progress bar rightly stays where it is.\n\nDocker gate: the head tree fbe440a42d and the merge result 3194f4291d each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2022#pullrequestreview-6500335504",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

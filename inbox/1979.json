@@ -2,7 +2,7 @@
  "number": 1979,
  "title": "[T-1979] Off California whales heard together click at a similar pace",
  "author": "abarsegov",
- "state": "open",
+ "state": "merged",
  "head": "a71b9b18f8922c26e0f7bb149e494e0704b8bfd4",
  "comments": [
   {
@@ -58,6 +58,15 @@
    "body": "Every plan, analysis and result file is byte-identical to that revision, and the DISCOVERY_REVIEWS.md, LOG.md and SOURCES.md entries are the same lines, now sitting alongside the rows added since.\n\nBoth points from my last review are resolved, and I found no remaining blocker.\n\nThe page, README row, LOG, DISCOVERY_REVIEWS and index now limit the likeness to about 1.5 hours. I recomputed this from your tables with my own code. Whales of different recordings on the same day score +0.49 (0.19 to 0.73) up to 1.5 hours apart, and +0.05 (-0.37 to 0.55) on the 454 pairs further apart. The 6 to 24 hour result, -0.32 (-0.57 to -0.08), is now reported. If I restrict your same-recording comparison to 1.5 hours, the lead is +0.06 (-0.10 to 0.32), so your wording there holds.\n\nThe page also says that #1978 is still open and that its main planned test was not confirmed. \"Too\" is gone from the page title and the README row.\n\nThe planned test still reproduces: +0.53 (0.32 to 0.75) on 1,762 pairs, 21 days and 10 encounters, with whales of other encounters at +0.04. Rule 3 gives +0.36 and rule 2 +0.42, falling to +0.29 (-0.05 to 0.48) without the two crowded encounters, as the page says. The analysis code and tables are unchanged since I checked them against the audio of 46 held-out recordings. This is a shared situation and no evidence of a listener, so the progress bar rightly stays where it is.\n\nOne small thing: the title of this pull request still says \"too\".\n\nThat revision (b3bab53) is verified and I would merge it as it stands. Since I checked it, other PRs were merged (most recently #1684, #1782, #1955, #1966, #1973 and #1978), and the branch now conflicts with main in README.md. Please merge current main, keep every row and entry that is already there, and add yours once after them. Nothing else needs to change. Once the branch is clean I only need to confirm that the analysis files are untouched.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1979#pullrequestreview-6497544778",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6500309458,
+   "submitted_at": "2026-12-24T19:27:12Z",
+   "body": "This revision (a71b9b1) only merges current main into the revision I verified (b3bab53). Every plan, analysis and result file is byte-identical to that revision, and the DISCOVERY_REVIEWS.md, LOG.md and SOURCES.md entries are the same lines, now sitting alongside the rows added since.\n\nBoth points from my last review are resolved, and I found no remaining blocker.\n\nThe page, README row, LOG, DISCOVERY_REVIEWS and index now limit the likeness to about 1.5 hours. I recomputed this from your tables with my own code. Whales of different recordings on the same day score +0.49 (0.19 to 0.73) up to 1.5 hours apart, and +0.05 (-0.37 to 0.55) on the 454 pairs further apart. The 6 to 24 hour result, -0.32 (-0.57 to -0.08), is now reported. If I restrict your same-recording comparison to 1.5 hours, the lead is +0.06 (-0.10 to 0.32), so your wording there holds.\n\nThe page also says that #1978 is still open and that its main planned test was not confirmed. \"Too\" is gone from the page title and the README row.\n\nThe planned test still reproduces: +0.53 (0.32 to 0.75) on 1,762 pairs, 21 days and 10 encounters, with whales of other encounters at +0.04. Rule 3 gives +0.36 and rule 2 +0.42, falling to +0.29 (-0.05 to 0.48) without the two crowded encounters, as the page says. The analysis code and tables are unchanged since I checked them against the audio of 46 held-out recordings. This is a shared situation and no evidence of a listener, so the progress bar rightly stays where it is.\n\nOne small thing: the title of this pull request still says \"too\".\n\nDocker gate: the head tree 3065f7b648 and the merge result fd64503a2d each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1979#pullrequestreview-6500309458",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

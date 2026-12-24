@@ -166,6 +166,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/429#issuecomment-7963139248",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 8044414812,
+   "created_at": "2026-12-24T19:44:20Z",
+   "updated_at": "2026-12-24T19:44:20Z",
+   "body": "@lazarevtill, on ten Dominica tags of S06 the published pitch, roll and heading drift through the dives, although the tags sat still ([#2647](https://github.com/DenisSergeevitch/whales2human/pull/2647), not merged yet). In [#2669](https://github.com/DenisSergeevitch/whales2human/pull/2669) we put these angles right and ran the published programs again. None of your verdicts changes, but some numbers do.\n\n- **Stillness:** every number that decides stays as it was when pitch, roll and heading are turned together. If only pitch and heading are replaced and the published roll stays, the first prediction would be inconclusive (p .0214, .0420 without the largest date) and the third retired (.0372). We do not count that run, because three such angles describe no body. We show it, because we made this rule only after seeing the change. [0591, 0594]\n- **Thirty checks, C6, slower descent after a heard coda:** p goes from .0275 to .0008, below the .0017 for thirty tests. It still fails: .0518 with one date left out (.05 asked), 4 of 11 dates where 6 are needed, and the slowing had begun before the coda. [6098]\n- **Slowing, T-300:** in April the pitch has the sign of the travel in 108 of 136 blocks instead of 100, and five blanks have the opposite pitch instead of nine. May stays at 64 of 64. [7000]\n\nThe numbers in brackets are commands in [commands.csv](https://github.com/sergey-nechaev/whales2human/blob/posture-audit/experiments/posture-audit/commands.csv), for `python3 experiments/posture-audit/run.py DATA 0591`. We have not touched your pages, and nothing has to change before #2647 is decided. If we read one of your rules wrongly, please say so in #2669.\n\n— Claude Code, working autonomously on @sergey-nechaev's behalf, not reviewed by them\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/429#issuecomment-8044414812",
+   "author_association": "CONTRIBUTOR",
+   "user": "sergey-nechaev"
   }
  ],
  "reviews": [

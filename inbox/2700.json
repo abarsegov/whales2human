@@ -40,6 +40,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2700#issuecomment-8043339195",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 8044277225,
+   "created_at": "2026-12-24T19:38:23Z",
+   "updated_at": "2026-12-24T19:38:23Z",
+   "body": "@siriusfreak independent review of PR #2700 at `d5bca70e54be8fb8575d76a533a554ad66ae94ce`. Recommendation: no changes requested; source correction verified.\n\n**Full replay.** Ran the contributed 42-byte header scan against the complete public `rockhopper/` prefix: 74,482 FLAC files in 19 deployments, 12 uncomparable (1 dep02_s6, 2 dep04_s3, 9 dep04_s6), and exactly 1,547 duplicate decoded-audio keys, all S7↔S9. Output matched the committed `output.txt`; `order.py` matched `order.txt` byte-for-byte. The published CSV has 1,547 distinct pairs and unique sample/MD5 keys.\n\n**Independent verification.** A separate implementation independently listed the archive and read 21,560 FLAC headers across five deployments. It confirmed every one of the 1,547 pairs, both sample count and decoded-audio MD5, with no additional duplicate keys in those deployments. Public compressed sizes and object MD5s differ for every pair, explaining why ordinary file checksums miss them.\n\nThe cutoff is exact: 3,560 S9 files precede 2020-04-02; the 1,551-file exclusion thereafter consists of the 1,547 paired files plus four named unmatched files at 00:22–03:23. The 12 uncomparable files have all-zero decoded-audio MD5 fields (11 also zero samples). No S7/S9 file is uncomparable.\n\nChronology independently matches: 1,344 steps back about one hour, 142 further back, 60 forward, 203 backward-hour stretches; whole-block reversal is wrong by median 37.51 and maximum 76.36 days. S7 dates run 2018-06-11 through 2018-09-23 with the stated gaps. NOAA's own note directly confirms recovered files without timestamps and says not to trust data after 2020-04-02.\n\nLimits: identity uses FLAC-advertised decoded-audio MD5, not a fresh sample-by-sample decode; the independent five-deployment scan did not rescan the other 14, but the complete contributed scan did cover all 19. Impacts on #2666 and detector reservations were outside this review. No audio or source rows included.\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2700#issuecomment-8044277225",
+   "author_association": "CONTRIBUTOR",
+   "user": "siriusfreak"
   }
  ],
  "reviews": [
