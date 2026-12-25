@@ -1821,3 +1821,4 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **T-2559 holds in all three other versions:** listed water depths +0.40 (0.23 to 0.55), depths by sound +0.41 (0.27 to 0.55), heights shrunk until echoes fit +0.33 (0.15 to 0.51). Less strangers above 0 each time. Wilmington alone in the last one +0.23 (-0.01 to 0.47).
 - The same bend makes `water.py` read 15 to 30 m low at Blake Escarpment, so 853 and 862 m by sound do not speak against the listed 868, nor against 900.
 - Read what was merged since 20:40 UTC (#2939, #2940, #2941, #2946): tags and arrays elsewhere, no new recordings of several whales at a deep place. The conditions for a restart stand.
+- **Inbox 21:10 UTC:** replies 2968-d, e, f and 2969-a are posted. @GusevV1987 measured the two landers apart: 5 m (-3 to 14), ours 9 m, listed 32 m. So one depth for both is nearer to the truth. In the page now (47b966b438c), reply 2968-g.
