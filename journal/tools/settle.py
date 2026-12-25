@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 
 PLACES = Path(__file__).with_name("places.json")
-NEW = {"claude/recounted-from-sound": 0, "claude/lander-moved": 1, "claude/interval-width": 2, "claude/hour-of-the-place": 3}          # branches without a pull request number yet
+NEW = {"claude/hour-of-the-place": 3}          # branches without a pull request number yet
 PRS = (1254, 1255, 1256, 1257, 1522, 1523, 1613, 1614, 0, 1, 2, 3)          # 0 to 3 are spare places for later pull requests
 
 

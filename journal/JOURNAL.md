@@ -1678,3 +1678,5 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - Comment `2876-a` for @cheack. #2876 and #2903 change the same README row: whichever is merged second has to be brought together by hand.
 
 - **#2788 merged at 12:55 UTC** (a turned whale keeps its size). Looked for a next question at 12:54 UTC: #2768 (pace of a day off Dominica, open), #2950 (pace hours apart in the Pacific, held, mostly the kind of whale), #2899 (four whales end dives together, one group, no sound). None opens something our recorders can answer that E022, E045, E046, E095 or E119 had not asked. The restart conditions of 01:45 UTC stand.
+
+- **13:10 UTC:** the local session opened [#2967](https://github.com/DenisSergeevitch/whales2human/pull/2967) (three pages measured again), [#2968](https://github.com/DenisSergeevitch/whales2human/pull/2968) (one lander moved) and [#2969](https://github.com/DenisSergeevitch/whales2human/pull/2969) (intervals with few days). Numbers written in, main merged into all three. #2716 of @cheack is merged, so the README row of the common course has both their qualification and ours.

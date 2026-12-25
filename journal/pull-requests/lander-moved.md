@@ -1,9 +1,9 @@
-<!-- Title: [NEW] One lander at Blake Escarpment tilted in autumn 2019: every depth from it again, no planned verdict changes -->
+<!-- Title: [T-2968] One lander at Blake Escarpment tilted in autumn 2019: every depth from it again, no planned verdict changes -->
 Uses the corrected ranges of #2272, which is merged.
 
 ## One correction
 
-- **ID:** NEW. Corrects numbers of T-1254, T-1256, T-1257, T-1522, T-2097 and T-2559.
+- **ID:** T-2968. Corrects numbers of T-1254, T-1256, T-1257, T-1522, T-2097 and T-2559.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code found the change by a search for a step, made three verticals and ran every published number that rests on this lander again.
 - **Type:** correction of our own calibration. No new recordings, no new claim about whales.

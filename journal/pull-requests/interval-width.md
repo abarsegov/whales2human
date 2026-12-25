@@ -1,9 +1,9 @@
-<!-- Title: [NEW] Our intervals are too narrow where few days count: two merged planned results are weaker than we said, not gone -->
+<!-- Title: [T-2969] Our intervals are too narrow where few days count: two merged planned results are weaker than we said, not gone -->
 A check of our own intervals, by a rule of @cheack. #2272, which this waited for, is merged.
 
 ## One claim
 
-- **ID:** NEW. Qualifies T-1976 and T-1978. After #2716 by @cheack.
+- **ID:** T-2969. Qualifies T-1976 and T-1978. After #2716 by @cheack.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code wrote the rule of #2716 anew, ran it over our merged planned results away from Blake Escarpment, and tested it on fresh made-up worlds.
 - **Type:** correction of our own intervals, made after all scores. No new recordings, no new claim about whales.

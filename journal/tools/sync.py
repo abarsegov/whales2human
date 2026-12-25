@@ -39,9 +39,9 @@ BRANCHES = {                                                                # me
     "claude/near-and-quiet": (2859, None),
     "claude/third-whale": (2868, None),
     "claude/known-whale": (2903, None),
-    "claude/recounted-from-sound": (0, None),
-    "claude/lander-moved": (0, None),
-    "claude/interval-width": (0, None),
+    "claude/recounted-from-sound": (2967, None),
+    "claude/lander-moved": (2968, None),
+    "claude/interval-width": (2969, None),
     "claude/hour-of-the-place": (0, "claude/gulf-again"),
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
