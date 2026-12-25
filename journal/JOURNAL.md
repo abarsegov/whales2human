@@ -1712,3 +1712,8 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
   - **#2967, @GusevV1987:** their split of the 314 pairs is on the page as "not decided". Their late echoes sit mostly at one Wilmington recorder, so their low number there says little.
   - Replies queued: 2903-a, 2903-b, 2968-a, 2233-d, 2559-f.
 - **Still running:** slow clicks put into the sound of the entrance recordings (#2859, second part of the plan), then the same for T-2122 (E142).
+- **E141, part 2, entrance (15:00 UTC, 25 December).** 45,468 rows put into the sound of 2,284 recordings. Found: 65% with nobody near, 63, 60 and 52% with one, two, three or more. The loss alone gives x0.96 (0.93 to 0.98), measured x0.56, without the loss **x0.59 (0.43 to 0.75)**. By the frozen rule the loss does **not** explain the lead of T-2803 where it was found. Inside the Gulf it may. Exploratory: it would move g of T-2803 to 1.04 (0.97 to 1.12) if every whale kept its own pace, so it does not make their 0.33.
+  - #2859 pushed (0b51a9dbee9): title, page, records, tables of both runs. Replies queued: 2859-a, 2803-b.
+- **#2967: five more corrections of @GusevV1987** taken over (6090ca3a9bd), reply 2967-a.
+- **#2700:** link to T-2829 of @NikitaZhidkov, ten more collections without a copied stretch.
+- **Running:** E142 (T-2122 in the sound), 1,905 recordings, until about 15:40 UTC. Score once with `in_sound.py score`.
