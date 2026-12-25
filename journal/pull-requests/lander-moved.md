@@ -27,7 +27,7 @@ The new vertical comes from the echoes at AMAR384 alone, so the second lander ju
 - **Sources:** SADEON in SOURCES.md. No audio read again.
 - **Replay:** five minutes from the tables. The scores need the tracks, which take the audio to make.
 
-The progress bar is unchanged.
+The README row on the shared depth names the corrected number of the exploring season. The progress bar is unchanged.
 
 ## Before requesting review
 
