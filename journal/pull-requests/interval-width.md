@@ -1,5 +1,5 @@
 <!-- Title: [NEW] Our intervals are too narrow where few days count: two merged planned results are weaker than we said, not gone -->
-Builds on #2272 (merged first). New here: `experiments/interval-width/`.
+A check of our own intervals, by a rule of @cheack. #2272, which this waited for, is merged.
 
 ## One claim
 

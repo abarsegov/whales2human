@@ -1,5 +1,5 @@
 <!-- Title: [NEW] One lander at Blake Escarpment tilted in autumn 2019: every depth from it again, no planned verdict changes -->
-Builds on #2272, which is merged.
+Uses the corrected ranges of #2272, which is merged.
 
 ## One correction
 

@@ -25,17 +25,14 @@ import settle  # noqa: E402
 
 MAIN = "https://github.com/DenisSergeevitch/whales2human"
 # branch: (pull request, branches it builds on)
-BRANCHES = {                                                                # merged and taken out: #1254 to #1257, #1522, #1523, #1613, #1614, #1782, #1977, #1978, #2038, #2069, #2097, #2122, #2135, #1976, #1979, #2558, #2559, #2560, #2564, #2666, #2719, #2158
+BRANCHES = {                                                                # merged and taken out: #1254 to #1257, #1522, #1523, #1613, #1614, #1782, #1977, #1978, #2038, #2069, #2097, #2122, #2135, #1976, #1979, #2558, #2559, #2560, #2564, #2666, #2719, #2158, #2272, #2311
     "claude/aeon-new-recorders": (2022, None),
     "claude/shared-reach": (2150, None),
-    "claude/gulf-course": (2233, "claude/aeon-new-recorders"),
-    "claude/pace-by-day": (2273, "claude/gulf-course"),
-    "claude/range-fix": (2272, None),
+    "claude/pace-by-day": (2273, None),
     "claude/own-pace": (2310, "claude/aeon-new-recorders"),
-    "claude/own-course": (2311, "claude/gulf-course", "claude/own-pace"),
     "claude/who-leads": (2325, "claude/pace-by-day"),
-    "claude/forecast-table": (2331, "claude/range-fix", "claude/who-leads"),
-    "claude/gulf-again": (2388, "claude/own-course"),
+    "claude/forecast-table": (2331, "claude/who-leads"),
+    "claude/gulf-again": (2388, None),
     "claude/company-pace": (2389, "claude/gulf-again"),
     "claude/repeated-recordings": (2700, None),
     "claude/who-comes-first": (2787, None),
@@ -44,6 +41,8 @@ BRANCHES = {                                                                # me
     "claude/third-whale": (2868, None),
     "claude/known-whale": (2903, None),
     "claude/recounted-from-sound": (0, None),
+    "claude/lander-moved": (0, None),
+    "claude/interval-width": (0, None),
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")

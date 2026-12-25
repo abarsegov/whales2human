@@ -1,5 +1,5 @@
 <!-- Title: [T-2388] A second look inside the Gulf of Maine: whales share a click pace there too, and their common course is less sure than we said (three overlooked recorders, frozen plans) -->
-Builds on #2311, which builds on #2233 and #2310, and contains their commits. Please review those first.
+Its parents #2233, #2310 and #2311 are merged, and `main` is merged in. Ready.
 
 ## One claim
 

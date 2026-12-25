@@ -1653,3 +1653,9 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **Lesson:** each of the four reports lists rules that stood in our programs and not in the text. A new page gets the rules for a click, a track and a whale from the start.
 
 **Next question, from their report on T-2233:** 314 pairs that only their tracks give are alike by +0.10 only. Looked at in our own 260 pairs (11:43 UTC, exploratory, `aeon/weak.py`): pairs agree +0.44, +0.32, +0.13 as the smaller drift falls below 2 and below 1 of its error, and the error alone foretells +0.44, +0.37, +0.13. So weakly measured drifts are enough, no second kind of whale is needed. @GusevV1987 is asked to split the 314 pairs the same way.
+
+### Merged on 2026-12-25 from 11:46 to 11:55 UTC: #2158, #2272, #2311
+
+- What waited for #2272 is ready: `claude/lander-moved` (E126) and `claude/interval-width` (E129), each with main in it, records at places of their own, both replayed. To be opened.
+- #2388 has main in it, its parents are merged. #2389 waits for #2388, #2325 for #2273, #2331 for #2325.
+- `claude/recounted-from-sound` and `claude/interval-width` change neighbouring rows of the README table. After one is merged, the other needs `sync.py`.
