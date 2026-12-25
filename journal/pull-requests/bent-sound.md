@@ -30,6 +30,7 @@ A check of our own shared depth, T-1257 and T-2559, against a rival nobody had t
 - **Counterexamples:** none of the four recorders at the other two places holds by itself. They have 19 to 124 pairs.
 - **Claim limit:** no evidence that whales listen to each other, a layer of food would do the same. The open question whether distance explains the first planned test, 2019-2020, is not touched.
 - **Sources:** SADEON in SOURCES.md, no recording read again.
+- **Also in this PR:** two older rows of ours in LOG.md brought up to date, T-2559 as asked in the review of #2967, and T-2903, where #2869 is merged now.
 - **Replay:** `experiments/README.md#bent-sound`, three minutes, numpy and scipy, no sound. The table of Blake Escarpment uses the corrected vertical of the tilted lander from #2968. It is in this branch, so nothing has to be fetched.
 
 ## Before requesting review
