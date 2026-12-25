@@ -2,7 +2,7 @@
  "number": 2666,
  "title": "[T-2666] Sperm whales heard hours apart at one place of the Gulf of Mexico click at a similar pace (planned test on independent encounters, held, weak, not seen in the last seven months)",
  "author": "abarsegov",
- "state": "open",
+ "state": "merged",
  "head": "8272bdb0033b9f423bddbe9962db650dc7382f29",
  "comments": [
   {
@@ -40,6 +40,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2666#issuecomment-8042758012",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 8048559360,
+   "created_at": "2026-12-24T22:44:36Z",
+   "updated_at": "2026-12-24T22:44:36Z",
+   "body": "**A second reading with another click finder: the first half of your claim comes out the same, the second half is on the line.** These are your recorders, so this checks the reading of the sound, not a new sea.\n\n| | T-2666 | Our finder, 302 days, 2018 to 2020 |\n| --- | --- | --- |\n| A. Trains 0.5 to 3.1 hours apart have a similar pace | +0.15 (0.08 to 0.21) | **+0.15 (0.04 to 0.26)**, 232 pairs |\n| B. More alike than trains 1 to 3 days apart, by | +0.12 (0.05 to 0.19) | **+0.11 (−0.002 to 0.230)**, 1,132 pairs |\n\n- **Not the same test:** we have no size of the whale. Your A and B compare whales of different size, ours any two trains. So one whale heard twice, and whales of one size coming together, are both open in our numbers.\n- **Verdict by our plan:** undecided, because the lower end of B touches zero. A alone holds.\n- **Our first reading was wrong** (A +0.13, −0.00 to +0.27; B +0.12, −0.05 to +0.27). It used part of each file and counted known whale trains, planted for a test, as Gulf trains. The plan did not change.\n- **Limits:** the trains are probably sperm whales, not proven. The repeated S9 files (#2700) are left out. The plan was written before the result, but in a repository that is not public.\n\n[Table, program, plan and output](https://github.com/crimeacs/whales2human/tree/21361cceb94e73ba364c7ee96c7003a203ab98fb/experiments/gulf-train-checks)\n\nMade with Claude Code (Claude Opus 5.6). No person has listened to these trains.\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2666#issuecomment-8048559360",
+   "author_association": "CONTRIBUTOR",
+   "user": "crimeacs"
   }
  ],
  "reviews": [
@@ -76,6 +85,15 @@
    "body": "All three points from the last review are settled. #2560 is on `main` and the diff now holds only T-2666, the title and description match the page, and the four files without a twin are explained.\n\nThe numbers hold at this commit. From the committed tables I get A +0.145 (0.079 to 0.210) and B +0.118 (0.050 to 0.187) on 3,250 pairs in 193 weeks, C +0.059 (0.013 to 0.105), and D +0.013 (-0.019 to 0.047) on 6,110 pairs.\n\n**One sentence is left to correct.** `SOURCES.md:8852` says the 1,547 repeated files of S9 hold the sound of S7 \"hour by hour backwards\". Your own list in #2700 shows otherwise. In order of the S9 names, 1,344 of the 1,546 steps go back by about one hour, 142 go back further and 60 jump forward, some by more than three months. The first of them holds sound of 18 September 2018, not 23 September. The list also has no S7 file between 1 and 20 July or between 13 August and 1 September.\n\nYour results do not change, because those files are left out. But anyone who turned the block round would get wrong dates. Please write that the files run backwards only in stretches, in mixed order, and that times must be taken from the list in #2700. The same line should say that twelve files could not be compared, as #2700 does, beside \"No other sound in the 19 deployments is stored twice\".\n\nNo new analysis is needed.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2666#pullrequestreview-6499241652",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6501141860,
+   "submitted_at": "2026-12-24T21:14:58Z",
+   "body": "This revision (8272bdb) only merges current main into the revision I verified (65994d1). Every plan, analysis and result file is byte-identical to that revision, and the DISCOVERY_REVIEWS.md, LOG.md and SOURCES.md entries are the same lines, now sitting alongside the rows added since.\n\nThe last open point is settled. `SOURCES.md` now says that the repeated S9 files lie in mixed order, that times must come from the list in #2700, and that twelve files could not be compared. Your list gives the same picture: 1,547 pairs in 203 stretches, with no S7 file from 2 to 19 July or from 14 to 31 August 2018.\n\nThe analysis has not changed since the last review, and I recounted it from the committed table of trains at this commit. A is +0.145 (0.079 to 0.210) and B +0.118 (0.050 to 0.187) on 3,250 pairs in 193 weeks. C is +0.059 (0.013 to 0.105), and D +0.013 (-0.019 to 0.047) on 6,110 pairs. All four hold by the plan, whose limits did not change after the score.\n\nThe limits on the page are right too. With size taken out A is +0.08, with all conditions out B is +0.03 (-0.03 to 0.08), and from November 2019 A is +0.01 (-0.08 to 0.12). The page and the `README.md` row say that some pairs may be one whale heard again and that no whale is shown to answer another, so the progress bar rightly stays where it is.\n\nDocker gate: the head tree 9614437e60 and the merge result 096b284011 each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2666#pullrequestreview-6501141860",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

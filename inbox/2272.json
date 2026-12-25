@@ -3,7 +3,7 @@
  "title": "[T-2272] Two faults in our ranges: four merged pages scored again, no planned verdict changes",
  "author": "abarsegov",
  "state": "open",
- "head": "95a4da392cf381f38bd43d545be2fe938d60905b",
+ "head": "81a447707fc9a453aa818b338fd6ba6153f81c31",
  "comments": [
   {
    "id": 8002112524,
@@ -85,6 +85,15 @@
    "body": "Every plan, analysis and result file is byte-identical to that revision, and the DISCOVERY_REVIEWS.md, LOG.md and SOURCES.md entries are the same lines, now sitting alongside the rows added since.\n\nThe four README rows now carry the corrected numbers and link the correction, and the DISCOVERY_REVIEWS.md entry says so. From the corrected tables I get +0.201 for the common velocity, -0.284 for opposite sides, +0.364 for shared depth, +0.056 for the forecast (interval includes zero), +0.116 for the planned 2017-2018 test and +0.023 beyond the pooled course. Strangers at the same range give +0.23 against +0.36 for real pairs. The planned verdicts stand.\n\nThe echo check can now be checked too. `echo-tracks.csv` has 14,002 distinct tracks, of which 2,748 have fewer than 15 fitting echoes. From `echo-strict.csv` (614 rows, 14 station-days) the drift towards the neighbours' depth is +0.132, and +0.029 given both ranges. \"No longer detected\" is the right wording.\n\nTwo limits. The side-by-side score of -0.474 needs the tracks. From the 30 s windows I can only approximate it (-0.446, against -0.456 before the fix). The echo misfits come from your click tables, so I checked the counts and not the angles.\n\nThat revision (701d13a) is verified and I would merge it as it stands. Since I checked it, other PRs were merged (most recently #1976, #1979, #2022, #2056, #2100 and #2124), and the branch now conflicts with main in README.md. Please merge current main, keep every row and entry that is already there, and add yours once after them. Nothing else needs to change. Once the branch is clean I only need to confirm that the analysis files are untouched.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2272#pullrequestreview-6500400666",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6502017451,
+   "submitted_at": "2026-12-24T23:29:49Z",
+   "body": "Every plan, analysis and result file is byte-identical to that revision, and the DISCOVERY_REVIEWS.md, LOG.md and SOURCES.md entries are the same lines, now sitting alongside the rows added since.\n\nThe four README rows now carry the corrected numbers and link the correction, and the DISCOVERY_REVIEWS.md entry says so. From the corrected tables I get +0.201 for the common velocity, -0.284 for opposite sides, +0.364 for shared depth, +0.056 for the forecast (interval includes zero), +0.116 for the planned 2017-2018 test and +0.023 beyond the pooled course. Strangers at the same range give +0.23 against +0.36 for real pairs. The planned verdicts stand.\n\nThe echo check can now be checked too. `echo-tracks.csv` has 14,002 distinct tracks, of which 2,748 have fewer than 15 fitting echoes. From `echo-strict.csv` (614 rows, 14 station-days) the drift towards the neighbours' depth is +0.132, and +0.029 given both ranges. \"No longer detected\" is the right wording.\n\nTwo limits. The side-by-side score of -0.474 needs the tracks. From the 30 s windows I can only approximate it (-0.446, against -0.456 before the fix). The echo misfits come from your click tables, so I checked the counts and not the angles.\n\nThat revision (a7f96bc) is verified and I would merge it as it stands. Since I checked it, other PRs were merged (most recently #2719, #2720, #2721, #2722, #2150 and #2233), and the branch now conflicts with main in README.md, experiments/README.md. Please merge current main, keep every row and entry that is already there, and add yours once after them. Nothing else needs to change. Once the branch is clean I only need to confirm that the analysis files are untouched.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2272#pullrequestreview-6502017451",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

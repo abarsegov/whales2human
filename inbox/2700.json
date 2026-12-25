@@ -3,7 +3,7 @@
  "title": "[T-2700] Source fix: 1,547 recordings that NOAA names S9, April to June 2020, are recordings of S7 from summer 2018",
  "author": "abarsegov",
  "state": "open",
- "head": "d5bca70e54be8fb8575d76a533a554ad66ae94ce",
+ "head": "ac179302b05e04b3f0f3d4b1cedf8493b1f5e380",
  "comments": [
   {
    "id": 8040591741,
@@ -58,6 +58,15 @@
    "body": "The main point holds and is a useful catch. I checked it against the train table in your #2666: all 295 click trains found in S9 files from 2 April 2020 on match an S7 train of 2018 in all 12 measured columns, in exactly the file your list names. Moving the pairing by one file gives no match, and none of the 1,022 earlier S9 trains matches an S7 train. I did not read the archive's file headers or its note, so the count over all 74,482 files rests on your output.\n\nOne correction is needed, without new analysis. The order is not simply backwards, as @crimeacs also found. `experiments/repeated-recordings.md:5` says \"the later the name, the earlier the recording\", `SOURCES.md:9554` says \"hour by hour backwards\" and `LOG.md:2684` says \"backwards\".\n\nIn `repeated.csv`, sorted by S9 name, 1,344 of 1,546 steps go back one hour, 142 go back further and 60 jump forward. For example, S9 `20200410_092636` is S7 `20180903_133342`, but the next file, `20200410_102637`, is S7 `20180923_024303`, almost three weeks later. Anyone who restored dates by turning the block round would get most of them wrong.\n\nPlease say in all three places that the files run backwards only in short stretches, that the stretches are out of order, and that only the list gives the true pairing. Please also say that the S7 range has two long gaps: the list has no S7 file between 1 and 20 July, or between 13 August and 1 September 2018.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2700#pullrequestreview-6499244368",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6501143672,
+   "submitted_at": "2026-12-24T21:15:14Z",
+   "body": "The Gulf correction still stands. The list is unchanged, and I again get 1,547 one-to-one pairs and the same order. What needs work is the new section on ADEON and AEON.\n\nFirst, that comparison cannot be checked from the branch. `experiments/README.md:18476` says `east-coast.csv` was made with two functions of `check.py`, but `check.py` cannot write that table, and neither the program that did nor its output is here. The Gulf output names twelve files that could not be compared. For 3,674,458 files on the east coast no such number is given, so \"no recording there passes for another place or time\" may have unstated gaps. Please add the program and its output, with files per folder and the number without a length or checksum. Otherwise take the section and its sentences in the three records out.\n\nSecond, 439 of the 444 \"empty\" files are confirmed: their six checksums are exactly those of 24-bit silence of the stated length. The seventh, `c1a6620c...`, is not. It covers five files, three from AMAR371 at WIL in January 2021 and two from AMAR501 at AEON5 in July 2021. So the same non-zero content stands under two places and dates, which is what the section says does not happen. Please say what these five contain, give their sizes, and list them separately.\n\nTwo small points: `experiments/repeated-recordings.md:34` dates all 17 AMAR507 recordings to 2 April 2018, but eight are from 1 April. The sources in `LOG.md:2684` name only SRHGOM. Please add SADEON and S-AEON.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2700#pullrequestreview-6501143672",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

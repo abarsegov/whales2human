@@ -2,8 +2,8 @@
  "number": 2719,
  "title": "[T-2719] A whale that starts to click does not take up the pace of the one already heard, in the Gulf of Mexico (655 newcomers, frozen test, a tenth excluded)",
  "author": "abarsegov",
- "state": "open",
- "head": "46a813bc6377345b850de9d91496565b95d1b7d3",
+ "state": "merged",
+ "head": "e88d397ce92d2a8991dcf5f81d32d14ccbf0cd55",
  "comments": [
   {
    "id": 8043193003,
@@ -40,6 +40,15 @@
    "body": "The result is verified, and both corrections from the last review are in. One slip in the latest merge of main has to be fixed first.\n\n**A row of another finding was lost.** In `discoveries/README.md`, main has the row \"[Clicks and company](crowd-pace.md)\" on line 22, directly below \"Pace of the hour\". Commit 46a813bc drops it: the diff against main removes two rows and adds back only your reworded \"Pace of the hour\" row. Merging would take the finding of #2564 out of the index. Please restore that row exactly as it is on main and keep your rewording of the row above it. Nothing else on main is lost.\n\nThe analysis needs no change. With separate code on the committed tables I get the same 1,764 pairs, 655 newcomers and 32 days, and -0.02 (-0.07 to +0.01) of the pace with every newcomer alike. Planting a tenth of the pace in the real pairs gives +0.06 (0.01 to 0.10), so excluding a tenth is sound for every newcomer alike and every pair alike. The file counts are right too: 69 of 1,365 usable tracks begin within a minute of a file's start, and 42 of the 655 newcomers within ten minutes. Without those 42 the index still includes zero and stays well below a tenth.\n\nOnce the row is back, this can merge as a failed prediction, with the progress bar unchanged.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2719#pullrequestreview-6500777049",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6501930356,
+   "submitted_at": "2026-12-24T23:14:22Z",
+   "body": "This revision (e88d397) only merges current main into the revision I verified (5ba2fb2). Every plan, analysis and result file is byte-identical to that revision, and the DISCOVERY_REVIEWS.md, LOG.md and SOURCES.md entries are the same lines, now sitting alongside the rows added since.\n\nThe lost \"Clicks and company\" row is back in `discoveries/README.md`, exactly as on main, and the last commit changes nothing else. All earlier requests are resolved.\n\nI ran my separate recount again on this commit. It gives the same 1,764 pairs, 655 newcomers and 32 days, and an index less chance of -0.02 (-0.07 to +0.01) with every newcomer alike. Planting a tenth of the pace in the real pairs gives +0.06 (0.01 to 0.10), so excluding a tenth is sound for every newcomer alike and every pair alike. Without the 42 newcomers that begin in the first ten minutes of a file the index is still -0.02, and its interval includes zero and ends well below a tenth.\n\nNo discovery changes, and the progress bar rightly stays where it is.\n\nDocker gate: the head tree 47135029bf and the merge result 579dba9b37 each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2719#pullrequestreview-6501930356",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

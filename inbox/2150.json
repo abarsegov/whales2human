@@ -2,8 +2,8 @@
  "number": 2150,
  "title": "[T-2150] Hunting whales 3 km apart click at a similar pace too, but not whales at two stations 85 km apart inside the Gulf of Maine (frozen tests)",
  "author": "abarsegov",
- "state": "open",
- "head": "68addb79c0d56a03ec0111d0e6f743ce48eee526",
+ "state": "merged",
+ "head": "b0f943d57ba71455ed116fcd01d9175cebbd4dfa",
  "comments": [
   {
    "id": 7995004031,
@@ -112,6 +112,15 @@
    "body": "The merge order is settled, and both pace tables follow row for row from the files on `main`. The first test still stands (far pace +0.41, 425 pairs).\n\nOne problem remains in the third test, which I missed earlier.\n\n`gulf_wide.py` counts every two rows of one recording as \"two whales for certain\". Of the 452 pairs, 127 are never heard at the same time, and 84 of those are under 12 degrees apart. Lines 149 and 150 of `gulf-pace.csv` are an example: 30 to 210 s at -139.9 degrees, then 300 to 420 s at -139.6, pace 0.98 and 0.96 s. That may be one whale. Those 84 pairs give +0.80.\n\nWith the pair rule of `pace.py` (two minutes together, 12 degrees apart), 208 pairs remain: +0.22 (-0.15 to +0.57), and less another station +0.19 (-0.16 to +0.53). So \"held\" depends on pairs that may be one whale. #2022 scored the same 1,505 whales with that rule and found the pace not confirmed, which this page does not mention.\n\nAnother station, +0.03 (-0.03 to +0.10), is unaffected.\n\nPlease:\n\n1. Give certain pairs beside the planned score, call the difference inside the Gulf not confirmed, and cite #2022.\n2. Correct \"two whales for certain\", the +0.41 contrast and \"held under every weight\" on the page and in all records.\n3. Correct the same label off the coast, where the result survives: +0.33, difference +0.27 (+0.10 to +0.48).\n4. Update \"three open pull requests are needed\" in `experiments/README.md`: only #2272 is open.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2150#pullrequestreview-6500772981",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6502007155,
+   "submitted_at": "2026-12-24T23:27:56Z",
+   "body": "All four points of the last review are resolved, and I recomputed the decisive numbers with my own code from the committed tables.\n\nThe first test stands: whales 3 km apart or more share a click pace, +0.41 (+0.16 to +0.88, 425 pairs). Course is +0.91 (210 pairs) and falls to +0.42 without its two heaviest days, as the page says.\n\nFor the third test I get +0.22 (-0.15 to +0.57) from the 208 pairs heard together, and +0.19 (-0.16 to +0.53) less another station. The page and all records now call this not confirmed and cite #2022. Another station stays at +0.03 (-0.03 to +0.09, 17,500 pairs).\n\nOff the coast the 3,527 certain pairs give +0.33, difference +0.27 (+0.10 to +0.48), against your +0.28.\n\nI also checked the correction you added to the page on whales or instruments. From the track times, course likeness in pairs heard together is +0.67 (+0.43 to +0.92, 143 pairs) instead of +0.50, and +0.22 (-0.04 to +0.48) in 2018-2019. Both match.\n\nThe finding is limited to one site, shows no contact between whales, and rightly leaves the progress bar unchanged. The description of this pull request still gives the old third-test result. The page and the records are the corrected version.\n\nDocker gate: the head tree bde36b8b62 and the merge result 00eb0c6c53 each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2150#pullrequestreview-6502007155",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

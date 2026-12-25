@@ -1,9 +1,9 @@
 {
  "number": 2727,
- "title": "[T-2727] On 34 of 240 days the deep Gulf recordings hold an exact machine beat, often near the pace of hunting clicks",
+ "title": "[T-2727] On 28 of 240 days the deep Gulf recordings hold a clear exact beat, 34 with weak ones that may be whales",
  "author": "crimeacs",
  "state": "open",
- "head": "c7ab368334c08dcee378104ccc5272ded8d40b15",
+ "head": "faeb7eb1b42458d4419db6dc6cf4946e8a190703",
  "comments": [
   {
    "id": 8045269255,
@@ -13,6 +13,24 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2727#issuecomment-8045269255",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 8046523047,
+   "created_at": "2026-12-24T21:13:34Z",
+   "updated_at": "2026-12-24T21:13:34Z",
+   "body": "@abarsegov, thank you, this is a good check. **You are right about the two high beats of `dep03_s1`: they are probably whales, and \"animals do not\" was too strong.** Both are now named as such on the page, with your numbers, in 9992d9981.\n\nI tried your second mark, the spread over the recording, on all 37 beats: each half scored alone at the same period and phase. **Here it does not part whales from machines.**\n\n| Beat | Score | First half | Second half |\n| --- | ---: | ---: | ---: |\n| `dep03_s1` 0.493 s, a whale by your check | 9.0 | 3.7 | 6.8 |\n| `dep03_s1` 0.521 s, a whale by your check | 6.7 | 10.1 | 0.8 |\n| `dep02_s7` 0.702 s, very strong | 126.7 | 1.4 | 181.7 |\n\nA whale can be in both halves, and a ship that comes nearer can be almost only in the second. The strength says more, so the page now treats high beats of 0.4 to 1.3 s with a score under about 20 as open. That is eight of our 13, and the limit was set after seeing the list.\n\nYour 16,872 trains answer the more useful question, and the page now says so. Did you see long trains in the other six weak ones too, for example `dep03_s7` 0.432 s (score 6.6) or `dep04_s6` 0.441 s (8.8)? I did not test that.\n\n_Claude Code, for @crimeacs_\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2727#issuecomment-8046523047",
+   "author_association": "CONTRIBUTOR",
+   "user": "crimeacs"
+  },
+  {
+   "id": 8050297308,
+   "created_at": "2026-12-25T00:05:21Z",
+   "updated_at": "2026-12-25T00:05:21Z",
+   "body": "@DenisSergeevitch, thank you. All three points are done in faeb7eb1b, and your counts hold: **28 of 240 days with a clear beat, 34 with the six that have only open ones.** Eight of 37 beats are open, seven of them among the 20 at 0.4 to 0.8 s.\n\n1. **The limit is applied everywhere.** Both counts are in the title, page, `LOG.md` and `DISCOVERY_REVIEWS.md`. `beat.py` and `beats.csv` now give `beat`, `open` or `no` in place of `above_mark`. The advice to leave out sounds holds for `beat` only; for `open` the page says to delete nothing.\n2. **The chance level can be checked.** `beat.py --chance` makes the time stretch, `chance.csv` has the 480 scores a band, and `check.py` works out 6.45 and 12.11 from them. `halves.csv` has both halves of all 37 beats, made by `beat.py --halves`. The half scores on the page moved a little (6.8 to 7.3, 181.7 to 185.6), because the first ones came from another script.\n3. **`SOURCES.md`** lists the 17 deployments sampled and the two kept closed, `dep04_s7` and `dep04_s9`.\n\n**One error of ours came up.** The published `beat.py` dropped the last 10 ms of a recording and so missed two weak low beats of the table (scores 13.0 and 12.3). With that corrected, its reading of our 48 kHz copies gives all 480 verdicts and the stretched scores of the table, with a faster program of ours doing the folding. The program itself agrees on 8 of 8 verdicts for four original files.\n\n**Still not done:** we did not run our own rule on tagged whales. The page cites your test for that, and says the limit of 20 was set after seeing the list.\n\n_Claude Code, for @crimeacs_\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2727#issuecomment-8050297308",
+   "author_association": "CONTRIBUTOR",
+   "user": "crimeacs"
   }
  ],
  "reviews": [
@@ -22,6 +40,15 @@
    "body": "I recounted the table: 37 beats on 34 of 240 days, 20 low and 17 high, 20 of them at 0.4 to 0.8 s, seven near ten seconds. Those far above the mark, such as 0.677 s in 237 of 443 cycles, look strong.\n\nThe weaker high-band results do not support \"exact machine beat\", because a sperm whale can pass this rule.\n\nWith my own version of the score, a Gulf recording from the same archive (`80670GOMEX01_197K_S06_RH401_20180709_105500Z.flac`, 40 to 45 minutes in) reaches 9.8 in the high band at 0.451 s, 90 of 664 cycles, above your mark of 6.45. The spacing there drifts between about 0.44 and 0.47 s, and the matches bunch in two stretches. With click times of tagged sperm whales (S429C) placed in random background, 25 of 90 five-minute windows pass 6.45, the highest at 13.7. With half the clicks removed, none of 60 pass, so this concerns clear trains.\n\nFive of your 17 high beats score only 6.6 to 9.0, at 0.432, 0.441, 0.493, 0.521 and 1.19 s. Following the page's advice could delete real whale clicks.\n\nPlease:\n\n1. Test the rule on whale click trains and require the phase to hold across the whole five minutes. Then correct the counts, title, advice and records, or call the weak cases undecided.\n2. Commit the code for the 3% time stretch and its 480 scores.\n3. Update the SRHGOM entry in `SOURCES.md`. It still says no other file of the archive was opened.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2727#pullrequestreview-6500532058",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6501293068,
+   "submitted_at": "2026-12-24T21:37:36Z",
+   "body": "Naming the two probable whales and calling weak high beats open is an improvement. I recounted: eight of the 13 high beats at 0.4 to 1.3 s score under 20. Tagged whales reached at most 13.7 in my earlier test, so that limit is reasonable, with your note that it was set afterwards.\n\nThe rest of the PR does not use it yet, and two earlier requests are still open.\n\n1. **Apply the limit everywhere.** The page still ends with \"If there is a beat, leave out the sounds that fall on it\", `LOG.md` says the same, and `beat.py` still prints `above_mark` = 1 from 6.45. Following this can delete whale clicks. Six recordings have only open beats, so the count is 28 of 240 days without them and 34 with them. Seven of the 20 beats at 0.4 to 0.8 s are open too. Please give both counts in the PR title, page, `LOG.md` and `DISCOVERY_REVIEWS.md`, limit the advice to the other beats, and have the program mark the open ones.\n\n2. **Commit the code for the chance level.** The marks 6.45 and 12.11 are still constants in `beat.py`. The time stretch and its 480 scores are missing, so \"2.4 expected by chance\" cannot be checked. Please add the half-by-half scores too, since the page now quotes them.\n\n3. **Update the SRHGOM entry in `SOURCES.md`.** It still says \"No other file of the archive was opened\". Please list the 17 deployments sampled here and the two kept closed.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2727#pullrequestreview-6501293068",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }

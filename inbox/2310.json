@@ -2,7 +2,7 @@
  "number": 2310,
  "title": "[T-2310] A whale's own earlier clicks foretell its pace far better than another whale's, and no gain from the other is shown (frozen test, two seasons)",
  "author": "abarsegov",
- "state": "open",
+ "state": "merged",
  "head": "8b4e28d826efe2bb83c1cdbc953567f64df9650a",
  "comments": [
   {
@@ -76,6 +76,15 @@
    "body": "#1782 and #1978 are merged and no longer show in the diff, so two of the three open points are gone. The analysis tables in `experiments/who` and the page `discoveries/own-pace.md` have not changed since my last review.\n\nI ran the scores again at this commit and they match: known again +21.4 points (16 to 28), a whale's own earlier pace alone +0.67 (0.55 to 0.76), another whale alone +0.252 (0.02 to 0.45, 488 whales), and next to the own past -0.053 (-0.21 to 0.16, 144 whales). Inside the Gulf another whale alone gives -0.084 (-0.36 to 0.21), so rule 2 fails there, as you say. The records and the unchanged progress bar are right.\n\nOne thing remains, and it is only the order of merging. The branch still contains #2022, which is open. Merging this PR now would also publish `experiments/aeon`, `discoveries/shared-pace-north.md`, the new README text on shared pace and the record entries of #2022 before that PR is decided. The repair of `experiments/aeon/after.py` that I asked for there has arrived here too, and it will be judged in #2022.\n\nOnce #2022 is merged, please merge `main` here, so that the diff shows only T-2310. I have no request on T-2310 itself, and nothing is needed from you on this PR before then.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2310#pullrequestreview-6498801226",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6502024970,
+   "submitted_at": "2026-12-24T23:31:14Z",
+   "body": "#2022 is merged, so the last open point is gone. The diff now shows only T-2310, and the analysis and the page have not changed since my last review.\n\nI recomputed the scores from the tables at this commit. Whales are known again: +21.4 points (16 to 28). A whale's own earlier pace alone gives +0.67 (0.55 to 0.76, 348 whales), another whale's +0.252 (0.02 to 0.45, 488 whales). Next to the own past another whale adds -0.053 (-0.21 to 0.16, 144 whales), and -0.043 (-0.25 to 0.27) with every day weighing the same. Inside the Gulf another whale alone gives -0.084 (-0.36 to 0.21), so rule 2 fails there, as you say. The size pattern of 2022 is not confirmed: +3.7 points (-4 to 12). In the sound of five test recordings, clicks from one direction gave your pulse spacing within 0.06 ms.\n\nThe plan came before the score. The page says plainly that rule 2 hangs on one week and on loudness, and that a share of a tenth is not excluded. It claims no listener, so the unchanged progress bar is right. The three records are complete.\n\nDocker gate: the head tree 987a997442 and the merge result 79b0470725 each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2310#pullrequestreview-6502024970",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }
