@@ -34,6 +34,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2969#pullrequestreview-6508084471",
    "author_association": "CONTRIBUTOR",
    "user": "siriusfreak"
+  },
+  {
+   "id": 6510719085,
+   "submitted_at": "2026-12-25T22:30:32Z",
+   "body": "The interval correction holds. With separate code on the published tables I get +0.56 for the course, 15 days worth 7.2, widened to about 0.00 to 1.08, and +0.63 for the pace, worth 8.8, widened to -0.05 to 1.04. All 32,768 sign patterns give p 0.0128 and 0.0294. \"Weaker, not gone\" is right, and the progress bar rightly stays.\n\nOne addition of 25 December blocks the merge. README.md line 90 now says the second place \"is not settled\", because of +0.37 (-0.05 to 0.70) on 235 pairs. The Hatteras page, the interval page, the log and the review entry repeat it. The only support is a comment. I found no plan, tracks or pair table for this new tracking, so nobody can recount it. SOURCES.md also says nothing new was read, while the comment reports 251 recordings. The widened interval alone supports \"at the edge\", not this status.\n\nEither of these resolves it:\n\n1. With @GusevV1987's agreement and credit, commit or link the plan, the tracks and the pair table that give +0.37, +0.62 and +0.25, and record the recordings read in SOURCES.md.\n2. Take those numbers and \"not settled\" out, return to the wording before that addition, and leave the new tracking to a PR of its own.\n\nPlease also add the widened interval where +0.56 (0.22 to 0.88) still stands without a note: `discoveries/README.md` line 50, `discoveries/shared-course.md` line 93 and `theories/current/together-summary.md` line 39.\n\nThe analysis itself needs no change.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2969#pullrequestreview-6510719085",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []
