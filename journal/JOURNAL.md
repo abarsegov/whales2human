@@ -1835,3 +1835,5 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **Lesson:** make worlds with a known answer before the plan is frozen. The first version called the trace of the water -0.1 where 1 was put in.
 - **What stays open:** layers that sink or rise as a whole move far whales by up to 13 m without a sign in the echo. Only a measured column would tell.
 - Page, records, PR text [bent-sound.md](pull-requests/bent-sound.md), row "to open".
+
+**#2967 merged (22:33 UTC).** Five branches then conflicted with main: #2273, #2325, #2331, #2969 and #3019. All hold main 10ec5809 now, both sides kept, no line of main lost. Bent sound is open as #3136.
