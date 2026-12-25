@@ -21,7 +21,7 @@ Builds on the open question T-1614. It uses two clocks from #2858 by @vectorvp, 
 
 - **Comparison:** whales of other dates in the same place give +0.15. +0.44 was needed, p .002. Whales of other dates at the same time of day give +0.17.
 - **What the plan could see:** a course as common as in the six pairs scored before (+0.48) in about 70% of studies. So a miss would have been called undecided.
-- **Strongest rival:** the day, not the moment. With the clock moved by 30 to 180 minutes 5719 falls to +0.02, but 6058 keeps +0.33. So only one of the two whales shows the moment itself.
+- **Strongest rival:** the day, not the moment. With the clock moved by 30 to 180 minutes 5719 falls to +0.02, but 6058 keeps +0.33. So only one of the two whales shows the moment itself, over four dives with one common change of course (worked out by @solucas1). Alone, 5719 is matched by 0.5% of strangers, 6058 by 8%.
 - **Known fault of the data:** headings drift in some of these files (T-2647). With that repair the score is +0.60.
 - **Second program:** the same four scores, without the code of the first.
 - **Changed after the score:** nothing in the program or the rule.

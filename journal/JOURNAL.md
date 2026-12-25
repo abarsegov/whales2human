@@ -1680,3 +1680,17 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **#2788 merged at 12:55 UTC** (a turned whale keeps its size). Looked for a next question at 12:54 UTC: #2768 (pace of a day off Dominica, open), #2950 (pace hours apart in the Pacific, held, mostly the kind of whale), #2899 (four whales end dives together, one group, no sound). None opens something our recorders can answer that E022, E045, E046, E095 or E119 had not asked. The restart conditions of 01:45 UTC stand.
 
 - **13:10 UTC:** the local session opened [#2967](https://github.com/DenisSergeevitch/whales2human/pull/2967) (three pages measured again), [#2968](https://github.com/DenisSergeevitch/whales2human/pull/2968) (one lander moved) and [#2969](https://github.com/DenisSergeevitch/whales2human/pull/2969) (intervals with few days). Numbers written in, main merged into all three. #2716 of @cheack is merged, so the README row of the common course has both their qualification and ours.
+
+- **13:40 UTC, reviews read (inbox bdde689b2eb):**
+  - **#2868, @solucas1:** three remarks, all confirmed with our own program (`third/dives.py`). Day drawn first: chance +0.155, 95% below +0.447, p .0013. Alone, 5719 is matched by 0.5% of strangers, 6058 by 8.4%, so 31 March would not pass by itself. The moment rests on one whale, four dives and one common change of course. Page changed, verdict not. Reply `2868-a`.
+  - **#2969, @siriusfreak:** everything reproduces, recommends to accept. Advice for later plans: give the number of days that count and the widened interval when the plan is frozen.
+  - **T-2229 of @sergekzhr** carries our range fault in line 105 of `unseen-turns/rebuild.py`. Run with the right range: shared turning +0.020 (-0.160 to +0.180), lasting course 0.68 (0.54 to 0.93). Verdicts stay. Comment `2229-a`.
+  - **#2859, @DenisSergeevitch asks for changes, rightly.** `hidden.py` put its rows into the click tables, so it tested the search and not the detection.
+
+### E141: are slow clicks lost in the sound beside other whales? (2026-12-25, 13:48 UTC)
+
+- **Why:** the review of #2859. The planned x0.60 (0.39 to 0.90) could come from detection if noisy, busy directions hide slow clicks. T-2803 of @1nkfox has the same open point.
+- **Plan frozen and pushed before the run:** `experiments/near-quiet/plan-sound.md` (3ba9e2ed0a6). Real slow clicks added to the sound of 801 recordings inside the Gulf and 2,284 at the entrance, then our own detector and search. Decides: measured effect divided by the effect of the loss alone, 95% interval below 1 or not.
+- **Data already seen:** three recordings, for times, directions and loudness of the added clicks.
+- **To resume:** `sound.py run` (one hour), then `sound.py score`.
+- **Lesson:** a planted test has to be planted before the first step that could lose it.
