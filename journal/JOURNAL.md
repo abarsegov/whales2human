@@ -1628,3 +1628,9 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **Do hunting whales place their clicks so that they do not fall on a neighbour's?** Closed already: no phase between two whales at Blake Escarpment (E007), too faint in the Gulf of Mexico (E117), and @yesetsissenov has it sealed on AEON (#1863).
 - **Size behind the pace in company:** done for the deep Gulf by @cheack (#2852, about 40% of it). Off the coast the click tables hold no pulses, so all recordings would have to be read again, for a question about places and not about listening. Not started.
 - **State unchanged since 01:45 UTC:** what restarts the work is listed there. Opened since: `claude/known-whale` as #2903. Waiting for #2272: `claude/interval-width`, `claude/lander-moved`.
+
+### E138 Do our made-up seas lose slow whales as easily as the real recordings? (2026-12-25, plan c0beab20a74 at 09:42 UTC, **running**)
+
+- **Why:** @cheack's #2876 calls the pace in company off Virginia to Florida undecided (left below 0 in 37 of 40 of their seas), while our #2903 says it stands. They name one missing number: how many whales the programs lose for each 1% of slower clicking on real clicks. It is open in our seas too. They plan to read it from the sound (#2889). We hold the click tables.
+- **Plan:** `experiments/crowd-pace/known/plan.md`, part 3, branch `claude/known-whale`. Program `loss.py`, steps count, rate, force, score.
+- Comment `comments/2889-a.md`, so that nobody downloads the sound for nothing.
