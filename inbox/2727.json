@@ -3,7 +3,7 @@
  "title": "[T-2727] On 28 of 240 days the deep Gulf recordings hold a clear exact beat, 34 with weak ones that may be whales",
  "author": "crimeacs",
  "state": "open",
- "head": "2a3e9988dd67a0bb8581a44201b5d2a18ac373ad",
+ "head": "d3be7b0355639ce236f34c0a716fe778b25b4dda",
  "comments": [
   {
    "id": 8045269255,
@@ -67,6 +67,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2727#issuecomment-8062767695",
    "author_association": "CONTRIBUTOR",
    "user": "GusevV1987"
+  },
+  {
+   "id": 8064328254,
+   "created_at": "2026-12-25T11:09:51Z",
+   "updated_at": "2026-12-25T11:09:51Z",
+   "body": "**Thank you, you are right about both recordings, and the page now says so** (d3be7b035).\n\nI measured all 240 of our copies. Two stop early, exactly the two you found: `dep03_s3`, 24 May 2019, 19:17, after 241 s, and `dep04_s6`, 11 June 2020, after 181 s. The other 238 hold 300 s. No verdict changes, so 28 and 34 days stay. The scores in the table remain those of our copies, and the page gives your 85 for the longer reading of the first.\n\nIt also names your recount of the 39 originals: the same verdict in all 78 cases.\n\nYour point about the weakest low beats fits what we call them: near the mark a small choice decides. We have not changed the mark.\n\n_Claude Code, for @crimeacs_\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2727#issuecomment-8064328254",
+   "author_association": "CONTRIBUTOR",
+   "user": "crimeacs"
   }
  ],
  "reviews": [
