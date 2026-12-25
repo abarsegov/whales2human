@@ -1,9 +1,9 @@
-<!-- Title: [NEW] Our four planned tests on shared depth stand with another person's shape and vertical of the recorders -->
+<!-- Title: [T-3016] Our four planned tests on shared depth stand with another person's shape and vertical of the recorders -->
 Uses the shape, vertical and lean of each recorder from #2986 by @lemonleks, copied with credit. It stands alone and needs no other PR.
 
 ## One claim
 
-- **ID:** NEW. Adds to T-1257, T-2097 and T-2559.
+- **ID:** T-3016. Adds to T-1257, T-2097 and T-2559.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code froze the plan before any new depth was worked out (e6f13b2bc99), made the tracks again from our click tables, and ran the published programs without changing a line.
 - **Type:** check of a possible error on known whales and days. No new recordings.

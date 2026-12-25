@@ -38,8 +38,8 @@ BRANCHES = {                                                                # me
     "claude/lander-moved": (2968, None),
     "claude/interval-width": (2969, None),
     "claude/hour-of-the-place": (3007, None),
-    "claude/upright": (0, None),
-    "claude/audience-in-sound": (0, None),
+    "claude/upright": (3016, None),
+    "claude/audience-in-sound": (3019, None),
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")

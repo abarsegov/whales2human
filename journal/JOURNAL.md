@@ -1743,3 +1743,8 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 **Where we stand (25 December, 16:17 UTC).** No experiment is running. Thirteen pull requests are open, two more are ready to open (`claude/upright`, `claude/audience-in-sound`). All reviews are answered. **We go on when** a review or a merge comes, or when one of these turns up: recordings of several whales at once at a deep place, two landers side by side for a month, new days with two tags, an echosounder at hunting depth.
 
 **#2787 (who comes first) is merged, 16:36 UTC.**
+
+**25 December, 16:46 UTC, inbox 96692e56c7c.** The local agent opened [#3016](https://github.com/DenisSergeevitch/whales2human/pull/3016) (vertical of another person) and [#3019](https://github.com/DenisSergeevitch/whales2human/pull/3019) (audience in the sound). Their numbers are in the branches.
+- **#2700:** the maintainer agrees with everything he could check and asked for the SHA-256 of the first 42 bytes of our files. Added for 3,636 files, with a program that fetches and compares them. 295 trains, not 294.
+- **#3007:** @solucas1 recounted all planned numbers and gets the same. Their point is right: the same hour of the clock does not take out a lunar tide. Our split agrees. At the entrance +0.10 (-0.06 to +0.27) against strangers in the same tide, so there we cannot say "more than the hour and the tide". The planned verdict, undecided, stays. **Lesson:** a comparison by the clock does not remove what follows the moon, and a plan should name the tide.
+- **#2986:** the maintainer finds the `other` label of @lemonleks too strong. None of our tests uses it.

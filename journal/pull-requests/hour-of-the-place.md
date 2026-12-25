@@ -16,13 +16,13 @@ No README row changes. The progress bar is unchanged.
 | | Two whales of one recording | Stranger of the same hour, 3 to 15 days away | Difference | |
 | --- | ---: | ---: | ---: | --- |
 | **Planned: 24 recorders**, 523 pairs, 60 weeks | +0.17 (-0.03 to +0.39) | **0.00** (-0.13 to +0.12) | +0.17 (-0.02 to +0.39) | **undecided** |
-| No vote: entrance of the Gulf, 1,045 pairs, 68 weeks | +0.14 (+0.01 to +0.31) | **-0.01** (-0.03 to +0.02) | +0.15 (+0.01 to +0.32) | more than the hour |
+| No vote: entrance of the Gulf, 1,045 pairs, 68 weeks | +0.14 (+0.01 to +0.31) | **-0.01** (-0.03 to +0.02) | +0.15 (+0.01 to +0.32) | more than the hour of the clock |
 
 1 is always the same way, 0 no relation. Whole weeks are drawn, and the intervals are made wider for few weeks by the rule of @cheack (#2716).
 
 - **Tried on made-up courses first:** one way for each place, or a way for each hour, passes as "more than the hour" in at most 1.8% of 1,000 worlds. A true shared course of the published size is found in 86%.
 - **Weakest point:** the pairs scored +0.17 and not the published +0.28, since the drift comes from whole tracks and only pairs with a stranger count. At that size the test finds 44%. We could have seen this before the score.
-- **Not excluded:** a habit that changes from week to week.
+- **Not excluded:** a habit that changes from week to week, and at the entrance the tide. @solucas1 recounted all planned numbers here and showed that the hour of the clock does not take out a lunar tide. Our split agrees with theirs: against strangers in the same tide the difference at the entrance is +0.10 (-0.06 to +0.27). Added to the page after the score.
 - **Also in this PR:** @GusevV1987 counted the tables of #2388 again from the sound after its merge, pace +0.31 (0.08 to 0.52) and course +0.21 (0.07 to 0.34) on all their pairs, with bearings that agree at AMAR504 and only in part at AMAR696. `discoveries/gulf-second-look.md` says so now.
 - **Sources:** S-AEON and SADEON in SOURCES.md. Published tables of tracks only.
 - **Replay:** `python3 hour.py score inside,south` in `experiments/place-hour`, one minute, numpy.
