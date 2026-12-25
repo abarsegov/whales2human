@@ -1,26 +1,42 @@
 [
  {
+  "number": 2873,
+  "title": "[T-2873] Shorter peak spacing recovered 0.22 points more in marked recordings than in controls, below five predicted",
+  "author": "AlexandrYZ",
+  "draft": false,
+  "updated_at": "2026-12-25T07:22:30Z",
+  "branch": "feat/independent-array"
+ },
+ {
+  "number": 2872,
+  "title": "[T-2872] A 75-second waveform match missed the threshold on two of six HARP dates",
+  "author": "AlexandrYZ",
+  "draft": false,
+  "updated_at": "2026-12-25T07:14:34Z",
+  "branch": "feat/harp-waveform"
+ },
+ {
   "number": 2871,
-  "title": "[NEW] In the Gulf of Mexico a fast call does not mark a whale on its way down, as it does off Dominica (planned test)",
+  "title": "[T-2871] In the Gulf of Mexico a fast call does not mark a whale on its way down, as it does off Dominica (planned test)",
   "author": "Tenischev",
   "draft": false,
-  "updated_at": "2026-12-25T07:00:55Z",
+  "updated_at": "2026-12-25T07:16:19Z",
   "branch": "gulf-fast-start"
  },
  {
   "number": 2870,
   "title": "[T-2870] How much extra weight should a depth forecast give the latest dive?",
   "author": "weals-theater",
-  "draft": true,
-  "updated_at": "2026-12-25T06:53:21Z",
+  "draft": false,
+  "updated_at": "2026-12-25T07:09:59Z",
   "branch": "research/dive-history-transfer-25dec-b0a770"
  },
  {
   "number": 2869,
-  "title": "[T-2564] Plan: do the arrays lose slow whales, so that company looks fast?",
+  "title": "[T-2564] Counting does not explain why whales click faster in company at the Gulf arrays: made-up whales without a link show about 0%, against -2.3% (-3.6 to -1.2)",
   "author": "cheack",
-  "draft": true,
-  "updated_at": "2026-12-25T06:50:14Z",
+  "draft": false,
+  "updated_at": "2026-12-25T07:23:00Z",
   "branch": "research/lost-slow-arrays"
  },
  {
@@ -28,7 +44,7 @@
   "title": "[NEW] Two more tagged whales off Dominica swam the same way as their companions while they hunted (frozen test, two dates known before)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-25T06:39:40Z",
+  "updated_at": "2026-12-25T07:16:33Z",
   "branch": "claude/third-whale"
  },
  {
@@ -44,7 +60,7 @@
   "title": "[T-2866] Sperm whales do not fall silent when lightning strikes near them (+2.4%, -2 to +7), but thunder is not heard at the bottom either",
   "author": "boris-timofeenko",
   "draft": false,
-  "updated_at": "2026-12-25T06:18:16Z",
+  "updated_at": "2026-12-25T07:12:14Z",
   "branch": "research/thunder-second"
  },
  {
@@ -52,7 +68,7 @@
   "title": "[T-2865] None of our four recorder rules notices sperm whales that are known to have gone quiet for days (90% missing); a simple block comparison does",
   "author": "NikitaZhidkov",
   "draft": true,
-  "updated_at": "2026-12-25T06:27:46Z",
+  "updated_at": "2026-12-25T07:25:32Z",
   "branch": "research/went-quiet"
  },
  {
@@ -89,10 +105,10 @@
  },
  {
   "number": 2860,
-  "title": "[T-2860] Bowheads do not call back 10 to 30 s after a call from 5 to 15 km away, at least not 15% more often; the first 10 s stay open",
+  "title": "[T-2860] In autumn, bowheads 5 to 15 km away do not, on average, call noticeably more 10 to 30 s after a call reaches them; the first 10 s stay open",
   "author": "NikitaZhidkov",
-  "draft": true,
-  "updated_at": "2026-12-25T06:45:58Z",
+  "draft": false,
+  "updated_at": "2026-12-25T07:29:26Z",
   "branch": "research/bowhead-call-back"
  },
  {
@@ -220,7 +236,7 @@
   "title": "[T-2844] Two sperm whales that dive side by side are side by side again an hour later in 53% of cases, two that leave from different clusters in 46%: no strong tie by the planned rule, weaker ties stay open",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T05:58:47Z",
+  "updated_at": "2026-12-25T07:11:18Z",
   "branch": "research/dive-mates"
  },
  {
@@ -452,7 +468,7 @@
   "title": "[T-2815] Run on Java sparrows, four of our nine timing tests report a link too often between birds that never met; six see birds that do answer each other",
   "author": "NikitaZhidkov",
   "draft": true,
-  "updated_at": "2026-12-25T05:28:57Z",
+  "updated_at": "2026-12-25T07:16:24Z",
   "branch": "research/sparrow-control"
  },
  {
@@ -553,10 +569,10 @@
  },
  {
   "number": 2802,
-  "title": "[T-2802] Sperm whales of the Gulf go quiet before sunrise: -35% over 712 m, -25% over 1,067 m, about -10% over 1,375 m and deeper",
+  "title": "[T-2802] Sperm whales go quiet before sunrise at two places of the Gulf (-35%, -25%), but not at S6, the only place new in every way",
   "author": "boris-timofeenko",
   "draft": false,
-  "updated_at": "2026-12-25T05:15:53Z",
+  "updated_at": "2026-12-25T07:10:25Z",
   "branch": "research/dawn-drop"
  },
  {
@@ -761,10 +777,10 @@
  },
  {
   "number": 2775,
-  "title": "[T-2775] Three planned verdicts rest on a 95% band from a few redrawn days that is too narrow; the eleven discoveries that could be checked keep theirs",
+  "title": "[T-2775] Three planned verdicts rest on a 95% band from a few redrawn days that is too narrow; the fourteen discoveries that use such a band keep theirs",
   "author": "Danikanik",
   "draft": false,
-  "updated_at": "2026-12-25T04:59:40Z",
+  "updated_at": "2026-12-25T07:24:39Z",
   "branch": "research/few-days"
  },
  {
@@ -1764,7 +1780,7 @@
   "title": "[T-2058] A nearest-centroid rule lost to persistence on Norway state labels",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T05:07:33Z",
+  "updated_at": "2026-12-25T07:31:08Z",
   "branch": "w2h/261223-88e77542/79"
  },
  {
