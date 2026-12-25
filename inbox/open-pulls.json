@@ -4,7 +4,7 @@
   "title": "[T-2969] Our intervals are too narrow where few days count: two merged planned results are weaker than we said, not gone",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-25T13:21:12Z",
+  "updated_at": "2026-12-25T13:30:58Z",
   "branch": "claude/interval-width"
  },
  {
@@ -76,7 +76,7 @@
   "title": "T-2960: S429C ascent vs descent transit click-pause asymmetry (TRANSIT_PAUSE_ASYMMETRIC)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-25T13:19:35Z",
+  "updated_at": "2026-12-25T13:36:49Z",
   "branch": "research/s429c-ascent-descent-pause-asymmetry"
  },
  {
@@ -212,7 +212,7 @@
   "title": "T-2943: S429C initial-descent depth-click-pace scaling (DESCENT_DEPTH_COUPLED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-25T13:18:36Z",
+  "updated_at": "2026-12-25T13:37:33Z",
   "branch": "research/s429c-descent-click-pace-ramp"
  },
  {
@@ -252,7 +252,7 @@
   "title": "[T-2938] A drifting delay corroborates the same eight copy candidates as a fixed lag",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-25T10:49:44Z",
+  "updated_at": "2026-12-25T13:35:47Z",
   "branch": "hear-50-copy-drift"
  },
  {
@@ -260,7 +260,7 @@
   "title": "[T-2937] Seven dialogue forecasts: no robust cue gain; rapid replies disproportionately screened",
   "author": "hey-dmitri",
   "draft": false,
-  "updated_at": "2026-12-25T12:59:00Z",
+  "updated_at": "2026-12-25T13:35:03Z",
   "branch": "research/dialogue-seven-forecast"
  },
  {
@@ -268,7 +268,7 @@
   "title": "[T-2936] Holding the most recent delay beats extending a two-point track",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-25T10:47:03Z",
+  "updated_at": "2026-12-25T13:35:43Z",
   "branch": "hear-49-bearing-from-voice"
  },
  {
@@ -308,7 +308,7 @@
   "title": "T-2931: Scaling of relative coda duration variability with click count across 3 oceans (COHERENT_TEMPO_SCALING)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-25T13:09:20Z",
+  "updated_at": "2026-12-25T13:35:39Z",
   "branch": "research/cross-ocean-coda-duration-cv"
  },
  {
@@ -332,7 +332,7 @@
   "title": "T-2928: Depth-controlled final-ascent click-pace ramp across 7 regions in S429C (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-25T10:23:42Z",
+  "updated_at": "2026-12-25T13:35:36Z",
   "branch": "research/s429c-ascent-click-deceleration"
  },
  {
@@ -340,7 +340,7 @@
   "title": "T-2927: Sea state vs. regular search-click pace and train duration on S299R pre-exposure baseline (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-25T10:21:09Z",
+  "updated_at": "2026-12-25T13:35:32Z",
   "branch": "research/s299r-sea-state-click-pace"
  },
  {
@@ -364,7 +364,7 @@
   "title": "[T-2924] A three-direction coda overlap survives on just one of five Hawaiian encounters",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-25T10:13:32Z",
+  "updated_at": "2026-12-25T13:35:29Z",
   "branch": "hear-46-overlap-directions"
  },
  {
@@ -388,7 +388,7 @@
   "title": "[T-1755] Four rules the plan left open change nothing; two papers on whales in nets; two small fixes",
   "author": "AndreyBobrov",
   "draft": false,
-  "updated_at": "2026-12-25T10:04:24Z",
+  "updated_at": "2026-12-25T13:35:26Z",
   "branch": "research/small-corrections"
  },
  {
@@ -412,7 +412,7 @@
   "title": "[T-2918] Failed prediction: while day and night alternate, sperm whales west of Svalbard were heard less, not more, in the noon half of the day (odds ratio 0.59, 0.39 to 0.89; by sunlight 0.67, 0.42 to 1.07)",
   "author": "GusevV1987",
   "draft": false,
-  "updated_at": "2026-12-25T09:56:58Z",
+  "updated_at": "2026-12-25T13:35:22Z",
   "branch": "research/svalbard-clock"
  },
  {
@@ -420,7 +420,7 @@
   "title": "[T-1574] Blue whale B-call pitch measured again from MBARI's sound: several ways give a fall, verdict \"undecided\" by our own plan",
   "author": "GusevV1987",
   "draft": true,
-  "updated_at": "2026-12-25T13:16:30Z",
+  "updated_at": "2026-12-25T13:35:19Z",
   "branch": "check/blue-pitch-from-sound"
  },
  {
@@ -468,7 +468,7 @@
   "title": "[T-2911] When a sperm whale ends a long stay, a companion's departure gave no warning a minute or more ahead (15 stays, 15.0 expected). The planned vote is open",
   "author": "Danikanik",
   "draft": false,
-  "updated_at": "2026-12-25T09:24:32Z",
+  "updated_at": "2026-12-25T13:35:16Z",
   "branch": "research/long-stay"
  },
  {
@@ -476,7 +476,7 @@
   "title": "[T-2910] A one-sample channel delay lost 12 correct spans and gained 17 on the same 91 mixtures",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-25T09:20:58Z",
+  "updated_at": "2026-12-25T13:35:12Z",
   "branch": "hear-42-clock-or-masking"
  },
  {
@@ -492,7 +492,7 @@
   "title": "[T-2908] An acoustic vote recovers five direction switches but loses eight of 21 stays",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-25T09:16:24Z",
+  "updated_at": "2026-12-25T13:35:09Z",
   "branch": "hear-40-voice-vote"
  },
  {
@@ -500,7 +500,7 @@
   "title": "[T-2907] A sperm whale's own record foretells when a usual rest ends, in seven seas. After 25 minutes of silence it no longer does",
   "author": "Danikanik",
   "draft": false,
-  "updated_at": "2026-12-25T09:17:19Z",
+  "updated_at": "2026-12-25T13:35:06Z",
   "branch": "research/rest-clock"
  },
  {
@@ -508,7 +508,7 @@
   "title": "[T-2906] No sign that the Gulf's sperm whales go away before a gale: -5% in the three days before (p .19), a hint from the Atlantic does not hold",
   "author": "boris-timofeenko",
   "draft": false,
-  "updated_at": "2026-12-25T09:11:30Z",
+  "updated_at": "2026-12-25T13:35:02Z",
   "branch": "research/before-gale"
  },
  {
@@ -516,7 +516,7 @@
   "title": "[T-2905] At four buoys only 3 of 108 short pairs still fit the flat surface delay bound",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-25T09:23:15Z",
+  "updated_at": "2026-12-25T13:34:59Z",
   "branch": "hear-39-surface-delay-budget"
  },
  {
@@ -548,7 +548,7 @@
   "title": "[T-475] Attribute P = 0.043 to clicking in the Norway playback study",
   "author": "gulldan",
   "draft": false,
-  "updated_at": "2026-12-25T11:40:32Z",
+  "updated_at": "2026-12-25T13:34:55Z",
   "branch": "fix/playback-attribution"
  },
  {
@@ -556,7 +556,7 @@
   "title": "[T-2900] The Gulf's sperm whales show no second quiet spell after sunset: 0% (-6 to +7) against the time before it",
   "author": "boris-timofeenko",
   "draft": false,
-  "updated_at": "2026-12-25T09:12:41Z",
+  "updated_at": "2026-12-25T13:34:52Z",
   "branch": "research/dusk"
  },
  {
@@ -572,7 +572,7 @@
   "title": "[T-2898] On four Dominica dates, changing the presumed listener reverses the comparison in five of eight trains",
   "author": "alexalexalex333000-ctrl",
   "draft": false,
-  "updated_at": "2026-12-25T08:55:09Z",
+  "updated_at": "2026-12-25T13:34:48Z",
   "branch": "research/unknown-side"
  },
  {
@@ -644,7 +644,7 @@
   "title": "[T-2888] After shared clicks the speed difference shrank from 0.109 to 0.042 m/s at comparable trace boundaries",
   "author": "alexalexalex333000-ctrl",
   "draft": false,
-  "updated_at": "2026-12-25T08:26:14Z",
+  "updated_at": "2026-12-25T13:34:39Z",
   "branch": "research/shared-speed"
  },
  {
@@ -652,7 +652,7 @@
   "title": "[T-2524] Why the 22% ceiling does not transfer to the 116 near starts",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-25T09:37:43Z",
+  "updated_at": "2026-12-25T13:34:36Z",
   "branch": "research/near-start-bound-25dec-b0a770"
  },
  {
@@ -668,7 +668,7 @@
   "title": "[T-2885] On one pair, strokes fell by 2.65 after shared clicks versus 0.96 at other rhythm breaks",
   "author": "alexalexalex333000-ctrl",
   "draft": false,
-  "updated_at": "2026-12-25T08:11:06Z",
+  "updated_at": "2026-12-25T13:34:26Z",
   "branch": "research/break-control"
  },
  {
@@ -676,7 +676,7 @@
   "title": "[T02] Selecting forecasts after a wearer pause reverses the sign of an anonymous opening",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-25T08:12:05Z",
+  "updated_at": "2026-12-25T13:34:23Z",
   "branch": "research/hidden-last-second-25dec-b0a770"
  },
  {
@@ -684,7 +684,7 @@
   "title": "[T-2883] When does a detector lose the start of a coda?",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-25T08:07:23Z",
+  "updated_at": "2026-12-25T13:34:20Z",
   "branch": "hear-37-start-detection-guide"
  },
  {
@@ -700,7 +700,7 @@
   "title": "[T-2881] One of 39 coda times on 84015 differs by nearly two seconds even after drift correction",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-25T08:00:44Z",
+  "updated_at": "2026-12-25T13:34:16Z",
   "branch": "hear-35-watkins-clock-check"
  },
  {
@@ -804,7 +804,7 @@
   "title": "[T-2868] Two more tagged whales off Dominica swam the same way as their companions while they hunted (frozen test, two dates known before)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-25T12:52:47Z",
+  "updated_at": "2026-12-25T13:36:03Z",
   "branch": "claude/third-whale"
  },
  {
@@ -876,7 +876,7 @@
   "title": "[T-2859] Fewer slow clicks beside another hunting whale: held by the planned rule inside the Gulf of Maine, undecided once only sure sperm whales count",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-25T06:09:11Z",
+  "updated_at": "2026-12-25T13:34:02Z",
   "branch": "claude/near-and-quiet"
  },
  {
@@ -1356,7 +1356,7 @@
   "title": "[T-2799] When a named sperm whale is photographed again off the Azores, the whale once beside it is there that day more often than one that was 8 km away, within weeks and years later",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T13:09:20Z",
+  "updated_at": "2026-12-25T13:33:06Z",
   "branch": "research/comes-back-too"
  },
  {
@@ -1384,19 +1384,11 @@
   "branch": "tools/guide-numbers"
  },
  {
-  "number": 2795,
-  "title": "[T-2795] One fixed reply delay fails across both faint sequences if the responder is within 40 m of a tag",
-  "author": "gulldan",
-  "draft": false,
-  "updated_at": "2026-12-25T11:40:32Z",
-  "branch": "research/drifting-arrival"
- },
- {
   "number": 2793,
   "title": "[NEW] Two Dominica tables write four recording days in two ways: do our results change when each day has one name? Plan before the run",
   "author": "NikitaZhidkov",
   "draft": true,
-  "updated_at": "2026-12-25T13:09:29Z",
+  "updated_at": "2026-12-25T13:36:37Z",
   "branch": "research/one-day-two-names"
  },
  {
@@ -1468,7 +1460,7 @@
   "title": "[T-2780] On the average day, boats over 100 km apart do not note the same sperm whale state more often than chance; whether the whales share it stays open",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T13:07:52Z",
+  "updated_at": "2026-12-25T13:32:59Z",
   "branch": "research/groups-apart"
  },
  {
@@ -1540,7 +1532,7 @@
   "title": "[T-2766] Rough satellite positions may have made part of the reunions counted in T-2418, but not the results of T-2496 and T-2551",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T11:34:29Z",
+  "updated_at": "2026-12-25T13:33:04Z",
   "branch": "research/tag-error"
  },
  {
@@ -1628,7 +1620,7 @@
   "title": "[T-2706] No sign that sperm whales click a fifth less in the hour after a ship has passed",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T13:06:08Z",
+  "updated_at": "2026-12-25T13:33:01Z",
   "branch": "research/ship-passes"
  },
  {
