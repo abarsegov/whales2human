@@ -2,7 +2,7 @@
  "number": 2868,
  "title": "[T-2868] Two more tagged whales off Dominica swam the same way as their companions while they hunted (frozen test, two dates known before)",
  "author": "abarsegov",
- "state": "open",
+ "state": "merged",
  "head": "2308ec7ce80fd6c6c9c379c0533419f0db962582",
  "body": "Builds on the open question T-1614. It uses two clocks from #2858 by @vectorvp, which is open. It needs nothing else from that branch.\n\n## One claim\n\n- **ID:** T-2868, a finding on tagged whales. Parent: T-1614.\n- **Owner:** @abarsegov.\n- **Agent:** Claude Code sized the test on whales of different dates, froze the plan (079b1e44702), scored it once, then tried to break it.\n- **Type:** planned test on four new pairs. Asks for a review of the finding and its new row in the README table.\n- **After this PR a reader should believe:** two whales with a compass, which could not be compared before, pointed the same way as their companions of the day while they hunted. It does not say that one listens to the other.\n\n## Evidence\n\n+1 is the same way, 0 no relation, -1 opposite ways. Only minutes with both whales below 100 m:\n\n| New whale | Companions | Minutes | Score |\n| --- | --- | ---: | ---: |\n| 5719, 2 March 2015 | 061b, 061c | 84, 53 | +0.44, +0.65 |\n| 6058, 31 March 2015 | 090a, 090b | 178, 162 | +0.60, +0.59 |\n| **Mean of the two dates** | | | **+0.57** |\n\n- **Comparison:** whales of other dates in the same place give +0.15. +0.44 was needed, p .002. Whales of other dates at the same time of day give +0.17.\n- **What the plan could see:** a course as common as in the six pairs scored before (+0.48) in about 70% of studies. So a miss would have been called undecided.\n- **Strongest rival:** the day, not the moment. With the clock moved by 30 to 180 minutes 5719 falls to +0.02, but 6058 keeps +0.33. So only one of the two whales shows the moment itself, over four dives with one common change of course (worked out by @solucas1). Alone, 5719 is matched by 0.5% of strangers, 6058 by 8%.\n- **Known fault of the data:** headings drift in some of these files (T-2647). With that repair the score is +0.60.\n- **Second program:** the same four scores, without the code of the first.\n- **Changed after the score:** nothing in the program or the rule.\n- **Claim limit:** two whales on two dates that were known already. No independent encounter, no sound looked at, no listener check claimed. The same food, water or group gives a common course too.\n- **Sources:** S06, S19A and S1645B in SOURCES.md. No new source.\n- **Replay:** `python3 third.py score \"$D\"` in `experiments/tagged-course/third`, five minutes. The other commands are in `experiments/README.md`.\n\nThe README table gets one row. The progress bar is unchanged.\n\n## Before requesting review\n\n- [x] I linked this PR and its owner in LOG.md and updated the open track.\n- [x] I added a dated entry in DISCOVERY_REVIEWS.md with this PR link.\n- [x] I checked the README discovery table and edited it only if a finding changed.\n- [x] I updated the SOURCES.md use log and checked researcher credit, even for reused inputs.\n- [x] I kept earlier results and linked any correction or failed theory.\n- [x] I checked that no private, sensitive or unlicensed files are in the diff.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nhttps://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv",
  "comments": [
@@ -25,6 +25,16 @@
    "user": "abarsegov"
   }
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6509571038,
+   "submitted_at": "2026-12-25T18:09:38Z",
+   "body": "I recomputed the planned test from the original movement records with separate code. All four scores come back: +0.442 and +0.654 for 5719, +0.595 and +0.586 for 6058, on 84, 53, 178 and 162 shared minutes. The mean is +0.569 against +0.442 needed. My own strangers give +0.14 on average, p .002, and the same when the day is drawn before the tag. The plan and the scoring program are unchanged since the first commit.\n\nThe additions after @solucas1's remarks also hold. I get the same courses and scores for every dive, and for 5719 with 061b only the true order of the four dives fits this well. Taken alone, 5719 beats its strangers (under 1% score as high) and 6058 does not (about 7%), as the page now says.\n\nThe two clocks come from #2858, which is still open. They were checked separately against the tail photographs and the depth records.\n\nI did not rerun the repaired headings, the same-hour control or the two-minute forecast. They came after the score and the verdict does not rest on them.\n\nAccepted as worded: two whales on two dates known before, the moment itself seen in one of them, no independent encounter and no sign of listening. The progress bar rightly stays unchanged.\n\nOne optional note: tag 085a was worn by 5151, who also wore 090b, so it is not a true stranger on 31 March. Leaving it out changes nothing.\n\nDocker gate: the head tree 5e5777ecf8 and the merge result 1c5096c8d8 each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2868#pullrequestreview-6509571038",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }
