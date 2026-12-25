@@ -1706,3 +1706,9 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **To resume:** `in_sound.py run`, about an hour, then `in_sound.py score`. If the verdict changes: page, README row and a PR of its own.
 - **Trap found:** a merge that hangs on objects missing in the partial clone. `getobj.sh BRANCH` now brings them from raw.githubusercontent.com in seconds.
 - **#2803 merged at 13:54 UTC.** Our pages that call it open have to be changed (near-quiet.md: in work).
+- **Answers to the inbox pass of 14:12 UTC (14:30 UTC, 25 December):**
+  - **#2903, review by Denis, changes requested.** Both points done. The Gulf of Mexico reads "not all of it, perhaps part". `asked.py` makes the two numbers that had no program. The four draws came out as written, **the angle between neighbours did not: 17% within 3 degrees, we had written one in ten.** Lesson: a number that goes on a page gets its program on the same day. Three points of @GusevV1987 taken over (24 cases decide, 23 pass).
+  - **#2968, @solucas1:** one more table rested on the tilted lander, the forecast that looks only back. Run again, the same numbers. We looked for other readers of the same table and found three, no verdict changes. Lesson: search for every program that reads a table before saying "every number again".
+  - **#2967, @GusevV1987:** their split of the 314 pairs is on the page as "not decided". Their late echoes sit mostly at one Wilmington recorder, so their low number there says little.
+  - Replies queued: 2903-a, 2903-b, 2968-a, 2233-d, 2559-f.
+- **Still running:** slow clicks put into the sound of the entrance recordings (#2859, second part of the plan), then the same for T-2122 (E142).
