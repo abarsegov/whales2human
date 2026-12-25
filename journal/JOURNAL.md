@@ -1542,13 +1542,13 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 ### Whole Watkins tapes ([#2762](https://github.com/DenisSergeevitch/whales2human/pull/2762)): looked at, not used (2026-12-25, 00:41 UTC, tables not opened)
 
 - @ponikarovskii offers click times and directions of 22 tapes, 12 dates, 1981 to 1994. It is the first new recording of several whales in days, so I asked what it could tell us.
-- **Common pace on one tape: no.** The speed of the tapes is off by up to 10% (hum at 61.7 and 66.1 Hz), and a wrong speed alone makes two whales of one tape alike. Twelve dates would also only show a likeness of 0.4 or more.
+- **Common pace on one tape: no.** The speed of the tapes is off by up to 10% (hum at 61.7 and 66.1 Hz), and a wrong speed alone makes two whales of one tape alike. Twelve dates would also only show a strong likeness (a guess, not worked out).
 - **A second whale while another calls: no.** The author counts 5 bouts where the test of #1415 needs 60.
 - Not opened, so the tables stay unseen for whoever has a question that fits.
 
 ### E132 The archives off the east coast once more, now with the WAV files (2026-12-25, from 00:29 UTC, check, running)
 
-- **Why:** the claim "no recording there passes for another place or time" rested on the FLAC files only. **791,035 recordings of the two archives are WAV files, and we had not seen them.** AEON1 has nothing else.
+- **Why:** the claim "no recording there passes for another place or time" rested on the FLAC files only. **791,035 recordings of the two archives are WAV files, and the comparison had left them out.** We have read many of them for our tests. AEON1 has nothing else.
 - **Method** (`experiments/repeated-recordings/east.py`): FLAC by the checksum in the header. WAV by length and the first 960 bytes of samples. WAV against FLAC by the MD5 of the whole sound, 24 files spread evenly over each of the 28 folders with WAV files.
 - **The five files:** one value, 192, in each of 29,694,976 samples. They are as empty as the others, only not at zero.
 
