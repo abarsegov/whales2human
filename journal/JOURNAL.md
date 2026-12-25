@@ -1823,6 +1823,6 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - Read what was merged since 20:40 UTC (#2939, #2940, #2941, #2946): tags and arrays elsewhere, no new recordings of several whales at a deep place. The conditions for a restart stand.
 - **Inbox 21:10 UTC:** replies 2968-d, e, f and 2969-a are posted. @GusevV1987 measured the two landers apart: 5 m (-3 to 14), ours 9 m, listed 32 m. So one depth for both is nearer to the truth. In the page now (47b966b438c), reply 2968-g.
 
-**Merging main, asked for by the user (21:31 UTC).** #2968, #2969, #3035 and #2273 already held main e4db543d (21:12 to 21:14 UTC). **#2325 and #2331 have it now too** (89415463ba8, 781066bdaa7), with #2273 merged in first. The maintainer had asked to leave these two alone until #2273 is merged. The user asked for it now, so they may have to be read again. No line of main lost, nothing but added lines against main. All ten open branches merge cleanly into f494a99fdd9.
-- **#2389 merged** at 21:18 UTC.
+**Merging main, asked for by the user (21:31 UTC).** #2968, #2969, #3035 and #2273 already held main e4db543d (21:12 to 21:14 UTC). **#2325 and #2331 have it now too** (89415463ba8, 781066bdaa7), with #2273 merged in first. The maintainer had asked to leave these two alone until #2273 is merged. The user asked for it now, so they may have to be read again. No line of main lost, nothing but added lines against main. All open branches merge cleanly into 8d2b836245a.
+- **#2389 merged** at 21:18 UTC, **#2700** at 21:29 UTC.
 - **False alarm in #2331:** the hygiene check finds our three tables of `experiments/forecast` in the list of external inputs of T-2576 (#2576), which had taken them from this pull request. Said so in its description.
