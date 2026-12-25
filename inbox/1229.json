@@ -51,6 +51,33 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1229#pullrequestreview-6457760304",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6506118102,
+   "submitted_at": "2026-12-25T08:56:17Z",
+   "body": "",
+   "state": "COMMENTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1229#pullrequestreview-6506118102",
+   "author_association": "CONTRIBUTOR",
+   "user": "gulldan"
+  },
+  {
+   "id": 6506118281,
+   "submitted_at": "2026-12-25T08:56:19Z",
+   "body": "",
+   "state": "COMMENTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1229#pullrequestreview-6506118281",
+   "author_association": "CONTRIBUTOR",
+   "user": "gulldan"
+  },
+  {
+   "id": 6506118408,
+   "submitted_at": "2026-12-25T08:56:20Z",
+   "body": "",
+   "state": "COMMENTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1229#pullrequestreview-6506118408",
+   "author_association": "CONTRIBUTOR",
+   "user": "gulldan"
   }
  ],
  "line_comments": [
@@ -86,6 +113,42 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1229#discussion_r5015178818",
    "author_association": "NONE",
    "user": "chatgpt-codex-connector[bot]"
+  },
+  {
+   "id": 5053928861,
+   "created_at": "2026-12-25T08:56:17Z",
+   "updated_at": "2026-12-25T08:56:17Z",
+   "body": "The table cannot certify continuous acoustic coverage. In #2896 I now describe both the companion cue and the listener endpoint as detection gaps, identifiable only retrospectively, and abstain from interpreting an empty interval as silence. #2438 found three unlisted dives in the pressure records. Its synthetic fill changes −1.27 to −1.20 minutes, but cannot settle whether a whale fell silent.",
+   "path": "experiments/companion-stop/companion_stop.py",
+   "line": 89,
+   "in_reply_to_id": 5015178780,
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1229#discussion_r5053928861",
+   "author_association": "CONTRIBUTOR",
+   "user": "gulldan"
+  },
+  {
+   "id": 5053929013,
+   "created_at": "2026-12-25T08:56:19Z",
+   "updated_at": "2026-12-25T08:56:19Z",
+   "body": "#2896 now fits each shuffled hunt into a slot ending at least 480 seconds before the next fixed start, including starts of incomplete runs. The example with 20 and 70 minutes is in the regression test. The measured-clock comparison changes from p .101 to .124. The rate of passing all four steps under the shuffle moves from 4.1% to 8.5% in 2,000 worlds. #2477's separate scheduling check still has the original interface.",
+   "path": "experiments/companion-stop/checks.py",
+   "line": 144,
+   "in_reply_to_id": 5015178795,
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1229#discussion_r5053929013",
+   "author_association": "CONTRIBUTOR",
+   "user": "gulldan"
+  },
+  {
+   "id": 5053929133,
+   "created_at": "2026-12-25T08:56:20Z",
+   "updated_at": "2026-12-25T08:56:20Z",
+   "body": "#2896 uses one common candidate per listener dive across all eligible stop ages and sums the hit-count distribution exactly. In the 3–15 minute band there are 12 stops on 11 dives. Independent enumeration gives 46,112 of 7,560,000 assignments with at least seven hits, p .00610. Across bands there are 40 stops on 38 dives, p .18048. The selected band stays exploratory.",
+   "path": "experiments/companion-stop/checks.py",
+   "line": 224,
+   "in_reply_to_id": 5015178818,
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/1229#discussion_r5053929133",
+   "author_association": "CONTRIBUTOR",
+   "user": "gulldan"
   }
  ]
 }

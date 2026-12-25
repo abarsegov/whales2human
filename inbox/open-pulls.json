@@ -1,18 +1,106 @@
 [
  {
+  "number": 2912,
+  "title": "[T-2912] Rejecting delayed copies lifts span F1 from 0.180 to 0.451 on 273 masked mixtures",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-25T09:25:48Z",
+  "branch": "hear-43-blind-replica-test"
+ },
+ {
+  "number": 2911,
+  "title": "[T-2911] When a sperm whale ends a long stay, a companion's departure gave no warning a minute or more ahead (15 stays, 15.0 expected). The planned vote is open",
+  "author": "Danikanik",
+  "draft": false,
+  "updated_at": "2026-12-25T09:24:32Z",
+  "branch": "research/long-stay"
+ },
+ {
+  "number": 2910,
+  "title": "[T-2910] A one-sample channel delay lost 12 correct spans and gained 17 on the same 91 mixtures",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-25T09:20:58Z",
+  "branch": "hear-42-clock-or-masking"
+ },
+ {
+  "number": 2909,
+  "title": "[T-2909] In 91 interruptions, 1,158 of 1,209 clicks found but only ten stereo pairs fully recovered",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-25T09:19:13Z",
+  "branch": "hear-41-mixed-coda-edges"
+ },
+ {
+  "number": 2908,
+  "title": "[T-2908] An acoustic vote recovers five direction switches but loses eight of 21 stays",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-25T09:16:24Z",
+  "branch": "hear-40-voice-vote"
+ },
+ {
+  "number": 2907,
+  "title": "[T-2907] A sperm whale's own record foretells when a usual rest ends, in seven seas. After 25 minutes of silence it no longer does",
+  "author": "Danikanik",
+  "draft": false,
+  "updated_at": "2026-12-25T09:17:19Z",
+  "branch": "research/rest-clock"
+ },
+ {
+  "number": 2906,
+  "title": "[T-2906] No sign that the Gulf's sperm whales go away before a gale: -5% in the three days before (p .19), a hint from the Atlantic does not hold",
+  "author": "boris-timofeenko",
+  "draft": false,
+  "updated_at": "2026-12-25T09:11:30Z",
+  "branch": "research/before-gale"
+ },
+ {
+  "number": 2905,
+  "title": "[T-2905] At four buoys only 3 of 108 short pairs still fit the flat surface delay bound",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-25T09:23:15Z",
+  "branch": "hear-39-surface-delay-budget"
+ },
+ {
+  "number": 2904,
+  "title": "[T-2904] At minute four, does the nearest neighbour predict depth better than the group?",
+  "author": "levdikpavel",
+  "draft": false,
+  "updated_at": "2026-12-25T09:19:45Z",
+  "branch": "research/early-bearing"
+ },
+ {
+  "number": 2903,
+  "title": "[T-2564] Our way of counting does not make whales in company look fast: whales of known pace put into the same recordings (frozen test, held in both seas)",
+  "author": "abarsegov",
+  "draft": false,
+  "updated_at": "2026-12-25T09:10:11Z",
+  "branch": "claude/known-whale"
+ },
+ {
+  "number": 2902,
+  "title": "[T-2902] The gap that warns of an ending can already cross it on 40 of 95 decisions",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-25T09:12:19Z",
+  "branch": "hear-38-closing-as-cut"
+ },
+ {
   "number": 2901,
   "title": "[T-475] Attribute P = 0.043 to clicking in the Norway playback study",
   "author": "gulldan",
   "draft": false,
-  "updated_at": "2026-12-25T09:01:51Z",
+  "updated_at": "2026-12-25T09:08:51Z",
   "branch": "fix/playback-attribution"
  },
  {
   "number": 2900,
-  "title": "[T-2900] The Gulf's sperm whales do not go quiet a second time after sunset: heard as often as before it (27.7% and 27.6% of pieces)",
+  "title": "[T-2900] The Gulf's sperm whales show no second quiet spell after sunset: 0% (-6 to +7) against the time before it",
   "author": "boris-timofeenko",
   "draft": false,
-  "updated_at": "2026-12-25T08:56:21Z",
+  "updated_at": "2026-12-25T09:12:41Z",
   "branch": "research/dusk"
  },
  {
@@ -35,8 +123,8 @@
   "number": 2897,
   "title": "[T-1079] End the listener’s acceleration history at the forecast time",
   "author": "gulldan",
-  "draft": true,
-  "updated_at": "2026-12-25T08:48:25Z",
+  "draft": false,
+  "updated_at": "2026-12-25T09:27:26Z",
   "branch": "fix/coda-history"
  },
  {
@@ -44,7 +132,7 @@
   "title": "[T-1229] Require 480 s between shuffled runs and share one draw per listener dive",
   "author": "gulldan",
   "draft": false,
-  "updated_at": "2026-12-25T08:56:21Z",
+  "updated_at": "2026-12-25T09:27:21Z",
   "branch": "fix/stop-review"
  },
  {
@@ -60,7 +148,7 @@
   "title": "[T-1326] End pressure at tag release and require matched surfacings on the same side",
   "author": "gulldan",
   "draft": false,
-  "updated_at": "2026-12-25T09:00:58Z",
+  "updated_at": "2026-12-25T09:28:43Z",
   "branch": "fix/companion-review"
  },
  {
@@ -68,7 +156,7 @@
   "title": "[T-2893] A sperm whale's own clock foretells the end of its hunt ten minutes ahead in six seas, not off Norway",
   "author": "Danikanik",
   "draft": false,
-  "updated_at": "2026-12-25T08:46:35Z",
+  "updated_at": "2026-12-25T09:17:45Z",
   "branch": "research/own-clock"
  },
  {
@@ -76,7 +164,7 @@
   "title": "[T-2892] After a tagged sperm whale calls, the other whales leave the surface about as often as at other times: 5 of 52 departures, 5.2 expected",
   "author": "vectorvp",
   "draft": false,
-  "updated_at": "2026-12-25T08:46:34Z",
+  "updated_at": "2026-12-25T09:17:37Z",
   "branch": "research/untagged-listeners"
  },
  {
@@ -172,7 +260,7 @@
   "title": "[T-2880] Two hydrophone pairs tied the better pair at 39 of 60 coda starts on Watkins 84015",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-25T07:58:23Z",
+  "updated_at": "2026-12-25T09:22:35Z",
   "branch": "hear-34-watkins-paired-starts"
  },
  {
@@ -180,7 +268,7 @@
   "title": "[T-2879] Only six of fifty missed coda starts on Watkins 81019 lie in the suspect interval",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-25T07:57:02Z",
+  "updated_at": "2026-12-25T09:04:10Z",
   "branch": "hear-33-watkins-missed-starts"
  },
  {
@@ -1140,7 +1228,7 @@
   "title": "[T-2758] A lapwing's call before she leaves the nest foretells that her mate takes over, but he may already be standing beside it",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T08:04:38Z",
+  "updated_at": "2026-12-25T09:12:29Z",
   "branch": "research/relief-call"
  },
  {
@@ -1502,6 +1590,14 @@
   "draft": false,
   "updated_at": "2026-12-24T02:51:10Z",
   "branch": "id-calfset"
+ },
+ {
+  "number": 2486,
+  "title": "[T02] Does incoming pace forecast the addressed listener's next opening?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-24T18:29:36Z",
+  "branch": "w2h/261223-977f15ab/82"
  },
  {
   "number": 2486,
