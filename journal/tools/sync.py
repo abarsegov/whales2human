@@ -32,7 +32,6 @@ BRANCHES = {                                                                # me
     "claude/lander-moved": (2968, None),
     "claude/interval-width": (2969, None),
     "claude/hour-of-the-place": (3007, None),
-    "claude/upright": (3016, None),
     "claude/audience-in-sound": (3019, None),
     "claude/which-animal": (3035, None),
     "claude/bent-sound": (3136, None),
