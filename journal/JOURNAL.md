@@ -1517,16 +1517,16 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **`claude/turned-whale`** merged with main and marked "to open". @solucas1 counted it again in the merged #2671 with the same result, now credited.
 - Waiting: `interval-width` and `lander-moved` for #2272. Both are merged with main and with the latest #2272 already (404506a6d03 and 6f56a68ba1e), rows of the discovery table included. **When #2272 is merged:** merge main once more, run `lost.py`, add rows "to open" here and entries for both in `sync.py`, `settle.py`, `places.json`, `headings.json`.
 
-### Power and what was not read, looked at in our other limits (2026-12-25, 00:08 UTC, no new data)
+### Power and what was not read, looked at in our other limits (2026-12-25, 00:03 UTC, no new data)
 
 - The lesson of E121 asked where else a limit counts only animals that were chosen already.
 - **#2389 (alone or in company) needs one more sentence.** "Alone" means that no other whale could be followed. If a share m of these whales had company we did not hear, the true change is 1/(1 - m) times what we measure. The upper ends +3.5% and 1.1 dB keep the limits of 8% and 2 dB as long as m is below 56% and 45%. **To add with the next merge of main into `claude/company-pace`**, not before: @DenisSergeevitch asked for no pushes while its parents are open.
 - #2719 (newcomers) and #2325 (ahead or behind) speak of the whales that were read, and say so. Nothing to change.
 
-### A trap of the partial clone (2026-12-25, 00:02 UTC)
+### A trap of the partial clone (2026-12-25, 00:01 UTC)
 
 - A merge ran for eight minutes and then left nothing behind, without a conflict. This copy of the repository holds file contents only when asked for. Git asked for a missing file of main together with one that a merge had just made here, the server refused both, and git searched 1,344 packs for the rest.
 - **Way out:** fetch the file by its address at `raw.githubusercontent.com` and store it with `git hash-object -w`, then merge again. After every merge look whether `MERGE_HEAD` or a new commit is there.
 
-**State on 2026-12-25, 00:08 UTC.** No question left that our recordings can answer and that nobody has asked. **What restarts the work:** a new review or merge (watched), #2272 merged (two branches to open), #2273 or #2311 merged (their children get main), new recordings of any array with several whales, or a measured current or echosounder at a recorder.
+**State on 2026-12-25, 00:03 UTC.** No question left that our recordings can answer and that nobody has asked. **What restarts the work:** a new review or merge (watched), #2272 merged (two branches to open), #2273 or #2311 merged (their children get main), new recordings of any array with several whales, or a measured current or echosounder at a recorder.
 
