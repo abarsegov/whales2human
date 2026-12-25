@@ -1,10 +1,50 @@
 [
  {
+  "number": 2842,
+  "title": "[T-2842] Boats off the Azores do not meet four or more sperm whales half as often again in the afternoon (1.09 times, 0.84 to 1.39); a smaller rise stays open",
+  "author": "NikitaZhidkov",
+  "draft": true,
+  "updated_at": "2026-12-25T04:58:39Z",
+  "branch": "research/azores-afternoon"
+ },
+ {
+  "number": 2841,
+  "title": "[NEW] Fixed-ms vs fixed-% click-timing tolerance in 2023 Galapagos sperm whales (S03)",
+  "author": "lebedevilya",
+  "draft": false,
+  "updated_at": "2026-12-25T04:48:46Z",
+  "branch": "research/weber-galapagos"
+ },
+ {
+  "number": 2840,
+  "title": "[NEW] Add relative Markdown link check to tools/check_pr_hygiene.py",
+  "author": "lebedevilya",
+  "draft": false,
+  "updated_at": "2026-12-25T04:56:05Z",
+  "branch": "infra/pr-hygiene-md-links"
+ },
+ {
+  "number": 2839,
+  "title": "[NEW] Add --corpus s782m and --corpus s03 pre-screens to tools/check_corpus_hygiene.py",
+  "author": "lebedevilya",
+  "draft": false,
+  "updated_at": "2026-12-25T04:54:59Z",
+  "branch": "infra/corpus-hygiene-s782m-s03"
+ },
+ {
+  "number": 2838,
+  "title": "[T-2838] Phase on four hydrophones fails a missing-pulse test even with hindsight",
+  "author": "gulldan",
+  "draft": false,
+  "updated_at": "2026-12-25T04:52:40Z",
+  "branch": "research/phase-pairing"
+ },
+ {
   "number": 2837,
   "title": "[NEW] When one lemur leaves, who goes next? Our dive-order rules on animals whose leavers are all named. Plan before the score",
   "author": "NikitaZhidkov",
   "draft": true,
-  "updated_at": "2026-12-25T04:38:44Z",
+  "updated_at": "2026-12-25T04:55:36Z",
   "branch": "research/who-next"
  },
  {
@@ -12,7 +52,7 @@
   "title": "[NEW] Add read-only check-tables subcommand to tools/ledger_pilot.py and repair 5 broken table rows on main",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-25T04:29:25Z",
+  "updated_at": "2026-12-25T04:51:01Z",
   "branch": "feat/ledger-check-tables"
  },
  {
@@ -33,18 +73,18 @@
  },
  {
   "number": 2833,
-  "title": "[T-2833] While dolphins click, the Gulf of Mexico list hardly loses sperm whales (2% missing, −0.5 to +5%), where an Atlantic list loses 31%; only with 1,000 or more dolphin clicks 18% is missing",
+  "title": "[T-2833] While dolphins click, a Gulf of Mexico list loses about 2% of its sperm whale entries, not 31% as an Atlantic list does; at its main recorder the loss grows with dolphin clicks, to 19%",
   "author": "NikitaZhidkov",
   "draft": true,
-  "updated_at": "2026-12-25T04:02:22Z",
+  "updated_at": "2026-12-25T04:57:20Z",
   "branch": "research/gulf-dolphin-masking"
  },
  {
   "number": 2832,
-  "title": "[T-2832] 465 of the 467 DOIs in our source list lead to the work we name, 2 lead nowhere; one of three program checks failed by one case, so doubtful ones were read by hand",
+  "title": "[T-2832] 465 of the 467 DOIs in our source list lead to the work we name, 2 lead nowhere, and none was found to lead to another work",
   "author": "NikitaZhidkov",
-  "draft": true,
-  "updated_at": "2026-12-25T04:19:44Z",
+  "draft": false,
+  "updated_at": "2026-12-25T04:52:32Z",
   "branch": "research/reference-check"
  },
  {
@@ -76,7 +116,7 @@
   "title": "[T-2828] Months and years later humpbacks are not there again with a former neighbour (3.7% against 3.3% for a far one), killer whales are (45% against 15%): boats alone do not make the sperm whale number of #2799. Within two weeks open",
   "author": "NikitaZhidkov",
   "draft": true,
-  "updated_at": "2026-12-25T03:45:58Z",
+  "updated_at": "2026-12-25T05:00:02Z",
   "branch": "research/two-yardsticks"
  },
  {
@@ -137,10 +177,10 @@
  },
  {
   "number": 2820,
-  "title": "[T-2820] After meeting sperm whales, survey ships met others 5 to 20 km away 2 to 8 times as often as 100 to 200 km away, in two separate sets of surveys; no distance up to 100 km passed as safe for \"separate\"",
+  "title": "[T-2820] Survey ships that met sperm whales met more of them 5 to 20 km away 2 to 8 times as often as 100 to 200 km away; one spread-out group could explain it",
   "author": "NikitaZhidkov",
   "draft": true,
-  "updated_at": "2026-12-25T02:44:56Z",
+  "updated_at": "2026-12-25T04:56:40Z",
   "branch": "research/next-group"
  },
  {
@@ -169,10 +209,10 @@
  },
  {
   "number": 2816,
-  "title": "[T-2816] Does a program that lists whale calls go deaf after a call? Three finders did not (0 to 1% lost after 2 s); a fourth, tried afterwards, did when the first call was loud",
+  "title": "[T-2816] A program that lists whale calls need not lose the next whale's call: three finders lost at most about 1% from two seconds on",
   "author": "NikitaZhidkov",
   "draft": true,
-  "updated_at": "2026-12-25T04:32:43Z",
+  "updated_at": "2026-12-25T04:49:35Z",
   "branch": "research/next-call"
  },
  {
@@ -180,7 +220,7 @@
   "title": "[NEW] Which of our timing tests notice two birds that answer each other, and which are fooled by two birds that were alone?",
   "author": "NikitaZhidkov",
   "draft": true,
-  "updated_at": "2026-12-25T01:52:24Z",
+  "updated_at": "2026-12-25T04:54:08Z",
   "branch": "research/sparrow-control"
  },
  {
@@ -244,7 +284,7 @@
   "title": "[T-2807] Pacific slope replication of T-2802 pre-sunrise silence: FAIL (curved step, no Gulf hole)",
   "author": "QuiltyVal",
   "draft": false,
-  "updated_at": "2026-12-25T01:33:24Z",
+  "updated_at": "2026-12-25T04:48:42Z",
   "branch": "research/pacific-sunrise"
  },
  {
@@ -284,7 +324,7 @@
   "title": "[T-2802] Sperm whales of the Gulf go quiet before sunrise: -35% over 712 m, -25% over 1,067 m, about -10% over 1,375 m and deeper",
   "author": "boris-timofeenko",
   "draft": false,
-  "updated_at": "2026-12-25T03:12:35Z",
+  "updated_at": "2026-12-25T04:48:43Z",
   "branch": "research/dawn-drop"
  },
  {
@@ -404,7 +444,7 @@
   "title": "[T-2787] Large sperm whales of the Gulf of Mexico are heard as often before small ones as after them: +0.04 (-0.06 to +0.13) (frozen test, only a strong habit excluded)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-25T04:22:10Z",
+  "updated_at": "2026-12-25T04:44:54Z",
   "branch": "claude/who-comes-first"
  },
  {
@@ -492,7 +532,7 @@
   "title": "[T-2775] Three planned verdicts rest on a 95% band from a few redrawn days that is too narrow; the eleven discoveries that could be checked keep theirs",
   "author": "Danikanik",
   "draft": false,
-  "updated_at": "2026-12-25T01:10:19Z",
+  "updated_at": "2026-12-25T04:59:40Z",
   "branch": "research/few-days"
  },
  {
@@ -508,7 +548,7 @@
   "title": "[T-2038] Correct how often the slow-click test would notice a silence",
   "author": "DenisKOMAROV",
   "draft": false,
-  "updated_at": "2026-12-24T23:16:11Z",
+  "updated_at": "2026-12-25T04:59:26Z",
   "branch": "research/slow-click-power"
  },
  {
@@ -1550,6 +1590,14 @@
   "draft": false,
   "updated_at": "2026-12-24T08:35:30Z",
   "branch": "w2h/261223-88e77542/46"
+ },
+ {
+  "number": 2008,
+  "title": "[T-2008] What do the ADEON diel and seasonal presence tables support?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-24T11:39:04Z",
+  "branch": "w2h/261223-88e77542/43"
  },
  {
   "number": 2008,
