@@ -1826,3 +1826,12 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 **Merging main, asked for by the user (21:31 UTC).** #2968, #2969, #3035 and #2273 already held main e4db543d (21:12 to 21:14 UTC). **#2325 and #2331 have it now too** (89415463ba8, 781066bdaa7), with #2273 merged in first. The maintainer had asked to leave these two alone until #2273 is merged. The user asked for it now, so they may have to be read again. No line of main lost, nothing but added lines against main. All open branches merge cleanly into 8d2b836245a.
 - **#2389 merged** at 21:18 UTC, **#2700** at 21:29 UTC.
 - **False alarm in #2331:** the hygiene check finds our three tables of `experiments/forecast` in the list of external inputs of T-2576 (#2576), which had taken them from this pull request. Said so in its description.
+
+**E154 · Does bent sound make whales of one recording look equally deep? (`claude/bent-sound`, planned check, 21:33 to 22:01 UTC.) No, it holds.** A rival for T-1257 and T-2559 that nobody had tested.
+- **Why it was worth a test:** the error of the surface echoes is shared by whales of one recording as much as their depth is, +0.45 (0.36 to 0.56) at Blake Escarpment, +0.37 (0.14 to 0.53) at Savannah Deep and Wilmington. So the water changes from hour to hour.
+- **Plan** c4d8efc4708, public before any echo error was set beside a depth. Score once: Blake Escarpment +0.47, less the water +0.40 (0.31 to 0.49) and +0.46 (0.39 to 0.55). The other two +0.43, less the water +0.43 (0.27 to 0.57) and +0.38 (0.19 to 0.54). HOLDS at both. Made worlds without anything shared: +0.02 and 0.00, wrongly passed in 5% and 2%.
+- **Not foretold:** the trace of the water in the depths has the wrong sign at Blake Escarpment, -2.27. Mostly because deep whales have larger echo errors at one distance, as rays foretell. With that taken out +0.07 (-0.00 to 0.14). Slower water at the floor would give the same sign and at most a sixth of the likeness.
+- **Error found before the plan:** for far whales strong bend leaves no direct sound, and `locate` then gave a depth out of nothing. The step is a quarter of the bend now, and lost paths stay lost.
+- **Lesson:** make worlds with a known answer before the plan is frozen. The first version called the trace of the water -0.1 where 1 was put in.
+- **What stays open:** layers that sink or rise as a whole move far whales by up to 13 m without a sign in the echo. Only a measured column would tell.
+- Page, records, PR text [bent-sound.md](pull-requests/bent-sound.md), row "to open".
