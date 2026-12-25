@@ -1587,3 +1587,16 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - Branch `claude/near-and-quiet`, opened as [#2859](https://github.com/DenisSergeevitch/whales2human/pull/2859) at about 06:00 UTC, text `pull-requests/near-quiet.md`, comment on #2803 `comments/2803-a.md`.
 - **Recount by others, read at 05:33 UTC:** @cheack tested the crowd pace of T-2564 at five deep places of the Gulf of Mexico and it held, -1.6% (-2.3 to -0.9) for each doubling, about 40% of it size (#2852). They also found that 13% of our pairs within 1.5 hours at the Northeast Channel are one whale heard twice (#2845). Without them being heard together adds +0.03 (-0.05 to 0.12). Read, not recounted by us.
 - **What restarts it:** recordings of hunting males not used so far with about 80 calls of whales with a beat.
+
+### E135 Do two more tagged whales swim the same way as their companions? (2026-12-25, 06:06 to 06:24 UTC, frozen test, **held**)
+
+- **Why now:** T-1614 stopped for lack of pairs with sound compasses and checked clocks. #2858 of @vectorvp gives clocks to `sw15_061a` and `sw15_090c` from photographs. That is two more whales and four pairs.
+- **Nobody had compared them:** not T-1614, T-2659, T-1931, T-2420 or T-2647.
+- **Before the plan, on whales of different dates only:** needed +0.44. A course as common as before (+0.48) is found in about 70% of studies.
+- **Plan 079b1e44702, scored once:** +0.57 against +0.15, p .002. All four pairs +0.44 to +0.65. A second program gives the same numbers.
+- **Attempts to break it:** same time of day +0.17. Headings repaired by T-2647 +0.60. Single companions, deeper water and halves of the record all agree.
+- **What is weak:** two whales, two dates known before. With the clock moved 6058 stays at +0.33 and at some shifts as high as at the true time. **Only 5719 shows the moment, the other shows a course kept for hours.** Without the mean course of each dive nothing is left (+0.03): they share a course and do not turn together.
+- **Forecast, exploratory:** the companion adds +0.20 to the next two minutes beyond the whale's own course. A companion may just sharpen a rough measure of the common course, as our T-1522 found at sea.
+- **Slip caught before publishing:** the first version of the page said that the result falls if the clocks are wrong. That is so for 5719 only.
+- Branch `claude/third-whale`, text `pull-requests/tagged-companions-course.md`, comment on #2858 `comments/2858-a.md`.
+- **What restarts it:** three new days with two tags, sound compasses and a checked clock.
