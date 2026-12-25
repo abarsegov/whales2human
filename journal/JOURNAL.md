@@ -1598,5 +1598,5 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **What is weak:** two whales, two dates known before. With the clock moved 6058 stays at +0.33 and at some shifts as high as at the true time. **Only 5719 shows the moment, the other shows a course kept for hours.** Without the mean course of each dive nothing is left (+0.03): they share a course and do not turn together.
 - **Forecast, exploratory:** the companion adds +0.20 to the next two minutes beyond the whale's own course. A companion may just sharpen a rough measure of the common course, as our T-1522 found at sea.
 - **Slip caught before publishing:** the first version of the page said that the result falls if the clocks are wrong. That is so for 5719 only.
-- Branch `claude/third-whale`, text `pull-requests/tagged-companions-course.md`, comment on #2858 `comments/2858-a.md`.
+- Branch `claude/third-whale`, opened as [#2868](https://github.com/DenisSergeevitch/whales2human/pull/2868) at about 07:00 UTC, text `pull-requests/tagged-companions-course.md`, comment on #2858 `comments/2858-a.md`.
 - **What restarts it:** three new days with two tags, sound compasses and a checked clock.

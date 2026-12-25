@@ -1,9 +1,9 @@
-<!-- Title: [NEW] Two more tagged whales off Dominica swam the same way as their companions while they hunted (frozen test, two dates known before) -->
+<!-- Title: [T-2868] Two more tagged whales off Dominica swam the same way as their companions while they hunted (frozen test, two dates known before) -->
 Builds on the open question T-1614. It uses two clocks from #2858 by @vectorvp, which is open. It needs nothing else from that branch.
 
 ## One claim
 
-- **ID:** NEW, a finding on tagged whales. Parent: T-1614.
+- **ID:** T-2868, a finding on tagged whales. Parent: T-1614.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code sized the test on whales of different dates, froze the plan (079b1e44702), scored it once, then tried to break it.
 - **Type:** planned test on four new pairs. Asks for a review of the finding and its new row in the README table.
