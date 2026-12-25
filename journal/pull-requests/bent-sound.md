@@ -1,9 +1,9 @@
-<!-- Title: [NEW] Bent sound does not make hunting whales look equally deep (planned check, three places, held) -->
+<!-- Title: [T-3136] Bent sound does not make hunting whales look equally deep (planned check, three places, held) -->
 A check of our own shared depth, T-1257 and T-2559, against a rival nobody had tested: water that bends the sound differently from hour to hour. It needs no other pull request to be merged first.
 
 ## One claim
 
-- **ID:** new. Checks [T-1257](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/shared-depth.md) and [T-2559](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/shared-depth-elsewhere.md).
+- **ID:** T-3136. Checks [T-1257](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/shared-depth.md) and [T-2559](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/shared-depth-elsewhere.md).
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code measured the echo errors, tried the method on made worlds, published the plan (c4d8efc4708) and then scored once. No person has checked it yet.
 - **Type:** planned check of known findings on known recordings. No new whales.
