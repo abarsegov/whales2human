@@ -1,18 +1,50 @@
 [
  {
+  "number": 2867,
+  "title": "[T-2867] Two unused Mauritius WAV columns follow the clicks at shifted times",
+  "author": "gulldan",
+  "draft": false,
+  "updated_at": "2026-12-25T06:30:14Z",
+  "branch": "research/spare-columns"
+ },
+ {
+  "number": 2866,
+  "title": "[T-2866] Sperm whales do not fall silent when lightning strikes near them (+2.4%, -2 to +7), but thunder is not heard at the bottom either",
+  "author": "boris-timofeenko",
+  "draft": false,
+  "updated_at": "2026-12-25T06:18:16Z",
+  "branch": "research/thunder-second"
+ },
+ {
+  "number": 2865,
+  "title": "[T-2865] None of our four recorder rules notices sperm whales that are known to have gone quiet for days (90% missing); a simple block comparison does",
+  "author": "NikitaZhidkov",
+  "draft": true,
+  "updated_at": "2026-12-25T06:27:46Z",
+  "branch": "research/went-quiet"
+ },
+ {
+  "number": 2864,
+  "title": "[T-2564] Plan: can the way we count make fast clicks in company?",
+  "author": "cheack",
+  "draft": true,
+  "updated_at": "2026-12-25T06:04:22Z",
+  "branch": "research/lost-slow-whales"
+ },
+ {
   "number": 2863,
   "title": "[T-2863] Which departure predictions can be issued before a dive?",
   "author": "weals-theater",
-  "draft": true,
-  "updated_at": "2026-12-25T06:01:07Z",
+  "draft": false,
+  "updated_at": "2026-12-25T06:17:41Z",
   "branch": "research/dive-clock-prefix-25dec-b0a770"
  },
  {
   "number": 2862,
-  "title": "[NEW] Does a sperm whale start to click sooner when a companion is already clicking as it leaves the surface? Plan before the score",
+  "title": "[T-2862] A repeat of T-1284 timed from the surface: a clicking companion still does not clearly change when a sperm whale starts to click",
   "author": "vectorvp",
-  "draft": true,
-  "updated_at": "2026-12-25T05:58:47Z",
+  "draft": false,
+  "updated_at": "2026-12-25T06:14:08Z",
   "branch": "research/start-clicking"
  },
  {
@@ -33,10 +65,10 @@
  },
  {
   "number": 2859,
-  "title": "[NEW] Fewer slow clicks beside another hunting whale: held by the planned rule inside the Gulf of Maine, undecided once only sure sperm whales count",
+  "title": "[T-2859] Fewer slow clicks beside another hunting whale: held by the planned rule inside the Gulf of Maine, undecided once only sure sperm whales count",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-25T05:39:50Z",
+  "updated_at": "2026-12-25T06:09:11Z",
   "branch": "claude/near-and-quiet"
  },
  {
@@ -49,10 +81,10 @@
  },
  {
   "number": 2857,
-  "title": "[T-2857] Off California a blue whale's former neighbour is there again years later no more often than a far one (2.0% each; sperm whales 22% against 9%), but within two weeks it is (23% against 7%)",
+  "title": "[T-2857] Years later a blue whale once photographed near another off California is there with it no more often than with a far one (2.0% each; sperm whales 22% against 9%). Within two weeks open",
   "author": "NikitaZhidkov",
-  "draft": true,
-  "updated_at": "2026-12-25T05:43:08Z",
+  "draft": false,
+  "updated_at": "2026-12-25T06:16:55Z",
   "branch": "research/blue-company"
  },
  {
@@ -161,10 +193,10 @@
  },
  {
   "number": 2843,
-  "title": "[T-2843] Our \"same call again\" rule sees nothing in marmosets either, and they do answer each other: the \"no\" of T-2637 does not tell whether whales wait for an answer",
+  "title": "[T-2843] Caged marmosets answer each other, yet a missing answer hardly changes which call comes next, so the \"no\" of T-2637 does not tell whether whales wait",
   "author": "NikitaZhidkov",
-  "draft": true,
-  "updated_at": "2026-12-25T05:41:05Z",
+  "draft": false,
+  "updated_at": "2026-12-25T06:29:51Z",
   "branch": "research/marmoset-call-again"
  },
  {
@@ -260,7 +292,7 @@
   "title": "[T-2831] Undecided whether a right whale calls back when another's call arrives (230 calls, 207.6 due); 10 quick answers to 100 calls are excluded, 3 are not",
   "author": "NikitaZhidkov",
   "draft": true,
-  "updated_at": "2026-12-25T05:44:56Z",
+  "updated_at": "2026-12-25T06:24:08Z",
   "branch": "research/right-whale-places"
  },
  {
@@ -313,10 +345,10 @@
  },
  {
   "number": 2824,
-  "title": "[T-2824] Without the day that holds a third of our codas 24 of 30 findings keep their verdict, about as many as after an even cut; the planned verdict on that day is \"undecided\"",
+  "title": "[T-2824] It is undecided whether our findings on Dominica codas lean on the one day that holds a third of the calls: 5 of 26 rest on it by the planned count, 1 of 30 when counted with more cuts",
   "author": "NikitaZhidkov",
-  "draft": true,
-  "updated_at": "2026-12-25T04:13:51Z",
+  "draft": false,
+  "updated_at": "2026-12-25T06:11:29Z",
   "branch": "research/one-date-out"
  },
  {
@@ -457,10 +489,10 @@
  },
  {
   "number": 2806,
-  "title": "[T-2806] We hid an answer, 2 to 4 seconds late, in about every tenth coda. None of 22 published tests noticed",
+  "title": "[T-2806] We hid extra answers in about every tenth coda, and none of 22 published listener tests noticed reliably",
   "author": "NikitaZhidkov",
-  "draft": true,
-  "updated_at": "2026-12-25T06:00:20Z",
+  "draft": false,
+  "updated_at": "2026-12-25T06:10:38Z",
   "branch": "research/planted-answer"
  },
  {
@@ -2390,14 +2422,6 @@
   "draft": false,
   "updated_at": "2026-12-24T07:31:53Z",
   "branch": "fixed-directions"
- },
- {
-  "number": 447,
-  "title": "[T02] Moving all 240 Guadeloupe file cuts left no 10–100 ms timing forecast",
-  "author": "GusevV1987",
-  "draft": false,
-  "updated_at": "2026-12-22T05:08:34Z",
-  "branch": "guadeloupe-cuts"
  },
  {
   "number": 447,
