@@ -19,8 +19,9 @@ A male that finds females by their clicks would come after them. +1 means small 
 | Two large whales in five that follow would give | about +0.15 |
 | Three in ten | about +0.12, not excluded |
 
-- 461 hours with a large whale in 155 weeks at four stations, November 2018 to June 2020.
-- **Four other limits** of size or pace give -0.03 to +0.12, single stations +0.01 to +0.33. 0 lies inside all of them.
+- 461 hours with a large whale in 155 weeks at five stations, November 2018 to June 2020. S7 has only 14 of these hours. Without it the lead is +0.04 (-0.05 to +0.13).
+- **Four other limits** of size or pace give -0.03 to +0.12, single stations -0.25 to +0.33. 0 lies inside all of them.
+- **Asked before, over a day:** T-2164 (#2164) by @AndreyBobrov, at other recorders in the Gulf, 1.06 (0.89 to 1.27).
 - **Weakest point, and a correction of our plan:** size is read from the pulses of a click, clearly in 23% of the trains, and 15% of the large ones are read otherwise by half a train. The plan's table of power left this out and promised one in five. With it (`unread.py`, after the score) one in five gives +0.08 and is seen in 45% of tries, two in five in 91%.
 - **Not covered:** a male may have found the others before it reached the recorder.
 - **Sources:** SRHGOM in SOURCES.md. The trains of #2666, no new recording.

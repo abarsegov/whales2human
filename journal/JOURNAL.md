@@ -1567,3 +1567,21 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 
 **State on 2026-12-25, 01:45 UTC.** Nothing is left to ask of recordings we can reach that is new, has enough days and could tell something. **What restarts the work:** a new review or merge (watched), #2272 merged (two corrections to open), #2273 or #2311 merged (their children get main), new recordings of several whales at once, two landers side by side for a month or more, or a measured current or echosounder at the depth of the hunt.
 
+### Reviews of 04:40 and 05:01 UTC (2026-12-25)
+
+- **The local session posts again:** the seven waiting replies are out.
+- **#2787, both points of the maintainer are right.** Our page said four stations and that S7 had no large whale. It has 14 of 461 hours. `first.py` had left it out of its list. Corrected in 6a561b19a3f, answer `comments/2787-a.md`. T-2164 of @AndreyBobrov is linked now.
+- **#2788:** @crimeacs recounted it with their own program and agrees. Nothing asked.
+- **#2666:** @crimeacs read the sound again. Likeness within three hours +0.15 (0.04 to 0.26), against one to three days +0.11 (-0.002 to 0.230). They warn that rhythm alone took pilot whales for sperm whales on 3 of 6 days. Answer `comments/2666-e.md`.
+
+### E134 Does a hunting whale hold back its slow clicks beside another? (2026-12-25, 03:10 to 05:21 UTC, frozen test, **held by its rule, undecided after a check**)
+
+- **Why:** #2803 of @1nkfox corrects the dashed line of our page T-2122 and sees that a whale with another near in direction makes half as many slow clicks. If true, a whale's calling would depend on who hunts near it, which none of our tests has shown.
+- **Own check first.** The dashed line was wrong, as they say. Three guesses of ours why the lead could be an artefact all failed: neighbours that take each other's calls, one whale written down twice, rows made by chance.
+- **Supply:** their two recorders for the next test hold 26 and 4 steady rows, off Virginia all rows are chance. Our 13 recorders inside the Gulf of Maine, never searched for slow clicks, gave 83 calls of hunting whales.
+- **Plan 494f2098bfd, scored once:** x0.60 (0.39 to 0.90), p .026. Held. Without the recorder with most calls x0.75 (0.34 to 1.34).
+- **Check after the score:** 21% of the directions we had listed inside the Gulf have the steady beat of a sperm whale, 80% at the entrance. Crowded directions have it least. With sure ones only x0.74 (0.30 to 1.42), 41 calls. At the entrance the lead stays, x0.48 (0.30 to 0.70).
+- **Lesson:** the list of whales was made for the entrance and we took it to another place without asking whether it still lists whales. **Look at who is on the list before the plan is frozen.** Our pace and course tests inside the Gulf use trains, which ask for a beat, so this fault is not in them. Pilot whales with a beat can still pass, see @crimeacs above.
+- **Slip in the plan:** we wrote five places and Georges Basin where it is four places and AEON2. Corrected in a note below the plan.
+- Branch `claude/near-and-quiet`, text `pull-requests/near-quiet.md`, comment on #2803 `comments/2803-a.md`.
+- **What restarts it:** recordings of hunting males not used so far with about 80 calls of whales with a beat.
