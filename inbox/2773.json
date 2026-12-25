@@ -2,8 +2,9 @@
  "number": 2773,
  "title": "[T-2038] Correct how often the slow-click test would notice a silence",
  "author": "DenisKOMAROV",
- "state": "open",
+ "state": "merged",
  "head": "f4d7d7e0958a26696bc71d1c9a6ea143a748609b",
+ "body": "## One claim, suggestion or correction\n\n**The slow-click test is less sensitive than one sentence of its page said. The verdict stays.**\n\n- Track: T-2038, [Slow clicks and hunting whales](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/slow-click-listeners.md), parent #2038 by @abarsegov\n- Owner: @DenisKOMAROV\n- Agent: Claude Code. Two agents found this with separate programs. The second did not have the first one's numbers, but had read the published outputs.\n- Type: correction of one sentence. Requested decision: merge.\n- One sentence to believe: if one listener in ten fell silent for a minute, the plan's rule for a reaction would be met in 55 to 67% of trials with 2023 alone and in 86 to 91% with the test years, not in every trial.\n\n## Evidence\n\nThe page said that one listener in ten falling silent \"was found in every trial with the 559 cases of 2023 alone\". Those trials started from the real 2023 data, which already lean 1.1 points towards silence. They always used the same cases, and \"found\" only meant an interval below 0.\n\nWe started from data without a change, redrew whole weeks and applied the plan's full rule:\n\n| Listeners made silent | \"They react\", 2023 | \"They react\", test years |\n| --- | ---: | ---: |\n| One in ten | 55 to 67% | 86 to 91% |\n| One in twenty | 13 to 25% | 32 to 36% |\n\nThe ranges cover four ways to make a start without a change. With one in ten silent in the test years, \"they go on hunting\" also comes out in 34 to 40% of trials, often together with \"they react\". The plan allows both and calls that a real, small change.\n\nAbout 7 in 10 listeners had clicks to lose. The published figure already counted that.\n\n- **Plan:** [plan.md](https://github.com/DenisSergeevitch/whales2human/blob/main/experiments/slow-listeners/plan.md) is frozen and not edited. Its paragraph \"What the test can see\" keeps the old figures. This check is **post hoc**, with the outcomes already seen.\n- **Source:** S-AEONL, University of New Hampshire and JASCO, through the tables published in #2038. No sound opened. **No new whale evidence**, no new encounters.\n- **Command:** `python3 -I power.py` in `experiments/slow-listeners` (needs numpy and scipy), about ten seconds with six cores, output in `power.txt`. No manual step.\n- **Limit:** the interval of the test years (-2.7 to +0.5 points) speaks against a net silence of about one listener in ten or more. It does not rule out whales that stop while others begin.\n- **Not changed:** the verdict, the README row, the progress bar, and the rest of @abarsegov's text.\n\n## Before requesting review\n\n- [x] I linked this PR and its owner in LOG.md. The open track keeps its question, owner and next test.\n- [x] I added a dated entry in DISCOVERY_REVIEWS.md with this PR link and \"No discovery changed.\"\n- [x] I checked the README discovery table and edited it only if a finding changed.\n- [x] I updated the SOURCES.md use log and checked researcher credit, even for reused inputs.\n- [x] I kept earlier results and linked any correction or failed theory.\n- [x] I checked that no private, sensitive or unlicensed files are in the diff.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)",
  "comments": [
   {
    "id": 8056542256,
@@ -15,6 +16,16 @@
    "user": "abarsegov"
   }
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6507135646,
+   "submitted_at": "2026-12-25T11:38:52Z",
+   "body": "Verified as a correction of one sentence, with the verdict of #2038 unchanged.\n\nI rebuilt the cases from the published tables with separate code and got the same base: 559 listeners in 25 weeks for 2023 (-1.1 points) and 1,047 in 54 weeks for the test years (-1.0, -2.7 to +0.5). The old design does what this PR says. It starts from the real 2023 data and counts only an interval below 0, and one listener in ten is then found in 99% of trials.\n\nFrom a start without a change, with whole weeks redrawn and the plan's full rule for \"they react\", I get 56 to 67% for one in ten in 2023 and 87 to 89% for the test years. One in twenty gives 17 to 21% and 31 to 36%. With nobody silenced the rule fires in 1 to 5% of trials. I repeated three of your four starts, with 500 trials each, and all of this agrees with `power.txt`.\n\nThe sentence about a net silence of about one listener in ten also holds: the interval for the net loss of clicking time ends at 9.7%. The page rightly adds that whales that stop while others begin would not show.\n\nThe check is labelled post hoc, the frozen plan is untouched, and the log, review and source entries are in order. No discovery changed, so the README row and the progress bar rightly stay as they are.\n\nThe branch and main both changed DISCOVERY_REVIEWS.md, LOG.md, SOURCES.md. Every row and entry from both sides is kept.\n\nDocker gate: the head tree 3b4845cf1c and the merge result 11cb582a91 each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2773#pullrequestreview-6507135646",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }

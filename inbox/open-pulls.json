@@ -1,10 +1,122 @@
 [
  {
+  "number": 2969,
+  "title": "[T-2969] Our intervals are too narrow where few days count: two merged planned results are weaker than we said, not gone",
+  "author": "abarsegov",
+  "draft": false,
+  "updated_at": "2026-12-25T13:21:12Z",
+  "branch": "claude/interval-width"
+ },
+ {
+  "number": 2968,
+  "title": "[T-2968] One lander at Blake Escarpment tilted in autumn 2019: every depth from it again, no planned verdict changes",
+  "author": "abarsegov",
+  "draft": false,
+  "updated_at": "2026-12-25T13:21:03Z",
+  "branch": "claude/lander-moved"
+ },
+ {
+  "number": 2967,
+  "title": "[T-2559] Three pages measured again from the sound by @GusevV1987: all three stand, each with less behind it",
+  "author": "abarsegov",
+  "draft": false,
+  "updated_at": "2026-12-25T13:09:51Z",
+  "branch": "claude/recounted-from-sound"
+ },
+ {
+  "number": 2966,
+  "title": "[T-2966] A sperm whale's call while coming up does not clearly foretell that another whale leaves the surface with it: 7 of 18 cases, 6.2 expected",
+  "author": "vectorvp",
+  "draft": false,
+  "updated_at": "2026-12-25T13:15:20Z",
+  "branch": "research/leaving-along"
+ },
+ {
+  "number": 2965,
+  "title": "[T-2965] Checking one more gap separates a planted shift from a single late click mark",
+  "author": "Serouce",
+  "draft": false,
+  "updated_at": "2026-12-25T12:54:03Z",
+  "branch": "research/carried-delay"
+ },
+ {
+  "number": 2964,
+  "title": "[T-2964] The feeding marks of 2019 miss ten whole dives: seven verdicts change, none is a sign of listening",
+  "author": "sergey-nechaev",
+  "draft": false,
+  "updated_at": "2026-12-25T13:21:59Z",
+  "branch": "buzz-marks"
+ },
+ {
+  "number": 2963,
+  "title": "T-2963: S299R regular search-click level vs click interval (INCONCLUSIVE)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-25T11:46:58Z",
+  "branch": "research/s299r-rc-source-level-vs-pace"
+ },
+ {
+  "number": 2962,
+  "title": "T-2962: S299R feeding-buzz duration vs capture depth (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-25T11:44:40Z",
+  "branch": "research/s299r-buzz-duration-vs-depth"
+ },
+ {
+  "number": 2961,
+  "title": "T-2961: S429C dive-to-dive persistence in depth and bottom click pace (DIVE_DEPTH_PERSISTENT)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-25T13:09:42Z",
+  "branch": "research/s429c-dive-depth-sequence-autocorr"
+ },
+ {
+  "number": 2960,
+  "title": "T-2960: S429C ascent vs descent transit click-pause asymmetry (TRANSIT_PAUSE_ASYMMETRIC)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-25T13:19:35Z",
+  "branch": "research/s429c-ascent-descent-pause-asymmetry"
+ },
+ {
+  "number": 2959,
+  "title": "[T-2959] Does a whale's click tell what the sea floor is made of? (twelve places, planned test, undecided)",
+  "author": "Tenischev",
+  "draft": false,
+  "updated_at": "2026-12-25T13:23:55Z",
+  "branch": "seabed-copy"
+ },
+ {
+  "number": 2958,
+  "title": "[T-2958] Ongoing slowdown beat the previous call’s ending within listener tags",
+  "author": "loglapa",
+  "draft": false,
+  "updated_at": "2026-12-25T12:46:29Z",
+  "branch": "research/paired-within"
+ },
+ {
+  "number": 2957,
+  "title": "T-2957: Cross-ocean coda linear ramp vs curved contour (LINEAR_RAMP_DOMINANT)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-25T13:19:31Z",
+  "branch": "research/cross-ocean-coda-linear-vs-curved-contour"
+ },
+ {
+  "number": 2956,
+  "title": "[T-2956] Pulse spacing with a rhythm fallback and rhythm alone both matched 8 of 8 trains on other nights",
+  "author": "Serouce",
+  "draft": false,
+  "updated_at": "2026-12-25T12:29:40Z",
+  "branch": "research/pace-on-new-nights"
+ },
+ {
   "number": 2955,
   "title": "T-2955: Cross-ocean within-coda adjacent-gap residual correlation (CROSS_OCEAN_ADJACENT_COUPLING)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-25T11:17:50Z",
+  "updated_at": "2026-12-25T13:19:02Z",
   "branch": "research/cross-ocean-coda-adjacent-gap-corr"
  },
  {
@@ -12,7 +124,7 @@
   "title": "[T-2954] Only one date improved when predicting reversal from the previous call",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-25T11:17:13Z",
+  "updated_at": "2026-12-25T12:50:35Z",
   "branch": "research/paired-previous"
  },
  {
@@ -20,15 +132,15 @@
   "title": "T-2953: Cross-ocean coda opening vs closing gap variability (PARTIAL_OR_MIXED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-25T11:14:50Z",
+  "updated_at": "2026-12-25T13:18:56Z",
   "branch": "research/cross-ocean-coda-opening-vs-closing-var"
  },
  {
   "number": 2952,
-  "title": "[NEW] Pre-registered plan: Cross-pulse duplicate sources in the #2762 Watkins master click tables",
+  "title": "[T-2952] One-sided arrival-time collisions flag 20.3% of source tracks in #2762 Watkins scoring tables",
   "author": "antonakulov",
-  "draft": true,
-  "updated_at": "2026-12-25T11:09:58Z",
+  "draft": false,
+  "updated_at": "2026-12-25T13:27:23Z",
   "branch": "watkins-crosspulse-ghost-audit"
  },
  {
@@ -36,15 +148,15 @@
   "title": "T-2951: S299R preceding search-click pace/accel -> buzz duration (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-25T11:11:50Z",
+  "updated_at": "2026-12-25T13:18:52Z",
   "branch": "research/s299r-buzz-train-duration-preceding"
  },
  {
   "number": 2950,
-  "title": "[NEW] Does a sperm whale's click pace foretell the next whale's, hours later, in the Pacific?",
+  "title": "[T-2950] Off Pacific islands a sperm whale's click pace foretells the next one's hours later (planned test, held), mostly because the same kind of whale is still there",
   "author": "kuatro",
-  "draft": true,
-  "updated_at": "2026-12-25T11:07:11Z",
+  "draft": false,
+  "updated_at": "2026-12-25T13:25:51Z",
   "branch": "research/pacific-hours-apart"
  },
  {
@@ -52,7 +164,7 @@
   "title": "[T-2949] An Ali-only spectral reference scores 52.6% across four two-whale scenes",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-25T11:12:22Z",
+  "updated_at": "2026-12-25T13:28:27Z",
   "branch": "caller-57-ali-one-reference"
  },
  {
@@ -68,7 +180,7 @@
   "title": "T-2947: S429C dive-bottom acoustics -> surface recovery silence (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-25T11:08:56Z",
+  "updated_at": "2026-12-25T13:18:43Z",
   "branch": "research/s429c-inter-dive-surface-pause"
  },
  {
@@ -76,7 +188,7 @@
   "title": "[T-2946] Tag rotation picks the annotated wearer in 43 of 50 pairs, level alone in 49",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-25T11:10:31Z",
+  "updated_at": "2026-12-25T13:18:40Z",
   "branch": "caller-55-wearer-rotation-match"
  },
  {
@@ -100,7 +212,7 @@
   "title": "T-2943: S429C initial-descent depth-click-pace scaling (DESCENT_DEPTH_COUPLED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-25T11:05:19Z",
+  "updated_at": "2026-12-25T13:18:36Z",
   "branch": "research/s429c-descent-click-pace-ramp"
  },
  {
@@ -116,7 +228,7 @@
   "title": "[T-2941] Learned reversal risk scored better with the gap shifted to the next call",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-25T10:56:16Z",
+  "updated_at": "2026-12-25T12:50:35Z",
   "branch": "research/paired-calibration"
  },
  {
@@ -124,7 +236,7 @@
   "title": "[T-2940] Three other receivers recover 11 of 12 marks across two Hawaiian paths",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-25T10:54:43Z",
+  "updated_at": "2026-12-25T13:18:32Z",
   "branch": "hear-52-hawaii-twelve-marks"
  },
  {
@@ -145,10 +257,10 @@
  },
  {
   "number": 2937,
-  "title": "[T-2937] Seven dialogue forecasts: no robust extra-cue gain, two undercovered and adaptation blocked",
+  "title": "[T-2937] Seven dialogue forecasts: no robust cue gain; rapid replies disproportionately screened",
   "author": "hey-dmitri",
   "draft": false,
-  "updated_at": "2026-12-25T10:51:23Z",
+  "updated_at": "2026-12-25T12:59:00Z",
   "branch": "research/dialogue-seven-forecast"
  },
  {
@@ -196,7 +308,7 @@
   "title": "T-2931: Scaling of relative coda duration variability with click count across 3 oceans (COHERENT_TEMPO_SCALING)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-25T10:29:09Z",
+  "updated_at": "2026-12-25T13:09:20Z",
   "branch": "research/cross-ocean-coda-duration-cv"
  },
  {
@@ -204,7 +316,7 @@
   "title": "[T-2930] Only 165 of 386 pace forecasts could be checked after hearing two tracks",
   "author": "khakhulin",
   "draft": false,
-  "updated_at": "2026-12-25T10:38:02Z",
+  "updated_at": "2026-12-25T13:07:58Z",
   "branch": "research/whale-forward-pace"
  },
  {
@@ -308,7 +420,7 @@
   "title": "[T-1574] Blue whale B-call pitch measured again from MBARI's sound: several ways give a fall, verdict \"undecided\" by our own plan",
   "author": "GusevV1987",
   "draft": true,
-  "updated_at": "2026-12-25T09:56:54Z",
+  "updated_at": "2026-12-25T13:16:30Z",
   "branch": "check/blue-pitch-from-sound"
  },
  {
@@ -324,7 +436,7 @@
   "title": "[T-2915] Current listener movement beat a correction toward the caller",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-25T09:47:42Z",
+  "updated_at": "2026-12-25T11:43:10Z",
   "branch": "research/paired-recent"
  },
  {
@@ -340,7 +452,7 @@
   "title": "[T-2913] Short gaps failed to improve on adjusting after every call",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-25T09:38:57Z",
+  "updated_at": "2026-12-25T12:50:35Z",
   "branch": "research/paired-spacing"
  },
  {
@@ -417,10 +529,10 @@
  },
  {
   "number": 2903,
-  "title": "[T-2564] Our way of counting does not make whales in company look fast: whales of known pace put into the same recordings (frozen test, held in both seas)",
+  "title": "[T-2564] Does our way of counting make whales in company look fast? Not in the Gulf of Mexico, undecided off Virginia to Florida",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-25T10:54:37Z",
+  "updated_at": "2026-12-25T13:02:44Z",
   "branch": "claude/known-whale"
  },
  {
@@ -436,7 +548,7 @@
   "title": "[T-475] Attribute P = 0.043 to clicking in the Norway playback study",
   "author": "gulldan",
   "draft": false,
-  "updated_at": "2026-12-25T09:08:51Z",
+  "updated_at": "2026-12-25T11:40:32Z",
   "branch": "fix/playback-attribution"
  },
  {
@@ -468,7 +580,7 @@
   "title": "[T-1079] End the listener’s acceleration history at the forecast time",
   "author": "gulldan",
   "draft": false,
-  "updated_at": "2026-12-25T09:35:06Z",
+  "updated_at": "2026-12-25T11:41:02Z",
   "branch": "fix/coda-history"
  },
  {
@@ -476,7 +588,7 @@
   "title": "[T-1229] Require 480 s between shuffled runs and share one draw per listener dive",
   "author": "gulldan",
   "draft": false,
-  "updated_at": "2026-12-25T09:53:09Z",
+  "updated_at": "2026-12-25T11:41:00Z",
   "branch": "fix/stop-review"
  },
  {
@@ -484,7 +596,7 @@
   "title": "[T-2895] Check for a delayed copy before assigning near-start clicks",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-25T09:00:59Z",
+  "updated_at": "2026-12-25T11:40:33Z",
   "branch": "research/blind-gap-tracks-25dec-b0a770"
  },
  {
@@ -492,7 +604,7 @@
   "title": "[T-1326] End pressure at tag release and require matched surfacings on the same side",
   "author": "gulldan",
   "draft": false,
-  "updated_at": "2026-12-25T09:28:43Z",
+  "updated_at": "2026-12-25T11:40:57Z",
   "branch": "fix/companion-review"
  },
  {
@@ -500,7 +612,7 @@
   "title": "[T-2893] A sperm whale's own clock foretells the end of its hunt ten minutes ahead in six seas, not off Norway",
   "author": "Danikanik",
   "draft": false,
-  "updated_at": "2026-12-25T09:17:45Z",
+  "updated_at": "2026-12-25T13:26:39Z",
   "branch": "research/own-clock"
  },
  {
@@ -508,7 +620,7 @@
   "title": "[T-2892] After a tagged sperm whale calls, the other whales leave the surface about as often as at other times: 5 of 52 departures, 5.2 expected",
   "author": "vectorvp",
   "draft": false,
-  "updated_at": "2026-12-25T10:49:07Z",
+  "updated_at": "2026-12-25T11:56:24Z",
   "branch": "research/untagged-listeners"
  },
  {
@@ -516,7 +628,7 @@
   "title": "[T-2891] The echo of a whale's click tells how rough the sea is (Gulf of Mexico, planned test, held)",
   "author": "Tenischev",
   "draft": false,
-  "updated_at": "2026-12-25T08:38:20Z",
+  "updated_at": "2026-12-25T13:20:56Z",
   "branch": "echo-and-waves"
  },
  {
@@ -524,7 +636,7 @@
   "title": "[T-2890] After a sperm whale slaps the water with its tail or leaps, the other whales are not seen to leave more often: 23 against 28.6 expected",
   "author": "vectorvp",
   "draft": false,
-  "updated_at": "2026-12-25T10:49:13Z",
+  "updated_at": "2026-12-25T11:55:55Z",
   "branch": "research/tail-slaps"
  },
  {
@@ -548,7 +660,7 @@
   "title": "[T-2886] When a whale begins to call, the whales that hunt around it go on as before (Gulf of Mexico, planned test, no answer seen)",
   "author": "Tenischev",
   "draft": false,
-  "updated_at": "2026-12-25T08:43:20Z",
+  "updated_at": "2026-12-25T13:18:13Z",
   "branch": "gulf-after-a-call"
  },
  {
@@ -596,7 +708,7 @@
   "title": "[T-2880] Two hydrophone pairs tied the better pair at 39 of 60 coda starts on Watkins 84015",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-25T09:22:35Z",
+  "updated_at": "2026-12-25T13:19:27Z",
   "branch": "hear-34-watkins-paired-starts"
  },
  {
@@ -612,7 +724,7 @@
   "title": "[T-2878] Two neighbors beat a network at restoring the rhythm of a missing click run",
   "author": "mussolene",
   "draft": false,
-  "updated_at": "2026-12-25T10:51:46Z",
+  "updated_at": "2026-12-25T13:19:23Z",
   "branch": "study/masked-neighbors"
  },
  {
@@ -620,7 +732,7 @@
   "title": "[T-2877] Adding delay movement changed none of 1,209 WhaleSonic assignments",
   "author": "mussolene",
   "draft": false,
-  "updated_at": "2026-12-25T09:46:37Z",
+  "updated_at": "2026-12-25T13:19:18Z",
   "branch": "study/motion-memory"
  },
  {
@@ -628,7 +740,7 @@
   "title": "[T-2564] Off Virginia to Florida it is undecided whether counting makes whales look faster in company (below 0 in 37 of 40 made-up seas)",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-25T10:47:58Z",
+  "updated_at": "2026-12-25T13:18:07Z",
   "branch": "research/lost-slow-coast"
  },
  {
@@ -652,7 +764,7 @@
   "title": "[T-2873] Shorter peak spacing recovered 0.22 points more in marked recordings than in controls, below five predicted",
   "author": "AlexandrYZ",
   "draft": false,
-  "updated_at": "2026-12-25T08:26:31Z",
+  "updated_at": "2026-12-25T13:18:29Z",
   "branch": "feat/independent-array"
  },
  {
@@ -660,7 +772,7 @@
   "title": "[T-2872] A 75-second waveform match missed the threshold on two of six HARP dates",
   "author": "AlexandrYZ",
   "draft": false,
-  "updated_at": "2026-12-25T07:14:34Z",
+  "updated_at": "2026-12-25T13:18:25Z",
   "branch": "feat/harp-waveform"
  },
  {
@@ -668,7 +780,7 @@
   "title": "[T-2871] In the Gulf of Mexico a fast call does not mark a whale on its way down, as it does off Dominica (planned test)",
   "author": "Tenischev",
   "draft": false,
-  "updated_at": "2026-12-25T07:16:19Z",
+  "updated_at": "2026-12-25T13:15:25Z",
   "branch": "gulf-fast-start"
  },
  {
@@ -676,7 +788,7 @@
   "title": "[T-2870] How much extra weight should a depth forecast give the latest dive?",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-25T07:09:59Z",
+  "updated_at": "2026-12-25T13:18:21Z",
   "branch": "research/dive-history-transfer-25dec-b0a770"
  },
  {
@@ -684,7 +796,7 @@
   "title": "[T-2564] Counting does not explain why whales click faster in company at the Gulf arrays: made-up whales without a link show about 0%, against -2.3% (-3.6 to -1.2)",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-25T10:47:59Z",
+  "updated_at": "2026-12-25T13:17:55Z",
   "branch": "research/lost-slow-arrays"
  },
  {
@@ -692,7 +804,7 @@
   "title": "[T-2868] Two more tagged whales off Dominica swam the same way as their companions while they hunted (frozen test, two dates known before)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-25T07:39:26Z",
+  "updated_at": "2026-12-25T12:52:47Z",
   "branch": "claude/third-whale"
  },
  {
@@ -700,7 +812,7 @@
   "title": "[T-2867] Two unused Mauritius WAV columns follow the clicks at shifted times",
   "author": "gulldan",
   "draft": false,
-  "updated_at": "2026-12-25T06:43:22Z",
+  "updated_at": "2026-12-25T13:19:13Z",
   "branch": "research/spare-columns"
  },
  {
@@ -708,7 +820,7 @@
   "title": "[T-2866] Sperm whales show no silence of 20 seconds or more after lightning near them (+2.4%, -4 to +8), but thunder is not heard at the bottom either",
   "author": "boris-timofeenko",
   "draft": false,
-  "updated_at": "2026-12-25T08:55:07Z",
+  "updated_at": "2026-12-25T13:18:18Z",
   "branch": "research/thunder-second"
  },
  {
@@ -716,7 +828,7 @@
   "title": "[T-2865] Sperm whales vanished for days during one naval exercise, and none of four recorder rules of ours notices; a count over the whole exercise does",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T07:46:34Z",
+  "updated_at": "2026-12-25T13:18:14Z",
   "branch": "research/went-quiet"
  },
  {
@@ -724,7 +836,7 @@
   "title": "[T-2564] Counting alone can make sperm whales look faster in company, perhaps by all of the 1.6% we saw in the deep Gulf: \"stands\" by the plan, undecided as we read it",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-25T10:47:57Z",
+  "updated_at": "2026-12-25T13:17:40Z",
   "branch": "research/lost-slow-whales"
  },
  {
@@ -740,7 +852,7 @@
   "title": "[T-2862] A repeat of T-1284 timed from the surface: a clicking companion still does not clearly change when a sperm whale starts to click",
   "author": "vectorvp",
   "draft": false,
-  "updated_at": "2026-12-25T10:45:01Z",
+  "updated_at": "2026-12-25T11:45:37Z",
   "branch": "research/start-clicking"
  },
  {
@@ -756,7 +868,7 @@
   "title": "[T-2860] In autumn, bowheads 5 to 15 km away do not, on average, call noticeably more 10 to 30 s after a call reaches them; the first 10 s stay open",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T07:29:26Z",
+  "updated_at": "2026-12-25T13:16:24Z",
   "branch": "research/bowhead-call-back"
  },
  {
@@ -772,7 +884,7 @@
   "title": "[T-2858] Tail photographs give a likely wearer to three Dominica tags and put two unused ones on the clock of their day",
   "author": "vectorvp",
   "draft": false,
-  "updated_at": "2026-12-25T10:44:59Z",
+  "updated_at": "2026-12-25T11:42:50Z",
   "branch": "research/tag-names"
  },
  {
@@ -780,7 +892,7 @@
   "title": "[T-2857] Years later a blue whale once photographed near another off California is there with it no more often than with a far one (2.0% each; sperm whales 22% against 9%). Within two weeks open",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T06:16:55Z",
+  "updated_at": "2026-12-25T13:16:19Z",
   "branch": "research/blue-company"
  },
  {
@@ -788,7 +900,7 @@
   "title": "[T-2856] A 3 kHz high-pass recovers all 1,672 Mauritius delay triplets",
   "author": "gulldan",
   "draft": false,
-  "updated_at": "2026-12-25T08:39:29Z",
+  "updated_at": "2026-12-25T11:40:55Z",
   "branch": "research/optical-times"
  },
  {
@@ -812,7 +924,7 @@
   "title": "[T-2853] No sign that a sperm whale keeps its own hunting pace from day to day (106 pairs of 12 whales); by the plan at most about half is its own, with conditions",
   "author": "vectorvp",
   "draft": false,
-  "updated_at": "2026-12-25T10:44:45Z",
+  "updated_at": "2026-12-25T11:45:21Z",
   "branch": "research/own-pace"
  },
  {
@@ -820,7 +932,7 @@
   "title": "[T-2564] More whales around, faster clicks: the planned test held at five deep places of the Gulf of Mexico (-1.6%, -2.3 to -0.9), but counting alone could make it",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-25T10:47:47Z",
+  "updated_at": "2026-12-25T13:17:40Z",
   "branch": "research/crowd-deep-gulf"
  },
  {
@@ -828,7 +940,7 @@
   "title": "[T-2851] A third team's recorder over 1,000 m of Gulf water shows no drop in sperm whale clicks before sunrise in summer 2015, where −25% was foretold",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T07:47:59Z",
+  "updated_at": "2026-12-25T13:16:13Z",
   "branch": "research/ladc-sunrise"
  },
  {
@@ -836,7 +948,7 @@
   "title": "[NEW] Raw closing-gap scaling with disjoint opening tempo in Mediterranean (S782M) and 2023 Galapagos (S03)",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-25T05:27:00Z",
+  "updated_at": "2026-12-25T12:38:02Z",
   "branch": "research/opening-tempo-cross-ocean"
  },
  {
@@ -844,7 +956,7 @@
   "title": "[NEW] Add offline unit tests for blinded_pilot.py, encounters.py, and check_pair_inventory.py",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-25T05:21:32Z",
+  "updated_at": "2026-12-25T12:37:47Z",
   "branch": "infra/tool-unit-tests"
  },
  {
@@ -852,7 +964,7 @@
   "title": "[T-2848] Head size and direction together: 0 of 487 click lines of other animals passed, 1,718 of 4,379 sperm whale lines did",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-25T05:14:35Z",
+  "updated_at": "2026-12-25T13:18:10Z",
   "branch": "head-and-direction"
  },
  {
@@ -860,7 +972,7 @@
   "title": "[T-2847] A pattern of rhythm and sound does not find diving calls at sea",
   "author": "crimeacs",
   "draft": true,
-  "updated_at": "2026-12-25T11:10:41Z",
+  "updated_at": "2026-12-25T13:17:59Z",
   "branch": "dive-call-search"
  },
  {
@@ -868,7 +980,7 @@
   "title": "[T-2846] Watkins ordinary tracks fail full-match and four-click prefix-only gates",
   "author": "hey-dmitri",
   "draft": false,
-  "updated_at": "2026-12-25T05:21:03Z",
+  "updated_at": "2026-12-25T13:16:08Z",
   "branch": "codex/watkins-track-crosscheck"
  },
  {
@@ -876,7 +988,7 @@
   "title": "[T-2022] Being heard at the same moment probably adds no more than about a third to the shared click pace: +0.03 (−0.05 to 0.12), a fragile bound",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-25T10:47:47Z",
+  "updated_at": "2026-12-25T13:17:40Z",
   "branch": "research/together-or-hour"
  },
  {
@@ -892,7 +1004,7 @@
   "title": "[T-2843] Caged marmosets answer each other, yet a missing answer hardly changes which call comes next, so the \"no\" of T-2637 does not tell whether whales wait",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T06:29:51Z",
+  "updated_at": "2026-12-25T13:16:04Z",
   "branch": "research/marmoset-call-again"
  },
  {
@@ -900,7 +1012,7 @@
   "title": "[T-2842] Boats off the Azores do not meet four or more sperm whales half as often again in the early afternoon as in the morning (1.09 times the odds, 0.84 to 1.39); late afternoon stays open",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T05:42:43Z",
+  "updated_at": "2026-12-25T13:14:24Z",
   "branch": "research/azores-afternoon"
  },
  {
@@ -908,7 +1020,7 @@
   "title": "[NEW] Fixed-ms vs fixed-% click-timing tolerance in 2023 Galapagos sperm whales (S03)",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-25T04:48:46Z",
+  "updated_at": "2026-12-25T12:37:34Z",
   "branch": "research/weber-galapagos"
  },
  {
@@ -916,7 +1028,7 @@
   "title": "[NEW] Add relative Markdown link check to tools/check_pr_hygiene.py",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-25T04:56:05Z",
+  "updated_at": "2026-12-25T12:37:18Z",
   "branch": "infra/pr-hygiene-md-links"
  },
  {
@@ -924,7 +1036,7 @@
   "title": "[NEW] Add --corpus s782m and --corpus s03 pre-screens to tools/check_corpus_hygiene.py",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-25T04:54:59Z",
+  "updated_at": "2026-12-25T12:37:05Z",
   "branch": "infra/corpus-hygiene-s782m-s03"
  },
  {
@@ -932,7 +1044,7 @@
   "title": "[T-2838] Phase on four hydrophones fails a missing-pulse test even with hindsight",
   "author": "gulldan",
   "draft": false,
-  "updated_at": "2026-12-25T04:52:40Z",
+  "updated_at": "2026-12-25T13:14:20Z",
   "branch": "research/phase-pairing"
  },
  {
@@ -940,7 +1052,7 @@
   "title": "[T-2837] When one lemur leaves, its name does not help to forecast who goes next, though every leaver is known by name",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T05:58:54Z",
+  "updated_at": "2026-12-25T13:14:13Z",
   "branch": "research/who-next"
  },
  {
@@ -948,7 +1060,7 @@
   "title": "[NEW] Add read-only check-tables subcommand to tools/ledger_pilot.py and repair 5 broken table rows on main",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-25T04:51:01Z",
+  "updated_at": "2026-12-25T12:36:52Z",
   "branch": "feat/ledger-check-tables"
  },
  {
@@ -956,7 +1068,7 @@
   "title": "[NEW] Expand tools/run_checks.py curated offline checks from 9 to 15 with newly merged tools/test_*.py suites",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-25T04:28:42Z",
+  "updated_at": "2026-12-25T12:36:38Z",
   "branch": "infra/run-checks-expand-2"
  },
  {
@@ -964,7 +1076,7 @@
   "title": "[T-2834] Two local gaps bound a possible direct pulse even with unknown hydrophone clock offsets",
   "author": "gulldan",
   "draft": false,
-  "updated_at": "2026-12-25T04:19:48Z",
+  "updated_at": "2026-12-25T13:14:17Z",
   "branch": "research/quiet-direct"
  },
  {
@@ -972,7 +1084,7 @@
   "title": "[T-2833] While dolphins click, a Gulf of Mexico list loses about 2% of its sperm whale entries, not 31% as an Atlantic list does; at its main recorder the loss grows with dolphin clicks, to 19%",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T05:16:42Z",
+  "updated_at": "2026-12-25T13:14:10Z",
   "branch": "research/gulf-dolphin-masking"
  },
  {
@@ -980,7 +1092,7 @@
   "title": "[T-2832] 465 of the 467 DOIs in our source list lead to the work we name, 2 lead nowhere, and none was found to lead to another work",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T07:44:09Z",
+  "updated_at": "2026-12-25T13:16:00Z",
   "branch": "research/reference-check"
  },
  {
@@ -988,7 +1100,7 @@
   "title": "[T-2831] Undecided whether a right whale calls back when another's call arrives (230 calls, 207.6 due); quick answers to one call in five are excluded, to one in twenty they are not",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T06:34:35Z",
+  "updated_at": "2026-12-25T13:14:07Z",
   "branch": "research/right-whale-places"
  },
  {
@@ -1004,7 +1116,7 @@
   "title": "[T-2829] No stretch of recordings found stored again under another date in ten more collections, by file sizes; in two of twelve lists only by looks chosen after the score",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T05:50:36Z",
+  "updated_at": "2026-12-25T13:14:03Z",
   "branch": "research/stored-twice"
  },
  {
@@ -1012,7 +1124,7 @@
   "title": "[T-2828] Off north Iceland a humpback's former neighbour is there again years later about as often as a far one (3.7% against 3.3%), so boats returning to a place need not make the sperm whale number of #2799",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T05:23:07Z",
+  "updated_at": "2026-12-25T13:14:00Z",
   "branch": "research/two-yardsticks"
  },
  {
@@ -1028,7 +1140,7 @@
   "title": "[T-2826] A 100 m hydrophone line can rule out a surface path yet leave one or two emitters possible",
   "author": "gulldan",
   "draft": false,
-  "updated_at": "2026-12-25T03:36:41Z",
+  "updated_at": "2026-12-25T13:13:57Z",
   "branch": "research/canyon-ray"
  },
  {
@@ -1036,7 +1148,7 @@
   "title": "[T-2825] A predictable ending did not bring the tag wearer in: starts after 100/215 less surprising and 91/211 more surprising endings",
   "author": "danissimov",
   "draft": false,
-  "updated_at": "2026-12-25T04:34:04Z",
+  "updated_at": "2026-12-25T13:13:54Z",
   "branch": "research/reply-or-silence"
  },
  {
@@ -1052,7 +1164,7 @@
   "title": "[T-2823] One quiet Watkins tape keeps the starts of codas, the busy one does not: joint starts not counted",
   "author": "maxim-k",
   "draft": false,
-  "updated_at": "2026-12-25T03:25:14Z",
+  "updated_at": "2026-12-25T13:13:50Z",
   "branch": "research/watkins-starts-by-direction"
  },
  {
@@ -1060,7 +1172,7 @@
   "title": "[T-2822] Three of our four visitor rules see porpoises give way to dolphins (44 to 56% missing), the fourth only in hours with dolphins; whether the mirror hides an early reaction stays open",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T04:20:33Z",
+  "updated_at": "2026-12-25T13:12:35Z",
   "branch": "research/porpoise-dolphins"
  },
  {
@@ -1076,7 +1188,7 @@
   "title": "[T-2820] Survey ships that met sperm whales met more of them 5 to 20 km away 2 to 8 times as often as 100 to 200 km away; one spread-out group could explain it",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T05:12:36Z",
+  "updated_at": "2026-12-25T13:12:25Z",
   "branch": "research/next-group"
  },
  {
@@ -1084,15 +1196,15 @@
   "title": "[T-2819] No sign that a killer whale family comes to a fishing ship after its usual companions (1.00 times as often, 0.71 to 1.40); a small rise stays open",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T03:33:28Z",
+  "updated_at": "2026-12-25T13:12:32Z",
   "branch": "research/ship-companions"
  },
  {
   "number": 2818,
-  "title": "Which \"no\" about a listener's next move can we believe? Ten tests on planted answers",
+  "title": "[T-2818] Which \"no\" about a listener's next move can we believe? Ten tests on planted answers",
   "author": "solucas1",
-  "draft": true,
-  "updated_at": "2026-12-25T03:41:09Z",
+  "draft": false,
+  "updated_at": "2026-12-25T12:55:50Z",
   "branch": "claude/project-thread-wpghb4"
  },
  {
@@ -1100,7 +1212,7 @@
   "title": "[T-2817] What tells a sperm whale's own next move? 148 pages on one",
   "author": "Danikanik",
   "draft": false,
-  "updated_at": "2026-12-25T07:38:11Z",
+  "updated_at": "2026-12-25T13:30:15Z",
   "branch": "research/own-move-guide"
  },
  {
@@ -1108,7 +1220,7 @@
   "title": "[T-2816] A program that lists whale calls need not lose the next whale's call: three finders lost at most about 1% from two seconds on",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T05:15:45Z",
+  "updated_at": "2026-12-25T13:12:21Z",
   "branch": "research/next-call"
  },
  {
@@ -1116,7 +1228,7 @@
   "title": "[T-2815] Tried on Java sparrows, four of our nine timing tests see links between birds that never met, and none passes every check",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T07:32:24Z",
+  "updated_at": "2026-12-25T13:10:52Z",
   "branch": "research/sparrow-control"
  },
  {
@@ -1124,7 +1236,7 @@
   "title": "[T-2814] The number of companions a hunting beaked whale hears does not foretell its next change of depth (planned test, sound known to reach it)",
   "author": "aliseychik",
   "draft": false,
-  "updated_at": "2026-12-25T01:48:43Z",
+  "updated_at": "2026-12-25T13:10:49Z",
   "branch": "research/heard-company"
  },
  {
@@ -1132,7 +1244,7 @@
   "title": "[T-2813] From 15 Hz on, last buzz does not open measurably slower in S429C non-Dominica (FAIL; T-2660 +3.8 inside CI, 10 Hz sensitivity & archive limits)",
   "author": "QuiltyVal",
   "draft": false,
-  "updated_at": "2026-12-25T10:51:10Z",
+  "updated_at": "2026-12-25T13:28:25Z",
   "branch": "research/last-buzz-opening"
  },
  {
@@ -1140,7 +1252,7 @@
   "title": "[T-2812] A moving source can match a surface return on four hydrophones",
   "author": "gulldan",
   "draft": false,
-  "updated_at": "2026-12-25T02:14:10Z",
+  "updated_at": "2026-12-25T11:40:32Z",
   "branch": "research/hidden-hydrophone"
  },
  {
@@ -1156,7 +1268,7 @@
   "title": "[NEW] Git shows the plan before the result in 281 of 303 listener studies, open and retired alike, but often by minutes",
   "author": "aliseychik",
   "draft": false,
-  "updated_at": "2026-12-25T01:48:57Z",
+  "updated_at": "2026-12-25T13:19:07Z",
   "branch": "research/plan-order"
  },
  {
@@ -1164,7 +1276,7 @@
   "title": "[T-2809] What do whales near each other do alike, and why? One page from 135: no page shows that one follows another (summary, no new result)",
   "author": "Danikanik",
   "draft": false,
-  "updated_at": "2026-12-25T01:57:53Z",
+  "updated_at": "2026-12-25T13:30:33Z",
   "branch": "research/together-guide"
  },
  {
@@ -1172,7 +1284,7 @@
   "title": "[T-2808] Judged by the sun, the Atlantic click table runs on universal time and the Hawaiian one 10 hours behind it; no published verdict changes",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T02:37:15Z",
+  "updated_at": "2026-12-25T13:10:46Z",
   "branch": "research/sun-clock"
  },
  {
@@ -1180,7 +1292,7 @@
   "title": "[T-2807] Pacific slope replication of T-2802 pre-sunrise silence: FAIL (curved step, no Gulf hole)",
   "author": "QuiltyVal",
   "draft": false,
-  "updated_at": "2026-12-25T10:53:33Z",
+  "updated_at": "2026-12-25T13:28:24Z",
   "branch": "research/pacific-sunrise"
  },
  {
@@ -1196,7 +1308,7 @@
   "title": "[T-2805] Is the comparison with chance fair, and could the test have seen an effect? One page from 214 (summary, no new result)",
   "author": "lari4",
   "draft": false,
-  "updated_at": "2026-12-25T02:28:27Z",
+  "updated_at": "2026-12-25T13:12:14Z",
   "branch": "research/method-guide"
  },
  {
@@ -1228,7 +1340,7 @@
   "title": "[T-2801] No sign that sperm whales stay away from a fishing ship for days after killer whales come (10% of notes missing, −3 to +22%). Only leaving after half of the visits is unlikely",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T03:57:58Z",
+  "updated_at": "2026-12-25T13:09:24Z",
   "branch": "research/fishing-ship-neighbours"
  },
  {
@@ -1236,7 +1348,7 @@
   "title": "[T-2800] Checked on a tag: the drift of an echo tells diving from rising",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-25T03:12:03Z",
+  "updated_at": "2026-12-25T13:09:59Z",
   "branch": "echo-direction"
  },
  {
@@ -1244,7 +1356,7 @@
   "title": "[T-2799] When a named sperm whale is photographed again off the Azores, the whale once beside it is there that day more often than one that was 8 km away, within weeks and years later",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T07:46:13Z",
+  "updated_at": "2026-12-25T13:09:20Z",
   "branch": "research/comes-back-too"
  },
  {
@@ -1252,7 +1364,7 @@
   "title": "[T-2798] With visitors moved to dates when nobody came, seven of our tests show no sizeable loss on average; the planned verdict is \"mixed\" because the gale test leaned the other way",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T03:40:53Z",
+  "updated_at": "2026-12-25T13:12:11Z",
   "branch": "research/nobody-came"
  },
  {
@@ -1260,7 +1372,7 @@
   "title": "[T-2797] Of four of our rules only one notices narwhals known to stop hunting near a ship, and not without one of the six whales",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T09:53:00Z",
+  "updated_at": "2026-12-25T13:09:16Z",
   "branch": "research/narwhal-control"
  },
  {
@@ -1276,23 +1388,15 @@
   "title": "[T-2795] One fixed reply delay fails across both faint sequences if the responder is within 40 m of a tag",
   "author": "gulldan",
   "draft": false,
-  "updated_at": "2026-12-25T05:04:20Z",
+  "updated_at": "2026-12-25T11:40:32Z",
   "branch": "research/drifting-arrival"
- },
- {
-  "number": 2794,
-  "title": "[T-2794] Porpoises could not test our two ship rules: after a single ship came they were heard 16% less in 2017, but not in 2018 and 2019",
-  "author": "NikitaZhidkov",
-  "draft": false,
-  "updated_at": "2026-12-25T09:51:29Z",
-  "branch": "research/porpoise-ships"
  },
  {
   "number": 2793,
   "title": "[NEW] Two Dominica tables write four recording days in two ways: do our results change when each day has one name? Plan before the run",
   "author": "NikitaZhidkov",
   "draft": true,
-  "updated_at": "2026-12-25T02:56:30Z",
+  "updated_at": "2026-12-25T13:09:29Z",
   "branch": "research/one-day-two-names"
  },
  {
@@ -1300,23 +1404,15 @@
   "title": "[T-2792] Two distant bowhead whales kept a steadier diving offset on the true day than on wrong days, but the planned yes is fragile and following is not shown",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T01:26:27Z",
+  "updated_at": "2026-12-25T11:39:24Z",
   "branch": "research/bowhead-step"
- },
- {
-  "number": 2791,
-  "title": "[T-2791] A humpback mother and her calf do not match single mouthfuls as strongly as two groups of minke whales did; a small or loose tie stays open",
-  "author": "NikitaZhidkov",
-  "draft": false,
-  "updated_at": "2026-12-25T02:10:54Z",
-  "branch": "research/calf-step"
  },
  {
   "number": 2790,
   "title": "[T-2790] No sign that two kinds of Pacific white-sided dolphins, told apart by their clicks, avoid each other from day to day",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T09:52:51Z",
+  "updated_at": "2026-12-25T13:07:59Z",
   "branch": "research/two-dialects"
  },
  {
@@ -1324,16 +1420,8 @@
   "title": "[T-2789] The 12% loss of sperm whale clicks seen after pilot whales in the Gulf does not repeat at 11 Atlantic recorders; a loss of up to about 5% stays open",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T01:56:40Z",
+  "updated_at": "2026-12-25T11:39:20Z",
   "branch": "research/pilot-whales-atlantic"
- },
- {
-  "number": 2788,
-  "title": "[T-2788] One male sperm whale is rarely read as two because it turned (frozen test, within minutes)",
-  "author": "abarsegov",
-  "draft": false,
-  "updated_at": "2026-12-25T04:22:14Z",
-  "branch": "claude/turned-whale"
  },
  {
   "number": 2787,
@@ -1348,7 +1436,7 @@
   "title": "[T01] Only one of two dives has a fast comparison within the same recording label",
   "author": "DenisKOMAROV",
   "draft": false,
-  "updated_at": "2026-12-25T00:51:43Z",
+  "updated_at": "2026-12-25T11:31:39Z",
   "branch": "research/t01-order-audit"
  },
  {
@@ -1356,7 +1444,7 @@
   "title": "[T-2785] Bryde's whales of the Panama Basin after a neighbour's call: planned test undecided; the call list had lost calls, and a gap after arrival is seen only after the score, in one group",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T01:42:23Z",
+  "updated_at": "2026-12-25T13:07:55Z",
   "branch": "research/panama-quiet"
  },
  {
@@ -1364,31 +1452,23 @@
   "title": "[T-2784] In the Alaskan sperm whale table the size class jumps at midnight UTC while the clicks do not, so it cannot time arrivals; the one page that used the table never read the classes",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T02:12:15Z",
+  "updated_at": "2026-12-25T11:39:16Z",
   "branch": "research/midnight-classes"
  },
  {
   "number": 2782,
-  "title": "[T-2782] Hunts of two sperm whales off Oregon do not end together the way the Gulf suggested",
+  "title": "[T-2782] Do hunts of two sperm whales off Oregon end together? Undecided",
   "author": "solucas1",
   "draft": false,
-  "updated_at": "2026-12-25T03:08:56Z",
+  "updated_at": "2026-12-25T12:54:00Z",
   "branch": "claude/project-thread-mpr2xh"
- },
- {
-  "number": 2781,
-  "title": "[T-2781] Not shown that a dolphin which is touched touches back: it gave the pair's next touch in 36 of 97 cases, 37.5 expected; a weak or very quick answer stays possible",
-  "author": "NikitaZhidkov",
-  "draft": false,
-  "updated_at": "2026-12-25T09:52:42Z",
-  "branch": "research/rub-back"
  },
  {
   "number": 2780,
   "title": "[T-2780] On the average day, boats over 100 km apart do not note the same sperm whale state more often than chance; whether the whales share it stays open",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T07:56:41Z",
+  "updated_at": "2026-12-25T13:07:52Z",
   "branch": "research/groups-apart"
  },
  {
@@ -1412,7 +1492,7 @@
   "title": "[T-2777] After pilot whales or false killer whales came, boats off the Azores did not meet sperm whales on a fifth fewer days than expected; a smaller loss (9% seen) is possible but not shown",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T07:56:59Z",
+  "updated_at": "2026-12-25T13:07:48Z",
   "branch": "research/azores-visitors"
  },
  {
@@ -1428,7 +1508,7 @@
   "title": "[T-2775] Three planned verdicts rest on a 95% band from a few redrawn days that is too narrow; the fourteen discoveries that use such a band keep theirs",
   "author": "Danikanik",
   "draft": false,
-  "updated_at": "2026-12-25T07:46:00Z",
+  "updated_at": "2026-12-25T13:26:37Z",
   "branch": "research/few-days"
  },
  {
@@ -1440,52 +1520,12 @@
   "branch": "research/gale-leave"
  },
  {
-  "number": 2773,
-  "title": "[T-2038] Correct how often the slow-click test would notice a silence",
-  "author": "DenisKOMAROV",
-  "draft": false,
-  "updated_at": "2026-12-25T04:59:26Z",
-  "branch": "research/slow-click-power"
- },
- {
-  "number": 2772,
-  "title": "[T-2772] Whalers met whales on 7% more days after talking to another ship than before, and why is open: a test of our method on people",
-  "author": "NikitaZhidkov",
-  "draft": false,
-  "updated_at": "2026-12-25T09:52:24Z",
-  "branch": "research/spoken-ships"
- },
- {
-  "number": 2771,
-  "title": "[T-2265] Correction: our kinds mixed listed types, so whether older codas add to the dive phase is open",
-  "author": "solucas1",
-  "draft": false,
-  "updated_at": "2026-12-25T01:55:47Z",
-  "branch": "claude/project-thread-p89lk4"
- },
- {
-  "number": 2770,
-  "title": "[T-2770] Averaged over their grounds, American whalers met sperm whales about as often all through the lunar month: a smooth swing above about 17% is excluded, one-day peaks and single seas (20 to 36%) stay open",
-  "author": "NikitaZhidkov",
-  "draft": false,
-  "updated_at": "2026-12-25T09:52:14Z",
-  "branch": "research/whalers-moon"
- },
- {
   "number": 2769,
   "title": "[T-2769] After pilot whale visits goose-beaked whales are heard in 24% fewer 5-minute pieces (15 to 33%), a planned yes; whether they react to the pilot whales is not settled",
   "author": "NikitaZhidkov",
   "draft": false,
   "updated_at": "2026-12-25T07:44:25Z",
   "branch": "research/quiet-for-pilot-whales"
- },
- {
-  "number": 2768,
-  "title": "[T-2768] No sign that sperm whales of one day off Dominica click at a similar pace, but trains this short cannot rule it out",
-  "author": "vectorvp",
-  "draft": false,
-  "updated_at": "2026-12-25T10:44:37Z",
-  "branch": "research/pace-dominica"
  },
  {
   "number": 2767,
@@ -1500,7 +1540,7 @@
   "title": "[T-2766] Rough satellite positions may have made part of the reunions counted in T-2418, but not the results of T-2496 and T-2551",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T01:37:35Z",
+  "updated_at": "2026-12-25T11:34:29Z",
   "branch": "research/tag-error"
  },
  {
@@ -1508,16 +1548,8 @@
   "title": "[T-2765] Penguin groups that have answered a played call are more often the next to swim to it, but three of four answers are not followed and no forecast is shown",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-24T23:51:10Z",
+  "updated_at": "2026-12-25T12:42:09Z",
   "branch": "research/penguin-answer"
- },
- {
-  "number": 2762,
-  "title": "[T-2762] Whole Watkins tapes hold too few clean openings to test W01 this way",
-  "author": "ponikarovskii",
-  "draft": false,
-  "updated_at": "2026-12-24T23:55:44Z",
-  "branch": "watkins-masters-plan"
  },
  {
   "number": 2761,
@@ -1528,27 +1560,11 @@
   "branch": "research/right-whale-replies"
  },
  {
-  "number": 2760,
-  "title": "[T-2760] While dolphins click, three in ten sperm whale entries go missing from a recorder's list, and minutes later they are back; the cause is not proved",
-  "author": "NikitaZhidkov",
-  "draft": false,
-  "updated_at": "2026-12-25T09:52:05Z",
-  "branch": "research/dolphin-masking"
- },
- {
-  "number": 2759,
-  "title": "[T-2759] A male sperm whale's slow clicks are not shown to say more about the end of his hunt than his silence does: 27 of 51 rows were followed by hunting, 31.5 expected (planned no, undecided once the returns are checked)",
-  "author": "NikitaZhidkov",
-  "draft": false,
-  "updated_at": "2026-12-25T01:26:19Z",
-  "branch": "research/slow-or-silent"
- },
- {
   "number": 2758,
   "title": "[T-2758] A lapwing's call before she leaves the nest foretells that her mate takes over, but he may already be standing beside it",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T09:12:29Z",
+  "updated_at": "2026-12-25T13:06:04Z",
   "branch": "research/relief-call"
  },
  {
@@ -1560,43 +1576,19 @@
   "branch": "research/boat-starts"
  },
  {
-  "number": 2756,
-  "title": "[T-2756] Once a whale's own calls are known, neither its dive nor another whale's call clearly helps to forecast its next type",
-  "author": "makifag",
-  "draft": false,
-  "updated_at": "2026-12-24T23:38:12Z",
-  "branch": "research/next-type-stage"
- },
- {
-  "number": 2755,
-  "title": "[T-2755] When a greylag goose calls to fly, the neighbour that answers usually goes along and the silent one usually stays; whether a louder call adds to that is undecided",
-  "author": "NikitaZhidkov",
-  "draft": false,
-  "updated_at": "2026-12-24T23:51:08Z",
-  "branch": "research/goose-answer"
- },
- {
   "number": 2754,
   "title": "[T-2754] Whether singing fin whales time their notes to each other is undecided, and the cause of a small link is unknown",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T01:21:04Z",
+  "updated_at": "2026-12-25T11:39:10Z",
   "branch": "research/fin-duet"
- },
- {
-  "number": 2753,
-  "title": "[T-2753] The echoes of the Azores tag ask for depths about 10% larger than its depth table",
-  "author": "crimeacs",
-  "draft": false,
-  "updated_at": "2026-12-25T03:12:01Z",
-  "branch": "azores-depth"
  },
  {
   "number": 2752,
   "title": "[T-2752] After pilot whales have passed a Gulf recorder, sperm whales do not click in a quarter fewer 5-minute pieces; a smaller loss (12% seen) is possible but not shown",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T07:57:16Z",
+  "updated_at": "2026-12-25T13:07:45Z",
   "branch": "research/pilot-whale-visits"
  },
  {
@@ -1608,28 +1600,12 @@
   "branch": "research/s299r-lombard-click-level"
  },
  {
-  "number": 2735,
-  "title": "[T-2565] Hunting sperm whales and air guns: a delay of 5 ms and a pause after one shot in 25 are ruled out too",
-  "author": "lemonleks",
-  "draft": false,
-  "updated_at": "2026-12-25T00:55:15Z",
-  "branch": "research/air-gun-limits"
- },
- {
   "number": 2730,
   "title": "[T-2730] Surface echoes later than 90 ms slip into click counts: about 0.7% of separate clicks in busy Gulf stretches",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-25T03:11:59Z",
+  "updated_at": "2026-12-25T13:09:57Z",
   "branch": "echo-lines"
- },
- {
-  "number": 2728,
-  "title": "[T-2728] Two reply controls can miss the same caller pattern. Check which cues can move under both",
-  "author": "weals-theater",
-  "draft": false,
-  "updated_at": "2026-12-25T05:37:23Z",
-  "branch": "research/joint-cue-controls-24dec-bd82"
  },
  {
   "number": 2727,
@@ -1640,22 +1616,6 @@
   "branch": "gulf-beats"
  },
  {
-  "number": 2725,
-  "title": "[T-2725] The shared course at Blake Escarpment comes back from sound with separate code; not shown to be more than the hour of the day",
-  "author": "solucas1",
-  "draft": false,
-  "updated_at": "2026-12-25T01:32:47Z",
-  "branch": "claude/project-thread-ca2qw5"
- },
- {
-  "number": 2723,
-  "title": "[T-93] Record-date correction: the @YevgeniyMovsesov recount of #2127 was posted 2026-12-23 UTC",
-  "author": "stghoul",
-  "draft": false,
-  "updated_at": "2026-12-24T20:31:50Z",
-  "branch": "bionic/t93-record-date-fix"
- },
- {
   "number": 2718,
   "title": "[T-2718] Eight of ten hunting findings hold when a stay of several days has one vote, two end on the line",
   "author": "cheack",
@@ -1664,19 +1624,11 @@
   "branch": "research/days-in-a-row"
  },
  {
-  "number": 2716,
-  "title": "[T-2716] When two days carry half the weight, our 95% intervals hold the truth in 83 to 93% of cases; one planned interval then reaches zero",
-  "author": "cheack",
-  "draft": false,
-  "updated_at": "2026-12-25T10:47:46Z",
-  "branch": "research/day-intervals"
- },
- {
   "number": 2706,
   "title": "[T-2706] No sign that sperm whales click a fifth less in the hour after a ship has passed",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T07:57:41Z",
+  "updated_at": "2026-12-25T13:06:08Z",
   "branch": "research/ship-passes"
  },
  {
@@ -1686,14 +1638,6 @@
   "draft": false,
   "updated_at": "2026-12-25T04:39:09Z",
   "branch": "claude/repeated-recordings"
- },
- {
-  "number": 2697,
-  "title": "[W01] Two Dominica calls are counted twice: 69 of 72 with each call once",
-  "author": "maksim201242",
-  "draft": false,
-  "updated_at": "2026-12-25T00:49:27Z",
-  "branch": "w01-second-view"
  },
  {
   "number": 2695,
@@ -1708,15 +1652,15 @@
   "title": "[T-2690] Repair 3 malformed rows in theories/current/README.md",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-25T03:53:25Z",
+  "updated_at": "2026-12-25T12:36:25Z",
   "branch": "fix/current-index-rows"
  },
  {
   "number": 2651,
-  "title": "[T-2651] Loudness mirror: one outlier, 28 ties, no later transfer",
+  "title": "[T-2651] Loudness mirror: saturated score leaves accommodation unresolved",
   "author": "siriusfreak",
   "draft": false,
-  "updated_at": "2026-12-24T14:21:01Z",
+  "updated_at": "2026-12-25T12:08:13Z",
   "branch": "research/loudness-mirror"
  },
  {
@@ -1736,27 +1680,11 @@
   "branch": "feat/independent-reception"
  },
  {
-  "number": 2642,
-  "title": "[T-2642] After another whale's coda, sperm whales in a conversation do not dive twice as often (at most 0.7 times), but for a silent listener even a strong answer could still hide",
-  "author": "NikitaZhidkov",
-  "draft": false,
-  "updated_at": "2026-12-25T07:43:47Z",
-  "branch": "research/largest-hidden-effect"
- },
- {
-  "number": 2641,
-  "title": "[T-2641] IPI mirror is underpowered: 30 sequences on two dates, none later",
-  "author": "siriusfreak",
-  "draft": false,
-  "updated_at": "2026-12-24T18:57:03Z",
-  "branch": "research/ipi-mirror"
- },
- {
   "number": 2634,
   "title": "[T-2634] Gulf SHRU & Atlantic dense BLE click-pace listener test (corrected m+1/b+1: Gulf INCONCLUSIVE, Atlantic FAIL)",
   "author": "QuiltyVal",
   "draft": false,
-  "updated_at": "2026-12-25T01:19:11Z",
+  "updated_at": "2026-12-25T11:39:06Z",
   "branch": "research/shru-pace-vertical"
  },
  {
@@ -1884,7 +1812,7 @@
   "title": "[T03] A predictable call was not shorter (−1.22%, −2.98%); carry-over of an unexpectedly long call is undecided (+3.96%, −6.38%)",
   "author": "danissimov",
   "draft": false,
-  "updated_at": "2026-12-25T01:32:13Z",
+  "updated_at": "2026-12-25T11:39:02Z",
   "branch": "research/context-continuation"
  },
  {
@@ -2028,7 +1956,7 @@
   "title": "[T-2388] A second look inside the Gulf of Maine: whales share a click pace there too, and their common course is less sure than we said (three overlooked recorders, frozen plans)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-24T20:28:23Z",
+  "updated_at": "2026-12-25T13:01:43Z",
   "branch": "claude/gulf-again"
  },
  {
@@ -2044,7 +1972,7 @@
   "title": "[T-2370] The shared depth of hunting whales is not one echo counted for two: pairs too far apart in direction to borrow one are alike too (+0.19, 0.03 to 0.42), mostly on two days",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T07:43:35Z",
+  "updated_at": "2026-12-25T11:56:01Z",
   "branch": "research/one-echo-two-whales"
  },
  {
@@ -2142,14 +2070,6 @@
   "draft": false,
   "updated_at": "2026-12-24T18:29:36Z",
   "branch": "w2h/261223-977f15ab/18"
- },
- {
-  "number": 2311,
-  "title": "[T-2311] Whales an hour apart may swim alike a little: clear only with both places together (two frozen tests, rule too easy)",
-  "author": "abarsegov",
-  "draft": false,
-  "updated_at": "2026-12-25T04:35:52Z",
-  "branch": "claude/own-course"
  },
  {
   "number": 2308,
@@ -2272,14 +2192,6 @@
   "branch": "claude/pace-by-day"
  },
  {
-  "number": 2272,
-  "title": "[T-2272] Two faults in our ranges: four merged pages scored again, no planned verdict changes",
-  "author": "abarsegov",
-  "draft": false,
-  "updated_at": "2026-12-25T04:34:42Z",
-  "branch": "claude/range-fix"
- },
- {
   "number": 2268,
   "title": "[T-2268] A half-second shift changed recovery of 530 Remote and 152 S04 marks",
   "author": "alitsvin",
@@ -2366,14 +2278,6 @@
   "draft": false,
   "updated_at": "2026-12-24T11:27:51Z",
   "branch": "id-phasetransfer"
- },
- {
-  "number": 2158,
-  "title": "[T-2158] Whales that swim opposite ways hunt at a common depth too (frozen test, one site)",
-  "author": "abarsegov",
-  "draft": false,
-  "updated_at": "2026-12-25T00:21:15Z",
-  "branch": "claude/opposite-ways"
  },
  {
   "number": 2157,
@@ -2548,7 +2452,7 @@
   "title": "[T-1931] Tagged companions change course and speed in the same hour; of 14 planned tests of order or sound one passed, in one pair, possibly an artefact: 19 tests with one summary page",
   "author": "Danikanik",
   "draft": false,
-  "updated_at": "2026-12-24T13:21:01Z",
+  "updated_at": "2026-12-25T13:27:49Z",
   "branch": "research/two-companions"
  },
  {
@@ -3100,7 +3004,7 @@
   "title": "[T02] Two fixed directions fit 99 of 102 California histories with at most a slow receiver turn",
   "author": "GusevV1987",
   "draft": false,
-  "updated_at": "2026-12-25T09:54:05Z",
+  "updated_at": "2026-12-25T13:07:41Z",
   "branch": "fixed-directions"
  },
  {
@@ -3108,7 +3012,7 @@
   "title": "[T02] Moving all 240 Guadeloupe file cuts left no 10–100 ms timing forecast",
   "author": "GusevV1987",
   "draft": false,
-  "updated_at": "2026-12-25T09:54:06Z",
+  "updated_at": "2026-12-25T13:06:00Z",
   "branch": "guadeloupe-cuts"
  },
  {
@@ -3212,7 +3116,7 @@
   "title": "[T02] Repeating the last gap had a lower average error than the two-path forecast, but was closer in only 55 of 102 California returns",
   "author": "GusevV1987",
   "draft": false,
-  "updated_at": "2026-12-25T09:55:19Z",
+  "updated_at": "2026-12-25T13:07:37Z",
   "branch": "cces-pace"
  },
  {

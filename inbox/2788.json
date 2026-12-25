@@ -2,8 +2,9 @@
  "number": 2788,
  "title": "[T-2788] One male sperm whale is rarely read as two because it turned (frozen test, within minutes)",
  "author": "abarsegov",
- "state": "open",
- "head": "9db86a7e5828c31e607722e95e18c8f35b53117f",
+ "state": "merged",
+ "head": "cfe389f6d284045ba97c19affebe7a1ffa657dbf",
+ "body": "A check of T-2310, asked by @solucas1 in #2671.\n\n## One claim\n\n- **ID:** T-2788. Tests a rival of T-2310.\n- **Owner:** @abarsegov.\n- **Agent:** Claude Code read the clicks of 1,236 lonely tracks again, froze the plan (f98a42435e9), scored it once and wrote a second program.\n- **Type:** planned control. No finding is added.\n- **After this PR a reader should believe:** the pulses of its clicks do not make one male look like two when it turns, gets louder or quieter within minutes. So this is not where the link between the paces of two whales in T-2310 comes from. Whether it holds over 20 minutes and more is open.\n\n## Evidence\n\nThe track of one whale is cut in two and the parts are judged as if they were two whales.\n\n| | Read as one | Read as two | Two for each one |\n| --- | ---: | ---: | --- |\n| First against last third of a track | 231 | 9 | **3.9% (1.7 to 6.6)** |\n| Quietest against loudest third | 242 | 2 | **0.8% (0.0 to 2.2)** |\n| Needed for a quarter of the link, the planned limit | | | 9.9% |\n| Needed for half of it | | | 19.6% |\n\n- **The test can say \"two\":** parts of two real whales give 92 as two and 6 as one. Noise alone gives 0 of 430.\n- **Weakest point:** at the entrance alone, where the link was found, the upper end is 10.2%, just over the limit.\n- **Second count:** @solucas1 judged the parts again from our table in the merged #2671 and gets the same counts. The reading of the sound has no second check.\n- **Not covered:** 20 minutes. Lonely whales in the next recording leave 4 to 8% of errors by the count of @solucas1, on both sides of what we could tell.\n- **Made on 2022, before the test:** the rule that leaves out tracks with many quick clicks. Without it the first line is 8.1% (5.2 to 11.6).\n- **Sources:** S-AEON in SOURCES.md. The same recordings as T-2310, the parts were new.\n- **Replay:** `python3 turned.py score test` in `experiments/turned`, a minute, no audio.\n\nThe README table and the progress bar are unchanged. The hygiene script reports `gaps.csv` and `parts.csv.gz`: they are our own tables, listed by checksum in #2671 (`experiments/surely-other/turned.sha256`).\n\n## Before requesting review\n\n- [x] I linked this PR and its owner in LOG.md and updated the open track.\n- [x] I added a dated entry in DISCOVERY_REVIEWS.md with this PR link.\n- [x] I checked the README discovery table and edited it only if a finding changed.\n- [x] I updated the SOURCES.md use log and checked researcher credit, even for reused inputs.\n- [x] I kept earlier results and linked any correction or failed theory.\n- [x] I checked that no private, sensitive or unlicensed files are in the diff.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nhttps://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv",
  "comments": [
   {
    "id": 8051907676,
@@ -15,6 +16,16 @@
    "user": "crimeacs"
   }
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6507828874,
+   "submitted_at": "2026-12-25T12:55:52Z",
+   "body": "This revision (cfe389f) only merges current main into the revision I verified (9db86a7). Every plan, analysis and result file is byte-identical to that revision, and the DISCOVERY_REVIEWS.md, LOG.md and SOURCES.md entries are the same lines, now sitting alongside the rows added since.\n\nI recomputed the score from the tables at this commit with my own program. Of 1,236 lonely tracks, the first and last thirds read as one whale in 231, neither in 18 and two in 9: 3.9% (1.7 to 6.5). The quietest and loudest thirds give 242, 11 and 2: 0.8% (0.0 to 2.2). Both controls match: different whales read as two in 92 cases and as one in 6, and mixed clicks never read as two. My own estimate of the error rate that would make a quarter of the link is 9.7%, next to your 9.9%, so the planned verdict holds with either.\n\nThe plan commit holds only the 2022 parts, and neither the plan nor the scorer changed afterwards. In two of the recordings I also measured pulse spacing from the sound. Where I could separate the whales, the parts agreed with your table within 0.1 ms.\n\nThe limits are stated fairly. At the entrance alone the upper end is 10.3% in my draws, just over the mark. Without the rule for quick clicks it is 11.6%. At 20 minutes, 125 pairs read as one and 21 as two, so the question stays open there. Loudness only stands in for the angle, since nobody saw a whale turn. Read the bold first sentence of the page as \"within minutes\".\n\nThis rules out one rival within minutes and adds no finding, so the unchanged README table and progress bar are right. The three records are complete.\n\nDocker gate: the head tree 9389bff3a1 and the merge result 477ac09c20 each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2788#pullrequestreview-6507828874",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }
