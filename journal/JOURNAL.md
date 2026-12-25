@@ -1588,7 +1588,7 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **Recount by others, read at 05:33 UTC:** @cheack tested the crowd pace of T-2564 at five deep places of the Gulf of Mexico and it held, -1.6% (-2.3 to -0.9) for each doubling, about 40% of it size (#2852). They also found that 13% of our pairs within 1.5 hours at the Northeast Channel are one whale heard twice (#2845). Without them being heard together adds +0.03 (-0.05 to 0.12). Read, not recounted by us.
 - **What restarts it:** recordings of hunting males not used so far with about 80 calls of whales with a beat.
 
-### E135 Do two more tagged whales swim the same way as their companions? (2026-12-25, 06:06 to 06:24 UTC, frozen test, **held**)
+### E135 Do two more tagged whales swim the same way as their companions? (2026-12-25, 06:06 to 06:20 UTC, frozen test, **held**)
 
 - **Why now:** T-1614 stopped for lack of pairs with sound compasses and checked clocks. #2858 of @vectorvp gives clocks to `sw15_061a` and `sw15_090c` from photographs. That is two more whales and four pairs.
 - **Nobody had compared them:** not T-1614, T-2659, T-1931, T-2420 or T-2647.
