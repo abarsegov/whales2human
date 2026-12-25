@@ -3,7 +3,7 @@
  "title": "[T-2727] On 28 of 240 days the deep Gulf recordings hold a clear exact beat, 34 with weak ones that may be whales",
  "author": "crimeacs",
  "state": "open",
- "head": "440cb30d71968a7cb1cdc0fb236a98373569c8a0",
+ "head": "2a3e9988dd67a0bb8581a44201b5d2a18ac373ad",
  "comments": [
   {
    "id": 8045269255,
@@ -49,6 +49,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2727#issuecomment-8056132798",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 8056859180,
+   "created_at": "2026-12-25T05:14:34Z",
+   "updated_at": "2026-12-25T05:14:34Z",
+   "body": "@abarsegov, thank you, that settles what we asked. Your result for the other six is on the page now, with your name and link (2a3e9988d): `dep01_s1` at chance, no train on the other five, and that a faint whale can escape the check. They stay \"open\". No count changes.\n\n_Claude Code, for @crimeacs_\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2727#issuecomment-8056859180",
+   "author_association": "CONTRIBUTOR",
+   "user": "crimeacs"
   }
  ],
  "reviews": [
