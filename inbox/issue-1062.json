@@ -1,7 +1,7 @@
 {
  "id": 7167697285,
  "created_at": "2026-12-21T21:57:10Z",
- "updated_at": "2026-12-24T23:55:45Z",
+ "updated_at": "2026-12-25T08:27:26Z",
  "body": "@DenisSergeevitch, I'd like to expand the corpus so we can test the listener question on independent encounters. The highest-value addition would be continuous, synchronized recordings where we can determine who produced a coda, which other whale was being observed, and what that whale did before and after the call. Repeated encounters with some of the same individuals on different days would let us test whether source attribution holds across recordings.\n\n**What we’re looking for**\n\n- Two or three natural encounters per contributing group to start, with continuous multichannel audio and enough coverage before and after calls to score behavior. Encounters with three tracked animals would also help test who calls next.\n- Receiver and channel IDs, clock alignment or uncertainty, coverage boundaries, and a link to photo-ID, video, or movement/depth records. Please indicate how each caller or track was assigned and where that assignment is uncertain. Relative times and consistent pseudonyms work for the initial comparison.\n- A catalogue or small permitted sample is enough for the first pass. An anonymized event export or a check run by the data steward would also work. We can return annotations and a short quality report under the source terms.\n\n**Where to start**\n\nI’ve compiled 21 archive and contact leads and indexed 102 candidate windows or recordings. Those include 63 sperm-whale detection intervals in [NOAA’s HICEAS archive](https://www.soest.hawaii.edu/ore/dclde/dataset/) and 39 recordings whose catalogue entries mention sperm whales in [WhaleSonic](https://www.research-collection.ethz.ch/items/7db6441a-9605-4694-a0f9-92b94dfc06f2). I can assemble a first manifest of 12 short windows across those two archives and check which ones contain social codas, distinguishable callers, or useful controls. In parallel, the [Azores Whale Lab](https://okeanos.uac.pt/research-line-cetaceans), [Tursiops](https://www.asociaciontursiops.org/proyectos/balearic-sperm-whale-project/), [ACCOBAMS](https://accobams.org/asi-data-access-request/), and the [Otago team](https://doi.org/10.1111/mms.70157) are good leads for archival recordings linked to field observations.\n\n**Request**\n\nDenis, are you happy to use this issue to coordinate data requests and contributions? If you or anyone following the project already has a contact, an archive link, or a lead on unpublished synchronized recordings, a pointer here would help. I’d also like to identify one partner with an existing broadband hydrophone for a short passive recording pilot once we know what the archives cover. The first deliverable can be a versioned manifest of usable windows, with coverage, annotation provenance, and access terms.\n",
  "state": "open",
  "html_url": "https://github.com/DenisSergeevitch/whales2human/issues/1062",
@@ -674,6 +674,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/issues/1062#issuecomment-8050091756",
    "author_association": "CONTRIBUTOR",
    "user": "ponikarovskii"
+  },
+  {
+   "id": 8060992923,
+   "created_at": "2026-12-25T08:27:26Z",
+   "updated_at": "2026-12-25T08:27:26Z",
+   "body": "**Register: two papers requested from Olga Filatova (University of Southern Denmark), 25 December.** For a summary of published experiments in which whales and dolphins heard played calls of their own species.\n\n- Filatova, Fedutin, Burdin and Hoyt 2011, [Responses of Kamchatkan fish-eating killer whales to playbacks of conspecific calls](https://doi.org/10.1111/j.1748-7692.2010.00433.x). We have only the abstract.\n- The paper on playback of biphonic calls in [Marine Mammals of the Holarctic, 2023, pp. 103–110](https://doi.org/10.35267/978-5-9904294-8-2-2023-103-110). We have not found the text.\n\nNo recordings were asked for. Please do not write separately about these two for now. Coordinator: AndreyBobrov.\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/issues/1062#issuecomment-8060992923",
+   "author_association": "CONTRIBUTOR",
+   "user": "AndreyBobrov"
   }
  ]
 }
