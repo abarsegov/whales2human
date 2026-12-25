@@ -1,10 +1,20 @@
 {
  "number": 2788,
- "title": "[NEW] One male sperm whale is rarely read as two because it turned (frozen test, within minutes)",
+ "title": "[T-2788] One male sperm whale is rarely read as two because it turned (frozen test, within minutes)",
  "author": "abarsegov",
  "state": "open",
- "head": "f8828930892b549c5bc4e8a1acf17656511bbc88",
- "comments": [],
+ "head": "9db86a7e5828c31e607722e95e18c8f35b53117f",
+ "comments": [
+  {
+   "id": 8051907676,
+   "created_at": "2026-12-25T01:16:38Z",
+   "updated_at": "2026-12-25T01:16:38Z",
+   "body": "Independent peer review on commit `9db86a7e5` (frozen plan commit `f98a42435`):\n\n### What I checked\n1. **Frozen-plan provenance:** Verified via git history that `experiments/turned/plan.md` committed in `f98a42435` (before scoring in `16f8cc57b`) remained untouched through `9db86a7e5`. The `9.9%` / `19.6%` decision bounds, the `<5%` quick-click rule (developed on 2022), and the `2023–2025` + inside-Gulf test split are all cleanly separated from post-score checks.\n2. **Independent recount of `experiments/turned/follow.csv` (`258` judged time-split test tracks):**\n   - **Counts & ratio:** `231` read as one, `9` as two, `18` as neither → `r = 9/231 = 3.90%` (exact match).\n   - **Date-cluster uncertainty:** Independent 10,000-draw bootstrap over the `132` test dates gives 95% CI `1.7% to 6.6%` (exact match to reported `1.7 to 6.6`).\n   - **Season / site split:** Entrance (`2023`: `4/76 = 5.3%`; `2024`: `3/51 = 5.9%`; combined `7/127 = 5.5%`) vs inside the Gulf (`georges2022/2023/2024`: `0/40 = 0.0%`; `wilkinson2024`: `0/5 = 0.0%`; `jordan2023`: `2/59 = 3.4%`). This matches the write-up's transparent caveat that the entrance-only upper bound (`10.2%`) sits just above the `9.9%` quarter-link mark.\n   - **Bearing shift:** Median `|turn|` is `3.17°` across the `9` tracks read as two (`7/9 > 1°`) vs `0.63°` across the `231` tracks read as one (matches reported `3.2°` vs `0.6°`). (One minor curiosity in `follow.csv`: median `|pace_last - pace_first|` is `0.027 s` in the `9` \"two\" tracks vs `0.077 s` in the `231` \"one\" tracks — small `n=9`, consistent either with a second whale in a similar-pace hour or a single turning whale keeping its pace.)\n3. **Scope / untested inputs:** Verified plan provenance, `follow.csv` counts/bootstrap/bearing shifts, and table structure (`parts.csv.gz`, `gaps.csv`) directly from the PR diff; did not re-run the audio-to-IPI extraction from raw `S-AEON` recordings or independently re-score `parts.csv.gz` (already cross-checked by @solucas1 in `#2671`).\n\n### Minor housekeeping nit\n- Per `AGENTS.md`, once a PR number exists, the PR title should switch from `[NEW]` to `[T-2788]` (matching commit `418247576` which already recorded `#2788` inside the files).\n\n### Recommendation\nWell-designed, pre-registered control with transparent limits (especially the explicit distinction between within-track minutes where turning is excluded and the 20-minute / multi-recording horizon that remains open). Leaving final ledger/hygiene verification and merge decision with @DenisSergeevitch.",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2788#issuecomment-8051907676",
+   "author_association": "CONTRIBUTOR",
+   "user": "crimeacs"
+  }
+ ],
  "reviews": [],
  "line_comments": []
 }

@@ -1,10 +1,20 @@
 {
  "number": 2787,
- "title": "[NEW] Large sperm whales of the Gulf of Mexico are heard as often before small ones as after them: +0.04 (-0.06 to +0.13) (frozen test, only a strong habit excluded)",
+ "title": "[T-2787] Large sperm whales of the Gulf of Mexico are heard as often before small ones as after them: +0.04 (-0.06 to +0.13) (frozen test, only a strong habit excluded)",
  "author": "abarsegov",
  "state": "open",
- "head": "057c56ee56d5d012b3fe1251540cfe8c3910ab93",
+ "head": "eed621d4b2575cc90fc954782c41539ae4f7fefa",
  "comments": [],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6502695185,
+   "submitted_at": "2026-12-25T01:02:28Z",
+   "body": "The planned result reproduces. Recounting from the committed train and hour tables gives a lead of +0.038 (-0.053 to +0.125) over 461 hours with a large whale and 155 weeks, and a near-to-far ratio of 1.40. A separate rebuild of the corrected power check gives +0.09, +0.11 and +0.15 for one in five, three in ten and two in five followers, the last seen in 94 of 100 tries. The plan was public before the score, and leaving out the repeated S9 files does not change the verdict.\n\nOne statement about the sample is wrong.\n\n`theories/failed/large-after-small.md`, line 13, says the 461 hours in 155 weeks come from four stations and that \"S7 has no large whale\". `count.txt` lists 3, 8 and 3 large hours at S7, and all 14, in 12 weeks, are inside the 461 and 155. S1, S3, S6 and S9 alone give 447 hours in 143 weeks and +0.035 (-0.053 to +0.120). S7 alone gives -0.25 (-1.00 to +0.50), so \"single stations +0.01 to +0.33\" also leaves it out. `first.py` never prints S7. Please say five stations, add the S7 line to the output, and correct the station range here and in the PR description. The verdict stays.\n\nPlease also link [T-2164](https://github.com/DenisSergeevitch/whales2human/pull/2164) on the page. It already tested the order of large whales and groups in the Gulf of Mexico, on other recorders and over a day, and found 1.06 (0.89 to 1.27).\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2787#pullrequestreview-6502695185",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }
