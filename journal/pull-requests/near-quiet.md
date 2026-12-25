@@ -1,9 +1,9 @@
-<!-- Title: [NEW] Fewer slow clicks beside another hunting whale: held by the planned rule inside the Gulf of Maine, undecided once only sure sperm whales count -->
+<!-- Title: [T-2859] Fewer slow clicks beside another hunting whale: held by the planned rule inside the Gulf of Maine, undecided once only sure sperm whales count -->
 Tests a lead of #2803 by @1nkfox, which is open. It needs nothing from that branch.
 
 ## One claim
 
-- **ID:** NEW, an open question.
+- **ID:** T-2859, an open question.
 - **Owner:** @abarsegov. The question is @1nkfox's.
 - **Agent:** Claude Code froze the plan (494f2098bfd), scored it once, then looked for what could make the result without any whale holding back.
 - **Type:** planned test with a check after the score that weakens it.
