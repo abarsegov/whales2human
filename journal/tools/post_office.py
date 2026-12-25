@@ -7,6 +7,7 @@ Run inside any clone of abarsegov/whales2human with a signed-in `gh`. No checkou
 Out: opens the pull requests marked "to open" and posts the texts of journal/comments/ that are not out yet.
 In:  saves the discussion of every pull request we take part in to branch claude/inbox, one JSON file each. Also issue #1062, which
      AGENTS.md asks us to read before we choose a question, and the titles of all open pull requests, so that we do not repeat work.
+GitHub is asked only about what has changed since the last complete run, and about everything once a day. `--all` asks about everything now.
 It never merges, never deletes and pushes to claude/inbox only."""
 import json
 import os
@@ -14,6 +15,8 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
+from datetime import datetime, timedelta, timezone
 
 UP, FORK, OWNER = "DenisSergeevitch/whales2human", "abarsegov/whales2human", "abarsegov"
 JOURNAL, INBOX = "claude/awesome-bardeen-nn9g78", "claude/inbox"
@@ -21,6 +24,7 @@ MARK = re.compile(r"\A<!-- w2h-queue: (\S+)(?: reply-to=(\d+))? -->")
 WATCH = 1062                # data requests and ongoing research
 MOST = 5                    # comments per run
 DRY = "--dry" in sys.argv
+CHANGED = None              # number: issue or pull request changed since the last complete run. None: ask about everything
 
 
 def run(*a, text=None, env=None, check=True):
@@ -30,10 +34,25 @@ def run(*a, text=None, env=None, check=True):
     return r.stdout if r.returncode == 0 else None
 
 
+def read(path):
+    """one answer of GitHub, asked up to four times when it is slow or fails"""
+    for wait in (5, 20, 60, None):
+        try:
+            r = subprocess.run(("gh", "api", path), capture_output=True, text=True, encoding="utf-8", timeout=120)
+            if r.returncode == 0:
+                return json.loads(r.stdout)
+            why = r.stderr.strip()
+        except subprocess.TimeoutExpired:
+            why = "no answer in two minutes"
+        if wait is None or "HTTP 404" in why:
+            raise SystemExit(f"gh api {path} failed\n{why}")
+        time.sleep(wait)
+
+
 def get(path):
     out = []
     for page in range(1, 30):
-        part = json.loads(run("gh", "api", f"{path}{'&' if '?' in path else '?'}per_page=100&page={page}"))
+        part = read(f"{path}{'&' if '?' in path else '?'}per_page=100&page={page}")
         out += part
         if len(part) < 100:
             break
@@ -62,6 +81,11 @@ def pull_requests():
         branch, text = m.group(1), show("journal/" + m.group(2))
         title = re.match(r"<!--\s*Title:\s*(.*?)\s*-->\s*", text, re.S)
         body = text[title.end():].strip()
+        number = re.match(r"\| \[#(\d+)\]", row)
+        old = kept(int(number.group(1))) if number else None
+        if old and (old["state"] != "open" or (old["title"], old["body"]) == (title.group(1), body)):
+            ours.append(old["number"])
+            continue
         found = get(f"repos/{UP}/pulls?head={OWNER}:{branch}&state=all")
         if found:
             ours.append(found[0]["number"])
@@ -70,6 +94,7 @@ def pull_requests():
                 print(f"update title and text of #{found[0]['number']}")
                 if not DRY:
                     send("PATCH", f"repos/{UP}/pulls/{found[0]['number']}", title=title.group(1), body=body)
+                    discussion(found[0]["number"], fresh=True)
         elif row.startswith("| to open"):
             print(f"open {branch}: {title.group(1)}")
             if not DRY:
@@ -84,21 +109,55 @@ def short(items):
     return [dict({k: x[k] for k in keep if x.get(k) is not None}, user=(x.get("user") or {}).get("login")) for x in items]
 
 
+def stored(name):
+    """a file of the inbox branch as it is on GitHub"""
+    text = run("git", "show", f"origin/{INBOX}:inbox/{name}.json", check=False)
+    return json.loads(text) if text else None
+
+
+def kept(n):
+    """the stored discussion, if nothing has changed there since"""
+    old = stored(n) if CHANGED is not None and n not in CHANGED else None
+    return old if old and "body" in old else None
+
+
 def board():
     """what others work on and ask for"""
-    issue = json.loads(run("gh", "api", f"repos/{UP}/issues/{WATCH}"))
+    issue, pulls = stored(f"issue-{WATCH}"), stored("open-pulls")
+    if CHANGED is not None and issue and pulls:
+        if WATCH in CHANGED:
+            issue = asked()
+        now = {p["number"]: p for p in pulls}
+        for n, x in CHANGED.items():
+            if "pull_request" in x:
+                old = now.pop(n, {})
+                if x["state"] == "open":
+                    now[n] = dict(number=n, title=x["title"], author=x["user"]["login"], draft=x.get("draft"), updated_at=x.get("updated_at"), branch=old.get("branch"))
+        return {f"issue-{WATCH}": issue, "open-pulls": [now[n] for n in sorted(now, reverse=True)]}
     pulls = [dict(number=p["number"], title=p["title"], author=p["user"]["login"], draft=p.get("draft"), updated_at=p.get("updated_at"),
                   branch=p["head"]["ref"]) for p in get(f"repos/{UP}/pulls?state=open")]
-    return {f"issue-{WATCH}": dict(short([issue])[0], title=issue["title"], comments=short(get(f"repos/{UP}/issues/{WATCH}/comments"))),
-            "open-pulls": pulls}
+    return {f"issue-{WATCH}": asked(), "open-pulls": pulls}
 
 
-def discussion(n):
-    p = json.loads(run("gh", "api", f"repos/{UP}/pulls/{n}"))
-    return dict(number=n, title=p["title"], author=p["user"]["login"], state="merged" if p["merged_at"] else p["state"],
-                head=p["head"]["sha"],
-                comments=short(get(f"repos/{UP}/issues/{n}/comments")), reviews=short(get(f"repos/{UP}/pulls/{n}/reviews")),
-                line_comments=short(get(f"repos/{UP}/pulls/{n}/comments")))
+def asked():
+    issue = read(f"repos/{UP}/issues/{WATCH}")
+    return dict(short([issue])[0], title=issue["title"], comments=short(get(f"repos/{UP}/issues/{WATCH}/comments")))
+
+
+FRESH = {}
+
+
+def discussion(n, fresh=False):
+    old = None if fresh or n in FRESH else kept(n)
+    if old:
+        return old
+    if fresh or n not in FRESH:
+        p = read(f"repos/{UP}/pulls/{n}")
+        FRESH[n] = dict(number=n, title=p["title"], author=p["user"]["login"], state="merged" if p["merged_at"] else p["state"],
+                        head=p["head"]["sha"], body=(p.get("body") or "").replace("\r\n", "\n").strip(),
+                        comments=short(get(f"repos/{UP}/issues/{n}/comments")), reviews=short(get(f"repos/{UP}/pulls/{n}/reviews")),
+                        line_comments=short(get(f"repos/{UP}/pulls/{n}/comments")))
+    return FRESH[n]
 
 
 def post(talks):
@@ -110,7 +169,8 @@ def post(talks):
         if not n or not m:
             continue
         n = int(n.group(1))
-        talks.setdefault(n, discussion(n))
+        if n not in talks:
+            talks[n] = discussion(n)
         out = [x for k in ("comments", "line_comments") for x in talks[n][k] if (x["body"] or "").startswith(f"<!-- w2h-queue: {m.group(1)}")]
         if out:
             continue
@@ -124,7 +184,7 @@ def post(talks):
         if not DRY:
             where = f"pulls/{n}/comments/{line}/replies" if line else f"issues/{n}/comments"
             print("  ", send("POST", f"repos/{UP}/{where}", body=text.strip())["html_url"])
-            talks[n] = discussion(n)
+            talks[n] = discussion(n, fresh=True)
 
 
 def save(talks, more):
@@ -147,14 +207,33 @@ def save(talks, more):
         run("git", "push", "-q", "origin", f"{commit}:refs/heads/{INBOX}")
 
 
+def changed(start):
+    """what has changed since the last complete run in this clone, and when everything was asked for last"""
+    try:
+        last = json.load(open(run("git", "rev-parse", "--git-path", "w2h-last-pass").strip()))
+    except (OSError, ValueError):
+        return None, start.isoformat()
+    if "--all" in sys.argv or start - datetime.fromisoformat(last["all"]) > timedelta(hours=24):
+        return None, start.isoformat()
+    since = (datetime.fromisoformat(last["run"]) - timedelta(minutes=5)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    return {x["number"]: x for x in get(f"repos/{UP}/issues?state=all&since={since}")}, last["all"]
+
+
 def main():
+    global CHANGED
     if FORK.lower() not in run("git", "remote", "get-url", "origin").lower():
         raise SystemExit(f"run this inside a clone of {FORK}")
     run("git", "fetch", "-q", "origin", f"+refs/heads/{JOURNAL}:refs/remotes/origin/{JOURNAL}")
     run("git", "fetch", "-q", "origin", f"+refs/heads/{INBOX}:refs/remotes/origin/{INBOX}", check=False)
+    start = datetime.now(timezone.utc)
+    CHANGED, everything = changed(start)
+    print("asking about everything, this takes a while" if CHANGED is None else f"{len(CHANGED)} issues and pull requests changed since the last run")
     talks = {n: discussion(n) for n in pull_requests()}
     post(talks)
     save(talks, board())
+    if not DRY:
+        with open(run("git", "rev-parse", "--git-path", "w2h-last-pass").strip(), "w") as f:
+            json.dump(dict(run=start.isoformat(), all=everything), f)
 
 
 if __name__ == "__main__":
