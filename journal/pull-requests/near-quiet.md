@@ -24,7 +24,8 @@ Slow clicks of a hunting whale for each other whale less than 30 degrees from it
 - **Not the reason:** slow clicks lost beside others. Of 19,200 rows put in, 84 to 90% come back, with or without neighbours.
 - **What the plan could see:** x0.54 in 79% of studies, x0.70 in 39%, a false "held" in 3 to 4%.
 - **Changed after the score:** nothing in the program or the tables. Two place names in the plan were wrong and are corrected in a note below it.
-- **Claim limit:** whether a whale holds back, or whales that never make slow clicks keep together, cannot be told. No listener check is claimed.
+- **Holding back, or other whales?** At the entrance one whale compared with itself gives x0.54 (0.25 to 0.92). If nobody held back, x0.55 or less would come in 13% of studies. Exploratory, it leans and does not decide.
+- **Claim limit:** both sounds are counted in the same recording, so this is no forecast. A neighbour 20 minutes earlier tells nothing, x0.96 (0.60 to 1.45). No listener check is claimed.
 - **Sources:** S-AEONL in SOURCES.md, University of New Hampshire and JASCO, kept by NOAA. 16,575 recordings, with sizes and MD5.
 - **Replay:** `python3 near.py score` and `python3 after.py` in `experiments/near-quiet`, without the audio.
 
