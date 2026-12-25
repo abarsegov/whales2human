@@ -1694,3 +1694,15 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **Data already seen:** three recordings, for times, directions and loudness of the added clicks.
 - **To resume:** `sound.py run` (one hour), then `sound.py score`.
 - **Lesson:** a planted test has to be planted before the first step that could lose it.
+
+**E141, part 1, inside the Gulf (14:06 UTC): the review was right, and it matters.** 11,244 rows added to the sound of 801 recordings. Rows as loud as the real ones are found in 58% of cases with no other whale near, 56% with one, 52% with two, 42% with three or more. The loss alone gives x0.89 (0.82 to 0.95) for each near whale. With it taken out the planned result is **x0.69 (0.47 to 1.01)** instead of x0.60 (0.39 to 0.90). By the rule of `plan-sound.md`: the loss may explain it. The entrance part is running.
+
+- **T-2803 has the same gap.** Its `hidden.py` read the sound again, but put the rows into the click table. The entrance part answers for it too. Tell @1nkfox.
+
+### E142: did a crowd hide slow clicks from the test of T-2122? (2026-12-25, 14:08 UTC)
+
+- **Why:** T-2122 is a merged finding of ours ("no audience effect", x1.02, 0.87 to 1.21, limit 1.25). Its trial for hidden slow clicks was made after detection too. A loss of 4% for each whale would undo the verdict.
+- **Plan frozen before the run:** branch `claude/audience-in-sound`, `experiments/slow-audience/in-sound-plan.md` (b0c33886d80). 1,905 recordings, six rows each. Runs after the entrance part of E141.
+- **To resume:** `in_sound.py run`, about an hour, then `in_sound.py score`. If the verdict changes: page, README row and a PR of its own.
+- **Trap found:** a merge that hangs on objects missing in the partial clone. `getobj.sh BRANCH` now brings them from raw.githubusercontent.com in seconds.
+- **#2803 merged at 13:54 UTC.** Our pages that call it open have to be changed (near-quiet.md: in work).

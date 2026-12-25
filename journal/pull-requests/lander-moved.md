@@ -25,6 +25,7 @@ The new vertical comes from the echoes at AMAR384 alone, so the second lander ju
 - **Other landers:** the same search finds no step beyond chance on eleven of them. Four have too few days to tell.
 - **For others:** `experiments/lander-moved/verticals.json` and corrected tables of 2018 to 2019 in `experiments/lander-moved/tables`. The published tables are untouched.
 - **Sources:** SADEON in SOURCES.md. No audio read again.
+- **Also here:** five notes of ours that still called #1954, #1978 and #2272 open, as @DenisSergeevitch asked for a later PR.
 - **Replay:** five minutes from the tables. The scores need the tracks, which take the audio to make.
 
 The README row on the shared depth names the corrected number of the exploring season. The progress bar is unchanged.
