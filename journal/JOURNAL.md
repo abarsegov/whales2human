@@ -1802,3 +1802,15 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **Lesson:** a check of a planned test has to repeat every condition of its plan, not only the interval. Copy the "It fails if" column into the plan of the check.
 - Page, README row, head of the finding, records and description changed (0c8a353defe). Replies 2986-d and 3035-c.
 - **#2903 merged** at 19:09 UTC. All other branches merge cleanly into main 113aceec3bd. #3035 and #2968 will collide in one README row, whichever comes second.
+
+**E152 · Three reviews of #2968 at once, and the depth of the water (`claude/lander-moved`, exploratory check, 19:42 to 21:35 UTC).** @solucas1, @antonakulov and @DenisSergeevitch. All points were right.
+
+- **A verdict of another study does change.** #2725, forecast of depth against each deployment's own average: 48% of the gain left, before 53%, so "weakened". Course and pace stand. Our page had said that all studies keep their verdict, without #2725 in the list. `again.py` runs it now.
+- **`waits.py` had not been run again.** From 12 minutes on the depth forecast takes off 0% (-7 to 18), before 2%.
+- **Water depth.** We take one depth for each site, 868 m at Blake Escarpment. The archive lists 900 m for AMAR705 and 814 m (not 790) for AMAR679, the others within 4 m. AMAR508 stood 28 m from the place of AMAR705 and is listed at 867 m, so one entry is off. By the sound of near whales 862 m over AMAR705, 853 m over AMAR384, 893 m over AMAR508 (listed 867).
+- **All planned tests again with the listed depths:** depth in the same minute +0.37, up and down +0.16, later whale +0.28, opposite ways +0.56, course +0.244. No standing verdict changes. **The forecast of depth that looks only back does lean on it: 13% and not 18%, far whales 6.0% and reaching 0.** Against each deployment's own average nearly the same (9.9%).
+- **Wilmington:** by the same measure 339 to 421 m where 460 is true. Depths there are less sure than we had said.
+- **Error of ours:** the page said that the two landers stood 280 m apart. 89 m by the archive.
+- `follow.py` stops at missing clicks. 17 of 999 recordings without a whale would now have one. `rescore.sh` gives every output back byte for byte.
+- **Lesson:** a "no verdict changes" needs the list of everything that was run beside it. A constant that a program takes for a whole site belongs in SOURCES with its origin.
+- Commit ef819027cfc, replies 2968-d, 2968-e, 2968-f.
