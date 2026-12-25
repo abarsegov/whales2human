@@ -1652,4 +1652,4 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - Branch `claude/recounted-from-sound`, text `pull-requests/recounted-from-sound.md`, to be opened. Answers: `2122-b`, `2233-c2`, `2559-b`, `2564-h`.
 - **Lesson:** each of the four reports lists rules that stood in our programs and not in the text. A new page gets the rules for a click, a track and a whale from the start.
 
-**Next question, from their report on T-2233:** 314 pairs that only their tracks give are alike by +0.10 only. If looser rules add real whales, the common course belongs mostly to loud and steady clickers. To be tested on our own click tables with looser rules, on the recorders outside the first test.
+**Next question, from their report on T-2233:** 314 pairs that only their tracks give are alike by +0.10 only. Looked at in our own 260 pairs (11:43 UTC, exploratory, `aeon/weak.py`): pairs agree +0.44, +0.32, +0.13 as the smaller drift falls below 2 and below 1 of its error, and the error alone foretells +0.44, +0.37, +0.13. So weakly measured drifts are enough, no second kind of whale is needed. @GusevV1987 is asked to split the 314 pairs the same way.

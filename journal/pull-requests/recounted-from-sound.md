@@ -17,6 +17,7 @@
 | Slow clicks and their audience | x1.02 (0.87 to 1.21) | 58 of 97 rows found | 97 of 97 | The margin for "no audience effect" is thinner: 67% instead of about 90% power if a quarter of the rows are chance |
 
 - **The echo test.** Their own program finds whales even with an echo that cannot be one, sought 4 to 7 s too late. Does ours? [Plan](https://github.com/abarsegov/whales2human/blob/2fd2c1be1b6/experiments/depth-elsewhere/late-echo-plan.md) public before the first run. Result: **one** such whale in three runs over all recordings with tracks, in which 4,050 whales are found by real echoes. With real echoes moved by 4 s the program finds 92 of 107 whales, so it would see them. This control was added after the first zero.
+- **Why their extra pairs agree less** (+0.10): perhaps drifts that are small beside their error. In our table such pairs agree less by just what the error foretells (+0.13 seen, +0.13 foretold). Exploratory, not tested on their pairs.
 - **Rules that stood in our programs only** are on the three pages now.
 - **New list:** all 9,888 recordings inside the Gulf of Maine that we read, also the 8,570 without a whale. @GusevV1987 had missed it.
 - **Claim limit:** the same recordings as before. No listener check claimed, no independent encounter.
