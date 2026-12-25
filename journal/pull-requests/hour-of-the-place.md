@@ -1,9 +1,9 @@
-<!-- Title: [NEW] Is the shared course only a habit of the place at that hour? Undecided at 24 recorders, no such habit seen -->
+<!-- Title: [T-3007] Is the shared course only a habit of the place at that hour? Undecided at 24 recorders, no such habit seen -->
 An answer to the question @solucas1 left open in #2725. Uses the tables of #2388.
 
 ## One claim
 
-- **ID:** NEW. Adds to T-2233 and T-2725.
+- **ID:** T-3007. Adds to T-2233 and T-2725.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code wrote the plan, tried the rule on made-up courses, scored once and looked for the reason of the low score afterwards.
 - **Type:** test of a rival explanation on known whales, plan public before the score (1cc728f2475). No new recordings.
@@ -23,6 +23,7 @@ No README row changes. The progress bar is unchanged.
 - **Tried on made-up courses first:** one way for each place, or a way for each hour, passes as "more than the hour" in at most 1.8% of 1,000 worlds. A true shared course of the published size is found in 86%.
 - **Weakest point:** the pairs scored +0.17 and not the published +0.28, since the drift comes from whole tracks and only pairs with a stranger count. At that size the test finds 44%. We could have seen this before the score.
 - **Not excluded:** a habit that changes from week to week.
+- **Also in this PR:** @GusevV1987 counted the tables of #2388 again from the sound after its merge, pace +0.31 (0.08 to 0.52) and course +0.21 (0.07 to 0.34) on all their pairs, with bearings that agree at AMAR504 and only in part at AMAR696. `discoveries/gulf-second-look.md` says so now.
 - **Sources:** S-AEON and SADEON in SOURCES.md. Published tables of tracks only.
 - **Replay:** `python3 hour.py score inside,south` in `experiments/place-hour`, one minute, numpy.
 

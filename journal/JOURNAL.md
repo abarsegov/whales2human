@@ -1735,3 +1735,5 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 **Idea kept, not planned: Norway.** Tables of @gulldan (T-2686) could tell whether solitary males share a pace beyond size. The nights are too unlike in weight, some 2 to 3 count. The archive at ETH is not open from here.
 
 **E142 and E143 are written up and ready to open** (`claude/audience-in-sound`, `claude/upright`), with a note for @lemonleks (#2986). `main` merged into #2389, #2700, #2903, #2967, #2968, #2969 and the test of the hour at a place.
+
+**#3007 is open** (the hour of the place). @GusevV1987 counted all 218 recordings of #2388 again from the sound: 520 of 520 whales, pace +0.31 (0.08 to 0.52), course +0.21 (0.07 to 0.34), bearings loose at AMAR696. A section on the merged page goes with #3007. #2727 on machine beats is merged as well. All five replies of 16:00 UTC are posted.

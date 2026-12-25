@@ -38,7 +38,7 @@ BRANCHES = {                                                                # me
     "claude/recounted-from-sound": (2967, None),
     "claude/lander-moved": (2968, None),
     "claude/interval-width": (2969, None),
-    "claude/hour-of-the-place": (0, None),
+    "claude/hour-of-the-place": (3007, None),
     "claude/upright": (0, None),
     "claude/audience-in-sound": (0, None),
 }
