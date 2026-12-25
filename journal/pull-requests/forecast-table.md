@@ -32,6 +32,7 @@ It adds one row to the README table and qualifies the pages on shared course and
 - **Weakest point:** 3,445 of the 3,447 depth forecasts come from Blake Escarpment. Only the last minutes were used, so a reaction within seconds or a rare one would not show.
 - **What would refute it:** a forecast fixed in advance that takes away more than a twentieth of the error with another whale's clicks, beside the whale's own last two minutes with its speed.
 - **Sources:** SADEON and S-AEON in SOURCES.md, no new audio.
+- **The hygiene check names three tables, and that is a false alarm.** `experiments/forecast/2017-2018.csv.gz`, `2018-2019.csv.gz` and `2019-2020.csv.gz` were made in this pull request. T-2576, merged since, took them from here and lists them as its external inputs, so the check sees a match.
 - **Replay:** `experiments/README.md#one-table-of-forecasts`, half a minute from the tables, ten more for the learner. No manual step.
 
 ## Before requesting review
