@@ -1639,3 +1639,17 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - @GusevV1987 wrote on #2564 (not in the inbox yet, known from #2889): 0.54% (0.41 to 0.66) on two recorders at Blake Escarpment, and single recordings added together can give the coastal slope through tracks that match no whale. **To read and test next.**
 - **Lone recordings added together (10:58 UTC, exploratory, before we could read the remark itself):** real recordings with one whale each, of one recorder, added in the numbers in which whales are heard. Slope -0.34, -0.05, +0.16 and +0.01% for even tracks, -0.1 to -0.4% for all, four draws. 9 to 12% of the tracks match no whale of the parts, about as fast as the others. So we do not see the coastal slope come out of it. What @GusevV1987 did differently has to be read first.
 - **Post office made faster (11:20 UTC):** GitHub answered slowly and one pass asked it about 300 times. Now `tools/post_office.py` asks what has changed since the last complete run and reads only that, everything once a day or with `--all`. Slow or failed answers are asked for again. Tested with a pretend GitHub: a quiet pass 1 request, a late remark on a merged pull request 6, no double posts in 33 passes.
+- **@GusevV1987 on #2564, read at 11:25 UTC:** 194 single recordings mixed into 399 others. Their planned number (-2.25%) would explain the coast, but they show themselves that it cannot decide: the tracks without a partner bring the pace of the crowd with them. Only single recordings joined +0.25% (-0.03 to 0.53). That agrees with our four draws above. Answer in `comments/2564-h.md`.
+
+### E139 Four of our results measured again from the sound by @GusevV1987 (2026-12-25, 11:25 to 11:45 UTC)
+
+- **Slow clicks (T-2122):** their own detector finds 58 of 97 rows, our rules written again 97 of 97. The margin for "no audience effect" is thinner if a quarter of the rows are chance (67% power, wrong in 12%).
+- **Course inside the Gulf of Maine (T-2233):** +0.20 (0.07 to 0.37) by their rules, +0.41 by ours, table +0.37. The season 2024-25 is open.
+- **Shared depth (T-2559):** +0.20 and +0.28, by our score +0.29 and +0.23, table +0.43 and +0.37. One depth from each +0.40.
+- **Pace in company (T-2564):** see E138.
+- **Their question to us, answered by a planned test:** how many whales does our depth program find with an echo that cannot be one? Plan 2fd2c1be1b6, 11:27 UTC. **One** in three runs, beside 4,050 by real echoes. Control added after the first zero: real echoes moved by 4 s, 92 of 107 found.
+- The list of all 9,888 recordings read inside the Gulf of Maine is published now, 8,570 without a whale.
+- Branch `claude/recounted-from-sound`, text `pull-requests/recounted-from-sound.md`, to be opened. Answers: `2122-b`, `2233-c2`, `2559-b`, `2564-h`.
+- **Lesson:** each of the four reports lists rules that stood in our programs and not in the text. A new page gets the rules for a click, a track and a whale from the start.
+
+**Next question, from their report on T-2233:** 314 pairs that only their tracks give are alike by +0.10 only. If looser rules add real whales, the common course belongs mostly to loud and steady clickers. To be tested on our own click tables with looser rules, on the recorders outside the first test.
