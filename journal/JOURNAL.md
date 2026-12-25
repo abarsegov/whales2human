@@ -1611,7 +1611,7 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **Where it is weakest:** whales nearly on top of each other, 2 degrees, off the coast: -0.7% (-1.8 to 0.3) left. The real nearest other is within 3 degrees in one case of ten, in one of four among six or more.
 - **Not planned, but useful:** 15% more clicks missed and close neighbours give the same share of uneven tracks as in the sea. So the uneven tracks off the coast need no dolphins.
 - **@cheack's result for the Gulf (#2869, read at 07:45 UTC, after our part 1):** the same.
-- Branch `claude/known-whale`, text `pull-requests/known-whale.md`.
+- Branch `claude/known-whale`, opened as [#2903](https://github.com/DenisSergeevitch/whales2human/pull/2903) at about 09:30 UTC, text `pull-requests/known-whale.md`.
 
 ### E137 Machines among our whales (2026-12-25, 08:37 to 08:41 UTC, check, **nine of 15,458, no result changes**)
 
@@ -1627,4 +1627,4 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 
 - **Do hunting whales place their clicks so that they do not fall on a neighbour's?** Closed already: no phase between two whales at Blake Escarpment (E007), too faint in the Gulf of Mexico (E117), and @yesetsissenov has it sealed on AEON (#1863).
 - **Size behind the pace in company:** done for the deep Gulf by @cheack (#2852, about 40% of it). Off the coast the click tables hold no pulses, so all recordings would have to be read again, for a question about places and not about listening. Not started.
-- **State unchanged since 01:45 UTC:** what restarts the work is listed there. Waiting to be opened: `claude/known-whale`. Waiting for #2272: `claude/interval-width`, `claude/lander-moved`.
+- **State unchanged since 01:45 UTC:** what restarts the work is listed there. Opened since: `claude/known-whale` as #2903. Waiting for #2272: `claude/interval-width`, `claude/lander-moved`.

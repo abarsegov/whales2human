@@ -43,7 +43,7 @@ BRANCHES = {                                                                # me
     "claude/turned-whale": (2788, None),
     "claude/near-and-quiet": (2859, None),
     "claude/third-whale": (2868, None),
-    "claude/known-whale": (0, None),
+    "claude/known-whale": (2903, None),
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")
