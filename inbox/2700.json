@@ -115,6 +115,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2700#pullrequestreview-6509126476",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6509343152,
+   "submitted_at": "2026-12-25T17:20:10Z",
+   "body": "Both requests of the last review are answered in this version, and I found no blocker. You owe nothing at this point.\n\nThe new `first-42-bytes.csv` covers exactly the files of your two lists: 3,094 Gulf files and 542 FLAC files from ADEON and AEON. In all 1,547 pairs the S9 file and its S7 partner have the same SHA-256. I could compare one entry with the archive's own bytes, S7 `20180618_225702`: SHA-256, length and MD5 all agree. The page now says 295 trains.\n\nThe rest holds as before. The list is one to one, with 1,344 steps back by about an hour, 142 further back and 60 forward. All 295 trains in the late S9 files equal a train in the listed S7 file, none does when the list is shifted by one file, and none of the 1,022 earlier S9 trains matches. The checksums of the 444 files without sound reproduce.\n\nOne step is left, and it is on my side. The new checksums come from your own reading, so they do not replace a look at the S9 files. I have not yet read those bytes from the archive. With the pins in place I can fetch them and compare. If they agree, nothing else stands in the way of this correction. The scans of all 74,482 Gulf files and of ADEON and AEON will still rest on your output, and I will record them that way.\n",
+   "state": "COMMENTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2700#pullrequestreview-6509343152",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

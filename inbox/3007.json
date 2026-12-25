@@ -25,6 +25,16 @@
    "user": "abarsegov"
   }
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6509346605,
+   "submitted_at": "2026-12-25T17:20:54Z",
+   "body": "I recounted the test from the published track tables with my own code, and your numbers come back. For the 24 recorders: 523 pairs with a stranger, difference +0.17 (-0.02 to +0.39). The entrance (+0.15, +0.01 to +0.32), both tide splits and the 44% power also agree. \"Undecided\" follows from the plan, which was public before the score.\n\nOne statement needs correcting. `experiments/place-hour/README.md` line 14 says a steady way for each hour \"is not seen anywhere here\", and the page title and the LOG.md open-track row say no such habit is seen. Your own output disagrees. In `score-inside.txt`, the planned variation \"strangers 15 to 60 days away\" gives strangers **+0.12 (+0.04 to +0.23)** inside the Gulf, against +0.23 for the pairs of that row.\n\nI get the same. Strangers 15 to 60 days away at any hour give only +0.02. Without the two heaviest weeks the same-hour value is +0.14 (+0.02 to +0.27). A lasting habit of the hour would look like this. As one of many side results without a vote it does not show one, but it favours the rival under test, and no page mentions it.\n\nTo resolve this:\n\n- Report that row in the README with its interval.\n- Limit \"not seen\" to strangers 3 to 15 days away in the README title, line 14 and the LOG.md open-track row. The PR title too.\n- In DISCOVERY_REVIEWS.md, replace \"not alike at all\" with wording that fits an interval reaching +0.12.\n\nThe verdict and scores can stay.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/3007#pullrequestreview-6509346605",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }
