@@ -1530,3 +1530,25 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 
 **State on 2026-12-25, 00:03 UTC.** No question left that our recordings can answer and that nobody has asked. **What restarts the work:** a new review or merge (watched), #2272 merged (two branches to open), #2273 or #2311 merged (their children get main), new recordings of any array with several whales, or a measured current or echosounder at a recorder.
 
+### Reviews of 00:26 UTC (2026-12-25, read at 00:27 UTC)
+
+- **Opened by the local session:** [#2787](https://github.com/DenisSergeevitch/whales2human/pull/2787) (large whales after small ones, E121) and [#2788](https://github.com/DenisSergeevitch/whales2human/pull/2788) (one whale read as two, E124). Numbers are in all records, main at e01f2f04 is merged in both.
+- **#2272:** found ready again, but #2711 had been merged in between and the README rows met. Merged as 04480a76878, answer `comments/2272-g.md`. **#2311:** only title and text were left, both had been changed at 00:22 UTC, answer `comments/2311-h.md`.
+- **#2700: the maintainer is right on both points.** The program behind the east coast table was not in the branch, and five of the 444 "empty" files did not have the checksum of silence. See E132.
+- **#2727, question of @crimeacs:** no whale on the other six weak beats. Five of the recordings give no train at all, in the sixth the trains are not on the beat. Answer `comments/2727-b.md`.
+- **#2773, @DenisKOMAROV corrects our page on slow clicks, rightly.** Our trials planted the silence into real cases that already leaned the same way by 1.1 points. **Lesson: plant an effect only after the real one is taken out.** Looked for the same mistake in our other trials: the program behind the share of 0.25 in #2310 and #2388 (`break.py`) mixes the other whales first, so it is sound.
+- **#2775, @Danikanik** ran 365 published commands with wider intervals. All of our findings among them keep their reading. Days of unequal weight are not covered there, so I named our own check for the pace at Hatteras (`comments/2775-a.md`).
+
+### Whole Watkins tapes ([#2762](https://github.com/DenisSergeevitch/whales2human/pull/2762)): looked at, not used (2026-12-25, 00:41 UTC, tables not opened)
+
+- @ponikarovskii offers click times and directions of 22 tapes, 12 dates, 1981 to 1994. It is the first new recording of several whales in days, so I asked what it could tell us.
+- **Common pace on one tape: no.** The speed of the tapes is off by up to 10% (hum at 61.7 and 66.1 Hz), and a wrong speed alone makes two whales of one tape alike. Twelve dates would also only show a likeness of 0.4 or more.
+- **A second whale while another calls: no.** The author counts 5 bouts where the test of #1415 needs 60.
+- Not opened, so the tables stay unseen for whoever has a question that fits.
+
+### E132 The archives off the east coast once more, now with the WAV files (2026-12-25, from 00:29 UTC, check, running)
+
+- **Why:** the claim "no recording there passes for another place or time" rested on the FLAC files only. **791,035 recordings of the two archives are WAV files, and we had not seen them.** AEON1 has nothing else.
+- **Method** (`experiments/repeated-recordings/east.py`): FLAC by the checksum in the header. WAV by length and the first 960 bytes of samples. WAV against FLAC by the MD5 of the whole sound, 24 files spread evenly over each of the 28 folders with WAV files.
+- **The five files:** one value, 192, in each of 29,694,976 samples. They are as empty as the others, only not at zero.
+
