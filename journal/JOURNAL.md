@@ -1629,7 +1629,7 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **Size behind the pace in company:** done for the deep Gulf by @cheack (#2852, about 40% of it). Off the coast the click tables hold no pulses, so all recordings would have to be read again, for a question about places and not about listening. Not started.
 - **State unchanged since 01:45 UTC:** what restarts the work is listed there. Opened since: `claude/known-whale` as #2903. Waiting for #2272: `claude/interval-width`, `claude/lander-moved`.
 
-### E138 Do our made-up seas lose slow whales as easily as the real recordings? (2026-12-25, plan c0beab20a74 at 09:42 UTC, **running**)
+### E138 Do our made-up seas lose slow whales as easily as the real recordings? (2026-12-25, plan c0beab20a74 at 09:42 UTC, **undecided**)
 
 - **Why:** @cheack's #2876 calls the pace in company off Virginia to Florida undecided (left below 0 in 37 of 40 of their seas), while our #2903 says it stands. They name one missing number: how many whales the programs lose for each 1% of slower clicking on real clicks. It is open in our seas too. They plan to read it from the sound (#2889). We hold the click tables.
 - **Plan:** `experiments/crowd-pace/known/plan.md`, part 3, branch `claude/known-whale`. Program `loss.py`, steps count, rate, force, score.
@@ -1669,3 +1669,10 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - After the score: whole tracks against the common time make no steady difference (+0.06, 0.00, -0.06 at three groups). No sign of a shared moment.
 - To be opened after #2388. Then tell @solucas1 on #2725.
 - #2642 by @NikitaZhidkov, merged: upper limits for what a coda can do to another whale's next act (dive at most 0.7 times, turn 3.5 times, effort 5.3 times). Good place to look before any new test with codas.
+
+### E138, end: undecided off Virginia to Florida (2026-12-25, 12:50 UTC)
+
+- **Result:** seas that lose slow whales as easily as the real recordings leave -1.1 to -3.0% of -2.6%, below 0 in 47 of 48 cases. The rule asked for 48. The failing one: slower clicks, upper end, "most close, more, 0%", -1.1% (-2.3 to 0.1). **Undecided**, as in #2876 by @cheack, whose seas are made another way.
+- It replaces the "stands" of parts 1 and 2 for the coast. Title of T-2564, README row, page, LOG, SOURCES, DISCOVERY_REVIEWS changed in #2903 (de981e81ec0). The Gulf of Mexico keeps "counting does not make it", its check on whales heard alone stays open.
+- **What this leaves of T-2564:** no sea in which it is sure. Do not build on it.
+- Comment `2876-a` for @cheack. #2876 and #2903 change the same README row: whichever is merged second has to be brought together by hand.
