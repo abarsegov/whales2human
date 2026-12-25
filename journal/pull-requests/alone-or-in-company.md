@@ -1,5 +1,5 @@
 <!-- Title: [T-2389] On average a hunting whale clicks the same whether or not another whale hunts beside it (274 appearances of males against themselves, frozen test, 8% and 2 dB excluded) -->
-Builds on #2310 and #2388 and contains their commits. Please review those first.
+Its parents #2310 and #2388 are merged, and `main` is merged in. This PR stands alone now.
 
 ## One claim
 
@@ -30,7 +30,7 @@ It adds one row to the README table. The progress bar is unchanged.
 - **Two checks that do not hold 0:** with a louder companion the received level is -1.8 dB (-3.4 to 0.0), with none louder +1.0 dB (+0.1 to +1.9). The split uses the level of the whale in company, so selection alone can give this pattern. Both rows are on the page with that explanation.
 - **Weakest point:** a mean hides changes in both directions. The changes spread 1.11 times as wide (0.93 to 1.36) as between two times alone, so mixed changes of some 10% are not excluded.
 - **Not in this test:** company within a few hundred metres, because the recorder gives no distance. Turns, dives and rare sounds.
-- **"Alone" may not be alone** to the whale. A silent or a far one would not be seen.
+- **"Alone" may not be alone** to the whale. A silent or a far one would not be seen. The limits hold as long as less than 56% (pace) and 45% (level) of the "alone" whales had company we missed. With appearances that may be one male counted once there is no such room for the pace.
 - **What would refute it:** tags on two males that hunt together and apart on one day, with a pace more than 8% apart in one direction on most days.
 - **Sources:** S-AEON in SOURCES.md, nothing new read.
 - **Replay:** `experiments/README.md#alone-or-in-company`, three minutes from the published tables. No manual step.

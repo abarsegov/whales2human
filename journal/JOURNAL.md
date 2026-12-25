@@ -1717,3 +1717,19 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **#2967: five more corrections of @GusevV1987** taken over (6090ca3a9bd), reply 2967-a.
 - **#2700:** link to T-2829 of @NikitaZhidkov, ten more collections without a copied stretch.
 - **Running:** E142 (T-2122 in the sound), 1,905 recordings, until about 15:40 UTC. Score once with `in_sound.py score`.
+
+**Reviews of 15:40 UTC, all four answered (16:06 UTC, 25 December).** @DenisSergeevitch had looked at #2700, #2903, #2967 and #2968 again.
+
+- **#2903, a mistake of ours:** `asked.py` gave the tracks of a recording to the overlap rule one at a time, so second tracks of one whale counted as neighbours, 1,212 of 9,671 rows. With all tracks together 8,459 whales are left, the number in the published table. 13% of the whales heard with others lie within 3 degrees of another, 26% with six or more. The 17% and 29% are withdrawn. **Lesson: compare the row count with the published table before a new number goes on a page.**
+- **#2967:** whales counted at tilt 0 only (1,757), LOG row cut to eight cells, and a label that @GusevV1987 found turned round.
+- **#2968:** our sentence "every number was run again" was not true. Studies of others read our tables too. `again.py` runs eight programs on the corrected tables. All verdicts stay. Every day alike +0.30 (0.14 to 0.46) on 90 days, forecast +0.58 and +0.33. **Weaker:** the depth of 2018-2019 by itself, widened for heavy days, only just clears 0 (0.00 to 0.63), and with one vote for each stay it reaches 0. Notes on seven pages.
+- **#2700:** we had missed that the hour table of T-2802 uses the repeated files. Without them its vote is -1% (-14 to +12), before -2%, still failed.
+- **Both misses have one cause:** we searched for our own uses of a table and not for everyone's. **Rule from now on: before "nothing else uses it", search all of `main` for every program that reads the file or the source.**
+
+**#2388 is merged (15:44 UTC).** #2389 has `main` merged in and the promised sentence: the limits bear up to 56% (pace) and 45% (level) of "alone" whales with company we missed, and nothing for the pace if doubtful males are counted once. The test of the hour at a place is ready to open.
+
+**E142 · Are slow clicks lost in a crowd, asked in the sound (scored once, 15:33 UTC). No audience effect, as published.** 12,474 rows of slow clicks were added to the sound of 1,905 recordings. Found: 58.5, 60.4, 60.7, 58.4, 55.7, 57.6 and 52.5% with 0, 1, 2, 3, 4, 5 and six or more hunting whales. The loss alone gives x1.02 (0.99 to 1.06) for each near whale in the test seasons. The published x1.02 (0.87 to 1.21) becomes x1.00 (0.86 to 1.18). Branch `claude/audience-in-sound`.
+
+**E143 · Do the planned depth findings stand with another person's vertical? Yes, all four (scored once).** @lemonleks measured in #2986 the shape of the arrays and how the masts lean. We made the tracks of the lander seasons again with their numbers. Same minute +0.34 (0.09 to 0.70), up and down together +0.205 (0.103 to 0.365), the later whale's depth +0.27, +0.36 and +0.26, one recording at two landers +0.42 (0.23 to 0.61). Widened for heavy days two of seven intervals reach 0: the first (-0.05 to +0.90, published just clear) and the last less strangers (-0.02 to +0.62). The echoes do not decide which vertical is right. Branch `claude/upright`.
+
+**Idea kept, not planned: Norway.** Tables of @gulldan (T-2686) could tell whether solitary males share a pace beyond size. The nights are too unlike in weight, some 2 to 3 count. The archive at ETH is not open from here.
