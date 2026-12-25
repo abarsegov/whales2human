@@ -1,10 +1,98 @@
 [
  {
-  "number": 2890,
-  "title": "[T-2890] When a sperm whale slaps the water with its tail, do the other whales leave the surface? Plan before the score",
-  "author": "vectorvp",
+  "number": 2901,
+  "title": "[T-475] Attribute P = 0.043 to clicking in the Norway playback study",
+  "author": "gulldan",
+  "draft": false,
+  "updated_at": "2026-12-25T09:01:51Z",
+  "branch": "fix/playback-attribution"
+ },
+ {
+  "number": 2900,
+  "title": "[T-2900] The Gulf's sperm whales do not go quiet a second time after sunset: heard as often as before it (27.7% and 27.6% of pieces)",
+  "author": "boris-timofeenko",
+  "draft": false,
+  "updated_at": "2026-12-25T08:56:21Z",
+  "branch": "research/dusk"
+ },
+ {
+  "number": 2899,
+  "title": "[T-2899] Four sperm whales ended dives together more than their own clocks allow (34 in 100, 25 expected). As a habit of companions it is not shown",
+  "author": "Danikanik",
+  "draft": false,
+  "updated_at": "2026-12-25T09:00:12Z",
+  "branch": "research/beyond-clocks"
+ },
+ {
+  "number": 2898,
+  "title": "[T-2898] On four Dominica dates, changing the presumed listener reverses the comparison in five of eight trains",
+  "author": "alexalexalex333000-ctrl",
+  "draft": false,
+  "updated_at": "2026-12-25T08:55:09Z",
+  "branch": "research/unknown-side"
+ },
+ {
+  "number": 2897,
+  "title": "[T-1079] End the listener’s acceleration history at the forecast time",
+  "author": "gulldan",
   "draft": true,
-  "updated_at": "2026-12-25T08:26:02Z",
+  "updated_at": "2026-12-25T08:48:25Z",
+  "branch": "fix/coda-history"
+ },
+ {
+  "number": 2896,
+  "title": "[T-1229] Require 480 s between shuffled runs and share one draw per listener dive",
+  "author": "gulldan",
+  "draft": false,
+  "updated_at": "2026-12-25T08:56:21Z",
+  "branch": "fix/stop-review"
+ },
+ {
+  "number": 2895,
+  "title": "[T-2895] Check for a delayed copy before assigning near-start clicks",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-25T09:00:59Z",
+  "branch": "research/blind-gap-tracks-25dec-b0a770"
+ },
+ {
+  "number": 2894,
+  "title": "[T-1326] End pressure at tag release and require matched surfacings on the same side",
+  "author": "gulldan",
+  "draft": false,
+  "updated_at": "2026-12-25T09:00:58Z",
+  "branch": "fix/companion-review"
+ },
+ {
+  "number": 2893,
+  "title": "[T-2893] A sperm whale's own clock foretells the end of its hunt ten minutes ahead in six seas, not off Norway",
+  "author": "Danikanik",
+  "draft": false,
+  "updated_at": "2026-12-25T08:46:35Z",
+  "branch": "research/own-clock"
+ },
+ {
+  "number": 2892,
+  "title": "[T-2892] After a tagged sperm whale calls, the other whales leave the surface about as often as at other times: 5 of 52 departures, 5.2 expected",
+  "author": "vectorvp",
+  "draft": false,
+  "updated_at": "2026-12-25T08:46:34Z",
+  "branch": "research/untagged-listeners"
+ },
+ {
+  "number": 2891,
+  "title": "[T-2891] The echo of a whale's click tells how rough the sea is (Gulf of Mexico, planned test, held)",
+  "author": "Tenischev",
+  "draft": false,
+  "updated_at": "2026-12-25T08:38:20Z",
+  "branch": "echo-and-waves"
+ },
+ {
+  "number": 2890,
+  "title": "[T-2890] After a sperm whale slaps the water with its tail or leaps, the other whales are not seen to leave more often: 23 against 28.6 expected",
+  "author": "vectorvp",
+  "draft": false,
+  "updated_at": "2026-12-25T08:31:00Z",
   "branch": "research/tail-slaps"
  },
  {
@@ -25,10 +113,10 @@
  },
  {
   "number": 2887,
-  "title": "[T-2524] Does the 22% ceiling travel to the 116 near starts?",
+  "title": "[T-2524] Why the 22% ceiling does not transfer to the 116 near starts",
   "author": "weals-theater",
-  "draft": true,
-  "updated_at": "2026-12-25T08:28:00Z",
+  "draft": false,
+  "updated_at": "2026-12-25T08:37:00Z",
   "branch": "research/near-start-bound-25dec-b0a770"
  },
  {
@@ -36,7 +124,7 @@
   "title": "[T-2886] When a whale begins to call, the whales that hunt around it go on as before (Gulf of Mexico, planned test, no answer seen)",
   "author": "Tenischev",
   "draft": false,
-  "updated_at": "2026-12-25T08:18:18Z",
+  "updated_at": "2026-12-25T08:43:20Z",
   "branch": "gulf-after-a-call"
  },
  {
@@ -124,7 +212,7 @@
   "title": "[T-1443] The 30% copying limit holds for short runs but fails for one decision per tag",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-25T07:49:36Z",
+  "updated_at": "2026-12-25T08:54:53Z",
   "branch": "research/copy-in-groups-25dec-b0a770"
  },
  {
@@ -132,7 +220,7 @@
   "title": "[T-2874] Completed slow-click cadence fails the held-season forecast",
   "author": "hey-dmitri",
   "draft": false,
-  "updated_at": "2026-12-25T07:43:48Z",
+  "updated_at": "2026-12-25T08:36:23Z",
   "branch": "codex/slow-cue-forecast"
  },
  {
@@ -193,10 +281,10 @@
  },
  {
   "number": 2866,
-  "title": "[T-2866] Sperm whales do not fall silent when lightning strikes near them (+2.4%, -2 to +7), but thunder is not heard at the bottom either",
+  "title": "[T-2866] Sperm whales show no silence of 20 seconds or more after lightning near them (+2.4%, -4 to +8), but thunder is not heard at the bottom either",
   "author": "boris-timofeenko",
   "draft": false,
-  "updated_at": "2026-12-25T08:14:54Z",
+  "updated_at": "2026-12-25T08:55:07Z",
   "branch": "research/thunder-second"
  },
  {
@@ -276,7 +364,7 @@
   "title": "[T-2856] A 3 kHz high-pass recovers all 1,672 Mauritius delay triplets",
   "author": "gulldan",
   "draft": false,
-  "updated_at": "2026-12-25T07:54:56Z",
+  "updated_at": "2026-12-25T08:39:29Z",
   "branch": "research/optical-times"
  },
  {
@@ -1268,7 +1356,7 @@
   "title": "[T-2229] Do neighbouring hunting whales turn together away from the Blake Escarpment?",
   "author": "sergekzhr",
   "draft": false,
-  "updated_at": "2026-12-25T08:29:41Z",
+  "updated_at": "2026-12-25T08:56:02Z",
   "branch": "research/turns-elsewhere"
  },
  {
