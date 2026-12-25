@@ -1,9 +1,9 @@
-<!-- Title: [NEW] One male sperm whale is rarely read as two because it turned (frozen test, within minutes) -->
+<!-- Title: [T-2788] One male sperm whale is rarely read as two because it turned (frozen test, within minutes) -->
 A check of T-2310, asked by @solucas1 in #2671.
 
 ## One claim
 
-- **ID:** NEW. Tests a rival of T-2310.
+- **ID:** T-2788. Tests a rival of T-2310.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code read the clicks of 1,236 lonely tracks again, froze the plan (f98a42435e9), scored it once and wrote a second program.
 - **Type:** planned control. No finding is added.

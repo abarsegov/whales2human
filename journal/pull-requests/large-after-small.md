@@ -1,9 +1,9 @@
-<!-- Title: [NEW] Large sperm whales of the Gulf of Mexico are heard as often before small ones as after them: +0.04 (-0.06 to +0.13) (frozen test, only a strong habit excluded) -->
+<!-- Title: [T-2787] Large sperm whales of the Gulf of Mexico are heard as often before small ones as after them: +0.04 (-0.06 to +0.13) (frozen test, only a strong habit excluded) -->
 Builds on #2666, which is merged.
 
 ## One claim
 
-- **ID:** NEW, a retired prediction.
+- **ID:** T-2787, a retired prediction.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code froze the plan (b08d5e97122), scored it once, and again without the repeated files of S9 (#2700).
 - **Type:** planned test, negative.
