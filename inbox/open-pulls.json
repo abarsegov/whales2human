@@ -1,5 +1,69 @@
 [
  {
+  "number": 2920,
+  "title": "[T-2920] Can the number of peaks alone beat counting the fitted voices?",
+  "author": "eugeneasib",
+  "draft": true,
+  "updated_at": "2026-12-25T10:03:46Z",
+  "branch": "hear-44-count-shortcut"
+ },
+ {
+  "number": 2919,
+  "title": "[NEW] Does the other onset pick the shorter of two neighbouring waits?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-25T10:00:26Z",
+  "branch": "research/neighbouring-waits-25dec-b0a770"
+ },
+ {
+  "number": 2918,
+  "title": "[T-2918] Failed prediction: while day and night alternate, sperm whales west of Svalbard were heard less, not more, in the noon half of the day (odds ratio 0.59, 0.39 to 0.89; by sunlight 0.67, 0.42 to 1.07)",
+  "author": "GusevV1987",
+  "draft": false,
+  "updated_at": "2026-12-25T09:56:58Z",
+  "branch": "research/svalbard-clock"
+ },
+ {
+  "number": 2917,
+  "title": "[T-1574] Blue whale B-call pitch measured again from MBARI's sound: several ways give a fall, verdict \"undecided\" by our own plan",
+  "author": "GusevV1987",
+  "draft": true,
+  "updated_at": "2026-12-25T09:56:54Z",
+  "branch": "check/blue-pitch-from-sound"
+ },
+ {
+  "number": 2916,
+  "title": "[T-2916] First coda gap fails to improve a listener movement forecast",
+  "author": "hey-dmitri",
+  "draft": false,
+  "updated_at": "2026-12-25T09:59:53Z",
+  "branch": "research/gulf-gap-listener"
+ },
+ {
+  "number": 2915,
+  "title": "[T-2915] Current listener movement beat a correction toward the caller",
+  "author": "loglapa",
+  "draft": false,
+  "updated_at": "2026-12-25T09:47:42Z",
+  "branch": "research/paired-recent"
+ },
+ {
+  "number": 2914,
+  "title": "[T-2914] The middle click and the difference between how many starts and which windows",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-25T09:51:56Z",
+  "branch": "research/second-click-forecast-25dec-b0a770"
+ },
+ {
+  "number": 2913,
+  "title": "[T-2913] Short gaps failed to improve on adjusting after every call",
+  "author": "loglapa",
+  "draft": false,
+  "updated_at": "2026-12-25T09:38:57Z",
+  "branch": "research/paired-spacing"
+ },
+ {
   "number": 2912,
   "title": "[T-2912] Rejecting delayed copies lifts span F1 from 0.180 to 0.451 on 273 masked mixtures",
   "author": "eugeneasib",
@@ -76,7 +140,7 @@
   "title": "[T-2564] Our way of counting does not make whales in company look fast: whales of known pace put into the same recordings (frozen test, held in both seas)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-25T09:10:11Z",
+  "updated_at": "2026-12-25T09:42:11Z",
   "branch": "claude/known-whale"
  },
  {
@@ -124,7 +188,7 @@
   "title": "[T-1079] End the listener’s acceleration history at the forecast time",
   "author": "gulldan",
   "draft": false,
-  "updated_at": "2026-12-25T09:27:26Z",
+  "updated_at": "2026-12-25T09:35:06Z",
   "branch": "fix/coda-history"
  },
  {
@@ -132,7 +196,7 @@
   "title": "[T-1229] Require 480 s between shuffled runs and share one draw per listener dive",
   "author": "gulldan",
   "draft": false,
-  "updated_at": "2026-12-25T09:27:21Z",
+  "updated_at": "2026-12-25T09:53:09Z",
   "branch": "fix/stop-review"
  },
  {
@@ -204,7 +268,7 @@
   "title": "[T-2524] Why the 22% ceiling does not transfer to the 116 near starts",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-25T08:37:00Z",
+  "updated_at": "2026-12-25T09:37:43Z",
   "branch": "research/near-start-bound-25dec-b0a770"
  },
  {
@@ -284,7 +348,7 @@
   "title": "[T-2877] Adding delay movement changed none of 1,209 WhaleSonic assignments",
   "author": "mussolene",
   "draft": false,
-  "updated_at": "2026-12-25T07:55:02Z",
+  "updated_at": "2026-12-25T09:46:37Z",
   "branch": "study/motion-memory"
  },
  {
@@ -736,6 +800,14 @@
   "branch": "research/joint-starts-by-stage"
  },
  {
+  "number": 2821,
+  "title": "[T-2821] Two sperm whales start codas at one moment more often while the tagged one goes down (4.8 times chance against 1.9; spent dates, a shared dive is not shown)",
+  "author": "maxim-k",
+  "draft": false,
+  "updated_at": "2026-12-25T04:19:19Z",
+  "branch": "research/joint-starts-by-stage"
+ },
+ {
   "number": 2820,
   "title": "[T-2820] Survey ships that met sperm whales met more of them 5 to 20 km away 2 to 8 times as often as 100 to 200 km away; one spread-out group could explain it",
   "author": "NikitaZhidkov",
@@ -924,7 +996,7 @@
   "title": "[T-2797] Of four of our rules only one notices narwhals known to stop hunting near a ship, and not without one of the six whales",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T03:33:09Z",
+  "updated_at": "2026-12-25T09:53:00Z",
   "branch": "research/narwhal-control"
  },
  {
@@ -948,7 +1020,7 @@
   "title": "[T-2794] Porpoises could not test our two ship rules: after a single ship came they were heard 16% less in 2017, but not in 2018 and 2019",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T03:40:14Z",
+  "updated_at": "2026-12-25T09:51:29Z",
   "branch": "research/porpoise-ships"
  },
  {
@@ -980,7 +1052,7 @@
   "title": "[T-2790] No sign that two kinds of Pacific white-sided dolphins, told apart by their clicks, avoid each other from day to day",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T03:05:28Z",
+  "updated_at": "2026-12-25T09:52:51Z",
   "branch": "research/two-dialects"
  },
  {
@@ -1044,7 +1116,7 @@
   "title": "[T-2781] Not shown that a dolphin which is touched touches back: it gave the pair's next touch in 36 of 97 cases, 37.5 expected; a weak or very quick answer stays possible",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T00:51:30Z",
+  "updated_at": "2026-12-25T09:52:42Z",
   "branch": "research/rub-back"
  },
  {
@@ -1100,7 +1172,7 @@
   "title": "[T-2774] Sperm whales are heard as often as usual in the three days after a gale (516 gales, loss −1%, −11 to +9%)",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T07:45:57Z",
+  "updated_at": "2026-12-25T09:52:33Z",
   "branch": "research/gale-leave"
  },
  {
@@ -1116,7 +1188,7 @@
   "title": "[T-2772] Whalers met whales on 7% more days after talking to another ship than before, and why is open: a test of our method on people",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T00:04:53Z",
+  "updated_at": "2026-12-25T09:52:24Z",
   "branch": "research/spoken-ships"
  },
  {
@@ -1132,7 +1204,7 @@
   "title": "[T-2770] Averaged over their grounds, American whalers met sperm whales about as often all through the lunar month: a smooth swing above about 17% is excluded, one-day peaks and single seas (20 to 36%) stay open",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T00:09:54Z",
+  "updated_at": "2026-12-25T09:52:14Z",
   "branch": "research/whalers-moon"
  },
  {
@@ -1212,7 +1284,7 @@
   "title": "[T-2760] While dolphins click, three in ten sperm whale entries go missing from a recorder's list, and minutes later they are back; the cause is not proved",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-24T23:55:59Z",
+  "updated_at": "2026-12-25T09:52:05Z",
   "branch": "research/dolphin-masking"
  },
  {
@@ -1236,7 +1308,7 @@
   "title": "[T-2757] Goose-beaked whales do not click a fifth less over the four hours after a boat is first heard; a pause of an hour stays open",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T07:45:38Z",
+  "updated_at": "2026-12-25T09:51:19Z",
   "branch": "research/boat-starts"
  },
  {
@@ -1316,7 +1388,7 @@
   "title": "[T-2727] On 28 of 240 days the deep Gulf recordings hold a clear exact beat, 34 with weak ones that may be whales",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-25T05:14:34Z",
+  "updated_at": "2026-12-25T09:51:56Z",
   "branch": "gulf-beats"
  },
  {
@@ -1412,7 +1484,7 @@
   "title": "[T-2644] Only 2 and 10 double gaps qualified on two Gulf recorders, leaving faint pulses unresolved",
   "author": "AlexandrYZ",
   "draft": false,
-  "updated_at": "2026-12-24T13:20:33Z",
+  "updated_at": "2026-12-25T09:51:47Z",
   "branch": "feat/independent-reception"
  },
  {
@@ -1528,6 +1600,30 @@
   "branch": "research/labels-off-time"
  },
  {
+  "number": 2581,
+  "title": "[T-2581] ONECAT confirmed 194 mark times but track delays missed 183 on S70",
+  "author": "Shalimov04",
+  "draft": false,
+  "updated_at": "2026-12-24T14:07:13Z",
+  "branch": "lab/monaco-listen"
+ },
+ {
+  "number": 2575,
+  "title": "[T-2575] Six forecasts carry most of the gain from opposing neighbours",
+  "author": "karasunokami",
+  "draft": false,
+  "updated_at": "2026-12-24T17:03:12Z",
+  "branch": "research/sideways-reversal"
+ },
+ {
+  "number": 2572,
+  "title": "[T-2572] Correction: six tags came off 3 to 288 s later than our label table said (#1632), corrected in a second version beside the unchanged first",
+  "author": "yesetsissenov",
+  "draft": false,
+  "updated_at": "2026-12-24T08:03:32Z",
+  "branch": "research/labels-off-time"
+ },
+ {
   "number": 2570,
   "title": "[T-2570] Hunting tracks showed no clear turn toward the slow caller in 73 before-and-after comparisons",
   "author": "karasunokami",
@@ -1590,14 +1686,6 @@
   "draft": false,
   "updated_at": "2026-12-24T02:51:10Z",
   "branch": "id-calfset"
- },
- {
-  "number": 2486,
-  "title": "[T02] Does incoming pace forecast the addressed listener's next opening?",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-24T18:29:36Z",
-  "branch": "w2h/261223-977f15ab/82"
  },
  {
   "number": 2486,
@@ -2380,7 +2468,7 @@
   "title": "[T-1620] A northern surge preceded 13 southern rises in 98 tests and raised forecast loss",
   "author": "vezmenov",
   "draft": false,
-  "updated_at": "2026-12-22T19:29:45Z",
+  "updated_at": "2026-12-25T09:51:38Z",
   "branch": "research/station-front"
  },
  {
@@ -2788,7 +2876,7 @@
   "title": "[T02] Two fixed directions fit 99 of 102 California histories with at most a slow receiver turn",
   "author": "GusevV1987",
   "draft": false,
-  "updated_at": "2026-12-24T07:31:53Z",
+  "updated_at": "2026-12-25T09:54:05Z",
   "branch": "fixed-directions"
  },
  {
@@ -2796,7 +2884,7 @@
   "title": "[T02] Moving all 240 Guadeloupe file cuts left no 10–100 ms timing forecast",
   "author": "GusevV1987",
   "draft": false,
-  "updated_at": "2026-12-22T05:08:34Z",
+  "updated_at": "2026-12-25T09:54:06Z",
   "branch": "guadeloupe-cuts"
  },
  {
@@ -2804,7 +2892,7 @@
   "title": "[T02] Too few qualifying dates to resolve near-zero delays on a Hawaiian array",
   "author": "GusevV1987",
   "draft": false,
-  "updated_at": "2026-12-24T09:05:39Z",
+  "updated_at": "2026-12-25T09:54:06Z",
   "branch": "sette-arrivals"
  },
  {
@@ -2897,10 +2985,10 @@
  },
  {
   "number": 279,
-  "title": "[T02] The last gap beat the two-path forecast on all four scored California dates",
+  "title": "[T02] Repeating the last gap had a lower average error than the two-path forecast, but was closer in only 55 of 102 California returns",
   "author": "GusevV1987",
   "draft": false,
-  "updated_at": "2026-12-24T07:31:52Z",
+  "updated_at": "2026-12-25T09:55:19Z",
   "branch": "cces-pace"
  },
  {
@@ -3102,6 +3190,14 @@
   "draft": false,
   "updated_at": "2026-12-21T20:29:16Z",
   "branch": "research/t02-echo-and-return"
+ },
+ {
+  "number": 45,
+  "title": "[T-45] Changing click count did not reliably elicit a faster reply in S01",
+  "author": "Darknesslog",
+  "draft": false,
+  "updated_at": "2026-12-23T00:55:44Z",
+  "branch": "research/novel-count-reply-latency"
  },
  {
   "number": 45,
