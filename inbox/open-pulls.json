@@ -1,5 +1,85 @@
 [
  {
+  "number": 3073,
+  "title": "[T-2868] Check whether a companion's preceding turn forecasts the next turn",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-25T19:05:07Z",
+  "branch": null
+ },
+ {
+  "number": 3072,
+  "title": "[T-1969] Can missing caller labels reverse historical recording ranks?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-25T19:05:07Z",
+  "branch": null
+ },
+ {
+  "number": 3071,
+  "title": "[T-3071] Does the guard axis keep the same rank at shared times?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-25T19:05:30Z",
+  "branch": null
+ },
+ {
+  "number": 3070,
+  "title": "[T-3070] Did the photograph log keep sight of other adults after a splash?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-25T19:04:36Z",
+  "branch": null
+ },
+ {
+  "number": 3069,
+  "title": "[T-1152] Do automated ADEON starts follow hours already marked present?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-25T19:04:06Z",
+  "branch": null
+ },
+ {
+  "number": 3068,
+  "title": "[T-3068] Can a nearer previous departure better forecast deep-dive depth?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-25T19:04:36Z",
+  "branch": null
+ },
+ {
+  "number": 3067,
+  "title": "[T-2892] Match recording opportunity after a companion leaves",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-25T19:04:06Z",
+  "branch": null
+ },
+ {
+  "number": 3066,
+  "title": "[T02] Check whether restarted caller numbers affect the latest-follower comparison",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-25T18:59:21Z",
+  "branch": null
+ },
+ {
+  "number": 3065,
+  "title": "[T-2848] Check what the two-end 0.1 ms pulse agreement certifies",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-25T18:59:21Z",
+  "branch": null
+ },
+ {
+  "number": 3064,
+  "title": "[T-3064] Can a common shift in gap duration reproduce the S03 tempo–rhythm slope?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-25T18:59:39Z",
+  "branch": null
+ },
+ {
   "number": 3063,
   "title": "[T-3063] Can a second recorder confirm two active tracks in the same minute?",
   "author": "eugeneasib",
@@ -27,48 +107,48 @@
   "number": 3060,
   "title": "[T-2307] Test whether two tags hear the same interior clicks in opposite order",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-25T18:40:52Z",
+  "draft": false,
+  "updated_at": "2026-12-25T18:43:45Z",
   "branch": null
  },
  {
   "number": 3059,
   "title": "[T-2434] Test third-click forecasts of a partner's late coda contour",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-25T18:30:42Z",
+  "draft": false,
+  "updated_at": "2026-12-25T18:44:39Z",
   "branch": null
  },
  {
   "number": 3058,
   "title": "[T-3058] Can dive-edge order forecast the next paired minke departure?",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-25T18:40:38Z",
+  "draft": false,
+  "updated_at": "2026-12-25T18:42:26Z",
   "branch": null
  },
  {
   "number": 3057,
   "title": "[T-2419] Test Pacific tempo prediction from disjoint short-call rhythms",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-25T18:41:07Z",
+  "draft": false,
+  "updated_at": "2026-12-25T18:43:45Z",
   "branch": null
  },
  {
   "number": 3056,
   "title": "[T-2472] Can a completed search-train summary warn of the next buzz?",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-25T18:41:07Z",
+  "draft": false,
+  "updated_at": "2026-12-25T18:43:45Z",
   "branch": null
  },
  {
   "number": 3055,
   "title": "[T-2592] Separate path speed and straightness during killer whale playback",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-25T18:40:34Z",
+  "draft": false,
+  "updated_at": "2026-12-25T18:42:26Z",
   "branch": null
  },
  {
@@ -83,32 +163,32 @@
   "number": 3053,
   "title": "[T-2555] Audit reciprocal caller and receiver crossovers in dolphin playbacks",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-25T18:40:22Z",
+  "draft": false,
+  "updated_at": "2026-12-25T18:42:26Z",
   "branch": null
  },
  {
   "number": 3052,
   "title": "[T-2124] Bound the Mediterranean fixed-ms timing score under millisecond rounding",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-25T18:27:52Z",
+  "draft": false,
+  "updated_at": "2026-12-25T18:44:39Z",
   "branch": null
  },
  {
   "number": 3051,
   "title": "[T-2736] Cross returning caller profiles with recorded company",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-25T18:40:47Z",
+  "draft": false,
+  "updated_at": "2026-12-25T18:43:45Z",
   "branch": null
  },
  {
   "number": 3050,
   "title": "[T-2544] Does a companion's reported return beat both whales' dive clocks?",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-25T18:40:23Z",
+  "draft": false,
+  "updated_at": "2026-12-25T18:42:26Z",
   "branch": null
  },
  {
@@ -116,7 +196,7 @@
   "title": "[T-3049] The diving call of Dominica has the same timing on six other islands, only in groups that use 1+1+3 (exploratory, no depth there)",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-25T18:16:47Z",
+  "updated_at": "2026-12-25T19:03:02Z",
   "branch": null
  },
  {
@@ -140,7 +220,7 @@
   "title": "[T-2526] Audit which male completed the matched dolphin pop interval first",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T18:00:03Z",
+  "updated_at": "2026-12-25T18:48:18Z",
   "branch": null
  },
  {
@@ -148,7 +228,7 @@
   "title": "[T-2748] Audit listener eligibility before a slow-click onset",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T18:40:58Z",
+  "updated_at": "2026-12-25T18:52:49Z",
   "branch": null
  },
  {
@@ -180,7 +260,7 @@
   "title": "[T-3041] Audit spectral coda timing across annotation exports",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T18:03:20Z",
+  "updated_at": "2026-12-25T18:48:19Z",
   "branch": null
  },
  {
@@ -196,7 +276,7 @@
   "title": "[T-2531] Compare dorsal-photo order with pair history for joint dives",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T18:40:54Z",
+  "updated_at": "2026-12-25T18:49:06Z",
   "branch": null
  },
  {
@@ -225,10 +305,10 @@
  },
  {
   "number": 3035,
-  "title": "[NEW] Without the days of other animals hunting whales still share course, depth and pace. \"Going down or up\" is no longer sure",
+  "title": "[T-3035] Without the days of other animals hunting whales still share course, depth and pace. \"Going down or up\" is no longer sure",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-25T18:36:48Z",
+  "updated_at": "2026-12-25T18:49:58Z",
   "branch": null
  },
  {
@@ -268,7 +348,7 @@
   "title": "[T-2736] Match returning callers on shared recordings",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T18:40:47Z",
+  "updated_at": "2026-12-25T18:52:49Z",
   "branch": null
  },
  {
@@ -324,7 +404,7 @@
   "title": "[T-2535] Timing alone selects every matching stereo alternative",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-25T18:36:24Z",
+  "updated_at": "2026-12-25T18:56:42Z",
   "branch": null
  },
  {
@@ -356,7 +436,7 @@
   "title": "[T-2122] A crowd did not hide slow clicks from our test: 12,474 rows added to the sound, the verdict stays",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-25T17:48:20Z",
+  "updated_at": "2026-12-25T18:46:25Z",
   "branch": null
  },
  {
@@ -380,7 +460,7 @@
   "title": "[T-3016] Our four planned tests on shared depth stand with another person's shape and vertical of the recorders",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-25T18:20:57Z",
+  "updated_at": "2026-12-25T18:45:41Z",
   "branch": null
  },
  {
@@ -449,10 +529,10 @@
  },
  {
   "number": 3007,
-  "title": "[T-3007] Is the shared course only a habit of the place at that hour? Undecided at 24 recorders, no such habit seen",
+  "title": "[T-3007] Is the shared course only a habit of the place at that hour? Undecided at 24 recorders",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-25T18:40:44Z",
+  "updated_at": "2026-12-25T18:49:17Z",
   "branch": null
  },
  {
@@ -612,7 +692,7 @@
   "title": "[T-2233, T-2559, T-2122] Programs, tracks and tables of three rebuilds from the original sound",
   "author": "GusevV1987",
   "draft": false,
-  "updated_at": "2026-12-25T18:40:40Z",
+  "updated_at": "2026-12-25T18:44:32Z",
   "branch": null
  },
  {
@@ -620,7 +700,7 @@
   "title": "[T-2986] Who clicked when: 15,832 whale tracks at 32 deployments of ADEON and AEON, minute by minute",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-25T18:07:33Z",
+  "updated_at": "2026-12-25T18:49:58Z",
   "branch": null
  },
  {
@@ -764,15 +844,15 @@
   "title": "[T-2968] One lander at Blake Escarpment tilted in autumn 2019: every depth from it again, no planned verdict changes",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-25T18:25:12Z",
+  "updated_at": "2026-12-25T18:51:48Z",
   "branch": "claude/lander-moved"
  },
  {
   "number": 2967,
-  "title": "[T-2559] Three pages measured again from the sound by @GusevV1987: all three stand, each with less behind it",
+  "title": "[T-2559] Three pages measured again from the sound by @GusevV1987: each has less behind it, and depth is not reproduced by their plan",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-25T18:15:37Z",
+  "updated_at": "2026-12-25T18:44:13Z",
   "branch": "claude/recounted-from-sound"
  },
  {
@@ -828,7 +908,7 @@
   "title": "[T-2959] Does a whale's click tell what the sea floor is made of? (twelve places, planned test, undecided)",
   "author": "Tenischev",
   "draft": false,
-  "updated_at": "2026-12-25T18:34:15Z",
+  "updated_at": "2026-12-25T18:51:24Z",
   "branch": "seabed-copy"
  },
  {
@@ -860,7 +940,7 @@
   "title": "[T-2949] An Ali-only spectral reference scores 52.6% across four two-whale scenes",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-25T18:41:22Z",
+  "updated_at": "2026-12-25T19:06:40Z",
   "branch": "caller-57-ali-one-reference"
  },
  {
@@ -884,7 +964,7 @@
   "title": "[T-2940] Three other receivers recover 11 of 12 marks across two Hawaiian paths",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-25T18:27:42Z",
+  "updated_at": "2026-12-25T19:02:35Z",
   "branch": "hear-52-hawaii-twelve-marks"
  },
  {
@@ -1184,92 +1264,12 @@
   "branch": "claude/known-whale"
  },
  {
-  "number": 2902,
-  "title": "[T-2902] The gap that warns of an ending can already cross it on 40 of 95 decisions",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-25T18:28:36Z",
-  "branch": "hear-38-closing-as-cut"
- },
- {
-  "number": 2901,
-  "title": "[T-475] Attribute P = 0.043 to clicking in the Norway playback study",
-  "author": "gulldan",
-  "draft": false,
-  "updated_at": "2026-12-25T14:18:33Z",
-  "branch": "fix/playback-attribution"
- },
- {
-  "number": 2900,
-  "title": "[T-2900] The Gulf's sperm whales show no second quiet spell after sunset: 0% (-6 to +7) against the time before it",
-  "author": "boris-timofeenko",
-  "draft": false,
-  "updated_at": "2026-12-25T18:12:03Z",
-  "branch": "research/dusk"
- },
- {
-  "number": 2899,
-  "title": "[T-2899] Four sperm whales may end dives together a little more than their own clocks allow (35 in 100, 29 to 31 expected). As a habit of companions it is not shown",
-  "author": "Danikanik",
-  "draft": false,
-  "updated_at": "2026-12-25T14:02:41Z",
-  "branch": "research/beyond-clocks"
- },
- {
   "number": 2898,
   "title": "[T-2898] On four Dominica dates, changing the presumed listener reverses the comparison in five of eight trains",
   "author": "alexalexalex333000-ctrl",
   "draft": false,
   "updated_at": "2026-12-25T13:34:48Z",
   "branch": "research/unknown-side"
- },
- {
-  "number": 2897,
-  "title": "[T-1079] End the listener’s acceleration history at the forecast time",
-  "author": "gulldan",
-  "draft": false,
-  "updated_at": "2026-12-25T11:41:02Z",
-  "branch": "fix/coda-history"
- },
- {
-  "number": 2896,
-  "title": "[T-1229] Require 480 s between shuffled runs and share one draw per listener dive",
-  "author": "gulldan",
-  "draft": false,
-  "updated_at": "2026-12-25T11:41:00Z",
-  "branch": "fix/stop-review"
- },
- {
-  "number": 2895,
-  "title": "[T-2895] Check for a delayed copy before assigning near-start clicks",
-  "author": "weals-theater",
-  "draft": false,
-  "updated_at": "2026-12-25T11:40:33Z",
-  "branch": "research/blind-gap-tracks-25dec-b0a770"
- },
- {
-  "number": 2894,
-  "title": "[T-1326] End pressure at tag release and require matched surfacings on the same side",
-  "author": "gulldan",
-  "draft": false,
-  "updated_at": "2026-12-25T11:40:57Z",
-  "branch": "fix/companion-review"
- },
- {
-  "number": 2893,
-  "title": "[T-2893] A sperm whale's own clock foretells the end of its hunt ten minutes ahead in six seas, not off Norway",
-  "author": "Danikanik",
-  "draft": false,
-  "updated_at": "2026-12-25T13:26:39Z",
-  "branch": "research/own-clock"
- },
- {
-  "number": 2892,
-  "title": "[T-2892] After a tagged sperm whale calls, the other whales leave the surface about as often as at other times: 5 of 52 departures, 5.2 expected",
-  "author": "vectorvp",
-  "draft": false,
-  "updated_at": "2026-12-25T14:53:37Z",
-  "branch": "research/untagged-listeners"
  },
  {
   "number": 2891,
@@ -1508,7 +1508,7 @@
   "title": "[T-2790] No sign that two kinds of Pacific white-sided dolphins, told apart by their clicks, avoid each other from day to day",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T17:08:39Z",
+  "updated_at": "2026-12-25T18:47:17Z",
   "branch": "research/two-dialects"
  },
  {
@@ -1548,7 +1548,7 @@
   "title": "[T-2767] Pacific calls that stand together are short and long versions of one rhythm, not calls of like pace",
   "author": "makifag",
   "draft": false,
-  "updated_at": "2026-12-25T18:15:11Z",
+  "updated_at": "2026-12-25T19:02:32Z",
   "branch": "research/pace-company"
  },
  {
@@ -2356,7 +2356,7 @@
   "title": "[T-1949] Listener data from other toothed whales: open killer-whale DTags hold no simultaneous pair",
   "author": "aklto",
   "draft": false,
-  "updated_at": "2026-12-24T11:28:48Z",
+  "updated_at": "2026-12-25T18:46:07Z",
   "branch": "kw-dtag-pairs"
  },
  {
