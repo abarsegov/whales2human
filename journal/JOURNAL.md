@@ -1734,4 +1734,4 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 
 **Idea kept, not planned: Norway.** Tables of @gulldan (T-2686) could tell whether solitary males share a pace beyond size. The nights are too unlike in weight, some 2 to 3 count. The archive at ETH is not open from here.
 
-**E142 and E143 are written up and ready to open** (`claude/audience-in-sound`, `claude/upright`), with notes for @lemonleks (#2986) and @1nkfox (#2803). `main` merged into #2389, #2700, #2903, #2967, #2968, #2969 and the test of the hour at a place.
+**E142 and E143 are written up and ready to open** (`claude/audience-in-sound`, `claude/upright`), with a note for @lemonleks (#2986). `main` merged into #2389, #2700, #2903, #2967, #2968, #2969 and the test of the hour at a place.
