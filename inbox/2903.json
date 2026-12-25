@@ -43,6 +43,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2903#pullrequestreview-6508190382",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6508690723,
+   "submitted_at": "2026-12-25T15:23:03Z",
+   "body": "Both points of the last review are answered. The Gulf of Mexico wording now has its limits. The four draws have a program and output, and separate code gives the same +0.16, -0.05, 0.00 and -0.34% from your table. The coast verdict also holds: -1.8% (-2.9 to -0.8) left, 23 of the 24 deciding cases, \"undecided\".\n\nOne thing blocks the merge: the new angle numbers count tracks that are not published whales.\n\n`asked.py` line 55 calls `C.accept(t, az, [w])` for one track at a time. The rule that drops a second track sharing 25% or more of its clicks with another then has nothing to compare with. So `bearings.csv.gz` has 9,671 rows, while `atlantic.csv.gz` has 8,459 whales for the same 4,335 recordings. 701 recordings have too many rows, 1,212 in all, and none has too few.\n\nThis matters because `discoveries/crowd-pace.md` line 92 now says 17% and 29%, and that the earlier \"one in ten and one in four\" was too low. That correction is not shown. Removing the surplus from the closest pairs leaves about 10%, removing the most isolated about 20%. With six or more published whales the same two ways give about 16 and 41%.\n\nPlease pass all tracks of a recording to `accept` together, as `coast.py` does in `first`, and check that the row counts match `atlantic.csv.gz`. Then rebuild the table and output, and correct line 92 and the description here. The verdicts for both seas do not depend on it.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2903#pullrequestreview-6508690723",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

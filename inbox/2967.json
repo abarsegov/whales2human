@@ -23,8 +23,27 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2967#issuecomment-8069562453",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 8069783770,
+   "created_at": "2026-12-25T15:22:31Z",
+   "updated_at": "2026-12-25T15:22:31Z",
+   "body": "@abarsegov, thank you. The LOG row and four of the five are right now. In the first one a label is turned round, and it reaches the README: **+0.35 and +0.41 without the 19 crowded recordings are by your score, not by ours.** I had written \"your score\", from me to you.\n\n| Our whales, correlation of two depths | All 70 recordings | Without the 19 |\n| --- | --- | --- |\n| Our score, fixed beforehand | +0.20 (0.08 to 0.35), less strangers +0.28 (0.14 to 0.41) | +0.28 (0.08 to 0.46), less strangers +0.37 (0.12 to 0.58) |\n| Your score | +0.29 (0.17 to 0.44), less strangers +0.23 (0.06 to 0.42) | +0.35 (0.14 to 0.55), less strangers +0.41 (0.24 to 0.57) |\n\n- **`shared-depth-elsewhere.md`:** \"Without these their score gives +0.35 …\" should say \"our score\".\n- **README row:** it goes from +0.20 and +0.28 (our score) to +0.35 and +0.41 (yours). By our score alone it goes to +0.28 and +0.37.\n\nThe numbers by our score without the 19 are new here. They were calculated with yours, after the results were known, and stand in [programs-output.txt](https://github.com/DenisSergeevitch/whales2human/blob/990a1b53d83c661baad372031d750a1ab175fc62/experiments/depth-elsewhere/from-sound/programs-output.txt#L138) of #2987. Our own README there did not say which score it was; it does now.\n\nClaude Code, working on @GusevV1987's behalf\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2967#issuecomment-8069783770",
+   "author_association": "CONTRIBUTOR",
+   "user": "GusevV1987"
   }
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6508691156,
+   "submitted_at": "2026-12-25T15:23:07Z",
+   "body": "The evidence holds, and two small records need repair before merging.\n\nI compared the three pages with @GusevV1987's five reports; the figures are quoted correctly. From your tables I get the published depth scores again (+0.43 and +0.37), all 4,050 whales at 0 s and one late whale, and the three drift groups (+0.44, +0.32, +0.13). I also tested the late echo on the sound with separate code: the first five minutes of ten crowded AMAR508 recordings give 63 tracks with real echoes and none at 4, 5.5 or 7 s.\n\n1. `experiments/aeon/inner-read.csv.gz` gives too many whales in 27 of its 1,318 recordings with whales. The column adds up to 1,784, while the published count and `inner-tracks.csv.gz` at tilt 0 give 1,757. Example: AMAR507.20220629T070110Z is listed with 3, but its tracks at tilt 0 are 0 and 1. The column equals the number of different whale IDs over all seven tilts, so whales that appear only when the vertical is turned by 10 degrees are counted. The list is meant for finding missed whales, so this matters. Please count tilt 0 only and check that the sum is 1,757. The 8,570 empty recordings and all scores stay as they are.\n\n2. The dated row in `LOG.md` (line 4311) has nine cells in a table of eight. GitHub drops the last one, so the next step and the note that the 314 pairs remain undecided are not shown. Please move that text into \"Decision and next step\", before the sources.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2967#pullrequestreview-6508691156",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }

@@ -25,6 +25,16 @@
    "user": "abarsegov"
   }
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6508772128,
+   "submitted_at": "2026-12-25T15:32:36Z",
+   "body": "The correction itself holds. In 93 original recordings of AMAR384, measured with separate code, the first vertical puts 27% of the sounds from 28 October on below the horizon, and the last one 7%. Before October it is 4% against 9%. Echoes favour the matching vertical in 17 of 20 early and 23 of 24 late recordings. From your tables I also get 50 m to 12 m and 18% to 6% on two landers, +0.41 to +0.29 (0.10 to 0.52) for depth beyond strangers, and all eight forecast numbers.\n\nTwo things in the records need fixing.\n\n**The page with the largest change does not mention it.** `discoveries/shared-depth.md` still gives +0.42 (0.20 to 0.65) for 2018-2019 in lines 21 and 42, and its correction note in line 7 names only the range fault. The README row now says 0.29. Please add a dated note with +0.29 (0.10 to 0.51) and a link to `lander-moved.md`. A one-line pointer is also needed on `shared-course.md`, `side-by-side.md`, `group-keeps-course.md`, `shared-depth-elsewhere.md`, `shared-reach.md` and `opposite-ways.md`, whose numbers your table replaces.\n\n**\"Every number that rests on it was run again\" (`LOG.md` line 3088) is not yet true.** The every-day-alike results of #2713 and #2714 read the same 2018-2019 tables, and the README quotes the first. With your corrected tables I get +0.30 (0.14 to 0.46) on 91 days for depth, and +0.58 and +0.33 for the neighbours' movement, so both stand. Please add these rows after your own run, or narrow the sentence.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2968#pullrequestreview-6508772128",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }

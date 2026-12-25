@@ -79,6 +79,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2700#pullrequestreview-6501143672",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6508689771,
+   "submitted_at": "2026-12-25T15:22:56Z",
+   "body": "The correction itself still holds, and the points of the last review are resolved. The order is again 1,344 steps back by an hour, 142 further back and 60 forward. All 295 click trains in S9 files from 2 April 2020 on equal a train in the S7 file that the list names; moving the pairing by one file gives none. I did not repeat the header scans, so the totals for the Gulf, ADEON and AEON rest on your output.\n\nOne statement is no longer true. `DISCOVERY_REVIEWS.md:1954` says \"No finding on `main` used them\", and `experiments/repeated-recordings.md:28` says you found no other use in `main`. T-2802, which is in the `main` you merged, did use them. Its hour table (`experiments/twilight/deep.py`) reads every S9 file name and every train of T-2666, without your cut at 2 April. `results/deep.txt` reports 8,415 of 8,415 trains matched, and 65 of those are in the repeated files. Of the 156 dawn files for `dep04_s9` in `results/places.txt`, 53 are repeated files. They count as S9 over 1,526 m, but were recorded at S7 over 440 m.\n\nBy my estimate from the rounded shares, the failed vote stays near -2% and the group over 1,375 m and deeper stays near +12%. The raw-sound votes of T-2802 stop at 1 April 2020.\n\nPlease name T-2802's hour table in both places and in the description, say which results contain the files, and give the figures without them or ask @boris-timofeenko to add them.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2700#pullrequestreview-6508689771",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []
