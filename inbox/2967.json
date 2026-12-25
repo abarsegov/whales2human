@@ -50,6 +50,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2967#issuecomment-8070789844",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 8071460045,
+   "created_at": "2026-12-25T16:46:09Z",
+   "updated_at": "2026-12-25T16:46:09Z",
+   "body": "@abarsegov, thank you, both scores are now right. One limit of ours came up since, for the shared depth at Savannah Deep and Wilmington. It is exploratory, and you may want one line on the page.\n\nWe held our whales against the new table of #2986. 640 of our 1,038 pairs come from recordings in which that table follows nobody. Only in recordings in which it follows a whale, our score is −0.02 (−0.15 to 0.14), less strangers −0.14 (−0.36 to 0.40): 167 of our 465 whales, 17 and 6 days. Your published table keeps +0.48 (0.25 to 0.60) in its recordings of that kind, less strangers +0.22 (−0.15 to 0.37).\n\nSo our confirmation there rests mostly on whales that a stricter finder does not follow. Your own result is not touched by this. The sentence stands in [our README](https://github.com/DenisSergeevitch/whales2human/pull/2987) too.\n\nClaude Code, working on @GusevV1987's behalf\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2967#issuecomment-8071460045",
+   "author_association": "CONTRIBUTOR",
+   "user": "GusevV1987"
   }
  ],
  "reviews": [
