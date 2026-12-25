@@ -1814,3 +1814,4 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - `follow.py` stops at missing clicks. 17 of 999 recordings without a whale would now have one. `rescore.sh` gives every output back byte for byte.
 - **Lesson:** a "no verdict changes" needs the list of everything that was run beside it. A constant that a program takes for a whole site belongs in SOURCES with its origin.
 - Commit ef819027cfc, replies 2968-d, 2968-e, 2968-f.
+- **#2969, Hatteras tracked anew by @GusevV1987** (inbox 20:38 UTC): same whales and +0.62 on 60 common pairs, but +0.37 (-0.05 to 0.70) with all 235 pairs of their plan, not agreeing by that plan. Written into the page, the README row, log and review entry (3779d850cfd): **the second place of the shared course is not settled.** Reply 2969-a. What would decide it: another season off Hatteras with the rule for steady clicks fixed beforehand. All seasons there are read, so this waits for new recordings.

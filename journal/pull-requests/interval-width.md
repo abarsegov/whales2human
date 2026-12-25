@@ -7,7 +7,7 @@ A check of our own intervals, by a rule of @cheack. #2272, which this waited for
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code wrote the rule of #2716 anew, ran it over our merged planned results away from Blake Escarpment, and tested it on fresh made-up worlds.
 - **Type:** correction of our own intervals, made after all scores. No new recordings, no new claim about whales.
-- **After this PR a reader should believe:** the common course off Hatteras and one of the two held tests of the common click pace are weaker than their intervals said, and not gone. The other planned results stand.
+- **After this PR a reader should believe:** the common course off Hatteras and one of the two held tests of the common click pace are weaker than their intervals said, and not gone. The course off Hatteras is also not settled when the whales are tracked anew. The other planned results stand.
 
 Two README rows are qualified. The progress bar is unchanged.
 
@@ -27,6 +27,7 @@ We draw whole days again and take the middle 95%. When few days carry the weight
 - **Without an interval both still differ from 0.** When the sum of every day gets a random sign, p is 0.013 for the course and 0.030 for the pace (two-sided). For all the others that held it is 0.002 or less. Asked after seeing the table.
 - **For the pace @cheack had asked first,** in #2721, with made-up whales: unrelated ones reach +0.63 in 1.2% of the worst worlds. The ways disagree by a hair about 0 and agree that the result is weak.
 - **Also for the two:** 12 of 15 days are above 0 in both, and both beat whales of other days (p 0.0005).
+- **Tracked anew, added on the evening of 25 December.** @GusevV1987 found the Hatteras whales again from the sound. On common pairs the course comes back (+0.62), with all whales of their plan it is +0.37 (-0.05 to 0.70) and does not agree by that plan. The page, the README row, the log and the review entry say so.
 - **The verdicts by the plans stand.** They named the drawn interval.
 - **Weakest point:** the worst of six made-up kinds is a cautious choice, and real days may differ in other ways. Groups that stay for days are not covered.
 - **Not covered:** forecasts from fitted slopes, and our open pull requests. The affected one, #2311, has a comment of its own.
