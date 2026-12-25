@@ -40,6 +40,7 @@ BRANCHES = {                                                                # me
     "claude/hour-of-the-place": (3007, None),
     "claude/upright": (3016, None),
     "claude/audience-in-sound": (3019, None),
+    "claude/which-animal": (0, None),
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")
