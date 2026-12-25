@@ -43,6 +43,7 @@ BRANCHES = {                                                                # me
     "claude/recounted-from-sound": (0, None),
     "claude/lander-moved": (0, None),
     "claude/interval-width": (0, None),
+    "claude/hour-of-the-place": (0, "claude/gulf-again"),
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")

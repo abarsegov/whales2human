@@ -1659,3 +1659,13 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - What waited for #2272 is ready: `claude/lander-moved` (E126) and `claude/interval-width` (E129), each with main in it, records at places of their own, both replayed. To be opened.
 - #2388 has main in it, its parents are merged. #2389 waits for #2388, #2325 for #2273, #2331 for #2325.
 - `claude/recounted-from-sound` and `claude/interval-width` change neighbouring rows of the README table. After one is merged, the other needs `sync.py`.
+
+### E140 Is the shared course only a habit of the place at that hour? (2026-12-25, 12:25 to 12:45 UTC, **undecided**)
+
+- **Why:** #2725 by @solucas1 (merged 12:11 UTC) measured our shared course at Blake Escarpment again from the sound and got it back (+0.29). But strangers of the same hour, 3 to 15 days away, were nearly as alike there (+0.20 beside +0.25), with two days holding 71% of the weight. They ask for many neighbouring days. Our Gulf recorders have them.
+- **Plan** 1cc728f2475, public before the score. Branch `claude/hour-of-the-place`, builds on #2388 (its tables). `experiments/place-hour/`.
+- **Result:** strangers of the same hour 0.00 (-0.13 to 0.12). Pairs +0.17, difference +0.17 (-0.02 to 0.39), 523 pairs in 60 weeks: **undecided**. Entrance of the Gulf, no vote: strangers -0.01 (-0.03 to 0.02), difference +0.15 (0.01 to 0.32).
+- **Lesson:** the plan took the published likeness (+0.28) for the power, but the test uses whole tracks and only pairs with a stranger. These score +0.17, and there the power is 44%, not 86%. The score of the pairs was no secret, so it should have been computed on the very pairs of the test before the plan was frozen.
+- After the score: whole tracks against the common time make no steady difference (+0.06, 0.00, -0.06 at three groups). No sign of a shared moment.
+- To be opened after #2388. Then tell @solucas1 on #2725.
+- #2642 by @NikitaZhidkov, merged: upper limits for what a coda can do to another whale's next act (dive at most 0.7 times, turn 3.5 times, effort 5.3 times). Good place to look before any new test with codas.

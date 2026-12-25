@@ -51,3 +51,4 @@ When a text file differs from the pull request, [`tools/post_office.py`](tools/p
 | to open | Three pages measured again from the sound by @GusevV1987: all three stand, each with less behind it | `claude/recounted-from-sound` | [recounted-from-sound.md](pull-requests/recounted-from-sound.md) | ready |
 | to open | One lander at Blake Escarpment tilted in autumn 2019: every depth from it again, no planned verdict changes | `claude/lander-moved` | [lander-moved.md](pull-requests/lander-moved.md) | ready |
 | to open | Our intervals are too narrow where few days count: two merged planned results are weaker than we said, not gone | `claude/interval-width` | [interval-width.md](pull-requests/interval-width.md) | ready |
+| later, after #2388 | Is the shared course only a habit of the place at that hour? Undecided at 24 recorders, no such habit seen | `claude/hour-of-the-place` | [hour-of-the-place.md](pull-requests/hour-of-the-place.md) | waits for #2388 |
