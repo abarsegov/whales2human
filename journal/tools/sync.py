@@ -25,10 +25,9 @@ import settle  # noqa: E402
 
 MAIN = "https://github.com/DenisSergeevitch/whales2human"
 # branch: (pull request, branches it builds on)
-BRANCHES = {                                                                # merged and taken out: #1254 to #1257, #1522, #1523, #1613, #1614, #1782, #1977, #1978, #2038, #2069, #2097, #2122, #2135, #1976, #1979, #2558, #2559, #2560, #2564, #2666, #2719
+BRANCHES = {                                                                # merged and taken out: #1254 to #1257, #1522, #1523, #1613, #1614, #1782, #1977, #1978, #2038, #2069, #2097, #2122, #2135, #1976, #1979, #2558, #2559, #2560, #2564, #2666, #2719, #2158
     "claude/aeon-new-recorders": (2022, None),
     "claude/shared-reach": (2150, None),
-    "claude/opposite-ways": (2158, "claude/shared-reach"),
     "claude/gulf-course": (2233, "claude/aeon-new-recorders"),
     "claude/pace-by-day": (2273, "claude/gulf-course"),
     "claude/range-fix": (2272, None),
