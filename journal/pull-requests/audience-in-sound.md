@@ -7,7 +7,7 @@ Answers a doubt about our own test in #2122, raised by @DenisSergeevitch in the 
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code froze the plan (b0c33886d80), added the rows to the sound, ran the published detector and scored once.
 - **Type:** planned check of a possible error on known recordings.
-- **After this PR a reader should believe:** slow clicks are lost a little more often in a crowd, but too little to hide an audience effect from our test.
+- **After this PR a reader should believe:** other whales do not hide slow clicks from our test in a way that could cover an audience effect.
 
 No README row changes. The progress bar is unchanged.
 
@@ -23,14 +23,15 @@ No README row changes. The progress bar is unchanged.
 | For each further whale, test seasons, 421 sets | Odds of slow clicks |
 | --- | ---: |
 | Published | x1.02 (0.87 to 1.21) |
-| The loss alone | x1.02 (0.99 to 1.06) |
-| **With the loss taken out** | **x1.00 (0.86 to 1.18)** |
+| Share of added rows found | x1.02 (0.99 to 1.06) |
+| **Corrected for it** | **x1.00 (0.86 to 1.18)** |
 
+- **No loss for the whales that count:** they are more than 90 degrees from the caller, and with each further one the detector finds 2% more rows, not fewer. We had written the sign the wrong way round, @DenisSergeevitch noticed it. The fall to 53% in the first table compares unlike recordings and counts near whales too.
 - **Verdict by the plan:** no audience effect, as published. The limit was an upper end below 1.25.
 - **Corrected on the page:** our first trial found 89% of its rows. In the sound it is 60%. Counted right, the 11% with six or more whales would be nearer 13%.
 - **Weakest point:** single seasons go both ways, 2023 x0.89 (0.75 to 1.07), 2024 to 2025 x1.18 (0.87 to 1.56). They had no vote.
 - **Not covered:** whales that are not counted because their usual clicks are hidden, and rows that come about by chance.
-- **Sources:** S-AEONL and S-AEON in SOURCES.md. The table of the added rows is ours. No audio included.
+- **Sources:** S-AEONL and S-AEON in SOURCES.md. SHA-256 of all 1,905 recordings, 1,201 of them added after the review. The table of the added rows is ours. No audio included.
 - **Replay:** `experiments/README.md#slow-clicks-and-their-audience`, one minute from the published table, numpy. Adding the rows anew needs the sound.
 
 ## Before requesting review

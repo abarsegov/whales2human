@@ -25,14 +25,12 @@ import settle  # noqa: E402
 
 MAIN = "https://github.com/DenisSergeevitch/whales2human"
 # branch: (pull request, branches it builds on)
-BRANCHES = {                                                                # merged and taken out: #1254 to #1257, #1522, #1523, #1613, #1614, #1782, #1977, #1978, #2038, #2069, #2097, #2122, #2135, #1976, #1979, #2558, #2559, #2560, #2564, #2666, #2719, #2158, #2272, #2311, #2788, #2022, #2150, #2310, #2388, #2787
+BRANCHES = {                                                                # merged and taken out: #1254 to #1257, #1522, #1523, #1613, #1614, #1782, #1977, #1978, #2038, #2069, #2097, #2122, #2135, #1976, #1979, #2558, #2559, #2560, #2564, #2666, #2719, #2158, #2272, #2311, #2788, #2022, #2150, #2310, #2388, #2787, #2859, #2868
     "claude/pace-by-day": (2273, None),
     "claude/who-leads": (2325, "claude/pace-by-day"),
     "claude/forecast-table": (2331, "claude/who-leads"),
     "claude/company-pace": (2389, None),
     "claude/repeated-recordings": (2700, None),
-    "claude/near-and-quiet": (2859, None),
-    "claude/third-whale": (2868, None),
     "claude/known-whale": (2903, None),
     "claude/recounted-from-sound": (2967, None),
     "claude/lander-moved": (2968, None),
@@ -40,7 +38,7 @@ BRANCHES = {                                                                # me
     "claude/hour-of-the-place": (3007, None),
     "claude/upright": (3016, None),
     "claude/audience-in-sound": (3019, None),
-    "claude/which-animal": (0, None),
+    "claude/which-animal": (3035, None),
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")

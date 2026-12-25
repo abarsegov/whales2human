@@ -1767,3 +1767,19 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - "Down or up" without the doubtful days with these leans: +0.11 (0.03 to 0.23) against +0.08. It stays undecided.
 - **Lesson:** a number copied from an open pull request can be withdrawn the same day. Keep its version, and make the run repeatable with one command. It took ten minutes.
 - **Open:** why the echoes at WIL2019-532 want an upright mast.
+
+**E148 · Doubtful days again with the shorter list (`claude/which-animal`, #3035, plan d13ad6b4999 before the score, 17:55 UTC).** @lemonleks now marks a day only if four whales or more were followed on it: 18 `other` days in place of 95. All eleven published scores stand. "Down or up" is on the line with our vertical (+0.063, strangers reach +0.062 to +0.067) and holds with theirs (+0.105 against +0.067): **undecided** stays. The fall in 2018-2019 is no longer beyond chance (8.2%, limit 5%), so that prediction failed. Clicks in company -2.5% (-4.0 to -1.3).
+- **Lesson:** a rule that 100 random draws decide is not a result when the number lies on the line.
+
+**E149 · Did AMAR384 move more than once in autumn 2019? Yes, again on 5 November (`claude/lander-moved`, #2968, exploratory, 17:40 to 18:15 UTC).** @lemonleks said so. A second lander heard the same whales from 28 October 2019 on and is the judge: depth of each whale from both.
+- 28 October to 4 November: our vertical, half within 12 m (135 whales). Theirs, with their shape, 36 m (143).
+- From 5 November: ours 84 m, 43% off by more than 100 m (7 whales). Theirs 11 m, 2% (43).
+- **We missed a step of about 8 to 11 degrees.** It touches 44 of 862 recordings with whales, 5 to 12 November 2019.
+- **An idea that failed:** fit the vertical to the echoes, make the tracks again, fit again, until it stands still. It does stand still, but in the first eight days the second lander likes the result less (42 m) than the fit we had (12 m). A search that feeds on its own finds drifts. Not used.
+- **To do:** a plan, then a fourth period in #2968.
+
+**25 December, 18:20 UTC, inbox 27895ddb7cf.** #2859 (near and quiet), #2868 (third whale), and #2852 of @cheack are merged. The last collided with #2903, both texts are kept.
+- **#2967:** @GusevV1987 corrected their depths: one recorder off Wilmington leaned in two ways. By their plan our shared depth at two more sites is now **not reproduced** (+0.09, -0.10 to 0.33), by our score it is there (+0.22, 0.05 to 0.43). The split by the stricter table compared two calculations and is withdrawn. Our own recount of their whales agrees.
+- **#3016:** the maintainer found that a third of the pairs of test 1 was gone and we had not said so. **On the shared minutes the likeness falls from +0.46 to +0.30 (0.06 to 0.67).** Minute tables published. @GusevV1987 settled the riddle of WIL2019-532: its mast leans.
+- **#3035:** @siriusfreak ran the scores again, also with the newer list, and gets the same.
+- **Lesson:** beside a score made again, always give the number of pairs, and the score on the pairs that both versions have. A total can stay while its parts change.
