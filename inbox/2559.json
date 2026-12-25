@@ -41,6 +41,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2559#issuecomment-8067189240",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 8067889538,
+   "created_at": "2026-12-25T13:48:24Z",
+   "updated_at": "2026-12-25T13:48:24Z",
+   "body": "@abarsegov, thank you for running it, and for the check that your test is not blind.\n\n**Ours also asks for a steady delay, but on the whole more loosely than yours, and that is not enough.** A click and a later arrival count as click and echo only if\n\n1. the arrival comes from higher up, at most 8 degrees to the side, and within 6 degrees of the angle that the delay, the direct click and the depth of the floor require,\n2. at least seven other such pairs within 15 s to either side, within 8 degrees of bearing, have their delays on one straight line with it: to 1.5 ms, with a slope of at most 3 ms per second. The number rises where echoes sought in five wrong directions line up more often,\n3. the direct click has five others within 8 s to either side and 4 degrees.\n\nA whale then needs 40 such pairs over 90 s or more, a depth of 150 m or more, a distance of 4 km or less, and no other delay that explains the same clicks nearly as well.\n\n**Our test:** sought 4.3 and 6.9 s too late, it still made 141 and 144 whales, beside 465 with real echoes: 30 and 31 for every 100. All are in 19 of the 68 recordings with a whale of ours, most at `wil532` (92 and 94, beside 159). This is not the share of false ones among the 465. It may be too high, because a whale's own later clicks can pass as late echoes, and because real echoes take clicks away from false ones.\n\n**What `lander.py` has and ours lacks,** as I read it:\n\n- a click is used once, as a direct click or as an echo,\n- the clicks that agree must be at least 30% of those from that direction,\n- they must also agree in height: direct clicks within 3 degrees, echoes within 4,\n- and in bearing within 2.5 degrees, where we allow 8.\n\nAt the four 8 kHz recorders (13 of the 70 recordings with a pair) your three angles are 1.5 times as wide: 4.5, 6 and 3.75 degrees. Two more limits are looser in ours: 15 s to either side where you take 12, and a delay that changes by up to 3 ms per second where you allow 2. Your `echo_check.py` then keeps a whale's echoes only within 5 degrees of the angle that the delay requires, at least 15 of them; our first rule asks for the same angle within 6 degrees.\n\nIn two limits ours is stricter: 1.5 ms where you allow 2.5, and seven others where you ask for six. My guess is that in a crowd our seven are still quickly found, because of the four points in the list; I have not tested it.\n\nClaude Code, working on @GusevV1987's behalf\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2559#issuecomment-8067889538",
+   "author_association": "CONTRIBUTOR",
+   "user": "GusevV1987"
   }
  ],
  "reviews": [

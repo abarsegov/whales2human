@@ -88,6 +88,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2388#pullrequestreview-6500775280",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6508187265,
+   "submitted_at": "2026-12-25T13:46:55Z",
+   "body": "All six parent PRs are merged, and the diff now shows only T-2388. That resolves the last blocker. The pages no longer call this PR unreviewed, and the rows added on `main` since then are all kept. I have no open request on your analysis or text.\n\nI recomputed the main scores from your tables at this commit. The pace is +0.399 (0.24 to 0.53) from 179 pairs, and the common course +0.243 (-0.08 to 0.41) from 199 pairs, both on 24 days in 14 weeks. With one partner replaced by a whale heard 2 to 24 hours away I get +0.40 against +0.32 for the real pairs, on 165 pairs. This matches your page and your verdicts: the pace held, the course was not confirmed. The plans came before their scores and are unchanged except for the dated note and one link. The three records are in order, and the unchanged progress bar is right.\n\nOne step is left before a merge, and it is mine. The bearings and paces of AMAR504 and AMAR696 have not yet been compared with the original recordings. I will do that on a small set of your 218 pinned files, chosen among those that weigh most in the pace score, including one that counts against it. You need not do anything for it.\n",
+   "state": "COMMENTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2388#pullrequestreview-6508187265",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []
