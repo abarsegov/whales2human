@@ -7,7 +7,7 @@ Uses the shape, vertical and lean of each recorder from #2986 by @lemonleks, cop
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code froze the plan before any new depth was worked out (e6f13b2bc99), made the tracks again from our click tables, and ran the published programs without changing a line.
 - **Type:** check of a possible error on known whales and days. No new recordings.
-- **After this PR a reader should believe:** the four planned tests on depth that had held do not hang on our own idea of which way is up. Two of their seven intervals are at the edge when widened for heavy days.
+- **After this PR a reader should believe:** the four planned tests on depth that had held do not hang on our own idea of which way is up. One of their seven intervals is at the edge when widened for heavy days.
 
 No README row changes. The progress bar is unchanged. Three pages get a dated note at the top.
 
@@ -15,17 +15,19 @@ No README row changes. The progress bar is unchanged. Three pages get a dated no
 
 | Test | Published | New shape and vertical | Widened for heavy days |
 | --- | ---: | ---: | ---: |
-| Depth in one minute, 2019-2020 | +0.36 (0.16 to 0.80) | **+0.34 (0.09 to 0.70)** | **-0.05 to 0.90** |
-| Going up and down together | +0.15 (0.06 to 0.30) | **+0.20 (0.10 to 0.36)** | 0.07 to 0.41 |
-| A later whale's depth | +0.29 (0.23 to 0.42) | **+0.27 (0.20 to 0.44)** | 0.17 to 0.50 |
-| ... without the two heaviest days | +0.32 (0.17 to 0.46) | **+0.36 (0.20 to 0.52)** | 0.15 to 0.56 |
-| ... less the usual course of the day and strangers | +0.29 (0.22 to 0.43) | **+0.26 (0.16 to 0.50)** | 0.12 to 0.58 |
-| Depth in one recording, Savannah Deep and Wilmington | +0.43 (0.27 to 0.58) | **+0.42 (0.23 to 0.61)** | 0.18 to 0.65 |
-| ... less strangers at the same place | +0.37 (0.18 to 0.54) | **+0.30 (0.05 to 0.55)** | **-0.02 to 0.62** |
+| Depth in one minute, 2019-2020 | +0.36 (0.16 to 0.80) | **+0.35 (0.12 to 0.71)** | **0.00 to 0.87** |
+| Going up and down together | +0.15 (0.06 to 0.30) | **+0.18 (0.08 to 0.36)** | 0.05 to 0.40 |
+| A later whale's depth | +0.29 (0.23 to 0.42) | **+0.23 (0.14 to 0.33)** | 0.12 to 0.37 |
+| ... without the two heaviest days | +0.32 (0.17 to 0.46) | **+0.25 (0.09 to 0.39)** | 0.04 to 0.43 |
+| ... less the usual course of the day and strangers | +0.29 (0.22 to 0.43) | **+0.24 (0.17 to 0.41)** | 0.15 to 0.47 |
+| Depth in one recording, Savannah Deep and Wilmington | +0.43 (0.27 to 0.58) | **+0.38 (0.22 to 0.55)** | 0.18 to 0.59 |
+| ... less strangers at the same place | +0.37 (0.18 to 0.54) | **+0.37 (0.19 to 0.54)** | 0.14 to 0.58 |
 
 - **Verdicts:** all four stand by the rules of their own plans. The widening follows @cheack (#2716) and had no vote. Published, none of the seven widened intervals reached 0.
-- **Which vertical is right?** The echoes do not decide. Ours leaves fewer whales with an echo that does not fit at six recorders, theirs at four, one is a draw, and no difference is larger than 4 points.
-- **The lean at Wilmington is open.** With the masts taken as upright three tests hold, and the last is +0.27 (-0.07 to 0.59) less strangers, "held, but may be the place". The echoes want the lean at two recorders and not at WIL2019-532.
+- **Scored twice.** The first scores used leans that @lemonleks has since [corrected](https://github.com/DenisSergeevitch/whales2human/pull/2986#issuecomment-8071663889), most of all at Wilmington. Every track was made again, by a plan public in 0c021d884fd before the score. All four tests stood both times. The first scores are kept on the page.
+- **Two people, nearly one vertical.** With the corrected leans ours and theirs lie 0.4 to 4 degrees apart at nine of eleven recorders, before it was up to 12. The other two moved in mid-season, and we had one vertical for the whole of it. The echoes do not decide between ours and theirs.
+- **WIL2019-532 stays open.** Its echoes fit best with the mast upright, but then many whales there would lie below the horizon. With all masts at Wilmington upright three tests hold, and the last is +0.27 (-0.07 to 0.59) less strangers, "held, but may be the place".
+- **"Going up and down together" has another problem:** it leans on days of other animals, which is a [question of its own](https://github.com/abarsegov/whales2human/blob/claude/which-animal/experiments/which-animal/README.md).
 - **Weakest point:** same clicks, same tracker, same days. A score on the tracks @lemonleks made from the sound would say more.
 - **Not in a test:** AMAR384 of Blake Escarpment, which tilted in autumn 2019 (#2968).
 - **Sources:** SADEON in SOURCES.md, no recording read again.

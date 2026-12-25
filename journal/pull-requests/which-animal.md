@@ -1,13 +1,13 @@
 <!-- Title: [NEW] Without the days of other animals hunting whales still share course, depth and pace. "Going down or up" is no longer sure -->
-A correction of our own finding in #2097, and a check of six others. It uses the kinds of days from #2986 by @lemonleks, copied with credit, and needs no open PR to be merged first.
+A correction of our own finding in #2097, and a check of seven others. It uses the kinds of days from #2986 by @lemonleks, copied with credit, and needs no open PR to be merged first.
 
 ## One claim
 
-- **ID:** NEW. Corrects T-2097. Checks T-1254, T-1256, T-1257, T-1976, T-1978 and T-2559.
+- **ID:** NEW. Corrects T-2097. Checks T-1254, T-1256, T-1257, T-1976, T-1978, T-2559 and T-2564.
 - **Owner:** @abarsegov.
-- **Agent:** Claude Code froze the plan with counts and power only (7fa5c992ee9), scored, planned a second step with a prediction for a season that had no part in the first (0afb2362572), and scored that.
+- **Agent:** Claude Code froze the plan with counts and power only (7fa5c992ee9), scored, planned a second step with a prediction for a season that had no part in the first (0afb2362572), and scored that, then a third for the clicks in company.
 - **Type:** check for other animals on known whales and days. No new recordings.
-- **After this PR a reader should believe:** shared course, shared depth, shared pace and "side by side" are not made by pilot whales or dolphins on a few days. The likeness in "going down or up" owes a third to a half of its size to such days, and whether it is there without them depends on whose vertical of the recorders is used. It is undecided.
+- **After this PR a reader should believe:** shared course, shared depth, shared pace, "side by side" and the faster clicks in company off the coast are not made by pilot whales or dolphins on a few days. The likeness in "going down or up" owes a third to a half of its size to such days, and whether it is there without them depends on whose vertical of the recorders is used. It is undecided.
 
 **One README row changes:** "What hunting whales share lasts an hour or two" now names three likenesses, and the fourth as no longer sure. The progress bar is unchanged.
 
@@ -26,9 +26,10 @@ We told species by rhythm and pitch only. @lemonleks has sorted the days by the 
 | **Down or up together** | **+0.15** | **+0.07 (0.02 to 0.14)** | **6%** |
 
 - **Down or up, the whole published test again:** +0.06 (0.00 to 0.14), while whales three days apart reach +0.08 by chance. It asked for more than that, so it does not hold with our vertical of the recorders.
-- **With the shape and vertical by @lemonleks it holds** without those days: +0.14 (0.05 to 0.26), chance +0.11. We looked at this after the planned steps, on the tracks of #3016. The echoes do not tell which vertical is right. So the verdict is undecided, not refuted.
+- **With the shape and vertical by @lemonleks it holds** without those days: +0.11 (0.03 to 0.23), chance +0.08. We looked at this after the planned steps, on the tracks of #3016 with the leans corrected on 25 December. The echoes do not tell which vertical is right. So the verdict is undecided, not refuted.
 - **It leans on few days.** None of 2,000 random choices of days with as much weight brings the score so low.
 - **Foretold and seen in 2018-2019:** from +0.19 to +0.12, lower than after 95.8% of random choices, just past our limit of 95%. There it stays above 0, but that is the season in which we had found it.
+- **Faster clicks in company off Virginia to Florida (T-2564)** do not rest on other animals, by a third step planned in d84876b5ef0: -2.6% (-4.1 to -1.4) for each doubling without the doubtful days, -2.3% with them. The doubt about lost slow whales (#2903) stays.
 - **Off Cape Hatteras and Jacksonville** there is no doubtful day.
 - **A correction before opening:** our first draft said "taken back". The check with the other vertical came after that and changed it.
 - **Weakest point:** besides the open vertical, the kind is one for a whole day, by a draft that may still change. In 2017-2018 only JASCO's list can tell. A wrong label costs weight and does not make a finding look better.

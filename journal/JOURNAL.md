@@ -1756,3 +1756,14 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **Lessons:** ask which animal clicked on the days that carry a finding. And before a finding is withdrawn, try the withdrawal as hard as the finding: here one other vertical was enough to turn it.
 - **Expected conflict:** the README row of the shared hour with #2968. Whichever merges second keeps both changes.
 - **To do when the pull request has a number:** name it on the page and in the text of #3016, where "going up and down together" is said to stand. If #2986 changes its kinds of days, score again.
+
+**25 December, 17:16 UTC, inbox 78b13eca99f.** 2700-f and 3007-a are posted.
+- **#2986:** @lemonleks found the first leans of the recorders too small, most of all at Wilmington, and asks us to take new ones for #3016. The kinds of days did not change.
+- **#2967:** @GusevV1987 found that their confirmation of the shared depth rests mostly on whales that the table of #2986 does not follow (-0.02 in the recordings where it has one). Our own table does not divide like that: +0.47 (0.15 to 0.69) and +0.40 (0.25 to 0.59). Page, README row and description say so (ec6c5fe633e), reply 2967-d.
+
+**E146 · Do whales off Virginia to Florida click faster in company only because of other animals? No (`claude/which-animal`, third step, plan d84876b5ef0, scored 17:17 UTC).** Without 102 doubtful days -2.6% (-4.1 to -1.4) for each doubling, with them -2.3%. On those days alone 0.0% (-3.4 to +3.3). The doubt about lost slow whales (#2903) is not touched.
+
+**E147 · The four depth tests with the corrected leans (`claude/upright`, #3016, plan 0c021d884fd at 17:18, scored 17:24 UTC).** All four stand again: one minute +0.35 (0.12 to 0.71), up and down +0.18 (0.08 to 0.36), later whale +0.23, +0.25 and +0.24, Savannah Deep and Wilmington +0.38 (0.22 to 0.55) and +0.37 (0.19 to 0.54). Widened, only the first touches 0. **Two verticals fitted in different ways now lie 0.4 to 4 degrees apart at nine of eleven recorders,** before up to 12.
+- "Down or up" without the doubtful days with these leans: +0.11 (0.03 to 0.23) against +0.08. It stays undecided.
+- **Lesson:** a number copied from an open pull request can be withdrawn the same day. Keep its version, and make the run repeatable with one command. It took ten minutes.
+- **Open:** why the echoes at WIL2019-532 want an upright mast.
