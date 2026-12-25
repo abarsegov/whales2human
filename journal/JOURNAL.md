@@ -1795,3 +1795,10 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **#2868:** @DenisSergeevitch recomputed the planned test with separate code before the merge, all four scores come back.
 - **Checked after writing:** every number of reply 2968-c against the committed outputs. The page had said too little about how far numbers moved: three rows of our table by 0.03, #2714 and #2715 by 0.03 to 0.06, small cuts by up to 0.13.
 - **Next question looked for in what was merged this evening:** the clock of a hunt (#2893) shows that two strangers who start together also end within 5 minutes in 41% of cases. Our test of starting and stopping together (#2069) found nothing, so it needs no such correction. No new question for our recorders. The conditions of 01:45 UTC for a restart stand.
+
+**E151 · The planned test of shared depth had two conditions, and we had checked one (`claude/which-animal`, #3035, after a number of @lemonleks, exploratory, 19:15 to 19:35 UTC).** With the range taken out and without the days of other animals the depth of 2019-2020 is alike by +0.07 (-0.01 to 0.29), before +0.17 (0.04 to 0.50). **So T-1257's own test does not pass without those days.** 17 March and 3 May 2020 make most of it.
+- **What is left of the finding:** 2017-2018 +0.18 (0.12 to 0.40) with the range taken out, three seasons with every day alike +0.23 (0.05 to 0.41) beyond strangers at the same range, and the planned test at Savannah Deep and Wilmington.
+- **Same gap looked for in the other planned tests:** course (opposite sides), pace (whales of other days), side by side (random courses). All three pass their second condition without those days.
+- **Lesson:** a check of a planned test has to repeat every condition of its plan, not only the interval. Copy the "It fails if" column into the plan of the check.
+- Page, README row, head of the finding, records and description changed (e4c9fe046fa). Replies 2986-d and 3035-c.
+- **#2903 merged** at 19:09 UTC. All other branches merge cleanly into main 113aceec3bd. #3035 and #2968 will collide in one README row, whichever comes second.

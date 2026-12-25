@@ -31,7 +31,6 @@ BRANCHES = {                                                                # me
     "claude/forecast-table": (2331, "claude/who-leads"),
     "claude/company-pace": (2389, None),
     "claude/repeated-recordings": (2700, None),
-    "claude/known-whale": (2903, None),
     "claude/recounted-from-sound": (2967, None),
     "claude/lander-moved": (2968, None),
     "claude/interval-width": (2969, None),
