@@ -1,10 +1,98 @@
 [
  {
+  "number": 3135,
+  "title": "[T-3135] Can the second click locate sustained wearer motion onsets?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-25T22:06:33Z",
+  "branch": null
+ },
+ {
+  "number": 3134,
+  "title": "[T-2370] Bound shared sound-speed error in wide ADEON pairs",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-25T22:06:17Z",
+  "branch": null
+ },
+ {
+  "number": 3133,
+  "title": "[T-3133] Check whether coda delay paths stay separated inside Hawaiian overlaps",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-25T22:04:20Z",
+  "branch": null
+ },
+ {
+  "number": 3132,
+  "title": "[T-2930] Audit recorded follow-up for missing AEON pace rows",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-25T22:03:43Z",
+  "branch": null
+ },
+ {
+  "number": 3131,
+  "title": "[T-2399] Does the quiet-turn profile follow the marked return or the projected beat?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-25T22:06:33Z",
+  "branch": null
+ },
+ {
+  "number": 3130,
+  "title": "[T-2389] Audit lone controls assigned to simultaneous hunters",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-25T22:00:55Z",
+  "branch": null
+ },
+ {
+  "number": 3129,
+  "title": "[T-2946] Test whether tag rotation improves a local stereo-delay forecast",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-25T22:04:38Z",
+  "branch": null
+ },
+ {
+  "number": 3128,
+  "title": "[T-3128] Check whether the historical pulse gallery can admit a correct name",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-25T21:58:23Z",
+  "branch": null
+ },
+ {
+  "number": 3127,
+  "title": "[T-2941] Audit pressure overlap in the shifted ending comparison",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-25T22:00:55Z",
+  "branch": null
+ },
+ {
+  "number": 3126,
+  "title": "[T-2934] Test Hawaiian pulse assignment when coda rhythm favors the rival",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-25T22:03:23Z",
+  "branch": null
+ },
+ {
+  "number": 3125,
+  "title": "[Draft] Watkins 4-channel physical duplicate witness (v2) and joint 4-channel 3D TDOA tracker benchmark (frozen plan, no evaluation results yet)",
+  "author": "antonakulov",
+  "draft": true,
+  "updated_at": "2026-12-25T21:47:31Z",
+  "branch": null
+ },
+ {
   "number": 3124,
   "title": "[T-2510] Two more shared 5R1 events have conflicting focal labels",
   "author": "alitsvin",
-  "draft": true,
-  "updated_at": "2026-12-25T21:36:42Z",
+  "draft": false,
+  "updated_at": "2026-12-25T21:57:39Z",
   "branch": null
  },
  {
@@ -12,7 +100,7 @@
   "title": "[T-3123] Can concurrent click trains expose a missing pulse-spacing reference?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T21:27:50Z",
+  "updated_at": "2026-12-25T21:51:14Z",
   "branch": null
  },
  {
@@ -20,7 +108,7 @@
   "title": "[T-2916] Audit the Gulf first-gap forecast clock",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T21:27:50Z",
+  "updated_at": "2026-12-25T21:54:52Z",
   "branch": null
  },
  {
@@ -28,7 +116,7 @@
   "title": "[T-3121] Search effort before and after a completed feeding buzz",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T21:28:27Z",
+  "updated_at": "2026-12-25T21:51:15Z",
   "branch": null
  },
  {
@@ -60,7 +148,7 @@
   "title": "[T-3117] Do two Gulf echo paths change slope in the same direction after a coda bout?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T21:27:50Z",
+  "updated_at": "2026-12-25T22:07:21Z",
   "branch": null
  },
  {
@@ -145,10 +233,10 @@
  },
  {
   "number": 3106,
-  "title": "[T-3106] Three verdicts of T-1560, T-1530 and T-1752 hold with the types listed in the table; one size shrinks",
+  "title": "[T-3106] With types and caller numbers mended, T-1560 and P1 to P3 of T-1530 hold; two old \"not shown\" (P4, T-1752) do not",
   "author": "makifag",
   "draft": false,
-  "updated_at": "2026-12-25T21:32:48Z",
+  "updated_at": "2026-12-25T21:41:41Z",
   "branch": null
  },
  {
@@ -204,7 +292,7 @@
   "title": "[T-3099] Does a hunting sperm whale react when another whale makes a coda? Frozen plan, no result yet",
   "author": "lemonleks",
   "draft": true,
-  "updated_at": "2026-12-25T21:27:32Z",
+  "updated_at": "2026-12-25T21:51:20Z",
   "branch": null
  },
  {
@@ -244,7 +332,7 @@
   "title": "[T-2686] Fixed earlier directions recover 94/114 matches and accept 53/116 outside bearings",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-25T21:38:00Z",
+  "updated_at": "2026-12-25T21:39:42Z",
   "branch": null
  },
  {
@@ -396,7 +484,7 @@
   "title": "[T-2827] Audit masked reference intervals in the off-mask hunting-pace score",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T19:56:51Z",
+  "updated_at": "2026-12-25T21:56:56Z",
   "branch": null
  },
  {
@@ -644,7 +732,7 @@
   "title": "[T-2538] Audit onset order under exclusive credit for doubled clicks",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T19:28:45Z",
+  "updated_at": "2026-12-25T21:56:41Z",
   "branch": null
  },
  {
@@ -764,7 +852,7 @@
   "title": "[T-2687] Test whether a delay carries across two later minke boings",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T19:55:23Z",
+  "updated_at": "2026-12-25T21:56:41Z",
   "branch": null
  },
  {
@@ -1172,7 +1260,7 @@
   "title": "[T-2977] Do minutes without a catch tell that a whale will soon surface?",
   "author": "solucas1",
   "draft": false,
-  "updated_at": "2026-12-25T21:32:03Z",
+  "updated_at": "2026-12-25T21:59:08Z",
   "branch": null
  },
  {
@@ -1244,7 +1332,7 @@
   "title": "[T-2968] One lander at Blake Escarpment tilted twice in autumn 2019: every depth from it again, no planned verdict of ours changes, one of #2725 weakens",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-25T21:15:50Z",
+  "updated_at": "2026-12-25T21:40:26Z",
   "branch": "claude/lander-moved"
  },
  {
@@ -1448,22 +1536,6 @@
   "branch": "hear-35-watkins-clock-check"
  },
  {
-  "number": 2880,
-  "title": "[T-2880] Two hydrophone pairs tied the better pair at 39 of 60 coda starts on Watkins 84015",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-25T18:28:41Z",
-  "branch": "hear-34-watkins-paired-starts"
- },
- {
-  "number": 2876,
-  "title": "[T-2564] Off Virginia to Florida it is undecided whether counting makes whales look faster in company (below 0 in 37 of 40 made-up seas)",
-  "author": "cheack",
-  "draft": false,
-  "updated_at": "2026-12-25T21:11:52Z",
-  "branch": "research/lost-slow-coast"
- },
- {
   "number": 2872,
   "title": "[T-2872] A 75-second waveform match missed the threshold on two of six HARP dates",
   "author": "AlexandrYZ",
@@ -1516,7 +1588,7 @@
   "title": "[T-2847] A pattern of rhythm and sound does not find diving calls at sea",
   "author": "crimeacs",
   "draft": true,
-  "updated_at": "2026-12-25T21:15:37Z",
+  "updated_at": "2026-12-25T21:50:05Z",
   "branch": "dive-call-search"
  },
  {
@@ -1544,22 +1616,6 @@
   "branch": "research/reference-check"
  },
  {
-  "number": 2823,
-  "title": "[T-2823] One quiet Watkins tape keeps the starts of codas, the busy one does not: joint starts not counted",
-  "author": "maxim-k",
-  "draft": false,
-  "updated_at": "2026-12-25T21:30:55Z",
-  "branch": "research/watkins-starts-by-direction"
- },
- {
-  "number": 2817,
-  "title": "[T-2817] What tells a sperm whale's own next move? 148 pages on one",
-  "author": "Danikanik",
-  "draft": false,
-  "updated_at": "2026-12-25T19:24:42Z",
-  "branch": "research/own-move-guide"
- },
- {
   "number": 2816,
   "title": "[T-2816] A program that lists whale calls need not lose the next whale's call: three finders lost at most about 1% from two seconds on",
   "author": "NikitaZhidkov",
@@ -1568,28 +1624,12 @@
   "branch": "research/next-call"
  },
  {
-  "number": 2815,
-  "title": "[T-2815] Tried on Java sparrows, four of our nine timing tests see links between birds that never met, and none passes every check",
-  "author": "NikitaZhidkov",
-  "draft": false,
-  "updated_at": "2026-12-25T20:33:50Z",
-  "branch": "research/sparrow-control"
- },
- {
   "number": 2810,
   "title": "[NEW] Git shows the plan before the result in 281 of 303 listener studies, open and retired alike, but often by minutes",
   "author": "aliseychik",
   "draft": false,
-  "updated_at": "2026-12-25T13:19:07Z",
+  "updated_at": "2026-12-25T21:52:32Z",
   "branch": "research/plan-order"
- },
- {
-  "number": 2808,
-  "title": "[T-2808] Judged by the sun, the Atlantic click table runs on universal time and the Hawaiian one 10 hours behind it; no published verdict changes",
-  "author": "NikitaZhidkov",
-  "draft": false,
-  "updated_at": "2026-12-25T16:32:02Z",
-  "branch": "research/sun-clock"
  },
  {
   "number": 2801,
@@ -1604,48 +1644,8 @@
   "title": "[T-2799] When a named sperm whale is photographed again off the Azores, the whale once beside it is there that day more often than one that was 8 km away, within weeks and years later",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T16:30:59Z",
+  "updated_at": "2026-12-25T21:56:23Z",
   "branch": "research/comes-back-too"
- },
- {
-  "number": 2798,
-  "title": "[T-2798] With visitors moved to dates when nobody came, seven of our tests (three not yet confirmed) show no sizeable loss on average; the planned verdict is \"mixed\" because the gale test leaned the other way",
-  "author": "NikitaZhidkov",
-  "draft": false,
-  "updated_at": "2026-12-25T16:35:27Z",
-  "branch": "research/nobody-came"
- },
- {
-  "number": 2793,
-  "title": "[T-2793] Two Dominica tables write four recording days in two ways; with one name for each day no page changes its verdict",
-  "author": "NikitaZhidkov",
-  "draft": false,
-  "updated_at": "2026-12-25T16:12:48Z",
-  "branch": "research/one-day-two-names"
- },
- {
-  "number": 2790,
-  "title": "[T-2790] No sign that two kinds of Pacific white-sided dolphins, told apart by their clicks, avoid each other from day to day",
-  "author": "NikitaZhidkov",
-  "draft": false,
-  "updated_at": "2026-12-25T18:47:17Z",
-  "branch": "research/two-dialects"
- },
- {
-  "number": 2789,
-  "title": "[T-2789] Sperm whales are heard as often as usual after pilot whales have passed 11 Atlantic recorders (923 visits, loss −2.8%, −11.3 to +5.6%); a loss of up to about 5% stays open",
-  "author": "NikitaZhidkov",
-  "draft": false,
-  "updated_at": "2026-12-25T16:25:34Z",
-  "branch": "research/pilot-whales-atlantic"
- },
- {
-  "number": 2785,
-  "title": "[T-2785] Bryde's whales of the Panama Basin after a neighbour's call: planned test undecided; the call list had lost calls, and a gap after arrival is seen only after the score, in one group",
-  "author": "NikitaZhidkov",
-  "draft": false,
-  "updated_at": "2026-12-25T16:21:55Z",
-  "branch": "research/panama-quiet"
  },
  {
   "number": 2784,
@@ -1654,30 +1654,6 @@
   "draft": false,
   "updated_at": "2026-12-25T14:40:56Z",
   "branch": "research/midnight-classes"
- },
- {
-  "number": 2779,
-  "title": "[T-2779] With the dates they had, 9 of 44 whale tests on calls could see a link half as strong as in geese. The main rule stays undecided",
-  "author": "NikitaZhidkov",
-  "draft": false,
-  "updated_at": "2026-12-25T16:22:16Z",
-  "branch": "research/one-scale"
- },
- {
-  "number": 2767,
-  "title": "[T-2767] Pacific calls of like pace stand together, but the link depends on pairs in which like pace and like rhythm cannot be told apart",
-  "author": "makifag",
-  "draft": false,
-  "updated_at": "2026-12-25T20:47:39Z",
-  "branch": "research/pace-company"
- },
- {
-  "number": 2765,
-  "title": "[T-2765] Penguin groups that have answered a played call are more often the next to swim to it, but three of four answers are not followed and no forecast is shown",
-  "author": "NikitaZhidkov",
-  "draft": false,
-  "updated_at": "2026-12-25T16:16:31Z",
-  "branch": "research/penguin-answer"
  },
  {
   "number": 2758,
@@ -2052,7 +2028,7 @@
   "title": "[T-2331] What one hunting whale's clicks tell about another's next minutes: how deep, and hardly anything else (one rule for four behaviours)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-25T21:24:54Z",
+  "updated_at": "2026-12-25T21:38:49Z",
   "branch": "claude/forecast-table"
  },
  {
@@ -2296,14 +2272,6 @@
   "branch": "id-phasetransfer"
  },
  {
-  "number": 2157,
-  "title": "[W04, T-1530, T-1560] Correction: six separate recounts accepted any input file, and one drifted between runs",
-  "author": "makifag",
-  "draft": false,
-  "updated_at": "2026-12-24T13:13:35Z",
-  "branch": "research/recount-inputs"
- },
- {
   "number": 2105,
   "title": "[T-2105] No consistent drop in clicks from another direction after a slow bout begins",
   "author": "karasunokami",
@@ -2332,7 +2300,7 @@
   "title": "[T-2058] A nearest-centroid rule lost to persistence on Norway state labels",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T21:36:35Z",
+  "updated_at": "2026-12-25T21:39:33Z",
   "branch": "w2h/261223-88e77542/79"
  },
  {
@@ -2468,7 +2436,7 @@
   "title": "[T-1931] Tagged companions change course and speed in the same hour; of 14 planned tests of order or sound one passed, in one pair, possibly an artefact: 19 tests with one summary page",
   "author": "Danikanik",
   "draft": false,
-  "updated_at": "2026-12-25T21:36:31Z",
+  "updated_at": "2026-12-25T21:50:01Z",
   "branch": "research/two-companions"
  },
  {
