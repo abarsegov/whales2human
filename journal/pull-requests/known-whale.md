@@ -1,5 +1,5 @@
 <!-- Title: [T-2564] Does our way of counting make whales in company look fast? Not all of it in the Gulf of Mexico, undecided off Virginia to Florida -->
-Tests the main open doubt of T-2564. @cheack tests the same with seas of their own, #2869 for the Gulf of Mexico and #2876 off Virginia to Florida. Neither is merged yet. Those edit this page too, at other lines, and #2876 the same README row.
+Tests the main open doubt of T-2564. @cheack tests the same with seas of their own, #2869 for the Gulf of Mexico, merged and taken in here, and #2876 off Virginia to Florida, not merged yet. That one edits the same README row.
 
 **Changed on 25 December, 12:50 UTC:** this text first said that the result stands in both seas. The third part of the plan, public before its score, makes it **undecided** off Virginia to Florida.
 

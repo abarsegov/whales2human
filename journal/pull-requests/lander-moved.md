@@ -1,29 +1,34 @@
-<!-- Title: [T-2968] One lander at Blake Escarpment tilted in autumn 2019: every depth from it again, no planned verdict changes -->
+<!-- Title: [T-2968] One lander at Blake Escarpment tilted twice in autumn 2019: every depth from it again, no planned verdict changes -->
 Uses the corrected ranges of #2272, which is merged.
 
 ## One correction
 
 - **ID:** T-2968. Corrects numbers of T-1254, T-1256, T-1257, T-1522, T-2097 and T-2559.
 - **Owner:** @abarsegov.
-- **Agent:** Claude Code found the change by a search for a step, made three verticals and ran every published number that rests on this lander again.
+- **Agent:** Claude Code found the change by a search for a step, made a vertical for each stand and ran every published number that rests on this lander again. The last stand was found by @lemonleks in #2986.
 - **Type:** correction of our own calibration. No new recordings, no new claim about whales.
-- **After this PR a reader should believe:** AMAR384 leaned about nine degrees another way from autumn 2019 on. Our depths and courses from it were off, the planned verdicts stand, and a second lander now confirms the depths.
+- **After this PR a reader should believe:** AMAR384 leaned nine to ten degrees another way by late October 2019 and eight more from 5 November on. Our depths and courses from it were off, the planned verdicts stand, and a second lander now confirms the depths.
 
 ## Evidence
 
-| Whales within 4 km of two landers, 28 October to 16 November 2019 | Half agree within | More than 100 m apart |
-| --- | ---: | ---: |
-| One vertical for the season, as published | 50 m | 18% |
-| **The vertical of these weeks** | **12 m** | **6%** |
+| Whales within 4 km of two landers | Vertical | Half agree within | More than 100 m apart |
+| --- | --- | ---: | ---: |
+| 28 October to 4 November 2019 | One for the season, as published | 48 m | 16% |
+| | **That of these days** | **12 m** | **4%** |
+| From 5 November | That of 28 October | 84 m | 43% |
+| | That of these days | 13 m | 0% |
 
-The new vertical comes from the echoes at AMAR384 alone, so the second lander judges it from outside.
+To 4 November the new vertical comes from the echoes at AMAR384 alone, so the second lander judges it from outside. From 5 November it comes from the second lander. There the sounds that would come from below the sea floor are the judge: 8.0% before, 0.3% now.
 
-- **Three clues agree:** the plane and delay of echoes (gain 204, by chance at most 86), sounds that would come from below the sea floor (24 to 30% before, 4 to 5% after), and the second lander.
-- **What moves most:** the shared depth less strangers in the exploring season, +0.41 to +0.29 (0.10 to 0.51). Depth of a later whale +0.30 to +0.36. The full table is on the page.
-- **Added on 25 December:** @solucas1 found one more table that rests on this lander, the forecast that looks only back of T-2097. For whales too far away to be the same one the gain is 12% for course, 8% for depth and 7% for pace, before 8, 3 and 6%. The 8% rests on few days, 5% without one of them. Three more programs read the same table, no verdict of theirs changes.
-- **Changed after the review of 15:40 UTC:** the seven pages whose numbers change now say so, the shared depth first. "Every number was run again" was not true: studies of others read our tables too. A new program, `again.py`, runs them on the corrected ones. #2713 gives +0.30 (0.14 to 0.46) on 90 days, #2714 +0.58 and +0.33, and #2715, #2716, #2718 and #1760 keep their verdicts. **One thing gets weaker:** the shared depth of 2018-2019 by itself, widened for heavy days as in #2716, only just clears 0 (0.00 to 0.63).
+- **New on 25 December, by a plan written first:** a fourth stand from 5 November 2019. @lemonleks found it, we had missed it. It touches 44 of 862 recordings. No verdict changes between three stands and four.
+- **Also new: whose calibration?** Every number is there with the shape and leans of @lemonleks too. Four numbers of the exploring season then reach 0 or turn: the swing with the tide (+19 m, -19 to 57, ours +46), side by side, the forecast of two minutes, dives in step. For the months to September no judge can choose, so these four are not settled. No planned test is among them.
+
+- **Three clues agree:** the plane and delay of echoes (gain 204, by chance at most 86), sounds that would come from below the sea floor (18 to 48% with the first vertical, 0.3 to 5% with that of the same days), and the second lander.
+- **What moves most:** the shared depth less strangers in the exploring season, +0.41 to +0.32 (0.12 to 0.57). Depth of a later whale +0.30 to +0.36. The full table is on the page.
+- **Added on 25 December:** @solucas1 found one more table that rests on this lander, the forecast that looks only back of T-2097. For whales too far away to be the same one the gain is 11% for course, 9% for depth and 7% for pace, before 8, 3 and 6%. The 9% rests on few days, 7% without one of them. Three more programs read the same table, no verdict of theirs changes.
+- **Changed after the review of 15:40 UTC:** the pages whose numbers change now say so, the shared depth first. "Every number was run again" was not true: studies of others read our tables too. A new program, `again.py`, runs them on the corrected ones. #2713 gives +0.31 (0.15 to 0.47) on 91 days, #2714 +0.53 and +0.28, and #2715, #2716, #2718 and #1760 keep their verdicts.
 - **Untouched:** all planned tests on later seasons, and everything that uses click times only.
-- **Weakest point:** one step or several in October, we cannot say, and we do not know the cause. A turn about the upright axis would not show.
+- **Weakest point:** no second lander before 28 October 2019. One step or several in October, we cannot say, and we do not know the cause. A turn about the upright axis would not show.
 - **Other landers:** the same search finds no step beyond chance on eleven of them. Four have too few days to tell.
 - **For others:** `experiments/lander-moved/verticals.json` and corrected tables of 2018 to 2019 in `experiments/lander-moved/tables`. The published tables are untouched.
 - **Sources:** SADEON in SOURCES.md. No audio read again.

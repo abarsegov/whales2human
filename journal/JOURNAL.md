@@ -1783,3 +1783,13 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **#3016:** the maintainer found that a third of the pairs of test 1 was gone and we had not said so. **On the shared minutes the likeness falls from +0.46 to +0.30 (0.06 to 0.67).** Minute tables published. @GusevV1987 settled the riddle of WIL2019-532: its mast leans.
 - **#3035:** @siriusfreak ran the scores again, also with the newer list, and gets the same.
 - **Lesson:** beside a score made again, always give the number of pairs, and the score on the pairs that both versions have. A total can stay while its parts change.
+
+**E150 · Every number again with four stands of AMAR384 (`claude/lander-moved`, #2968, plan 24c8d7a8e27 at 18:25, scored 18:31 UTC).** The vertical from 5 November 2019 comes from the second lander (eafb939b482). A judge that knows neither echoes nor the second lander agrees: sounds that would come from below the sea floor fall from 8.0% to 0.3%, better in 33 recordings, worse in none.
+- **No verdict changes.** Shared depth of 2018-2019 beyond strangers +0.32 (0.12 to 0.57), with three stands +0.29, published +0.41. The control with three stands gave every committed output back.
+- **Whose calibration?** With the shape and leans of @lemonleks four numbers of the exploring season reach 0 or turn: swing with the tide (+19 m, -19 to 57, ours +46), side by side, forecast of two minutes, dives in step. Before 28 October 2019 there is no second lander. Below the horizon ours and theirs put 2.2 and 2.3%, so nobody can choose. These four are not settled.
+- **Lesson:** the second lander is a judge only as good as its own vertical. Give both landers to the same author before comparing. Theirs on one and ours on the other looked bad (56 to 59 m) and was unfair.
+
+**25 December, 18:55 UTC, inbox 6a4dabb5ecc.**
+- **#3007:** we had put #2725 on the side of a habit of the hour. It had left the question undecided. Three passages changed (f564b7ad0ba), reply 3007-c.
+- **#3035:** @GusevV1987 ran "down or up" on a third set of tracks: without the doubtful days -0.02 (-0.12 to 0.07), 0.15 excluded. One set in three passes, so it stays **undecided**. In now (8204024923e), reply 3035-b. The fourth stand of AMAR384 changes nothing there.
+- **#2868:** @DenisSergeevitch recomputed the planned test with separate code before the merge, all four scores come back.

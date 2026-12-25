@@ -7,7 +7,7 @@ An answer to the question @solucas1 left open in #2725. Uses the tables of #2388
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code wrote the plan, tried the rule on made-up courses, scored once and looked for the reason of the low score afterwards.
 - **Type:** test of a rival explanation on known whales, plan public before the score (1cc728f2475). No new recordings.
-- **After this PR a reader should believe:** at 24 recorders inside the Gulf of Maine and off Virginia to Florida, whales 3 to 15 days apart at the same hour do not swim alike. Those 15 to 60 days apart do a little inside the Gulf, which speaks for a habit. Whether two whales of one recording are more alike than such strangers stays **undecided**, by a hair.
+- **After this PR a reader should believe:** at 24 recorders inside the Gulf of Maine and off Virginia to Florida, strangers at the same hour show no likeness in course if they are 3 to 15 days apart (up to +0.12 is not excluded). Those 15 to 60 days apart are a little alike inside the Gulf, which speaks for a habit there. Whether two whales of one recording are more alike than such strangers stays **undecided**, by a hair.
 
 No README row changes. The progress bar is unchanged.
 

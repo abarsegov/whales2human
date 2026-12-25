@@ -7,7 +7,7 @@ A correction of our own finding in #2097, and a check of seven others. It uses t
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code froze the plan with counts and power only (7fa5c992ee9), scored, planned a second step with a prediction for a season that had no part in the first (0afb2362572), and scored that, then a third for the clicks in company. All of it was scored again after #2986 corrected its kinds of days, by a plan public before (d13ad6b4999). These are the new numbers, the first ones are kept.
 - **Type:** check for other animals on known whales and days. No new recordings.
-- **After this PR a reader should believe:** shared course, shared depth, shared pace, "side by side" and the faster clicks in company off the coast are not made by pilot whales or dolphins on a few days. The likeness in "going down or up" owes about half of its size to such days, and whether it is there without them depends on whose vertical of the recorders is used. It is undecided.
+- **After this PR a reader should believe:** shared course, shared depth, shared pace, "side by side" and the faster clicks in company off the coast are not made by pilot whales or dolphins on a few days. The likeness in "going down or up" owes about half of its size to such days, and whether it is there without them depends on whose tracks are used: one set in three passes. It is undecided.
 
 **One README row changes:** "What hunting whales share lasts an hour or two" now names three likenesses, and the fourth as no longer sure. The progress bar is unchanged.
 
@@ -27,6 +27,7 @@ We told species by rhythm and pitch only. @lemonleks has sorted the days by the 
 
 - **Down or up, the whole published test again:** +0.063 (0.00 to 0.13), on the line. Whales three days apart reach +0.062 by chance with the 100 draws of our plan and +0.067 with 1,000. By the letter of the plan that is "holds". We do not take it, since the margin is smaller than the noise of the draws.
 - **With the shape and vertical by @lemonleks it holds** without those days: +0.105 (0.03 to 0.23), chance +0.07, on the tracks of #3016. The echoes do not tell which vertical is right. So the verdict is undecided, not refuted.
+- **On a third set of tracks it does not hold.** @GusevV1987 ran the planned seasons on clicks, tracker and verticals of their own, by a plan of their own: -0.02 (-0.12 to 0.07) without the doubtful days, +0.12 (0.01 to 0.25) with them. That excludes the published +0.15, not a small likeness.
 - **It leans on few days.** None of 2,000 random choices of days with as much weight brings the score so low.
 - **2018-2019 does not decide.** We had foretold a fall beyond chance. It falls from +0.19 to +0.14, as low after 8% of random choices, and our limit was 5%. With the first kinds of days it had passed, 4%.
 - **Faster clicks in company off Virginia to Florida (T-2564)** do not rest on other animals, by a third step planned in d84876b5ef0: -2.5% (-4.0 to -1.3) for each doubling without the doubtful days, -2.3% with them. The doubt about lost slow whales (#2903) stays.
