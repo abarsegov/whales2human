@@ -1,5 +1,93 @@
 [
  {
+  "number": 3099,
+  "title": "[T-3099] Does a hunting sperm whale react when another whale makes a coda? Frozen plan, no result yet",
+  "author": "lemonleks",
+  "draft": true,
+  "updated_at": "2026-12-25T20:37:14Z",
+  "branch": null
+ },
+ {
+  "number": 3098,
+  "title": "[T-2899] Compute the exact feasible chance of paired dive endings",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-25T20:36:27Z",
+  "branch": null
+ },
+ {
+  "number": 3097,
+  "title": "[T-2893] Test whether completed click gaps warn of a hunt ending",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-25T20:36:27Z",
+  "branch": null
+ },
+ {
+  "number": 3096,
+  "title": "[T-2907] Audit record-edge selection in the late rest clock",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-25T20:36:27Z",
+  "branch": null
+ },
+ {
+  "number": 3095,
+  "title": "[T-3095] Check the afternoon grouping lead against same-window adult counts",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-25T20:36:44Z",
+  "branch": null
+ },
+ {
+  "number": 3094,
+  "title": "[T-2686] End agreement changes coverage but preserves 45 shared direction choices",
+  "author": "alitsvin",
+  "draft": true,
+  "updated_at": "2026-12-25T20:36:16Z",
+  "branch": null
+ },
+ {
+  "number": 3093,
+  "title": "[T-3093] One command fetches the original files that a study pins and compares their checksums",
+  "author": "lemonleks",
+  "draft": false,
+  "updated_at": "2026-12-25T20:34:25Z",
+  "branch": null
+ },
+ {
+  "number": 3092,
+  "title": "[T-3092] Guessing five got 104 of 156 returns right, copying the other voice got 21",
+  "author": "Waland2",
+  "draft": false,
+  "updated_at": "2026-12-25T20:33:48Z",
+  "branch": null
+ },
+ {
+  "number": 3091,
+  "title": "[T-3091] Can one hunting track warn of a change in another's click pace?",
+  "author": "Waland2",
+  "draft": true,
+  "updated_at": "2026-12-25T20:36:04Z",
+  "branch": null
+ },
+ {
+  "number": 3090,
+  "title": "[T-3090] What does a hunting whale do when another whale makes a coda? A planned test on sea-floor recorders",
+  "author": "sergey-nechaev",
+  "draft": true,
+  "updated_at": "2026-12-25T20:20:52Z",
+  "branch": null
+ },
+ {
+  "number": 3089,
+  "title": "[T-2858, T-2890, T-2892] Three wordings corrected after review, no verdict changes",
+  "author": "vectorvp",
+  "draft": false,
+  "updated_at": "2026-12-25T20:17:48Z",
+  "branch": null
+ },
+ {
   "number": 3088,
   "title": "[T-93] Source integrity follow-up: three schema-violation classes in the public DominicaCodas releases",
   "author": "stghoul",
@@ -9,10 +97,10 @@
  },
  {
   "number": 3087,
-  "title": "[T-2642] Does the departure bound hold at the same wearer calling history?",
+  "title": "[T-2642] The departure bound widens when we match the tagged whale’s own calls",
   "author": "Waland2",
-  "draft": true,
-  "updated_at": "2026-12-25T20:02:49Z",
+  "draft": false,
+  "updated_at": "2026-12-25T20:10:53Z",
   "branch": null
  },
  {
@@ -28,7 +116,7 @@
   "title": "[T-3085] The opening of a call tells when it ends, by a local key: +32% learned in the same sea (planned), −12% and −53% carried from Dominica",
   "author": "danissimov",
   "draft": false,
-  "updated_at": "2026-12-25T19:57:21Z",
+  "updated_at": "2026-12-25T20:37:35Z",
   "branch": null
  },
  {
@@ -116,7 +204,7 @@
   "title": "[T-3074] 454 of 3,933 rows of S19A repeat a coda that another tag heard, and the usual rule misses one pair in four: a list for everybody",
   "author": "lemonleks",
   "draft": true,
-  "updated_at": "2026-12-25T19:51:41Z",
+  "updated_at": "2026-12-25T20:21:58Z",
   "branch": null
  },
  {
@@ -140,7 +228,7 @@
   "title": "[T-3071] Does the guard axis keep the same rank at shared times?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T19:55:54Z",
+  "updated_at": "2026-12-25T20:24:36Z",
   "branch": null
  },
  {
@@ -148,7 +236,7 @@
   "title": "[T-3070] Did the photograph log keep sight of other adults after a splash?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T19:51:34Z",
+  "updated_at": "2026-12-25T20:24:54Z",
   "branch": null
  },
  {
@@ -164,7 +252,7 @@
   "title": "[T-3068] Can a nearer previous departure better forecast deep-dive depth?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T19:51:30Z",
+  "updated_at": "2026-12-25T20:24:37Z",
   "branch": null
  },
  {
@@ -212,7 +300,7 @@
   "title": "[T-1978] Can the way whales are counted make their paces alike?",
   "author": "cheack",
   "draft": true,
-  "updated_at": "2026-12-25T19:51:27Z",
+  "updated_at": "2026-12-25T20:13:45Z",
   "branch": null
  },
  {
@@ -228,7 +316,7 @@
   "title": "[T-2307] Test whether two tags hear the same interior clicks in opposite order",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T19:55:42Z",
+  "updated_at": "2026-12-25T20:24:19Z",
   "branch": null
  },
  {
@@ -260,7 +348,7 @@
   "title": "[T-2472] Can a completed search-train summary warn of the next buzz?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T19:51:20Z",
+  "updated_at": "2026-12-25T20:24:19Z",
   "branch": null
  },
  {
@@ -268,7 +356,7 @@
   "title": "[T-2592] Separate path speed and straightness during killer whale playback",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T19:51:16Z",
+  "updated_at": "2026-12-25T20:24:05Z",
   "branch": null
  },
  {
@@ -284,7 +372,7 @@
   "title": "[T-2555] Audit reciprocal caller and receiver crossovers in dolphin playbacks",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T19:51:13Z",
+  "updated_at": "2026-12-25T20:24:05Z",
   "branch": null
  },
  {
@@ -300,7 +388,7 @@
   "title": "[T-2736] Cross returning caller profiles with recorded company",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T18:43:45Z",
+  "updated_at": "2026-12-25T20:28:13Z",
   "branch": null
  },
  {
@@ -308,7 +396,7 @@
   "title": "[T-2544] Does a companion's reported return beat both whales' dive clocks?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T19:51:10Z",
+  "updated_at": "2026-12-25T20:23:49Z",
   "branch": null
  },
  {
@@ -444,7 +532,7 @@
   "title": "[T-2569] Can the other tag forecast which rhythm targets go missing?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T19:55:28Z",
+  "updated_at": "2026-12-25T20:28:07Z",
   "branch": null
  },
  {
@@ -452,7 +540,7 @@
   "title": "[T-2110] Can early buoy delays support S09 source labels 30 seconds later?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T17:54:05Z",
+  "updated_at": "2026-12-25T20:14:43Z",
   "branch": null
  },
  {
@@ -468,7 +556,7 @@
   "title": "[T-2736] Match returning callers on shared recordings",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T18:52:49Z",
+  "updated_at": "2026-12-25T20:27:59Z",
   "branch": null
  },
  {
@@ -476,7 +564,7 @@
   "title": "[T-2956] Test pulse spacing on ties between ordered arrival matches",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T18:37:22Z",
+  "updated_at": "2026-12-25T20:27:56Z",
   "branch": null
  },
  {
@@ -684,7 +772,7 @@
   "title": "[T01] Compare two recent depths marked by a hunting companion",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T19:29:57Z",
+  "updated_at": "2026-12-25T20:23:49Z",
   "branch": null
  },
  {
@@ -708,7 +796,7 @@
   "title": "[T-3000] Audit how return periods weight the surface-departure forecast",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T19:54:48Z",
+  "updated_at": "2026-12-25T20:19:12Z",
   "branch": null
  },
  {
@@ -892,7 +980,7 @@
   "title": "[T-2977] Do minutes without a catch tell that a whale will soon surface?",
   "author": "solucas1",
   "draft": false,
-  "updated_at": "2026-12-25T16:47:11Z",
+  "updated_at": "2026-12-25T20:21:03Z",
   "branch": null
  },
  {
@@ -956,7 +1044,7 @@
   "title": "[T-2969] Our intervals are too narrow where few days count: two merged planned results are weaker than we said, not gone",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-25T16:06:57Z",
+  "updated_at": "2026-12-25T20:14:17Z",
   "branch": "claude/interval-width"
  },
  {
@@ -1104,68 +1192,12 @@
   "branch": "hear-50-copy-drift"
  },
  {
-  "number": 2937,
-  "title": "[T-2937] Seven dialogue forecasts; selection, annotation and transition-coverage audits",
-  "author": "hey-dmitri",
-  "draft": false,
-  "updated_at": "2026-12-25T17:49:05Z",
-  "branch": "research/dialogue-seven-forecast"
- },
- {
-  "number": 2936,
-  "title": "[T-2936] Holding the most recent delay beats extending a two-point track",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-25T18:27:31Z",
-  "branch": "hear-49-bearing-from-voice"
- },
- {
-  "number": 2935,
-  "title": "[T-2935] A stretched final gap failed to improve vertical reversal forecasts",
-  "author": "loglapa",
-  "draft": false,
-  "updated_at": "2026-12-25T15:53:50Z",
-  "branch": "research/paired-crossing"
- },
- {
-  "number": 2934,
-  "title": "[T-2934] Pulse spacing agrees with 50 of 72 near-direction references and one age-matched rival",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-25T18:28:01Z",
-  "branch": "hear-48-voice-at-equal-age"
- },
- {
-  "number": 2933,
-  "title": "[T-2933] With the right source removed, pulse spacing still gives a match in 125 of 321 cases",
-  "author": "Serouce",
-  "draft": false,
-  "updated_at": "2026-12-25T10:45:44Z",
-  "branch": "research/missing-candidate"
- },
- {
-  "number": 2932,
-  "title": "[T-2932] A slower caller failed to predict less vertical travel",
-  "author": "loglapa",
-  "draft": false,
-  "updated_at": "2026-12-25T15:03:15Z",
-  "branch": "research/paired-coast"
- },
- {
   "number": 2931,
   "title": "T-2931: Scaling of relative coda duration variability with click count across 3 oceans (COHERENT_TEMPO_SCALING)",
   "author": "kviz781",
   "draft": false,
   "updated_at": "2026-12-25T16:26:44Z",
   "branch": "research/cross-ocean-coda-duration-cv"
- },
- {
-  "number": 2930,
-  "title": "[T-2930] Only 165 of 386 pace forecasts could be checked after hearing two tracks",
-  "author": "khakhulin",
-  "draft": false,
-  "updated_at": "2026-12-25T13:07:58Z",
-  "branch": "research/whale-forward-pace"
  },
  {
   "number": 2929,
@@ -1176,36 +1208,12 @@
   "branch": "research/s429c-dive-bout-ici-drift"
  },
  {
-  "number": 2928,
-  "title": "T-2928: Depth-controlled final-ascent click-pace ramp across 7 regions in S429C (NOT_SUPPORTED)",
-  "author": "kviz781",
-  "draft": false,
-  "updated_at": "2026-12-25T13:46:56Z",
-  "branch": "research/s429c-ascent-click-deceleration"
- },
- {
   "number": 2927,
   "title": "T-2927: Sea state vs. regular search-click pace and train duration on S299R pre-exposure baseline (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
   "updated_at": "2026-12-25T16:11:26Z",
   "branch": "research/s299r-sea-state-click-pace"
- },
- {
-  "number": 2926,
-  "title": "T-2926: Post-buzz locomotor effort in regular search trains on S299R pre-exposure baseline (NOT_SUPPORTED)",
-  "author": "kviz781",
-  "draft": false,
-  "updated_at": "2026-12-25T10:18:50Z",
-  "branch": "research/s299r-post-buzz-kinematic-effort"
- },
- {
-  "number": 2925,
-  "title": "[T-2925] With six clicks and no caller template, the file count is right in 111 of 252 balanced scenes",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-25T18:27:57Z",
-  "branch": "hear-47-six-click-census"
  },
  {
   "number": 2919,
@@ -1308,7 +1316,7 @@
   "title": "[T-2872] A 75-second waveform match missed the threshold on two of six HARP dates",
   "author": "AlexandrYZ",
   "draft": false,
-  "updated_at": "2026-12-25T13:18:25Z",
+  "updated_at": "2026-12-25T20:31:17Z",
   "branch": "feat/harp-waveform"
  },
  {
@@ -1412,7 +1420,7 @@
   "title": "[T-2815] Tried on Java sparrows, four of our nine timing tests see links between birds that never met, and none passes every check",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T16:33:38Z",
+  "updated_at": "2026-12-25T20:33:50Z",
   "branch": "research/sparrow-control"
  },
  {
