@@ -1815,3 +1815,8 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **Lesson:** a "no verdict changes" needs the list of everything that was run beside it. A constant that a program takes for a whole site belongs in SOURCES with its origin.
 - Commit ef819027cfc, replies 2968-d, 2968-e, 2968-f.
 - **#2969, Hatteras tracked anew by @GusevV1987** (inbox 20:38 UTC): same whales and +0.62 on 60 common pairs, but +0.37 (-0.05 to 0.70) with all 235 pairs of their plan, not agreeing by that plan. Written into the page, the README row, log and review entry (3779d850cfd): **the second place of the shared course is not settled.** Reply 2969-a. What would decide it: another season off Hatteras with the rule for steady clicks fixed beforehand. All seasons there are read, so this waits for new recordings.
+
+**E153 · Why does the sea floor off Wilmington sound too shallow, and does T-2559 lean on it? (`claude/lander-moved`, exploratory, after the score, 21:05 to 21:30 UTC.)**
+- The echo comes in 5 degrees too high when the whale is low above the horizon, and right when it is high up. That is what layered water does: traced rays give 434 to 455 m for true 460 m in summer, none of it in winter. The array shapes of all landers agree within a few per cent, so the frame is not the reason. AMAR379 (339 m) stays unexplained.
+- **T-2559 holds in all three other versions:** listed water depths +0.40 (0.23 to 0.55), depths by sound +0.41 (0.27 to 0.55), heights shrunk until echoes fit +0.33 (0.15 to 0.51). Less strangers above 0 each time. Wilmington alone in the last one +0.23 (-0.01 to 0.47).
+- The same bend makes `water.py` read 15 to 30 m low at Blake Escarpment, so 853 and 862 m by sound do not speak against the listed 868, nor against 900.
