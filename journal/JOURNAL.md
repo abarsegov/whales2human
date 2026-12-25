@@ -1622,3 +1622,9 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **For every new table of whales:** leave out tracks whose intervals repeat to 0.3%.
 
 **Next after these:** the rivals that are left for T-2564 are size, food and season. Size can be measured by the spacing of pulses (T-2666, T-1978). The question is whether whales of one size click faster in company. #2724 by @cheack takes body length out of the shared pace, not out of this slope.
+
+### Next question looked for (2026-12-25, 09:10 to 09:15 UTC, thought and search only, no animal scored)
+
+- **Do hunting whales place their clicks so that they do not fall on a neighbour's?** Closed already: no phase between two whales at Blake Escarpment (E007), too faint in the Gulf of Mexico (E117), and @yesetsissenov has it sealed on AEON (#1863).
+- **Size behind the pace in company:** done for the deep Gulf by @cheack (#2852, about 40% of it). Off the coast the click tables hold no pulses, so all recordings would have to be read again, for a question about places and not about listening. Not started.
+- **State unchanged since 01:45 UTC:** what restarts the work is listed there. Waiting to be opened: `claude/known-whale`. Waiting for #2272: `claude/interval-width`, `claude/lander-moved`.
