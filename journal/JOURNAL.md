@@ -1546,9 +1546,14 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **A second whale while another calls: no.** The author counts 5 bouts where the test of #1415 needs 60.
 - Not opened, so the tables stay unseen for whoever has a question that fits.
 
-### E132 The archives off the east coast once more, now with the WAV files (2026-12-25, from 00:29 UTC, check, running)
+### E132 The archives off the east coast once more, now with the WAV files (2026-12-25, 00:29 to 01:40 UTC, check, **no recording under a wrong place or time found, our first claim had been too wide**)
 
 - **Why:** the claim "no recording there passes for another place or time" rested on the FLAC files only. **791,035 recordings of the two archives are WAV files, and the comparison had left them out.** We have read many of them for our tests. AEON1 has nothing else.
-- **Method** (`experiments/repeated-recordings/east.py`): FLAC by the checksum in the header. WAV by length and the first 960 bytes of samples. WAV against FLAC by the MD5 of the whole sound, 24 files spread evenly over each of the 28 folders with WAV files.
+- **Method** (`experiments/repeated-recordings/east.py`): FLAC by the checksum in the header. WAV by length and the first 960 bytes of samples. WAV against FLAC by the MD5 of the whole sound, 64 files spread evenly over each of the 28 folders with 100 WAV files or more. (First 24, raised to 64 after the first 24 had been seen, so that a run as long as that of S9 cannot fall between two samples.)
 - **The five files:** one value, 192, in each of 29,694,976 samples. They are as empty as the others, only not at zero.
+- **Result:** 3,674,458 FLAC and 791,035 WAV files, 179 folders, 56 minutes with four readers. FLAC: nothing beyond the 49 recordings in two folders and the 444 files without sound, and every length and checksum as in the first reading. WAV with WAV: only two calibration files alike. WAV with FLAC: 681 of 1,792 have a FLAC file of the same name and all match it, the others match none.
+- **Side finding:** 265,001 recordings lie in one folder both as WAV and as FLAC. I looked through all tables on `main`: none counts a recording twice for it.
+- **Not checked:** the other 789,243 WAV files against FLAC. That would mean reading them whole. It stays open and is written on the page.
+- **Lesson:** "all files" is a claim about the list. Count the kinds of files before writing it. This is the second time that a list of FLAC files only has misled me (E086).
+- Published in 585b50c4bea on #2700, answer `comments/2700-d.md`.
 
