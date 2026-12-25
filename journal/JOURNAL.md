@@ -1616,7 +1616,7 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 ### E137 Machines among our whales (2026-12-25, 08:37 to 08:41 UTC, check, **nine of 15,458, no result changes**)
 
 - @crimeacs found an echosounder off Madeira by gaps that repeat to 0.3%. In our lists nine tracks do: seven off Wilmington and the Charleston Bump, two at the slope array of 2019-20. All others differ by 0.5% or more.
-- **This corrects E130 of yesterday,** which looked at the trains of the single Gulf recorders only and said no. That stays true for them: none of the 10,344 with a clear pulse.
+- **This adds to E130 of yesterday,** which said no. It compared shares: 15 of 2,745 windows at the Gulf arrays were as steady as a clock, fewer than chance gives, so two real machines did not stand out. It did not look at the landers off the coast. For the single Gulf recorders its answer stays: none of the 10,344 trains with a clear pulse.
 - Without the nine: clicks and company -2.6 and -2.3% as before, shared pace the same to the last digit (none is in a pair).
 - Written into the page of T-2564 and in `comments/2666-f.md`. No pull request of its own.
 - **For every new table of whales:** leave out tracks whose intervals repeat to 0.3%.
