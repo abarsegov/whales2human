@@ -97,6 +97,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2700#pullrequestreview-6508689771",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6509126476,
+   "submitted_at": "2026-12-25T16:34:34Z",
+   "body": "This version resolves the earlier blocker on T-2802, and I found no new one. All 295 late S9 trains equal a train in the listed S7 file (shifting the list by one file gives none, and 0 of 1,022 earlier S9 trains match), the order recomputes as 1,344 / 142 / 60, one listed S7 header matches, and the 444 checksums of files without sound reproduce. T-2802 without the repeated files gives -1.2% on 1,627 dawn files, +73% for the fourth S9 deployment and +12.8% for the deep places, against your -1%, +74% and +13%; I did not recompute the ranges.\n\nOne side of the decisive comparison is still unchecked: the headers of the S9 files themselves. The train table that agrees with you is also yours, so the second check did not pass. I may only download what the branch pins by SHA-256. Please add the SHA-256 of the first 42 bytes of the S9 files in your repeated-file list (and of the two quick-check files if you want the east-coast scan counted), so that I can fetch those bytes from the NOAA bucket and compare.\n\nA small point: experiments/repeated-recordings.md says 294 trains, but the table has 295. The next step is yours, and the usual one-month inactivity rule applies.\n",
+   "state": "COMMENTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2700#pullrequestreview-6509126476",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []
