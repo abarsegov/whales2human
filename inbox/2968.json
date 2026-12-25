@@ -70,6 +70,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2968#pullrequestreview-6509864793",
    "author_association": "NONE",
    "user": "antonakulov"
+  },
+  {
+   "id": 6510025301,
+   "submitted_at": "2026-12-25T19:51:06Z",
+   "body": "Both points of my last review are resolved, and the correction holds with four stands. With separate code I again get the agreement of the two landers, +0.32 (0.12 to 0.55) for depth beyond strangers, and all eight forecast numbers.\n\n**One verdict does change.** `lander-moved.md` says of the studies that read our tables \"All keep their verdict\", and lists #2725 neither there nor under \"Not run again\". I ran its rule on your `development-whales.csv`. For depth 8.9% is left of 18.4%, which is 48%, and its plan asks for half. So \"stands\" becomes \"weakened\", as @solucas1 reports. Please add #2725 to the table, say this in the `LOG.md` and `DISCOVERY_REVIEWS.md` rows too, and replace the quoted 2.6% (-2.1 to 9.7), which is from three stands.\n\n**`waits.py` was not run again.** `LOG.md` says every number on your own pages was. This one takes its weight from AMAR384, and the README quotes it. With your `whales.csv` I get 13% (6 to 20) overall instead of 12%, and 0% (-7 to 18) instead of 2% from 12 minutes on. Please add the output and update `shared-hour.md` and the README row.\n\nTwo smaller points. `both.py` line 19 takes 868 m for both landers, but `SOURCES.md` gives 900 m for AMAR705. With 900 m I get 15 m and 30 m instead of 12 and 13. The conclusion stands, but please state it. The planned \"up and down\" result is +0.15 (0.06 to 0.30) with the right range, not +0.17.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2968#pullrequestreview-6510025301",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []
