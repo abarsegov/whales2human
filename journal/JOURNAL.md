@@ -1600,3 +1600,25 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **Slip caught before publishing:** the first version of the page said that the result falls if the clocks are wrong. That is so for 5719 only.
 - Branch `claude/third-whale`, opened as [#2868](https://github.com/DenisSergeevitch/whales2human/pull/2868) at about 07:00 UTC, text `pull-requests/tagged-companions-course.md`, comment on #2858 `comments/2858-a.md`.
 - **What restarts it:** three new days with two tags, sound compasses and a checked clock.
+
+### E136 Does our way of counting make whales in company look fast? (2026-12-25, 06:35 to 08:40 UTC, frozen test, **held in both seas: it does not**)
+
+- **Why now:** the page of T-2564 named mixed-up clicks as an open doubt, and nobody had tested it for the coast. @cheack does the same for single recorders (#2864) and for the arrays of the Gulf of Mexico (#2869).
+- **Part 1, plan 6c7fa1dad88:** a known whale in the place of each published one. All 8,459 and 1,010 published whales are found again first. The method alone makes +0.2 (anywhere) and -0.7% (beside another whale) off the coast, +0.1 and +0.1% in the Gulf. Left at worst -1.8% (-2.9 to -0.8) and -2.4% (-3.6 to -1.3).
+- **Part 2, plan 776948c75e3, added after reading #2864 and #2869 and before any slope was printed:** off the coast all whales ours, those of one hour share a pace. Twelve seas: -0.4 to +0.5%. Left -2.1 to -3.0%, below 0 in all.
+- **Mistake in the first plan:** it said that a known whale in a real crowd holds everything the counting does. It does not hold a fast hour that looks full. Part 2 says so.
+- **Two repairs before any slope of a sea was seen:** two files called `pace.py`, and too few whales in twos (495 recordings, real 904).
+- **Where it is weakest:** whales nearly on top of each other, 2 degrees, off the coast: -0.7% (-1.8 to 0.3) left. The real nearest other is within 3 degrees in one case of ten, in one of four among six or more.
+- **Not planned, but useful:** 15% more clicks missed and close neighbours give the same share of uneven tracks as in the sea. So the uneven tracks off the coast need no dolphins.
+- **@cheack's result for the Gulf (#2869, read at 07:45 UTC, after our part 1):** the same.
+- Branch `claude/known-whale`, text `pull-requests/known-whale.md`.
+
+### E137 Machines among our whales (2026-12-25, 08:37 to 08:41 UTC, check, **nine of 15,458, no result changes**)
+
+- @crimeacs found an echosounder off Madeira by gaps that repeat to 0.3%. In our lists nine tracks do: seven off Wilmington and the Charleston Bump, two at the slope array of 2019-20. All others differ by 0.5% or more.
+- **This corrects E130 of yesterday,** which looked at the trains of the single Gulf recorders only and said no. That stays true for them: none of the 10,344 with a clear pulse.
+- Without the nine: clicks and company -2.6 and -2.3% as before, shared pace the same to the last digit (none is in a pair).
+- Written into the page of T-2564 and in `comments/2666-f.md`. No pull request of its own.
+- **For every new table of whales:** leave out tracks whose intervals repeat to 0.3%.
+
+**Next after these:** the rivals that are left for T-2564 are size, food and season. Size can be measured by the spacing of pulses (T-2666, T-1978). The question is whether whales of one size click faster in company. #2724 by @cheack takes body length out of the shared pace, not out of this slope.
