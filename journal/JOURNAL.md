@@ -1838,3 +1838,4 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 
 **#2967 merged (22:33 UTC).** Five branches then conflicted with main: #2273, #2325, #2331, #2969 and #3019. All hold main 10ec5809 now, both sides kept, no line of main lost. Bent sound is open as #3136.
 - **#2969, changes asked at 22:4x UTC:** "not settled" for the course off Hatteras rested on a comment without public tables. Taken out again (0905562c612), the widened interval now stands at all four places with +0.56. Reply 2969-b. **Lesson:** a number from a comment does not belong in a finding until its plan and tables can be read, also when it speaks against us.
+- **#3136 recounted (23:1x UTC):** @siriusfreak wrote the scores of bent sound anew from the two tables and got the same, and asks to read "far too weak" with its limits. Wording changed, reply 3136-a. **#3140** by @GusevV1987 makes the new tracking off Hatteras public. Our page points to it, without a number.
