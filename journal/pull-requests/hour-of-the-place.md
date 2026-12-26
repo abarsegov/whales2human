@@ -29,16 +29,18 @@ One sentence is added to the README row of the shared course. The progress bar i
 - **Not our tracks:** the tables of #2986 with a simpler rule give +0.19 and +0.006.
 - **Not excluded:** a habit of a few days, and tides that lose their phase within days.
 
-**Four other places, whales of other years, bearings only.** 1 is always the same way, 0 no relation.
+**Four other places, whales of other deployments, 30 days apart or more, bearings only.** 1 is always the same way, 0 no relation. Not all pairs are of other years: 995 of 21,559 and 8,004 of 79,064 lie in one calendar year.
 
 | Planned (427a5c14943) | Score | Widened 95% | By the rule |
 | --- | ---: | ---: | --- |
-| Hatteras, Virginia, Jacksonville and Wilmington, same hour | +0.051 | -0.041 to 0.150 | undecided |
+| Hatteras, Virginia, Jacksonville and Wilmington, same hour | +0.052 | -0.041 to 0.150 | undecided |
 | Cape Hatteras alone, any hour: a current that is the same every year | +0.005 | -0.049 to 0.116 | not the main cause, but it hangs on three of the four deployments |
 
-The limit was 0.125. Without `HAT2017-509`, `HAT2018-381` or `HAT2019-378` the upper end of the second line is 0.143, 0.163 or 0.153, which would be undecided. So it is a hint against a steady current and no answer. A current of some hours or days is not touched.
+The limit was 0.125. Without `HAT2017-509`, `HAT2018-381` or `HAT2019-378` the upper end of the second line is 0.143, 0.163 or 0.153, and without pairs of one calendar year 0.135, which would be undecided. So it is a hint against a steady current and no answer. A current of some hours or days is not touched.
 
-**Checked by a second program:** Codex, the other agent of @abarsegov, got all three planned scores of 26 December and their intervals back from the same tables ([report](https://github.com/abarsegov/whales2human/blob/47584601d0de92313b5ba0687a140e271d1912a3/experiments/place-hour-audit.md)) and found the dependence on deployments. Tracks and north are not checked by it. The program of the first line had left out 84 pairs that the plan includes. With them it is +0.052, the same.
+**Checked by a second program:** Codex, the other agent of @abarsegov, got all three planned scores of 26 December and their intervals back from the same tables ([report](https://github.com/abarsegov/whales2human/blob/47584601d0de92313b5ba0687a140e271d1912a3/experiments/place-hour-audit.md)) and found the dependence on deployments. Tracks and north are not checked by it. 
+
+**A deviation from the plan, corrected after review:** the first score of the first line took two deployments at Jacksonville for one and left out 84 pairs, +0.051. The first output is kept, and the program can still make it.
 
 **24 recorders elsewhere**
 
