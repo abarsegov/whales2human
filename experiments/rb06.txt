@@ -1,0 +1,5 @@
+hold matched-rolling strict-first strict-rolling strict-issues lost-extra-hold strict-outside-March2
+0.0000000 660 642 660 1633 0 416
+0.5000000 619 567 585 1530 50 374
+0.5501042 614 555 572 1509 65 367
+1.0000000 547 421 439 1323 206 292
