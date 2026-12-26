@@ -78,7 +78,7 @@ def select(records):
     return chosen
 
 
-def build(track_path, data, out, source):
+def build(track_path, data, out, source, wide=None):
     sys.path.insert(0, str(source.resolve()))
     for f, digest in [("adeon_listener.py","e43937eb6a565e5d13cdb54829a8c938fecc6e3d6b7d77e04c67a82a4a18ab27"),
                       ("adeon-listener.sha256","ee7f5215a1c6d12bce6483acbab574eadf6fc68cc41eba87db31443c4e02f3e5")]:
@@ -112,6 +112,8 @@ def build(track_path, data, out, source):
                 pack[key+"p"] = np.stack([x[t-64:t+64] for t in times])
                 pack[key+"u"] = r[4]
                 pack[key+"s"] = np.array(LENGTH[sp.amar]/sp.c_mps)
+                if wide is not None:
+                    pack[key+"w"] = np.stack([x[j-1600:j+1600] for j in (c, c-1920)])
                 if tag != "D":
                     pack[key+"c"] = np.stack([x[j-256:j+256] for j in (c, c-1920)])
         del x
@@ -121,6 +123,12 @@ def build(track_path, data, out, source):
         print(site, len(ok), "supported dates", sum(n for _, n in ok), "pairs",
               sorted(set(dev for dev, _ in ok)))
     print("pairs incl thin", len(ledger))
+    if wide is not None:
+        with np.load(wide) as orig:
+            assert set(orig.files) == {"ledger"} | {k for k in pack if not k.endswith("w")}
+            assert np.array_equal(np.array(ledger, dtype=str), orig["ledger"])
+            assert all(np.array_equal(pack[k], orig[k]) for k in orig.files if k != "ledger")
+            print("exact previous inputs", len(orig.files))
     with out.open("wb") as f:
         np.savez_compressed(f, ledger=np.array(ledger, dtype=str), **pack)
 
