@@ -1,0 +1,17 @@
+input, selected dates, retained rows, exclusions 3933 14 3031 {'invalid-time': 11, 'length': 1, 'other-view': 890}
+block, series, both-channel series, pulses, ties, repeated wearer
+2014-04-16 5 3 387 3 False
+2014-04-24 6 2 252 1 True
+2014-04-29 8 2 479 0 False
+2015-03-02 20 13 7094 102 False
+2015-03-19 8 3 1060 22 True
+2015-03-26 27 17 2408 27 True
+2015-03-31 34 21 2510 35 False
+2015-04-07 3 3 234 5 False
+2015-04-10 7 5 973 20 False
+2016-04-12 14 8 659 5 False
+2016-04-24 2 1 231 3 False
+2016-05-12 8 2 266 3 True
+2016-05-13 5 2 269 4 False
+total blocks, series, pulses, repeated blocks 13 147 16822 4
+repeated named wearers 2
