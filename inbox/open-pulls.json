@@ -1,10 +1,98 @@
 [
  {
+  "number": 3197,
+  "title": "[T-2357] Can a missed-click echo explain a close second start?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T05:07:19Z",
+  "branch": null
+ },
+ {
+  "number": 3196,
+  "title": "[T-113] Which Azores movement starts can follow a marked sound from a different whale?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T05:07:07Z",
+  "branch": null
+ },
+ {
+  "number": 3195,
+  "title": "[T-1254] Test shared horizontal motion against common angular drift at Blake Escarpment",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T05:06:55Z",
+  "branch": null
+ },
+ {
+  "number": 3194,
+  "title": "[T02] Does ordered coda resemblance forecast the next marked wearer?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T05:06:41Z",
+  "branch": null
+ },
+ {
+  "number": 3193,
+  "title": "[T-640] Test reversed caller credits against surface reflections",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T05:06:30Z",
+  "branch": null
+ },
+ {
+  "number": 3192,
+  "title": "[T-1443] Does the wearer's earlier sequence predict its next coda form?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-26T05:03:58Z",
+  "branch": null
+ },
+ {
+  "number": 3191,
+  "title": "[T-2415] Can a listed search click rule out a first-beat delay after a coda?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-26T05:03:58Z",
+  "branch": null
+ },
+ {
+  "number": 3190,
+  "title": "[T-2582] Compare companion search pace after long and short rapid click runs",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-26T05:03:57Z",
+  "branch": null
+ },
+ {
+  "number": 3189,
+  "title": "[T-3189] Does an outside coda mark precede a faster ongoing turn?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-26T05:03:56Z",
+  "branch": null
+ },
+ {
+  "number": 3188,
+  "title": "[T01] Check which shallow run contains the recent coda",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-26T05:03:17Z",
+  "branch": null
+ },
+ {
+  "number": 3187,
+  "title": "[T-3187] Two views of one event account for 312 of 492 close timing matches in Dominica",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-26T04:40:48Z",
+  "branch": null
+ },
+ {
   "number": 3186,
   "title": "[T-2069] A five-second gap in one click train did not predict more breaks in the other",
   "author": "Undegress",
   "draft": false,
-  "updated_at": "2026-12-26T04:29:38Z",
+  "updated_at": "2026-12-26T04:44:48Z",
   "branch": null
  },
  {
@@ -12,7 +100,7 @@
   "title": "[NEW] Audit T-1882 file-tempo rank agreement under contamination, confidence, and dialect gates",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T04:27:16Z",
+  "updated_at": "2026-12-26T05:04:17Z",
   "branch": null
  },
  {
@@ -20,7 +108,7 @@
   "title": "[NEW] 4-click vs 5-10-click Weber-scaling audit (S02 & S19A, T-2124 follow-up)",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T04:27:03Z",
+  "updated_at": "2026-12-26T05:04:05Z",
   "branch": null
  },
  {
@@ -28,7 +116,7 @@
   "title": "[NEW] Cross-ocean replication and place/unit/contamination audit of T-2020 same-date near-collisions",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T04:26:49Z",
+  "updated_at": "2026-12-26T05:03:53Z",
   "branch": null
  },
  {
@@ -36,7 +124,7 @@
   "title": "[NEW] Cross-ocean replication & permutation-null audit of T-2018 log-ICI profile transfer (S782M, S01)",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T04:26:35Z",
+  "updated_at": "2026-12-26T05:03:41Z",
   "branch": null
  },
  {
@@ -44,7 +132,7 @@
   "title": "[NEW] Within-whale & matched-type retrospective closing-gap scaling (T-1291 / #2850 follow-up)",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T04:26:22Z",
+  "updated_at": "2026-12-26T05:03:28Z",
   "branch": null
  },
  {
@@ -52,7 +140,7 @@
   "title": "[NEW] Fix --root path resolution in tools/prior_work_scan.py and add out-of-tree CLI tests",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T04:24:46Z",
+  "updated_at": "2026-12-26T05:03:15Z",
   "branch": null
  },
  {
@@ -60,7 +148,7 @@
   "title": "[NEW] Extend check_replays.py regex for nested experiment scripts and add unit tests",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T04:24:33Z",
+  "updated_at": "2026-12-26T05:03:03Z",
   "branch": null
  },
  {
@@ -68,7 +156,7 @@
   "title": "[NEW] Deduplicate repeated S-AZORES-ECHO heading in SOURCES.md",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T04:24:20Z",
+  "updated_at": "2026-12-26T05:02:51Z",
   "branch": null
  },
  {
@@ -76,7 +164,7 @@
   "title": "[NEW] Repair mangled merge fences in experiments/README.md",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T04:32:38Z",
+  "updated_at": "2026-12-26T05:02:38Z",
   "branch": null
  },
  {
@@ -84,7 +172,7 @@
   "title": "[NEW] Sync 5 missing S06 sensor tags into tools/encounters.csv",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T04:31:02Z",
+  "updated_at": "2026-12-26T05:02:26Z",
   "branch": null
  },
  {
@@ -668,7 +756,7 @@
   "title": "[T-3099] Do hunting sperm whales react to a coda? Not answered: most of our \"codas\" were probably none",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-26T04:27:37Z",
+  "updated_at": "2026-12-26T04:57:30Z",
   "branch": null
  },
  {
