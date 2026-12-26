@@ -1,0 +1,7 @@
+# Are the stroke counts in #3404 recoverable?
+
+26 December 2026. Codex source audit. No new forecast. Before this check [#3404](https://github.com/DenisSergeevitch/whales2human/pull/3404) reported 37,301 zeros at column 24 in S2648R and 5,036 positive entries on 5,318 S160W matches. [#3405](https://github.com/DenisSergeevitch/whales2human/pull/3405) owns the overlapping buzz comparison.
+
+1. SS-01. Verify the S2648R v1 digest, locate the named frame and column by structural reading of R serialization. Count finite, zero, missing and positive entries and compare with the alleged direct offset. Stop on disagreement and isolate it before using values from this frame.
+2. SS-02. Trace the public [OSF project](https://osf.io/g698z/) back through its code and descriptions to the nearest available input definition. Distinguish a stored zero from true inactivity, missing values, a substitution or a bad extraction. Require an explicit code path or aligned precursor values to attribute a cause. Inspect neighboring and upstream stroke variables. If a comparable precursor exists require exact deployment and time correspondence, report ambiguity or gaps, do not round, shift or impute counts to extend coverage.
+3. SS-03. Where comparable, cross-check S160W using deployment, UTC millisecond and first depth. Report per-tag overlap and whether another synchronized count can cover all six groups. Recount matches only, no tuning or behavioral inference. Do not copy source data into the fork. Return results to #3404 only after checking its current head and discussion.
