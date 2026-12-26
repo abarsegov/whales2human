@@ -1,6 +1,7 @@
 from pathlib import Path
 import csv
 import math
+import sys
 import time
 from statistics import median
 import numpy as np
@@ -33,7 +34,13 @@ def cosine(a, b):
 
 def cross(u, v, p, q):
     # Frobenius cosine of u v^T and p q^T, without forming either product.
-    nu2 = float(np.sum((u @ u.T) * (v @ v.T)))
+    # ||U V^T||_F^2 = trace((U^T U)(V^T V)). Contract FEATURE axes.
+    # Sum the same trace in blocks to avoid holding two large Gram matrices.
+    nu2 = 0.
+    for j in range(0, u.shape[1], 128):
+        ug = u[:, j:j+128].T @ u
+        vg = v[:, j:j+128].T @ v
+        nu2 += float(np.sum(ug*vg))
     np2 = float(np.sum(p * p) * np.sum(q * q))
     # Roundoff can make a theoretically nonnegative Gram contraction tiny negative.
     nu = math.sqrt(max(0.0, nu2))
@@ -53,6 +60,22 @@ def read_csv(name, fields, expected):
             check(key not in rows, f'{name}: duplicate {key}')
             rows[key] = row
     return rows
+
+
+def test_cross():
+    # Orthogonal timing with one shared feature gives a nonzero cross product.
+    p = np.array([[1.], [0.]])
+    q = np.array([[0.], [1.]])
+    check(cross(p,q,p,q) == (1.,False), 'one-feature norm')
+    # Same timing with orthogonal feature directions gives zero.
+    u = np.hstack((p,0*p))
+    v = np.hstack((0*p,p))
+    check(cross(u,v,p,p) == (0.,True), 'feature orthogonality')
+    # Multiple blocks, different rows, nontrivial sign and normalization.
+    rng = np.random.default_rng(0)
+    a,b = rng.normal(size=(2,7,135))
+    x,y = rng.normal(size=(2,7,1))
+    close(cross(a,b,x,y)[0], cosine(a@b.T,x@y.T)[0], 'rectangular check')
 
 
 def main():
@@ -154,7 +177,12 @@ def main():
 if __name__ == '__main__':
     with threadpool_limits(limits=1):
         start = time.process_time()
-        main()
+        test_cross()
+        if sys.argv[1:] == ['--self-test']:
+            print('PASS: three Gram identity fixtures')
+        else:
+            check(len(sys.argv)==1, 'arguments')
+            main()
         elapsed = time.process_time()-start
         check(elapsed < 300, 'CPU budget')
         print('CPU seconds',round(elapsed,3))
