@@ -1,0 +1,16 @@
+forecasts / follow-up / slow / recordings / days 1909 1344 38 26 23
+slow forecasts [('AE22023-705', 6), ('HAT2018-381', 2), ('VAC2018-506', 1), ('VAC2018-510', 13), ('VAC2019-510', 16)]
+own only / neighbour only / both 7 14 17
+slow references / file-cutoff-track / unique file-track 57 47 42
+overlapping window pairs differing inside common span 0
+dates files tracks gaps 22 25 41 1542
+aperture, center and four offsets, excess / share positive / omission range, >=half tracks, shared marks
+10 0.004123 0.003230 0.005865 0.008775 0.004608 / -0.001496 0.090909 -0.003882 -0.000651 / 0 0
+pooled hits 4 4 7 10 5 primary False
+without 20200526 -0.001567 0.095238 -0.004076 -0.000684
+independent lists, votes, weights matched
+None 0.261136 0.259812 0.257948 0.259888 0.226870 / 0.010006 0.636364 0.002404 0.019640 / 4 1
+2.5 0.000000 0.000000 0.000000 0.000000 0.000000 / 0.000000 0.000000 0.000000 0.000000 / 0 0
+5 0.001057 0.000000 0.001655 0.002803 0.002277 / -0.000627 0.045455 -0.001764 -0.000187 / 0 0
+midpoint mean increment / 2.5 and 97.5 percentiles 0.248358 0.225233 0.268301 pass out of 200 200
+uniform mean increment / 2.5 and 97.5 percentiles -0.000614 -0.013710 0.015769 pass out of 200 0
