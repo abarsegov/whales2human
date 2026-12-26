@@ -1,10 +1,26 @@
 [
  {
+  "number": 3147,
+  "title": "[T-2110] Withhold one buoy before choosing two tracks: two dates qualify",
+  "author": "alitsvin",
+  "draft": true,
+  "updated_at": "2026-12-26T00:37:55Z",
+  "branch": null
+ },
+ {
+  "number": 3146,
+  "title": "[T-2960] Long gaps on ascent persist within 437 Norwegian dives",
+  "author": "sliday",
+  "draft": true,
+  "updated_at": "2026-12-26T00:37:15Z",
+  "branch": null
+ },
+ {
   "number": 3145,
   "title": "[T-3145] A hunting whale does not visibly shift its next click when another whale's click reaches it",
   "author": "sergey-nechaev",
   "draft": false,
-  "updated_at": "2026-12-26T00:05:43Z",
+  "updated_at": "2026-12-26T00:30:36Z",
   "branch": null
  },
  {
@@ -12,7 +28,7 @@
   "title": "[T-3137] Check the sound score on held dates and on references fixed before the query",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-25T23:56:27Z",
+  "updated_at": "2026-12-26T00:37:01Z",
   "branch": null
  },
  {
@@ -76,7 +92,7 @@
   "title": "[T-3136] Bent sound does not make hunting whales look equally deep (planned check, three places, held)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-25T23:56:57Z",
+  "updated_at": "2026-12-26T00:16:57Z",
   "branch": null
  },
  {
@@ -124,7 +140,7 @@
   "title": "[T-2389] Audit lone controls assigned to simultaneous hunters",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-25T22:20:51Z",
+  "updated_at": "2026-12-26T00:11:37Z",
   "branch": null
  },
  {
@@ -369,10 +385,10 @@
  },
  {
   "number": 3099,
-  "title": "[T-3099] Does a hunting sperm whale react when another whale makes a coda? Frozen plan, no result yet",
+  "title": "[T-3099] On average hunting sperm whales go on clicking as before when another whale makes a coda: planned test, scored",
   "author": "lemonleks",
-  "draft": true,
-  "updated_at": "2026-12-26T00:07:38Z",
+  "draft": false,
+  "updated_at": "2026-12-26T00:33:36Z",
   "branch": null
  },
  {
@@ -792,123 +808,11 @@
   "branch": null
  },
  {
-  "number": 3046,
-  "title": "[T-2526] Audit which male completed the matched dolphin pop interval first",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T18:48:18Z",
-  "branch": null
- },
- {
-  "number": 3045,
-  "title": "[T-2748] Audit listener eligibility before a slow-click onset",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T22:27:49Z",
-  "branch": null
- },
- {
-  "number": 3044,
-  "title": "[T-2538] Audit onset order under exclusive credit for doubled clicks",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T21:56:41Z",
-  "branch": null
- },
- {
-  "number": 3043,
-  "title": "[T-2603] Test five-to-six closing-gap shifts across matched Mediterranean files",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T18:00:15Z",
-  "branch": null
- },
- {
-  "number": 3042,
-  "title": "[T-2079] Compare smoothness before the preceding call and after a quick repeat",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T22:15:56Z",
-  "branch": null
- },
- {
-  "number": 3041,
-  "title": "[T-3041] Audit spectral coda timing across annotation exports",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T18:48:19Z",
-  "branch": null
- },
- {
-  "number": 3040,
-  "title": "[T-3040] Do search trains restart after sonar beyond the pause-age baseline?",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T20:47:29Z",
-  "branch": null
- },
- {
-  "number": 3039,
-  "title": "[T-2531] Compare dorsal-photo order with pair history for joint dives",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T20:47:29Z",
-  "branch": null
- },
- {
-  "number": 3038,
-  "title": "[T-2537] Can shorter trials explain dolphin whistle counts?",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T18:13:19Z",
-  "branch": null
- },
- {
-  "number": 3037,
-  "title": "[T-3037] Calibrate the 28-date departure bound under clustering",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T17:57:54Z",
-  "branch": null
- },
- {
-  "number": 3035,
-  "title": "[T-3035] Without the days of other animals hunting whales still share course and pace. \"Going down or up\" is no longer sure, and one test of shared depth no longer passes",
-  "author": "abarsegov",
-  "draft": false,
-  "updated_at": "2026-12-25T23:48:05Z",
-  "branch": null
- },
- {
   "number": 3034,
   "title": "[T-1256] Side by side and shared depth at Blake Escarpment: the whales placed again from the sound",
   "author": "GusevV1987",
   "draft": false,
   "updated_at": "2026-12-25T23:46:22Z",
-  "branch": null
- },
- {
-  "number": 3033,
-  "title": "[T-2569] Can the other tag forecast which rhythm targets go missing?",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T20:28:07Z",
-  "branch": null
- },
- {
-  "number": 3032,
-  "title": "[T-2110] Can early buoy delays support S09 source labels 30 seconds later?",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T20:14:43Z",
-  "branch": null
- },
- {
-  "number": 3031,
-  "title": "[T-2830] Does earlier photo-ID company beat the latest neighbour on a trio's return?",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T18:13:18Z",
   "branch": null
  },
  {
@@ -1020,7 +924,7 @@
   "title": "[T-2969] Our intervals are too narrow where few days count: two merged planned results are weaker than we said, not gone",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-25T23:20:09Z",
+  "updated_at": "2026-12-26T00:24:33Z",
   "branch": "claude/interval-width"
  },
  {
@@ -1028,7 +932,7 @@
   "title": "[T-2968] One lander at Blake Escarpment tilted twice in autumn 2019: every depth from it again, no planned verdict of ours changes, one of #2725 weakens",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-25T23:47:22Z",
+  "updated_at": "2026-12-26T00:24:03Z",
   "branch": "claude/lander-moved"
  },
  {
