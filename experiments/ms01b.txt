@@ -1,0 +1,11 @@
+sw140b signature ms 3.34 file 27 rows 84
+time nearest signed-ms within-5ms Excel-row mark count role IPI-ms focal-pass
+123.07 start -0.233 True 21 1 7 1 3.4 True
+123.07 mark -0.233 True 21 1 7 1 3.4 True
+124.927 start +0.400 True 22 1 5 0 2.53 False
+124.927 mark +0.400 True 22 1 5 0 2.53 False
+127.926 start +0.367 True 23 1 7 1 3.33 True
+127.926 mark +0.367 True 23 1 7 1 3.33 True
+intersecting rows, start and end in seconds
+21 123.0698 124.3922
+22 124.9274 126.1791

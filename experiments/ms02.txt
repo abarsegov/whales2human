@@ -1,0 +1,6 @@
+rate marks threshold 60000 153 0.208497
+time delta-ms matched group-start index size span passes
+123.07 -0.200 True 123.070 1 12 3.109 False
+124.927 +0.433 True 123.070 8 12 3.109 False
+127.926 +0.317 True 127.926 1 7 1.301 True
+pattern distinct all-pass 113 False False

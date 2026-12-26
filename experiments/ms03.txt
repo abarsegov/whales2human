@@ -1,0 +1,11 @@
+rate marks threshold 60000 153 0.208497
+relative-threshold gap-s grouping distinct all-pass
+0.5 0.75 113 False False
+0.5 1 113 False False
+0.5 1.25 113 False False
+1 0.75 113 False False
+1 1 113 False False
+1 1.25 113 False False
+2 0.75 113 False False
+2 1 113 False False
+2 1.25 113 False False
