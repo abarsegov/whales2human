@@ -1,0 +1,11 @@
+exact paired archive bytes B C difference 26642 27450 808
+description, selectors, raw saving 949 13 154
+mean raw, mean charged, bpp 0.084869 -0.384391
+within-channel repeated pulses and cross-channel tied timestamps 87 143
+set series wins ties losses raw-bytes-saved
+both 82 52 24 6 121
+cross-tie 41 25 10 6 87
+largest 20 9 10 1 69
+no-cross-tie 106 54 50 2 67
+remaining 127 70 50 7 85
+single 65 27 36 2 33
