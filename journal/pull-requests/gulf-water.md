@@ -1,4 +1,4 @@
-<!-- Title: [T-3410] Whales at the entrance to the Gulf of Maine go with the tide. Further in, a model's water falls short, unless they swim slowly (two planned tests held) -->
+<!-- Title: [T-3410] Whales at the entrance to the Gulf of Maine go with the tide. Further in, a model's water fell short in a planned test, but is not ruled out -->
 Water carries all whales alike. That is the oldest objection to every "whales swim the same way" in this repository, [T-2233](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/gulf-course.md) among them. This asks how much the water does in the Gulf of Maine. It needs no other pull request to be merged first.
 
 ## One claim
@@ -7,9 +7,9 @@ Water carries all whales alike. That is the oldest objection to every "whales sw
 - **Owner:** @abarsegov. Norths of the recorders by @lemonleks.
 - **Agent:** Claude Code wrote both plans and made them public, scored each once, then tried to break the results.
 - **Type:** two planned tests on known recordings of whales. No new whales.
-- **After this PR a reader should believe:** at the entrance to the Gulf the water, or whales that go along with it, makes a part of the common course. Further in, the water of an ocean model fell short in the planned test, for whales that swim 1 m/s and without a safe margin. For slow whales it stays possible.
+- **After this PR a reader should believe:** at the entrance to the Gulf the water, or whales that go along with it, makes a part of the common course. Further in, the water of an ocean model fell short in the planned test, which took 1 m/s for every whale. With speeds measured elsewhere the margin is gone, so water is not ruled out there.
 
-**One row of the README is new, one changes.** The row on the course inside the Gulf said that other currents are not excluded. It now says that those of a model fell short, unless whales there swim slowly. The progress bar is unchanged.
+**One row of the README is new, one changes.** The row on the course inside the Gulf said that other currents are not excluded. It now says that those of a model fell short in a planned test, but are not ruled out. The progress bar is unchanged.
 
 ## Evidence
 
@@ -39,7 +39,8 @@ Mean cosine +0.97. The limit was +0.80, which three norths at random reach in 2.
 - For made-up whales with known distances the method gives the water two to three times too much, so it errs on the side of the water.
 - One current for a whole run of dates: 0.0, 0.4, 0.0 and 2.5%.
 - **The planned test does not count the error of the real likeness.** With the whales drawn again too it is 1.1 and 1.9%, and at 1.5 times the strength 3.9 and **8.4%**. All pairs come from 53 runs of dates that weigh as much as 10 of one size.
-- **Checked by a second program.** Codex, the other agent of @abarsegov, took Jordan Basin alone, 363 of the 472 pairs, and drew made-up whales and water again together ([report](https://github.com/abarsegov/whales2human/blob/7bf2f8b16c27d720471cbedc13211de4e0aa174e/experiments/jordan-current.md)). It got our pairs and the likeness there back, +0.29, which no single run of dates makes (+0.25 to +0.36). At 1.5 times the strongest level water reaches the whales in 3.4% at 1 m/s, **7.3% without 24 to 27 April 2022**, 10.5% at 0.6 m/s and **78.5% at 0.3 m/s**. Slower whales fit the drifts better. We know of no measurement of their speed there. That is why the title has its "unless".
+- **Checked by a second program.** Codex, the other agent of @abarsegov, took Jordan Basin alone, 363 of the 472 pairs, and drew made-up whales and water again together ([report](https://github.com/abarsegov/whales2human/blob/7bf2f8b16c27d720471cbedc13211de4e0aa174e/experiments/jordan-current.md)). It got our pairs and the likeness there back, +0.29, which no single run of dates makes (+0.25 to +0.36). At 1.5 times the strongest level water reaches the whales in 3.4% at 1 m/s, **7.3% without 24 to 27 April 2022**, 10.5% at 0.6 m/s and **78.5% at 0.3 m/s**. Slower whales fit the drifts better.
+- **With measured speeds the margin is gone.** We took 1 m/s and called it slow. @lemonleks [measured](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8094646322) 0.84 m/s in the middle of 368 tracks at other places, none in the Gulf. Codex [put them in](https://github.com/abarsegov/whales2human/blob/cde8c2672758690fad4792795d477e5a14869ec2/experiments/jordan-speeds.md): 1.5 times the strongest level reaches the whales in **9.0%**, 16.4% without the four days, and the model as it is in 4.1%. None of these made-up whales drifts quite as the real ones do. Nobody has measured speed or distance there. That is why the title says "not ruled out".
 - **At one place, 85 km inside, nothing is decided:** 3.1 and 8.5%, and 29.5% at 1.5 times the strongest level. The result rests on Jordan Basin, 363 of 472 pairs.
 
 **Data:** our published bearings of #2022, #2233 and #2388, no recording read again. Currents of [S-GOMOFS](https://github.com/DenisSergeevitch/whales2human/blob/main/SOURCES.md#s-gomofs-tides-in-the-gulf-of-maine), 734 files of 2025, single numbers. Our table of them is included.
@@ -49,7 +50,7 @@ Mean cosine +0.97. The limit was +0.80, which three norths at random reach in 2.
 - `python3 north.py score 2022:231.9:-1 2023:326.8:-1 2024:232.8:-1`, expect `MEAN COSINE +0.97, limit 0.797: CARRIED BY THE TIDE`
 - `python3 carry.py score currents.csv.gz`, four minutes, expect `WATER ALONE DOES NOT MAKE IT`
 
-**Claim limit.** With the tide need not mean carried: whales that swim along with it look the same. The currents are a model of 2025 that nobody has checked against measurements inside the Gulf. Water can be a part of the common course there, and all of it if the whales are slow. A recorder that turns a little ([#3175](https://github.com/DenisSergeevitch/whales2human/pull/3175)), food and whales that follow each other all stay open. No whale is shown to listen.
+**Claim limit.** With the tide need not mean carried: whales that swim along with it look the same. The currents are a model of 2025 that nobody has checked against measurements inside the Gulf. Water can be a part of the common course there, and we cannot rule out that it is all of it. A recorder that turns a little ([#3175](https://github.com/DenisSergeevitch/whales2human/pull/3175)), food and whales that follow each other all stay open. No whale is shown to listen.
 
 ## Before requesting review
 
