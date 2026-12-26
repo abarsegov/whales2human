@@ -1,0 +1,7 @@
+# IT-05 • Did the listener already turn before the cue?
+
+26 Dec 2026 UTC · @abarsegov with OpenAI Codex. Post hoc follow-up after [IT-04](it04.txt). Episode 3 was the only positive contrast throughout both sets of maximal balanced outcome selections. The published pooled pre-cue difference there was large and one prior turn was missing. This is an attempt to disprove a response interpretation on the same recordings. Reuse all eligible same-listener mixed groups and the default repaired traces. No new horizons.
+
+On rows with a valid preceding turn, compare the identity minus other difference in 30 s absolute turn after the cue with that in the 30 s ending at cue onset. Use the exact same rows for both. Bound the difference of these differences for the rows missing a prior using the physical range 0–180 degrees. Require positive after-minus-before even with the largest possible prior contrast to call the descriptive increase insensitive to missing data.
+
+Also calculate sharp ranges of after-minus-before differences across maximal equal-count sets excluding reuse of any of the four 2-second endpoint windows per call, then excluding any overlap in the full pre-through-post span. Exclude undefined prior measurements from these selections. If none survive, report no support. A zero-crossing range or sign loss weakens the descriptive interpretation. No inference of no effect, multiplicity-adjusted testing, or awareness of the cue.

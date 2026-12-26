@@ -1,0 +1,14 @@
+acc {'wearer': 497, 'double': 102, 'heading': 25, 'skip overlap': 0, 'deep': 105, 'pressure': 68, 'span': 59} kept 138 identity 121 episodes 12
+prior 1 1 5 difference 4.2938
+endpoint 1 sw14_119a per class 0 selections 1 positive 0 range unsupported
+endpoint 1 sw14_119b per class 0 selections 1 positive 0 range unsupported
+prior 3 12 4 difference 61.6266
+endpoint 3 sw15_078a per class 0 selections 1 positive 0 range unsupported
+endpoint 3 sw15_078c per class 3 selections 36 positive 36 range +23.9169 +124.9988
+prior 4 18 2 difference 7.5597
+endpoint 4 sw15_078c per class 2 selections 133 positive 94 range -5.1391 +23.5432
+prior 9 14 2 difference 1.7858
+endpoint 9 sw15_090b per class 2 selections 60 positive 47 range -10.1412 +13.6569
+prior 11 8 4 difference -3.2862
+endpoint 11 sw15_091b per class 3 selections 37 positive 28 range -8.5126 +14.1504
+Full interval and outcome cases confirmed 28
