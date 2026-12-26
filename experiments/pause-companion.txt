@@ -1,0 +1,23 @@
+DP-01 corrected #3469: tracks, dates, later rows, own rows, restarts, gain (nats)
+22 14 1578 47 4 -5.34
+DP-02 distinct support
+development rows, pauses, H rows, H rows positive 2368 218 103 1
+  first n, dates, positive, five, own 9 3 1 1 2
+  first in middle n, dates, positive, five, own 1 1 1 1 0
+later rows, pauses, H rows, H rows positive 1578 120 47 7
+  first n, dates, positive, five, own 8 4 3 2 2
+  first in middle n, dates, positive, five, own 2 2 2 2 0
+support gate False
+DP-03 natural log gains (diagnostic only)
+primary rows dev/later, later pauses, coef H, total, per pause 2368 1578 120 -0.267927 -1.122816 -0.002225282
+first H count, mean 8 -0.035237602
+first H without own count, mean 6 -0.005621077
+total H, no H -1.100887 -0.021929
+exposed dates, positive 4 1
+omit exposed date, range -0.003536662 -0.000184087
+without 061b rows dev/later, later pauses, coef H, total, per pause 1872 1578 120 -0.001950 -0.007748 -0.000016960
+strict dev/later tracks, includes 9999 8 7 True
+strict H first exposures dev/later 4 6
+strict rows dev/later, later pauses, coef H, total, per pause 1266 964 70 -0.262933 -1.043217 -0.003245686
+verdict insufficient support
+DP-04 aggregate verification passed
