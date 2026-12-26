@@ -124,6 +124,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2968#pullrequestreview-6510025301",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6514327224,
+   "submitted_at": "2026-12-26T12:18:28Z",
+   "body": "The depth correction checks out. Within 4 km I get median differences falling from 48 to 12 m and from 84 to 13 m. The revised records cover the weaker result for #2725.\n\nI missed a safety problem in the earlier review. `experiments/lander-moved/planned.sh:7` and `rescore.sh:8` both run `rm -rf \"$O/work\"` before creating their scratch directory. The caller chooses the output directory, so an existing `work` folder with unrelated results would be erased. Please remove both initial deletions and let `mkdir` fail if the directory exists, or use a unique temporary directory and clean up only that directory. The scientific result needs no change.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2968#pullrequestreview-6514327224",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []

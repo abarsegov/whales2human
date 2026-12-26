@@ -97,6 +97,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/3007#pullrequestreview-6509711219",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6514380272,
+   "submitted_at": "2026-12-26T12:28:45Z",
+   "body": "The Blake Escarpment comparison holds. All 1,876 velocities match the window records, and I get +0.232 within recordings and +0.004 across seasons. The earlier wording about strangers 3 to 15 days apart is resolved.\n\nOne new discrepancy affects the four-site test. `experiments/place-hour/plan-elsewhere.md:26` specifies different deployments. `elsewhere.py:44,59` compares deployment years with a special case for HAT2018-381. That combines JAX2018-494 and JAX2018-511 even though they are separate deployments. I get 21,475 pairs and +0.051429 as coded, but 21,559 and +0.051528 using the written rule. The 84 omitted pairs change the rounded estimate to +0.052.\n\nPlease use distinct deployment IDs, refresh the comparison and its interval, and describe this as a cross-deployment test. Some pairs from distinct deployments are in the same calendar year. Preserve the original output as a deviation from the plan. This does not question the Blake Escarpment result.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/3007#pullrequestreview-6514380272",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []
