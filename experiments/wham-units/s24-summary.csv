@@ -1,0 +1,13 @@
+arm,method,target_all,qt_all,identity_all,local_all,detected_all,A_qt,Missing_qt,Missing_calls,Reverse_calls,Null_calls,Noise_calls,gains,losses,advantage,reliable,detection
+H,pair,2,1,2,1,0,5,5,1,0,0,1,,,,0,0
+H,triple,3,2,2,1,1,6,0,3,3,0,4,1,0,0,0,0
+HR,pair,0,0,0,0,0,0,0,0,0,0,0,,,,0,0
+HR,triple,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+D,pair,0,0,0,0,0,0,0,2,1,2,0,,,,0,0
+D,triple,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0
+U,pair,0,0,0,0,0,0,0,2,4,5,0,,,,0,0
+U,triple,0,0,0,0,0,0,0,3,2,4,0,0,0,0,0,0
+V,pair,0,0,0,0,0,0,0,0,0,0,0,,,,0,0
+V,triple,0,0,0,0,0,0,0,1,0,3,0,0,0,0,0,0
+P,pair,24,24,24,24,24,24,24,24,0,0,0,,,,1,1
+P,triple,24,24,24,24,24,24,5,11,16,3,0,0,0,0,1,0
