@@ -1,0 +1,17 @@
+Legacy 42 loose-only: direct, whole, newly dual 42 42 0
+legacy double 102 kept 160 out/in 0 0 no loose row 0
+strict N/direct/whole/any B/B first 118 118 118 28 22
+loose-only N/direct/whole/any B/B first 42 42 42 17 8
+Distinct first B, direct, whole 38 38 38
+native double 102 kept 160 out/in 0 0 no loose row 0
+strict N/direct/whole/any B/B first 118 118 118 28 22
+loose-only N/direct/whole/any B/B first 42 42 42 17 8
+Distinct first B, direct, whole 38 38 38
+whole double 102 kept 160 out/in 0 0 no loose row 0
+strict N/direct/whole/any B/B first 118 118 118 28 22
+loose-only N/direct/whole/any B/B first 42 42 42 17 8
+Distinct first B, direct, whole 38 38 38
+union double 102 kept 160 out/in 0 0 no loose row 0
+strict N/direct/whole/any B/B first 118 118 118 28 22
+loose-only N/direct/whole/any B/B first 42 42 42 17 8
+Distinct first B, direct, whole 38 38 38

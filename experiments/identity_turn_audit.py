@@ -89,7 +89,7 @@ class Moment:
     episode: int = -1
 
 
-def cohort(rows,tools,folder,mode):
+def cohort(rows,tools,folder,mode,link_rule=None):
     repairs = {'raw':[], 'pressure':['faults','end'], 'acc':tools.ALL, 'mag':tools.ALL}[mode]
     obs, counts = [],Counter()
     for a,b in DATES:
@@ -107,7 +107,10 @@ def cohort(rows,tools,folder,mode):
                     continue
                 counts['wearer'] += 1
                 s,t = c.start+delta, c.start+sum(c.intervals)+delta
-                related = [r for r in rows[y] if abs(r.start-s)<=2 and c.same(r)]
+                def linked(r):
+                    old = abs(r.start-s)<=2 and c.same(r)
+                    return old if link_rule is None else link_rule(c.id,r.id,old)
+                related = [r for r in rows[y] if linked(r)]
                 if any(r.own for r in related):
                     counts['double'] += 1
                     continue

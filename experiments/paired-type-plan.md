@@ -1,0 +1,5 @@
+# PC-04 • Do the tags agree on the type in the one newly supported episode?
+
+26 December 2026 UTC · @abarsegov with OpenAI Codex. Follow-up after [PC-03](pc03.txt). Direct #3074 joins bring the number of same-listener mixed episodes from zero to one. Test whether the paired labels tell the same story. No replacement of original types.
+
+Keep #3260's repaired 138 rows. Select a direct whole nonwearer partner on the other tag. Require exactly one. Cross-tabulate original guy_coda_type binary 1+1+3 and exact type agreement across tags globally and within episode 9. Flag missing types and distinguish them from observed other labels. Check disjoint outcome support and ranges requiring both binary and full type agreement in that episode. Also evaluate the listener-recorded binary type directly on linked rows as an alternative proxy, holding the roles, heading and timing fixed. Report every mixed episode and listener. Do not treat agreement as identity, perceived type or independent annotation. A sign change or complete loss weakens the relevance of the newly recovered case. No statistical tests or causal claims.

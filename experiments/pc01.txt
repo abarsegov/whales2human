@@ -1,0 +1,5 @@
+S19A links 461 tag and count checks passed {'onset within 0.5ms of shift': 378, 'onset outside 5.5ms': 20, 'whole': 455, 'whole below listed count': 0, 'whole below 3 or 60 pct': 0, 'part': 6, 'part below listed count': 0, 'part below 3 or 60 pct': 0}
+sw119a sw119b dual edges old-only / both / native-only 0 37 0 native parts 0
+sw078a sw078c dual edges old-only / both / native-only 0 0 0 native parts 0
+sw090a sw090b dual edges old-only / both / native-only 0 8 0 native parts 0
+sw091a sw091b dual edges old-only / both / native-only 0 6 0 native parts 0

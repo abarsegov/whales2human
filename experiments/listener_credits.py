@@ -96,14 +96,16 @@ class Window:
         return [r for r in self.possible if tick < r.start <= tick+10]
 
 
-def rebuild(calls, pressure):
+def rebuild(calls, pressure, conflict_rule=None):
     windows, stats = {}, Counter()
     for a,b,delta in PAIRS:
         for x,y,off in [(a,b,delta),(b,a,-delta)]:
             left = [r for r in calls[x] if r.own]
             right = [r for r in calls[y] if r.own]
-            conflict = {(u.key,v.key) for u in left for v in right
-                        if abs(v.start-(u.start+off)) <= 2 and u.similar(v)}
+            def linked(u,v):
+                old = abs(v.start-(u.start+off)) <= 2 and u.similar(v)
+                return old if conflict_rule is None else conflict_rule(u.key,v.key,old)
+            conflict = {(u.key,v.key) for u in left for v in right if linked(u,v)}
             bad = {key for pair in conflict for key in pair}
             possible = [v for v in right if v.key not in bad]
             for cue in left:

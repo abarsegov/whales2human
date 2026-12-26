@@ -1,0 +1,39 @@
+acc {'wearer': 497, 'double': 102, 'heading': 25, 'skip overlap': 0, 'deep': 105, 'pressure': 68, 'span': 59} kept 138 identity 121 episodes 12
+legacy removed/added 0 0 pooled turns 15.9331 15.7115
+linked by class 58 2 mixed episodes all / linked 5 2
+mixed listener-episodes all 4
+3 sw15_078c 8 4 gap 45.4633 disjoint n/ways/range 2 7 +6.446 +32.775
+4 sw15_078c 18 2 gap 4.7182 disjoint n/ways/range 1 27 -6.841 +31.060
+9 sw15_090b 14 2 gap 4.1658 disjoint n/ways/range 1 11 -24.362 +25.470
+11 sw15_091b 8 4 gap 1.2862 disjoint n/ways/range 1 10 -18.359 +1.053
+mixed listener-episodes linked 0
+acc {'wearer': 497, 'double': 102, 'heading': 25, 'skip overlap': 0, 'deep': 105, 'pressure': 68, 'span': 59} kept 138 identity 121 episodes 12
+native removed/added 0 0 pooled turns 15.9331 15.7115
+linked by class 70 8 mixed episodes all / linked 5 3
+mixed listener-episodes all 4
+3 sw15_078c 8 4 gap 45.4633 disjoint n/ways/range 2 7 +6.446 +32.775
+4 sw15_078c 18 2 gap 4.7182 disjoint n/ways/range 1 27 -6.841 +31.060
+9 sw15_090b 14 2 gap 4.1658 disjoint n/ways/range 1 11 -24.362 +25.470
+11 sw15_091b 8 4 gap 1.2862 disjoint n/ways/range 1 10 -18.359 +1.053
+mixed listener-episodes linked 1
+9 sw15_090b 14 2 gap 4.1658 disjoint n/ways/range 1 11 -24.362 +25.470
+acc {'wearer': 497, 'double': 102, 'heading': 25, 'skip overlap': 0, 'deep': 105, 'pressure': 68, 'span': 59} kept 138 identity 121 episodes 12
+whole removed/added 0 0 pooled turns 15.9331 15.7115
+linked by class 70 8 mixed episodes all / linked 5 3
+mixed listener-episodes all 4
+3 sw15_078c 8 4 gap 45.4633 disjoint n/ways/range 2 7 +6.446 +32.775
+4 sw15_078c 18 2 gap 4.7182 disjoint n/ways/range 1 27 -6.841 +31.060
+9 sw15_090b 14 2 gap 4.1658 disjoint n/ways/range 1 11 -24.362 +25.470
+11 sw15_091b 8 4 gap 1.2862 disjoint n/ways/range 1 10 -18.359 +1.053
+mixed listener-episodes linked 1
+9 sw15_090b 14 2 gap 4.1658 disjoint n/ways/range 1 11 -24.362 +25.470
+acc {'wearer': 497, 'double': 102, 'heading': 25, 'skip overlap': 0, 'deep': 105, 'pressure': 68, 'span': 59} kept 138 identity 121 episodes 12
+union removed/added 0 0 pooled turns 15.9331 15.7115
+linked by class 70 8 mixed episodes all / linked 5 3
+mixed listener-episodes all 4
+3 sw15_078c 8 4 gap 45.4633 disjoint n/ways/range 2 7 +6.446 +32.775
+4 sw15_078c 18 2 gap 4.7182 disjoint n/ways/range 1 27 -6.841 +31.060
+9 sw15_090b 14 2 gap 4.1658 disjoint n/ways/range 1 11 -24.362 +25.470
+11 sw15_091b 8 4 gap 1.2862 disjoint n/ways/range 1 10 -18.359 +1.053
+mixed listener-episodes linked 1
+9 sw15_090b 14 2 gap 4.1658 disjoint n/ways/range 1 11 -24.362 +25.470
