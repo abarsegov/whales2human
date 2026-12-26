@@ -2,7 +2,7 @@
 
     python3 tide_inside.py count TABLE [KNOWN]      whales, days and stretches of dates, nothing about how they move
     python3 tide_inside.py power TABLE [KNOWN]      blind: speeds dealt out again among days, then carried by a part of the tide
-    python3 tide_inside.py score TABLE [KNOWN]      the planned score. With KNOWN only dates on which KNOWN has no whale
+    python3 tide_inside.py score TABLE [KNOWN]      the planned score. With KNOWN (known-dates.csv) only dates on which nobody had seen a whale at that place
     python3 tide_inside.py after TABLE [KNOWN]      what the plan names, no vote
     python3 tide_inside.py sizes TABLE              blind: what would so and so many whales show?
 
@@ -33,9 +33,9 @@ def rows(path):
 
 
 class Whales:
-    def __init__(self, table, place, known=None, column="distance", kind="mean", late=0.0, keep=lambda r: True):
-        old = {(PLACE.get(r["recorder"]), r["recording"][:8]) for r in rows(known)} if known else set()
-        r = [x for x in rows(table) if PLACE.get(x["recorder"], x.get("place")) == place and (place, x["recording"][:8]) not in old and x[column] and keep(x)]
+    def __init__(self, table, place, known=None, column="distance", kind="mean", late=0.0, keep=lambda r: True, off=0):
+        old = {np.datetime64(f"{r['date'][:4]}-{r['date'][4:6]}-{r['date'][6:]}") + np.timedelta64(k, "D") for r in csv.DictReader(open(known)) if r["place"] == place for k in range(-off, off + 1)} if known else set()
+        r = [x for x in rows(table) if PLACE.get(x["recorder"], x.get("place")) == place and np.datetime64(f"{x['recording'][:4]}-{x['recording'][4:6]}-{x['recording'][6:8]}") not in old and x[column] and keep(x)]
         r.sort(key=lambda x: (x["recorder"], x["recording"], int(x["whale"])))
         lo, hi, d, self.b = (np.array([float(x[k]) for x in r]) for k in ("from", "to", column, "compass"))
         self.b, self.ear = np.radians(self.b), np.array([x["recorder"] for x in r])
@@ -120,6 +120,10 @@ def main(what, table, known=None):
             print("    BY THE RULE:", "NOT SHOWN" if lo <= 0 else "WITH THE TIDE" + (", LESS THAN IN FULL" if hi < 1 else ""))
         if what == "after":
             tell(f"{NAME[place]}, as planned", W)
+            if known:
+                for name, dates, off in (("also on known dates", None, 0), ("three days or more from a known date", known, 2)):
+                    Q = Whales(table, place, dates, off=off)
+                    tell(f"    {name}", Q) if len(Q.v) > 30 else print(f"    {name}: {len(Q.v)} whales, not enough")
             num, den = W.parts(W.v)
             top = int(den.argmax())
             print("    without the heaviest stretch {:.2f} ({:.2f} to {:.2f})".format(*answer(np.delete(num, top), np.delete(den, top))))

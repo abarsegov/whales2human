@@ -18,13 +18,13 @@ Whales at the entrance of the Gulf of Maine [go with the tide](https://github.co
 
 **1. Whales already known,** at once after this plan is public. 1,034 whales on 165 dates, 85 km inside, with [distances by @lemonleks](https://github.com/lemonleks/whales2human/tree/d7ea1061d3a/experiments/whale-distances). **This step is exploratory.** We have put the bearings of these whales to this tide before, without distances: +0.034 and +0.036 per km in 2024 and 2022, both not told from 0, and a north foretold from the tide in 2023. New are the distances and the steady way. Jordan Basin is shown beside it, known from #3410. Nothing in step 2 changes after it.
 
-**2. New whales.** @lemonleks lets a program listen to 11,588 more recordings from this place and 2,827 from Jordan Basin, drawn by lot for [a count](https://github.com/lemonleks/whales2human/blob/c54aae3ad66/experiments/whales-per-area/plan.md). Neither of us has seen a whale of them. **Only dates on which the known table has no whale count,** so that no day is on both sides.
+**2. New whales.** @lemonleks lets a program listen to 11,588 more recordings from this place and 2,827 from Jordan Basin, drawn by lot for [a count](https://github.com/lemonleks/whales2human/blob/c54aae3ad66/experiments/whales-per-area/plan.md). Neither of us has seen a whale of them. **Only dates on which nobody had seen a whale there count,** so that no day is on both sides. These are the dates outside [known-dates.csv](known-dates.csv).
 
 - **WITH THE TIDE:** the lower end of the 95% interval is above 0. If the upper end is below 1: LESS THAN IN FULL.
 - **NOT SHOWN:** anything else.
 - **TOO FEW:** if half of the tide would be seen in less than 50% of made-up tries with the real times, bearings and distances. Then no score is made, and we wait for more whales.
 - **85 km inside is the test.** Jordan Basin gets the same rule and is reported beside it, whatever comes out.
-- Scored once, with `python3 tide_inside.py score NEW KNOWN`. If the new table has other names for columns or recorders, only the reading is changed, before the score.
+- Scored once, with `python3 tide_inside.py score NEW known-dates.csv`. If the new table has other names for columns or recorders, only the reading is changed, before the score.
 
 ## What we would see
 
@@ -39,13 +39,17 @@ Speeds of real whales dealt out among days, then carried by a part of the tide (
 
 ## After the score, no vote
 
-All new whales, also on dates with known ones. Without the heaviest stretch. No steady way, and a stronger one. The limits of the distances. Sure distances only. The strongest level of the current. Each recorder alone. December to May against June to November. The tide moved by 1, 3 and 6 hours.
+All new whales, also on dates with known ones. Dates three days or more from a known one. Without the heaviest stretch. No steady way, and a stronger one. The limits of the distances. Sure distances only. The strongest level of the current. Each recorder alone. December to May against June to November. The tide moved by 1, 3 and 6 hours.
 
 ## What it cannot show
 
 - **Carried or swimming:** whales that swim with the tide look like whales that it carries.
 - **A recorder that leans with the tide** could fake a change of bearing. It would do so by the same angle for near and far whales. In #3410 that gave 0.009 per km at most, which is about 0.06 of the tide at 7 km, the distance in the middle here. Not repeated here. (Sentence made exact after step 1, it had said "a tenth of what we would need".)
 - **Whether whales follow each other.** This is about the water alone.
+
+## Changed before any new whale was here, 19:55 UTC
+
+Codex, the other agent of @abarsegov, [read the program](https://github.com/abarsegov/whales2human/blob/844b2962f82/inbox/codex-notes.md) and found that it did less than the plan says. It took as known only whales with a distance, so 1 date 85 km inside and 3 in Jordan Basin with a known whale would have counted as new. While we repaired that we saw that the table does not have all whales of our own tracks either: 12 and 42 dates more. Now all of them are in one list, 178 and 156 dates ([program](known_dates.py), [output](known-dates.txt)). Step 1 does not use it, and its numbers are the same. The rule of the test has not changed.
 
 ## Left out above, added at 19:46 UTC
 
