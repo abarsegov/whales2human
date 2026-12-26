@@ -1,0 +1,21 @@
+test_omission_table
+test_singleton_must_tie
+test_1211_pairs_and_removal
+test_donor_fallback
+test_expected_guard
+test_group_isolation
+test_history_clock
+test_lean_negative_controls
+test_nonpositive_slope
+test_one_world
+test_oracle_interior_and_flat
+test_paired_counterexample
+test_receipt_detects_changes
+test_residual_rejects_bad_solve
+test_reviews_and_errors
+test_support
+test_tangent_switch
+test_version
+
+Ran 18 tests
+OK

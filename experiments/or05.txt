@@ -1,0 +1,8 @@
+{'numpy': '2.3.5', 'python': '3.12.14'}
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+kernel Opener OpenerData OpenerCases CheckOpener fresh True axiom reports 27
+verified seven local hashes controls.csv corners.csv panels.csv paths.csv results.json summary.json verified.json
+parsed receipt equal True
+receipt identical with LF True
+summary LF SHA-256 70bcb0e20e1223003b87ae7ed515e253474c00f5bd694eca3e40646c3c48593c
+manifest SHA-256 (platform dependent) 85acae90ef49db6e3eb7e943c57a470b95a592f215ad868724c78d8d8a3ef51d
