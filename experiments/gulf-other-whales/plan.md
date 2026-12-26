@@ -1,0 +1,60 @@
+# Plan: does the common way inside the Gulf of Maine last beyond one whale?
+
+@abarsegov, with a Claude Code agent. Written on 26 December 2026, 21:17 UTC, before the likeness of any of the pairs below was looked at.
+
+## Question
+
+Inside the Gulf whales of one recording [tend to swim the same way](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/gulf-course.md). Whales of *different* recordings do so too for an hour or so. That page says: "either a situation lasts for hours, or the same whales are heard again. This test cannot tell the two apart." There were no distances then. Now @lemonleks has [worked them out](https://github.com/lemonleks/whales2human/tree/788f900dd6b/experiments/whale-distances) for most of these whales. **So we can take only pairs that are too far apart to be one whale.**
+
+- **If it lasts beyond one whale,** something that several whales share points them one way for longer than a dive: food, water, or a way they keep as a group.
+- **If it does not,** the likeness an hour later is one whale that keeps its way. Then what whales inside the Gulf share is a matter of the moment.
+
+## What we have seen of these whales
+
+**The recordings are known and so are most of their numbers, so this is no confirmation on new encounters.** It is a rule fixed before one split of known whales.
+
+- Together +0.32 (0.11 to 0.51). In different recordings 0.2 to 1 hour apart +0.27 (0.19 to 0.35), 1 to 2 hours +0.13 (0.06 to 0.20), 2 to 3 hours +0.07 (-0.02 to 0.16), later nothing ([output](../gulf-course-new-dates/known.txt))
+- A hint against it from an older look, without distances: up to 1.5 hours apart +0.39 if the later whale is ahead, where it may be the same one, and **+0.06 (-0.06 to 0.20)** if it is behind
+- At Blake Escarpment, 1,500 km away, whales too far apart to be one [do share a course](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/shared-hour.md) an hour later
+- **Not seen:** the likeness of pairs split by whether they can be one whale. Only their number was counted
+
+## Whales and pairs
+
+- Table `distances.csv`, SHA-256 `6820c3f0ce14`…, of 26 December 2026. Recorders 85 km inside (AEON2-507, AEON2ECS-507, AE22023-705) and in Jordan Basin (AEON4-504, AEON4JOB-929). Only whales with a distance: 2,117
+- A pair: one recorder, two recordings, 0.2 to 1.5 hours between the middles of the two tracks, 12 degrees apart or more. These hours are those of the page on the shared hour
+- **Too far apart to be one whale:** the least distance between the two that the limits of both distances allow is more than 2 m/s times the hours between them. [Counted](count.txt): 925 pairs of 797 whales on 67 dates, stretches worth 25.4
+- Likeness, errors, stretches of up to seven dates and widened intervals are those of [same_way.py](../gulf-course-new-dates/same_way.py), frozen as `fd8ab03f0cd`
+
+## Rule
+
+[other_whales.py](other_whales.py), `score`, once.
+
+1. **THE WAY LASTS BEYOND ONE WHALE** if the lower end of the 95% interval is above 0, and strangers (one of the two replaced by a whale of the same recorder three days away or more, within 20 degrees of its bearing) are as alike in at most 2.5% of tries
+2. **BY LESS THAN HALF** if the likeness less half of that of whales heard together is below 0 with its whole interval, from the same stretches drawn again
+3. Neither: **OPEN**
+
+Less than 12 stretches' worth: not scored.
+
+## What the test can see
+
+[Made-up whales](power.txt) at the real places and times, 200 seas each, no real movement used:
+
+| Made-up whales | Together | Others later | Rule 1 | Rule 2 |
+| --- | ---: | ---: | ---: | ---: |
+| No common way | -0.01 | 0.00 | 3% | 0% |
+| 45% on one way that lasts for the encounter | +0.15 | +0.13 | 62% | 2% |
+| **60%, about as alike as the real ones** | +0.27 | +0.24 | **92%** | 0% |
+| 60% on a way that changes from recording to recording | +0.27 | -0.01 | 3% | **50%** |
+
+So a way that lasts would be seen. That it does *not* last would be shown only every other time.
+
+## What would fool it
+
+- **A wrong distance** makes one whale look like two. @lemonleks heard a whale again from the same side within 25 minutes 145 times, and in 143 the limits allow one whale at 2 m/s. So it should be rare. After the score we show how many such pairs would be needed. Ships confirm the distances up to 4.6 km only, so pairs within that are shown apart
+- **A recorder that turns** the same way over two recordings would make all whales alike. Whales more than 90 degrees apart would then be less than 0 in our measure. Shown, too few for a verdict
+- **Water** that flows one way for an hour or two. Rule 1 does not exclude it. [E188](../gulf-course-new-dates/plan.md) asks that
+- **Echoes** do not matter here, both whales are of different recordings
+
+Shown without a vote: `after`, all of it named in the program: speeds of 1.5, 2.5 and 3 m/s, the distance itself in place of the least one, sure distances only, places, recorders, bearings 60 degrees apart and more, hours in five parts, the tide taken off, weeks from each weekday, without the heaviest stretch.
+
+**New whales:** when @lemonleks publishes more, the same program runs once on their dates that nobody had looked at (`score NEW OLD known-dates.csv`). That will be the confirmation, whatever comes out here.

@@ -1,0 +1,6 @@
+0% of the whales on one way that lasts: together -0.01, other whales later +0.00 | LASTS in 3%, LESS THAN HALF in 0%
+30% of the whales on one way that lasts: together +0.07, other whales later +0.05 | LASTS in 17%, LESS THAN HALF in 2%
+45% of the whales on one way that lasts: together +0.15, other whales later +0.13 | LASTS in 62%, LESS THAN HALF in 2%
+60% of the whales on one way that lasts: together +0.27, other whales later +0.24 | LASTS in 92%, LESS THAN HALF in 0%
+75% of the whales on one way that lasts: together +0.42, other whales later +0.36 | LASTS in 100%, LESS THAN HALF in 0%
+60% on a way that changes from recording to recording: together +0.27, other whales later -0.01 | LASTS in 3%, LESS THAN HALF in 50%
