@@ -1,0 +1,12 @@
+sequences / pairs / supported candidates 10 6 37
+20% correct / wrong / unique substitutes / vulnerable 5 0 3 5
+nonnegative threshold regimes 38
+max correct with no wrong or unique substitute 4
+max correct with no surviving rival 4
+min unique substitutes with >=half correct and no wrong 1
+dimensions 2 max safe / pairs / min vulnerable for >=half and no wrong 6 4 0
+drop one microphone remaining / max safe / min vulnerable [(7, 3, 1), (7, 4, 0), (7, 7, 0), (9, 6, 0)]
+drop one track remaining / max safe / min vulnerable [(5, 3, 0), (8, 4, 0), (8, 5, 0), (9, 7, 0)]
+dimensions 3 max safe / pairs / min vulnerable for >=half and no wrong 9 5 0
+drop one microphone remaining / max safe / min vulnerable [(7, 6, 0), (7, 6, 0), (7, 7, 0), (9, 9, 0)]
+drop one track remaining / max safe / min vulnerable [(5, 4, 0), (8, 7, 0), (8, 8, 0), (9, 9, 0)]
