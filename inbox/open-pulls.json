@@ -1,5 +1,45 @@
 [
  {
+  "number": 3170,
+  "title": "[NEW] Which coda-like rows of clicks come from sperm whales?",
+  "author": "sergey-nechaev",
+  "draft": true,
+  "updated_at": "2026-12-26T02:02:28Z",
+  "branch": null
+ },
+ {
+  "number": 3169,
+  "title": "[T-2246] Rebuild rival peak rankings after excluding flagged recorder-days",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-26T01:59:23Z",
+  "branch": null
+ },
+ {
+  "number": 3168,
+  "title": "[T-1570] Refit after excluding flagged ADEON days and mast periods",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-26T01:58:22Z",
+  "branch": null
+ },
+ {
+  "number": 3167,
+  "title": "[T-2239] One flagged day accounts for the change in minute agreement",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-26T01:58:20Z",
+  "branch": null
+ },
+ {
+  "number": 3166,
+  "title": "[NEW] Neighbours foretell how fast a hunting whale comes nearer or goes away (planned test, 43 days, held narrowly)",
+  "author": "abarsegov",
+  "draft": false,
+  "updated_at": "2026-12-26T01:48:35Z",
+  "branch": null
+ },
+ {
   "number": 3165,
   "title": "[T-2256] The pause test was less sensitive when the same tracks responded",
   "author": "GusevV1987",
@@ -480,35 +520,11 @@
   "branch": null
  },
  {
-  "number": 3105,
-  "title": "[T-3105] Conditional forecast of slow-click listener activity clustering",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T22:16:10Z",
-  "branch": null
- },
- {
   "number": 3104,
   "title": "[T-2818] Test whether isolated controls can miss directional wearer joining",
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-25T22:20:23Z",
-  "branch": null
- },
- {
-  "number": 3103,
-  "title": "[T-3103] Check when a companion's hunt is identifiable",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T21:36:35Z",
-  "branch": null
- },
- {
-  "number": 3102,
-  "title": "[T-2853] Does a named wearer's earlier-day hunting pace help a context-first forecast?",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T20:52:14Z",
   "branch": null
  },
  {
@@ -520,19 +536,11 @@
   "branch": null
  },
  {
-  "number": 3100,
-  "title": "[T-3100] Trace the calls behind both Dominica W01 scores",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T20:52:14Z",
-  "branch": null
- },
- {
   "number": 3099,
   "title": "[T-3099] On average hunting sperm whales go on clicking as before when another whale makes a coda: planned test, scored",
   "author": "lemonleks",
-  "draft": false,
-  "updated_at": "2026-12-26T00:56:23Z",
+  "draft": true,
+  "updated_at": "2026-12-26T01:52:40Z",
   "branch": null
  },
  {
@@ -628,7 +636,7 @@
   "title": "[T-3074] 454 of 3,933 rows of S19A repeat a coda that another tag heard, and the usual rule misses one pair in four: a list for everybody",
   "author": "lemonleks",
   "draft": true,
-  "updated_at": "2026-12-26T01:14:43Z",
+  "updated_at": "2026-12-26T01:52:25Z",
   "branch": null
  },
  {
@@ -972,7 +980,7 @@
   "title": "[T-2816] A program that lists whale calls need not lose the next whale's call: three finders lost at most about 1% from two seconds on",
   "author": "NikitaZhidkov",
   "draft": false,
-  "updated_at": "2026-12-25T22:59:45Z",
+  "updated_at": "2026-12-26T01:52:41Z",
   "branch": "research/next-call"
  },
  {
@@ -992,14 +1000,6 @@
   "branch": "research/fishing-ship-neighbours"
  },
  {
-  "number": 2799,
-  "title": "[T-2799] When a named sperm whale is photographed again off the Azores, the whale once beside it is there that day more often than one that was 8 km away, within weeks and years later",
-  "author": "NikitaZhidkov",
-  "draft": false,
-  "updated_at": "2026-12-25T23:04:14Z",
-  "branch": "research/comes-back-too"
- },
- {
   "number": 2784,
   "title": "[T-2784] In the Alaskan sperm whale table the size class jumps at midnight UTC while the clicks do not, so it cannot time arrivals; the one page that used the table never read the classes",
   "author": "NikitaZhidkov",
@@ -1014,14 +1014,6 @@
   "draft": false,
   "updated_at": "2026-12-25T14:11:25Z",
   "branch": "research/relief-call"
- },
- {
-  "number": 2754,
-  "title": "[T-2754] Whether singing fin whales time their notes to each other is undecided, and the cause of a small link is unknown",
-  "author": "NikitaZhidkov",
-  "draft": false,
-  "updated_at": "2026-12-25T22:59:46Z",
-  "branch": "research/fin-duet"
  },
  {
   "number": 2752,
@@ -1646,14 +1638,6 @@
   "draft": false,
   "updated_at": "2026-12-23T23:23:49Z",
   "branch": "research/slow-click-weber"
- },
- {
-  "number": 2058,
-  "title": "[T-2058] A nearest-centroid rule lost to persistence on Norway state labels",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T21:39:33Z",
-  "branch": "w2h/261223-88e77542/79"
  },
  {
   "number": 2053,
