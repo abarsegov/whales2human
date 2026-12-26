@@ -1,5 +1,21 @@
 [
  {
+  "number": 3174,
+  "title": "[T-3174] Did a sperm whale make this row of 5 to 14 clicks? A plan for a small network, nothing taught yet",
+  "author": "lemonleks",
+  "draft": true,
+  "updated_at": "2026-12-26T02:58:42Z",
+  "branch": null
+ },
+ {
+  "number": 3173,
+  "title": "[NEW] Neither the water alone nor a line of the sea floor gives hunting whales their common course (two planned tests)",
+  "author": "abarsegov",
+  "draft": false,
+  "updated_at": "2026-12-26T02:51:51Z",
+  "branch": null
+ },
+ {
   "number": 3172,
   "title": "[T-2214] Removing 49 intervals and reweighting 247 reverse the timing comparison",
   "author": "alitsvin",
@@ -49,10 +65,10 @@
  },
  {
   "number": 3166,
-  "title": "[NEW] Neighbours foretell how fast a hunting whale comes nearer or goes away (planned test, 43 days, held narrowly)",
+  "title": "[T-3166] Neighbours foretell how fast a hunting whale comes nearer or goes away (planned test, 43 days, held narrowly)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-26T01:48:35Z",
+  "updated_at": "2026-12-26T02:48:23Z",
   "branch": null
  },
  {
@@ -92,7 +108,7 @@
   "title": "[T-3054] Three mixed groups have source-tag stereo and two fit all clock controls",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-26T01:17:55Z",
+  "updated_at": "2026-12-26T02:39:04Z",
   "branch": null
  },
  {
@@ -220,7 +236,7 @@
   "title": "[T-3145] A hunting whale does not visibly shift its next click when another whale's click reaches it",
   "author": "sergey-nechaev",
   "draft": false,
-  "updated_at": "2026-12-26T00:39:29Z",
+  "updated_at": "2026-12-26T03:07:36Z",
   "branch": null
  },
  {
@@ -276,7 +292,7 @@
   "title": "[T-3138] A fourth Watkins channel matches 53 of 75 sequences selected on three",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-25T23:13:51Z",
+  "updated_at": "2026-12-26T02:57:59Z",
   "branch": null
  },
  {
@@ -572,7 +588,7 @@
   "title": "[T-2686] Fixed earlier directions recover 94/114 matches and accept 53/116 outside bearings",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-26T02:37:32Z",
+  "updated_at": "2026-12-26T03:00:17Z",
   "branch": null
  },
  {
@@ -651,8 +667,8 @@
   "number": 3074,
   "title": "[T-3074] 454 of 3,933 rows of S19A repeat a coda that another tag heard, and the usual rule misses one pair in four: a list for everybody",
   "author": "lemonleks",
-  "draft": true,
-  "updated_at": "2026-12-26T01:52:25Z",
+  "draft": false,
+  "updated_at": "2026-12-26T02:51:04Z",
   "branch": null
  },
  {
