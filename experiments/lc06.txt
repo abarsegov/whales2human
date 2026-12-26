@@ -1,0 +1,75 @@
+Tolerance 0.05 shift raceLinked raceBoth raceStrict aloneLinked aloneBoth aloneStrict AtoB BtoA switchStrictNext
+sw14_119 both/total race 8/10 alone 1/1
+sw15_090 both/total race 0/8 alone 0/2
+sw15_091 both/total race 21/22 alone 2/2
+0 29 29 15 3 3 0 0 0 0
+-10 0 0 0 0 0 0 0 0 0
+-9 0 0 0 0 0 0 0 0 0
+-8 0 0 0 0 0 0 0 0 0
+-7 0 0 0 0 0 0 0 0 0
+-6 0 0 0 0 0 0 0 0 0
+-5 0 0 0 0 0 0 0 0 0
+-4 0 0 0 0 0 0 0 0 0
+-3 0 0 0 0 0 0 0 0 0
+-2 0 0 0 0 0 0 0 0 0
+2 0 0 0 0 0 0 0 0 0
+3 0 0 0 0 0 0 0 0 0
+4 0 0 0 0 0 0 0 0 0
+5 0 0 0 0 0 0 0 0 0
+6 0 0 0 0 0 0 0 0 0
+7 0 0 0 0 0 0 0 0 0
+8 0 0 0 0 0 0 0 0 0
+9 0 0 0 0 0 0 0 0 0
+10 0 0 0 0 0 0 0 0 0
+Decoy mean 0.0 0.0 0.0 0.0 0.0 0.0
+Decoy max 0 0 0 0 0 0
+Tolerance 0.1 shift raceLinked raceBoth raceStrict aloneLinked aloneBoth aloneStrict AtoB BtoA switchStrictNext
+sw14_119 both/total race 10/10 alone 1/1
+sw15_090 both/total race 8/8 alone 2/2
+sw15_091 both/total race 21/22 alone 2/2
+0 39 39 15 5 5 1 1 1 0
+-10 0 0 0 0 0 0 0 0 0
+-9 0 0 0 0 0 0 0 0 0
+-8 0 0 0 0 0 0 0 0 0
+-7 0 0 0 0 0 0 0 0 0
+-6 0 0 0 0 0 0 0 0 0
+-5 0 0 0 0 0 0 0 0 0
+-4 0 0 0 0 0 0 0 0 0
+-3 0 0 0 0 0 0 0 0 0
+-2 0 0 0 0 0 0 0 0 0
+2 0 0 0 0 0 0 0 0 0
+3 0 0 0 0 0 0 0 0 0
+4 0 0 0 0 0 0 0 0 0
+5 0 0 0 0 0 0 0 0 0
+6 0 0 0 0 0 0 0 0 0
+7 0 0 0 0 0 0 0 0 0
+8 0 0 0 0 0 0 0 0 0
+9 0 0 0 0 0 0 0 0 0
+10 0 0 0 0 0 0 0 0 0
+Decoy mean 0.0 0.0 0.0 0.0 0.0 0.0
+Decoy max 0 0 0 0 0 0
+Tolerance 1.0 shift raceLinked raceBoth raceStrict aloneLinked aloneBoth aloneStrict AtoB BtoA switchStrictNext
+sw14_119 both/total race 10/10 alone 1/1
+sw15_090 both/total race 8/8 alone 2/2
+sw15_091 both/total race 22/22 alone 2/2
+0 40 40 15 5 5 1 1 1 0
+-10 0 0 0 1 0 0 0 0 0
+-9 4 2 0 0 0 0 0 2 0
+-8 6 2 0 0 0 0 0 2 0
+-7 2 0 0 0 0 0 0 0 0
+-6 0 0 0 0 0 0 0 0 0
+-5 13 5 0 0 0 0 0 4 0
+-4 12 4 0 1 1 0 0 3 0
+-3 0 0 0 1 1 0 0 0 0
+-2 0 0 0 0 0 0 0 0 0
+2 0 0 0 0 0 0 0 0 0
+3 0 0 0 0 0 0 0 0 0
+4 11 5 0 0 0 0 0 4 0
+5 12 4 0 1 1 0 0 4 0
+6 0 0 0 0 0 0 0 0 0
+7 0 0 0 0 0 0 0 0 0
+8 5 0 0 0 0 0 0 0 0
+9 2 0 0 0 0 0 0 0 0
+10 3 0 0 1 0 0 0 0 0
+Decoy mean 3.889 1.222 0.0 0.278 0.167 0.0
+Decoy max 13 5 0 1 1 0
