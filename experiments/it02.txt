@@ -1,0 +1,49 @@
+raw {'wearer': 497, 'double': 102, 'heading': 25, 'skip overlap': 0, 'deep': 105, 'pressure': 68, 'span': 59} kept 138 identity 121 episodes 12
+pressure {'wearer': 497, 'double': 102, 'heading': 25, 'skip overlap': 0, 'deep': 105, 'pressure': 68, 'span': 59} kept 138 identity 121 episodes 12
+vs raw removed/added 0 0 changed >1e-6 degree 0 max 0.0
+Overall identity, other means 16.4689 16.3964
+episode listener identity other delta_turn delta_prior
+1 pooled 1 5 +21.0664 -34.1724
+1 sw14_119a 1 0 +nan +nan
+1 sw14_119b 0 5 +nan +nan
+3 pooled 13 4 +24.0769 +nan
+3 sw15_078a 5 0 +nan +nan
+3 sw15_078c 8 4 +45.4633 +nan
+4 pooled 18 2 +4.7182 +7.5597
+4 sw15_078c 18 2 +4.7182 +7.5597
+9 pooled 14 2 +4.1658 +1.7858
+9 sw15_090b 14 2 +4.1658 +1.7858
+11 pooled 8 4 +1.2862 -3.2862
+11 sw15_091b 8 4 +1.2862 -3.2862
+acc {'wearer': 497, 'double': 102, 'heading': 25, 'skip overlap': 0, 'deep': 105, 'pressure': 68, 'span': 59} kept 138 identity 121 episodes 12
+vs raw removed/added 0 0 changed >1e-6 degree 14 max 17.05809
+Overall identity, other means 15.9331 15.7115
+episode listener identity other delta_turn delta_prior
+1 pooled 1 5 +23.3949 +4.2938
+1 sw14_119a 1 0 +nan +nan
+1 sw14_119b 0 5 +nan +nan
+3 pooled 13 4 +24.0769 +nan
+3 sw15_078a 5 0 +nan +nan
+3 sw15_078c 8 4 +45.4633 +nan
+4 pooled 18 2 +4.7182 +7.5597
+4 sw15_078c 18 2 +4.7182 +7.5597
+9 pooled 14 2 +4.1658 +1.7858
+9 sw15_090b 14 2 +4.1658 +1.7858
+11 pooled 8 4 +1.2862 -3.2862
+11 sw15_091b 8 4 +1.2862 -3.2862
+mag {'wearer': 497, 'double': 102, 'heading': 25, 'skip overlap': 0, 'deep': 105, 'pressure': 68, 'span': 59} kept 138 identity 121 episodes 12
+vs raw removed/added 0 0 changed >1e-6 degree 14 max 17.05809
+Overall identity, other means 15.9331 15.7115
+episode listener identity other delta_turn delta_prior
+1 pooled 1 5 +23.3949 +4.2938
+1 sw14_119a 1 0 +nan +nan
+1 sw14_119b 0 5 +nan +nan
+3 pooled 13 4 +24.0769 +nan
+3 sw15_078a 5 0 +nan +nan
+3 sw15_078c 8 4 +45.4633 +nan
+4 pooled 18 2 +4.7182 +7.5597
+4 sw15_078c 18 2 +4.7182 +7.5597
+9 pooled 14 2 +4.1658 +1.7858
+9 sw15_090b 14 2 +4.1658 +1.7858
+11 pooled 8 4 +1.2862 -3.2862
+11 sw15_091b 8 4 +1.2862 -3.2862

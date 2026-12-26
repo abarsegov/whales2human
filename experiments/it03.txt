@@ -1,0 +1,29 @@
+acc {'wearer': 497, 'double': 102, 'heading': 25, 'skip overlap': 0, 'deep': 105, 'pressure': 68, 'span': 59} kept 138 identity 121 episodes 12
+1 sw14_119a all 1 0 outcome 0 1 unsupported
+1 sw14_119a all 1 0 full 0 1 unsupported
+1 sw14_119a linked 1 0 outcome 0 1 unsupported
+1 sw14_119a linked 1 0 full 0 1 unsupported
+1 sw14_119b all 0 5 outcome 0 1 unsupported
+1 sw14_119b all 0 5 full 0 1 unsupported
+1 sw14_119b linked 0 1 outcome 0 1 unsupported
+1 sw14_119b linked 0 1 full 0 1 unsupported
+3 sw15_078a all 5 0 outcome 0 1 unsupported
+3 sw15_078a all 5 0 full 0 1 unsupported
+3 sw15_078a linked 1 0 outcome 0 1 unsupported
+3 sw15_078a linked 1 0 full 0 1 unsupported
+3 sw15_078c all 8 4 outcome 2 7 +6.446 +32.775
+3 sw15_078c all 8 4 full 1 13 -89.474 +163.423
+3 sw15_078c linked 0 1 outcome 0 1 unsupported
+3 sw15_078c linked 0 1 full 0 1 unsupported
+4 sw15_078c all 18 2 outcome 1 27 -6.841 +31.060
+4 sw15_078c all 18 2 full 1 24 -6.841 +31.060
+4 sw15_078c linked 0 0 outcome 0 1 unsupported
+4 sw15_078c linked 0 0 full 0 1 unsupported
+9 sw15_090b all 14 2 outcome 1 11 -24.362 +25.470
+9 sw15_090b all 14 2 full 1 1 +0.157 +0.157
+9 sw15_090b linked 13 0 outcome 0 1 unsupported
+9 sw15_090b linked 13 0 full 0 1 unsupported
+11 sw15_091b all 8 4 outcome 1 10 -18.359 +1.053
+11 sw15_091b all 8 4 full 0 1 unsupported
+11 sw15_091b linked 0 0 outcome 0 1 unsupported
+11 sw15_091b linked 0 0 full 0 1 unsupported
