@@ -1,0 +1,29 @@
+# Peleng · S15 · Can a hidden spectral trajectory be found in an independent rendering?
+
+**26 December 2026 UTC · New synthetic test locked before calibration or study generation**
+
+[S14](s14-limit.md) bounded claims about what happens between pulses. Here the target is the order of the emitted contrasts themselves. [S7](s7-status.md) used an explicit query interval. [S10](s10-status.md) repeated timing. Here both starts and the common duration are hidden, the spectral marks are continuous-valued, and no pulse waveform, exact timing sequence or receiver error is shared between the query and the target. A positive would establish sensitivity to a repeated order in this construction. It would provide no evidence of a finite inventory.
+
+## Data and challenges
+
+Use PCG64 SeedSequence([26122715, i, stream]). Calibration draws 0–18 contain two independent contrast series. Use 19–42 for the 24 independent test draws and 43 for engineering only. In stream 1 draw independent 110-element query and target backgrounds of uniform spectral contrasts on [−.9,.9]. For each test draw, use stream 0 to draw a length L uniformly from 16 through 24, then independent starts q and t uniformly from 1 through 39−L inclusive, and L new contrasts from the same uniform distribution. Set the last contrast equal to the first. Insert this trajectory beginning at bin 60+q in the query. No silence, file edges or change in pulse rate marks its location.
+
+Render an independent target at 60+t in forward and reversed order. Both have the same endpoints, distribution, Fourier magnitude of the latent segment, exterior, pulse times, phases, gain and noise. This controls a match to a mean spectrum and to the unordered set of adjacent changes. It does not equate the full acoustic spectra. A third target retains its independent background contrasts throughout. A fourth comparison uses independently projected receiver errors alone on both sides.
+
+Use the [matched-energy rendering](s14_source.py), 11 s at 16 kHz. Streams 2–4 govern query timing, carrier phases, gain and receiver errors. Streams 5–7 independently govern the targets. The common 100 ms pulse grid and selected carriers are favorable. Use receiver A and [6,10) s absolute support in [1,11) s input. Keep the same query while also searching both target orders under receiver B and under an input start shifted 7/16 s earlier on A. Calibrate only on independent pairs. During the test the same query is compared with both orders, the unrelated target and their stated views. Related searches never count as independent draws.
+
+## Locked selector
+
+Use the previous [W v1.1 clock](clock-v1.1.md) and one fixed readout per comparison. **U** is primary, raw block 10 of frozen WhAM. V is raw pooled codec input. H and D are the acoustic projections on the [fixed S13 maps](s13-status.md), with HL and DL the shifted-target controls, fold i modulo four. P is the signed normalized low versus high band power contrast. The projections are acoustically supervised. No test fitting or selection among arms.
+
+Search every duration n from 12 through 28 and every pair of legal starts in two 40-bin windows. Center each proposed span by its own mean feature vector. Take their Frobenius inner product divided by the product of Frobenius norms. Use r=0 if either norm is ≤1e−12. Score with √(n−3) times the inverse hyperbolic tangent of r clipped to ±.999999. The score balances length and correlation. It is a ranking statistic without a parametric significance interpretation. Pick one maximum, breaking ties by shorter length then earlier query and target starts. Each pair is searched independently with no label, known reference interval, duration, order, template or competing candidate as input.
+
+For each arm freeze the maximum winning score over the 19 calibration searches before scoring test features. Declare only above that maximum. This threshold calibrates an independent query and unrelated target pair. It gives no guarantee for reversed or noise controls. Seal all choices before replaying truth.
+
+## Decisions and stop
+
+- **Order ranking.** Require the winner score in a forward search to strictly exceed the corresponding reversed-search score on at least 20 of 24 draws in each of the three target views. Ties fail. This paired evaluation alone does not imply localization or an ability to abstain.
+- **Detection and boundaries.** Require ≥20/24 calls for each forward view, ≤3/24 calls each for the three reversed views, unrelated target and noise. A localization success requires a call with both boundaries of **both** spans within two bins. Require ≥18/24 successes and ≥18/24 simultaneous successes with abstention on the paired reversed version in each view. Require ≥18/24 localized in all three views together. The median across draws of the smaller of the two intersection-over-union values must reach .70 in each view, with misses scored zero.
+- Report raw and projected controls independently. A failed acoustic control leaves that criterion's difficulty unresolved. Reject a structural claim from order ranking alone, recognition of a copied instance, or a secondary arm replacing U.
+
+One pass. Up to 278 study inputs (38 calibration and 240 test) plus four engineering inputs, one GPU hour, 15 CPU minutes for scoring and checks and 512 MiB of new derived files. Check source digests, equal energies, reversal and nuisance invariants, independent acoustic renderings, unique model inputs, deterministic features and crop registration. Test the optimizer against explicit enumeration on small arrays. Independently verify predictions, metrics and aggregate decisions. No waveform export. Stop on a violated invariant, bad provenance or exceeded budget. No extra test draws, thresholds, layers or scales. No real audio or coordinator-held material. Prior stops stand.
