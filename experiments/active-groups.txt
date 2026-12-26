@@ -1,0 +1,42 @@
+AV-05 scores by current C-label count (all / one / several)
+joined
+  n, dates, W C, W C upper 262 13 [182, 120] [186, 126]
+  n, dates, W C, W C upper 190 13 [146, 73] [150, 78]
+  n, dates, W C, W C upper 72 7 [36, 47] [36, 48]
+  optional 1 add 0.001 gaps 0.0000000 2.9811306 0.0000000 cancellation False
+    one normal, support, box maximum -0.3487043 0.6512957 2.8713667 -0.1097639
+  optional 0 add 0.001 gaps 0.0000000 5.1779694 0.0000000 cancellation True
+    one normal, support, box maximum -0.3486003 0.6513997 5.0915044 -0.0864650
+  optional 1 add 0.0 gaps 0.0000000 5.5088167 0.0000000 cancellation True
+    one normal, support, box maximum -0.3606887 0.6393113 2.7145420 -2.7942747
+  optional 0 add 0.0 gaps 4.3730413 7.6001783 0.0000000 cancellation False
+    all normal, support, box maximum -0.3450199 0.6549801 24.1069191 19.7338778
+    one normal, support, box maximum -0.3638226 0.6361774 4.1039172 -3.4962611
+plain
+  n, dates, W C, W C upper 544 13 [245, 342] [252, 357]
+  n, dates, W C, W C upper 407 13 [199, 242] [204, 255]
+  n, dates, W C, W C upper 137 9 [46, 100] [48, 102]
+  optional 1 add 0.001 gaps 0.0000000 0.0000000 0.0000000 cancellation False
+  optional 0 add 0.001 gaps 0.0000000 0.0000000 0.0000000 cancellation False
+  optional 1 add 0.0 gaps 0.0000000 0.0000000 0.0000000 cancellation False
+  optional 0 add 0.0 gaps 0.0000000 0.0000000 0.0000000 cancellation False
+all-piece LP matched 24 comparisons within 1e-5
+AV-06 joined, within-slot, +.001/s, optional older C and newcomer
+name, n all one many, gaps all one many, cancellation
+drop-061 159 137 22 0.000000 4.082200 0.000000 False
+drop-078 249 184 65 0.000000 2.357791 0.000000 False
+drop-085 203 135 68 0.000000 0.000000 0.000000 False
+drop-090 238 172 66 0.000000 1.516314 0.000000 False
+drop-091 246 176 70 0.000000 5.633309 0.000000 True
+drop-097 258 186 72 0.000000 1.316306 0.000000 False
+drop-100 252 180 72 0.000000 2.324748 0.000000 False
+drop-103 249 178 71 0.000000 3.184888 0.000000 False
+drop-106 253 183 70 0.000000 3.177689 0.000000 False
+drop-114 257 185 72 0.000000 1.854133 0.000000 False
+drop-115 260 188 72 0.000000 1.640897 0.000000 False
+drop-119 260 188 72 0.000000 2.932972 0.000000 False
+drop-134 260 188 72 0.000000 3.645030 0.000000 False
+positive-W 243 183 60 0.000000 1.607563 0.000000 False
+one-second 262 190 72 0.000000 0.000000 0.000000 False
+reserved all / resolved 285 269
+reserved 79 61 18 0.000000 0.000000 0.000000 False

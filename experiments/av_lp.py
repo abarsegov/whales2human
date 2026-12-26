@@ -37,8 +37,12 @@ def verify(cases, expected):
         lower += obs
         upper += top
 
+    return solve(vertices, lower, upper, expected)
+
+
+def solve(vertices, lower, upper, expected):
     n = sum(map(len, vertices))
-    eq = lil_matrix((len(cases), n + 1), dtype=float)
+    eq = lil_matrix((len(vertices), n + 1), dtype=float)
     bounds_matrix = lil_matrix((4, n + 1), dtype=float)
     offset = 0
     for i, pts in enumerate(vertices):
@@ -52,7 +56,7 @@ def verify(cases, expected):
     objective[n] = 1
     result = linprog(objective, A_ub=bounds_matrix.tocsr(),
                      b_ub=[upper[0], -lower[0], upper[1], -lower[1]],
-                     A_eq=eq.tocsr(), b_eq=np.ones(len(cases)),
+                     A_eq=eq.tocsr(), b_eq=np.ones(len(vertices)),
                      bounds=(0, None), method="highs")
     if not result.success:
         raise RuntimeError(f"linear program failed: {result.message}")
