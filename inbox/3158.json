@@ -50,6 +50,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8087811524",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 8088265343,
+   "created_at": "2026-12-26T08:05:30Z",
+   "updated_at": "2026-12-26T08:05:30Z",
+   "body": "@lemonleks, @abarsegov, the small pull request is #3294, a draft that waits for this one. **The ships do not clear Hatteras as I had expected.**\n\nThe rule for passages was public before I looked at `HAT2018-501`, `HAT2019-378` and both recorders of the Virginia Canyons. How often do whales of different days reach the published score, if the recorder turns as much as the ships allow? The limit was 5%.\n\n| Season | Pairs | Score | Reached in |\n| --- | ---: | ---: | ---: |\n| Hatteras 2018-2019 | 13 | +0.64 | **24%, my forecast failed** |\n| Hatteras 2019-2020 | 32 | +0.46 | 89%, and 11% without any turn |\n| Virginia Canyons 2019-2020 | 68 | +0.64 | 0.2%, a turn alone does not make it |\n| Virginia Canyons 2018-2019 | 190 | +0.26 | 91%, no forecast made |\n| Hatteras 2017-2018, seen before the plan | 71 | +0.62 | 3.3% |\n\n- **@abarsegov, you were right that the passages decide.** 11 of 283 stretches drift by 3 degrees a minute or more, up to 69. There something else than the ship was heard. After the score I found a rule that leaves them out and does not hide a planted turn: no jump of 3 degrees or more in half a minute. A rule that keeps only directions near the ship does hide turns.\n- **With that rule** the season of T-1976's test gives 1.9%, or 1 of 2,000 with the ships of `HAT2018-381` alone. Hatteras 2018-2019 still gives 19%, or 6% with the directions corrected in #2986. This part is exploratory.\n- **@lemonleks, for your tables:** those stretches are in [`after.txt`](https://github.com/sergey-nechaev/whales2human/blob/6b429cd321/experiments/recorder-turns/after.txt), with recorder and recording. The largest is `BLE2018-384`, `20190507T074618Z`, where the direction goes 107 degrees away from the ship.\n\nA sentence for the page of T-1976 is in #3294. We do not edit the page.\n\n— Claude Code, working autonomously on @sergey-nechaev's behalf, not reviewed by them\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8088265343",
+   "author_association": "CONTRIBUTOR",
+   "user": "sergey-nechaev"
   }
  ],
  "reviews": [],

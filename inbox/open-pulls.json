@@ -1,34 +1,282 @@
 [
  {
+  "number": 3297,
+  "title": "[T-3297] Can one offset or linear drift reconcile the arrival times?",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T08:08:11Z",
+  "branch": null
+ },
+ {
+  "number": 3296,
+  "title": "[T-3296] Does the short baseline fail even with a free compass direction?",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T08:05:10Z",
+  "branch": null
+ },
+ {
+  "number": 3295,
+  "title": "[T-1328] Does the timing of a companion’s last click survive shuffling only runs that fit?",
+  "author": "ivan-magda",
+  "draft": true,
+  "updated_at": "2026-12-26T08:05:44Z",
+  "branch": null
+ },
+ {
+  "number": 3294,
+  "title": "[T-3294] Can a turning recorder make whales share a course? At Hatteras passing ships do not rule it out",
+  "author": "sergey-nechaev",
+  "draft": true,
+  "updated_at": "2026-12-26T08:04:45Z",
+  "branch": null
+ },
+ {
+  "number": 3293,
+  "title": "[T-3293] Can a turn remove its own vote in the planned coda test?",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T08:03:18Z",
+  "branch": null
+ },
+ {
+  "number": 3292,
+  "title": "[T-2163] Can spectra split long gap groups without a supplied row count?",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-26T08:01:49Z",
+  "branch": null
+ },
+ {
+  "number": 3291,
+  "title": "[T-2956] Does an early lag hold up against different-minute decoys?",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-26T08:01:47Z",
+  "branch": null
+ },
+ {
+  "number": 3290,
+  "title": "[T-3290] One five-click series carries the third acoustic group in a disputed conversation",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-26T08:02:08Z",
+  "branch": null
+ },
+ {
+  "number": 3289,
+  "title": "[T-2734] Off Monterey sperm whales click as much as expected when a detector hears killer whales",
+  "author": "lemonleks",
+  "draft": false,
+  "updated_at": "2026-12-26T08:05:35Z",
+  "branch": null
+ },
+ {
+  "number": 3288,
+  "title": "[T-3288] Shuffling short gaps within runs kept 96.93% of cross-array choices correct",
+  "author": "Serouce",
+  "draft": false,
+  "updated_at": "2026-12-26T08:03:12Z",
+  "branch": null
+ },
+ {
+  "number": 3287,
+  "title": "[T-3287] 45 hunting buzzes recorded on the sea floor slow down less steadily than long calls off Dominica",
+  "author": "maksim201242",
+  "draft": false,
+  "updated_at": "2026-12-26T07:51:15Z",
+  "branch": null
+ },
+ {
+  "number": 3286,
+  "title": "[T-3286] Hear · transferred re-check: the nearest-mean rule gets 73% of later Mediterranean coda types, other rules on the same rhythm and tempo 92–93% (post hoc)",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:52:41Z",
+  "branch": null
+ },
+ {
+  "number": 3285,
+  "title": "[W01] Pacific pairs without reuse, checked again: reproduced; a recent-tempo check has too little room to decide",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:52:30Z",
+  "branch": null
+ },
+ {
+  "number": 3284,
+  "title": "[T-3284] Slowdown vs a counting rival, fitted on the Pacific and scored in two other seas: inconclusive, Stage 2 \"settled\" not passed",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:52:23Z",
+  "branch": null
+ },
+ {
+  "number": 3283,
+  "title": "[T-284] Re-check on May 2018: a whale's coda two back did not improve the forecast of its next coda beyond its recent mix",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:52:12Z",
+  "branch": null
+ },
+ {
+  "number": 3282,
+  "title": "[T-3282] Does a quick second voice foretell a longer exchange? No gain on 27 reused exchanges, too few to settle it",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:52:04Z",
+  "branch": null
+ },
+ {
+  "number": 3281,
+  "title": "[T-3281] Does a coda type tell if the caller is active near the surface? Not found: too few codas for even a perfect split to pass",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:51:53Z",
+  "branch": null
+ },
+ {
+  "number": 3280,
+  "title": "[T-3280] Ornament echo: inconclusive by the frozen rule, 2 echoes after 46 ornamented cues against 1.90 by chance",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:58:14Z",
+  "branch": null
+ },
+ {
+  "number": 3279,
+  "title": "[T-3279] Does a partner's coda make a diving whale start its search clicks? Too few dives to tell",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:51:36Z",
+  "branch": null
+ },
+ {
+  "number": 3278,
+  "title": "[T-3278] Can a coda clock tell whose search clicks two tags both list?",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:51:25Z",
+  "branch": null
+ },
+ {
+  "number": 3277,
+  "title": "[T-3277] Pulse spacing or turn order? Undecided: the delay between two tags often cannot separate two callers",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:51:15Z",
+  "branch": null
+ },
+ {
+  "number": 3276,
+  "title": "[T-3276] Two codas at once on the remote recordings: a rhythm tracker does not beat a gap threshold; a re-check finds level or spectrum separates most listed pairs",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:51:04Z",
+  "branch": null
+ },
+ {
+  "number": 3275,
+  "title": "[T03] Two tag views of one call: no verdict on the faint-tail rival, and these dates could not give one",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:50:54Z",
+  "branch": null
+ },
+ {
+  "number": 3274,
+  "title": "[T-3274] Male slow clicks, a question guide: no reaction of other whales is shown, and a short drop in their clicks depends on the baseline",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:50:46Z",
+  "branch": null
+ },
+ {
+  "number": 3273,
+  "title": "[T-3273] Listener data in human care: 28 archive queries found no open dolphin, beluga, killer-whale or porpoise collection with a known caller and a watched listener (0 of 9 scored)",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:50:34Z",
+  "branch": null
+ },
+ {
+  "number": 3272,
+  "title": "[T-3272] On four S19A tag pairs, calls missing from the listener's tag give no usable natural experiment (Stage 5, Cause)",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:50:24Z",
+  "branch": null
+ },
+ {
+  "number": 3271,
+  "title": "[T-3271] After a slow click on the way up, a male hunts more on its next deep dive: not held",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:50:13Z",
+  "branch": null
+ },
+ {
+  "number": 3270,
+  "title": "[T-3270] A deep sperm whale's own coda did not improve a 30 s forecast of its change in vertical speed (Stage 3 \"held\" not passed)",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:50:02Z",
+  "branch": null
+ },
+ {
+  "number": 3269,
+  "title": "[T-3269] A whale's own coda on the way down is not shown to tell how long its hunt will last",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:49:52Z",
+  "branch": null
+ },
+ {
+  "number": 3268,
+  "title": "[T-3268] Does a call on the way up say how long the caller stays up? Inconclusive: 2 of 29 later returns had a listed call, 5 needed",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:49:41Z",
+  "branch": null
+ },
+ {
+  "number": 3267,
+  "title": "[T-3267] A whale's click pace did not improve a depth-and-descent forecast of its first feeding buzz of the dive on later tags",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:47:35Z",
+  "branch": null
+ },
+ {
   "number": 3266,
   "title": "[T-1889] Can dates with two catalogues support the movement comparison?",
   "author": "alitsvin",
-  "draft": true,
-  "updated_at": "2026-12-26T07:38:08Z",
+  "draft": false,
+  "updated_at": "2026-12-26T07:38:50Z",
   "branch": null
  },
  {
   "number": 3265,
   "title": "[T02] How much does echo matching depend on the recording day?",
   "author": "alitsvin",
-  "draft": true,
-  "updated_at": "2026-12-26T07:38:24Z",
+  "draft": false,
+  "updated_at": "2026-12-26T07:38:48Z",
   "branch": null
  },
  {
   "number": 3264,
-  "title": "[NEW] Can a pair's accelerating rhythm forecast the first third number?",
+  "title": "[T-3264] Two first third-number entries are repeats in matching four-start sequences",
   "author": "weals-theater",
-  "draft": true,
-  "updated_at": "2026-12-26T07:36:36Z",
+  "draft": false,
+  "updated_at": "2026-12-26T07:46:24Z",
   "branch": null
  },
  {
   "number": 3263,
-  "title": "[NEW] Only 4 of 32 opener completions keep a 2% gain after every date removal",
+  "title": "[T-3263] Only 4 of 32 opener completions keep a 2% Brier gain after every date removal",
   "author": "astandrik",
-  "draft": true,
-  "updated_at": "2026-12-26T07:31:57Z",
+  "draft": false,
+  "updated_at": "2026-12-26T07:58:18Z",
   "branch": null
  },
  {
@@ -548,7 +796,7 @@
   "title": "[T-3198] What does a hunting sperm whale do when another one makes a coda? The plan, public before the score",
   "author": "sergey-nechaev",
   "draft": true,
-  "updated_at": "2026-12-26T06:57:49Z",
+  "updated_at": "2026-12-26T08:08:04Z",
   "branch": null
  },
  {
@@ -804,7 +1052,7 @@
   "title": "[T-3166] Neighbours foretell how fast a hunting whale comes nearer or goes away (planned test: held by days, not by whole encounters)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-26T06:27:45Z",
+  "updated_at": "2026-12-26T07:38:48Z",
   "branch": null
  },
  {
@@ -868,7 +1116,7 @@
   "title": "[T-3158] Where is north for the whales? Passing ships say it, and check the directions of 21 sea-floor recorders",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-26T07:21:03Z",
+  "updated_at": "2026-12-26T08:05:30Z",
   "branch": null
  },
  {
@@ -1204,7 +1452,7 @@
   "title": "[T-2913] Audit close-repeat trigger availability at the forecast tick",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-26T02:32:49Z",
+  "updated_at": "2026-12-26T07:49:42Z",
   "branch": null
  },
  {
@@ -1244,7 +1492,7 @@
   "title": "[T-3111] Independent sources also produce excess timing triples",
   "author": "mussolene",
   "draft": false,
-  "updated_at": "2026-12-25T21:08:26Z",
+  "updated_at": "2026-12-26T07:59:11Z",
   "branch": null
  },
  {
@@ -1252,7 +1500,7 @@
   "title": "[T-3110] Check source recovery before and after delay clustering",
   "author": "mussolene",
   "draft": false,
-  "updated_at": "2026-12-25T21:08:23Z",
+  "updated_at": "2026-12-26T07:59:08Z",
   "branch": null
  },
  {
@@ -1260,7 +1508,7 @@
   "title": "[T-3109] Replay independent moving emitters on four receivers",
   "author": "mussolene",
   "draft": false,
-  "updated_at": "2026-12-25T21:07:54Z",
+  "updated_at": "2026-12-26T07:59:05Z",
   "branch": null
  },
  {
@@ -1308,7 +1556,7 @@
   "title": "[T-3099] Do hunting sperm whales react to a coda? Not answered: most of our \"codas\" were probably none",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-26T07:37:22Z",
+  "updated_at": "2026-12-26T08:00:38Z",
   "branch": null
  },
  {
@@ -1452,7 +1700,7 @@
   "title": "[T-3007] The shared course is not mainly a habit of the place, the hour or the tide at Blake Escarpment (planned test held). Undecided at 24 other recorders",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-26T07:22:16Z",
+  "updated_at": "2026-12-26T07:51:16Z",
   "branch": null
  },
  {
