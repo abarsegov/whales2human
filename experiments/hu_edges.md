@@ -1,0 +1,7 @@
+# Edge diagnostic after the zero-amplitude result
+
+The original two-event exclusion stayed fixed. On the zero-amplitude control, boundaries of complete templates could still get an AUC above 0.5. A possible explanation is position. The last incomplete template is not labeled, and forward matches need future intervals. Neither rule needs a signal.
+
+Post hoc diagnostic on the open repeat only. Before inspecting the new edge estimates, freeze these comparisons. Use all 60 strongest discrete and matched zero-amplitude pairs per family, preserving the same timings and predictions. For each stream average ranks exactly as before. Compare the detector against the number of events to the nearest end alone. Use both two-event and 13-event margins, since the longest template spans 13 gaps. At both margins require both classes inside, at least 12 original events and the original equal-stream and equal-group averaging. Give coverage because the 13-event margin also changes which streams remain eligible. Restrict the two-event score to these same eligible streams too. Recompute the same diagnostics on the saved speech predictions with speakers as units. Report any changes as diagnostics only. Do not endorse a new margin or a model based on this check.
+
+For a mechanical check count how many retained interior positions receive exactly zero boundary confidence by distance to the right endpoint in the zero-amplitude stream. Treat a position-only association as a warning about evaluation design. It does not separately identify every source of bias.
