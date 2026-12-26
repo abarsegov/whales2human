@@ -1,0 +1,6 @@
+offset -3 exits 21 entries 32 replacements 0 same signs 200 changed signs 4
+nominal, change signs only, shifted, restore signs only (m^2)
++84.317889 +71.946731 -23.042102 -7.939637
+offset +3 exits 33 entries 32 replacements 1 same signs 189 changed signs 2
+nominal, change signs only, shifted, restore signs only (m^2)
++84.317889 +88.444225 +34.273642 +26.422695

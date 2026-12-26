@@ -1,0 +1,4 @@
+A offset, forecasts, B bouts, blocks, MSE(B, context, step), max abs prediction check (m)
++0 225 73 7 4305.5720 4339.8583 4255.5404 4.4e-13
+-3 236 76 7 3980.9221 3839.3758 3862.4179 3.4e-13
++3 224 74 7 4105.6159 4298.2770 4264.0034 5.8e-13
