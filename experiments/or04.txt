@@ -1,0 +1,20 @@
+tags, single Name, single same focal Name, missing rows 11 10 10 134
+shared Name on 2015-03-19 2015-03-26
+nonsingletons [('2015-03-19', '2015-03-26'), ('2015-03-31', '2015-04-01')]
+names base rows 45 units 9 panels 10
+deleted, n, min train, passing vs history (>0, >2%), vs flat (>2%), range of relative gain vs history
+full 45 31 10 32 32 0 +0.1603489 +0.4193301
+2014-04-16 43 29 9 32 32 0 +0.2535692 +0.3683310
+2014-04-29 40 26 9 32 32 0 +0.0472844 +0.2560321
+2015-03-02 31 22 8 24 16 0 -0.0133268 +0.2021126
+2015-03-19+2015-03-26 36 22 8 13 8 0 -0.2297482 +0.1356161
+2015-03-31+2015-04-01 40 26 8 32 32 3 +0.1247890 +0.4972105
+2015-04-10 44 30 9 32 32 0 +0.1076470 +0.3540195
+2016-04-12 41 27 9 32 32 0 +0.1853157 +0.3833957
+2016-04-24 43 29 9 32 32 0 +0.0696299 +0.2130439
+2016-05-12 42 28 9 32 32 17 +0.1255831 +0.4376865
+all full refits, above 0 / above 2% / above 2% vs flat / score-only above 2% 11 4 0 32 of 32
+above 2% with provisional zero 0 of 16
+best worst gain +0.13561614
+passing bit strings 01000 01100 11000 11100
+no. with stable >2% over both 0

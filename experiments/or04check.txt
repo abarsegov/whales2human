@@ -1,0 +1,4 @@
+two linked sets, normal equations vs SVD, probabilities 25920
+max difference 3.16e-14 training fractions also agree
+above 0 and above 2% across all panels 11 4
+same three-bit criterion for 2% verified

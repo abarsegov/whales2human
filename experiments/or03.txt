@@ -1,0 +1,56 @@
+date base rows 45 units 11 panels 12
+deleted, n, min train, passing vs history (>0, >2%), vs flat (>2%), range of relative gain vs history
+full 45 31 10 32 32 2 +0.1784176 +0.4558575
+2014-04-16 43 29 9 32 32 0 +0.3043237 +0.4338471
+2014-04-29 40 26 9 31 31 9 -0.0112233 +0.3048053
+2015-03-02 31 25 9 16 16 0 -0.0808319 +0.1141825
+2015-03-19 42 28 9 32 32 8 +0.1848367 +0.4563188
+2015-03-26 39 25 9 8 8 0 -0.1975476 +0.1036606
+2015-03-31 41 27 9 32 32 3 +0.2568665 +0.5049817
+2015-04-01 44 30 9 32 32 0 +0.0697346 +0.4401283
+2015-04-10 44 30 9 32 32 0 +0.1230235 +0.3816603
+2016-04-12 41 27 9 32 32 0 +0.2097893 +0.4296537
+2016-04-24 43 29 9 32 32 0 +0.0721626 +0.2298871
+2016-05-12 42 28 9 28 27 19 -0.0895121 +0.4227955
+all full refits, above 0 / above 2% / above 2% vs flat / score-only above 2% 4 4 0 32 of 32
+above 2% with provisional zero 0 of 16
+best worst gain +0.09358307
+passing bit strings 01000 01100 11000 11100
+no. with stable >2% over both 0
+two March witness rules exact
+all zeros absolute gains full, omit 26 March scoring only, also refit +0.21231499 +0.20497894 -0.03967387
+date issue rows 45 units 11 panels 12
+all full refits, above 0 / above 2% / above 2% vs flat / score-only above 2% 13 11 0 32 of 32
+above 2% with provisional zero 3 of 16
+best worst gain +0.09374133
+date base rows 44 units 11 panels 12
+all full refits, above 0 / above 2% / above 2% vs flat / score-only above 2% 0 0 0 16 of 16
+best worst gain -0.05100783
+pair base rows 45 units 10 panels 13
+deleted, n, min train, passing vs history (>0, >2%), vs flat (>2%), range of relative gain vs history
+full 45 31 10 32 32 0 +0.1778969 +0.4359048
+2014-04-16 43 29 9 32 32 0 +0.2674886 +0.3885565
+2014-04-29 40 26 9 32 32 0 +0.0229114 +0.2884449
+2015-03-02 31 25 9 16 16 0 -0.1095475 +0.1100093
+2015-03-19 42 28 9 32 32 3 +0.1885728 +0.4465432
+2015-03-26 39 25 9 8 8 0 -0.1533611 +0.1125487
+2015-03-31 41 27 9 32 32 3 +0.2568665 +0.5049817
+2015-04-01 44 30 9 32 32 0 +0.0697346 +0.4401283
+2015-04-10 44 30 9 32 32 0 +0.1209445 +0.3631710
+2016-04-12 41 27 9 32 32 0 +0.2138136 +0.4023619
+2016-04-24 43 29 9 32 32 0 +0.0688012 +0.2247279
+2016-05-12 42 28 9 29 29 14 -0.0385655 +0.4280312
+2015-03-31+2015-04-01 40 26 8 32 32 0 +0.1233322 +0.4777532
+all full refits, above 0 / above 2% / above 2% vs flat / score-only above 2% 4 4 0 32 of 32
+above 2% with provisional zero 0 of 16
+best worst gain +0.08837026
+passing bit strings 01000 01100 11000 11100
+no. with stable >2% over both 0
+two March witness rules exact
+pair issue rows 45 units 10 panels 13
+all full refits, above 0 / above 2% / above 2% vs flat / score-only above 2% 17 13 0 32 of 32
+above 2% with provisional zero 5 of 16
+best worst gain +0.10923837
+pair base rows 44 units 10 panels 13
+all full refits, above 0 / above 2% / above 2% vs flat / score-only above 2% 0 0 0 16 of 16
+best worst gain -0.03653131

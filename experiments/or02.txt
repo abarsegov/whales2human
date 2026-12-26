@@ -1,0 +1,4 @@
+anchors and labels exact 45 {'retained': 32, 'excluded_recorded': 8, 'no_future_row': 5}
+onset and issue history and cue fields 9810 max absolute difference 0.0
+unknown IDs 454 1211 3102 3147 3391
+dates 11 recorded positives 9
