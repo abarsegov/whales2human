@@ -1,0 +1,13 @@
+arm,rule,neither,binary_only,real_only,both
+H,Triangle,24,0,0,0
+H,Edge,24,0,0,0
+HR,Triangle,24,0,0,0
+HR,Edge,24,0,0,0
+D,Triangle,24,0,0,0
+D,Edge,24,0,0,0
+U,Triangle,24,0,0,0
+U,Edge,24,0,0,0
+V,Triangle,24,0,0,0
+V,Edge,24,0,0,0
+P,Triangle,0,0,0,24
+P,Edge,8,2,0,14
