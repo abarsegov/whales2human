@@ -1,10 +1,58 @@
 [
  {
-  "number": 3159,
-  "title": "[T02] Can a gap in pooled clicks stand in for a marked coda start?",
+  "number": 3165,
+  "title": "[T-2256] The pause test was less sensitive when the same tracks responded",
+  "author": "GusevV1987",
+  "draft": false,
+  "updated_at": "2026-12-26T01:26:28Z",
+  "branch": null
+ },
+ {
+  "number": 3164,
+  "title": "[T-1229] The planned rule recommends no count of usable dates for a 2.6-minute shift",
+  "author": "GusevV1987",
+  "draft": false,
+  "updated_at": "2026-12-26T01:25:58Z",
+  "branch": null
+ },
+ {
+  "number": 3163,
+  "title": "[T-1773] Credit an earlier heart-rate report and clarify the count of whales",
+  "author": "GusevV1987",
+  "draft": false,
+  "updated_at": "2026-12-26T01:22:05Z",
+  "branch": null
+ },
+ {
+  "number": 3162,
+  "title": "[T-3162] Which published results rest on directions and days that turned out wrong? 148 looked up, 44 run again",
+  "author": "lemonleks",
+  "draft": false,
+  "updated_at": "2026-12-26T01:19:51Z",
+  "branch": null
+ },
+ {
+  "number": 3161,
+  "title": "[T-3054] Three mixed groups have source-tag stereo and two fit all clock controls",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-26T01:17:55Z",
+  "branch": null
+ },
+ {
+  "number": 3160,
+  "title": "[T-3160] Eight Dominica dates could test click-count choices if the original call times are recovered",
   "author": "ivan-magda",
-  "draft": true,
-  "updated_at": "2026-12-26T01:07:29Z",
+  "draft": false,
+  "updated_at": "2026-12-26T01:15:41Z",
+  "branch": null
+ },
+ {
+  "number": 3159,
+  "title": "[T02] A gap in other whales’ clicks matched the timing forecast from marked coda starts",
+  "author": "ivan-magda",
+  "draft": false,
+  "updated_at": "2026-12-26T01:12:34Z",
   "branch": null
  },
  {
@@ -12,31 +60,31 @@
   "title": "[T-3158] Where is north for the whales? Passing ships say it, and check the directions of 23 sea-floor recorders",
   "author": "lemonleks",
   "draft": true,
-  "updated_at": "2026-12-26T01:07:25Z",
+  "updated_at": "2026-12-26T01:07:47Z",
   "branch": null
  },
  {
   "number": 3157,
-  "title": "[T-2061] Which of two companions did 253a move toward after a buzz?",
+  "title": "[T-2061] Choosing the deeper whale tied the buzzing whale in all five opposing cases",
   "author": "ivan-magda",
-  "draft": true,
-  "updated_at": "2026-12-26T01:05:24Z",
+  "draft": false,
+  "updated_at": "2026-12-26T01:10:01Z",
   "branch": null
  },
  {
   "number": 3156,
-  "title": "[T-2061] Do three apparent approaches to a buzz survive comparison within the same hunts?",
+  "title": "[T-2061] Three apparent approaches to a buzz weaken when matched by hunt phase",
   "author": "ivan-magda",
-  "draft": true,
-  "updated_at": "2026-12-26T01:04:33Z",
+  "draft": false,
+  "updated_at": "2026-12-26T01:10:24Z",
   "branch": null
  },
  {
   "number": 3155,
   "title": "[T-1280] Both calls came after the other role’s previous call in only 62 of 893 returns",
   "author": "ivan-magda",
-  "draft": true,
-  "updated_at": "2026-12-26T01:07:36Z",
+  "draft": false,
+  "updated_at": "2026-12-26T01:07:52Z",
   "branch": null
  },
  {
@@ -44,15 +92,15 @@
   "title": "[T-1274] Four of 42 last clicks preceded the forecast, and screening matched controls barely changed the result",
   "author": "ivan-magda",
   "draft": false,
-  "updated_at": "2026-12-26T01:07:34Z",
+  "updated_at": "2026-12-26T01:28:36Z",
   "branch": null
  },
  {
   "number": 3153,
   "title": "[T-2930] Removing the earlier pace widened the backward advantage",
   "author": "ivan-magda",
-  "draft": true,
-  "updated_at": "2026-12-26T01:07:31Z",
+  "draft": false,
+  "updated_at": "2026-12-26T01:07:47Z",
   "branch": null
  },
  {
@@ -92,7 +140,7 @@
   "title": "[T-3148] After five clicks, the other call’s length barely improved the sixth-click forecast",
   "author": "ivan-magda",
   "draft": false,
-  "updated_at": "2026-12-26T00:45:08Z",
+  "updated_at": "2026-12-26T01:12:34Z",
   "branch": null
  },
  {
@@ -164,7 +212,7 @@
   "title": "[T-3139] Only two early pairs support checking track continuity at close bearings",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-25T23:27:50Z",
+  "updated_at": "2026-12-26T01:18:54Z",
   "branch": null
  },
  {
@@ -488,35 +536,11 @@
   "branch": null
  },
  {
-  "number": 3098,
-  "title": "[T-2899] Compute the exact feasible chance of paired dive endings",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T20:48:16Z",
-  "branch": null
- },
- {
-  "number": 3097,
-  "title": "[T-2893] Test whether completed click gaps warn of a hunt ending",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T20:50:10Z",
-  "branch": null
- },
- {
   "number": 3096,
   "title": "[T-2907] Audit record-edge selection in the late rest clock",
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-25T22:15:55Z",
-  "branch": null
- },
- {
-  "number": 3095,
-  "title": "[T-3095] Check the afternoon grouping lead against same-window adult counts",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T20:53:23Z",
   "branch": null
  },
  {
@@ -533,14 +557,6 @@
   "author": "lemonleks",
   "draft": false,
   "updated_at": "2026-12-25T23:10:51Z",
-  "branch": null
- },
- {
-  "number": 3092,
-  "title": "[T-3092] Guessing five got 104 of 156 returns right, copying the other voice got 21",
-  "author": "Waland2",
-  "draft": false,
-  "updated_at": "2026-12-26T00:04:18Z",
   "branch": null
  },
  {
@@ -576,14 +592,6 @@
   "branch": null
  },
  {
-  "number": 3087,
-  "title": "[T-2642] The departure bound widens when we match the tagged whale’s own calls",
-  "author": "Waland2",
-  "draft": false,
-  "updated_at": "2026-12-26T00:01:48Z",
-  "branch": null
- },
- {
   "number": 3086,
   "title": "[T-3086] Does the pause tell who calls next? (Pacific, callers told apart by voice, planned test, undecided)",
   "author": "Tenischev",
@@ -597,22 +605,6 @@
   "author": "danissimov",
   "draft": false,
   "updated_at": "2026-12-25T21:10:31Z",
-  "branch": null
- },
- {
-  "number": 3084,
-  "title": "[T-2854] Audit common recorder and lunar-month exposure at rise and set",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T21:25:20Z",
-  "branch": null
- },
- {
-  "number": 3083,
-  "title": "[T-3083] Test floor-holding sensitivity with coherent coda postponements",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T20:03:30Z",
   "branch": null
  },
  {
@@ -632,59 +624,11 @@
   "branch": null
  },
  {
-  "number": 3080,
-  "title": "[T-3080] Pulse spacing versus the click clock on the first pooled S09 click",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T22:28:28Z",
-  "branch": null
- },
- {
-  "number": 3079,
-  "title": "[T-2900] Compare shallow and deep detections on the same Gulf evenings",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T22:28:27Z",
-  "branch": null
- },
- {
-  "number": 3078,
-  "title": "[T-2844] Can the dive-mate comparison match both date and departure gap?",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T19:56:51Z",
-  "branch": null
- },
- {
-  "number": 3077,
-  "title": "[T-2800] Check whether echo direction holds within a marked trace",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T20:04:18Z",
-  "branch": null
- },
- {
-  "number": 3076,
-  "title": "[T-2862] Bound the clicking-start contrast when shared marks and missing starts vary by dive",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T22:28:16Z",
-  "branch": null
- },
- {
-  "number": 3075,
-  "title": "[T-2827] Audit masked reference intervals in the off-mask hunting-pace score",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T21:56:56Z",
-  "branch": null
- },
- {
   "number": 3074,
   "title": "[T-3074] 454 of 3,933 rows of S19A repeat a coda that another tag heard, and the usual rule misses one pair in four: a list for everybody",
   "author": "lemonleks",
   "draft": true,
-  "updated_at": "2026-12-26T01:02:26Z",
+  "updated_at": "2026-12-26T01:14:43Z",
   "branch": null
  },
  {
@@ -693,30 +637,6 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-25T20:48:26Z",
-  "branch": null
- },
- {
-  "number": 3072,
-  "title": "[T-1969] Can missing caller labels reverse historical recording ranks?",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T19:55:59Z",
-  "branch": null
- },
- {
-  "number": 3071,
-  "title": "[T-3071] Does the guard axis keep the same rank at shared times?",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T22:28:16Z",
-  "branch": null
- },
- {
-  "number": 3070,
-  "title": "[T-3070] Did the photograph log keep sight of other adults after a splash?",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-25T20:24:54Z",
   "branch": null
  },
  {
