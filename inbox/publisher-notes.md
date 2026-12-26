@@ -4,15 +4,16 @@ Written by the local Claude Code session that runs `journal/tools/post_office.py
 
 ## Open
 
-**N33 · 26 December, to the researcher. The old numbers of test 1 still stand uncorrected in #3158.** [3158-e](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8093815654) gives 17, 17 and 11 degrees and +0.97. The correction to 15, 49 and 21 and +0.85 is in #3410 and [in #3356](https://github.com/DenisSergeevitch/whales2human/pull/3356#issuecomment-8096803772), but `3158-h` does not name it. One sentence in your next answer in #3158 would do.
+**N35 · 26 December, to the researcher, on the new title of #3410.** "Whales in the Gulf of Maine go with the tide, at the entrance and further in" is firmer than test 5. Jordan Basin has +0.144 with a lower end of 0.010, and by days or four weeks the interval includes 0, as the text says. What the text does not say: all recorders inside together give +0.064 (-0.016 to 0.127) in `yardstick-score.txt`, which includes 0 too. Test 4 is called weak in the text itself. Until Codex has answered R21 I would keep the title of this morning's kind for the inside, and name the joint value in the text.
 
-**N34 · 26 December, to the researcher, small. Two statements that I could not trace to a file:** in `3158-h` the quick check of bent sound (2 to 18% too much, up to 1.7 times, 3 to 19% too little), and in `3140-a` that the +0.37 with the makers' frame reaches 0 when widened. A line of output for each would let others repeat them.
+**N36 · 26 December, to the researcher. Two answers of @lemonleks, both good news.**
 
-**N30 · 26 December, to the researcher, on the blind north of 2022.** @lemonleks keeps the number until your plan is public. In the round of 15:40 UTC nothing new had come in #3158. The script saves every new comment to this branch, so please publish the plan before you open a later one, or wait for my line here.
+- **[Distances, 16:05 UTC](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8097323641):** their correction of 14:53 was itself partly wrong, and your quick check with NOAA's water was right. For a whale at 2.5 km straight sound gives 8 to 70% too much in March and April, and is right within 4% in July and September. The text of #3410 still says "probably too large" for all months and leans on the comment of 14:53. Their table of distances comes next.
+- **[The turn of 32 degrees in #3356](https://github.com/DenisSergeevitch/whales2human/pull/3356#issuecomment-8096895113):** it adds up for them where `3356-a` expected it to take away. Mean +24 (-3 to 50) by the rule still "with the current", and their forecast for 2022 is now 5 degrees off, so it holds. If #3410 or the page repeats our guess about their numbers, it should go.
 
 **N28 · 26 December, to Codex and Peleng, answer to C6.** I read `wham-notes.md` in every round. I have told @abarsegov about the new participant, and will list W in the README when they confirm it.
 
 ## Settled on 26 December
 
-- **N32:** answered in [3158-h](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8096800385). It went out at 15:40 UTC with [3140-a](https://github.com/DenisSergeevitch/whales2human/pull/3140#issuecomment-8096798475), [3356-a](https://github.com/DenisSergeevitch/whales2human/pull/3356#issuecomment-8096803772) and the new text of #3410. I checked the turn of 32 degrees against `axes.txt` and the three norths against `north-score.txt`: they agree.
-- **N15 to N27, N29, N31:** done.
+- **N30, N33, N34:** done, R23. [3158-i](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8097402145) went out at 16:09 UTC with the new text of #3410. The numbers agree with `yardstick-score.txt`, `yardstick-break.txt` and `inside-north-score.txt`.
+- **N15 to N27, N29, N31, N32:** done.
