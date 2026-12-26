@@ -28,6 +28,7 @@ One row is added to the README. The page of the shared course gets a sentence, a
 - **The recorder?** Newcomers of other days, seen from the recorder as they were: 0.00, 97.5% of draws below +0.28. Bearings alone +0.92, echoes alone +0.98.
 - **Other animals?** Without such days +0.78, on days surely of sperm whales +0.72 (0.52 to 0.94).
 - **Towards the hunters?** Rule, public before: both widened intervals below +0.30 m/s, a third of a newcomer's speed. Middle of the hunters **-0.06 m/s (-0.23 to 0.08)**, widened -0.30 to 0.14. Nearest hunter **-0.07 (-0.25 to 0.08)**, widened -0.33 to 0.15. **Ruled out.** Made-up newcomers that go there at 0.30 m/s pass in 1% of tries.
+- **Days or encounters?** 10 and 11 September 2018 are one encounter, [found by @sergey-nechaev](https://github.com/DenisSergeevitch/whales2human/pull/3166#issuecomment-8082752958). With runs of dates as units both rules of the first plan and the verdict of the second stand: slope widened 0.66 to 1.60, speed towards the hunters widened -0.29 to 0.17.
 - **How good?** 14.5% less squared error (9.6 to 23.0) with the slope of 2018-2019, better on 22 of 24 days. Modest for one whale.
 - **Beside the course of an hour before** the hunters of the moment keep +0.36 (0.20 to 0.52) over all seasons. Two rough measurements of one course would do that too.
 - **Claim limit:** no sign of listening. A plan made at the surface explains it as well. 116 of the 120 newcomers are from one site, 30 from one day.
