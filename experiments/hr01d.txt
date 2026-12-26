@@ -1,0 +1,6 @@
+dates, linked blocks: 31 26
+linked to earlier date: {'2017-07-16': '2017-07-15', '2017-07-24': '2017-07-23', '2017-08-24': '2017-08-23', '2017-09-19': '2017-09-18', '2017-11-07': '2017-11-06'}
+calls, voices, clear, sharp minimum, scatter maximum: 2802 1089 1328 10.280000000000001 0.039
+unvoiced usable lines, of these near file edge: [117, 432, 493, 546, 974, 1012, 1040, 1201, 2431, 2577, 1354, 1366, 1654, 1871, 2286] [117, 432, 493, 546, 974, 1012, 1040, 1201, 2431, 2577, 1354, 1366, 1654, 1871, 2286]
+0.6 2.5 decisive, unusable, intermediate, published middle, ratio, forecast delay cut: 116 33 7 40 0.47931 40
+2.5 10.0 decisive, unusable, intermediate, published middle, ratio, forecast delay cut: 273 132 34 148 0.851 147

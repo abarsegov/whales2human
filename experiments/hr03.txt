@@ -1,0 +1,18 @@
+B-poor n A B 23 12 11 blocks informative 6 4 pooled within min-omit 0.5000 0.5417 0.3889
+B-scatter n A B 23 12 11 blocks informative 6 4 pooled within min-omit 0.4242 0.4062 0.2083
+omit-July19 n A B 13 6 7 blocks informative 5 3 pooled within min-omit 0.4048 0.3333 0.0000
+catalogue-consecutive n A B 17 7 10 blocks informative 6 3 pooled within min-omit 0.3429 0.1111 0.0000
+C-nearby n A B 18 10 8 blocks informative 5 3 pooled within min-omit 0.3375 0.1333 0.0000
+disjoint n A B 18 10 8 blocks informative 6 3 pooled within min-omit 0.3250 0.3556 0.0333
+disjoint first lines [403, 451, 487, 520, 760, 801, 863, 870, 983, 1032, 1243, 2424, 2438, 2563, 1281, 1358, 1897, 1990]
+long ledger 147 {'B': 54, 'A': 24, 'overlap': 6, 'no-timely-C': 61, 'unusable': 2}
+long n A B 78 24 54 blocks informative 6 5 pooled within min-omit 0.6759 0.6781 0.5976
+  2017-07-15 {'B': 5, 'A': 2} AUC 1.0000 omit 0.5976
+  2017-07-19 {'A': 15, 'B': 14} AUC 0.6714 omit 0.6797
+  2017-07-31 {'A': 2, 'B': 11} AUC 0.7727 omit 0.6544
+  2017-08-19 {'B': 1} AUC NA omit 0.6781
+  2017-09-18 {'B': 13, 'A': 2} AUC 0.3462 omit 0.7610
+  2017-10-28 {'B': 10, 'A': 3} AUC 0.6000 omit 0.6976
+predicted A/B x observed A/B [[21, 43], [3, 11]]
+sound, constant A, constant B correct 32 24 54
+passes entire rule False
