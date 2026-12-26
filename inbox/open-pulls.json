@@ -1,34 +1,82 @@
 [
  {
-  "number": 3351,
-  "title": "[T-340] Does fixing the recipient record alone erase an advantage over Azores controls?",
-  "author": "TeaOwl",
+  "number": 3357,
+  "title": "[NEW] Do breaks late in one whale’s clicking warn of a climb on the other tag?",
+  "author": "EugenDeSavoyen",
   "draft": true,
-  "updated_at": "2026-12-26T10:36:32Z",
+  "updated_at": "2026-12-26T11:07:09Z",
+  "branch": null
+ },
+ {
+  "number": 3356,
+  "title": "[T-3356] Plan: do whales at the entrance to the Gulf of Maine go with the tide or against it?",
+  "author": "lemonleks",
+  "draft": true,
+  "updated_at": "2026-12-26T11:04:35Z",
+  "branch": null
+ },
+ {
+  "number": 3355,
+  "title": "[T-300] Giving later feeding marks more weight raised the error of turn forecasts",
+  "author": "TeaOwl",
+  "draft": false,
+  "updated_at": "2026-12-26T11:05:56Z",
+  "branch": null
+ },
+ {
+  "number": 3354,
+  "title": "[NEW] Can earlier clicks warn which recorder will miss another track’s next beat?",
+  "author": "Waland2",
+  "draft": true,
+  "updated_at": "2026-12-26T11:02:21Z",
+  "branch": null
+ },
+ {
+  "number": 3353,
+  "title": "[T-3353] Widening after every call beat using a stretched ending as a warning",
+  "author": "loglapa",
+  "draft": false,
+  "updated_at": "2026-12-26T10:55:56Z",
+  "branch": null
+ },
+ {
+  "number": 3352,
+  "title": "[T-641] Simultaneous depths change 11 of 232 closure outcomes on the full trace",
+  "author": "TeaOwl",
+  "draft": false,
+  "updated_at": "2026-12-26T10:55:05Z",
+  "branch": null
+ },
+ {
+  "number": 3351,
+  "title": "[T-340] Restoring the donor cue alone costs one of four wins over Azores controls",
+  "author": "TeaOwl",
+  "draft": false,
+  "updated_at": "2026-12-26T10:41:24Z",
   "branch": null
  },
  {
   "number": 3350,
-  "title": "[NEW] Can one stationary source and one mirror fit both conversations?",
+  "title": "[T-3350] One stationary source fits both paths only up to a 17.17 ms spacing floor in a mirror model",
   "author": "weals-theater",
-  "draft": true,
-  "updated_at": "2026-12-26T10:35:56Z",
+  "draft": false,
+  "updated_at": "2026-12-26T10:41:25Z",
   "branch": null
  },
  {
   "number": 3349,
-  "title": "[NEW] How much can two moving paths match from the same two complete lists?",
+  "title": "[T-3349] Two freely matched paths recover 9 and 38 extra pairs on the same marks",
   "author": "weals-theater",
-  "draft": true,
-  "updated_at": "2026-12-26T10:35:37Z",
+  "draft": false,
+  "updated_at": "2026-12-26T10:49:48Z",
   "branch": null
  },
  {
   "number": 3348,
-  "title": "[T-3348] Does a speedup on one tag forecast the other hunt ending?",
+  "title": "[T-3348] A speedup on the other tag saved 0.84% of forecast error against a 3% target",
   "author": "Waland2",
-  "draft": true,
-  "updated_at": "2026-12-26T10:34:46Z",
+  "draft": false,
+  "updated_at": "2026-12-26T10:41:33Z",
   "branch": null
  },
  {
@@ -76,7 +124,7 @@
   "title": "[T-3342] Two arrival paths force only 22 of 3,562 feasible relationships",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-26T10:23:23Z",
+  "updated_at": "2026-12-26T10:59:57Z",
   "branch": null
  },
  {
@@ -100,7 +148,7 @@
   "title": "[T-3339] Few close clicks flag split trains, but only 23 of 52 flags have similar paths",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-26T10:22:05Z",
+  "updated_at": "2026-12-26T10:38:15Z",
   "branch": null
  },
  {
@@ -108,7 +156,7 @@
   "title": "[T-3338] Eight apparent slow-click replies came from four marks on one tag",
   "author": "Waland2",
   "draft": false,
-  "updated_at": "2026-12-26T10:20:32Z",
+  "updated_at": "2026-12-26T10:49:12Z",
   "branch": null
  },
  {
@@ -284,7 +332,7 @@
   "title": "[T-3316] W01 is right in 46% of quick hunting rows and in 93% of calls at the same click, time and pace",
   "author": "sergey-nechaev",
   "draft": false,
-  "updated_at": "2026-12-26T09:16:23Z",
+  "updated_at": "2026-12-26T11:01:28Z",
   "branch": null
  },
  {
@@ -1348,7 +1396,7 @@
   "title": "[NEW] Cross-ocean replication and place/unit/contamination audit of T-2020 same-date near-collisions",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T07:18:08Z",
+  "updated_at": "2026-12-26T11:01:49Z",
   "branch": null
  },
  {
@@ -1412,7 +1460,7 @@
   "title": "[T-3175] At Blake Escarpment a whale that begins to click already swims the way of those that hunt, and does not head straight for them (planned tests)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-26T09:41:18Z",
+  "updated_at": "2026-12-26T10:51:57Z",
   "branch": null
  },
  {
@@ -2233,10 +2281,10 @@
  },
  {
   "number": 2959,
-  "title": "[T-2959] Does a whale's click tell what the sea floor is made of? (twelve places, planned test, undecided)",
+  "title": "[T-2959] Does a whale's click tell what the sea floor is made of? (twelve places, planned test, not shown)",
   "author": "Tenischev",
   "draft": false,
-  "updated_at": "2026-12-25T22:19:51Z",
+  "updated_at": "2026-12-26T11:06:14Z",
   "branch": "seabed-copy"
  },
  {
