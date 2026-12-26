@@ -8,3 +8,12 @@ python3 other_whales.py power distances.csv    # power.txt, half a minute, made-
 python3 other_whales.py score distances.csv    # score.txt
 python3 other_whales.py after distances.csv    # after.txt, no vote
 ```
+
+After the score ([attacks](attacks.txt)) and the [second plan](plan-pulses.md), which tells whales apart by their pulses, with the tables of [`../who`](../who/plan.md):
+
+```sh
+python3 attacks.py distances.csv        # attacks.txt, no vote
+python3 marks.py count distances.csv    # marks-count.txt
+python3 marks.py power distances.csv    # marks-power.txt, made-up ways only
+python3 marks.py score distances.csv    # marks-score.txt
+```

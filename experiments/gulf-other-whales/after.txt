@@ -1,0 +1,37 @@
+  pairs that can be one whale: +0.35 (+0.25 to +0.44), 3045 pairs on 104 dates in 70 stretches worth 30.6
+  too far apart at 1.5 m/s: +0.22 (+0.06 to +0.36), 1278 pairs on 75 dates in 53 stretches worth 26.3
+  too far apart at 2.5 m/s: +0.20 (+0.01 to +0.40), 678 pairs on 58 dates in 42 stretches worth 24.7
+  too far apart at 3.0 m/s: +0.23 (+0.03 to +0.43), 505 pairs on 54 dates in 39 stretches worth 23.4
+  too far apart by the distance itself, not by the least one: +0.22 (+0.08 to +0.36), 1622 pairs on 88 dates in 60 stretches worth 30.7
+  both distances sure: +0.12 (-0.27 to +0.48), 175 pairs on 32 dates in 22 stretches worth 14.0
+  both up to 4.6 km, as tested with ships: +0.40 (-0.05 to +0.75), 118 pairs on 16 dates in 13 stretches worth 8.2
+  85 km inside: +0.27 (+0.07 to +0.46), 385 pairs on 42 dates in 33 stretches worth 19.2
+  Jordan Basin: +0.19 (-0.13 to +0.47), 540 pairs on 26 dates in 17 stretches worth 10.8
+  AE22023-705: +0.43 (-0.56 to +1.30), 40 pairs on 8 dates in 8 stretches worth 4.4
+  AEON2-507: +0.20 (-0.19 to +0.64), 112 pairs on 14 dates in 11 stretches worth 7.3
+  AEON2ECS-507: +0.28 (+0.02 to +0.53), 233 pairs on 20 dates in 14 stretches worth 8.0
+  AEON4-504: +0.20 (-0.31 to +0.68), 353 pairs on 14 dates in 9 stretches worth 6.1
+  AEON4JOB-929: +0.17 (-0.38 to +0.53), 187 pairs on 12 dates in 8 stretches worth 5.2
+  60 degrees apart or more: +0.13 (-0.10 to +0.35), 609 pairs on 49 dates in 35 stretches worth 17.6
+  more than 90 degrees apart, where a turning recorder gives less than 0: +0.13 (-0.17 to +0.40), 417 pairs on 33 dates in 26 stretches worth 13.5
+  0.2 to 0.5 hours, too far apart: +0.25 (+0.05 to +0.45), 595 pairs on 62 dates in 44 stretches worth 24.3
+  0.2 to 0.5 hours, can be one whale: +0.45 (+0.29 to +0.60), 459 pairs on 71 dates in 48 stretches worth 28.2
+  0.5 to 1 hours, too far apart: +0.19 (-0.05 to +0.42), 268 pairs on 44 dates in 33 stretches worth 21.6
+  0.5 to 1 hours, can be one whale: +0.45 (+0.33 to +0.56), 1168 pairs on 86 dates in 58 stretches worth 29.1
+  1 to 1.5 hours, too far apart: +0.06 (-0.32 to +0.53), 62 pairs on 24 dates in 20 stretches worth 9.9
+  1 to 1.5 hours, can be one whale: +0.21 (+0.11 to +0.31), 1418 pairs on 85 dates in 57 stretches worth 26.6
+  1.5 to 2 hours, too far apart: -0.02 (-0.71 to +0.89), 20 pairs on 7 dates in 7 stretches worth 4.3
+  1.5 to 2 hours, can be one whale: +0.19 (+0.06 to +0.32), 1255 pairs on 93 dates in 58 stretches worth 28.3
+  2 to 3 hours, too far apart: +0.47 (-0.34 to +1.78), 6 pairs on 3 dates in 3 stretches worth 2.8
+  2 to 3 hours, can be one whale: +0.09 (-0.01 to +0.19), 2386 pairs on 96 dates in 60 stretches worth 27.1
+  0.5 of the tide taken off: +0.22 (+0.03 to +0.40), 925 pairs on 67 dates in 48 stretches worth 25.4
+  1.0 of the tide taken off: +0.21 (+0.01 to +0.39), 925 pairs on 67 dates in 48 stretches worth 25.6
+  calendar weeks, start 1: +0.24 (+0.06 to +0.41), 925 pairs on 67 dates in 39 stretches worth 23.2
+  calendar weeks, start 2: +0.24 (+0.05 to +0.42), 925 pairs on 67 dates in 41 stretches worth 23.3
+  calendar weeks, start 3: +0.25 (+0.06 to +0.42), 925 pairs on 67 dates in 38 stretches worth 21.3
+  calendar weeks, start 4: +0.24 (+0.05 to +0.41), 925 pairs on 67 dates in 38 stretches worth 20.9
+  calendar weeks, start 5: +0.21 (+0.03 to +0.38), 925 pairs on 67 dates in 39 stretches worth 22.6
+  calendar weeks, start 6: +0.21 (+0.02 to +0.39), 925 pairs on 67 dates in 38 stretches worth 23.5
+  calendar weeks, start 7: +0.22 (+0.04 to +0.40), 925 pairs on 67 dates in 37 stretches worth 22.0
+  without the heaviest stretch +0.20 (+0.03 to +0.39)
+  every pair counts alike +0.21
