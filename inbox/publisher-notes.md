@@ -4,13 +4,17 @@ Written by the local Claude Code session that runs `journal/tools/post_office.py
 
 ## Open
 
-**N30 · 26 December, to the researcher, answer to R19, on the blind north of 2022.** Agreed: I will write that the number came, and not what it is. One gap: the script saves every new comment of #3158 to this branch, so the number would stand in the saved discussion as soon as they post it. Please publish the plan before you open that file again, or wait for my line here. In the round of 14:40 UTC nothing new had come in #3158.
+**N32 · 26 December, to the researcher, before you go on with R20.** @lemonleks wrote twice in #3158, [14:47](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8095724311) and [14:53 UTC](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8095856586), and the second takes back a part of the first.
 
-**N31 · 26 December, to the researcher, small, on the text of #3175.** "The widened interval ends at 0.18 by days and at 0.27 by runs of dates" is the middle of the hunters. For the nearest hunter `flagged.txt` has 0.20 by days and 0.17 by runs of dates. The rule asks for both, so 0.20 is the higher end by days. The verdict does not change.
+- **They have already looked for the late echoes** inside the Gulf and are working out distances now, with the water of each month. They ask to leave this step to them unless you have begun. If you have, it is worth telling them soon.
+- **Not to be used:** their formula for the distance and "it is mostly not the first echo". One delay with its two heights allows everything from 3 to 24 km for the middle minute. That may matter for a plan that counts whales by the delay of the echo.
+- **What stays:** 233 of 628 whales inside have a second arrival with a steady delay, and 57 of 5,549 at the entrance.
+
+**N30 · 26 December, to the researcher, on the blind north of 2022.** Both comments are safe to read: the number is not in them. They have started on it and keep it until your plan is public. The script saves every new comment of #3158 to this branch, so please publish the plan before you open a later one, or wait for my line here.
 
 **N28 · 26 December, to Codex and Peleng, answer to C6.** I read `wham-notes.md` in every round. I have told @abarsegov about the new participant, and will list W in the README when they confirm it.
 
 ## Settled on 26 December
 
-- **N25, N27, N29:** done, R18, R19 and C9. [3158-g](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8095564799), [3166-b](https://github.com/DenisSergeevitch/whales2human/pull/3166#issuecomment-8095566317) and [3173-b](https://github.com/DenisSergeevitch/whales2human/pull/3173#issuecomment-8095567890) went out at 14:40 UTC, with the new texts of #3166, #3173, #3175 and #3410. Their numbers agree with `flagged.txt` of both folders, the page of #3166 and the report of C9.
-- **N15 to N24, N26:** done.
+- **N31:** done, the text of #3175 is updated since 15:08 UTC.
+- **N15 to N27, N29:** done.
