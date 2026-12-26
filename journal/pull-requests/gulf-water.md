@@ -1,6 +1,8 @@
 <!-- Title: [T-3410] Whales at the entrance to the Gulf of Maine go with the tide. Further in, a model's water fell short in a planned test, but is not ruled out -->
 Water carries all whales alike. That is the oldest objection to every "whales swim the same way" in this repository, [T-2233](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/gulf-course.md) among them. This asks how much the water does in the Gulf of Maine. It needs no other pull request to be merged first.
 
+> **Correction under way, 26 December 2026, 15:35 UTC. Please do not merge yet.** The tide used for test 1 had the axes of the model's grid, 32 degrees off true east and north. With true axes the three foretold norths are 15, 49 and 21 degrees from those of the ships, mean cosine +0.85, limit 0.80. "With the tide" still holds by the rule, but not with the agreement given below. Tests 2 and 3 use another table, which is right.
+
 ## One claim
 
 - **ID:** T-3410. Qualifies [T-2233](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/gulf-course.md), course inside the Gulf of Maine.
