@@ -41,6 +41,23 @@ All corresponding plain gaps are zero, including the split into 407 and 137 case
 
 Labels can be wrong, can repeat across dates and need not identify distinct animals. S19A overlaps other project materials including S01 and S06. There are no new encounters, verified caller identities or movement outcomes here. This analysis conditions on timing already observed. See [#3500](https://github.com/DenisSergeevitch/whales2human/pull/3500) for a separate chronological question.
 
+## An exhaustive check of the grid alignment
+
+[AV-07 and AV-08 plan](https://github.com/abarsegov/whales2human/blob/6ec3a1abdcc19efeba4b01ece728db0fa7f67f3d/experiments/active-phase-plan.md) · [Output](active-phase.txt) · [Code](active_phase.py)
+
+We asked after the subgroup analysis whether a common shift of the grid could make all four groups fit at once. We held the actual histories, decision times, rate clocks and .25 s width fixed. Both models below allow activity to vary within a slot and add .001/s to each side. For each shift we computed the minimum worst error across the eight presence totals for joined and plain decisions with one and several recent C labels. The only group that ever missed was joined with just one C label. The two pooled pairs of totals fit at every shift in both models.
+
+| Model | Range of worst error | Fraction of shift range with a fit | Fraction over five counts |
+| --- | ---: | ---: | ---: |
+| Earlier labels and newcomer optional | 0 to 3.706 | 44.32% | 0% |
+| All retained | 0 to 5.795 | 10.20% | 3.20% |
+
+The fractions measure lengths in a 250 ms range. A single shift applies to every case. They are neither probabilities of animal behavior nor significance levels. The default grid lands in the small region over five for the second model. The first model never crosses five. This sensitivity applies only to **varying** activity, with the floor above. The original 15.75-count result uses different assumptions.
+
+We enumerated all crossings of the first mark, subsequent marks in range, recording end, clipping edges and age-based changes in rates. Within each open cell the slot has the same role observations and the same set of positive-duration rate pieces. An unrestricted multiplier can concentrate activity on any such piece. Its duration cannot restrict the achievable hazard shares in the closure. We evaluated the 1,697 open cells and 1,697 exact boundary points separately, allowing ties and excluding pieces of zero length. The ranges agree at the boundaries, with 755 and 173 exact points respectively giving simultaneous fits.
+
+For each group, sum the minimum projections of its case polygons and subtract the maximum projection of the observation box. The greatest positive difference over L1-normalized edge normals and coordinate axes gives the max-norm gap, with zero for an intersection. The implementation caches these sums and updates only the cases whose polygons or observations change. Direct construction at eight shifts agreed within 0.00001 count. All 16 subgroup linear programs at the two chosen extrema and 1,260 synthetic grid comparisons passed.
+
 ## Reproduction
 
 Use a checkout of this branch and Python 3.12 with NumPy 2.3.5 and SciPy 1.16.3. Set `D` to the directory containing [the pinned S19A CSV](https://github.com/MaorAssayag/coda-sequences-relations-and-prediction/blob/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv) as `retagged.csv`. Credit to Assayag et al. and the Dominica Sperm Whale Project. Keep source data local and follow the original terms. The reader checks SHA-256 `17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856`.
@@ -56,11 +73,11 @@ do
   git show 2f77f3e6bc53c569051cab360827136ab7b2f172:"$path" > "$P/$path"
 done
 git show 25b68b562a9d7ac6187670cfa0b87e8ba4e11c7b:experiments/first-slot/forecast.py > "$P/experiments/first-slot/forecast.py"
-for part in voices groups
+for part in voices groups phase
 do
   python -I "experiments/active_$part.py" all "$P/experiments" "$D" > "$P/$part.txt"
   diff -u "experiments/active-$part.txt" "$P/$part.txt"
 done
 ```
 
-Use the pinned commits if the PR heads change. Extract Git blobs without line-ending conversion. Five synthetic checks and a second solver validate the calculation. The linear program assigns mixture weights to individual vertices, using every piece in the subgroup analysis. All 14 initial and 24 subgroup comparisons agreed within 0.00001 count. Both archived scripts reproduced their full output after normalizing line endings.
+Use the pinned commits if the PR heads change. Extract Git blobs without line-ending conversion. Five synthetic checks and a second solver validate the calculation. The linear program assigns mixture weights to individual vertices, using every piece in the subgroup analysis. All 14 initial and 24 subgroup comparisons agreed within 0.00001 count. All three archived scripts reproduced their full output after normalizing line endings.
