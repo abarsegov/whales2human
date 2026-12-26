@@ -72,7 +72,7 @@ Mean cosine +0.85. The limit was +0.80, which three norths at random reach in 2.
 | Wilkinson Basin 2023 | 324 | -0.24 ± 0.29, too few to tell | 0.21 |
 
 - **By the rule water alone stays possible.** The rule takes the upper end of each interval and adds a quarter. Then water is as much alike as real pairs in 1.1 to 3.2%, and without 24 to 27 April 2022 in 3.6, **7.7**, 4.0 and **8.9%**.
-- **After the score, no vote:** at the best value the model's water gives a likeness of +0.01 to +0.03, real pairs have +0.35. The answer of Jordan Basin is greatest within an hour of the model's tide, and as great in 0.2% of tries with the hours of whole weeks moved at random. With one yardstick for all places the rule would have been met (4.0% at most).
+- **After the score, no vote:** at the best value the model's water gives a likeness of +0.01 to +0.03, real pairs have +0.35. The answer of Jordan Basin is greatest within an hour of the model's tide, and as great in 0.2% of tries with the hours of whole weeks moved at random. With one yardstick for all places the rule would have been met (4.0% at most). **The lower end is close to 0:** drawn by days or by four weeks in place of weeks the interval of Jordan Basin just includes it (-0.005, -0.018).
 - At the entrance the answer is only +0.03 per km. Either those whales are much farther away or they are not carried in full. Open.
 
 **Data:** our published bearings of #2022, #2233 and #2388. No recording was read again, but the clicks kept from them were. Currents of [S-GOMOFS](https://github.com/DenisSergeevitch/whales2human/blob/main/SOURCES.md#s-gomofs-tides-in-the-gulf-of-maine), 734 files of 2025, single numbers. Our table of them is included.
@@ -85,7 +85,7 @@ Mean cosine +0.85. The limit was +0.80, which three norths at random reach in 2.
 - `python3 inside_north.py score 3.2:-1`, expect `apart -41: WITH THE TIDE`
 - `python3 yardstick.py score 2022-504=12.9:yes 2023-929=-9.6:no 2023-696=177.7:no 2024-507=-75.1:yes`, three minutes, expect `WATER ALONE STAYS POSSIBLE (4 and 2 of 4 cases below 5%)`
 
-**Claim limit.** With the tide need not mean carried: whales that swim along with it look the same, and so in part would a recorder that leans with it. The currents are a model of 2025 that nobody has checked against measurements inside the Gulf. Water can be a part of the common course there, and we cannot rule out that it is all of it. A recorder that turns a little ([#3175](https://github.com/DenisSergeevitch/whales2human/pull/3175)), food and whales that follow each other all stay open. No whale is shown to listen.
+**Claim limit.** With the tide need not mean carried: whales that swim along with it look the same. A recorder that leans with the tide does not make it, by a factor of 40 or more ([output](https://github.com/abarsegov/whales2human/blob/claude/gulf-water/experiments/gulf-water/yardstick-break.txt)). The currents are a model of 2025 that nobody has checked against measurements inside the Gulf. Water can be a part of the common course there, and we cannot rule out that it is all of it. A recorder that turns a little ([#3175](https://github.com/DenisSergeevitch/whales2human/pull/3175)), food and whales that follow each other all stay open. No whale is shown to listen.
 
 ## Before requesting review
 
