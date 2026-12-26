@@ -67,3 +67,7 @@ AMAR696.20230119, 9 WAV hours with 30 clicks or more, 9 read again: as in 45 s 0
   AMAR696.20231012T220117Z.wav screen 49, 45 s 59, 8.4 s 51
   AMAR696.20230328T220117Z.wav screen 79, 45 s 464, 8.4 s 82
   AMAR696.20230209T140117Z.wav screen 49, 45 s 259, 8.4 s 49
+AMAR510.20220108, all 213 hours of its nine days heard for the first time in full 45 s, 26 December 2026: 30 clicks or more in 3
+  AMAR510.20220116T140110Z.wav 37
+  AMAR510.20220116T160110Z.wav 50
+  AMAR510.20220116T170110Z.wav 81
