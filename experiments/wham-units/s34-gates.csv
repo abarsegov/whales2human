@@ -1,0 +1,11 @@
+arm,rule,grouping,pair_effect
+H-G,Fair,0,
+H-G,Conditional,0,0
+HR-G,Fair,0,
+HR-G,Conditional,0,0
+D-G,Fair,0,
+D-G,Conditional,0,0
+P,Fair,0,
+P,Conditional,1,1
+Oracle,Fair,0,
+Oracle,Conditional,1,1
