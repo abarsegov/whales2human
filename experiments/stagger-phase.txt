@@ -1,0 +1,88 @@
+SG-01
+dev both/A/B/neither 221 51 41 20 narrow 112 bounds 112 224 of 333 disjoint 101 keep/half/typical ms 638.214 655.55 664.159
+later both/A/B/neither 44 12 2 3 narrow 31 bounds 31 48 of 61 disjoint 30 keep/half/typical ms 523.598 427.311 541.282
+may both/A/B/neither 22 4 2 2 narrow 10 bounds 10 18 of 30 disjoint 13 keep/half/typical ms 926.259 1133.683 969.675
+
+SG-02
+moving B fixed non-overlap subset False
+dev sw061b 133 observed-minus-uniform ms, proportion 41.533414 0.012895
+dev sw078a 13 observed-minus-uniform ms, proportion 10.223215 -0.011623
+dev sw085a 42 observed-minus-uniform ms, proportion 47.158608 -0.026000
+dev sw090a 19 observed-minus-uniform ms, proportion 37.657073 0.009766
+dev sw106a 6 observed-minus-uniform ms, proportion 75.468537 0.016342
+dev sw114b 5 observed-minus-uniform ms, proportion 47.331455 0.000000
+dev sw119a 3 observed-minus-uniform ms, proportion -119.231298 0.008883
+dev n/narrow/always/sometimes/never/always-band 221 112 96 24 101 96 eligible grid min/median/max 250499 1000000 1000000
+dev saving ms obs/uniform/difference, omit range -17.336072 -37.356215 20.020143 10.778744 43.228717
+dev narrow obs/uniform/difference 0.623721 0.622255 0.001466
+later sw091b 13 observed-minus-uniform ms, proportion 95.842781 0.004719
+later sw097a 3 observed-minus-uniform ms, proportion 69.337607 0.000000
+later sw100b 11 observed-minus-uniform ms, proportion 18.638738 0.000000
+later sw115b 1 observed-minus-uniform ms, proportion -129.841930 0.000000
+later sw133b 10 observed-minus-uniform ms, proportion 43.276659 0.000000
+later sw134a 6 observed-minus-uniform ms, proportion 165.664067 -0.022017
+later n/narrow/always/sometimes/never/always-band 44 31 29 3 12 29 eligible grid min/median/max 1000000 1000000.0 1000000
+later saving ms obs/uniform/difference, omit range 96.287251 52.467598 43.819653 19.450771 78.551970
+later narrow obs/uniform/difference 0.769930 0.772813 -0.002883
+may sw140a 9 observed-minus-uniform ms, proportion 48.679679 -0.056145
+may sw143a 13 observed-minus-uniform ms, proportion 51.343790 0.000000
+may n/narrow/always/sometimes/never/always-band 22 10 10 1 11 10 eligible grid min/median/max 1000000 1000000.0 1000000
+may saving ms obs/uniform/difference, omit range -207.424397 -257.436132 50.011735 48.679679 51.343790
+may narrow obs/uniform/difference 0.470085 0.498158 -0.028073
+
+SG-03
+moving A fixed non-overlap subset False
+dev sw061b 133 observed-minus-uniform ms, proportion 40.630194 0.009635
+dev sw078a 13 observed-minus-uniform ms, proportion -5.063746 -0.011623
+dev sw085a 42 observed-minus-uniform ms, proportion 47.158608 -0.026000
+dev sw090a 19 observed-minus-uniform ms, proportion 37.657073 0.009766
+dev sw106a 6 observed-minus-uniform ms, proportion 75.468537 0.016342
+dev sw114b 5 observed-minus-uniform ms, proportion 47.331455 0.000000
+dev sw119a 3 observed-minus-uniform ms, proportion -119.231298 0.008883
+dev n/narrow/always/sometimes/never/always-band 221 112 96 26 99 96 eligible grid min/median/max 237499 1000000 1000000
+dev saving ms obs/uniform/difference, omit range -17.336072 -35.043332 17.707260 8.080381 40.530353
+dev narrow obs/uniform/difference 0.623721 0.622721 0.001000
+later sw091b 13 observed-minus-uniform ms, proportion 95.842781 0.004719
+later sw097a 3 observed-minus-uniform ms, proportion 69.337607 0.000000
+later sw100b 11 observed-minus-uniform ms, proportion 18.638738 0.000000
+later sw115b 1 observed-minus-uniform ms, proportion -129.841930 0.000000
+later sw133b 10 observed-minus-uniform ms, proportion 43.276659 0.000000
+later sw134a 6 observed-minus-uniform ms, proportion 165.664067 -0.022017
+later n/narrow/always/sometimes/never/always-band 44 31 29 3 12 29 eligible grid min/median/max 1000000 1000000.0 1000000
+later saving ms obs/uniform/difference, omit range 96.287251 52.467598 43.819653 19.450771 78.551970
+later narrow obs/uniform/difference 0.769930 0.772813 -0.002883
+may sw140a 9 observed-minus-uniform ms, proportion 48.679679 -0.056145
+may sw143a 13 observed-minus-uniform ms, proportion 51.343790 0.000000
+may n/narrow/always/sometimes/never/always-band 22 10 10 1 11 10 eligible grid min/median/max 1000000 1000000.0 1000000
+may saving ms obs/uniform/difference, omit range -207.424397 -257.436132 50.011735 48.679679 51.343790
+may narrow obs/uniform/difference 0.470085 0.498158 -0.028073
+moving B fixed non-overlap subset True
+dev sw061b 58 observed-minus-uniform ms, proportion 42.030488 0.001197
+dev sw078a 4 observed-minus-uniform ms, proportion -58.693379 0.000000
+dev sw085a 20 observed-minus-uniform ms, proportion 56.500588 -0.029660
+dev sw090a 11 observed-minus-uniform ms, proportion 73.243311 0.087295
+dev sw106a 3 observed-minus-uniform ms, proportion -2.987658 0.045533
+dev sw114b 3 observed-minus-uniform ms, proportion 2.748064 0.000000
+dev sw119a 2 observed-minus-uniform ms, proportion -299.347072 0.013325
+dev n/narrow/always/sometimes/never/always-band 101 53 45 11 45 45 eligible grid min/median/max 308999 1000000 1000000
+dev saving ms obs/uniform/difference, omit range 7.437163 34.080829 -26.643666 -43.291495 18.806902
+dev narrow obs/uniform/difference 0.665092 0.648279 0.016813
+later sw091b 7 observed-minus-uniform ms, proportion 62.867565 0.008764
+later sw097a 2 observed-minus-uniform ms, proportion 37.228205 0.000000
+later sw100b 8 observed-minus-uniform ms, proportion 22.292654 0.000000
+later sw115b 1 observed-minus-uniform ms, proportion -129.841930 0.000000
+later sw133b 8 observed-minus-uniform ms, proportion 42.770761 0.000000
+later sw134a 4 observed-minus-uniform ms, proportion 161.976076 -0.033025
+later n/narrow/always/sometimes/never/always-band 30 22 20 3 7 20 eligible grid min/median/max 1000000 1000000.0 1000000
+later saving ms obs/uniform/difference, omit range 101.817708 68.935487 32.882222 7.063451 65.427052
+later narrow obs/uniform/difference 0.785714 0.789758 -0.004043
+may sw140a 5 observed-minus-uniform ms, proportion 54.731000 -0.101061
+may sw143a 8 observed-minus-uniform ms, proportion 25.120378 0.000000
+may n/narrow/always/sometimes/never/always-band 13 6 6 1 6 6 eligible grid min/median/max 1000000 1000000 1000000
+may saving ms obs/uniform/difference, omit range -178.339306 -218.264995 39.925689 25.120378 54.731000
+may narrow obs/uniform/difference 0.450000 0.500531 -0.050531
+
+SG-04
+parent keys matched 424 nonoverlap False
+parent keys matched 213 nonoverlap True
+literal checks {'shift_checks': 13872, 'integration_checks': 7992}
