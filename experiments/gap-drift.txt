@@ -1,0 +1,49 @@
+GD-01 input hashes checked. Archive calls cells units parent_x1000
+S02 10117 331 118 +3.052901
+S01 6259 140 74 +3.851291
+GD-02 deterministic tests passed. m mode and smallest adjacent coefficient
+4 weak 0.20000000
+4 full no contrast
+5 weak 0.13382900
+5 full 0.07142857
+6 weak 0.11376022
+6 full 0.10799426
+7 weak 0.10206921
+7 full 0.06275510
+8 weak 0.09314731
+8 full 0.05410023
+9 weak 0.08572332
+9 full 0.05223407
+GD-03 calls cells units positive parent drift_adjusted (x1000)
+S02 longer-full 4690 210 91 55 +4.133942 +0.719643
+ interval, omit unit, omit cell -4.637668 +4.120480 +0.405518 +2.968152 +0.405518 +2.968152 passes False
+S01 longer-full 354 16 11 5 +2.758694 +0.922137
+ interval, omit unit, omit cell -11.810981 +12.915062 -3.465908 +5.749656 -3.825172 +5.669446 passes False
+S02 four-weak 5427 121 87 46 +3.875586 +1.379737
+ interval, omit unit, omit cell -1.627195 +3.999785 +0.998355 +2.313070 +0.476389 +2.283085 passes False
+S01 four-weak 5905 124 72 51 +4.251699 +2.428516
+ interval, omit unit, omit cell +1.441854 +3.513033 +2.145801 +2.541704 +2.145801 +2.541704 passes True
+S02 all-weak 10117 331 118 75 +3.052901 +0.949392
+ interval, omit unit, omit cell -3.116487 +3.965105 +0.656935 +2.465083 +0.283365 +2.465083 passes False
+S01 all-weak 6259 140 74 50 +3.851291 +2.168723
+ interval, omit unit, omit cell +1.192747 +3.215159 +1.890196 +2.276925 +1.890196 +2.365965 passes True
+GD-04 calls cells units positive parent drift_adjusted (x1000)
+S02 floor-longer 3999 170 77 48 +3.668123 +1.868277
+S02 floor-four 5251 111 81 42 +3.225950 +1.849771
+S02 floor-all 9250 281 104 65 +3.141865 +2.109575
+S02 pooled-longer 6843 258 122 84 +22.494028 +1.075654
+S02 pooled-four 6626 126 126 80 +21.848120 +12.468442
+S02 pooled-all 13469 384 151 107 +21.102478 +8.496086
+S01 floor-longer 313 13 9 5 +2.294032 +1.926454
+S01 floor-four 5841 122 72 52 +3.926639 +2.533877
+S01 floor-all 6154 135 74 52 +3.570332 +2.340088
+S01 pooled-longer 597 30 18 13 +51.189337 +3.933604
+S01 pooled-four 6292 84 78 68 +24.027461 +10.164723
+S01 pooled-all 6889 114 81 67 +26.419078 +11.129714
+S01 unpaired-longer 354 16 11 5 +2.758694 +0.922137
+S01 unpaired-four 5140 118 71 50 +4.312379 +2.456634
+S01 unpaired-all 5494 134 73 49 +3.904824 +2.192512
+IDN calls cells units multi_code df cells_with_df total within between within_per_df
+IDN longer 173 7 5 2 164 7 +9.930948 +0.761143 +9.169805 +0.713069
+IDN four 1639 50 33 26 1553 50 +2.636644 +1.572706 +1.063939 +1.606183
+IDN all 1812 57 35 28 1717 57 +2.546629 +1.443257 +1.103372 +1.469636
