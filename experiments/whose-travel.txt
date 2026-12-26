@@ -1,0 +1,33 @@
+WT-01 parent B gains mm 129.52670 16.60407 5.07474
+common support [3, 41, 24] losses 0 raw ticks exact
+recipient counts [('078a', 1), ('078c', 2), ('090a', 4), ('090b', 37), ('091a', 11), ('091b', 13)]
+wearers distinct totals 5 training dates free of each test group [['091'], ['091'], ['078', '090']]
+units distinct totals 3 training dates free of each test group [['091'], ['091'], ['078', '090']]
+WT-02 mm MAE for A then B J/H/HD/H+HD, incremental A, incremental B, B minus A
+main 078 +164.87221 +268.12656 +271.03768 +280.82579 +167.71470 +64.54704 +38.18800 +58.42618 -12.69922 +6.12086 +18.82008
+main 090 +238.82819 +241.42278 +248.63232 +254.45036 +289.76482 +284.26613 +273.16076 +281.17918 -13.02758 +3.08695 +16.11453
+main 091 +324.67155 +332.14284 +326.18461 +352.45323 +401.53040 +394.58348 +396.45566 +397.60928 -20.31040 -3.02580 +17.28460
+main equal +242.79065 +280.56406 +281.95154 +295.90979 +286.33664 +247.79888 +235.93480 +245.73821 -15.34573 +2.06067 +17.40640
+mean H minus joint as % of H MAE -5.4696 +0.8316
+mean J minus timing, J minus H mm -39.16089 +50.40184 -37.77341 +38.53776
+WT-02 passed False
+WT-03 rotations support, evaluated, WT-02 passes 42328 42328 157
+B observed, min/q05/median/q95/max mm +2.06067 -65.95521 -26.53096 -3.94067 +9.29157 +16.55932 at least 9626 fraction 0.227414
+B-A observed, min/q05/median/q95/max mm +17.40640 -98.54065 -42.14194 -4.08636 +20.47342 +70.50806 at least 2897 fraction 0.068442
+WT-03 rotation rule False
+WT-04 support by date, gains B and B-A in mm, WT-02 gate
+A-copy [3, 41, 24] +1.08718 +15.49487 passed False
+own-copy [3, 41, 24] +2.06067 +16.46836 passed False
+-0.5 [3, 41, 24] -6.53429 +2.13002 passed False
++0.5 [3, 41, 24] +13.09551 +30.79502 passed False
+disjoint [2, 23, 11] -13.48666 +3.34361 passed False
+deletions 68 positive counts 63 68 min B B-A -11.87926 +6.10669 max +13.28761 +29.43227
+WT-04 positive throughout False
+WT-05 planted RMS in m, WT-02 pass count / 500, median B and B-A mm
+none 0.0 2 -4.04317 +1.07048
+shared 0.05 18 -1.16801 +3.51575
+shared 0.1 95 +7.35663 +14.73303
+shared 0.2 270 +43.11503 +51.36883
+B-only 0.05 16 -1.16801 +3.61014
+B-only 0.1 104 +7.35663 +13.66826
+B-only 0.2 288 +43.11503 +47.80305
