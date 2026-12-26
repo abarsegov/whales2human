@@ -1,0 +1,23 @@
+acc {'wearer': 497, 'double': 102, 'heading': 25, 'skip overlap': 0, 'deep': 105, 'pressure': 68, 'span': 59} kept 138 identity 121 episodes 12
+whole edges per retained cue {1: 78, 0: 60}
+all 78 {('identity', 'identity'): 68, ('identity', 'other'): 2, ('other', 'other'): 6, ('other', 'identity'): 2} equal known types 73
+episode9 16 {('identity', 'identity'): 14, ('other', 'identity'): 2} equal known types 14
+Type pairs {('1+1+3', '1+1+3'): 14, ('4R2', '1+1+3'): 1, ('6i', '1+1+3'): 1}
+caller type 78
+mixed episode 1
+mixed episode 3
+mixed episode 9
+ mixed listener 9 sw15_090b 14 2 gap 4.1658 n, choices, limits 1 11 -24.362 +25.470
+binary agreement 74
+mixed episode 1
+mixed episode 3
+full agreement 73
+mixed episode 1
+mixed episode 3
+listener type 78
+mixed episode 0
+ mixed listener 0 sw14_119b 2 1 gap -5.9445 n, choices, limits 0 1 unsupported
+mixed episode 1
+mixed episode 3
+mixed episode 7
+ mixed listener 7 sw15_090b 17 1 gap -0.7096 n, choices, limits 1 12 -11.293 +13.418
