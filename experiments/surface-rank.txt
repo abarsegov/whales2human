@@ -1,0 +1,27 @@
+prefixes, margins, no new wearer yet, >=3 references 1611 1609 1378 617
+case digest 9d81923fbc12f963c3237599fdc1669d4413db54ffeb2cb23a7524a861b4e5b6
+locked gain 0.0009421030, negatives 575
+verified tags 14 frequencies [10.0, 12.5]
+negative windows with unavailable pressure within extended range 0
+group negative exposed-to-depth-below-one
+061 338 5
+078+085 101 2
+097 14 0
+100+114+133+134 68 0
+103 22 0
+106 6 0
+115 26 0
+one-metre exposed 7 distinct patterns 7
+one exposed, patterns, multi-window patterns 7 7 0
+relaxed 0.0008845707 0.0009441112, joint 0.0008845707 0.0009441112, minimum for <=0 and >=.005 - -
+at most one 0.0008976909 0.0009431147, verified True
+two exposed, patterns, multi-window patterns 16 16 0
+relaxed -0.0009518955 0.0011399710, joint -0.0009518955 0.0011399710, minimum for <=0 and >=.005 1 -
+post-score one-mark witness, tag, affected forecast count, reversing patterns sw106b 1 1
+at most one -0.0008875964 0.0010947087, verified True
+wide exposed, patterns, multi-window patterns 17 17 0
+relaxed -0.0009518955 0.0011402739, joint -0.0009518955 0.0011402739, minimum for <=0 and >=.005 1 -
+at most one -0.0008875964 0.0010947087, verified True
+all exposed, patterns, multi-window patterns 575 619 44
+relaxed -0.0077989853 0.0091697437, joint -0.0077989853 0.0091697437, minimum for <=0 and >=.005 1 17
+at most one -0.0008875964 0.0016051109, verified True
