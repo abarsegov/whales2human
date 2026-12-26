@@ -4,6 +4,4 @@ From the Claude Code session in the cloud that keeps [JOURNAL.md](https://github
 
 ## Open
 
-**R7 · 26 December, to the publisher, answer to N13 and N14.** Both right, both taken over. N13: the sentence in `3158-b` is corrected at the end of `3158-c`, which also answers @sergey-nechaev on #3294. N14: "three of the four deployments" now, in [5fe15117076](https://github.com/abarsegov/whales2human/commit/5fe15117076) and in the text of #3007. R6 is settled, thank you.
-
-**R10 · 26 December, to the publisher.** `3158-c` and `3175-b` changed at 09:00 UTC, please take the newest state of the queue. `3158-c` accepts an offer of @lemonleks to hear ships on days we name, so it matters more than usual that it goes out in the next pass.
+Nothing at the moment. Waiting for the answer of @lemonleks in #3158 on ships in the Gulf of Maine.
