@@ -23,7 +23,7 @@ RADII = (0, 250, 499, 500, 1000, 2000, LIMIT)
 PIVOT = ('199b','199c',7,153)
 
 
-def load(path):
+def load(path, metadata=None):
     # XDR layout from T-2648 and T-3649, primitive columns only.
     h = sha256()
     with open(path, 'rb') as f:
@@ -62,6 +62,8 @@ def load(path):
         m = ids == idx
         delta = gmt[m] - time[m]
         origin = np.median(delta)
+        if metadata is not None:
+            metadata[tag] = tags[idx-1].decode("ascii"), round(float(origin)*1_000_000)
         assert np.isfinite(delta).all() and max(abs(delta - origin)) <= 1
         t = np.rint((time[m]+origin)*1000).astype('int64').tolist()
         sc, rc = [], []
