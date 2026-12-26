@@ -1,27 +1,27 @@
 -- one whale taken for two because of a wrong distance
-the first whale can be another one of the second recording, heard beside the second: +0.14 (-0.13 to +0.38), 401 pairs on 40 dates in 28 stretches worth 15.3
-the second whale can be another one of the first recording, heard beside the first: +0.09 (-0.15 to +0.31), 410 pairs on 40 dates in 30 stretches worth 15.7
-either of the two: +0.12 (-0.14 to +0.34), 582 pairs on 45 dates in 32 stretches worth 16.8
-neither: +0.36 (+0.17 to +0.53), 343 pairs on 56 dates in 44 stretches worth 25.2
-share of our pairs that would have to be one whale to make all of it, if one whale is as alike as the rest (+0.35): 67%, or as +0.45, the most in any part of the rest: 52%
-  if 1.4% of all pairs of one whale got such a wrong distance, and all of the rest are one whale, 43 of our 925 pairs are, and the others have +0.22
-  if 5.0% of all pairs of one whale got such a wrong distance, and all of the rest are one whale, 160 of our 925 pairs are, and the others have +0.19
-  if 10.0% of all pairs of one whale got such a wrong distance, and all of the rest are one whale, 338 of our 925 pairs are, and the others have +0.11
+the first whale can be another one of the second recording, heard beside the second: +0.14 (-0.13 to +0.39), 399 pairs on 40 dates in 28 stretches worth 15.3
+the second whale can be another one of the first recording, heard beside the first: +0.11 (-0.13 to +0.34), 408 pairs on 40 dates in 30 stretches worth 15.7
+either of the two: +0.13 (-0.12 to +0.36), 581 pairs on 45 dates in 32 stretches worth 17.0
+neither: +0.37 (+0.19 to +0.55), 333 pairs on 54 dates in 42 stretches worth 24.2
+share of our pairs that would have to be one whale to make all of it, if one whale is as alike as the rest (+0.34): 69%, or as +0.45, the most in any part of the rest: 53%
+  if 1.4% of all pairs of one whale got such a wrong distance, and all of the rest are one whale, 43 of our 914 pairs are, and the others have +0.23
+  if 5.0% of all pairs of one whale got such a wrong distance, and all of the rest are one whale, 161 of our 914 pairs are, and the others have +0.19
+  if 10.0% of all pairs of one whale got such a wrong distance, and all of the rest are one whale, 340 of our 914 pairs are, and the others have +0.11
 -- a recorder that turns
-less than 90 degrees apart: +0.31 (+0.14 to +0.48), 507 pairs on 58 dates in 41 stretches worth 24.9
+less than 90 degrees apart: +0.32 (+0.16 to +0.50), 496 pairs on 58 dates in 41 stretches worth 24.6
 more than 90 degrees apart: +0.13 (-0.17 to +0.40), 417 pairs on 33 dates in 26 stretches worth 13.5
-the two added, 0 for a turn: +0.43 (+0.04 to +0.81)
+the two added, 0 for a turn: +0.45 (+0.06 to +0.83)
   the same for whales heard together: +0.58 (-0.05 to +1.14)
-  the same for both kinds of pairs: +0.50 (+0.13 to +0.87)
+  the same for both kinds of pairs: +0.51 (+0.14 to +0.88)
 -- the older look, by which whale is ahead
-too far apart to be one, the later one is ahead: +0.27 (+0.06 to +0.47), 490 pairs on 59 dates in 43 stretches worth 23.0
-too far apart to be one, the later one is behind: +0.16 (-0.05 to +0.37), 417 pairs on 53 dates in 39 stretches worth 23.1
-can be one whale, the later one is ahead: +0.44 (+0.34 to +0.54), 1916 pairs on 93 dates in 63 stretches worth 30.7
-can be one whale, the later one is behind: +0.11 (-0.04 to +0.27), 1078 pairs on 77 dates in 50 stretches worth 22.3
+too far apart to be one, the later one is ahead: +0.27 (+0.06 to +0.47), 487 pairs on 59 dates in 43 stretches worth 23.0
+too far apart to be one, the later one is behind: +0.18 (-0.03 to +0.39), 410 pairs on 53 dates in 39 stretches worth 23.0
+can be one whale, the later one is ahead: +0.44 (+0.34 to +0.54), 1919 pairs on 93 dates in 63 stretches worth 30.7
+can be one whale, the later one is behind: +0.10 (-0.05 to +0.26), 1085 pairs on 77 dates in 50 stretches worth 22.5
 -- how long does it last
-0.2 to 0.35 hours, too far apart: +0.23 (+0.02 to +0.46), 387 pairs on 58 dates in 42 stretches worth 23.0
+0.2 to 0.35 hours, too far apart: +0.24 (+0.02 to +0.46), 384 pairs on 58 dates in 42 stretches worth 23.0
 0.35 to 0.5 hours, too far apart: +0.27 (+0.03 to +0.48), 208 pairs on 50 dates in 34 stretches worth 22.4
-0.5 to 0.75 hours, too far apart: +0.16 (-0.11 to +0.41), 231 pairs on 42 dates in 31 stretches worth 19.8
-0.75 to 1.5 hours, too far apart: +0.07 (-0.25 to +0.44), 99 pairs on 31 dates in 27 stretches worth 15.7
+0.5 to 0.75 hours, too far apart: +0.15 (-0.12 to +0.41), 224 pairs on 42 dates in 31 stretches worth 19.2
+0.75 to 1.5 hours, too far apart: +0.09 (-0.23 to +0.45), 98 pairs on 31 dates in 27 stretches worth 15.5
 hours between the two: middle 0.36, nine in ten up to 0.95
 kilometres between the two by their distances: middle 8.1, nine in ten from 4.1

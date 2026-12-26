@@ -2,7 +2,7 @@
 two whales by their spacing: 634 pairs on 47 dates, stretches worth 16.1, 85 km inside 80, Jordan Basin 554
 one whale: 305 pairs on 45 dates, stretches worth 21.9, 85 km inside 65, Jordan Basin 240
 cannot say: 3241 pairs on 109 dates, stretches worth 32.8, 85 km inside 896, Jordan Basin 2345
-too far apart to be one whale: 9 pairs of one spacing, 161 of two, 5% one
+too far apart to be one whale: 9 pairs of one spacing, 159 of two, 5% one
   of these, no other whale can be the first or the second one: 6 pairs of one spacing, 50 of two, 11% one
-can be one whale by place: 296 pairs of one spacing, 458 of two, 39% one
+can be one whale by place: 296 pairs of one spacing, 460 of two, 39% one
 heard together, so surely two: 5 pairs of one spacing, 76 of two, 6% one
