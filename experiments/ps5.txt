@@ -1,0 +1,14 @@
+selection {'linked': 123, 'no prior': 21, 'spacing': 34}
+n longer W T L 68 37 21 31 16 errors 0.189543835659028 0.19546361022848996
+1482 change ms A B 3.1582999999999473 3.209100000000076 gain and contribution -0.11150901833419252 -0.012389890926021392
+078a 078c cutoffs 3 states 1 full [3, 2, 2] nominal [3, 2, 2] symmetric differences [0, 0, 0]
+078c 078a cutoffs 3 states 1 full [3, 2, 1] nominal [3, 2, 1] symmetric differences [0, 0, 0]
+090a 090b cutoffs 17 states 1 full [63, 53, 37] nominal [63, 53, 37] symmetric differences [0, 0, 0]
+090b 090a cutoffs 13 states 1 full [9, 6, 4] nominal [9, 6, 4] symmetric differences [0, 0, 0]
+091a 091b cutoffs 8 states 1 full [24, 21, 13] nominal [23, 21, 13] symmetric differences [3, 2, 8]
+091b 091a cutoffs 9 states 1 full [21, 18, 11] nominal [22, 19, 12] symmetric differences [1, 1, 1]
+full accepted 68 longer 37 1482 True errors and gain 0.189543835659028 0.19546361022849 -0.005919774569461994
+prefix accepted 69 longer 37 1482 True errors and gain 0.19537011390483391 0.20568263251021723 -0.01031251860538332
+stage 1 lost added 1 2 changed prior or flag 0 flag flips 0
+stage 2 lost added 4 5 changed prior or flag 0 flag flips 0
+distinct accepted states 1 gain range -0.01031251860538332 -0.01031251860538332 1482 always True
