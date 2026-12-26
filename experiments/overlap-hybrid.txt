@@ -1,0 +1,7 @@
+OO-10 exact binary and relaxed multirole cells
+dev binary n, multirole n, upper bound on mutable rows 363 657 172
+  G outer bounds +0.282422 +1.032832
+later binary n, multirole n, upper bound on mutable rows 134 73 36
+  G outer bounds +0.385861 +1.052076
+may binary n, multirole n, upper bound on mutable rows 147 0 19
+  G outer bounds +0.395275 +1.008604

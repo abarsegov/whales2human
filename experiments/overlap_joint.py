@@ -92,12 +92,13 @@ def run(data):
     return tally,lo,hi
 
 
-print('OO-09 joint order-only outer relaxation, closed boundaries')
-for label in ['dev','later','may']:
-    row = run(oo['panel'][label])
-    t = row[0]
-    assert (t['n'],t['active'],t['single']) == dict(dev=(1020,69,119),later=(207,30,27),may=(147,13,25))[label]
-    print(label,'active units, binary units, rows, binary rows, LP checks',
-          *(t[k] for k in ['active','binary','n','binary rows','opts']))
-    print('  one-role either, relaxed X, Y, either', *(t[k] for k in ['single','x','y','either']))
-    fixed.envelope([row])
+if __name__ == '__main__':
+    print('OO-09 joint order-only outer relaxation, closed boundaries')
+    for label in ['dev','later','may']:
+        row = run(oo['panel'][label])
+        t = row[0]
+        assert (t['n'],t['active'],t['single']) == dict(dev=(1020,69,119),later=(207,30,27),may=(147,13,25))[label]
+        print(label,'active units, binary units, rows, binary rows, LP checks',
+              *(t[k] for k in ['active','binary','n','binary rows','opts']))
+        print('  one-role either, relaxed X, Y, either', *(t[k] for k in ['single','x','y','either']))
+        fixed.envelope([row])
