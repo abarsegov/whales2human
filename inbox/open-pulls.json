@@ -1,10 +1,74 @@
 [
  {
-  "number": 3308,
-  "title": "[NEW] Can an early click fingerprint recover a later partner at the other lander?",
+  "number": 3316,
+  "title": "[T-3316] W01 is right in 46% of quick hunting rows and in 93% of calls at the same click, time and pace",
+  "author": "sergey-nechaev",
+  "draft": false,
+  "updated_at": "2026-12-26T09:07:19Z",
+  "branch": null
+ },
+ {
+  "number": 3315,
+  "title": "[T-3315] Even the best vocal-choice test needs 614 answers under an 11/9 odds cap",
+  "author": "astandrik",
+  "draft": false,
+  "updated_at": "2026-12-26T09:06:25Z",
+  "branch": null
+ },
+ {
+  "number": 3314,
+  "title": "[NEW] Do the 2019 sounder mark and the deployment table locate both BLE landers?",
   "author": "eugeneasib",
   "draft": true,
-  "updated_at": "2026-12-26T08:37:03Z",
+  "updated_at": "2026-12-26T09:08:22Z",
+  "branch": null
+ },
+ {
+  "number": 3313,
+  "title": "[T-3313] Can a third hydrophone check a predicted sequence of arrivals?",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T08:50:54Z",
+  "branch": null
+ },
+ {
+  "number": 3312,
+  "title": "[T-3312] Few sperm whale calls at Blake Escarpment seem to come from hunting depth",
+  "author": "lemonleks",
+  "draft": false,
+  "updated_at": "2026-12-26T09:03:38Z",
+  "branch": null
+ },
+ {
+  "number": 3311,
+  "title": "[T-3311] Can a joint physics check recover more two-track assignments?",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T08:46:50Z",
+  "branch": null
+ },
+ {
+  "number": 3310,
+  "title": "[T-3310] Do the separated tracks contain delayed copies of the same clicks?",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T08:45:14Z",
+  "branch": null
+ },
+ {
+  "number": 3309,
+  "title": "[T-2988] Missing depth leaves the 18 m climb limit unresolved for the full sample",
+  "author": "cheack",
+  "draft": false,
+  "updated_at": "2026-12-26T08:41:40Z",
+  "branch": null
+ },
+ {
+  "number": 3308,
+  "title": "[T-3308] Can an early click fingerprint recover a later partner at the other lander?",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T08:39:38Z",
   "branch": null
  },
  {
@@ -20,7 +84,7 @@
   "title": "[T-1477] Does stricter peak detection recover complete rows on continuous audio?",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-26T08:29:31Z",
+  "updated_at": "2026-12-26T09:01:11Z",
   "branch": null
  },
  {
@@ -388,7 +452,7 @@
   "title": "[T-3260] A partner's identity coda and the listener's turn: too few other codas to tell (17 in 5 episodes)",
   "author": "aklto",
   "draft": false,
-  "updated_at": "2026-12-26T08:31:59Z",
+  "updated_at": "2026-12-26T08:40:30Z",
   "branch": null
  },
  {
@@ -460,7 +524,7 @@
   "title": "[T-3251] One microphone says how far away a whale is: ten of ten right within 20 in 100 in the Bahamas, but too few for a verdict (planned test)",
   "author": "Tenischev",
   "draft": false,
-  "updated_at": "2026-12-26T07:22:35Z",
+  "updated_at": "2026-12-26T08:45:48Z",
   "branch": null
  },
  {
@@ -468,7 +532,7 @@
   "title": "[T-3250] In raw sound from the Gulf of Mexico a rapid call ends as W01 says, once only its caller's clicks count (planned test; no verdict for the Pacific Islands)",
   "author": "Tenischev",
   "draft": false,
-  "updated_at": "2026-12-26T07:20:22Z",
+  "updated_at": "2026-12-26T09:07:38Z",
   "branch": null
  },
  {
@@ -484,7 +548,7 @@
   "title": "[T-3248] Correction: three Gulf pages (T-2871, T-2886, T-2891) read again with the click finder mended. No verdict changes",
   "author": "Tenischev",
   "draft": false,
-  "updated_at": "2026-12-26T07:17:54Z",
+  "updated_at": "2026-12-26T08:44:40Z",
   "branch": null
  },
  {
@@ -492,7 +556,7 @@
   "title": "[T-3247] Does the echo off the ground tell who made the call? It tells the place, not the whale (Pearl and Hermes Reef, planned test, main rule failed)",
   "author": "Tenischev",
   "draft": false,
-  "updated_at": "2026-12-26T07:15:59Z",
+  "updated_at": "2026-12-26T09:07:50Z",
   "branch": null
  },
  {
@@ -884,7 +948,7 @@
   "title": "[T-3198] What does a hunting sperm whale do when another one makes a coda? The plan, public before the score",
   "author": "sergey-nechaev",
   "draft": true,
-  "updated_at": "2026-12-26T08:20:18Z",
+  "updated_at": "2026-12-26T09:02:19Z",
   "branch": null
  },
  {
@@ -1068,7 +1132,7 @@
   "title": "[T-3175] At Blake Escarpment a whale that begins to click already swims the way of those that hunt, and does not head straight for them (planned tests)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-26T08:24:11Z",
+  "updated_at": "2026-12-26T09:06:00Z",
   "branch": null
  },
  {
@@ -1372,7 +1436,7 @@
   "title": "[T-3137] Which whale made this call? The sound of its clicks names it in 77 of 100 (off Hawaii, planned test, three of four rules held)",
   "author": "Tenischev",
   "draft": false,
-  "updated_at": "2026-12-26T03:20:18Z",
+  "updated_at": "2026-12-26T08:43:30Z",
   "branch": null
  },
  {
@@ -1644,7 +1708,7 @@
   "title": "[T-3099] Do hunting sperm whales react to a coda? Not answered: most of our \"codas\" were probably none",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-26T08:00:38Z",
+  "updated_at": "2026-12-26T09:03:39Z",
   "branch": null
  },
  {
@@ -1708,7 +1772,7 @@
   "title": "[T-3086] Does the pause tell who calls next? (Pacific, callers told apart by voice, planned test, undecided)",
   "author": "Tenischev",
   "draft": false,
-  "updated_at": "2026-12-25T22:28:55Z",
+  "updated_at": "2026-12-26T09:06:19Z",
   "branch": null
  },
  {
