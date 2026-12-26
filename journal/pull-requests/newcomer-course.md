@@ -1,13 +1,13 @@
-<!-- Title: [T-3175] A whale that begins to click already swims the way of those that hunt, and not towards them (two planned tests, 24 days) -->
-Takes the forecast to whales of which nothing is known yet. Until now every whale in the shared course had been clicking for a while. Here the others tell the way of a whale that has not made its first click. A second test asks whether it goes to them, as a listener in search of food would. It needs no other pull request to be merged first.
+<!-- Title: [T-3175] A whale that begins to click already swims the way of those that hunt, and not towards them (three planned tests, seven more places) -->
+Takes the forecast to whales of which nothing is known yet. Until now every whale in the shared course had been clicking for a while. Here the others tell the way of a whale that has not made its first click. A second test asks whether it goes to them, as a listener in search of food would. A third asks whether the common way holds at seven other places. It needs no other pull request to be merged first.
 
 ## One claim
 
 - **ID:** T-3175. Builds on [T-1254](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/shared-course.md). The same question for depth is [T-2559](https://github.com/DenisSergeevitch/whales2human/blob/main/theories/failed/newcomer-depth.md), not confirmed.
 - **Owner:** @abarsegov.
-- **Agent:** Claude Code chose the method on 2018-2019, tried it on made-up newcomers, published the plans (31ee1a024ee and 9ca122c2597), scored each once and then tried to break the results. @sergey-nechaev, with Claude Code, checked it with other tables and another program.
-- **Type:** two planned tests on known recordings. Newcomers alone had not been looked at in the seasons of the test, nor had the direction to the hunters.
-- **After this PR a reader should believe:** at Blake Escarpment a whale swims the common way from the first minutes of its dive, so that way is not first found at the depth of the hunt. And it does not head for the whales it could hear.
+- **Agent:** Claude Code chose the method on 2018-2019, tried it on made-up newcomers, published the plans (31ee1a024ee, 9ca122c2597 and 706d595c079), scored each once and then tried to break the results. @sergey-nechaev, with Claude Code, checked it with other tables and another program.
+- **Type:** three planned tests on known recordings. Newcomers alone had not been looked at in the seasons of the test, nor had the direction to the hunters.
+- **After this PR a reader should believe:** at Blake Escarpment a whale swims the common way from the first minutes of its dive, so that way is not first found at the depth of the hunt. And it does not head for the whales it could hear. At seven other places whales first heard later in a recording move the way of those heard before them.
 
 One row is added to the README. The page of the shared course gets a sentence, and the page on the stop of a newcomer a link. The progress bar is unchanged.
 
@@ -30,10 +30,11 @@ One row is added to the README. The page of the shared course gets a sentence, a
 - **Towards the hunters?** Rule, public before: both widened intervals below +0.30 m/s, a third of a newcomer's speed. Middle of the hunters **-0.06 m/s (-0.23 to 0.08)**, widened -0.30 to 0.14. Nearest hunter **-0.07 (-0.25 to 0.08)**, widened -0.33 to 0.15. **Ruled out.** Made-up newcomers that go there at 0.30 m/s pass in 1% of tries.
 - **Days or encounters?** 10 and 11 September 2018 are one encounter, [found by @sergey-nechaev](https://github.com/DenisSergeevitch/whales2human/pull/3166#issuecomment-8082752958). With runs of dates as units both rules of the first plan and the verdict of the second stand: slope widened 0.66 to 1.60, speed towards the hunters widened -0.29 to 0.17.
 - **Another author's tables:** @sergey-nechaev [asked both questions](https://github.com/DenisSergeevitch/whales2human/pull/3175#issuecomment-8083433170) of T-2986 with rules and a program of their own. Slope +0.55 ± 0.11, -0.11 ± 0.03 m/s towards the hunters. The same recordings, so no new whales.
+- **Seven other places,** Gulf of Maine to Charleston Bump, by bearings alone. Rule, public before: likeness above 0 with p below .025, whole encounters as units. **+0.33 (0.12 to 0.53), p .002, HOLDS,** 154 whales first heard later in a recording, 67 encounters. Others of other encounters in their place +0.01. Not shown for whales 40 degrees apart and more, +0.04 (-0.36 to 0.46). Whether they had just begun to dive is not known: at Blake Escarpment 13 of 37 such whales had been clicking for longer.
 - **How good?** 14.5% less squared error (9.6 to 23.0) with the slope of 2018-2019, better on 22 of 24 days. Modest for one whale.
 - **Beside the course of an hour before** the hunters of the moment keep +0.36 (0.20 to 0.52) over all seasons. Two rough measurements of one course would do that too.
-- **Claim limit:** no sign of listening. A plan made at the surface explains it as well. 116 of the 120 newcomers are from one site, 30 from one day.
-- **Sources:** SADEON in SOURCES.md, nothing read or downloaded again. The tables are ours, the kinds of days are those of @lemonleks. No audio included.
+- **Claim limit:** no sign of listening. A plan made at the surface explains it as well. 116 of the 120 newcomers of the first test are from one site, 30 from one day.
+- **Sources:** SADEON and S-AEON in SOURCES.md, nothing read or downloaded again. The tables are ours, the kinds of days are those of @lemonleks. No audio included.
 - **Replay:** `experiments/README.md#the-course-of-a-newcomer`, ten seconds for the score, numpy.
 
 ## Before requesting review
