@@ -1882,3 +1882,7 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
   - What it changes: the common way is there from the first minutes of a dive. Food first met at depth cannot be what turns each whale. A plan made at the surface or an earlier dive stays possible.
   - The expected power was 67% for a slope of 0.45. The real slope was twice that.
   - Mistake to keep in mind: a first look used degrees as radians in one filter and lost some hunters. Found before the counts of the test.
+- **E163, planned test on the same newcomers: do they swim TOWARDS the hunters?** Plan public in 9ca122c2597 (02:49 UTC). A listener in search of food would head for the whales that have found it. Newcomer's velocity on the common way and on the unit vector to the hunters.
+  - 2018-2019: -0.01 m/s (-0.16 to 0.16). **Test: -0.06 (-0.23 to 0.08), widened -0.30 to 0.14, nearest hunter -0.07, widened to 0.15. GOING TO THE HUNTERS AT 0.30 m/s OR MORE IS RULED OUT.** Made-up newcomers that go there at 0.30 m/s pass in 1%.
+  - All seasons -0.03 (-0.15 to 0.08). Distances wrong by 20% would not hide it. Hunters are ahead, beside and behind as often as chance has it.
+  - **What the clicks of others foretell is the way, not a place to go to.** Same pull request as E162, because it is the other half of one question.
