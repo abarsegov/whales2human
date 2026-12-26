@@ -1,0 +1,40 @@
+duplicate map 462 S01 pairs, none with both views retained
+starts cue history complete digest 2453 1913 289 143 b27e483bcb9f
+direction n missing hits expected 1 73 77 20 21.1368
+direction n missing hits expected -1 70 69 17 16.8059
+date cases hits slots distinct maxUse
+106a 0 0 0 0 0
+114b 0 0 0 0 0
+119b 0 0 0 0 0
+061b 124 37 744 207 13
+078a 12 0 72 26 7
+085a 7 0 42 13 6
+090b 0 0 0 0 0
+all 143 37 858 246 13
+scope date largest balance ways slowMin slowMax fastMin fastMax hitMin hitMax hitOnlyMax
+future6 061b 23 11 51399040 6 18 5 17 2 11 14
+future6 078a 3 1 5 1 3 0 2 0 0 0
+future6 085a 2 0 2 2 2 0 0 0 0 0
+future6 all 28 14 513990400 9 23 5 19 2 11 14
+all15 061b 14 7 5152896 4 13 1 10 2 10 11
+all15 078a 2 1 1 1 1 1 1 0 0 0
+all15 085a 1 0 7 0 1 0 1 0 0 0
+all15 all 17 8 36070272 5 15 2 12 2 10 11
+reserve 30 date eligibleSlow completeSlow hitSlow eligibleFast completeFast hitFast
+106a 0 0 0 0 0 0
+114b 0 0 0 0 0 0
+119b 0 0 0 1 0 0
+061b 11 6 2 10 4 1
+078a 2 2 0 0 0 0
+085a 1 0 0 1 1 0
+090b 0 0 0 0 0 0
+all 14 8 2 12 5 1
+reserve 60 date eligibleSlow completeSlow hitSlow eligibleFast completeFast hitFast
+106a 0 0 0 0 0 0
+114b 0 0 0 0 0 0
+119b 0 0 0 1 0 0
+061b 8 4 2 8 3 1
+078a 1 1 0 0 0 0
+085a 0 0 0 1 1 0
+090b 0 0 0 0 0 0
+all 9 5 2 10 4 1
