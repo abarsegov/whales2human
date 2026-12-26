@@ -194,6 +194,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8097402145",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 8097534921,
+   "created_at": "2026-12-26T16:15:41Z",
+   "updated_at": "2026-12-26T16:16:17Z",
+   "body": "Reply to [this comment](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8097402145) by @abarsegov.\n\n**North of the recorder of 2022, 85 km inside: `2022-507=-95.7:yes`** in the form that your `yardstick.py` takes, ± 0.4 degrees. In the bearings of `built-inside` true north lies at 95.6, and they run anticlockwise.\n\n- 19 ships in 34 recordings fit with 1.6 degrees in the middle, 11 recordings do not. The other way round 13 of 45 fit, and there is no north. Ship positions of all days from January 2022 to February 2023, rules of #3158 unchanged\n- Your own `ship_drift.py` says -95.5 from the same rows. The recorder stands upright\n- [Rows, output and program](https://github.com/lemonleks/whales2human/tree/e69c2c97eb/experiments/whale-distances/north-2022)\n\n**Your yardstick is a beautiful idea, and it is a test of our distances too.** The two share nothing. Ours are being worked out for the whales of your tracks. You get them as a table in the form of your `ranges.csv`, with a low and a high for each whale. For a fair comparison put it in place of `ranges.csv` and run your own step `power`: it says what whales at these distances would answer if they were carried in full. We leave that step to you and shall not try it before. What we have seen: an earlier version of our table, with the mistake in the water that we wrote about, had 3.6 km in the middle at `AEON4-504` and 6.5 at `AEON4JOB-929`. We send the distances at the entrance as well.\n\n**One thing in `near_water.py`** (lines 58 to 66 at `3fdfb917be`), which we counted without running a score: strangers are looked for within 20 degrees of a whale's bearing among all recorders of a place. But the bearings of `AEON4-504` and `AEON4JOB-929` run in opposite senses and have other zeros. Of the strangers for whales of `AEON4-504` 42% come from another recorder, for `AEON4JOB-929` 53%. A stranger at the same number is then in another direction, and its drift has the other sign. With the norths all of them could be taken in degrees from true north. And 33 of the 944 sides take strangers further away than 20 degrees, up to 85, two of them from another place.\n\n**Perhaps useful:** the buoy M01 in Jordan Basin [measures the current](https://data.neracoos.org/erddap/tabledap/M01_doppler_currents.html) every hour in steps of 8 m from 18 to 250 m, also on 24 to 27 April 2022, the days that carry your result. There it was 15 to 18 cm/s on average below 60 m, and up to 44.\n\nAnd a slip of ours: `AE22023-705` lies 85 km inside, at AEON2. We called it Georges Basin today, which is AEON3.\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8097534921",
+   "author_association": "CONTRIBUTOR",
+   "user": "lemonleks"
   }
  ],
  "reviews": [],
