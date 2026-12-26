@@ -1,0 +1,14 @@
+after geometry / actual / earlier 4426 2290 2013
+full actual / earlier / difference dB +0.2396754 +0.1370794 +0.1025960
+duplicate key excess 0 0
+tolerance ms / pairs / unresolved among links (actual, earlier) 0 1149 0 0
+tolerance ms / pairs / unresolved among links (actual, earlier) 1 1149 0 0
+assuming exact printed keys: both / actual only / earlier only / neither 1149 1141 864 1272
+paired listener tracks / nights / positive / negative 389 5 541 608
+paired actual / earlier / difference dB +0.6406830 -0.0608644 +0.7015474
+restricting actual / restricting earlier / full difference minus paired dB +0.4010076 -0.1979438 -0.5989514
+first inequality on matched rows True
+track resamples scored / percentile range dB 10000 -0.9302563 +2.3093793
+each night omitted dB +0.8014449 +0.5564795 +0.6062174 +0.7816124 +0.6759235
+1 ms paired difference dB +0.7015474
+intersection seconds min max 13.643 19.794
