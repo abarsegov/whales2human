@@ -1,0 +1,27 @@
+# Can identical side forecasts conceal an absolute gain for a recipient?
+
+BO · 26 December 2026 UTC · @abarsegov with OpenAI Codex · exploratory identification check, before comparing the alternative forecasts. Same previously studied Norwegian deployments and corrected minutes as [#3425](https://github.com/DenisSergeevitch/whales2human/pull/3425). The [#1286 side identity](https://github.com/storozhukkk/whales2human/blob/fd17b53aa9100777429482b9efef7295d30c30c8/theories/failed/buzz-side.md#could-the-gain-over-c-be-specific-to-the-other-whale) is known, as are the original and corrected forecasts and the [timing stress tests](drift-joint.md). [#3383](https://github.com/DenisSergeevitch/whales2human/pull/3383) moved repeat marks in another forecast. Here we keep the marks and change the information available to each prediction. A gain over both baselines and a calibrated forecast that never uses the other tag's latest flag yet always ties on side would favor absolute updating with that flag.
+
+## BO-01. Reproduction and intervention
+
+Use [AC inputs, splits, checksums and limits](annotation-drift.md#inputs-and-replay), with its pinned source. Fit on 729 paired minutes from deployments 199, 182 and 186. Evaluate 241, 244/245, 255 and 259 separately (1,121 paired windows, seven previously studied deployment groups in all). Require 556 single-positive windows and corrected mean side gains .019961 and .009463 within 1e−6 nats of H and C. Recheck all flag/target rows and raw probabilities against the separate implementation. S160W post-exposure baseline remains as in the parent. S2648R and S160W views stay together. No new holdout. The 241 tags have the strongest sustained proximity evidence. Date blocks and deployment pairs are the units. Their histories overlap and new-animal generalization cannot be assessed.
+
+At each common issue time use five completed minutes and the first boundary depth at the start of the hidden gap. Same nearest matches, no reuse of target rows. The forecast precedes both targets by ≥30 seconds. Replicate the later eligibility losses and test a prefix reconstruction without target and subsequent data. Keep the original assigned wearer separate from any unverified acoustic recipient.
+
+Write x_i for the latest flag on tag i, C_i for its context log odds and q_i for the conditional probability that its partner had a latest flag. C and q have no input x_j for a prediction about i. With b=log(1.5), F_i=C_i+b(x_j−q_i). Compare to
+
+    U_i(K) = C_i + b(K − x_i − q_i)
+
+where K has the same value for both directions and uses neither latest flag. The difference F_i − U_i = b(x_i + x_j − K) is the same on both tags. Their side probabilities are therefore identical. Verify that equality and mask each of the two latest flags in turn at every test opportunity, updating its own recent sum and the partner's prefix correctly. Require a change of ±b for F on the opposite tag, and zero there for each U, H and C, to 1e−9.
+
+## BO-02. Absolute forecast
+
+The primary alternative is U with **predicted total** K. Predict each tag's latest mark from training-only ridge logistic regression (same scaling, objective and penalty as C), taking C's complete feature vector without own latest flag and replacing its five-minute sum by the preceding four. Partner history already excludes the latest flag. Sum the two probabilities. Non-mark measurements as of issue stay. Also report the original U(1) and the best hindsight constant K per test pair (unrestricted intercept chosen to match the total observed count, a diagnostic lower bound on loss among constants). Do not select among alternatives using test scores.
+
+Score both recipients on **all** windows, each tag alone with Bernoulli log loss. Report each tag and pair, pair-equal primary, row-weighted, every pair deletion and 256 ordered pair resamples. Report mean paired loss as the sum of the two marginal losses under the working independence model. Decompose the gain over each U by the number of positive tags in the latest minute and by the target count. Verify that count loss accounts for the entire paired difference. Report relative to H and C as safeguards, and test U(1) equality when just one cue is present.
+
+Require a mean gain of ≥.002 nats per tag-window over **each** of H, C and U(predicted total), all three comparisons positive on at least three of the same four pairs, positive on 241, positive after every pair omission and for at least six of eight individual tags simultaneously. No best-direction selection. Failure defeats this specific forecast. The historical fit, side scores and choice of update have been examined before.
+
+## BO-03. Challenge and stopping
+
+Repeat the three main contrasts on the original flags and under both ±15 s matching changes with the same fit. Require positive average gain for each alternative against each rival for stability. Select disjoint blocks by earliest first within each pair, retaining only matches whose two seven-minute windows (both histories, gaps and targets) reuse no minute from a retained window on that tag. Report support and require positive gains there too. With fewer than ten retained per pair call that comparison unresolved. Reproduce from archived code. This is an identification and sensitivity analysis of existing columns. Nearness, direct arrival, a shared prey field, ongoing activity within bins and unobserved state remain unresolved. No estimate of field power, negative biological inference, new PR or automatic additional post.
