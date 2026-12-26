@@ -1,0 +1,2 @@
+85 km inside: 1034 whales on 165 dates in 77 stretches, worth 12.6 equal ones, by recorder {'AE22023-705': 183, 'AEON2-507': 352, 'AEON2ECS-507': 499}. Tide across the line of sight 0.17 m/s in the mean, distance in the middle 7.1 km
+Jordan Basin: 1083 whales on 111 dates in 62 stretches, worth 13.8 equal ones, by recorder {'AEON4-504': 625, 'AEON4JOB-929': 458}. Tide across the line of sight 0.13 m/s in the mean, distance in the middle 4.5 km
