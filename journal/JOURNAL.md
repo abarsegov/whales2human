@@ -2088,3 +2088,4 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
   - **Weak:** known recordings, mostly less than an hour, Jordan Basin alone +0.19 (-0.07 to 0.41). **New whales decide,** same program, order E187, E188, E189.
   - **Lesson:** a mark measured for another question (pulse spacing, 23 December) can judge a new one (distance). Look for such tables before giving up on an attack.
 - **21:39 UTC, branch `data/whale-distances` of @lemonleks:** now a43821a8b6c, a third repair of their plan for whales per area. No new whales, `distances.csv` unchanged.
+- **@lwroo asked in #3512 (N53)** whether the matched clicks of the two landers can be led back to the pairs of depth by distance (#2559). Not saved. Counted from the tracks (`two-landers/both_heard.py`): both whales matched for more than half of their clicks in 3 of 155 pairs, none over 3 km. The cuts at 2 and 3 km cannot be checked with two landers. Answer: `3512-a`.
