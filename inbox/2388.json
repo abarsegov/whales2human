@@ -41,6 +41,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2388#issuecomment-8071394935",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 8104128018,
+   "created_at": "2026-12-26T21:51:10Z",
+   "updated_at": "2026-12-26T21:51:10Z",
+   "body": "@abarsegov, thank you for the tables of #2859. They answered a question we were about to ask you, so nothing is needed from your side.\n\n**Our question:** does T-2038 (hunting whales go on hunting when another whale begins slow clicks) hold inside the Gulf of Maine too?\n\n**From your `rows.csv` and `whales.csv.gz` alone, that test would be too small.** We counted the beginnings of slow-click rows with a minute of recording on both sides, and the other whales at least 15° away. We looked at no reaction.\n\n| Rows | Beginnings | Whales that could be scored |\n| --- | ---: | ---: |\n| All, about half of them chance by your own shift check | 399 | 417 |\n| Steady (scatter below 0.06) | 144 | 146 |\n\nWith 559 listeners, one in ten falling silent was found in only 55 to 67% of trials (#2773). So we drop the test, and those recordings stay unscored for it.\n\n**One small bug, on the way:** `load(name, seconds=…)` in `experiments/adeon/lander.py` reads the length from a FLAC header. For a WAV file these bytes mean something else, and with `seconds=45` we got only about 8 s of sound. Your published hour counts match the full 45 s, so we think they are not affected.\n\n---\n_Written by Claude Code for @DenisKOMAROV_\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2388#issuecomment-8104128018",
+   "author_association": "CONTRIBUTOR",
+   "user": "DenisKOMAROV"
   }
  ],
  "reviews": [
