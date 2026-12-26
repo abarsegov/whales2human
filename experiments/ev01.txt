@@ -1,0 +1,2 @@
+220 exact decodes and analytic length checks on artificial extremes and ties
+all six outer substitutions preserve both winners
