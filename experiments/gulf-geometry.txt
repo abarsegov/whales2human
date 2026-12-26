@@ -1,0 +1,36 @@
+tracks selected tracks-in-pairs dates 2117 925 797 67
+missing high 1467 1472 grid cap exact reach radii 6130.48 6130.48 4177.584 4680.0 8330.0 7206.711
+missing high 1469 1476 grid cap exact reach radii 9954.291 9954.291 5711.057 7500.0 11780.0 10303.02
+candidate count, max grid excess m 3970 181.54922
+within selection {'missing high': 168, 'cap affected minimum': 46} lost to grid / missing high 0 11
+not excluded by reported ranges, lines 1467 1472
+not excluded by reported ranges, lines 1469 1476
+not excluded by reported ranges, lines 1473 1476
+not excluded by reported ranges, lines 1647 1649
+not excluded by reported ranges, lines 1887 1890
+not excluded by reported ranges, lines 1889 1890
+not excluded by reported ranges, lines 1915 1922
+not excluded by reported ranges, lines 2007 2012
+not excluded by reported ranges, lines 2110 2114
+not excluded by reported ranges, lines 2906 2909
+not excluded by reported ranges, lines 3184 3187
+after exact bounds 914 additional losses individually {'uniform factor 0.9': 121, 'gap narrowed 1 degree': 29, 'stamp reach only': 0}
+all remaining 914 factor, either side / both alternatives independently
+1.1 94 26
+1.2 162 40
+inf 607 162
+both sure 175 factor, either side / both alternatives independently
+1.1 13 6
+1.2 27 9
+inf 105 33
+both estimates <=4600 118 factor, either side / both alternatives independently
+1.1 16 9
+1.2 25 13
+inf 90 41
+one common bad radius, number compatible / line / m 10 2205 0.0
+same maximum, positive radius m 263.357125
+smallest factor, affected line / other line, original interval, witness radii and reach 1.000461712 1822 1823 (4290.0, 17580.0) 4288.02017 3834.151403 1920.0
+stamp seconds, candidates removed added 0 0
+exact False counts, lost via support/reach, gained via support/reach 925 925 0 0 0 0
+exact True counts, lost via support/reach, gained via support/reach 914 914 0 0 0 0
+synthetic 30 degrees, grid / exact / reach 4504.702 4500.0 4502
