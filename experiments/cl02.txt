@@ -1,0 +1,34 @@
+negative 401 +0.29235714 stability 0.995062 failed noncollapse,recurring,support
+negative 402 +0.21897246 stability 0.989771 failed noncollapse,recurring,support
+negative 403 +0.32703867 stability 0.972427 failed cues,noncollapse,recurring,support
+negative 404 +0.26831458 stability 0.985335 failed cues,noncollapse,recurring,support
+negative 405 +0.34822186 stability 1.0 failed noncollapse,recurring,support
+negative 406 +0.18813036 stability 0.802383 failed cues,noncollapse,recurring,support
+negative 407 +0.26562878 stability 0.974766 failed noncollapse,recurring,support
+negative 408 +0.30937786 stability 0.981188 failed noncollapse,recurring,support
+negative 409 +0.22376216 stability 0.854029 failed cues,noncollapse,recurring,support
+negative 410 +0.27713495 stability 0.991047 failed cues,noncollapse,recurring,support
+negative 411 +0.28874515 stability 0.947924 failed cues,noncollapse,recurring,support
+negative 412 +0.35888754 stability 0.957284 failed noncollapse,recurring,support
+negative 413 +0.37118466 stability 0.987776 failed cues,noncollapse,recurring,support
+negative 414 +0.23424602 stability 0.950682 failed cues,noncollapse,recurring,support
+negative 415 +0.23582566 stability 0.923044 failed cues,noncollapse,recurring,support
+negative 416 +0.29052393 stability 0.973376 failed noncollapse,recurring,support
+negative 417 +0.28324779 stability 0.938293 failed cues,noncollapse,recurring,support
+negative 418 +0.24995043 stability 0.935925 failed cues,noncollapse,recurring
+negative 419 +0.31748453 stability 0.981084 failed cues,noncollapse,recurring,support
+negative min median max +0.188130361 +0.283247788 +0.371184655
+negative all structural checks 0
+positive 501 +0.37274691 stability 0.908426 failed noncollapse,recurring,support
+positive 502 +0.27805901 stability 0.872126 failed noncollapse,recurring
+positive 503 +0.32854787 stability 0.982034 failed noncollapse,recurring
+positive 504 +0.30146403 stability 0.866413 failed noncollapse,recurring
+positive 505 +0.27111590 stability 0.860685 failed cues,noncollapse,recurring
+positive 506 +0.22300226 stability 0.850138 failed noncollapse,recurring,support
+positive 507 +0.20954554 stability 0.856512 failed noncollapse,recurring
+positive 508 +0.19872932 stability 0.733535 failed recurring,stability
+positive 509 +0.34337637 stability 0.973839 failed noncollapse,recurring
+positive 510 +0.39693473 stability 0.942822 failed noncollapse,recurring,support
+positive min median max +0.198729318 +0.289761522 +0.396934732
+positive all structural checks 0
+above largest negative 2 sensitive False
