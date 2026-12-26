@@ -11,7 +11,7 @@ LENGTH = {"amar384": .4914, "amar509": .4924, "amar679": .4779, "amar705": .4920
 SEP = np.cos(np.deg2rad(20))
 
 
-def candidates(name, track, x):
+def candidates(name, track, x, width=4):
     stamps = np.rint(track[:, 0]*FS).astype(int)
     marks = track[:, -1].astype(int)
     angles = track[:, 1:4]
@@ -24,9 +24,9 @@ def candidates(name, track, x):
     out, counts = [], Counter()
     for label in sorted(set(marks)-{-1}):
         ii = np.flatnonzero(marks == label)
-        if len(ii) < 4:
+        if len(ii) < width:
             continue
-        for ids in np.lib.stride_tricks.sliding_window_view(ii, 4):
+        for ids in np.lib.stride_tricks.sliding_window_view(ii, width):
             t = stamps[ids]
             dt = np.diff(t)
             if min(dt) < 4000 or max(dt) > 32000:
@@ -36,7 +36,7 @@ def candidates(name, track, x):
             if min(u@u[1]) < np.cos(np.deg2rad(8)):
                 counts["direction"] += 1
                 continue
-            if t[0] < 2240 or t[-1] > len(x)-2240:
+            if t[0] < 2240 or t[-1] > len(x)-2240 or (width == 3 and t[2]+32000 > len(x)):
                 counts["edge"] += 1
                 continue
             if not clear[ids].all():

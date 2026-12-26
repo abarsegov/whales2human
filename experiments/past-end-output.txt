@@ -1,0 +1,66 @@
+=== pf11 ===
+site dev date eligibleTriples beforeGap continuing matched
+BLE amar384 2018-11-29 323 24 299 6
+BLE amar384 2018-12-18 373 2 301 2
+BLE amar384 2019-01-30 306 8 297 0
+BLE amar384 2019-02-21 0 0 0 0
+BLE amar384 2019-08-26 365 7 276 6
+BLE amar384 2019-10-15 122 2 91 2
+BLE amar705 2019-10-30 734 13 662 9
+BLE amar705 2019-11-05 590 11 535 8
+BLE amar705 2020-04-14 918 20 892 11
+BLE amar705 2020-06-08 223 9 164 4
+BLE amar705 2020-06-15 616 7 599 7
+BLE amar705 2020-08-16 12 2 10 0
+BLE amar705 2020-10-24 0 0 0 0
+SAV amar509 2019-04-17 670 10 640 6
+SAV amar509 2019-04-30 429 6 406 6
+SAV amar509 2019-05-01 120 7 75 5
+SAV amar509 2019-06-07 292 3 289 0
+SAV amar509 2019-06-16 18 2 16 0
+SAV amar679 2020-01-12 0 0 0 0
+SAV amar679 2020-04-02 1073 25 1048 11
+SAV amar679 2020-04-12 193 9 183 4
+SAV amar679 2020-05-03 205 5 151 3
+SAV amar679 2020-05-16 90 10 80 2
+SAV amar679 2020-06-22 47 6 40 0
+SAV amar679 2020-09-28 216 7 152 5
+SAV amar679 2020-11-02 0 0 0 0
+candidate dispositions [('background', 4567), ('direction', 39), ('edge', 84), ('interval', 15252), ('kept', 7935), ('other', 8621)]
+BLE dates devices pairs reusedABC 9 ['amar384', 'amar705'] 55 40 0 4
+SAV dates devices pairs reusedABC 8 ['amar509', 'amar679'] 42 28 0 4
+=== pf12 ===
+subset site dates matches B_scan B_mid B_false C_scan C_mid C_false paired_pp
+primary BLE 9 55 47.337 43.890 2.662 60.283 54.298 1.389 paired_pp -12.946
+primary BLE omit delta min max -16.648 -9.877
+2018-11-29 20.833 15.278 0.000 26.389 20.833 0.000
+2018-12-18 58.333 58.333 0.000 95.833 79.167 12.500
+2019-08-26 15.278 9.722 12.500 34.722 26.389 0.000
+2019-10-15 66.667 62.500 0.000 50.000 50.000 0.000
+2019-10-30 50.000 46.296 0.000 66.667 59.259 0.000
+2019-11-05 42.708 40.625 5.208 66.667 64.583 0.000
+2020-04-14 52.273 44.697 0.000 68.939 61.364 0.000
+2020-06-08 35.417 35.417 6.250 33.333 27.083 0.000
+2020-06-15 84.524 82.143 0.000 100.000 100.000 0.000
+primary SAV 8 42 48.759 39.009 0.417 54.205 45.488 1.042 paired_pp -5.445
+primary SAV omit delta min max -7.890 -4.040
+2019-04-17 75.000 62.500 0.000 80.556 68.056 0.000
+2019-04-30 65.278 61.111 0.000 80.556 79.167 0.000
+2019-05-01 55.000 45.000 3.333 43.333 36.667 8.333
+2020-04-02 57.576 43.182 0.000 63.636 48.485 0.000
+2020-04-12 25.000 12.500 0.000 29.167 14.583 0.000
+2020-05-03 38.889 27.778 0.000 38.889 36.111 0.000
+2020-05-16 58.333 50.000 0.000 70.833 62.500 0.000
+2020-09-28 15.000 10.000 0.000 26.667 18.333 0.000
+=== pf13 ===
+subset site dates matches B_scan B_mid B_false C_scan C_mid C_false paired_pp
+0ms BLE 9 55 48.530 44.521 2.778 60.311 52.310 0.000 paired_pp -11.782
+0ms BLE omit delta min max -15.338 -9.088
+0ms SAV 8 42 47.961 39.116 0.000 55.107 48.422 0.833 paired_pp -7.146
+0ms SAV omit delta min max -10.072 -4.993
+no_reused_targets BLE 9 51 48.533 45.163 3.549 57.814 51.057 1.389 paired_pp -9.281
+no_reused_targets BLE omit delta min max -13.046 -5.754
+no_reused_targets SAV 8 38 47.951 38.229 0.000 52.778 45.399 1.736 paired_pp -4.826
+no_reused_targets SAV omit delta min max -9.881 -3.333
+BLE centre vs previous dB B C B-C, days B lower, all 0.073 0.252 -0.179 5 9
+SAV centre vs previous dB B C B-C, days B lower, all 0.109 0.122 -0.013 4 8
