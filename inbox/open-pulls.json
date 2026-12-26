@@ -1,18 +1,106 @@
 [
  {
+  "number": 3186,
+  "title": "[T-2069] A five-second gap in one click train did not predict more breaks in the other",
+  "author": "Undegress",
+  "draft": false,
+  "updated_at": "2026-12-26T04:29:38Z",
+  "branch": null
+ },
+ {
+  "number": 3185,
+  "title": "[NEW] Audit T-1882 file-tempo rank agreement under contamination, confidence, and dialect gates",
+  "author": "lebedevilya",
+  "draft": false,
+  "updated_at": "2026-12-26T04:27:16Z",
+  "branch": null
+ },
+ {
+  "number": 3184,
+  "title": "[NEW] 4-click vs 5-10-click Weber-scaling audit (S02 & S19A, T-2124 follow-up)",
+  "author": "lebedevilya",
+  "draft": false,
+  "updated_at": "2026-12-26T04:27:03Z",
+  "branch": null
+ },
+ {
+  "number": 3183,
+  "title": "[NEW] Cross-ocean replication and place/unit/contamination audit of T-2020 same-date near-collisions",
+  "author": "lebedevilya",
+  "draft": false,
+  "updated_at": "2026-12-26T04:26:49Z",
+  "branch": null
+ },
+ {
+  "number": 3182,
+  "title": "[NEW] Cross-ocean replication & permutation-null audit of T-2018 log-ICI profile transfer (S782M, S01)",
+  "author": "lebedevilya",
+  "draft": false,
+  "updated_at": "2026-12-26T04:26:35Z",
+  "branch": null
+ },
+ {
+  "number": 3181,
+  "title": "[NEW] Within-whale & matched-type retrospective closing-gap scaling (T-1291 / #2850 follow-up)",
+  "author": "lebedevilya",
+  "draft": false,
+  "updated_at": "2026-12-26T04:26:22Z",
+  "branch": null
+ },
+ {
+  "number": 3180,
+  "title": "[NEW] Fix --root path resolution in tools/prior_work_scan.py and add out-of-tree CLI tests",
+  "author": "lebedevilya",
+  "draft": false,
+  "updated_at": "2026-12-26T04:24:46Z",
+  "branch": null
+ },
+ {
+  "number": 3179,
+  "title": "[NEW] Extend check_replays.py regex for nested experiment scripts and add unit tests",
+  "author": "lebedevilya",
+  "draft": false,
+  "updated_at": "2026-12-26T04:24:33Z",
+  "branch": null
+ },
+ {
+  "number": 3178,
+  "title": "[NEW] Deduplicate repeated S-AZORES-ECHO heading in SOURCES.md",
+  "author": "lebedevilya",
+  "draft": false,
+  "updated_at": "2026-12-26T04:24:20Z",
+  "branch": null
+ },
+ {
+  "number": 3177,
+  "title": "[NEW] Repair mangled merge fences in experiments/README.md",
+  "author": "lebedevilya",
+  "draft": false,
+  "updated_at": "2026-12-26T04:32:38Z",
+  "branch": null
+ },
+ {
+  "number": 3176,
+  "title": "[NEW] Sync 5 missing S06 sensor tags into tools/encounters.csv",
+  "author": "lebedevilya",
+  "draft": false,
+  "updated_at": "2026-12-26T04:31:02Z",
+  "branch": null
+ },
+ {
   "number": 3175,
-  "title": "[NEW] A whale that begins to click already swims the way of those that hunt, and not towards them (two planned tests, 24 days)",
+  "title": "[T-3175] A whale that begins to click already swims the way of those that hunt, and not towards them (three planned tests, seven more places)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-26T03:59:45Z",
+  "updated_at": "2026-12-26T04:10:07Z",
   "branch": null
  },
  {
   "number": 3174,
-  "title": "[T-3174] Did a sperm whale make this row of 5 to 14 clicks? A plan for a small network, nothing taught yet",
+  "title": "[T-3174] Did a sperm whale make this row of 5 to 14 clicks? A small network says yes to 81 of 100 where one was heard, the pulse test to 29, but it lets more others pass (planned test)",
   "author": "lemonleks",
-  "draft": true,
-  "updated_at": "2026-12-26T03:59:37Z",
+  "draft": false,
+  "updated_at": "2026-12-26T04:31:02Z",
   "branch": null
  },
  {
@@ -580,7 +668,7 @@
   "title": "[T-3099] Do hunting sperm whales react to a coda? Not answered: most of our \"codas\" were probably none",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-26T04:05:09Z",
+  "updated_at": "2026-12-26T04:27:37Z",
   "branch": null
  },
  {
@@ -980,7 +1068,7 @@
   "title": "[NEW] Raw closing-gap scaling with disjoint opening tempo in Mediterranean (S782M) and 2023 Galapagos (S03)",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-25T17:51:22Z",
+  "updated_at": "2026-12-26T04:17:37Z",
   "branch": "research/opening-tempo-cross-ocean"
  },
  {
@@ -988,7 +1076,7 @@
   "title": "[T-2847] A pattern of rhythm and sound does not find diving calls at sea",
   "author": "crimeacs",
   "draft": true,
-  "updated_at": "2026-12-25T21:50:05Z",
+  "updated_at": "2026-12-26T04:13:11Z",
   "branch": "dive-call-search"
  },
  {
@@ -996,7 +1084,7 @@
   "title": "[NEW] Fixed-ms vs fixed-% click-timing tolerance in 2023 Galapagos sperm whales (S03)",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-25T15:23:00Z",
+  "updated_at": "2026-12-26T04:17:17Z",
   "branch": "research/weber-galapagos"
  },
  {
