@@ -7,7 +7,7 @@ Water carries all whales alike. That is the oldest objection to every "whales sw
 
 > **New, 19:00 UTC: the water that was measured, and one claim taken back.** @lemonleks sent better distances and the hourly current of buoy M01 in Jordan Basin. Whales there go along with 0.43 of the measured tide, but the interval includes 0 (-0.10 to 1.02). So "in Jordan Basin they seem to" is gone from the title. See test 6.
 
-> **New, 26 December, 23:50 UTC: two looks at known whales, and new whales that could not test them.** 85 km inside whales go along with 0.40 of the tide (0.10 to 0.68), but it hangs on one recorder. And whales 3 to 26 hours apart are not alike, as they would be if water that lasts for hours made the common course. Both are exploratory. @lemonleks sent 5,113 new whales, only 14 of them on dates that nobody knew inside the Gulf. Both plans say "too few", nothing was scored and no verdict changes.
+> **New, 26 December, 23:47 UTC: two looks at known whales, and new whales that could not test them.** 85 km inside whales go along with 0.40 of the tide (0.10 to 0.68), but it hangs on one recorder. And whales 3 to 26 hours apart are not alike, as they would be if water that lasts for hours made the common course. Both are exploratory. @lemonleks sent 5,113 new whales, only 14 of them on dates that nobody knew inside the Gulf. Both plans say "too few", nothing was scored and no verdict changes.
 
 ## One claim
 
