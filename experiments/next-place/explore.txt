@@ -11,3 +11,9 @@ made-up later whales in these recordings
   only it goes on, the others stay near the earlier  goes on +0.03 (-0.02 to +0.10), found in 0.0%, by random signs in 1.0%
   the earlier whale itself goes on and wanders       goes on -0.01 (-0.07 to +0.05), found in 0.0%, by random signs in 0.0%
   it wanders, the others stay near the earlier       goes on +0.02 (-0.03 to +0.09), found in 0.5%, by random signs in 2.0%
+  each goes on its own way                           goes on -0.01 (-0.07 to +0.05), found in 0.0%, by random signs in 0.0%
+  nobody goes on                                     goes on -0.05 (-0.14 to +0.01), found in 0.0%, by random signs in 0.0%
+  the company goes on a quarter                      goes on +0.03 (-0.06 to +0.10), found in 2.5%, by random signs in 6.0%
+  the company goes on a half                         goes on +0.11 (+0.02 to +0.17), found in 26.0%, by random signs in 50.5%
+  the company goes on in full                        goes on +0.26 (+0.18 to +0.33), found in 94.5%, by random signs in 99.5%
+  in full on average, unlike from stretch to stretch goes on +0.25 (+0.04 to +0.46), found in 34.5%, by random signs in 65.5%

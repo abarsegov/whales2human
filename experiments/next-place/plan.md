@@ -1,6 +1,6 @@
 # Plan: where will another whale hunt an hour from now?
 
-Written on 26 December 2026, 22:46 UTC, before the place of any later whale was set beside an earlier one in a season other than 2018-2019. Owner @abarsegov, with a Claude Code agent.
+Written on 26 December 2026, 22:42 UTC, before the place of any later whale was set beside an earlier one in a season other than 2018-2019. Owner @abarsegov, with a Claude Code agent.
 
 **Why.** Whales that hunt at one place within an hour or two of each other are alike in course, depth and click pace ([T-2097](../../discoveries/shared-hour.md)). Nobody knows what they share. Two answers foretell different things. **If it is a patch of food that stays, the next whales hunt where the earlier ones hunted. If the company goes on, or the food or the water that carries it, they hunt further along the way of the earlier ones.** We found no page that asks where another whale will be.
 
@@ -26,7 +26,7 @@ Least squares, both directions of the compass alike, no constant. Each pair of r
 
 | | Pairs of recordings | Stretches of dates | Worth as many equal ones | Heaviest |
 | --- | ---: | ---: | ---: | ---: |
-| 2018-2019, Blake Escarpment, for choosing | | 14 | 4.2 | 42% |
+| 2018-2019, Blake Escarpment, for choosing | 510 | 14 | 4.2 | 42% |
 | **Test: Blake Escarpment 2017-2018 and 2019-2020, Savannah Deep, Wilmington** ([count](count.txt)) | **664** | **27** | **6.9** | 29% |
 | without days on which other animals may have clicked ([rule](../which-animal/README.md#which-days)) | 643 | 24 | 6.7 | 29% |
 
