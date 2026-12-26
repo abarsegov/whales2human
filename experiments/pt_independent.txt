@@ -1,0 +1,3 @@
+May 20: bins=910 positives=86 positive_files=8 log2_gain_per_bin=-0.006086435 brier_improvement_per_bin=-0.001656765
+May 23: bins=141 positives=6 positive_files=3 log2_gain_per_bin=-0.004996845 brier_improvement_per_bin=-0.001368820
+Equal-day: log2_gain_per_bin=-0.005541640 brier_improvement_per_bin=-0.001512793

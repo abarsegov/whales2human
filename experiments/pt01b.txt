@@ -1,0 +1,24 @@
+1 20 sw140a_Coda_15 core frames rows marks 10143647 17 111
+2 20 sw140a_Coda_16 core frames rows marks 8552487 23 118
+3 20 sw140a_Coda_2 core frames rows marks 8287293 32 160
+4 20 sw140a_Coda_3 core frames rows marks 3341437 16 80
+5 20 sw140b_Coda_11 core frames rows marks 7690608 34 216
+6 20 sw140b_Coda_12 core frames rows marks 7070719 28 121
+mapping 70018 sw140b_Coda_13
+7 20 sw140b_Coda_13 core frames rows marks 4110498 20 123
+8 20 sw140b_Coda_14 core frames rows marks 3967956 10 40
+mapping 110062 sw140b_Coda_25
+11 20 sw140b_Coda_25 core frames rows marks 9613260 79 480
+13 20 sw140b_Coda_27 disputed frames rows marks 29038675 84 464
+22 23 sw143a_Coda_1 core frames rows marks 1798012 8 40
+23 23 sw143a_Coda_2 core frames rows marks 12066299 18 93
+24 23 sw143a_Coda_3 core frames rows marks 7279559 25 143
+25 23 sw143a_Coda_4 core frames rows marks 2651934 6 58
+26 23 sw143a_Coda_5 core frames rows marks 4246409 15 74
+27 23 sw143a_Coda_6 core frames rows marks 6643094 9 47
+28 23 sw143a_Coda_7 core frames rows marks 12596686 54 311
+29 23 sw143a_Coda_8 disputed frames rows marks 8022100 32 159
+30 23 sw143a_Coda_9 core frames rows marks 9745857 5 28
+sheets {'core': 17, 'alternate': 3, 'disputed': 2, 'no-binary-role': 8} invalid 0 duplicate rows 0
+day, files, marks, focal 20 9 1449 729
+day, files, marks, focal 23 8 794 553

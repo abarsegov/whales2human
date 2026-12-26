@@ -1,0 +1,30 @@
+shift 8
+day bins positives positive-files | log gain B-C1 and Brier gain B-C1
+20 913 89 8 +0.00073850 -0.00065554
+23 139 7 3 -0.00650278 -0.00001481
+all 1052 96 11 -0.00021829 -0.00057088
+equal date -0.00288214 -0.00033517 support True
+shift 16
+day bins positives positive-files | log gain B-C1 and Brier gain B-C1
+20 908 92 8 -0.00255088 -0.00176449
+23 136 7 3 -0.00645103 -0.00120056
+all 1044 99 11 -0.00305894 -0.00169103
+equal date -0.00450095 -0.00148253 support True
+shift 24
+day bins positives positive-files | log gain B-C1 and Brier gain B-C1
+20 906 89 8 -0.00515213 -0.00144411
+23 141 8 3 -0.00487496 +0.00055591
+all 1047 97 11 -0.00511480 -0.00117477
+equal date -0.00501354 -0.00044410 support True
+remove 7 and 11
+day bins positives positive-files | log gain B-C1 and Brier gain B-C1
+20 508 38 6 +0.00043300 -0.00002574
+23 141 6 3 -0.00499685 -0.00136882
+all 649 44 9 -0.00074667 -0.00031753
+equal date -0.00228192 -0.00069728 support True
+quarantine only
+day bins positives positive-files | log gain B-C1 and Brier gain B-C1
+20 130 20 1 -0.01091053 -0.00016276
+23 125 11 1 -0.02066672 -0.00291036
+all 255 31 2 -0.01569297 -0.00150962
+equal date -0.01578862 -0.00153656 support False

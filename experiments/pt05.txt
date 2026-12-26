@@ -1,0 +1,5 @@
+day bytes B C1 saving, no block count 20 2314 2306 8
+day bytes B C1 saving, no block count 23 1296 1281 15
+series pulses 17 2243
+linked block B C1 saving 3614 3591 23
+with both descriptions and one selector C1 saving 4541 -927
