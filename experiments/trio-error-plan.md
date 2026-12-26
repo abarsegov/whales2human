@@ -1,0 +1,13 @@
+# How much local error would change which forecast wins?
+
+TC-05 and TC-06 · @abarsegov with Codex · 26 December 2026. Post hoc follow-up to [TC-01–04](trio-closure-plan.md). While extracting pages for that plan, we saw [#3352](https://github.com/DenisSergeevitch/whales2human/pull/3352) updated to [b9babe0899](https://github.com/TeaOwl/whales2human/commit/b9babe0899ff91c24f38d53134d287584bbb7ab1). Its continuous result, nominal scores and shifted results are known. We use them as checks. The new question is sensitivity to local error at each instant, with one value shared by all uses of that instant. Neither constant shifts nor assigning a separate label to each forecast tests this.
+
+**TC-05.** Replace the earlier drawing reader by that revision's page 313 black path, up to 6.1 s. Require full coverage and verify the published 116 closures, 11 changes, motion and local benchmark losses within 0.000001. Keep its forecasts. Evaluate three error models at 0, ±1.1 and ±2 m. The first nonzero radius is just above the published 1.031 m discrepancy, the second comes from TC-02. Neither is a guaranteed error bound.
+
+- Fixed click-pressure interpolations where available, a free interval around every other drawn 255c depth.
+- Use the drawn 255c depth everywhere and let every one vary in its interval, even at click times.
+- Additional stress on the second model. Also allow each 255b endpoint the same radius, varying independently of 255c.
+
+For each model bound counts of closures, changed lagged labels and Brier gains over motion alone and local permutation, overall and on the two prior movement groups. Vary the outcomes only. No refitting or retrospective editing of predictors. Keep every endpoint consistent across its uses. Check against rowwise outer bounds. Report if local permutation still wins in the worst case for that control. Also test whether a strict cue gain is possible among cases that were not already closing.
+
+**TC-06.** Find the smallest radius on a 0.01 m grid up to 10 m permitting (i) a tie or loss to motion, (ii) a tie or win over local permutation and (iii) a tie or win over motion on cases not already closing. Report if unreachable. An endpoint at a given time has one absolute gap. Successive compared gaps form chains. Adding 10 m per link turns the test into a weak comparison of neighbors. Ordered interval endpoints plus enough distinct interior ranks for all nodes preserve every feasible ordering including ties. Use prefix/suffix dynamic programming and compare against a brute-force toy. If measured pressure and drawing disagree, retain both anchor conventions and do not choose by performance. This is a conditional sensitivity analysis on a single deployment, not an independent signal detection test.
