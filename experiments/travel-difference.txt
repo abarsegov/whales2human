@@ -1,0 +1,33 @@
+WD-01 day gain B mm, gain R mm, timing slopes for B and R
+078 +6.12086 +5.90359 +21.13394 +20.38375
+090 +3.08695 -2.31117 +3.73149 +6.59722
+091 -3.02580 +4.64133 +19.49651 +13.70636
+mean gain B R mm +2.06067 +2.74458 B pass False WT WD passes False False
+weighted least squares and arbitrary common shifts PASS
+WD-02 paired simulations n 2000
+absent 0 B pass 20 old new 16 0 old-only new-only both 16 0 0 median R gain mm -3.6149
+B-only 0.05 B pass 138 old new 111 20 old-only new-only both 95 4 16 median R gain mm -1.5412
+B-only 0.1 B pass 492 old new 409 165 old-only new-only both 263 19 146 median R gain mm 4.6473
+B-only 0.2 B pass 1117 old new 1057 678 old-only new-only both 399 20 658 median R gain mm 27.5682
+additive 0.05 B pass 138 old new 105 8 old-only new-only both 99 2 6 median R gain mm -3.7147
+additive 0.1 B pass 492 old new 380 10 old-only new-only both 370 0 10 median R gain mm -4.0520
+additive 0.2 B pass 1117 old new 990 13 old-only new-only both 977 0 13 median R gain mm -4.7554
+proportional 0.05 B pass 85 old new 52 6 old-only new-only both 47 1 5 median R gain mm -3.7821
+proportional 0.1 B pass 270 old new 165 8 old-only new-only both 158 1 7 median R gain mm -3.9624
+proportional 0.2 B pass 581 old new 336 9 old-only new-only both 328 1 8 median R gain mm -5.0023
+A-only 0.05 B pass 20 old new 16 0 old-only new-only both 16 0 0 median R gain mm -1.9681
+A-only 0.1 B pass 20 old new 12 3 old-only new-only both 9 0 3 median R gain mm 3.0145
+A-only 0.2 B pass 20 old new 12 7 old-only new-only both 6 1 6 median R gain mm 30.3141
+maximum non-B-only pass fraction 0.0065, 20cm B-only 0.3390, useful False
+WD-03 positive R on all dates, also mean >=10 mm, median gain mm
+no floor none 111 18 -3.59179
+no floor shared 111 18 -3.59179
+common cancellation, maximum paired gain discrepancy m 1.7e-16
+no floor B-only 1149 1141 39.17560
+floor baseline none 106 16 -3.61492
+floor baseline feasible shared 106 16 -3.61492
+common cancellation, maximum paired gain discrepancy m 1.87e-16
+floor baseline paired B-only 1046 1030 22.86130
+separate floors shared 122 20 -4.75537
+feasible-shared 0.2 B pass 1096 old new 958 12 old-only new-only both 946 0 12 median R gain mm -3.6149
+feasible-B-only 0.2 B pass 1096 old new 1002 631 old-only new-only both 411 40 591 median R gain mm 22.8613
