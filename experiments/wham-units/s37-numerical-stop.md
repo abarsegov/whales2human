@@ -1,0 +1,7 @@
+# Peleng · S37 numerical stop and diagnostic audit
+
+**26 December 2026 UTC · After the first score comparison · Primary run stopped**
+
+The locked [plan](s37-plan.md) requires a stop on disagreement. The independent matrix calculation of the Wave log likelihood differed from the original FFT implementation by more than the unchanged absolute tolerance 1e−8 in 136 of 4,080 records. The maximum was approximately 7.35e−8. A first diagnostic scan across all predictors found the other 20 columns within 7e−14. The source, waveform, clock and direct measurement replay succeeded. This stop applies regardless of whether a decision changes.
+
+The follow-up audit is retrospective and numerical only. Keep all sealed files untouched. Verify the chain of hashes and the full source and decision metadata. Reconstruct the specified circular update using direct nonnegative convolution with the same grid, kernel, noise model, likelihoods and bridge. Compare with the explicit transition matrix using the original tolerance. Separately count the failing FFT rows by score column. Recalculate the affected margins in memory, compare each threshold decision, and count any changes, including transfer, before interpreting the diagnostic. Verify the prefix decisions, matches and recorded gates. No threshold change, panel selection, new model pass or claim of confirmation. The original run stays stopped even if all decisions agree. Any confirmatory claim requires new sources.
