@@ -1,5 +1,189 @@
 [
  {
+  "number": 3266,
+  "title": "[T-1889] Can dates with two catalogues support the movement comparison?",
+  "author": "alitsvin",
+  "draft": true,
+  "updated_at": "2026-12-26T07:38:08Z",
+  "branch": null
+ },
+ {
+  "number": 3265,
+  "title": "[T02] How much does echo matching depend on the recording day?",
+  "author": "alitsvin",
+  "draft": true,
+  "updated_at": "2026-12-26T07:38:24Z",
+  "branch": null
+ },
+ {
+  "number": 3264,
+  "title": "[NEW] Can a pair's accelerating rhythm forecast the first third number?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-26T07:36:36Z",
+  "branch": null
+ },
+ {
+  "number": 3263,
+  "title": "[NEW] Only 4 of 32 opener completions keep a 2% gain after every date removal",
+  "author": "astandrik",
+  "draft": true,
+  "updated_at": "2026-12-26T07:31:57Z",
+  "branch": null
+ },
+ {
+  "number": 3262,
+  "title": "[T-3262] Hear · transferred re-check on held-out Pacific encounters: the frozen rule prints BROKEN, but its own S02 ceiling sits below the bar, so the test is uninformative",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:33:27Z",
+  "branch": null
+ },
+ {
+  "number": 3261,
+  "title": "[T-3261] W01: no detectable gain from the 100 ms trigger over a frozen stopping model on the held-out birth encounter",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:33:17Z",
+  "branch": null
+ },
+ {
+  "number": 3260,
+  "title": "[T-3260] A partner's identity coda and the listener's turn: too few other codas to tell (17 in 5 episodes)",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:33:06Z",
+  "branch": null
+ },
+ {
+  "number": 3259,
+  "title": "[T-3259] A clock line from other excerpts names a side, not a caller: 27 of 29 match single credits, by whole excerpts from 4 recording files (inconclusive)",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:32:56Z",
+  "branch": null
+ },
+ {
+  "number": 3258,
+  "title": "[T03] On S62R the last marked click is as near the level floor as a followed click and 0.5 dB nearer than a first; planted fades caught behind ≥15% of endings (driftless walk) or ≥10% (1–3 dB/click drift); Hear settled stays 3/4",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:32:49Z",
+  "branch": null
+ },
+ {
+  "number": 3257,
+  "title": "[T-3257] Caller-located papers screen: no open coda caller labels from arrays matched to seen whales, video or lone whales (Stage 1 Hear, settled not passed)",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:32:42Z",
+  "branch": null
+ },
+ {
+  "number": 3256,
+  "title": "[T-3256] Listener data, second archive screen: three open narwhal tag pairs, labelled calls in two; none usable yet",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:32:31Z",
+  "branch": null
+ },
+ {
+  "number": 3255,
+  "title": "[T-3255] Own coda and own pitch variability: not held, a weakly powered check on reused dates (Stage 3 held not reached)",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:32:21Z",
+  "branch": null
+ },
+ {
+  "number": 3254,
+  "title": "[T-3254] A deep coda's length does not tell how long its caller stays down (exploratory, failed)",
+  "author": "aklto",
+  "draft": false,
+  "updated_at": "2026-12-26T07:31:19Z",
+  "branch": null
+ },
+ {
+  "number": 3253,
+  "title": "[T-3253] Can pauses inside a Map Task question forecast a negative reply?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T07:25:29Z",
+  "branch": null
+ },
+ {
+  "number": 3252,
+  "title": "[T-3252] Matching search activity left 12 stroke comparisons and none also matched movement closely",
+  "author": "ivan-magda",
+  "draft": false,
+  "updated_at": "2026-12-26T07:29:09Z",
+  "branch": null
+ },
+ {
+  "number": 3251,
+  "title": "[T-3251] One microphone says how far away a whale is: ten of ten right within 20 in 100 in the Bahamas, but too few for a verdict (planned test)",
+  "author": "Tenischev",
+  "draft": false,
+  "updated_at": "2026-12-26T07:22:35Z",
+  "branch": null
+ },
+ {
+  "number": 3250,
+  "title": "[T-3250] In raw sound from the Gulf of Mexico a rapid call ends as W01 says, once only its caller's clicks count (planned test; no verdict for the Pacific Islands)",
+  "author": "Tenischev",
+  "draft": false,
+  "updated_at": "2026-12-26T07:20:22Z",
+  "branch": null
+ },
+ {
+  "number": 3249,
+  "title": "[T-3249] Do the same two click trains survive a change of grouping?",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T07:16:51Z",
+  "branch": null
+ },
+ {
+  "number": 3248,
+  "title": "[T-3248] Correction: three Gulf pages (T-2871, T-2886, T-2891) read again with the click finder mended. No verdict changes",
+  "author": "Tenischev",
+  "draft": false,
+  "updated_at": "2026-12-26T07:17:54Z",
+  "branch": null
+ },
+ {
+  "number": 3247,
+  "title": "[T-3247] Does the echo off the ground tell who made the call? It tells the place, not the whale (Pearl and Hermes Reef, planned test, main rule failed)",
+  "author": "Tenischev",
+  "draft": false,
+  "updated_at": "2026-12-26T07:15:59Z",
+  "branch": null
+ },
+ {
+  "number": 3246,
+  "title": "[T-3246] Does wave height improve an echo screen at Blake Escarpment?",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T07:12:50Z",
+  "branch": null
+ },
+ {
+  "number": 3245,
+  "title": "[T-3245] Does drift across the recorder predict the other whale's later direction?",
+  "author": "levdikpavel",
+  "draft": false,
+  "updated_at": "2026-12-26T07:19:38Z",
+  "branch": null
+ },
+ {
+  "number": 3244,
+  "title": "[T02] Does a double turn bring back the earlier rhythm?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T07:11:11Z",
+  "branch": null
+ },
+ {
   "number": 3243,
   "title": "[T-3243] Does the next turn follow whichever whale was ahead?",
   "author": "SeiOkami",
@@ -25,10 +209,10 @@
  },
  {
   "number": 3240,
-  "title": "[NEW] Does the next pursuit's peak click rate move toward the other whale's earlier peak?",
+  "title": "[T-3240] Does the next pursuit's peak click rate move toward the other whale's earlier peak?",
   "author": "SeiOkami",
   "draft": true,
-  "updated_at": "2026-12-26T07:08:24Z",
+  "updated_at": "2026-12-26T07:09:35Z",
   "branch": null
  },
  {
@@ -49,10 +233,10 @@
  },
  {
   "number": 3237,
-  "title": "[T-3237] Does earlier caller history add to the seven-second roster?",
+  "title": "[T-3237] Test whether older caller history improves return timing beyond seven seconds",
   "author": "weals-theater",
-  "draft": true,
-  "updated_at": "2026-12-26T07:06:54Z",
+  "draft": false,
+  "updated_at": "2026-12-26T07:14:20Z",
   "branch": null
  },
  {
@@ -60,7 +244,7 @@
   "title": "[T03] Does a recovered weak ending have to match the target slot?",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-26T07:02:08Z",
+  "updated_at": "2026-12-26T07:23:17Z",
   "branch": null
  },
  {
@@ -244,7 +428,7 @@
   "title": "[T-3213] In 55% of the sperm whale calls found at Blake Escarpment the last gap is the longest, also if nobody looks for that (planned test)",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-26T06:40:06Z",
+  "updated_at": "2026-12-26T07:37:19Z",
   "branch": null
  },
  {
@@ -484,7 +668,7 @@
   "title": "[NEW] Cross-ocean replication and place/unit/contamination audit of T-2020 same-date near-collisions",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T06:42:46Z",
+  "updated_at": "2026-12-26T07:18:08Z",
   "branch": null
  },
  {
@@ -492,7 +676,7 @@
   "title": "[NEW] Cross-ocean replication & permutation-null audit of T-2018 log-ICI profile transfer (S782M, S01)",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T06:42:32Z",
+  "updated_at": "2026-12-26T07:18:06Z",
   "branch": null
  },
  {
@@ -548,7 +732,7 @@
   "title": "[T-3175] A whale that begins to click already swims the way of those that hunt, and not towards them (three planned tests, seven more places)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-26T04:10:07Z",
+  "updated_at": "2026-12-26T07:20:39Z",
   "branch": null
  },
  {
@@ -564,7 +748,7 @@
   "title": "[T-3173] Neither the water alone nor a line of the sea floor gives hunting whales their common course (two planned tests)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-26T03:40:22Z",
+  "updated_at": "2026-12-26T07:21:12Z",
   "branch": null
  },
  {
@@ -684,7 +868,7 @@
   "title": "[T-3158] Where is north for the whales? Passing ships say it, and check the directions of 21 sea-floor recorders",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-26T07:05:18Z",
+  "updated_at": "2026-12-26T07:21:03Z",
   "branch": null
  },
  {
@@ -860,7 +1044,7 @@
   "title": "[T-3136] Bent sound does not make hunting whales look equally deep (planned check, three places, held)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-26T00:39:16Z",
+  "updated_at": "2026-12-26T07:21:44Z",
   "branch": null
  },
  {
@@ -1124,7 +1308,7 @@
   "title": "[T-3099] Do hunting sperm whales react to a coda? Not answered: most of our \"codas\" were probably none",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-26T06:57:50Z",
+  "updated_at": "2026-12-26T07:37:22Z",
   "branch": null
  },
  {
@@ -1236,7 +1420,7 @@
   "title": "[T-3063] Can a second recorder confirm two active tracks in the same minute?",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-26T06:58:06Z",
+  "updated_at": "2026-12-26T07:17:19Z",
   "branch": null
  },
  {
@@ -1265,10 +1449,10 @@
  },
  {
   "number": 3007,
-  "title": "[T-3007] Is the shared course only a habit of the place at that hour? Undecided at 24 recorders",
+  "title": "[T-3007] The shared course is not mainly a habit of the place, the hour or the tide at Blake Escarpment (planned test held). Undecided at 24 other recorders",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-26T07:07:29Z",
+  "updated_at": "2026-12-26T07:22:16Z",
   "branch": null
  },
  {
@@ -2300,7 +2484,7 @@
   "title": "[T-1949] Listener data from other toothed whales: open killer-whale DTags hold no simultaneous pair",
   "author": "aklto",
   "draft": false,
-  "updated_at": "2026-12-25T20:01:45Z",
+  "updated_at": "2026-12-26T07:28:58Z",
   "branch": "kw-dtag-pairs"
  },
  {
