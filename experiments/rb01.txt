@@ -1,0 +1,4 @@
+stream groups, days, blocks 167 16 15
+S19A eligible 1450 distinct 564 fixed, end, end+1 (issues, answers) (551, 288) (847, 549) (744, 455)
+S04 eligible 183 distinct 96 fixed, end, end+1 (issues, answers) (83, 54) (127, 93) (110, 78)
+both eligible 1633 distinct 660 fixed, end, end+1 (issues, answers) (634, 342) (974, 642) (854, 533)

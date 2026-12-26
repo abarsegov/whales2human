@@ -1,0 +1,12 @@
+largest by immediate capacity 2015-03-02
+missing ends by focal role {0: 10, 1: 2}
+sum gaps onset 0,.5,1 659 618 545
+  edge seconds 85319/156250 0.546041600000 at / after 614 613
+sum gaps printed 0,.5,1 658 617 545
+  edge seconds 5344579/10000000 0.534457900000 at / after 614 613
+sum gaps drop 0,.5,1 627 587 518
+  edge seconds 2361559/10000000 0.236155900000 at / after 614 613
+drop largest 0,.5,1 416 394 357
+  below target even at zero
+new A after release 0,.5,1 456 434 426
+  below target even at zero
