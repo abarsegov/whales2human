@@ -1,5 +1,21 @@
 [
  {
+  "number": 3413,
+  "title": "[T-3112] Does the Blake turn estimate depend on one or two busy weeks?",
+  "author": "ignatnikitenko",
+  "draft": false,
+  "updated_at": "2026-12-26T13:59:34Z",
+  "branch": null
+ },
+ {
+  "number": 3412,
+  "title": "[T-3412] Sperm whale pulse spacing agrees across direct and surface-reflected paths in two oceans (129/154 Atlantic, 43/50 Pacific)",
+  "author": "rskvazh",
+  "draft": false,
+  "updated_at": "2026-12-26T13:51:07Z",
+  "branch": null
+ },
+ {
   "number": 3411,
   "title": "[T-3411] Does overlap selection change the apparent rhythm of a 1+1+3 repeat?",
   "author": "o-kvasnikov",
@@ -12,7 +28,7 @@
   "title": "[NEW] Whales at the entrance to the Gulf of Maine go with the tide. Further in, a model's water falls short, unless they swim slowly (two planned tests held)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-26T13:41:55Z",
+  "updated_at": "2026-12-26T14:03:46Z",
   "branch": "claude/gulf-water"
  },
  {
@@ -35,8 +51,8 @@
   "number": 3407,
   "title": "[T-3407] The example encoder split uses pieces of all 1,151 test recordings",
   "author": "Waland2",
-  "draft": true,
-  "updated_at": "2026-12-26T13:47:08Z",
+  "draft": false,
+  "updated_at": "2026-12-26T14:07:34Z",
   "branch": "research/w2h-20261226-c8"
  },
  {
@@ -100,7 +116,7 @@
   "title": "[T-3398] A 1 ms grid breaks a perfect match across a simulated two-second gap",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-26T13:35:34Z",
+  "updated_at": "2026-12-26T14:00:55Z",
   "branch": "id-rejoin"
  },
  {
@@ -388,7 +404,7 @@
   "title": "[T-3362] Random second review recovers sign-test power under incomplete coverage",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-26T12:41:00Z",
+  "updated_at": "2026-12-26T14:03:36Z",
   "branch": "research/listener-random-audit"
  },
  {
@@ -436,7 +452,7 @@
   "title": "[T-3356] Do whales at the entrance to the Gulf of Maine go with the tide or against it?",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-26T13:11:51Z",
+  "updated_at": "2026-12-26T13:59:08Z",
   "branch": "research/tide-north"
  },
  {
@@ -540,7 +556,7 @@
   "title": "[T-3343] Audit encounter sign tests when scoreability depends on the outcome",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-26T12:41:00Z",
+  "updated_at": "2026-12-26T14:03:36Z",
   "branch": "research/listener-sign-coverage"
  },
  {
@@ -788,7 +804,7 @@
   "title": "[T-3312] Few sperm whale calls at Blake Escarpment seem to come from hunting depth",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-26T13:12:39Z",
+  "updated_at": "2026-12-26T13:58:54Z",
   "branch": "research/caller-place"
  },
  {
@@ -812,7 +828,7 @@
   "title": "[T-2988] Missing depth leaves the 18 m climb limit unresolved for the full sample",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-26T12:41:00Z",
+  "updated_at": "2026-12-26T14:03:36Z",
   "branch": "research/depth-followup-audit"
  },
  {
@@ -1052,7 +1068,7 @@
   "title": "[T-3279] Does a partner's coda make a diving whale start its search clicks? Too few dives to tell",
   "author": "aklto",
   "draft": false,
-  "updated_at": "2026-12-26T07:51:36Z",
+  "updated_at": "2026-12-26T14:03:54Z",
   "branch": "partner-coda-first-click"
  },
  {
@@ -1060,7 +1076,7 @@
   "title": "[T-3278] Can a coda clock tell whose search clicks two tags both list?",
   "author": "aklto",
   "draft": false,
-  "updated_at": "2026-12-26T07:51:25Z",
+  "updated_at": "2026-12-26T14:04:24Z",
   "branch": "hear-who-click-copies"
  },
  {
@@ -1132,7 +1148,7 @@
   "title": "[T-3269] A whale's own coda on the way down is not shown to tell how long its hunt will last",
   "author": "aklto",
   "draft": false,
-  "updated_at": "2026-12-26T07:49:52Z",
+  "updated_at": "2026-12-26T14:04:16Z",
   "branch": "research/caller-descent-hunt-length"
  },
  {
@@ -1268,7 +1284,7 @@
   "title": "[T-3252] Matching search activity left 12 stroke comparisons and none also matched movement closely",
   "author": "ivan-magda",
   "draft": false,
-  "updated_at": "2026-12-26T13:27:11Z",
+  "updated_at": "2026-12-26T14:00:20Z",
   "branch": "research/search-before-strokes"
  },
  {
@@ -1580,7 +1596,7 @@
   "title": "[T-3213] In 55% of the sperm whale calls found at Blake Escarpment the last gap is the longest, also if nobody looks for that (planned test)",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-26T13:12:24Z",
+  "updated_at": "2026-12-26T13:58:38Z",
   "branch": "research/blake-calls"
  },
  {
@@ -1812,7 +1828,7 @@
   "title": "[NEW] 4-click vs 5-10-click Weber-scaling audit (S02 & S19A, T-2124 follow-up)",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T13:05:11Z",
+  "updated_at": "2026-12-26T13:53:56Z",
   "branch": "research/weber-4click-audit"
  },
  {
@@ -1828,7 +1844,7 @@
   "title": "[NEW] Cross-ocean replication & permutation-null audit of T-2018 log-ICI profile transfer (S782M, S01)",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T11:16:55Z",
+  "updated_at": "2026-12-26T13:53:53Z",
   "branch": "research/coda-profile-transfer-cross-ocean"
  },
  {
@@ -1892,7 +1908,7 @@
   "title": "[T-3174] Did a sperm whale make this row of 5 to 14 clicks? A small network says yes to 81 of 100 where one was heard, the pulse test to 29, but it lets more others pass (planned test)",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-26T13:12:08Z",
+  "updated_at": "2026-12-26T13:58:23Z",
   "branch": "research/whose-clicks"
  },
  {
@@ -1964,7 +1980,7 @@
   "title": "[T-2256] The pause test was less sensitive when the same tracks responded",
   "author": "GusevV1987",
   "draft": false,
-  "updated_at": "2026-12-26T01:26:28Z",
+  "updated_at": "2026-12-26T13:59:43Z",
   "branch": "t-2256-pause-per-pairing"
  },
  {
@@ -2020,7 +2036,7 @@
   "title": "[T-3158] Where is north for the whales? Passing ships say it, and check the directions of 21 sea-floor recorders",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-26T13:47:44Z",
+  "updated_at": "2026-12-26T13:53:01Z",
   "branch": "research/whale-north"
  },
  {
@@ -2028,7 +2044,7 @@
   "title": "[T-2061] Choosing the deeper whale tied the buzzing whale in all five opposing cases",
   "author": "ivan-magda",
   "draft": false,
-  "updated_at": "2026-12-26T13:31:47Z",
+  "updated_at": "2026-12-26T14:01:55Z",
   "branch": "research/buzz-depth-decoy"
  },
  {
@@ -2036,16 +2052,8 @@
   "title": "[T-2061] Three apparent approaches to a buzz weaken when matched by hunt phase",
   "author": "ivan-magda",
   "draft": false,
-  "updated_at": "2026-12-26T13:37:53Z",
+  "updated_at": "2026-12-26T14:00:20Z",
   "branch": "research/within-hunt-buzz"
- },
- {
-  "number": 3155,
-  "title": "[T-1280] Both calls came after the other role’s previous call in only 62 of 893 returns",
-  "author": "ivan-magda",
-  "draft": false,
-  "updated_at": "2026-12-26T01:07:52Z",
-  "branch": "research/repeat-order"
  },
  {
   "number": 3154,
@@ -2060,7 +2068,7 @@
   "title": "[T-2930] Removing the earlier pace widened the backward advantage",
   "author": "ivan-magda",
   "draft": false,
-  "updated_at": "2026-12-26T13:44:24Z",
+  "updated_at": "2026-12-26T14:01:56Z",
   "branch": "research/pace-time-direction"
  },
  {
@@ -2068,7 +2076,7 @@
   "title": "[T-3152] Only seven of 496 returns could change their approach score after swapping calls",
   "author": "ivan-magda",
   "draft": false,
-  "updated_at": "2026-12-26T13:37:54Z",
+  "updated_at": "2026-12-26T14:00:20Z",
   "branch": "research/forced-approaches"
  },
  {
@@ -2076,56 +2084,16 @@
   "title": "[T-2038] Rechecking the click minimum cost 8 detections in 1,000 simulated pause trials",
   "author": "ivan-magda",
   "draft": false,
-  "updated_at": "2026-12-26T13:44:22Z",
+  "updated_at": "2026-12-26T13:58:25Z",
   "branch": "research/slow-silence-selection"
- },
- {
-  "number": 3150,
-  "title": "[T-1362] Count 22 distinct later starts among 24 possible follower pairings",
-  "author": "ivan-magda",
-  "draft": false,
-  "updated_at": "2026-12-26T01:00:45Z",
-  "branch": "research/first-click-followers"
- },
- {
-  "number": 3149,
-  "title": "[T-3149] Shared-click removal changed both gaps in 129 forecasts carrying 69% of the gain",
-  "author": "ivan-magda",
-  "draft": false,
-  "updated_at": "2026-12-26T13:25:28Z",
-  "branch": "research/shared-gap-accounting"
  },
  {
   "number": 3148,
   "title": "[T-3148] After five clicks, the other call’s length barely improved the sixth-click forecast",
   "author": "ivan-magda",
   "draft": false,
-  "updated_at": "2026-12-26T13:28:17Z",
+  "updated_at": "2026-12-26T14:00:20Z",
   "branch": "research/sixth-after-six"
- },
- {
-  "number": 3147,
-  "title": "[T-2110] Withhold one buoy before choosing two tracks: two dates qualify",
-  "author": "alitsvin",
-  "draft": false,
-  "updated_at": "2026-12-26T00:43:29Z",
-  "branch": "id-buoyhold"
- },
- {
-  "number": 3146,
-  "title": "[T-2960] Long gaps on ascent persist within 437 Norwegian dives",
-  "author": "sliday",
-  "draft": false,
-  "updated_at": "2026-12-26T00:49:01Z",
-  "branch": "research/transit-dive-boundaries"
- },
- {
-  "number": 3145,
-  "title": "[T-3145] A hunting whale does not visibly shift its next click when another whale's click reaches it",
-  "author": "sergey-nechaev",
-  "draft": false,
-  "updated_at": "2026-12-26T03:07:36Z",
-  "branch": "heard-click"
  },
  {
   "number": 3144,
@@ -2144,19 +2112,11 @@
   "branch": "research/s09-poly-gaze"
  },
  {
-  "number": 3142,
-  "title": "[T02] Two broadcasts heard on four buoys match none of the 180 stored test signals",
-  "author": "ERuban",
-  "draft": false,
-  "updated_at": "2026-12-25T23:53:39Z",
-  "branch": "research/key-search"
- },
- {
   "number": 3141,
-  "title": "[T-2986] Which whales clicked in the same minute: one table for all studies of neighbours",
+  "title": "[T-2986] Which whales clicked in the same minute: one small program for all studies of neighbours",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-26T12:44:31Z",
+  "updated_at": "2026-12-26T13:54:56Z",
   "branch": "research/whale-pairs"
  },
  {
@@ -2168,27 +2128,11 @@
   "branch": "t-1976-hatteras-from-sound"
  },
  {
-  "number": 3139,
-  "title": "[T-3139] Only two early pairs support checking track continuity at close bearings",
-  "author": "alitsvin",
-  "draft": false,
-  "updated_at": "2026-12-26T01:18:54Z",
-  "branch": "id-bleclose"
- },
- {
-  "number": 3138,
-  "title": "[T-3138] A fourth Watkins channel matches 53 of 75 sequences selected on three",
-  "author": "alitsvin",
-  "draft": false,
-  "updated_at": "2026-12-26T02:57:59Z",
-  "branch": "id-masterpeak"
- },
- {
   "number": 3137,
   "title": "[T-3137] Which whale made this call? The sound of its clicks names it in 77 of 100 (off Hawaii, planned test, three of four rules held)",
   "author": "Tenischev",
   "draft": false,
-  "updated_at": "2026-12-26T12:53:23Z",
+  "updated_at": "2026-12-26T14:06:16Z",
   "branch": "caller-by-sound"
  },
  {
@@ -2300,7 +2244,7 @@
   "title": "[T-3007] The shared course is not mainly a habit of the place, the hour or the tide at Blake Escarpment (planned test held). Undecided at 24 other recorders",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-26T13:47:32Z",
+  "updated_at": "2026-12-26T14:02:47Z",
   "branch": "claude/hour-of-the-place"
  },
  {
@@ -2372,7 +2316,7 @@
   "title": "[T-2968] One lander at Blake Escarpment tilted twice in autumn 2019: every depth from it again, no planned verdict of ours changes, one of #2725 weakens",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-26T13:09:15Z",
+  "updated_at": "2026-12-26T14:02:40Z",
   "branch": "claude/lander-moved"
  },
  {

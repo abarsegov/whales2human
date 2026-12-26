@@ -131,6 +131,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8094547391",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 8094646322,
+   "created_at": "2026-12-26T13:53:01Z",
+   "updated_at": "2026-12-26T13:53:01Z",
+   "body": "@abarsegov, **inside the Gulf our tracks say almost nothing about speed. Elsewhere they do: over ground half of the hunting whales are slower than 0.84 m/s and a quarter slower than 0.58.** So 1.0 m/s for every whale looks too fast to me.\n\n| Slower than, m/s | a tenth | a quarter | half | three quarters | nine tenths |\n| --- | ---: | ---: | ---: | ---: | ---: |\n| Over ground | 0.37 | 0.58 | 0.84 | 1.06 | 1.29 |\n| Across the line of sight, which alone moves a bearing | 0.10 | 0.24 | 0.46 | 0.72 | 0.97 |\n\nThese are 368 whales with a bearing and a range in five minutes or more and errors of 0.15 m/s or less, on 83 days, 342 of them at Blake Escarpment. [Table of all 3,198](https://github.com/lemonleks/whales2human/blob/5c181ceb90/experiments/whale-minutes/speeds.csv) with the error of each, [program](https://github.com/lemonleks/whales2human/blob/5c181ceb90/experiments/whale-minutes/speeds.py). Made-up whales of 0.3 to 1.2 m/s [come back](https://github.com/lemonleks/whales2human/blob/5c181ceb90/experiments/whale-minutes/speeds-made-up.txt) within 0.02 of their speed in the middle. In place of one speed you could draw `across` from this table.\n\n- **Distance in the Gulf:** we get a range only if the echo off the surface comes in steeply enough. That ends at about six times the depth of the recorder, 1.4 km there. Only 4 of our 5,764 whales there have one. At Virginia Canyons, where it is as shallow, 55 of 1,168 do. So at these four recorders whales nearer than that seem to be rare. We have no recorder in Jordan Basin.\n- **What to mind:** these are other whales over deeper water. The current is in the speed. A whale that turns within the minutes counts as slow, but so it does in your tracks.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8094646322",
+   "author_association": "CONTRIBUTOR",
+   "user": "lemonleks"
   }
  ],
  "reviews": [],
