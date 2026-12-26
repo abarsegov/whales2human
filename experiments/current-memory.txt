@@ -1,0 +1,20 @@
+CM-02 known, ranged+compass, usable tracks, site-hours, additional pieces 2186 2117 2117 877 0
+time mapping {0: 1216, 8784: 401, 17544: 500} M01 full RMS 0.18335 track mean RMS 0.16281 m/s
+hourly mean and RMS of added field, numerical integrals and coverage PASS
+P Q short1 short2 pairs 318 27575 4474 3928
+retained historical supports, short-lag likeness 21.37944 19.12946 0.27411 0.13020
+retained historical simultaneous, measured inferred, mix inferred 0.31838 -0.00619 -0.01610
+CM-03 circle track-averaged unit RMS 0.992421
+speed low_support_T1 T2 both_supported both_lag_intervals_negative reached_strangers all_pass first_pass medians_T1 measured mix short1 short2 material short_match
+0.00 0 0 200 6 6 6 27 +0.08971 +0.07509 +0.04730 +0.07049 +0.05627 False False
+0.10 0 0 200 10 10 10 4 +0.10184 +0.06761 +0.04401 +0.05957 +0.05284 False False
+0.20 0 0 200 26 25 22 4 +0.13204 +0.05899 +0.03778 +0.03338 +0.04590 False False
+0.40 0 0 200 98 97 95 0 +0.22198 +0.03432 +0.02379 -0.02779 +0.02671 True False
+0.80 0 0 200 199 199 199 0 +0.38488 +0.01338 +0.01077 -0.11032 +0.00971 True False
+1.20 0 0 200 200 200 200 0 +0.48962 +0.00464 +0.00509 -0.14612 +0.00497 True False
+CM-04 smooth track-averaged unit RMS 0.930644
+speed low_support_T1 T2 both_supported both_lag_intervals_negative reached_strangers all_pass first_pass medians_T1 measured mix short1 short2 material short_match
+0.40 0 0 200 92 90 88 3 +0.21894 +0.04059 +0.03033 -0.01063 +0.03030 False False
+0.80 0 0 200 188 188 188 1 +0.36028 +0.01946 +0.01353 -0.07384 +0.01077 True False
+1.20 0 0 200 200 200 200 0 +0.44984 +0.00840 +0.00873 -0.10401 +0.00585 True False
+direct parent checks PASS
