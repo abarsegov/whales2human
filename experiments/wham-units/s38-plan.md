@@ -1,0 +1,23 @@
+# Peleng · S38 · Fresh replication of the continuation test
+
+**26 December 2026 UTC · Before generation and scoring · Synthetic inputs only**
+
+[S37](s37-status.md) stopped when its FFT phase calculation disagreed with the matrix verifier. The [retrospective audit](s37-numerical-stop.md) does not reverse that decision. Use new synthetic draws to test exactly the [S37 continuation protocol](https://github.com/abarsegov/whales2human/blob/9b9c7f5c721a7808285c9ee41bb29901e32a14d9/experiments/wham-units/s37-plan.md) with a nonnegative implementation of the same circular convolution. The fresh signals use the same simulation law. External assessment remains separate.
+
+## Fixed differences
+
+- Replace seed namespace 26122737 by 26122738. Use PCG64 SeedSequence([26122738, draw, stream]), 24 draws numbered 0–23, separate engineering draw 24. Check prior exact input inventories through S37. Preserve the shared Binary and Flip prefix. Verify equality of their candidate rows, including all integer counts, and keep all aliases.
+- Use exactly the same 192 bins, emission probabilities, wrapped kernel, prior, update order and standard deviation .14. Apply linear convolution with the normalized nonnegative kernel. Add the tail back at indices starting from zero to fold the result modulo 192. Require a nonnegative probability vector of mass one to within 1e−12. The independent checker still uses the explicit transition matrix, with unchanged absolute tolerance 1e−8 for **every** log score and margin, and exact equality for all declarations. Report the largest discrepancy across all 21 log scores.
+- Keep the original score schema. An optional export may rename case-sensitive headers for readers that ignore case. No other search, training, parameter or decision change.
+
+## Fixed estimand
+
+One frozen encoder call per distinct 10 s input. The primary readout H-G uses the S28 regression of block 10 of WhAM, with shifted target HR-G, codec D-G, direct known-band power P and true events and signs Oracle as controls. Each method finds width, offset and orientation on the [2,10) s peak sequence by the same S34 transition-conditional ordering. The 1/180 prefix cutoff is only a comparator. Seal all blind choices without consulting continuation lists. The last encoder sample is before 11 s. Count detected events on the [10,12) s bridge. Advance the inherited ordinal and never realign to the true phase. Score the marks of events in [12,20) s with the same local spectral detector on every blind arm. The target is sign given event order. Check true boundaries and missed or extra events only after the forecast lock.
+
+Keep the 18 product hypotheses, fair, persistence and rotating-phase models. The locked candidate requires ≥48 scored marks and log likelihood at least log(100) above every other predictor. No rescue by another partition or rule. Compare each receiver at two crop origins. A positive succeeds only with transfer, correct width three, orientation and group F1 ≥ .90 in **both** intervals on **all four views**. A control incurs a call with transfer on **any** view. Oracle has one list. The unit is the draw. Views are dependent.
+
+Require ≥20/24 successes separately on Binary, M0, M2 and Uniform. Require ≤3/24 calls separately on Random, Drift, Wave, Spin, Noise and Flip. The original rule reverses in Flip. Its sequence still has groups. The gate concerns transfer of the prefix rule. No method passes without meeting every requirement. The H-G verdict stands alone. Preserve the S37 stage counts, comparisons with alternative offsets and the oscillator, and per-case controls. As descriptive bookkeeping only, report paired successes of H-G and P on each positive and count any H-G views beating fair signs yet failing against the best shifted phase or Wave. The same draw is never counted as a new independent replicate across conditions. No tests pooled with S37.
+
+## Verification and stopping
+
+Repeat the full S37 checks including native waveform replay, training reference and clocks, independent peak recovery, exact counts, candidate selection, target signs, geometry and all score and decision checks. Check the stable phase recursion before the study on manufactured inputs without using study draws. Preserve all failures. Stop on any integrity discrepancy, overrun or failed performance gate. No tuning on these records. At most four engineering encodes plus 960 distinct study inputs, one GPU hour, 45 CPU minutes for analysis and verification, and 384 MiB of new files. No field inputs, independent assessment material or inference about natural units. Earlier stops and W2 remain in force.
