@@ -1,0 +1,37 @@
+Input fingerprint: ef1845280969c04e53922d800995ef757451a0dce77b93d8ad2050fb2d10141e
+Track filters: {'short': 690, 'low fit': 15, 'kept': 1714, 'missing fit kept': 0, 'missing kind kept': 429, 'other': 7}
+Tracks by label Counter({'sperm': 1285, '': 429})
+HAT2017-509 8000 Hz {'': 28}
+HAT2018-381 8000 Hz {'': 177}
+HAT2018-501 16000 Hz {'': 9, 'sperm': 82}
+HAT2019-378 16000 Hz {'sperm': 126, '': 62}
+JAX2017-504 8000 Hz {'': 26}
+JAX2018-494 8000 Hz {'': 18}
+JAX2018-511 16000 Hz {'sperm': 54, '': 1}
+JAX2020-495 16000 Hz {'sperm': 129, '': 3}
+VAC2018-510 16000 Hz {'sperm': 505, '': 8}
+VAC2019-510 16000 Hz {'sperm': 257, '': 6}
+WIL2017-511 8000 Hz {'': 68}
+WIL2018-504 16000 Hz {'sperm': 103, '': 14}
+WIL2019-532 16000 Hz {'sperm': 29, '': 9}
+Tracks by site: {'HAT': 484, 'JAX': 231, 'VAC': 776, 'WIL': 223} recordings 1413 site-days 407 encounters 194
+Other deployment vs code label, >30 days: 990 exact 30 days across deployments: 0
+Changed A pairs Counter({('JAX2018-494', 'JAX2018-511'): 84, ('JAX2018-494', 'JAX2020-495'): 4})
+Changed B pairs 0
+Changed clock decisions on literal deployment pairs 4
+Rebuilt encounters
+Tracks by site: {'HAT': 208, 'JAX': 183, 'VAC': 762, 'WIL': 132} recordings 1081 site-days 284 encounters 130
+Other deployment vs code label, >30 days: 0 exact 30 days across deployments: 0
+A pairs 13210 encounters 123 effective 10.42 widening 1.36183 +0.051399 -0.051520 +0.204085 near pairs 2101 near 0.501513
+Literal mask: - 0 + 0 score +0.051399
+Verdict: undecided
+B pairs 10332 encounters 43 effective 15.21 widening 1.26419 +0.096570 -0.143679 +0.296513 near pairs 275 near 0.674552
+Literal mask: - 0 + 0 score +0.096570
+Verdict: undecided
+Original encounters, selected pairs
+A pairs 13210 encounters 117 effective 10.34 widening 1.40484 +0.051399 -0.056878 +0.201960 near pairs 2101 near 0.501513
+Literal mask: - 0 + 0 score +0.051399
+Verdict: undecided
+B pairs 10332 encounters 42 effective 15.18 widening 1.29853 +0.096570 -0.157824 +0.312372 near pairs 275 near 0.674552
+Literal mask: - 0 + 0 score +0.096570
+Verdict: undecided
