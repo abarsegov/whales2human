@@ -1,0 +1,8 @@
+arm,first_all,local_all,open_all,retrieval,localization,detection,pair_advantage,A_rank,A_first,A_local,A_declared,A_declared_local,A_reversed_call,B_rank,B_first,B_local,B_declared,B_declared_local,B_reversed_call,E_rank,E_first,E_local,E_declared,E_declared_local,E_reversed_call,null,noise
+H,2,0,0,0,0,0,0,3.5,9,1,2,0,1,4.0,6,1,1,0,1,2.0,9,3,3,1,2,1,1
+D,0,0,0,0,0,0,0,12.0,0,0,0,0,0,8.0,2,0,0,0,0,11.0,0,0,1,0,1,0,2
+HR,0,0,0,0,0,0,,14.0,2,0,0,0,0,14.0,1,0,0,0,0,11.0,0,0,0,0,0,0,0
+DR,0,0,0,0,0,0,,10.5,0,0,2,0,2,11.5,0,0,1,0,1,12.0,1,0,2,0,2,2,0
+U,0,0,0,0,0,0,,11.0,1,0,1,0,1,11.0,1,0,1,0,1,16.0,1,0,2,0,2,1,1
+V,0,0,0,0,0,0,,12.0,0,0,1,0,1,13.5,0,0,0,0,0,14.0,0,0,1,0,1,1,0
+P,24,24,23,1,1,1,,1.0,24,24,24,24,1,1.0,24,24,24,24,1,1.0,24,24,24,24,1,0,1
