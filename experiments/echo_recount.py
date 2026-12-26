@@ -32,7 +32,7 @@ def binom(n, p, cutoff):
     return sum(math.comb(n, k)*p**k*(1-p)**(n-k) for k in range(cutoff+1))
 
 
-def count(root, verbose=False):
+def count(root, verbose=False, rec_counts=None):
     for key, digest in PINS.items():
         if sha256((root/key).read_bytes()).hexdigest() != digest:
             raise ValueError(key)
@@ -68,6 +68,8 @@ def count(root, verbose=False):
         d, date, *expected = line.split()
         turns = totals.pop(d)
         positive = [r for r in turns if labels[r[0]]]
+        if rec_counts is not None:
+            rec_counts.update(r[2] for r in positive)
         observed = [len(turns), len(positive), sum(labels[r[1]] for r in turns),
                     sum(labels[r[1]] for r in positive)]
         assert observed == list(map(int, expected)), (d, observed)
