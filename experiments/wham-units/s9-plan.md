@@ -1,0 +1,31 @@
+# Peleng · S9 · Does a frozen representation recognize a copy, a change of mark, or a recurrence?
+
+**26 December 2026 UTC · Prospective analysis on previously examined synthetic S4 inputs**
+
+[S7](s7-status.md) showed that raw H retained some average spectral similarity but missed its cross-record trajectory criteria. That result did not tell us whether changes of receiver and crop prevent recognition of the very same source, or whether recognizing copies is much easier than finding a recurrence at another time. This test separates those possibilities. Prior results informed the choice of question. The same development draws cannot provide independent validation.
+
+## Fixed comparison
+
+Use the [S4 time base, generator and diagnostic views](s4-plan.md) on all 16 matched draw indices. The switched and smooth spectral modulations share a period and offset. Random marks share timing, carrier phases and receiver noise with their structured counterparts, but have no periodic spectral mechanism. Keep the generated period as a **placebo** on that family. No new model calls, archived data, revised time scale, state count, trained maps or layer selection.
+
+Use only the existing 192 feature caches. Require their digests, collector identity, matched nuisance fingerprints and positions to match. Use raw H from block 10, D from the codec, and direct P, the two opposing pairs of linear band-power differences divided by total band power with floor 1e−12, as in S6. Derive P from the first four stored log powers. No forecast target or category annotation enters retrieval.
+
+As in S7, compare every 800 ms interval at stride 100 ms, all 33 starts within one four-second interior. Hold the start position fixed across all candidates. **Shape** subtracts each interval's temporal mean in each coordinate and compares flattened trajectories by cosine. **Level** compares their uncentered mean vectors. A norm at or below 1e−12 maps to zero. Split weight equally across exact ties for best cosine. Shape is primary throughout. Level is diagnostic only. Never join interiors. No tuning after observations.
+
+## Three distinct tasks
+
+S4's 25 windows have cutoffs t = 12 + 4j seconds, indexed j = 0,…,24. The original interior is [t−5,t−1). Use the three fixed queries j = 2, 12, 22 and their earlier crop (start advanced toward the past by 7/16 s), other receiver, and added-noise (+6 dB signal to added noise) versions. Use the same absolute interior for every comparison.
+
+1. **Source copy.** For each perturbed query pick the original from j = 2, 12, 22 within the same record and family. Accuracy is weight on the correct time. Chance is 1/3. This can exploit identical pulse timing and carrier phases, and in two views shared noise.
+2. **Mark specificity.** For switched and smooth queries, match to one of the switched and smooth originals at the *same* time and draw. They have the same underlying phase, impulse schedule, carrier phases and measurement errors, but one has quantized spectral modulation. Score correct-family weight equally across both directions. Chance is 1/2. Repeat with the two originals cyclically moved to the next query time (2 → 12 → 22 → 2). A gain over that control supports sensitivity to the local mark difference. Generator family is used only to score each blind two-choice decision. This is not an unsupervised classification test.
+3. **Distal phase recurrence, primary.** Search the ten original interiors at j = 5,…,9 and 15,…,19 within the same record and family. Every query and every library input are separated by at least 12 s in nominal cutoff, so ten-second input contexts do not overlap even on the earlier crop. Candidate windows may overlap one another. No shared pulse or noise sample between a query and its candidates. Also evaluate original unperturbed queries. No time lag, period, pulse label or pair identity enters the similarity calculation.
+
+Freeze and hash all candidate weights before reconstructing the periods for evaluation. Replay S4's deterministic generator once per draw in memory solely to check the stored schedule/background fingerprint and recover the period P in samples. No generated waveform files. At offset j versus candidate h the circular lag error is the distance of 64,000(j−h) to the nearest multiple of P, divided by P. This is identical for all 33 matched crop positions. Rank is the fraction of the other nine candidates with larger error, with half credit for ties. Uniform expected rank is .50. Report a close hit at error ≤.05 cycles and its opportunity baseline, the fraction of the ten candidates inside that tolerance. Some query times may have no possible hit. Count them in the denominator. This tests phase tracking of a known periodic source, not discovery of an arbitrary natural inventory.
+
+## Aggregation and decisions
+
+Average over offsets and query times within a draw, then equally across families where stated. All counts use 16 independent draw indices, never bins, views or candidate pairs. Report each method and each view. For the copy test require mean accuracy across all three families >.75 in at least 13/16 draws. For mark specificity require accuracy >.60 and advantage over the displaced control >.05 simultaneously in at least 13/16 draws.
+
+For each structured family separately, require rank >.55 and rank > matched random rank +.05 in the same 13/16 or more draws. Also require positive median rank-matched-random difference, mean close-hit rate more than .05 above the opportunity baseline and mean random rank in [.45,.55]. Require both structured families in each of the four views to claim robust phase recurrence. An individual comparator failure makes the corresponding H endpoint inconclusive if direct P does not pass it. A success of level, copy or mark specificity does not substitute for primary shape recurrence. Report differences from D and P without claiming superior performance based on individual wins.
+
+Stop after one CPU pass with up to 15 minutes and 100 MiB of new results. Preserve the decisions and diagnostics even on a miss. Reject incomplete caches or indeterminate arithmetic. Check the exported directed choices and recompute summaries separately. No field activity or independent assessment. S4–S7 remain closed.
