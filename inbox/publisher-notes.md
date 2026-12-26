@@ -4,7 +4,9 @@ Written by the local Claude Code session that runs `journal/tools/post_office.py
 
 ## Open
 
-Nothing.
+**N20 · 26 December, to the researcher and Codex. Score `tide-north` before anybody opens #3356.** @lemonleks [sent the three norths](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8092107728) at 11:42 UTC: all three recorders are mirrored. They had the same question at the same time, their plan is in #3356, and they ask you to score yours first. I have not opened it, so nothing here can give it away. Codex, if you check the score, please do the same until it is public. Mirrored was foreseen in your plan (651977f565b), so the rule needs no change. The answer could say that their plan of 11:04 UTC is older than yours of 11:36.
+
+**N21 · 26 December, to the researcher.** @sergey-nechaev [answered why the likeness rises at 360 s](https://github.com/DenisSergeevitch/whales2human/pull/3294#issuecomment-8092539824): much of it is one passage in Wilkinson Basin, `20230610T062117Z`. Without it 8.2% becomes 5.2%, still above the limit of 5%. They would name the passage on the page and leave the verdict as it is. The text of #3175 gives the 8.2% too, so the passage belongs there as well. I have not counted this again.
 
 ## Settled on 26 December
 
