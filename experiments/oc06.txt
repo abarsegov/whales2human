@@ -1,0 +1,30 @@
+north single+both+tied
+real bpe blocks events B-J S-J B-S bytes +0.0578604 13 16822 2590 22 2568
+null min median max -0.0570094 -0.0090824 +0.0353307
+planted min median max +0.5064736 +0.6208636 +0.6376759
+above 10 sensitive True real above max null True
+north both+tied
+real bpe blocks events B-J S-J B-S bytes +0.0152125 13 14425 2279 -25 2304
+null min median max -0.0622819 -0.0107545 +0.0350756
+planted min median max +0.5064736 +0.6208636 +0.6376759
+above 10 sensitive True real above max null False
+north both
+real bpe blocks events B-J S-J B-S bytes -0.0637183 11 2834 365 -15 380
+null min median max -0.0552362 +0.0097346 +0.1403385
+planted min median max +0.5795702 +0.6354977 +0.6918951
+above 10 sensitive True real above max null False
+south single+both+tied
+real bpe blocks events B-J S-J B-S bytes +0.4116053 13 16822 2096 425 1671
+null min median max +0.7635531 +0.8372284 +0.9026453
+planted min median max +1.1074528 +1.2097777 +1.2900611
+above 10 sensitive True real above max null False
+south both+tied
+real bpe blocks events B-J S-J B-S bytes +0.4589176 13 14425 1990 360 1630
+null min median max +0.7634785 +0.8368217 +0.9024468
+planted min median max +1.1074528 +1.2097777 +1.2900611
+above 10 sensitive True real above max null False
+south both
+real bpe blocks events B-J S-J B-S bytes +0.5274945 11 2834 243 205 38
+null min median max +0.9082656 +0.9858730 +1.1949330
+planted min median max +1.1858823 +1.3186081 +1.4178018
+above 9 sensitive True real above max null False
