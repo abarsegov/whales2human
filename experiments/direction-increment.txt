@@ -1,0 +1,31 @@
+all scored weeks places slow 1909 1344 135 7 38
+reference gain percent / partial slope 0.2052668 0.2263452
+label: scored / SSE A B C / percent C over A and C over B
+all: 1344 / 2251.1887 2240.6930 2236.1289 / +0.66897 +0.20369
+Cape Hatteras: 191 / 342.7726 339.8873 337.3136 / +1.59261 +0.75721
+refit without Cape Hatteras: 1153 / 1913.7721 1906.2514 1909.5257 / +0.22189 -0.17177
+Charleston Bump: 4 / 15.8158 16.8727 17.5309 / -10.84448 -3.90128
+refit without Charleston Bump: 1340 / 2236.4996 2225.2084 2219.1449 / +0.77597 +0.27249
+Gulf of Maine, second site: 32 / 28.7529 28.3853 29.0643 / -1.08322 -2.39219
+refit without Gulf of Maine, second site: 1312 / 2224.1111 2213.3321 2207.1105 / +0.76438 +0.28110
+Jacksonville: 107 / 100.5365 102.0379 103.5270 / -2.97452 -1.45934
+refit without Jacksonville: 1237 / 2153.0996 2140.9664 2133.1216 / +0.92787 +0.36641
+Savannah Deep: 138 / 237.4396 230.9192 237.5895 / -0.06314 -2.88857
+refit without Savannah Deep: 1206 / 2012.1690 2007.5014 1988.5761 / +1.17251 +0.94273
+Virginia Canyons: 748 / 1336.8385 1334.4572 1327.3161 / +0.71230 +0.53513
+refit without Virginia Canyons: 596 / 919.2048 912.9746 927.2729 / -0.87773 -1.56613
+Wilmington: 124 / 189.0329 188.1335 183.7874 / +2.77491 +2.31008
+refit without Wilmington: 1220 / 2060.6421 2053.9109 2079.6572 / -0.92277 -1.25353
+equal-place gain -1.005566
+remove slow and refit: 1306 / 2089.0035 2074.6786 2075.5690 / +0.64310 -0.04292
+remove 26 May and refit: 1340 / 2198.2014 2185.2860 2182.5011 / +0.71423 +0.12744
+forward support 1153 7 116
+past only: 1153 / 1870.3918 1868.8421 1884.4365 / -0.75090 -0.83444
+weeks favoring C, largest absolute contribution 76 Savannah Deep | 737199 -4.529919
+B-C sum after any single week omission 1.519898 9.094057
+increment rule False
+recorded total B-C / recorded mean / missing files 4.56413807 0.00339594 405
+one target per row mean limits -0.09243027 0.08791545
+one target per recording mean limits -0.07525633 0.07074152
+minimum rows and complete recording groups 2 1
+Independent design, all A/B/C forecasts and free endpoint bounds matched.
