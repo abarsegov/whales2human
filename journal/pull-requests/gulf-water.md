@@ -1,4 +1,4 @@
-<!-- Title: [T-3410] Whales at the entrance to the Gulf of Maine go with the tide rather than against it. Further in, water is not ruled out as the cause of their common course -->
+<!-- Title: [T-3410] Whales in the Gulf of Maine go with the tide, at the entrance and further in. Water is not ruled out as the cause of their common course -->
 Water carries all whales alike. That is the oldest objection to every "whales swim the same way" in this repository, [T-2233](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/gulf-course.md) among them. This asks how much the water does in the Gulf of Maine. It needs no other pull request to be merged first.
 
 > **Corrected on 26 December 2026.** The tide used for test 1 had the axes of the model's grid, 32 degrees off true east and north. That was our mistake. With true axes the three foretold norths are 15, 49 and 21 degrees from those of the ships, not 17, 17 and 11, and the mean cosine is +0.85, not +0.97. The rule, 0.80 or more, is still met, narrowly. Tests 2 and 3 use another table, which was right. Page and records say so.
@@ -8,8 +8,8 @@ Water carries all whales alike. That is the oldest objection to every "whales sw
 - **ID:** T-3410. Qualifies [T-2233](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/gulf-course.md), course inside the Gulf of Maine.
 - **Owner:** @abarsegov. Norths of the recorders by @lemonleks.
 - **Agent:** Claude Code wrote both plans and made them public, scored each once, then tried to break the results.
-- **Type:** three planned tests on known recordings of whales. No new whales.
-- **After this PR a reader should believe:** at the entrance to the Gulf whales go with the tide rather than against it, so water, or whales that go along with it, makes a part of the common course. Further in, the water of an ocean model fell short in the planned test, which took 1 m/s for every whale. With speeds measured elsewhere the margin is gone. With distances then measured inside the Gulf water stays possible by a third plan, so it is not ruled out there.
+- **Type:** five planned tests on known recordings of whales. No new whales.
+- **After this PR a reader should believe:** whales go with the tide rather than against it, at the entrance to the Gulf and in Jordan Basin, so water, or whales that go along with it, makes a part of the common course. Further in, the water of an ocean model fell short in the planned test, which took 1 m/s for every whale. With speeds measured elsewhere the margin is gone. With distances then measured inside the Gulf water stays possible by a third plan, and with the tide as a yardstick by a fifth. So it is not ruled out there. At the best value of the yardstick it makes less than a tenth of the likeness, but that has no vote.
 
 **One row of the README is new, one changes.** The row on the course inside the Gulf said that other currents are not excluded. It now says that those of a model fell short in a planned test, but are not ruled out. The progress bar is unchanged.
 
@@ -61,6 +61,20 @@ Mean cosine +0.85. The limit was +0.80, which three norths at random reach in 2.
 - The distances agree with those of @lemonleks's program at Virginia Canyons (34 whales, 0.89 in the middle), and **do not at Blake Escarpment**, where the sea is more than three times as deep. Inside the Gulf there is no second measurement.
 - With the makers' frame the published pairs inside the Gulf have +0.35 (0.16 to 0.52), before +0.29. At the entrance the common course stays unconfirmed, +0.11 (0.00 to 0.25). The pages of T-2233 and T-2022 say so now.
 
+**4. North foretold for one more recorder,** 85 km inside, 2023 ([plan](https://github.com/abarsegov/whales2human/blob/claude/gulf-water/experiments/gulf-water/plan-inside-north.md), rule 1476c0f3f8f, forecast 2b06244520b, both before we looked up its ships). Whales say 44° ± 49, ships 3°. 41 degrees apart, up to 60 counts as "with the tide". **A weak test:** a random north passes one time in three.
+
+**5. The tide as a yardstick, without distances** ([plan](https://github.com/abarsegov/whales2human/blob/claude/gulf-water/experiments/gulf-water/plan-yardstick.md) public as 0f07c16004c before the score). Water that carries a whale turns its bearing by current / distance. For the tide hour, strength and direction are known, and ships gave @lemonleks the north of the recorders. So the whales' answer to the tide says how much any water moves them.
+
+| Recorder | Whales | Answer to the tide, per km | Carried in full at our distances |
+| --- | ---: | ---: | ---: |
+| Jordan Basin 2022 and 2023 | 1,229 | **+0.144 (0.010 to 0.256)** | 0.22 |
+| 85 km inside, 2024 | 573 | +0.034 (-0.063 to 0.114) | 0.20 |
+| Wilkinson Basin 2023 | 324 | -0.24 ± 0.29, too few to tell | 0.21 |
+
+- **By the rule water alone stays possible.** The rule takes the upper end of each interval and adds a quarter. Then water is as much alike as real pairs in 1.1 to 3.2%, and without 24 to 27 April 2022 in 3.6, **7.7**, 4.0 and **8.9%**.
+- **After the score, no vote:** at the best value the model's water gives a likeness of +0.01 to +0.03, real pairs have +0.35. The answer of Jordan Basin is greatest within an hour of the model's tide, and as great in 0.2% of tries with the hours of whole weeks moved at random. With one yardstick for all places the rule would have been met (4.0% at most).
+- At the entrance the answer is only +0.03 per km. Either those whales are much farther away or they are not carried in full. Open.
+
 **Data:** our published bearings of #2022, #2233 and #2388. No recording was read again, but the clicks kept from them were. Currents of [S-GOMOFS](https://github.com/DenisSergeevitch/whales2human/blob/main/SOURCES.md#s-gomofs-tides-in-the-gulf-of-maine), 734 files of 2025, single numbers. Our table of them is included.
 
 **Commands** (Python 3.11, numpy), in `experiments/gulf-water`:
@@ -68,8 +82,10 @@ Mean cosine +0.85. The limit was +0.80, which three norths at random reach in 2.
 - `python3 north.py score 2022:231.9:-1 2023:326.8:-1 2024:232.8:-1`, expect `MEAN COSINE +0.85, limit 0.797: CARRIED BY THE TIDE`. With `--as-scored` it is +0.97, as first scored
 - `python3 carry.py score currents.csv.gz`, four minutes, expect `WATER ALONE DOES NOT MAKE IT`
 - `python3 near_water.py score currents.csv.gz`, three minutes, expect `WATER ALONE STAYS POSSIBLE`
+- `python3 inside_north.py score 3.2:-1`, expect `apart -41: WITH THE TIDE`
+- `python3 yardstick.py score 2022-504=12.9:yes 2023-929=-9.6:no 2023-696=177.7:no 2024-507=-75.1:yes`, three minutes, expect `WATER ALONE STAYS POSSIBLE (4 and 2 of 4 cases below 5%)`
 
-**Claim limit.** With the tide need not mean carried: whales that swim along with it look the same. The currents are a model of 2025 that nobody has checked against measurements inside the Gulf. Water can be a part of the common course there, and we cannot rule out that it is all of it. A recorder that turns a little ([#3175](https://github.com/DenisSergeevitch/whales2human/pull/3175)), food and whales that follow each other all stay open. No whale is shown to listen.
+**Claim limit.** With the tide need not mean carried: whales that swim along with it look the same, and so in part would a recorder that leans with it. The currents are a model of 2025 that nobody has checked against measurements inside the Gulf. Water can be a part of the common course there, and we cannot rule out that it is all of it. A recorder that turns a little ([#3175](https://github.com/DenisSergeevitch/whales2human/pull/3175)), food and whales that follow each other all stay open. No whale is shown to listen.
 
 ## Before requesting review
 

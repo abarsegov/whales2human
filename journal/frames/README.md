@@ -9,3 +9,5 @@
 | 2019 to 2020, development | +0.61 (0.46 to 0.74), 132 on 44 | [+0.65 (0.48 to 0.80)](far-development.txt), 100 on 31 |
 
 No verdict changes. Two recorders do not fit this frame, HAT378 (24% of loud clicks, development only) and VAC506 (29%, no pair). Without HAT378 the last row has fewer pairs. Program: [adeon.py](adeon.py).
+
+**Widened for few days** ([widen.py](widen.py), [output](widen.txt)), as in [T-3035](https://github.com/DenisSergeevitch/whales2human/pull/3035): 2017 to 2018 -0.01 to +0.92 with the new frame, -0.00 to +1.09 as published.
