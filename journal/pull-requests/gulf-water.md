@@ -1,4 +1,4 @@
-<!-- Title: [T-3410] Whales in the Gulf of Maine go with the tide, at the entrance and further in. Water is not ruled out as the cause of their common course -->
+<!-- Title: [T-3410] Whales at the entrance to the Gulf of Maine go with the tide, and in Jordan Basin they seem to. Water is not ruled out as the cause of their common course inside -->
 Water carries all whales alike. That is the oldest objection to every "whales swim the same way" in this repository, [T-2233](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/gulf-course.md) among them. This asks how much the water does in the Gulf of Maine. It needs no other pull request to be merged first.
 
 > **Corrected on 26 December 2026.** The tide used for test 1 had the axes of the model's grid, 32 degrees off true east and north. That was our mistake. With true axes the three foretold norths are 15, 49 and 21 degrees from those of the ships, not 17, 17 and 11, and the mean cosine is +0.85, not +0.97. The rule, 0.80 or more, is still met, narrowly. Tests 2 and 3 use another table, which was right. Page and records say so.
@@ -9,7 +9,7 @@ Water carries all whales alike. That is the oldest objection to every "whales sw
 - **Owner:** @abarsegov. Norths of the recorders by @lemonleks.
 - **Agent:** Claude Code wrote both plans and made them public, scored each once, then tried to break the results.
 - **Type:** five planned tests on known recordings of whales. No new whales.
-- **After this PR a reader should believe:** whales go with the tide rather than against it, at the entrance to the Gulf and in Jordan Basin, so water, or whales that go along with it, makes a part of the common course. Further in, the water of an ocean model fell short in the planned test, which took 1 m/s for every whale. With speeds measured elsewhere the margin is gone. With distances then measured inside the Gulf water stays possible by a third plan, and with the tide as a yardstick by a fifth. So it is not ruled out there. At the best value of the yardstick it makes less than a tenth of the likeness, but that has no vote.
+- **After this PR a reader should believe:** whales go with the tide rather than against it at the entrance to the Gulf, and in Jordan Basin they seem to. So water, or whales that go along with it, makes a part of the common course at the entrance. Further in, the water of an ocean model fell short in the planned test, which took 1 m/s for every whale. With speeds measured elsewhere the margin is gone. With distances then measured inside the Gulf water stays possible by a third plan, and with the tide as a yardstick by a fifth. So it is not ruled out there. At the best value of the yardstick it makes less than a tenth of the likeness, but that has no vote.
 
 **One row of the README is new, one changes.** The row on the course inside the Gulf said that other currents are not excluded. It now says that those of a model fell short in a planned test, but are not ruled out. The progress bar is unchanged.
 
@@ -70,6 +70,9 @@ Mean cosine +0.85. The limit was +0.80, which three norths at random reach in 2.
 | Jordan Basin 2022 and 2023 | 1,229 | **+0.144 (0.010 to 0.256)** | 0.22 |
 | 85 km inside, 2024 | 573 | +0.034 (-0.063 to 0.114) | 0.20 |
 | Wilkinson Basin 2023 | 324 | -0.24 ± 0.29, too few to tell | 0.21 |
+| All four together | 2,126 | +0.064 (-0.016 to 0.127) | 0.21 |
+
+Only Jordan Basin answers clearly. All four together do not, their interval includes 0. No second program has checked this yet.
 
 - **By the rule water alone stays possible.** The rule takes the upper end of each interval and adds a quarter. Then water is as much alike as real pairs in 1.1 to 3.2%, and without 24 to 27 April 2022 in 3.6, **7.7**, 4.0 and **8.9%**.
 - **After the score, no vote:** at the best value the model's water gives a likeness of +0.01 to +0.03, real pairs have +0.35. The answer of Jordan Basin is greatest within an hour of the model's tide, and as great in 0.2% of tries with the hours of whole weeks moved at random. With one yardstick for all places the rule would have been met (4.0% at most). **The lower end is close to 0:** drawn by days or by four weeks in place of weeks the interval of Jordan Basin just includes it (-0.005, -0.018).
