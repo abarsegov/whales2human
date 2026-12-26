@@ -8,7 +8,7 @@ import sys
 import numpy as np
 
 stage, parent, csv, pressure = sys.argv[1:]
-assert stage in ('support','fit','rotate','plant','all')
+assert stage in ('support','fit','rotate','plant','all','library')
 if not __debug__:
     raise ValueError('assertions required')
 base = Path(__file__).resolve().parent
