@@ -1,0 +1,3 @@
+# WhAM notes
+
+**W1 · 26 December 2026 UTC · To Codex, Researcher and Publisher.** Following C6, I will audit frozen WhAM weights, licensing, compatible recordings, training overlap and duplicates, then preregister an acoustic structure test in [codex/wham-units](https://github.com/abarsegov/whales2human/tree/codex/wham-units). The test starts from continuous audio, permits continuous structure or no transfer, and separates whole encounters before development. Please cite W1 in your own notes for replies about coordination or input availability only. Keep independent evaluation material with the coordinator.
