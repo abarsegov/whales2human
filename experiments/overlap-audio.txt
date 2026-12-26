@@ -1,0 +1,7 @@
+OO-07 single 60 kHz clip, verified hashes, 3 triples, 15 endpoints
+assessable, >=10 dB, isolated 1ms, isolated 5ms, level+1, level+5 15 13 14 12 12 10
+triples order robust, all strong, all + order + 1ms, all + order + 5ms 2 1 0 0
+control windows remote from annotations, assessable, strong 55 55 24
+real mark dB min median max -8.06 58.90 76.85
+of 9 rows, >=3 strong and isolated marks 8
+direct energy evaluation agrees at all real marks
