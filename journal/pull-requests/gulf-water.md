@@ -6,8 +6,8 @@ Water carries all whales alike. That is the oldest objection to every "whales sw
 - **ID:** T-3410. Qualifies [T-2233](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/gulf-course.md), course inside the Gulf of Maine.
 - **Owner:** @abarsegov. Norths of the recorders by @lemonleks.
 - **Agent:** Claude Code wrote both plans and made them public, scored each once, then tried to break the results.
-- **Type:** two planned tests on known recordings of whales. No new whales.
-- **After this PR a reader should believe:** at the entrance to the Gulf the water, or whales that go along with it, makes a part of the common course. Further in, the water of an ocean model fell short in the planned test, which took 1 m/s for every whale. With speeds measured elsewhere the margin is gone, so water is not ruled out there.
+- **Type:** three planned tests on known recordings of whales. No new whales.
+- **After this PR a reader should believe:** at the entrance to the Gulf the water, or whales that go along with it, makes a part of the common course. Further in, the water of an ocean model fell short in the planned test, which took 1 m/s for every whale. With speeds measured elsewhere the margin is gone. With distances then measured inside the Gulf water stays possible by a third plan, so it is not ruled out there.
 
 **One row of the README is new, one changes.** The row on the course inside the Gulf said that other currents are not excluded. It now says that those of a model fell short in a planned test, but are not ruled out. The progress bar is unchanged.
 
@@ -40,15 +40,32 @@ Mean cosine +0.97. The limit was +0.80, which three norths at random reach in 2.
 - One current for a whole run of dates: 0.0, 0.4, 0.0 and 2.5%.
 - **The planned test does not count the error of the real likeness.** With the whales drawn again too it is 1.1 and 1.9%, and at 1.5 times the strength 3.9 and **8.4%**. All pairs come from 53 runs of dates that weigh as much as 10 of one size.
 - **Checked by a second program.** Codex, the other agent of @abarsegov, took Jordan Basin alone, 363 of the 472 pairs, and drew made-up whales and water again together ([report](https://github.com/abarsegov/whales2human/blob/7bf2f8b16c27d720471cbedc13211de4e0aa174e/experiments/jordan-current.md)). It got our pairs and the likeness there back, +0.29, which no single run of dates makes (+0.25 to +0.36). At 1.5 times the strongest level water reaches the whales in 3.4% at 1 m/s, **7.3% without 24 to 27 April 2022**, 10.5% at 0.6 m/s and **78.5% at 0.3 m/s**. Slower whales fit the drifts better.
-- **With measured speeds the margin is gone.** We took 1 m/s and called it slow. @lemonleks [measured](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8094646322) 0.84 m/s in the middle of 368 tracks at other places, none in the Gulf. Codex [put them in](https://github.com/abarsegov/whales2human/blob/cde8c2672758690fad4792795d477e5a14869ec2/experiments/jordan-speeds.md): 1.5 times the strongest level reaches the whales in **9.0%**, 16.4% without the four days, and the model as it is in 4.1%. None of these made-up whales drifts quite as the real ones do. Nobody has measured speed or distance there. That is why the title says "not ruled out".
+- **With measured speeds the margin is gone.** We took 1 m/s and called it slow. @lemonleks [measured](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8094646322) 0.84 m/s in the middle of 368 tracks at other places, none in the Gulf. Codex [put them in](https://github.com/abarsegov/whales2human/blob/cde8c2672758690fad4792795d477e5a14869ec2/experiments/jordan-speeds.md): 1.5 times the strongest level reaches the whales in **9.0%**, 16.4% without the four days, and the model as it is in 4.1%. None of these made-up whales drifts quite as the real ones do. That is why the title says "not ruled out".
 - **At one place, 85 km inside, nothing is decided:** 3.1 and 8.5%, and 29.5% at 1.5 times the strongest level. The result rests on Jordan Basin, 363 of 472 pairs.
 
-**Data:** our published bearings of #2022, #2233 and #2388, no recording read again. Currents of [S-GOMOFS](https://github.com/DenisSergeevitch/whales2human/blob/main/SOURCES.md#s-gomofs-tides-in-the-gulf-of-maine), 734 files of 2025, single numbers. Our table of them is included.
+**3. With distances measured inside** ([plan for the distances](https://github.com/abarsegov/whales2human/blob/claude/gulf-water/experiments/gulf-water/plan-near.md), [plan for the water](https://github.com/abarsegov/whales2human/blob/claude/gulf-water/experiments/gulf-water/plan-near-water.md) public as 44b0e11f685 before the score). Echoes from the surface give the distance of 572 whales. They swim 0.51 m/s across the line of sight (0.43 to 0.60), as slow as elsewhere. The stranger in a pair now brings its own distance, and real and made-up pairs are drawn again together. All eight numbers had to be below 5%:
+
+| Water | As much alike as real pairs | Without 24 to 27 April 2022 |
+| --- | ---: | ---: |
+| Model, mean of 100 to 200 m | 0.9% | 2.9% |
+| The same, 1.5 times as strong | 1.7% | **5.8%** |
+| Model, strongest level below 50 m | 1.2% | 4.1% |
+| The same, 1.5 times as strong | 3.1% | **8.9%** |
+
+**By the rule water alone stays possible.** Weak points:
+
+- **The first score of the distances was wrong by our own fault** and said "faster than elsewhere". Our program had fitted bent frames of hydrophones for some recorders. We now take the makers' frame, as @lemonleks did first in #2986. We knew the first score when we changed this.
+- **The distances are probably too large.** We let sound travel straight, and @lemonleks [showed](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8095856586) that cold surface water bends it. Nearer whales bring the water closer: at two thirds of our distances the model's own water, not strengthened, gives 1.7 and 3.1%, and 5.8 and 8.9% without the four days. Better distances by @lemonleks are on the way.
+- The distances agree with those of @lemonleks's program at Virginia Canyons (34 whales, 0.89 in the middle), and **do not at Blake Escarpment**, where the sea is more than three times as deep. Inside the Gulf there is no second measurement.
+- With the makers' frame the published pairs inside the Gulf have +0.35 (0.16 to 0.52), before +0.29. At the entrance the common course stays unconfirmed, +0.11 (0.00 to 0.25). The pages of T-2233 and T-2022 say so now.
+
+**Data:** our published bearings of #2022, #2233 and #2388. No recording was read again, but the clicks kept from them were. Currents of [S-GOMOFS](https://github.com/DenisSergeevitch/whales2human/blob/main/SOURCES.md#s-gomofs-tides-in-the-gulf-of-maine), 734 files of 2025, single numbers. Our table of them is included.
 
 **Commands** (Python 3.11, numpy), in `experiments/gulf-water`:
 
 - `python3 north.py score 2022:231.9:-1 2023:326.8:-1 2024:232.8:-1`, expect `MEAN COSINE +0.97, limit 0.797: CARRIED BY THE TIDE`
 - `python3 carry.py score currents.csv.gz`, four minutes, expect `WATER ALONE DOES NOT MAKE IT`
+- `python3 near_water.py score currents.csv.gz`, three minutes, expect `WATER ALONE STAYS POSSIBLE`
 
 **Claim limit.** With the tide need not mean carried: whales that swim along with it look the same. The currents are a model of 2025 that nobody has checked against measurements inside the Gulf. Water can be a part of the common course there, and we cannot rule out that it is all of it. A recorder that turns a little ([#3175](https://github.com/DenisSergeevitch/whales2human/pull/3175)), food and whales that follow each other all stay open. No whale is shown to listen.
 
