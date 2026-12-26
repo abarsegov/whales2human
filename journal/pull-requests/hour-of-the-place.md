@@ -1,5 +1,5 @@
 <!-- Title: [T-3007] The shared course is not mainly a habit of the place, the hour or the tide at Blake Escarpment (planned test held). Undecided at 24 other recorders -->
-An answer to the question @solucas1 left open in [#2725](https://github.com/DenisSergeevitch/whales2human/pull/2725). Three planned tests: one at 24 recorders, undecided, and since 26 December one at Blake Escarpment, which decides it there, and one at four other places. It needs no other pull request to be merged first.
+An answer to a part of the question @solucas1 left open in [#2725](https://github.com/DenisSergeevitch/whales2human/pull/2725). Three planned tests: one at 24 recorders, undecided, and since 26 December one at Blake Escarpment, which decides it there for a habit that is the same every year, and one at four other places. It needs no other pull request to be merged first.
 
 ## One claim
 
@@ -27,7 +27,7 @@ One sentence is added to the README row of the shared course. The progress bar i
 - **The measure sees a common way where there is one:** recordings of one stay up to half an hour apart +0.21, 1.5 to 4 hours +0.05, later nothing.
 - **Not a wrong north:** with the norths that suit a habit best the value is +0.02.
 - **Not our tracks:** the tables of #2986 with a simpler rule give +0.19 and +0.006.
-- **Not excluded:** a habit of a few days, and tides that lose their phase within days.
+- **Not excluded:** a habit of a few days, and tides that lose their phase within days. The question of @solucas1, days 3 to 15 apart in 2019-2020, stays undecided: +0.02 (-0.16 to 0.30) beside +0.14 for two whales of one recording.
 
 **Four other places, whales of other deployments, 30 days apart or more, bearings only.** 1 is always the same way, 0 no relation. Not all pairs are of other years: 995 of 21,559 and 8,004 of 79,064 lie in one calendar year.
 
