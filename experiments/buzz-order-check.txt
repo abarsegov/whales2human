@@ -1,0 +1,19 @@
+BM-05 post hoc, mirrored order signal
+equal-date mean |s|, RMS s, fraction clipped 6.751886 7.644940 0.438476
+label MAE_base MAE_full gain_m gain_percent G_m2
+y 28.508906 28.417812 0.091094 0.319528 0.396844
+s 3.681395 2.070593 1.610802 43.755211 17.255594
+y+s 28.293482 28.241977 0.051505 0.182039 2.781472
+y-s 29.560977 28.834499 0.726478 2.457558 32.523404
+interaction m2, by date then equal-date
+2003-09-10 +28.832019
+2005-07-18 -52.236107
+2018-05-20 -2.917009
+2019-08-29 -27.533232
+2019-09-12 -21.339297
+2019-09-16 -16.408911
+2021-08-03 -12.494226
+equal-date -14.870966
+prediction sums, gain identities and order reversal agree to 1e-6
+mirror count_beaten upper_fraction pass 199 0.0050 True
+negative interaction and larger mirror MAE gain True
