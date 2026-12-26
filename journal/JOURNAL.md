@@ -2079,6 +2079,6 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
   - **Our own attack hit:** where another whale of the second recording can be the first one +0.12 (-0.14 to 0.34), where none can +0.36. That is how one whale with a wrong distance would look.
   - **Test 2, two whales by the spacing of their pulses, no distance used (plan 11830e0e661 at 21:21 UTC, scored once): +0.24 (0.02 to 0.44), HELD,** 634 pairs on 47 dates worth 16.1. One whale and itself +0.56 (0.40 to 0.73).
   - **The distances are vindicated:** of pairs that are two by place 5% have one spacing, of whales heard together 6%.
-  - **Either mark:** +0.23 (0.08 to 0.38). Against a turning recorder: less and more than 90 degrees apart added +0.43 (0.07 to 0.77), a turn gives 0.
+  - **Either mark:** +0.23 (0.08 to 0.38). Against a turning recorder: less and more than 90 degrees apart added +0.43 (0.07 to 0.77), a turn gives 0. Checked on made-up turns (`turns.py`): 0.00 to +0.02, none of 1,200 as high.
   - **Weak:** known recordings, mostly less than an hour, Jordan Basin alone +0.19 (-0.07 to 0.41). **New whales decide,** same program, order E187, E188, E189.
   - **Lesson:** a mark measured for another question (pulse spacing, 23 December) can judge a new one (distance). Look for such tables before giving up on an attack.

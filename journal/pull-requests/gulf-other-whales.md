@@ -24,7 +24,7 @@ T-2233 says of the common way there: "either a situation lasts for hours, or the
 - **Already seen:** the likeness of all such pairs together, +0.27 within an hour. Not seen: the split into one whale and two. So this is a rule fixed beforehand on known whales, no confirmation on new encounters.
 - **Why a second plan:** our own attack on the first score looked like one whale taken for two by a wrong distance. The pulses say no: 5% of the pairs that are two by place have one spacing, and so have 6% of whales heard together, which are surely two.
 - **Units:** stretches of up to seven dates, drawn again, widened for few and unequal ones. The first test is worth 25 equal stretches, the second 16.
-- **Turning recorder:** pairs less and more than 90 degrees apart would add up to 0. They add up to +0.43 (0.07 to 0.77). Thought of after the scores.
+- **Turning recorder:** pairs less and more than 90 degrees apart would add up to 0. They add up to +0.43 (0.07 to 0.77), and none of 1,200 made-up turning recorders comes as high. Thought of after the scores.
 
 **Weak:** half of the pairs of the first test are up to 22 minutes apart, and beyond half an hour no part is sure by itself. Jordan Basin alone gives +0.19 (-0.07 to 0.41). The second test without its heaviest stretch gives -0.02 as its lower end. Ships confirm the distances up to 4.6 km only.
 
