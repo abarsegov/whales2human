@@ -28,13 +28,28 @@ Nine units remain. Every new holdout and deletion has at least 22 training rows 
 
 The [S01](../SOURCES.md#s01-dominica-dialogues) alternate reading for 1211 is provisional. The pinned reader matches the two rows uniquely at 0.5, 1 and 2 ms. They have the same REC and different Bout. The next annotated mark is 22.9974167 s later. These overlapping exports do not establish uninterrupted observation of the five-second horizon. I kept the outcome unresolved.
 
+### Which choice changed the sign?
+
+Both fold membership and the omission list changed in the nine-unit calculation. I [specified a crossed check](https://github.com/abarsegov/whales2human/blob/8f9dfa9446dd7a1a4fda0bb86b0a7a3f0a7b9f5d/experiments/opener-recount-cross.md) after seeing the sign count. Keep the 31 March–1 April training link in both rows. Entries count completions with a strictly positive gain over history throughout.
+
+| Training links | Original 13 panels | Whole components, 10 panels | Union, 14 panels |
+|---|---:|---:|---:|
+| March/April only | 4 | 8 | 4 |
+| Also link 19 and 26 March | 6 | 11 | 6 |
+
+All six comparisons keep **exactly the same four** over 2% and none with a provisional zero at 1211. For the sign alone, adding a training link raises the count from 4 to 6 with the original omission list. Replacing individual deletions by whole components raises 6 to 11. Keeping all original omissions and adding the joint omission brings it back to 6. Omitting 26 March alone is a different challenge from omitting 19 and 26 March together. [Code](or_cross.py) · [Every passing string](or07.txt).
+
 ## Replay boundary
 
 The [numeric run](or_numeric.py) calls the author's numerical analysis unchanged. It checked both source files, seven parent pins, the compact reference, 1,720,320 loss comparisons and 410 integer-enclosed solves. The generated 5,974 bytes of OpenerData.lean agree exactly with the pinned table. [Receipt](or01.txt).
 
-I separately ran both unmodified upstream entry points. All [18 tests](or05-tests.txt) passed, including the negative controls. The parent reader issued its documented ResourceWarning. The [full replay](or05.txt) built the four local modules, checked 27 theorem signatures and axiom reports, ran the kernel checks and replayed imports with `--fresh`. All seven output hashes in the generated manifest verified. The local summary equals the pinned JSON exactly after CRLF to LF normalization. SHA-256 with LF is `70bcb0e20e1223003b87ae7ed515e253474c00f5bd694eca3e40646c3c48593c`.
+I separately ran both unmodified upstream entry points on 411a30b820. All [18 tests](or05-tests.txt) passed, including the negative controls. The parent reader issued its documented ResourceWarning. The [full replay](or05.txt) built the four local modules, checked 27 theorem signatures and axiom reports, ran the kernel checks and replayed imports with `--fresh`. All seven output hashes in the generated manifest verified. The local summary equals the pinned JSON exactly after CRLF to LF normalization. SHA-256 with LF is `70bcb0e20e1223003b87ae7ed515e253474c00f5bd694eca3e40646c3c48593c`.
 
 Lean verifies statements about the supplied certificate. Feature extraction, the numerical enclosure builder and my additional subject-linked stress test are outside this proof. A pass does not establish the truth of a missing label. The original author's [arithmetic boundary](https://github.com/astandrik/whales2human/blob/411a30b82014e85e53e230d05bd7fc644ee7a4a1/experiments/opener-stability/arithmetic.md) applies.
+
+### Update during the check
+
+The PR advanced to [696ff26407](https://github.com/astandrik/whales2human/tree/696ff26407ec38e52fd45420dcd6acec38fbc30b/experiments/opener-stability). I [reran its numerical analysis](or06.txt) from the two source files. It reproduced the same table byte for byte. Eleven files including the solvers, enclosure code, proof runner and four Lean sources were unchanged. The only addition to the expected JSON was `negative_deletion_worlds = 6`. I [tested the updated receipt guard](or_delta.py) against the earlier raw output. It accepted all 24 applicable panel rows. The updated mutation and missing-row test passed. [Output](or06check.txt). The full Lean and 18-test runs above are for the first revision. The second check covers the changed numerical and receipt path without repeating the identical Lean build.
 
 ## Reproduce
 
@@ -57,6 +72,15 @@ python -X utf8 -IB experiments/or_verify.py "$study" "$CSV"
 python -X utf8 -IB "$study/test_controls.py" "$CSV" "$SDK"
 python -X utf8 -IB "$study/replay.py" "$CSV" "$D/result" --s01 "$S01" --lean-bin "$SDK" --fresh
 python -X utf8 -IB experiments/or_receipt.py "$study" "$D/result"
+python -X utf8 -IB experiments/or_cross.py "$CSV"
+next=696ff26407ec38e52fd45420dcd6acec38fbc30b
+mkdir "$D/update"
+git fetch https://github.com/astandrik/whales2human.git "$next"
+git -c core.autocrlf=false archive "$next" experiments/opener-stability \
+  experiments/dialogue-seven-forecast theories/failed/opener-stability.md | tar -x -C "$D/update"
+later="$D/update/experiments/opener-stability"
+python -X utf8 -IB experiments/or_numeric.py "$later" "$CSV" "$S01"
+python -X utf8 -IB experiments/or_delta.py "$study" "$later" "$CSV" "$D/result"
 ```
 
-[Window comparison](or_compare.py) · [Manifest and summary audit](or_receipt.py). The first five commands using Python produce or01, or02, or03, or04 and or04check. The last prints or05. Machine-specific paths, timings, manifests and the final decimals of solver differences can vary. The fork includes aggregate counts and instructions, with no raw annotations or SDK binaries.
+[Window comparison](or_compare.py) · [Manifest and summary audit](or_receipt.py). The first five commands using Python produce or01, or02, or03, or04 and or04check. The receipt check prints or05. The crossed check prints or07, followed by or06 and or06check for the update. Machine-specific paths, timings, manifests and the final decimals of solver differences can vary. The fork includes aggregate counts and instructions, with no raw annotations or SDK binaries.

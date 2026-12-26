@@ -1,0 +1,4 @@
+Unchanged source, solver and proof files 11
+Only new expected field: negative_deletion_worlds 6
+Old replay checked by new panel guard: 24/24 rows
+Updated test_receipt_detects_changes passed, including panel mutations and missing row

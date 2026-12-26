@@ -1,0 +1,6 @@
+S19A, S01 and seven parent source checks OK. Reference receipt matched.
+S01 alternate link {'tolerances_ms': [0.5, 1.0, 2.0], 'same_rec': True, 'same_bout': False, 'date_strings': 2, 'deployment_dates': 1, 'mutual_unique': True, 'gap_s': 22.9974167, 'alternate_h': 0}
+loss checks 1720320 integer-enclosed operators 410
+OpenerData.lean exact bytes 5974 SHA-256 3a7a0088c67b59f5503e680d04f35e5cb79f01dd5300f4dcfe84d3df7b26c56b
+pass counts positive then >2% {'32': [2912, 2256], '40': [4, 4], '41': [0, 0]}
+Numerical and table checks only. Lean is a separate stage.
