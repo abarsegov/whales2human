@@ -1,5 +1,93 @@
 [
  {
+  "number": 3308,
+  "title": "[NEW] Can an early click fingerprint recover a later partner at the other lander?",
+  "author": "eugeneasib",
+  "draft": true,
+  "updated_at": "2026-12-26T08:37:03Z",
+  "branch": null
+ },
+ {
+  "number": 3307,
+  "title": "[T-3307] Can the mapped seafloor supply the lateral reflection in the one-source example?",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T08:36:36Z",
+  "branch": null
+ },
+ {
+  "number": 3306,
+  "title": "[T-1477] Does stricter peak detection recover complete rows on continuous audio?",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-26T08:29:31Z",
+  "branch": null
+ },
+ {
+  "number": 3305,
+  "title": "[T-3305] Do two trajectories predict later arrivals better than one and its image?",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T08:23:36Z",
+  "branch": null
+ },
+ {
+  "number": 3304,
+  "title": "[T-3304] Do both receivers see the same change in angular separation?",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T08:21:04Z",
+  "branch": null
+ },
+ {
+  "number": 3303,
+  "title": "[T-3303] Can two local arrays fix a common 3D geometry for both tracks?",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T08:20:45Z",
+  "branch": null
+ },
+ {
+  "number": 3302,
+  "title": "[T-3302] The five candidate clicks agree across tags, but the low references lose their support",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-26T08:24:15Z",
+  "branch": null
+ },
+ {
+  "number": 3301,
+  "title": "[T-3301] Can one moving source generate two persistent timing links?",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T08:14:55Z",
+  "branch": null
+ },
+ {
+  "number": 3300,
+  "title": "[T-3300] How often does a second choice change the stable pair?",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T08:20:24Z",
+  "branch": null
+ },
+ {
+  "number": 3299,
+  "title": "[T-3299] Which original links survive redetection, regrouping and partner selection?",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T08:12:12Z",
+  "branch": null
+ },
+ {
+  "number": 3298,
+  "title": "[T-3298] Do the two November exceptions survive a search for alternative arrivals?",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T08:09:16Z",
+  "branch": null
+ },
+ {
   "number": 3297,
   "title": "[T-3297] Can one offset or linear drift reconcile the arrival times?",
   "author": "eugeneasib",
@@ -17,10 +105,10 @@
  },
  {
   "number": 3295,
-  "title": "[T-1328] Does the timing of a companion’s last click survive shuffling only runs that fit?",
+  "title": "[T-1328] Leaving room for the next click run changes the timing result only when doubtful starts count",
   "author": "ivan-magda",
-  "draft": true,
-  "updated_at": "2026-12-26T08:05:44Z",
+  "draft": false,
+  "updated_at": "2026-12-26T08:11:33Z",
   "branch": null
  },
  {
@@ -44,7 +132,7 @@
   "title": "[T-2163] Can spectra split long gap groups without a supplied row count?",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-26T08:01:49Z",
+  "updated_at": "2026-12-26T08:21:15Z",
   "branch": null
  },
  {
@@ -204,7 +292,7 @@
   "title": "[T-3272] On four S19A tag pairs, calls missing from the listener's tag give no usable natural experiment (Stage 5, Cause)",
   "author": "aklto",
   "draft": false,
-  "updated_at": "2026-12-26T07:50:24Z",
+  "updated_at": "2026-12-26T08:22:20Z",
   "branch": null
  },
  {
@@ -300,7 +388,7 @@
   "title": "[T-3260] A partner's identity coda and the listener's turn: too few other codas to tell (17 in 5 episodes)",
   "author": "aklto",
   "draft": false,
-  "updated_at": "2026-12-26T07:33:06Z",
+  "updated_at": "2026-12-26T08:31:59Z",
   "branch": null
  },
  {
@@ -476,7 +564,7 @@
   "title": "[T-3238] Which two-track minutes survive regrouping from the sound?",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-26T07:05:20Z",
+  "updated_at": "2026-12-26T08:20:48Z",
   "branch": null
  },
  {
@@ -796,7 +884,7 @@
   "title": "[T-3198] What does a hunting sperm whale do when another one makes a coda? The plan, public before the score",
   "author": "sergey-nechaev",
   "draft": true,
-  "updated_at": "2026-12-26T08:08:04Z",
+  "updated_at": "2026-12-26T08:20:18Z",
   "branch": null
  },
  {
@@ -977,10 +1065,10 @@
  },
  {
   "number": 3175,
-  "title": "[T-3175] A whale that begins to click already swims the way of those that hunt, and not towards them (three planned tests, seven more places)",
+  "title": "[T-3175] At Blake Escarpment a whale that begins to click already swims the way of those that hunt, and does not head straight for them (planned tests)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-26T07:20:39Z",
+  "updated_at": "2026-12-26T08:24:11Z",
   "branch": null
  },
  {
@@ -1116,7 +1204,7 @@
   "title": "[T-3158] Where is north for the whales? Passing ships say it, and check the directions of 21 sea-floor recorders",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-26T08:05:30Z",
+  "updated_at": "2026-12-26T08:11:40Z",
   "branch": null
  },
  {
@@ -1668,7 +1756,7 @@
   "title": "[T-3063] Can a second recorder confirm two active tracks in the same minute?",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-26T07:17:19Z",
+  "updated_at": "2026-12-26T08:23:54Z",
   "branch": null
  },
  {
@@ -1700,7 +1788,7 @@
   "title": "[T-3007] The shared course is not mainly a habit of the place, the hour or the tide at Blake Escarpment (planned test held). Undecided at 24 other recorders",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-26T07:51:16Z",
+  "updated_at": "2026-12-26T08:20:25Z",
   "branch": null
  },
  {
