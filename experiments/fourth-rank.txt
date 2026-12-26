@@ -1,0 +1,122 @@
+== all ==
+prefixes, margins, no new wearer yet, >=3 references 1611 1609 1378 617
+case digest 9d81923fbc12f963c3237599fdc1669d4413db54ffeb2cb23a7524a861b4e5b6
+component   n positives distinct-first-targets rank-sd
+061 368 30 29 0.6819
+078+085 108 7 7 0.6603
+097 17 3 3 0.5614
+100+114+133+134 69 1 1 0.7052
+103 22 0 0 0.6720
+106 7 1 1 0.7961
+115 26 0 0 0.6606
+issues, positives, qualifying components 617 42 4
+full 617 42 B R D placebo slope(R)
+061 0.07685045 0.07691121 0.07674996 0.07683108 0.03291077
+078+085 0.05075452 0.05168362 0.05062964 0.04978687 -0.21690561
+097 0.12738218 0.12746179 0.12707650 0.12102860 -0.18152324
+100+114+133+134 0.02072703 0.02261640 0.02102714 0.02316525 -0.21722920
+103 0.00856435 0.00879358 0.01048216 0.00814291 -0.17529885
+106 0.09152098 0.08120682 0.09077021 0.10366304 -0.14679690
+115 0.00618870 0.00672008 0.00638040 0.00550007 -0.17878295
+means 0.05456975 0.05362764 0.05473086 0.05544540 vs B +0.00094210 vs D +0.00110322 vs placebo +0.00181776 positive slopes 1 / 7
+oracle ceiling vs B 0.05456975
+drop 061 gain vs B -0.00092276
+drop 078+085 gain vs B +0.00103890
+drop 097 gain vs B +0.00105227
+drop 100+114+133+134 gain vs B +0.00207336
+drop 103 gain vs B +0.00117059
+drop 106 gain vs B -0.00052045
+drop 115 gain vs B +0.00128668
+prefix-clean thinned 533 40 B R D placebo slope(R)
+061 0.08450815 0.08457573 0.08439077 0.08447682 0.02900550
+078+085 0.05326454 0.05432118 0.05309790 0.05260495 -0.22862385
+097 0.13606657 0.13613788 0.13569680 0.13043270 -0.19229433
+100+114+133+134 0.02512988 0.02767021 0.02555252 0.02798540 -0.23149751
+103 0.00849852 0.00885243 0.01057111 0.00809072 -0.18795827
+106 0.09269350 0.08179540 0.09196887 0.10334377 -0.15763843
+115 0.00784016 0.00852245 0.00811635 0.00682418 -0.19009479
+means 0.05828590 0.05741075 0.05848490 0.05910836 vs B +0.00087515 vs D +0.00107415 vs placebo +0.00169761 positive slopes 1 / 7
+without 061 249 12 B R D placebo slope(R)
+078+085 0.05218597 0.05224670 0.05225892 0.05211687 -0.02917327
+097 0.14134226 0.14125209 0.14119132 0.14331103 0.01413280
+100+114+133+134 0.01647310 0.01652040 0.01653432 0.01664672 -0.01618566
+103 0.00174552 0.00173528 0.00220936 0.00175211 0.02892734
+106 0.09620031 0.10171023 0.09611165 0.09999300 0.09683267
+115 0.00643615 0.00645520 0.00648497 0.00649168 0.03570388
+means 0.05239722 0.05331998 0.05246509 0.05338524 vs B -0.00092276 vs D -0.00085489 vs placebo +0.00006525 positive slopes 4 / 6
+injected 0 clear score screen 0 / 200 gain vs B q05,50,95 -0.00133587 -0.00023000 0.00128976
+injected 1.5 clear score screen 189 / 200 gain vs B q05,50,95 0.00472344 0.02075629 0.03680177
+== verified ==
+sha256 9d81923fbc12f963c3237599fdc1669d4413db54ffeb2cb23a7524a861b4e5b6 issues 617 positives 42
+five_component_gate 4 FAIL: diagnostic fits only
+component 061 n 368 positive 30 distinct_first_positive_targets 29 varying_rank True
+   B brier 0.076850450 slope NA
+   R brier 0.076911213 slope 0.032910763
+   D brier 0.076749964 slope -0.057390207
+component 078+085 n 108 positive 7 distinct_first_positive_targets 7 varying_rank True
+   B brier 0.050754521 slope NA
+   R brier 0.051683616 slope -0.216905571
+   D brier 0.050629638 slope -0.202982349
+component 097 n 17 positive 3 distinct_first_positive_targets 3 varying_rank True
+   B brier 0.127382187 slope NA
+   R brier 0.127461789 slope -0.181523198
+   D brier 0.127076505 slope -0.232206800
+component 100+114+133+134 n 69 positive 1 distinct_first_positive_targets 1 varying_rank True
+   B brier 0.020727029 slope NA
+   R brier 0.022616397 slope -0.217229184
+   D brier 0.021027140 slope -0.235074776
+component 103 n 22 positive 0 distinct_first_positive_targets 0 varying_rank True
+   B brier 0.008564353 slope NA
+   R brier 0.008793579 slope -0.175298874
+   D brier 0.010482164 slope -0.274546925
+component 106 n 7 positive 1 distinct_first_positive_targets 1 varying_rank True
+   B brier 0.091520985 slope NA
+   R brier 0.081206836 slope -0.146796869
+   D brier 0.090770227 slope -0.231669905
+component 115 n 26 positive 0 distinct_first_positive_targets 0 varying_rank True
+   B brier 0.006188700 slope NA
+   R brier 0.006720078 slope -0.178782853
+   D brier 0.006380397 slope -0.240411095
+overall B equal_component_brier 0.054569746
+overall R equal_component_brier 0.053627644
+overall D equal_component_brier 0.054730862
+maximum_possible_gain_vs_B 0.054569746
+== retained ==
+sha256 9d81923fbc12f963c3237599fdc1669d4413db54ffeb2cb23a7524a861b4e5b6 issues 617 positives 42
+five_component_gate 4 FAIL: diagnostic fits only
+component 061 n 368 positive 30 distinct_first_positive_targets 29 varying_rank True
+   B brier 0.076837159 slope NA
+   R brier 0.076898338 slope 0.033339320
+   D brier 0.076733850 slope -0.058340553
+component 078+085 n 108 positive 7 distinct_first_positive_targets 7 varying_rank True
+   B brier 0.050746409 slope NA
+   R brier 0.051674979 slope -0.215806763
+   D brier 0.050618956 slope -0.204004471
+component 097 n 17 positive 3 distinct_first_positive_targets 3 varying_rank True
+   B brier 0.127341320 slope NA
+   R brier 0.127424675 slope -0.180514758
+   D brier 0.127030958 slope -0.233505576
+component 100+114+133+134 n 69 positive 1 distinct_first_positive_targets 1 varying_rank True
+   B brier 0.020753697 slope NA
+   R brier 0.022627348 slope -0.216098882
+   D brier 0.021059648 slope -0.236542575
+component 103 n 22 positive 0 distinct_first_positive_targets 0 varying_rank True
+   B brier 0.008182355 slope NA
+   R brier 0.008505915 slope -0.175298874
+   D brier 0.009995102 slope -0.274546925
+component 106 n 7 positive 1 distinct_first_positive_targets 1 varying_rank True
+   B brier 0.091487227 slope NA
+   R brier 0.081231882 slope -0.145769616
+   D brier 0.090726110 slope -0.232965660
+component 115 n 26 positive 0 distinct_first_positive_targets 0 varying_rank True
+   B brier 0.006210827 slope NA
+   R brier 0.006733736 slope -0.177731937
+   D brier 0.006406343 slope -0.241776107
+overall B equal_component_brier 0.054508428
+overall R equal_component_brier 0.053585268
+overall D equal_component_brier 0.054652995
+maximum_possible_gain_vs_B 0.054508428
+== truncated ==
+prefixes, margins, no new wearer yet, >=3 references 1611 1609 1378 617
+case digest 9d81923fbc12f963c3237599fdc1669d4413db54ffeb2cb23a7524a861b4e5b6
+all baseline, rank and raw timing inputs recovered after truncation 617
