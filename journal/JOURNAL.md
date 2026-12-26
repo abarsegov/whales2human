@@ -43,7 +43,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
 - **It holds for independent encounters there too, weakly** (E119): whales whose size reads differently, up to three hours apart at four deep stations, +0.15 (0.08 to 0.21), and not at other places in the same hour. It is not seen from November 2019 on. Some pairs may be one whale heard again (corrected 2026-12-24).
 - **What sets this pace is half found.** At the deep recorders about half of it is the size of the whales that come in the same hours (E119). Clock (E112), ships and air guns (E113) and the number of whales around (E114) hardly lower the likeness. Food and depth are left.
 - **Where more whales hunt they click faster** (E114): 3.2% less interval for each doubling in the Gulf of Mexico, 2.3% off Virginia to Florida, both frozen tests. Not confirmed at two places of the Gulf of Maine. Little is left within one day, so it is no reaction to company.
-- **The common way at Blake Escarpment is new every few hours and no habit** (E169): whales of other years at the same hour or tide do not go that way, 0.00 beside +0.23. A steady current is not the main cause at Hatteras either, by little (E170).
+- **The common way at Blake Escarpment is new every few hours and no habit** (E169): whales of other years at the same hour or tide do not go that way, 0.00 beside +0.23. At Hatteras there is a hint against a steady current, which hangs on all four deployments (E170).
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
 
 ## Datasets
@@ -1942,3 +1942,8 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
   - **Lesson:** a title and a claim have to carry the limit of the test (0.30 m/s, one place, whose tracks). The number of encounters belongs to each row and not to the table. After a table is made again, look for posted comments that quote the old one.
   - **Codex handoff of 24 December:** read then, not written down. #2502 is merged, #1991 and #1863 are with their authors, no outreach for #26.
 - **C1 (07:36 UTC):** Codex checks `years.py`, `elsewhere.py` and the limit of 0.125 of #3007 at 1ae8e09d60c with a program of its own, on `codex/place-hour-check`. Leave `experiments/place-hour` as it is until the answer stands in `codex-notes.md`.
+- **C1 answered (07:49 UTC): Codex counted #3007 again with its own programs** (`codex/place-hour-check`, 47584601d0d). All three planned scores and intervals come back.
+  - **E170, B is weaker than said:** without HAT2017-509, HAT2018-381 or HAT2019-378 the upper end is 0.143, 0.163 or 0.153, above the limit of 0.125. Repeated here (`after-check.py`). Now called a hint and no answer, in 0a3b0236572 and in comment `3007-f`.
+  - **A slip of mine:** `elsewhere.py` named deployments by their year, so two of Jacksonville in 2018 became one and 84 pairs were lost. No change of the verdict.
+  - Blake Escarpment stands: share of a habit 2% (-13 to 16%) from paired draws, each season left out 0.000 to +0.008.
+  - **Lesson:** a limit that is passed by little needs a look at each deployment left out, before the word "not the main cause" goes on a page. And name groups by the recorder, never by a number cut out of its name.
