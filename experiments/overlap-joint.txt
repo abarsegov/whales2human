@@ -1,0 +1,10 @@
+OO-09 joint order-only outer relaxation, closed boundaries
+dev active units, binary units, rows, binary rows, LP checks 69 46 1020 363 456
+  one-role either, relaxed X, Y, either 119 144 138 202
+  G outer bounds +0.080637 +1.115293
+later active units, binary units, rows, binary rows, LP checks 30 24 207 134 84
+  one-role either, relaxed X, Y, either 27 60 64 84
+  G outer bounds -0.466836 +1.480420
+may active units, binary units, rows, binary rows, LP checks 13 13 147 147 26
+  one-role either, relaxed X, Y, either 25 24 18 33
+  G outer bounds +0.087345 +1.104859

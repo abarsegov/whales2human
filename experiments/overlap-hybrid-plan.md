@@ -1,0 +1,5 @@
+# OO-10 · Tighten the joint bound with exact two-role comparisons
+
+Post hoc mathematical refinement after [OO-09](overlap-joint.txt) by @abarsegov with OpenAI Codex, 26 December 2026 UTC. Same known annotations and limitations. The order-only relaxation left the sign open on later S01. [OO-08](overlap-fixed-plan.md) constrains the original comparisons exactly but moves only one role. In any contributing unit with two distinct roles, translating both has precisely one relative degree of freedom. Modulo a common translation, the displacement range is ±3 s.
+
+Add the per-unit exact cell bounds from OO-08 on the binary units to the conservative joint cell bounds from OO-09 on all other units, then repeat the identical independent-cell calculation of the lower and upper bound on G. As in OO-08, alternative placements must have positive width greater than 1 ns on binary units. Keep all original assignments available. Require cell-wise nesting within the wider OO-09 envelope and equality with OO-08 on all-binary May. If later S01 still crosses zero, report unresolved. No new selection, refit, or hypothesis about the animals.

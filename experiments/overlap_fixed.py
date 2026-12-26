@@ -83,7 +83,7 @@ def count(rows):
     return a
 
 
-def audit_unit(k, data, screen):
+def audit_unit(k, data, screen, witness=None):
     v = data[k]
     roles = sorted({r['voice'] for r in v})
     ground = dict.fromkeys(roles, 0.)
@@ -138,6 +138,8 @@ def audit_unit(k, data, screen):
             least = np.minimum(least, a)
             most = np.maximum(most, a)
     assert not (possible & ~order).any(), (k, 'order-only bound')
+    if witness is not None:
+        witness.update(mutable=possible)
     return (len(observed),int(order.any(axis=1).sum()),int(possible[:,0].sum()),
             int(possible[:,1].sum()),int(possible.any(axis=1).sum()),maximum,
             int(seen), tried, accepted, checked), least, most
@@ -158,18 +160,19 @@ def envelope(tables):
     print('  G outer bounds', f'{lower[1]-upper[0]:+.6f}', f'{upper[1]-lower[0]:+.6f}')
 
 
-fixture()
-print('OO-08 offset cells, one role per unit, original onset order and selected identities')
-for screen in [True,False]:
-    for label in ['dev','later','may']:
-        data = oo['panel'][label]
-        tables = [audit_unit(k, data, screen) for k in data]
-        tables = [t for t in tables if t is not None]
-        q = np.sum([t[0] for t in tables], axis=0)
-        expected = {'dev': (1137,1020), 'later': (247,207), 'may': (147,147)}
-        assert q[0] == expected[label][int(screen)]
-        print(label, 'screen', int(screen), 'n, order only, X, Y, either, maximum', *q[:6])
-        print('  changed units, active units, cells tried, accepted, changed',
-              q[6], len(tables), *q[7:])
-        if screen:
-            envelope(tables)
+if __name__ == '__main__':
+    fixture()
+    print('OO-08 offset cells, one role per unit, original onset order and selected identities')
+    for screen in [True,False]:
+        for label in ['dev','later','may']:
+            data = oo['panel'][label]
+            tables = [audit_unit(k, data, screen) for k in data]
+            tables = [t for t in tables if t is not None]
+            q = np.sum([t[0] for t in tables], axis=0)
+            expected = {'dev': (1137,1020), 'later': (247,207), 'may': (147,147)}
+            assert q[0] == expected[label][int(screen)]
+            print(label, 'screen', int(screen), 'n, order only, X, Y, either, maximum', *q[:6])
+            print('  changed units, active units, cells tried, accepted, changed',
+                  q[6], len(tables), *q[7:])
+            if screen:
+                envelope(tables)
