@@ -1,0 +1,73 @@
+AC-01 fit 729 repairs 140 117 drops 0
+original 1121 singles 510 H-F, C-F -0.008581698 +0.000631048 rotation tail 8 RETIRE
+C-F by pair +0.009393173 -0.028713169 -0.007543697 +0.029387884
+UTC 1121 singles 556 H-F, C-F +0.019960698 +0.009462888 rotation tail 1 CANDIDATE
+C-F by pair +0.009393173 +0.001088722 -0.002018230 +0.029387884
+241 singles 218 misses H C F 53 52 45
+245 singles 102 misses H C F 15 17 15
+255 singles 161 misses H C F 15 11 13
+259 singles 75 misses H C F 29 26 26
+C-F resample 2.5/97.5% -0.000464754 +0.022313094
+AC-02 sweep and independent clipping
+241a used, edges, patterns, fixed, affine 708 14 41 12 24
+241b used, edges, patterns, fixed, affine 704 16 34 10 13
+241 fixed, affine 120 312
+244a used, edges, patterns, fixed, affine 253 5 6 5 5
+245a used, edges, patterns, fixed, affine 253 2 3 3 3
+245 fixed, affine 15 15
+255b used, edges, patterns, fixed, affine 363 8 10 6 6
+255c used, edges, patterns, fixed, affine 363 9 25 6 13
+255 fixed, affine 36 78
+259a used, edges, patterns, fixed, affine 204 3 4 4 4
+259b used, edges, patterns, fixed, affine 204 2 3 3 3
+259 fixed, affine 12 12
+fixed subset PASS. Affine mask combinations 4380480
+AC-03 all affine masks
+241 singles 216 224 H-F C-F joint worst-clock ranges +0.018507952..+0.030624232 +0.003098188..+0.010476035 +0.022798739..+0.026836660 +0.003098188..+0.007690293
+245 singles 100 102 H-F C-F joint worst-clock ranges -0.012209682..-0.008224495 +0.000941335..+0.004902939 -0.003331468..-0.002065211 +0.000801650..+0.004727788
+255 singles 157 164 H-F C-F joint worst-clock ranges +0.018655557..+0.028910379 -0.002655264..+0.000198992 +0.003600005..+0.007936035 -0.002655264..+0.000198992
+259 singles 73 76 H-F C-F joint worst-clock ranges +0.025570796..+0.041140288 +0.023950479..+0.029493196 +0.009597538..+0.015674119 +0.001020534..+0.007180801
+mean minima H-F C-F joint clock, mean max C-F, omission min +0.012631156 +0.006333684 +0.008166203 +0.000566277 +0.011267790 +0.000461419
+minimum wins 3 rotation upper bound 18 of 999
+241a endpoints ms -1000 -1000
+241b endpoints ms -1000 -1000
+244a endpoints ms -1000 4328453000/31320047
+245a endpoints ms -1000 -1000
+255b endpoints ms -17246994881/48944200 1000
+255c endpoints ms -3698851000/17880269 1000
+259a endpoints ms 626723000/996983 1000
+259b endpoints ms 22851229000/75660349 1000
+min C-F 1121 singles 561 H-F, C-F +0.014316652 +0.006333684 rotation tail 7 CANDIDATE
+C-F by pair +0.003098188 +0.000941335 -0.002655264 +0.023950479
+241a endpoints ms -1000 -1000
+241b endpoints ms -1000 -1000
+244a endpoints ms -1000 -1000
+245a endpoints ms 31921279000/38460859 1000
+255b endpoints ms 1555295139/2285000 1000
+255c endpoints ms 5865349000/21540469 1000
+259a endpoints ms 626723000/996983 1000
+259b endpoints ms 22851229000/75660349 1000
+min H-F 1121 singles 562 H-F, C-F +0.012631156 +0.007760123 rotation tail 2 CANDIDATE
+C-F by pair +0.003098188 +0.004902939 -0.000911113 +0.023950479
+241a endpoints ms -1000 -1000
+241b endpoints ms -1000 -36984396051/43680911
+244a endpoints ms -1000 4328453000/31320047
+245a endpoints ms -1000 -1697851000/7680871
+255b endpoints ms -1000 221458767/402113
+255c endpoints ms 5865349000/21540469 1000
+259a endpoints ms 626723000/996983 1000
+259b endpoints ms -69713081000/73139239 1000
+min joint 1121 singles 559 H-F, C-F +0.014000699 +0.007134487 rotation tail 3 CANDIDATE
+C-F by pair +0.003105485 +0.001088722 -0.000561451 +0.024905190
+241a endpoints ms -1000 -1000
+241b endpoints ms -1000 -1000
+244a endpoints ms -1000 4328453000/31320047
+245a endpoints ms -1000 -1000
+255b endpoints ms -17246994881/48944200 1000
+255c endpoints ms -3698851000/17880269 1000
+259a endpoints ms -88351000/1260029 1000
+259b endpoints ms 22851229000/75660349 1000
+min clock 1121 singles 562 H-F, C-F +0.015684594 +0.006587759 rotation tail 4 CANDIDATE
+C-F by pair +0.003098188 +0.000941335 -0.002655264 +0.024966777
+every mask passes the published rule
+parent comparisons PASS
