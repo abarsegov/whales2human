@@ -1,5 +1,7 @@
 # Plan: where will another whale hunt an hour from now?
 
+**Outcome, added after the score: NOT SHOWN, see the [result](README.md).** Everything below is as it was before.
+
 Written on 26 December 2026, 22:42 UTC, before the place of any later whale was set beside an earlier one in a season other than 2018-2019. Owner @abarsegov, with a Claude Code agent.
 
 **Why.** Whales that hunt at one place within an hour or two of each other are alike in course, depth and click pace ([T-2097](../../discoveries/shared-hour.md)). Nobody knows what they share. Two answers foretell different things. **If it is a patch of food that stays, the next whales hunt where the earlier ones hunted. If the company goes on, or the food or the water that carries it, they hunt further along the way of the earlier ones.** We found no page that asks where another whale will be.

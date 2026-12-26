@@ -1,0 +1,15 @@
+stretches, weight and value: 29% +0.04, 13% +0.37, 12% +0.43, 11% +0.11, 8% +0.40, 7% +0.06, 7% +0.25, 4% -0.56
+stretches turned round at random reach as much in 2.4%
+  without the 1 heaviest                              3042 rows, 26 stretches worth  8.0 | stays +0.38 | goes on +0.23 (+0.06 to +0.36), widened -0.04 to +0.44
+  without the 2 heaviest                              1881 rows, 25 stretches worth  7.2 | stays +0.45 | goes on +0.21 (+0.02 to +0.36), widened -0.09 to +0.45
+velocities of other days: goes on -0.12, 97.5% below -0.06
+any later whale                                      10101 rows, 27 stretches worth  6.7 | stays +0.52 | goes on +0.29 (+0.19 to +0.42), widened +0.13 to +0.50
+  ble501, ble508                                      2764 rows, 12 stretches worth  2.6 | stays +0.39 | goes on +0.14 (+0.04 to +0.41), widened -0.09 to +0.75
+  ble705                                              2504 rows, 11 stretches worth  4.3 | stays +0.37 | goes on +0.27 (+0.12 to +0.37), widened -0.05 to +0.48
+  sav509, sav679, wil379, wil504                       110 rows,  4 stretches worth  1.8 | stays +0.47 | goes on -0.21 (-0.61 to +0.95), widened -2.46 to +6.23
+  another whale, 0.3 to 0.75 hours later              2980 rows, 26 stretches worth  7.1 | stays +0.44 | goes on +0.24 (+0.03 to +0.50), widened -0.10 to +0.66
+  another whale, 0.75 to 1.5 hours later              2398 rows, 19 stretches worth  6.6 | stays +0.32 | goes on +0.16 (+0.04 to +0.28), widened -0.03 to +0.36
+  another whale, 1.5 to 3 hours later                 3007 rows, 15 stretches worth  4.8 | stays +0.06 | goes on +0.10 (+0.04 to +0.18), widened +0.01 to +0.25
+  another whale, 3 to 6 hours later                   2885 rows, 11 stretches worth  5.1 | stays -0.07 | goes on +0.02 (-0.02 to +0.07), widened -0.07 to +0.12
+error of the place, any later whale: 2.76 km from the middle, 2.35 km from where the earlier whale was (its best share 0.51), 2.31 km with its movement (both numbers from the first season, 0.52 and 0.42)
+error of the place, another whale: 2.78 km from the middle, 2.56 km from where the earlier whale was (its best share 0.38), 2.60 km with its movement (both numbers from the first season, 0.52 and 0.42)
