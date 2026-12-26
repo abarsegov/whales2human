@@ -1,0 +1,27 @@
+all scored weeks places slow 1909 1344 135 7 38
+reference gain percent / partial slope 0.2052668 0.2263452
+site 1344 sum B-C and percent of B +4.56413807 +0.203693
+slow alone, frozen 38 sum B-C and percent of B +5.92160703 +3.628701
+rest frozen 1306 sum B-C and percent of B -1.35746895 -0.065341
+rest refit 1306 sum B-C and percent of B -0.89038975 -0.042917
+slow test removal / training change -5.92160703 +0.46707920
+site only 191 sum B-C and percent of B +0.46648896 +0.122614
+matched site 1153 sum B-C and percent of B +4.09764911 +0.220275
+matched forward 1153 sum B-C and percent of B -15.59441832 -0.834443
+support change / training change -0.46648896 -19.69206743
+site scores except Cape Hatteras 1056 sum B-C and percent of B +3.07514126 +0.176271
+forward scores except Cape Hatteras 1056 sum B-C and percent of B -16.06896252 -0.916967
+site scores except Charleston Bump 1149 sum B-C and percent of B +4.75589841 +0.258001
+forward scores except Charleston Bump 1149 sum B-C and percent of B -14.94116099 -0.806819
+site scores except Gulf of Maine, second site 1121 sum B-C and percent of B +4.77668120 +0.260757
+forward scores except Gulf of Maine, second site 1121 sum B-C and percent of B -14.91538623 -0.810418
+site scores except Jacksonville 1057 sum B-C and percent of B +5.04381433 +0.285947
+forward scores except Jacksonville 1057 sum B-C and percent of B -14.81082091 -0.835824
+site scores except Savannah Deep 1056 sum B-C and percent of B +7.74519989 +0.458122
+forward scores except Savannah Deep 1056 sum B-C and percent of B -5.41104057 -0.317747
+site scores except Virginia Canyons 406 sum B-C and percent of B -2.02059426 -0.367791
+forward scores except Virginia Canyons 406 sum B-C and percent of B -8.60713059 -1.564100
+site scores except Wilmington 1073 sum B-C and percent of B +1.20975385 +0.069617
+forward scores except Wilmington 1073 sum B-C and percent of B -18.81200808 -1.079227
+most adverse reductions, one / two rows 3.83480471 6.96473932
+one common value per recording, most adverse file / files needed 5.26532365 1
