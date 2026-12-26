@@ -1,0 +1,24 @@
+RF-01 tracks, ranges, eligible pool, pairs, sides 3019 572 572 472 944
+within 20, nearest five, unrestricted 786 110 48
+foreign angular pools, wider than site sides, exact range cut ties 0 2 16
+replacement memberships and range multisets match, sparse rotation check passed
+exact 20 edges, changed sides, added and dropped memberships 1 1 1 0
+mean donor total variation vs decimal 0.0000286303
+missing with exact tied cut, changed under centered slope, largest tied gap (m) 13 2 9810.0
+RF-02 uniform pair and side
+fallback aeon3-geb AMAR679 sides, own min-max, mean foreign 2 0 0 100.000000%
+fallback aeon4 AMAR679 sides, own min-max, mean foreign 42 0 0 100.000000%
+fallback aeon5-wib AMAR504 sides, own min-max, mean foreign 4 0 0 100.000000%
+outside-site replacement, range-only sides with possible outside use 2 2
+eligible local, same AMAR label, outside deployment candidates 0 1 572
+widened pair aeon3-geb AMAR679 2023-08-03 sides missing, pool, weight 2 572 0.086862%
+all pairs, touched, absolute weight 472 24 3.521507%
+  replacement other recorder, expected count, share 24.000000 5.084746%
+  range-only other recorder, expected count, share 187.000000 39.618644%
+  range-only other recorder envelope, all sides 39.533898% 39.650424%
+  missing range sides, conditional other recorder 660 56.666667%
+omit heaviest pairs, touched, absolute weight 396 24 4.485498%
+  replacement other recorder, expected count, share 24.000000 6.060606%
+  range-only other recorder, expected count, share 161.600000 40.808081%
+  range-only other recorder envelope, all sides 40.707071% 40.833333%
+  missing range sides, conditional other recorder 562 57.508897%

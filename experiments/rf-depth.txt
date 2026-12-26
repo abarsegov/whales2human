@@ -1,0 +1,14 @@
+synthetic-0 site: whales=30 candidate_links=320 usable_whales=30 selected_links=320 cross_deployment_links=160 fallback_links=0 (no fallback branch in pinned strangers) probe_mismatches=0
+synthetic-0 own: whales=30 candidate_links=160 usable_whales=28 selected_links=156 cross_deployment_links=0 fallback_links=0 (no fallback branch in pinned strangers) probe_mismatches=0
+synthetic-1 site: whales=30 candidate_links=320 usable_whales=30 selected_links=320 cross_deployment_links=160 fallback_links=0 (no fallback branch in pinned strangers) probe_mismatches=0
+synthetic-1 own: whales=30 candidate_links=160 usable_whales=28 selected_links=156 cross_deployment_links=0 fallback_links=0 (no fallback branch in pinned strangers) probe_mismatches=0
+synthetic-2 site: whales=30 candidate_links=320 usable_whales=30 selected_links=320 cross_deployment_links=160 fallback_links=0 (no fallback branch in pinned strangers) probe_mismatches=0
+synthetic-2 own: whales=30 candidate_links=160 usable_whales=28 selected_links=156 cross_deployment_links=0 fallback_links=0 (no fallback branch in pinned strangers) probe_mismatches=0
+elsewhere site: whales=667 candidate_links=14408 usable_whales=608 selected_links=14344 cross_deployment_links=9687 fallback_links=0 (no fallback branch in pinned strangers) probe_mismatches=0
+elsewhere own: whales=667 candidate_links=4686 usable_whales=467 selected_links=4532 cross_deployment_links=0 fallback_links=0 (no fallback branch in pinned strangers) probe_mismatches=0
+escarpment site: whales=3383 candidate_links=326746 usable_whales=3383 selected_links=326746 cross_deployment_links=236178 fallback_links=0 (no fallback branch in pinned strangers) probe_mismatches=0
+escarpment own: whales=3383 candidate_links=90568 usable_whales=3154 selected_links=90281 cross_deployment_links=0 fallback_links=0 (no fallback branch in pinned strangers) probe_mismatches=0
+ahead-test site: whales=1714 candidate_links=38260 usable_whales=1626 selected_links=38164 cross_deployment_links=23605 fallback_links=0 (no fallback branch in pinned strangers) probe_mismatches=0
+ahead-test own: whales=1714 candidate_links=14602 usable_whales=1304 selected_links=14182 cross_deployment_links=0 fallback_links=0 (no fallback branch in pinned strangers) probe_mismatches=0
+distance-test site: whales=1714 candidate_links=38260 usable_whales=1626 selected_links=38164 cross_deployment_links=23605 fallback_links=0 (no fallback branch in pinned strangers) probe_mismatches=0
+distance-test own: whales=1714 candidate_links=14602 usable_whales=1304 selected_links=14182 cross_deployment_links=0 fallback_links=0 (no fallback branch in pinned strangers) probe_mismatches=0
