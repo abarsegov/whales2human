@@ -1,0 +1,57 @@
+stretches worth 21.4 for test 1 and 18.9 for test 2, needed 12 and 14
+EXPLORATORY: these whales chose the program, so what follows is no test
+TEST 1, whales heard together: +0.32 (+0.11 to +0.51), 330 pairs on 58 dates in 43 stretches worth 21.4
+  strangers -0.03, as high as the real pairs in 0.00%, 2 pairs without one
+  BY THE RULE: HELD
+TEST 2, can water alone do it?
+  current as measured: at the same moment +0.32 (+0.09 to +0.53), by whales hours apart -0.01 (-0.17 to +0.12), less -0.33 (-0.62 to -0.06), worth 18.9, 28909 pairs hours apart
+  any mixture of tide and steady current: at the same moment +0.32 (+0.09 to +0.53), by whales hours apart -0.02 (-0.14 to +0.09), less -0.34 (-0.59 to -0.09), worth 18.9, 28909 pairs hours apart
+  BY THE RULE: WATER ALONE RULED OUT
+  85 km inside: +0.24 (-0.09 to +0.59), 76 pairs on 29 dates in 22 stretches worth 14.4
+  Jordan Basin: +0.34 (+0.04 to +0.61), 254 pairs on 29 dates in 22 stretches worth 12.0
+  AE22023-705: +0.25 (-1.09 to +1.48), 16 pairs on 5 dates in 5 stretches worth 3.0
+  AEON2-507: +0.56 (+0.14 to +1.02), 27 pairs on 9 dates in 6 stretches worth 4.5
+  AEON2ECS-507: +0.02 (-0.62 to +0.69), 33 pairs on 15 dates in 11 stretches worth 6.9
+  AEON4-504: +0.16 (-0.40 to +0.59), 137 pairs on 18 dates in 13 stretches worth 6.2
+  AEON4JOB-929: +0.58 (+0.21 to +0.92), 117 pairs on 11 dates in 9 stretches worth 5.8
+  less than 90 degrees apart: +0.33 (+0.12 to +0.53), 250 pairs on 52 dates in 38 stretches worth 21.0
+  more than 90 degrees apart, where a turning recorder gives less than 0: +0.25 (-0.29 to +0.73), 80 pairs on 20 dates in 16 stretches worth 8.8
+  25 degrees apart or more: +0.22 (-0.07 to +0.46), 236 pairs on 48 dates in 37 stretches worth 17.3
+  every pair counts alike in a stretch and between stretches +0.36
+  without the heaviest stretch +0.31 (+0.08 to +0.52)
+  without any one stretch +0.28 to +0.37, stretches above 0: 27 of 41
+  calendar weeks, start 1: +0.35 (+0.14 to +0.55), 330 pairs on 58 dates in 35 stretches worth 20.3
+  calendar weeks, start 2: +0.37 (+0.16 to +0.57), 330 pairs on 58 dates in 34 stretches worth 19.1
+  calendar weeks, start 3: +0.35 (+0.12 to +0.55), 330 pairs on 58 dates in 29 stretches worth 17.6
+  calendar weeks, start 4: +0.33 (+0.10 to +0.52), 330 pairs on 58 dates in 31 stretches worth 18.8
+  calendar weeks, start 5: +0.29 (+0.05 to +0.48), 330 pairs on 58 dates in 33 stretches worth 20.2
+  calendar weeks, start 6: +0.33 (+0.11 to +0.52), 330 pairs on 58 dates in 36 stretches worth 20.6
+  calendar weeks, start 7: +0.33 (+0.10 to +0.53), 330 pairs on 58 dates in 35 stretches worth 19.9
+  both with a distance, 0 of the tide taken off: +0.32 (+0.11 to +0.51), 318 pairs on 58 dates in 43 stretches worth 21.4
+  both with a distance, 0.5 of the tide taken off: +0.33 (+0.14 to +0.51), 318 pairs on 58 dates in 43 stretches worth 21.7
+  both with a distance, 1.0 of the tide taken off: +0.31 (+0.13 to +0.48), 318 pairs on 58 dates in 43 stretches worth 21.8
+  one of the two replaced by a whale of the same recorder 1.5 to 12 hours away: -0.02, as high as the real pairs in 0.0%, 27 pairs without one
+  top: at the same moment +0.32 (+0.09 to +0.53), by whales hours apart -0.02 (-0.18 to +0.11), less -0.34 (-0.63 to -0.06), worth 18.9, 28909 pairs hours apart
+  at_50: at the same moment +0.32 (+0.09 to +0.53), by whales hours apart -0.01 (-0.18 to +0.12), less -0.33 (-0.63 to -0.06), worth 18.9, 28909 pairs hours apart
+  at_200: at the same moment +0.32 (+0.09 to +0.53), by whales hours apart -0.02 (-0.19 to +0.13), less -0.33 (-0.64 to -0.06), worth 18.9, 28909 pairs hours apart
+  calendar weeks, start 1: at the same moment +0.35 (+0.13 to +0.55), by whales hours apart -0.01 (-0.16 to +0.11), less -0.36 (-0.62 to -0.11), worth 20.3, 28909 pairs hours apart
+  calendar weeks, start 2: at the same moment +0.37 (+0.15 to +0.57), by whales hours apart +0.01 (-0.15 to +0.14), less -0.36 (-0.64 to -0.10), worth 19.1, 28909 pairs hours apart
+  calendar weeks, start 3: at the same moment +0.35 (+0.11 to +0.55), by whales hours apart -0.01 (-0.16 to +0.12), less -0.35 (-0.63 to -0.08), worth 17.6, 28909 pairs hours apart
+  calendar weeks, start 4: at the same moment +0.33 (+0.10 to +0.53), by whales hours apart -0.03 (-0.19 to +0.11), less -0.35 (-0.62 to -0.08), worth 18.8, 28909 pairs hours apart
+  calendar weeks, start 5: at the same moment +0.29 (+0.05 to +0.48), by whales hours apart -0.00 (-0.15 to +0.13), less -0.29 (-0.57 to -0.01), worth 20.2, 28909 pairs hours apart
+  calendar weeks, start 6: at the same moment +0.33 (+0.11 to +0.53), by whales hours apart +0.00 (-0.16 to +0.13), less -0.33 (-0.60 to -0.07), worth 20.6, 28909 pairs hours apart
+  calendar weeks, start 7: at the same moment +0.33 (+0.10 to +0.53), by whales hours apart -0.01 (-0.17 to +0.12), less -0.34 (-0.62 to -0.07), worth 19.9, 28909 pairs hours apart
+  85 km inside: at the same moment +0.26 (-0.14 to +0.65), by whales hours apart -0.03 (-0.20 to +0.13), less -0.28 (-0.70 to +0.12), worth 10.7, 9317 pairs hours apart
+  Jordan Basin: at the same moment +0.34 (+0.01 to +0.61), by whales hours apart -0.03 (-0.30 to +0.18), less -0.37 (-0.82 to +0.05), worth 11.5, 19592 pairs hours apart
+  hours apart and 25 degrees: at the same moment +0.32 (+0.09 to +0.54), by whales hours apart -0.05 (-0.20 to +0.08), less -0.37 (-0.63 to -0.12), worth 19.7, 21218 pairs hours apart
+  0.2 to 1 hours apart: +0.27 (+0.19 to +0.35), 4701 pairs on 170 dates in 93 stretches worth 41.9
+  1 to 2 hours apart: +0.13 (+0.06 to +0.20), 4113 pairs on 128 dates in 72 stretches worth 35.1
+  2 to 3 hours apart: +0.07 (-0.02 to +0.16), 3161 pairs on 121 dates in 72 stretches worth 29.9
+  3 to 4.5 hours apart: -0.01 (-0.14 to +0.12), 3642 pairs on 107 dates in 63 stretches worth 28.2
+  4.5 to 8 hours apart: -0.06 (-0.14 to +0.03), 5957 pairs on 115 dates in 61 stretches worth 24.7
+  8 to 11 hours apart: -0.00 (-0.11 to +0.08), 4040 pairs on 88 dates in 56 stretches worth 21.5
+  11 to 14 hours apart: -0.07 (-0.20 to +0.04), 3619 pairs on 83 dates in 55 stretches worth 19.7
+  14 to 17 hours apart: +0.07 (-0.04 to +0.18), 3173 pairs on 81 dates in 52 stretches worth 21.6
+  17 to 21 hours apart: -0.01 (-0.11 to +0.10), 3460 pairs on 80 dates in 47 stretches worth 17.5
+  21 to 23.5 hours apart: -0.05 (-0.19 to +0.09), 2535 pairs on 68 dates in 39 stretches worth 13.3
+  23.5 to 26 hours apart: -0.01 (-0.18 to +0.13), 2483 pairs on 76 dates in 44 stretches worth 15.2

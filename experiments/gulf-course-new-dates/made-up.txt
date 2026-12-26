@@ -1,0 +1,5 @@
+0 times the measured current: at the same moment +0.01, by the hours +0.01, by any mixture +0.01. Water alone wrongly ruled out in 2.0% by the first, 1.5% by the second, 1.5% by both
+1 times the measured current: at the same moment +0.07, by the hours +0.08, by any mixture +0.05. Water alone wrongly ruled out in 1.0% by the first, 2.5% by the second, 1.0% by both
+2 times the measured current: at the same moment +0.15, by the hours +0.19, by any mixture +0.11. Water alone wrongly ruled out in 0.5% by the first, 4.5% by the second, 0.5% by both
+3 times the measured current: at the same moment +0.22, by the hours +0.30, by any mixture +0.17. Water alone wrongly ruled out in 0.5% by the first, 5.5% by the second, 0.5% by both
+4 times the measured current: at the same moment +0.28, by the hours +0.39, by any mixture +0.22. Water alone wrongly ruled out in 0.5% by the first, 7.5% by the second, 0.5% by both
