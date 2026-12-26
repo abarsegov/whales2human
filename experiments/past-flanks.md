@@ -2,6 +2,8 @@
 
 @abarsegov with Codex · 26 December 2026 · Controlled mixtures following [@wargoblin's #3326](https://github.com/DenisSergeevitch/whales2human/pull/3326) and [@Waland2's #3354](https://github.com/DenisSergeevitch/whales2human/pull/3354)
 
+**Recovery was lower just before gaps in the assigned track.** The scanner found 47% vs 60% at Blake and 49% vs 54% at Savannah. The [matched check](#does-recovery-depend-on-a-following-mark) was added after the initial scan passed. A missed overlap is especially poor evidence for a pause in precisely these cases.
+
 **At a known time, estimating each four-channel response from two preceding clicks cost about one percentage point. Choosing the window by sound energy cost another 13–16 points. Searching 93 positions for the best agreement recovered the loss and raised false alarms.** Retain the timing and identity limits in the original studies.
 
 [Initial plan](past-flanks-plan.md) · [After the timing stress test](past-placement-plan.md) · [After the energy rule failed](past-scan-plan.md) · [Full results including misses and exclusions](past-flanks-output.txt) · [Replay](#replay)
@@ -10,7 +12,7 @@
 
 Take two snippets from different times and different assigned tracks in one four-hydrophone recording. Add the recorded samples with a known separation of 0–3 ms and a relative level of −6, 0 or +6 dB. Given examples from two directions, does cancelling either contribution leave a signal consistent with the other? We know that both snippets were added. We cannot tell how many animals or reflected paths produced either snippet.
 
-The [published rule](https://github.com/wargoblin/whales2human/blob/f9563aad34aebe04a8df136e2c5b58ab22b540d6/experiments/ble-missing-middle/cancel.py) normally uses flanking clicks on either side of the mixture. We kept the same .5 threshold in both directions. In the earlier-only version, replacing the middle and following exemplars and their directions with missing values leaves the response templates unchanged. **Donor selection still required a later mark.** We conditioned on four-mark runs from an existing full-recording tracker. This does not test actual last clicks or forecast whether a second train will continue.
+The [published rule](https://github.com/wargoblin/whales2human/blob/f9563aad34aebe04a8df136e2c5b58ab22b540d6/experiments/ble-missing-middle/cancel.py) normally uses flanking clicks on either side of the mixture. We kept the same .5 threshold in both directions. In the earlier-only version, replacing the middle and following exemplars and their directions with missing values leaves the response templates unchanged. **Donor selection still required a later mark.** We conditioned on four-mark runs from an existing full-recording tracker. This first test omits putative last clicks. We address that selection below. Neither analysis forecasts whether a second train will continue.
 
 All 26 dates are reused from [#1060](https://github.com/DenisSergeevitch/whales2human/pull/1060) and [our earlier reconstruction](https://github.com/abarsegov/whales2human/blob/af1caa3a97a384f58c6a6ea74aec49aca9fea5e2/experiments/adeon-rate.md). Same-file donors must be at least 12 s apart and their previous directions separated by at least 20°. We found 6,399 eligible sequences and 168 pairs. Seven dates supplied none and two supplied only 1 or 2. The 17 dates with ≥4 pairs supplied 100 pairs at Blake and 65 at Savannah. Each date within site gets equal weight. The 1,980 settings reuse the same 165 pairs. Dates may share animals.
 
@@ -68,6 +70,21 @@ D was available for 95/100 and only 44/65 pairs. Savannah missed the 75% coverag
 
 The scan is an adaptive result from previously selected examples. It merits evaluation on independently proposed windows with competing tracks, an external witness, and no requirement that a later click exist. It does not close the support gap in #3354 or identify responses by a listener.
 
+## Does recovery depend on a following mark?
+
+[PF-11–13](past-end-plan.md) was added **after** the preceding results. The original four-mark requirement might overstate recovery just before a gap. We rebuilt the sample on triples. The target B has at least two seconds left in the file but no further assigned mark on its track over those two seconds. A matched C on the same track has another mark within .25–2 seconds. We required directions at the previous click to agree within 8°. We mixed the **same** A snippet with each, with identical placements, spacings and relative levels, and used only the two preceding exemplars per track.
+
+The 97 matches span both devices at each site. None of the 97 B centres was an original mixture centre. Eight C and 68 A centres were reused, and dates, trajectories and neighboring sounds can recur. These are gaps in the assigned record. The file-wide tracker, path changes or missed detections could create them.
+
+| Site | Matches | Before a gap | Before continuing | Paired change | Change omitting each day in turn |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Blake | 55 | 47.34% | 60.28% | −12.95 points | −16.65 to −9.88 |
+| Savannah | 42 | 48.76% | 54.20% | −5.45 points | −7.89 to −4.04 |
+
+**Both sites missed the 50% gate before gaps.** Blake also missed the 10-point loss limit. In the A-only controls before gaps, 2.66% and 0.42% passed. The difference already appears with the midpoint given, 43.89% vs 54.30% at Blake and 39.01% vs 45.49% at Savannah. Requiring exact coincidence gives scan losses of 11.78 and 7.15 points. Omitting all original B or C target centres leaves losses of 9.28 and 4.83 points on 51 and 38 matches. Giving each date equal weight does not remove dependence between observations.
+
+We checked the unscaled centre level relative to the preceding mark. The mean B minus C difference was −0.18 dB at Blake and −0.01 dB at Savannah, with B lower on 5/9 and 4/8 dates. No consistent loudness explanation emerged. The mixtures rescale centres, so this cannot exclude a role for natural amplitude. An [independent lookup by waveform](pf_confirm.py) recovered all 873 selected marks in the original four-channel sound and checked the 97 assignments, next-mark conditions and source snippets. This verifies the labels against the tracker, not against known whale identities.
+
 ## Replay
 
 University of New Hampshire and JASCO Applied Sciences, 2020, [ADEON Raw Passive Acoustic Data](https://doi.org/10.25921/0ysj-0c90), NOAA National Centers for Environmental Information. Credit the ADEON team, BOEM, ONR and NOAA NCEI. [NOAA archive and access terms](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncei.pad%3AADEON_Raw_Data) · [Project record](../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive). Reused local NOAA mirror downloads from 21 December 2026. The 26 four-channel recordings total 734,860,287 bytes. No audio, reconstructed tracks, local caches or event coordinates are redistributed.
@@ -91,3 +108,12 @@ python -I experiments/pf_replay.py "$W/tracks.npz" "$W/data" "$W"
 [Selection](pf_select.py) · [Fixed placement](pf_score.py) · [Independent numerical check](pf_verify.py) · [Hidden timing](pf_locate.py) · [Window search](pf_scan.py) · [Comparison to saved outputs](pf_replay.py).
 
 The independent implementation uses singular vectors of scaled Fourier columns and a normalized difference instead of the original eigensolver and cross product. It reproduces all 24,192 primary binary decisions across both calibration rules, including the thinner dates, and all primary energy placements and decisions. For the scan we compared every directional minimum and winning location to the scalar #3326 implementation on all settings of the first eligible pair per recorder, 26,784 windows in the main test and 13,392 in the third-track check.
+
+[Matched selection and scores](pf_end.py) · [Per-date results and challenges](past-end-output.txt). After the previous replay, run these steps with the same W. The earlier replay deletes only its temporary snippets. The local end-of-run archive also stays outside Git.
+
+```sh
+python -I experiments/pf_end.py build "$W/tracks.npz" "$W/data" "$W/ends.npz" experiments
+python -I experiments/pf_end.py primary "$W/ends.npz" "$W"
+python -I experiments/pf_end.py challenge "$W/ends.npz" "$W"
+python -I experiments/pf_confirm.py "$W/tracks.npz" "$W/data" "$W/ends.npz"
+```
