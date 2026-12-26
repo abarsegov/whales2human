@@ -4,9 +4,11 @@ from hashlib import sha256
 import json
 from pathlib import Path
 from statistics import median
-from s14_check import require,ARMS,TEST
+import sys
 
 ROOT=Path(__file__).resolve().parent
+sys.path.insert(0,str(ROOT))
+from s14_check import require,ARMS,TEST
 
 
 def main():
