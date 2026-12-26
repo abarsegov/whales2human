@@ -33,7 +33,7 @@ The practical bottleneck is the concentration of observed wearer starts after re
 
 ## Replay
 
-Use Python 3.12.14, NumPy 2.3.5, SciPy 1.16.3 and one BLAS thread. Set DATA to a folder with [deployments.csv](behaviour-labels/deployments.csv) from this tree and the [retagged table](https://github.com/MaorAssayag/coda-sequences-relations-and-prediction/blob/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv) at S19A/dswp-2014-2016-retagged-maor-2025.csv. [S19A](../SOURCES.md#s19a) by Maor Assayag, Shane Gero, Orr Paradise and Roee Diamant, [2026](https://doi.org/10.1080/09524622.2026.2684665), field recordings by the Dominica Sperm Whale Project. The plan gives the checksum. Link only owing to unclear dataset terms. No recordings or row-level data included.
+Use Python 3.12.14, NumPy 2.3.5, SciPy 1.16.3 and one BLAS thread. Set DATA to a folder with [deployments.csv](behaviour-labels/deployments.csv) from this tree and the [retagged table](https://github.com/MaorAssayag/coda-sequences-relations-and-prediction/blob/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv) at S19A/dswp-2014-2016-retagged-maor-2025.csv. [S19A](../SOURCES.md#s19a-retagged-deployment) by Maor Assayag, Shane Gero, Orr Paradise and Roee Diamant, [2026](https://doi.org/10.1080/09524622.2026.2684665), field recordings by the Dominica Sperm Whale Project. The plan gives the checksum. Link only owing to unclear dataset terms. No recordings or row-level data included.
 
 ```
 python -I experiments/fourth_rank.py DATA all
