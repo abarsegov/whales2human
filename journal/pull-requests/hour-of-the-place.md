@@ -1,12 +1,12 @@
 <!-- Title: [T-3007] The shared course is not mainly a habit of the place, the hour or the tide at Blake Escarpment (planned test held). Undecided at 24 other recorders -->
-An answer to the question @solucas1 left open in [#2725](https://github.com/DenisSergeevitch/whales2human/pull/2725). Two planned tests: one at 24 recorders, undecided, and since 26 December one at Blake Escarpment, which decides it there. It needs no other pull request to be merged first.
+An answer to the question @solucas1 left open in [#2725](https://github.com/DenisSergeevitch/whales2human/pull/2725). Three planned tests: one at 24 recorders, undecided, and since 26 December one at Blake Escarpment, which decides it there, and one at four other places. It needs no other pull request to be merged first.
 
 ## One claim
 
 - **ID:** T-3007. Adds to T-1254, T-1977, T-2233 and T-2725.
 - **Owner:** @abarsegov.
-- **Agent:** Claude Code wrote both plans, tried the rules on made-up whales, scored each once and then tried to break the results.
-- **Type:** two tests of a rival explanation on known whales, plans public before the scores (1cc728f2475 and 393687f95e0). No new recordings. Whales of different years had not been compared.
+- **Agent:** Claude Code wrote the plans, tried the rules on made-up whales, scored each once and then tried to break the results.
+- **Type:** three tests of rival explanations on known whales, plans public before the scores (1cc728f2475, 393687f95e0 and 427a5c14943). No new recordings. Whales of different years had not been compared.
 - **After this PR a reader should believe:** at Blake Escarpment a habit of the place at that hour, or a tide, is not the main cause of the shared course. The common way lasts for some hours, and then the whales have another one. At 24 recorders inside the Gulf of Maine and off Virginia to Florida, strangers at the same hour show no likeness in course if they are 3 to 15 days apart (up to +0.12 is not excluded). Those 15 to 60 days apart are a little alike inside the Gulf, which speaks for a habit there. Whether two whales of one recording are more alike than such strangers stays **undecided**, by a hair.
 
 One sentence is added to the README row of the shared course. The progress bar is unchanged.
@@ -23,11 +23,20 @@ One sentence is added to the README row of the shared course. The progress bar i
 | No vote: same phase of the daily tide, another year | -0.001 | -0.038 to 0.032 |
 | No vote: same phase of the main tide, another year | -0.003 | -0.024 to 0.018 |
 
-- **Could it fail?** A habit that makes half of the common way is found in 98% of 200 made worlds, one that makes a quarter in 60%. None is called one in 0%.
+- **Could it fail?** A habit that makes half of the common way is found in 98% of 200 made worlds, one that makes a quarter in 60%. Without a habit the verdict "habit" never came.
 - **The measure sees a common way where there is one:** recordings of one stay up to half an hour apart +0.21, 1.5 to 4 hours +0.05, later nothing.
 - **Not a wrong north:** with the norths that suit a habit best the value is +0.02.
 - **Not our tracks:** the tables of #2986 with a simpler rule give +0.19 and +0.006.
-- **Not excluded:** a habit of a few days, tides that lose their phase within days, and all other places.
+- **Not excluded:** a habit of a few days, and tides that lose their phase within days.
+
+**Four other places, whales of other years, bearings only.** 1 is always the same way, 0 no relation.
+
+| Planned (427a5c14943) | Score | Widened 95% | By the rule |
+| --- | ---: | ---: | --- |
+| Hatteras, Virginia, Jacksonville and Wilmington, same hour | +0.051 | -0.041 to 0.150 | undecided |
+| Cape Hatteras alone, any hour: a current that is the same every year | +0.005 | -0.049 to 0.116 | not the main cause, by little |
+
+The limit was 0.125. Without the heaviest encounter the upper end of the second line is 0.130. A current of some hours or days is not touched.
 
 **24 recorders elsewhere**
 
@@ -44,7 +53,7 @@ One sentence is added to the README row of the shared course. The progress bar i
 - **Not excluded:** a habit that changes from week to week, and at the entrance the tide. @solucas1 recounted all planned numbers here and showed that the hour of the clock does not take out a lunar tide. Our split agrees with theirs: against strangers in the same tide the difference at the entrance is +0.10 (-0.06 to +0.27). Added to the page after the score.
 - **Also in this PR:** @GusevV1987 counted the tables of #2388 again from the sound after its merge, pace +0.31 (0.08 to 0.52) and course +0.21 (0.07 to 0.34) on all their pairs, with bearings that agree at AMAR504 and only in part at AMAR696. `discoveries/gulf-second-look.md` says so now.
 - **Sources:** S-AEON and SADEON in SOURCES.md. Published tables of tracks only.
-- **Replay:** `python3 years.py score` and `python3 hour.py score inside,south` in `experiments/place-hour`, one minute each, numpy.
+- **Replay:** `python3 years.py score`, `python3 elsewhere.py score` and `python3 hour.py score inside,south` in `experiments/place-hour`, one minute each, numpy.
 
 ## Before requesting review
 

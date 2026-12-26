@@ -1922,3 +1922,10 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
   - Attacks passed: best of all norths +0.02, other widths, direction only, each pair of years, without the heaviest encounter, tracks of #2986 with another rule (+0.19 and +0.006).
   - Rivals gone at this place: recorder that turns (E168), water alone, a fixed line, the tides, a habit of the hour, a usual way of the year. **Left: food that moves, a way agreed on before the dive, whales that mind each other.**
   - Bearings: ours + theirs = 76.0, 135.6, 121.1, 56.9 degrees at ble501, ble508, ble384 (before 3 October 2019), ble705.
+- **E170 · Whales of other years at Cape Hatteras and three other places (2026-12-26, plan 427a5c14943 public by 07:07:28 UTC, scored 07:07:29).** In #3007. Bearings of #2986, north of #3158, 13 deployments, 1,714 whales, 194 encounters.
+  - **A, a habit of the hour at four places: UNDECIDED**, +0.051 (widened -0.041 to 0.150). The heaviest encounter does not carry it.
+  - **B, a current at Hatteras that is the same every year: NOT THE MAIN CAUSE, by little**, +0.005 (-0.049 to 0.116), limit 0.125. Without the heaviest encounter the upper end is 0.130. With 20 other sets of chance numbers 0.102 to 0.117.
+  - Made worlds: a current that makes half is wrongly cleared in 17%, one that makes all in 0%.
+  - Control: whales of one stay +0.62 up to 0.6 h, +0.38 up to 1.6 h, then nothing clear.
+  - **Left at Hatteras:** a current of hours or days. Needs currents measured there in 2018 or whales with distances.
+  - Do not try more hours, places or cuts on these whales for A: the answer is undecided until there are new encounters.
