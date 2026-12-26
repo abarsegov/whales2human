@@ -1,0 +1,60 @@
+TP-01 onset release matches every selected anchor, outcome, cue and rate
+arm n observed_C sum_p log_gain
+parent1 249 93 136.028145 18.219954
+parent0 518 308 303.873739 -19.246372
+screen1 142 64 80.921721 5.106835
+screen0 514 307 302.708247 -19.211341
+TP-02 release every annotation at third click
+arm, decisions, no outcome, duplicate, scored 1 145 3 0 142
+arm, decisions, no outcome, duplicate, scored 0 658 37 0 621
+subset n observed_C sum_p log_gain
+joined 142 64 81.251301 5.390788
+plain 621 336 338.600914 -17.169116
+sw061b 59 38 43.288931 1.416750
+sw078a 6 3 3.391286 -0.055107
+sw085a 23 4 9.900571 2.916206
+sw090a 13 3 6.239775 1.524670
+sw091b 15 5 6.537129 0.315024
+sw097a 4 1 1.782411 0.331121
+sw100b 9 3 4.513663 0.562737
+sw103a 9 6 3.840119 -1.934827
+sw115b 2 0 0.954977 0.559015
+sw134a 2 1 0.802439 -0.244802
+2015 129 57 75.653766 7.011403
+2016 13 7 5.597535 -1.620614
+positive dates 7 parent criterion True
+onset to rebuilt: old_arm new_arm count changed_p old_log new_log
+1 1 142 2 5.106835 5.390788
+1 0 106 93 12.987936 2.013249
+1 None 1 0 0.125183 0.000000
+0 0 514 0 -19.211341 -19.211341
+0 None 4 0 -0.035031 0.000000
+None 0 1 0 0.000000 0.028977
+three-click filter to rebuilt: same columns
+1 1 142 2 5.106835 5.390788
+0 0 514 0 -19.211341 -19.211341
+None 0 107 0 0.000000 2.042225
+TP-03 checks and processing delay
+four boundary and pending-onset fixtures passed
+stream agrees at click, delay, decisions 1 0 807
+stream agrees at click, delay, decisions 3 0 803
+stream agrees at click, delay, decisions 3 0.100 762
+arm, decisions, no outcome, duplicate, scored 1 118 3 0 115
+arm, decisions, no outcome, duplicate, scored 0 644 35 0 609
+joined 115 51 66.140878 5.193824
+plain 609 324 324.753509 -18.292728
+2015 104 46 61.382530 5.918083
+2016 11 5 4.758348 -0.724260
+positive dates 6 parent criterion True
+omit scored day, n, C, sum_p, joined log_gain
+sw061b 83 26 45.117862 9.270183
+sw078a 136 61 77.238728 5.066111
+sw085a 119 60 70.785323 2.138158
+sw090a 129 61 74.179416 3.340791
+sw091b 127 59 74.637630 5.032855
+sw097a 138 63 79.327412 4.968757
+sw100b 133 61 76.675553 4.792093
+sw103a 133 58 77.406993 7.324049
+sw115b 140 64 80.303627 4.836368
+sw134a 140 63 80.448863 5.635590
+positive after every refit True
