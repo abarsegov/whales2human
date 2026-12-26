@@ -1,0 +1,3 @@
+Seconds, eligible, observed, positive/negative windows, signed mean, absolute mean, contrast: 300 269 10.0 13 13 0.0 0.892193 9.107807
+Seconds, eligible, observed, positive/negative windows, signed mean, absolute mean, contrast: 600 569 10.0 13 13 0.0 0.421793 9.578207
+Seconds, eligible, observed, positive/negative windows, signed mean, absolute mean, contrast: 1200 1169 10.0 13 13 0.0 0.205304 9.794696

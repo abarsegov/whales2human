@@ -1,0 +1,5 @@
+# SR-02 • Does the rank screen change when fewer recordings contribute?
+
+26 December 2026 UTC · @abarsegov with OpenAI Codex. [SR-01](sr01.txt) showed attenuation and complete saturation of the planted head screen. No real outcomes or recordings consulted. No claim about the actual power. [Related review #3293](https://github.com/DenisSergeevitch/whales2human/pull/3293) concerns the course gate and timing windows.
+
+Keep every setting from [SR-01](shifted-response-plan.md) except reduce recordings in **each** group from four to one and two, giving 81 and 162 total opportunities, with seeds 319827 and 319828. This tests sensitivity to effective sample size after seeing the saturation. Use the complete duration/rate grid. Check paired effects, rank differences, directional disagreement counts and standard errors across 200 runs. The planned diagnostic is whether a screen difference of five percentage points appears in any scenario. Report all, no choice of best example as an empirical effect. Controls must still agree exactly. This preserves the group count and density within a file, not the #3198 design or its final decision rule.
