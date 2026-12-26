@@ -34781,6 +34781,23 @@ The first two commands are the planned tests of the course. Expect **+0.37 (0.24
 
 **From the audio**: as for [click pace in the Gulf](#click-pace-in-the-gulf-of-maine), with `aeon4/aeon_aeon4_amar679`, `aeon3/aeon_aeon3_amar509` and `aeon3-geb/aeon_aeon3-geb_amar501`, the last with `flat.py track`. **The currents**, some 2 GB read and not kept, with h5py: `python3 water.py read series.npz`, `python3 water.py fit series.npz tides.json`, `python3 depths.py series.npz`, `python3 second_model.py read necofs.npz` and `python3 second_model.py fit necofs.npz tides.json`. No step needs a manual decision.
 
+## Other whales later inside the Gulf
+
+[Page](../discoveries/gulf-way-lasts.md), plans: [by place](gulf-other-whales/plan.md), [by pulses](gulf-other-whales/plan-pulses.md). **Without the audio**, Python 3.11 with numpy and scipy. `D` is [distances.csv](https://github.com/lemonleks/whales2human/blob/788f900dd6b/experiments/whale-distances/distances.csv) of @lemonleks, SHA-256 `6820c3f0ce14d4`…, saved outside the repository.
+
+```sh
+cd experiments/gulf-other-whales
+python3 other_whales.py score $D    # score.txt. Expect +0.23 (+0.05 to +0.40), THE WAY LASTS BEYOND ONE WHALE
+python3 marks.py score $D           # marks-score.txt. Expect +0.24 (+0.02 to +0.44), THE WAY LASTS BEYOND ONE WHALE
+python3 other_whales.py count $D    # count.txt, and power, after
+python3 marks.py count $D           # marks-count.txt, and power
+python3 attacks.py $D               # attacks.txt
+python3 together.py $D              # together.txt, both marks and what could fool them
+python3 figure.py gulf-other-whales.png    # needs matplotlib
+```
+
+Each takes seconds, `power` half a minute. The rules for a pair, a likeness and a stretch of dates are those of [same_way.py](gulf-course-new-dates/same_way.py). Its own [plan](gulf-course-new-dates/plan.md), whether water alone can make the common course, is frozen as `fd8ab03f0cd`, waits for new whales and has no result yet.
+
 ## Course, depth and slow clicks, measured again from the sound
 
 [Course inside the Gulf of Maine](aeon/from-sound/README.md) · [Shared depth at two more places](depth-elsewhere/from-sound/README.md) · [Slow clicks and company](slow-audience/from-sound/README.md). Rebuilds of T-2233, T-2559 and T-2122 with other programs. From the repository root, **without the audio**, under a minute each with Python 3, numpy, pandas and scipy:
