@@ -1929,3 +1929,4 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
   - Control: whales of one stay +0.62 up to 0.6 h, +0.38 up to 1.6 h, then nothing clear.
   - **Left at Hatteras:** a current of hours or days. Needs currents measured there in 2018 or whales with distances.
   - Do not try more hours, places or cuts on these whales for A: the answer is undecided until there are new encounters.
+- **Inbox 3eb41e2aae8 (07:10 UTC):** `3007-d` and `3158-a` went out in the version before E170, so the second test is in `3007-e`. @sergey-nechaev found from ships that `HAT2018-381` drifts by 0.36 degrees a minute where 1.4 would be needed for the shared course (picked stretches, 1.0 with close passes, 3.3 over all passes by @lemonleks). Asked them to open their own pull request and to fix the rule for passes on other recorders first (`3158-b`). When it is merged: change "a turn is not excluded" in `shared-course-hatteras.md`.
