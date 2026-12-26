@@ -1,0 +1,1 @@
+MI toy checks passed: both-channel hidden invariance, prefix future invariance, disjoint masks, finite estimator, fit isolation.
