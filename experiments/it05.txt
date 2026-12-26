@@ -1,0 +1,13 @@
+acc {'wearer': 497, 'double': 102, 'heading': 25, 'skip overlap': 0, 'deep': 105, 'pressure': 68, 'span': 59} kept 138 identity 121 episodes 12
+3 sw15_078c valid 7 4 missing 1 after +39.6643 before +109.7209 difference -70.0566 all-row bounds -71.3662 -48.8662
+endpoints 2 9 -123.6749 +27.0135
+full 1 10 -176.7589 +71.2394
+4 sw15_078c valid 18 2 missing 0 after +4.7182 before +7.5597 difference -2.8415 all-row bounds -2.8415 -2.8415
+endpoints 1 33 -40.0111 +32.4577
+full 1 24 -40.0111 +32.4577
+9 sw15_090b valid 14 2 missing 0 after +4.1658 before +1.7858 difference +2.3800 all-row bounds +2.3800 +2.3800
+endpoints 2 14 -14.4314 +13.2284
+full 1 1 -14.0565 -14.0565
+11 sw15_091b valid 8 4 missing 0 after +1.2862 before -3.2862 difference +4.5724 all-row bounds +4.5724 +4.5724
+endpoints 2 5 +2.3080 +14.4514
+full 0 1 unsupported
