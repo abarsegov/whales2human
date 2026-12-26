@@ -63,4 +63,6 @@ What speaks for it ([output](known-after.txt)): six hours earlier or later the s
 
 What does not: of three recorders only that of 2023 shows it alone, 1.02 (0.34 to 2.39). The other two give 0.34 (-0.48 to 0.79) and 0.21 (-0.55 to 0.93). Nearly all whales are from June to November.
 
+**Checked by Codex with a program of its own** ([report](https://github.com/abarsegov/whales2human/blob/9f7afb134ce9d8821a79a338e20f3ae5f24e6301/experiments/inside-current.md), 19:58 UTC): signs, axes and all tide constants are right, and it has the same numbers. 85 km inside the interval stays above 0 without any one of the 77 stretches, and with calendar weeks from any day of the week. **It hangs on the recorder of 2023, though: without it 0.28 (-0.14 to 0.60).** Jordan Basin is fragile: only 13 of 62 deletions and 2 of 7 kinds of weeks keep it above 0.
+
 The program and the rules for step 2 stay as they are.
