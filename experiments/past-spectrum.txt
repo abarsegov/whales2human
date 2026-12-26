@@ -1,0 +1,50 @@
+[pw_dup_run.log]
+soundfile 0.13.1 per day {20: 9, 23: 8}
+synthetic shifted scaled 1.0
+cross pairs 72 exact_pcm 0 max 0.99925885 flags_0.98 28
+within pairs 64 exact_pcm 0 max 0.99942357 flags_0.98 24
+[pw_dup_wave.log]
+controls positive (1.0, 1.0) negative (0.011986, 0.002099)
+cross flagged tested 28 waveform confirmed 0 best two region (0.125651, 0.124837)
+within flagged tested 24 waveform confirmed 0 best two region (0.661135, 0.089703)
+[pw02.out]
+rows, hits, files with rows, prefix checks 1051 92 13 39
+20 all 910 86 8
+20 usable 859 82 8
+20 isolated 801 80 8
+23 all 141 6 5
+23 usable 128 6 5
+23 isolated 124 6 5
+[pw03.out]
+null passes 0 of 200 minimum gain p05/50/95 [-0.0088438 -0.0021442  0.0013102] mean events 107.0
+planted passes 8 of 200 minimum gain p05/50/95 [-0.0053099  0.0003165  0.0052218] mean events 30.645
+[pw04.out]
+primary 1051 hits 92 pass False
+model | log loss 20 23 | Brier 20 23 | mean log, Brier savings of X
+T 0.37869454 0.20489301 0.07574717 0.03885174 -0.00518932 -0.00096293
+N 0.37940702 0.20599519 0.07597499 0.03884105 -0.00428199 -0.00085437
+R 0.37863207 0.20693735 0.07572439 0.03898792 -0.00419839 -0.00090623
+P 0.37996637 0.20514059 0.07625829 0.03887346 -0.00442961 -0.00069651
+X 0.38147629 0.21248990 0.07667700 0.03984777
+minimum log saving -0.00518932
+[pw05.out]
+omissions changing panel, positive, range 13 0 [-0.0144811  -0.00322722]
+usable 987 hits 88 pass False
+model | log loss 20 23 | Brier 20 23 | mean log, Brier savings of X
+T 0.37666138 0.21558085 0.07550452 0.04197501 -0.00384819 -0.00046149
+N 0.37635284 0.21554655 0.07543043 0.04156715 -0.00401961 -0.00070246
+R 0.37549428 0.21647235 0.07517303 0.04170359 -0.00398599 -0.00076294
+P 0.37603359 0.21118990 0.07552279 0.04094581 -0.00635756 -0.00096695
+X 0.37733850 0.22260011 0.07594407 0.04245842
+minimum log saving -0.00635756
+isolated 925 hits 86 pass False
+model | log loss 20 23 | Brier 20 23 | mean log, Brier savings of X
+T 0.38446646 0.22765069 0.07719525 0.04477425 -0.00337051 -0.00036079
+N 0.38390224 0.22497651 0.07708679 0.04363663 -0.00498971 -0.00098384
+R 0.38298258 0.22485101 0.07684903 0.04365151 -0.00551229 -0.00109527
+P 0.38325762 0.22090801 0.07709627 0.04308469 -0.00734627 -0.00125506
+X 0.38563467 0.23322351 0.07768494 0.04500615
+minimum log saving -0.00734627
+[pw05verify.out]
+set enumeration hits and bins 92 1051 direct DFT rows 987 maximum log feature error 6.12e-13
+independent BFGS probabilities 5255 maximum difference 3.74e-10
