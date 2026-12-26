@@ -1,0 +1,23 @@
+WT-01 parent B gains mm 129.52670 16.60407 5.07474
+common support [3, 41, 24] losses 0 raw ticks exact
+recipient counts [('078a', 1), ('078c', 2), ('090a', 4), ('090b', 37), ('091a', 11), ('091b', 13)]
+wearers distinct totals 5 training dates free of each test group [['091'], ['091'], ['078', '090']]
+units distinct totals 3 training dates free of each test group [['091'], ['091'], ['078', '090']]
+VT-01 delays 0 5 10 20 60 common [3, 41, 24] lost 0
+disjoint including stale windows [2, 12, 6]
+VK-01 motion/timing mm in order FF FS SF SS, training contribution, evaluation contribution
+078 +33.57427 +51.45995 +81.94680 +45.66052 -8.64159 -4.93813 +42.63403 -5.73741 -40.76432 -53.89801 +49.82407 -3.29935
+090 +8.46920 +3.28919 -11.18707 +5.68166 -62.18284 -315.77997 -83.04792 -132.51542 -71.25644 -228.63313 -20.26068 +92.82851
+091 -0.23356 -4.03002 +21.96164 -27.37642 -1.85296 -3.50201 +13.83964 -31.38760 -4.87069 -1.74158 +18.94390 -25.61600
+equal +13.93664 +16.90637 +30.90712 +7.98859 -24.22580 -108.07337 -8.85808 -56.54681 -38.96382 -94.75757 +16.16910 +21.30439
+train alone negative [ True  True] evaluation alone negative [False False]
+dominant train then evaluation [[True, True], [False, False]]
+both solvers and diagonals PASS
+VK-02 draws 2000 below zero, p05 median p95 mm, as low or lower
+FS motion 358 -7.66452 +12.31526 +39.15044 1696
+FS timing 33 +3.14688 +16.19785 +31.95745 322
+SF motion 1030 -65.61412 -0.63954 +50.92640 425
+SF timing 1575 -133.15933 -25.21270 +26.64204 160
+SS motion 1118 -77.43550 -3.31957 +63.60723 841
+SS timing 1488 -150.47029 -26.15341 +48.78831 553
+full rank, independent endpoints, additive split PASS
