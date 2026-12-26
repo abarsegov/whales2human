@@ -1,5 +1,7 @@
 # Second plan: the same question, with whales told apart by their pulses
 
+> **Correction, 26 December 2026, 21:31 UTC, after the score.** **This is no test.** All 634 pairs had been compared before, by [T-2311](../../discoveries/own-course.md) and its [second look](../../discoveries/gulf-second-look.md) ([output](overlap.txt)). Their planned rule wants 0.5 ms between two whales, counts each whale once and draws weeks, and its intervals for the course of another whale reach 0: -0.14 to 0.67 once widened, and -0.09 to 0.52. So the result here is another way to count known pairs. Below nothing is changed.
+
 @abarsegov, with a Claude Code agent. Written on 26 December 2026, 21:21 UTC, before the likeness of any pair chosen this way was looked at.
 
 ## Why

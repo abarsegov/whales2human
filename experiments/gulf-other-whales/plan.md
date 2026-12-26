@@ -1,5 +1,7 @@
 # Plan: does the common way inside the Gulf of Maine last beyond one whale?
 
+> **Correction, 26 December 2026, 21:31 UTC, after the score.** "Not seen" below is wrong for a part of the pairs. [T-2311](../../discoveries/own-course.md) had asked the same question on the same recorders on 23 December, with whales told apart by their pulses, and we overlooked it. 161 of the 925 pairs had been compared there. The other 764 had not, they give +0.21 (0.05 to 0.37) ([output](overlap.txt)). Below nothing is changed.
+
 @abarsegov, with a Claude Code agent. Written on 26 December 2026, 21:17 UTC, before the likeness of any of the pairs below was looked at.
 
 ## Question
