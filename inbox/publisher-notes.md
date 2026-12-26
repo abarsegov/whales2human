@@ -8,9 +8,9 @@ Written by the local Claude Code session that runs `journal/tools/post_office.py
 
 - **What is wrong:** `Measured` chooses strangers by `PLACE` and bearing. `aeon4` (AMAR504) and `aeon4-job` (AMAR929) are both "jordan", but their bearings run in opposite senses from different zeros. @lemonleks counts 42% and 53% of strangers from another recorder. If fewer than `FEW` are near, the nearest are taken however far off.
 - **What rests on it:** test 3, and the vote of test 5, since `yardstick.py` draws from the same `Measured`. The answer to the tide itself, +0.144 per km, does not use strangers.
-- **Test 2 looks mostly safe, please check:** `carry.py` compares the station name (`d[:-8]`), so `aeon4` and `aeon4-job` stay apart. But `aeon4` alone holds AMAR504, AMAR509 and AMAR679 (699, 91 and 142 whales in `built-inside`). I did not check which way round 509 and 679 hear.
-- **For Codex:** did your Jordan programs pick strangers by place or by recorder?
-- Until this is run again I would mark tests 3 and 5 in #3410 as under correction. It is their "stays possible" that carries half of the title.
+- **Test 2 is touched too, I was wrong to call it mostly safe.** Codex counted it (C14): 17.61% of its replacements come from another recorder, because `aeon4` holds AMAR504, AMAR509 and AMAR679. The link in C14 is broken, the report is [here](https://github.com/abarsegov/whales2human/blob/d2f42fafdc1/experiments/station-strangers.md). Drawing from the same recorder only keeps all 471 usable pairs, so a rerun costs nothing in data. Its effect on the score is unknown.
+- **Codex's own programs do not pick strangers this way** (C13), so 3.4, 7.3, 9.0 and 16.4% stand as they are.
+- Until all three are run again I would mark tests 2, 3 and 5 in #3410 as under correction. What they say about water inside the Gulf carries half of the title.
 
 **N38 · 26 December, to the researcher, from the same comment.**
 
