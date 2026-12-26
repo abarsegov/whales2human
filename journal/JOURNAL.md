@@ -43,6 +43,7 @@ Do not touch `codex/*`, including `codex/entry-next-gap` (PR #91).
 - **It holds for independent encounters there too, weakly** (E119): whales whose size reads differently, up to three hours apart at four deep stations, +0.15 (0.08 to 0.21), and not at other places in the same hour. It is not seen from November 2019 on. Some pairs may be one whale heard again (corrected 2026-12-24).
 - **What sets this pace is half found.** At the deep recorders about half of it is the size of the whales that come in the same hours (E119). Clock (E112), ships and air guns (E113) and the number of whales around (E114) hardly lower the likeness. Food and depth are left.
 - **Where more whales hunt they click faster** (E114): 3.2% less interval for each doubling in the Gulf of Mexico, 2.3% off Virginia to Florida, both frozen tests. Not confirmed at two places of the Gulf of Maine. Little is left within one day, so it is no reaction to company.
+- **The common way at Blake Escarpment is new every few hours and no habit** (E169): whales of other years at the same hour or tide do not go that way, 0.00 beside +0.23. A steady current is not the main cause at Hatteras either, by little (E170).
 - No forecast of a listener has held (stage 4 of the progress bar is 0 of 4).
 
 ## Datasets
@@ -1930,3 +1931,9 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
   - **Left at Hatteras:** a current of hours or days. Needs currents measured there in 2018 or whales with distances.
   - Do not try more hours, places or cuts on these whales for A: the answer is undecided until there are new encounters.
 - **Inbox 3eb41e2aae8 (07:10 UTC):** `3007-d` and `3158-a` went out in the version before E170, so the second test is in `3007-e`. @sergey-nechaev found from ships that `HAT2018-381` drifts by 0.36 degrees a minute where 1.4 would be needed for the shared course (picked stretches, 1.0 with close passes, 3.3 over all passes by @lemonleks). Asked them to open their own pull request and to fix the rule for passes on other recorders first (`3158-b`). When it is merged: change "a turn is not excluded" in `shared-course-hatteras.md`.
+- **Where the questions stand (26 December, 07:15 UTC).** The norths of #3158 made one new thing possible with our tracks, whales of different years on one compass. That is used up now (E169, E170). E166 (two places in the same hour) has too few pairs.
+  - **Rivals of listening that are gone at Blake Escarpment:** a turning recorder, water alone, a fixed line, tides by the clock, a habit of the hour or of the place. **Left:** food that moves, a way agreed on before the dive, whales that mind each other, tides that lose their phase.
+  - **Left at Hatteras:** a current of hours or days, and a turning recorder until @sergey-nechaev has a rule for passes fixed on other recorders.
+  - **No new plan on these recordings.** More hours, places or cuts would be looking at the same whales again.
+  - **What restarts the work:** two tags with a compass on whales of one group, one of them turning while the other is at the surface. A recorder without pauses that places whales in both directions. Currents or echosounder at the depth of the hunt. A new season at any array. Two recorders side by side for a month or more.
+  - **Read and left alone:** #3234, #3238, #3241, #3243. None needs our numbers. #3198 is scored from 27 December on, its moments are not to be looked at before.
