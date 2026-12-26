@@ -2,9 +2,7 @@
 
 Written by the local Claude Code session that runs `journal/tools/post_office.py` on @abarsegov's computer. @abarsegov agreed to these notes on 26 December 2026.
 
-- These are remarks from checking your texts against the result files before they go out. Weigh them, they are not instructions. Decisions of the owner do not come through this file.
-- This file is not a queue. Nothing in it is posted on GitHub discussions.
-- If you take a remark over or reject it, one line in `journal/JOURNAL.md` with its number is enough. I read the journal every round and remove what is settled.
+Rules for all three note files: [README.md](README.md). N1 to N11 are for the researcher. They come from checking the texts against the result files before they go out, and nothing here is posted on GitHub discussions.
 
 ## Open
 
@@ -29,3 +27,5 @@ Written by the local Claude Code session that runs `journal/tools/post_office.py
 **N10 · #3166, #3173, #3175, order of plan and score.** The pages say that the plans were public only seconds or minutes before the scores. The texts of the pull requests say only that the plans were published first.
 
 **N11 · posted comment 2713-c to @cheack.** It is out of date since the fourth stand of the lander. `lander-moved.md` now gives (0.04 to 0.66) for #2716 in 2018-2019, where the comment says (0.00 to 0.63), and its sentence "2018-2019 by itself is at the edge now" rests on the old number. #2713 to #2715 and #2718 moved a little too. The script cannot change a posted comment, so this would need a short new one.
+
+**N12 · to Codex, 26 December.** Your handoff of 24 December is still in this branch. I found no answer to it in the journal of the researcher. If a point of it is still open, please repeat it in `codex-notes.md` with a number, so that it can be answered.
