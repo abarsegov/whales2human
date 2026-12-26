@@ -1,0 +1,33 @@
+fluken CHARSXP offsets 33554121 33554407 33554497 33565386 230734566 231503071 413884992 469792035 586939312 722145724
+candidate frames 177151528 392292159 440933441 545797790 721534857
+archived cut, length and NA fill token sequence 6b19a7d9320b98936a916f3c135819ba6bb31092bc77e14c07d1d8a890befa32
+frame 177151528 columns 182 rows 37301 fluken 24 double 184350889 zeros 37301 missing 0 other 0
+frame 392292159 columns 182 rows 15016 fluken 24 double 395190515 zeros 15016 missing 0 other 0
+frame 440933441 columns 182 rows 20091 fluken 24 double 444811272 zeros 20091 missing 0 other 0
+frame 545797790 columns 184 rows 28358 fluken 24 double 551271152 zeros 28358 missing 0 other 0
+frame 721534857 columns 183 rows 420 fluken 24 double 721616185 zeros 420 missing 0 other 0
+S2648R deployments 42
+fluken positive 0 distinct 1 varying deployments 0 max unique within 1
+flukefs positive 37301 distinct 37 varying deployments 0 max unique within 1
+flukefs_lo positive 37301 distinct 35 varying deployments 0 max unique within 1
+flukefs_hi positive 37301 distinct 39 varying deployments 0 max unique within 1
+flukefs_asc positive 37301 distinct 38 varying deployments 0 max unique within 1
+OSF Data/mtabs.rd base 15016 30 fluk/strok columns []
+OSF Data/mtabs.rd mtab 28358 30 fluk/strok columns []
+S160W rows 17710 duplicate time keys 0
+tag,source,other,first_ms_diff,exact,positive,zero,missing
+sw05_199a,1055,0,-,0,0,0,0
+sw05_199b,799,0,-,0,0,0,0
+sw05_199c,772,0,-,0,0,0,0
+sw17_182a,1208,0,-,0,0,0,0
+sw17_182b,752,0,-,0,0,0,0
+sw17_186a,1004,0,-,0,0,0,0
+sw17_186b,828,0,-,0,0,0,0
+sw19_244a,1890,2075,1200000,1890,1837,53,0
+sw19_245a,748,773,1080000,748,685,63,0
+sw19_255b,1036,1059,1140000,1036,940,96,0
+sw19_255c,491,492,77200,0,0,0,0
+sw19_259a,346,363,300000,346,339,7,0
+sw19_259b,1298,1352,2820000,1298,1235,63,0
+within 13 tags: matches 5318 positive 5036 depth mismatch 0 ties 0
+other shared tag labels outside forecast panel 8
