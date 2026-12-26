@@ -1,0 +1,17 @@
+appended future checks 600
+full no spacing 102 gain -0.010769351753340317
+online no spacing 103 gain -0.012039716855654137
+switches drop add add
+switches applied, selected, flips among common, gain
+000 68 0 -0.005919774569461994
+001 69 0 -0.006873643041940658
+010 69 0 -0.007265281255499106
+011 70 0 -0.008130712221881053
+100 67 6 -0.00819517552316365
+101 68 6 -0.00909398014225804
+110 68 6 -0.009501936614714795
+111 69 6 -0.01031251860538332
+retrospective guard veto False False ready 103 selected 69 different from full 9 gain -0.01031251860538332
+retrospective guard veto False True ready 101 selected 67 different from full 7 gain -0.00819517552316365
+retrospective guard veto True False ready 104 selected 70 different from full 2 gain -0.008130712221881053
+retrospective guard veto True True ready 102 selected 68 different from full 0 gain -0.005919774569461994

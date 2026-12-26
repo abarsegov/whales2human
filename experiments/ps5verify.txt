@@ -1,0 +1,16 @@
+selection {'linked': 123, 'no prior': 21, 'spacing': 34}
+n longer W T L 68 37 21 31 16 errors 0.189543835659028 0.19546361022848996
+1482 change ms A B 3.1582999999999473 3.209100000000076 gain and contribution -0.11150901833419252 -0.012389890926021392
+direction 078a 078c {'guard': 5, 'linked': 3, 'no prior': 1} accepted 2
+direction 078c 078a {'guard': 36, 'linked': 3, 'no prior': 1, 'spacing': 1} accepted 1
+direction 090a 090b {'linked': 63, 'no prior': 10, 'spacing': 16} accepted 37
+direction 090b 090a {'guard': 26, 'linked': 9, 'no prior': 3, 'spacing': 2} accepted 4
+direction 091a 091b {'guard': 2, 'linked': 23, 'spacing': 8, 'no prior': 2} accepted 13
+direction 091b 091a {'guard': 16, 'linked': 22, 'no prior': 3, 'spacing': 7} accepted 12
+accepted 69 longer 37
+removed 4
+added 5
+changed duration sign 0
+B1482 retained True
+whole day counts {'078': 3, '090': 41, '091': 24} gains {'078': -0.037169672778064176, '090': 0.008082454905370188, '091': 0.011327894164308079} equal-day gain -0.00591977456946197
+prefix day counts {'078': 3, '090': 41, '091': 25} gains {'078': -0.037169672778064176, '090': 0.008082454905370188, '091': -0.0018503379434560796} equal-day gain -0.010312518605383356
