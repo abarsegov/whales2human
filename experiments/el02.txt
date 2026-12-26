@@ -1,0 +1,14 @@
+16 rational small cases agree.
+date sizes [2, 26, 1, 4, 5, 2, 3, 2, 1] hits [0, 1, 0, 0, 0, 0, 0, 1, 0]
+p=0.1 P(total<=2) iid 0.1483754 synchronized 0.6074371 maximum 0.6750346 date-event ceiling 0.9470279
+p=0.2 P(total<=2) iid 0.0026896 synchronized 0.3103785 maximum 0.3338404 date-event ceiling 0.7381975
+p=0.3 P(total<=2) iid 0.0000158 synchronized 0.1342375 maximum 0.1355989 date-event ceiling 0.4628312
+95% upper iid 0.1306121 common mean 0.3966556 any per date 0.5496416
+Unequal means: product observed 0.4807692, upper equal-date 0.3391533, upper cue-weighted 0.6109030, possible cue-weighted mean 0.5597283
+Without the largest date
+date sizes [2, 1, 4, 5, 2, 3, 2, 1] hits [0, 0, 0, 0, 0, 0, 1, 0]
+p=0.1 P(total<=1) iid 0.3917470 synchronized 0.5261266 maximum 0.5962637 date-event ceiling 0.8131047
+p=0.2 P(total<=1) iid 0.0691753 synchronized 0.2516582 maximum 0.2726298 date-event ceiling 0.5033165
+p=0.3 P(total<=1) iid 0.0076373 synchronized 0.1070606 maximum 0.1105901 date-event ceiling 0.2552983
+95% upper iid 0.2161062 common mean 0.3773023 any per date 0.4706794
+Unequal means: product observed 0.5000000, upper equal-date 0.3694166, upper cue-weighted 0.4460743, possible cue-weighted mean 0.2874750
