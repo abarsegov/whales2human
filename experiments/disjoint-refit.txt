@@ -1,0 +1,28 @@
+SPX-06 per-date set counts, sizes and number of triples
+main 2 1296 9 sizes 2 23 9 triples 23328
+6529 2 7776 42 sizes 2 24 10 triples 653184
+3735 2 7776 18 sizes 2 24 11 triples 279936
+SPX-07 order 078 090 091 equal-date mean
+rule main
+ID 6529 direct checks 33
+fixed positive on all dates 0 of 23328 positive separately 23328 6696 0 23328
+ranges mm +85.92646..+114.88240 -10.77982..+4.98615 -4.41919..-2.22918 +23.57581..+39.21312
+refit positive on all dates 0 of 23328 positive separately 21892 6300 0 21834
+ranges mm -17.37439..+126.16692 -12.82278..+5.00904 -5.37932..-1.87355 -6.72517..+41.18161
+ID 3735 direct checks 33
+fixed positive on all dates 20736 of 23328 positive separately 23328 23328 20736 23328
+ranges mm +128.81403..+171.24867 +13.51387..+38.70250 -1.64408..+14.88748 +46.89461..+74.94622
+refit positive on all dates 20649 of 23328 positive separately 23241 23328 20736 23328
+ranges mm -15.13094..+168.64257 +12.11143..+43.25007 -2.12643..+19.25531 +9.71843..+61.10042
+rule 6529
+ID 6529 direct checks 33
+fixed positive on all dates 0 of 653184 positive separately 653184 29400 0 653184
+ranges mm +85.92646..+114.88240 -15.60481..+2.45416 -6.46643..-1.59144 +21.28507..+38.58171
+refit positive on all dates 0 of 653184 positive separately 439224 33612 0 431091
+ranges mm -49.19482..+126.19151 -18.25829..+2.69193 -7.72899..-1.23860 -19.60110..+40.16486
+rule 3735
+ID 3735 direct checks 33
+fixed positive on all dates 279936 of 279936 positive separately 279936 279936 279936 279936
+ranges mm +128.81403..+171.24867 +2.30506..+48.74136 +1.27540..+12.81250 +44.13150..+77.60084
+refit positive on all dates 278385 of 279936 positive separately 278385 279936 279936 279936
+ranges mm -25.08630..+186.92957 +2.28495..+52.46898 +1.11987..+17.58867 +3.59664..+74.33374
