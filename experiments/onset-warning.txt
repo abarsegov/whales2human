@@ -1,0 +1,35 @@
+OW-01 all excluded eligible known positive negative censored tiedHistory
+5731 172 5559 5542 11 5531 17 469
+rising score TP FP FN TN alertedUnknown
+spanChange 6 2795 5 2736 10
+lastChange 6 2773 5 2758 11
+medianChange 6 2777 5 2754 9
+noZeroIntervals score TP FP FN TN alertedUnknown
+spanChange 6 2575 5 2488 10
+lastChange 6 2546 5 2517 11
+medianChange 6 2558 5 2505 8
+OW-02 positive 11 need 10 score minFP maxPrecisionPct maxHitsWithinBudget passes
+spanChange 5441 0.19993 0 False
+lastChange 5428 0.19866 0 False
+medianChange 3501 0.28482 0 False
+span 1305 0.76046 0 False
+last 1837 0.54142 0 False
+median 1814 0.54825 0 False
+OW-03 lockout score TP FP FN TN alertedUnknown
+spanChange 0 181 11 5350 3
+lastChange 0 187 11 5344 3
+medianChange 1 182 10 5349 3
+known hits still required 10, all alerted censored rows counted as hits
+score bestPossiblePrecisionPct
+spanChange 0.50734
+lastChange 0.50414
+medianChange 0.62447
+span 1.65787
+last 1.13025
+median 1.25204
+omit one contributing recording: remaining positives needed then minFP/maxPrecisionPct/maxHitsWithinBudget in the same score order
+omit 1 10 9 4843/0.1995/0 3238/0.2772/0 3103/0.3133/0 1159/0.7705/0 1344/0.6652/0 1135/0.7867/0
+omit 2 10 9 5229/0.1893/0 5218/0.1881/0 3365/0.2667/0 1222/0.7311/0 1753/0.5108/0 1715/0.5220/0
+omit 3 7 7 5211/0.1342/0 5197/0.1345/0 5257/0.1330/0 1472/0.4733/0 2394/0.2915/0 2210/0.3157/0
+omit 4 7 7 5273/0.1326/0 5303/0.1318/0 5276/0.1325/0 1160/0.5998/0 2405/0.2902/0 2232/0.3126/0
+omit 5 10 9 5375/0.1840/0 5362/0.1828/0 3458/0.2596/0 1292/0.6918/0 1816/0.4932/0 1794/0.4992/0
