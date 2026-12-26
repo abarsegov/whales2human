@@ -1,0 +1,23 @@
+newcomers, recordings, encounters, comparisons, score 154 147 67 174 0.3280394
+case sites {'aeon2': 4, 'aeon2-ecs': 11, 'aeon4': 35, 'aeon4-job': 25, 'aeon5-wib': 8, 'chb': 1, 'hat': 16, 'jax': 5, 'vac': 49}
+median-time lags min/median/max, below 180, above 360 [165. 225. 480.] 8 3
+lag 180 pairs per passage {2: 26, 1: 25, 3: 2, 5: 3, 4: 3} sites {'BLE': 19, 'CHB': 22, 'HAT': 14, 'JAX': 39, 'SAV': 4, 'VAC': 7, 'WIL': 5}
+mean product, correlation 0.04139 0.145272
+passage pairs/passages 110 59 mean 0.05646 tail 0.00330 boot95 0.01250 pass True
+first pairs/passages 59 59 mean 0.08578 tail 0.00700 boot95 0.02762 pass True
+last pairs/passages 59 59 mean 0.05407 tail 0.00315 boot95 0.01250 pass True
+disjoint pairs/passages 70 59 mean 0.05404 tail 0.00220 boot95 0.01000 pass True
+reverse pairs/passages 110 59 mean 0.06410 tail 0.00415 boot95 0.01262 pass True
+site pairs/passages 110 59 mean 0.06010 tail 0.00325 boot95 0.01000 pass True
+omitJAX pairs/passages 71 42 mean 0.06251 tail 0.00350 boot95 0.02000 pass True
+lag 360 pairs per passage {1: 28, 2: 2, 4: 3, 3: 3} sites {'BLE': 7, 'CHB': 12, 'HAT': 6, 'JAX': 23, 'SAV': 1, 'VAC': 3, 'WIL': 1}
+mean product, correlation 0.112383 0.26254
+passage pairs/passages 53 36 mean 0.09075 tail 0.00655 boot95 0.03750 pass True
+first pairs/passages 36 36 mean 0.09160 tail 0.00710 boot95 0.04762 pass True
+second stream first pairs/passages 36 36 mean 0.09113 tail 0.00713 boot95 0.05381 pass False
+last pairs/passages 36 36 mean 0.06337 tail 0.00275 boot95 0.02512 pass True
+disjoint pairs/passages 44 36 mean 0.10960 tail 0.01185 boot95 0.04275 pass True
+reverse pairs/passages 53 36 mean 0.10292 tail 0.00975 boot95 0.03262 pass True
+site pairs/passages 53 36 mean 0.11678 tail 0.01405 boot95 0.04262 pass True
+omitJAX pairs/passages 30 23 mean 0.14423 tail 0.02590 boot95 0.09512 pass False
+second stream omitJAX pairs/passages 30 23 mean 0.14317 tail 0.02605 boot95 0.09250 pass False

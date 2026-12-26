@@ -1,0 +1,4 @@
+180 passages {'BLE': 12, 'CHB': 10, 'HAT': 9, 'JAX': 17, 'SAV': 3, 'VAC': 4, 'WIL': 4}
+180 weights and allocations verified
+360 passages {'BLE': 6, 'CHB': 7, 'HAT': 5, 'JAX': 13, 'SAV': 1, 'VAC': 3, 'WIL': 1}
+360 weights and allocations verified

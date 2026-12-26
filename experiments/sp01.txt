@@ -1,0 +1,11 @@
+newcomers, recordings, encounters, comparisons, score 154 147 67 174 0.3280394
+case sites {'aeon2': 4, 'aeon2-ecs': 11, 'aeon4': 35, 'aeon4-job': 25, 'aeon5-wib': 8, 'chb': 1, 'hat': 16, 'jax': 5, 'vac': 49}
+median-time lags min/median/max, below 180, above 360 [165. 225. 480.] 8 3
+lag 180 pairs per passage {2: 26, 1: 25, 3: 2, 5: 3, 4: 3} sites {'BLE': 19, 'CHB': 22, 'HAT': 14, 'JAX': 39, 'SAV': 4, 'VAC': 7, 'WIL': 5}
+mean product, correlation 0.04139 0.145272
+pairs pairs/passages 110 59 mean 0.05680 tail 0.00305 boot95 0.01262 pass True
+within 3 combined SE True
+lag 360 pairs per passage {1: 28, 2: 2, 4: 3, 3: 3} sites {'BLE': 7, 'CHB': 12, 'HAT': 6, 'JAX': 23, 'SAV': 1, 'VAC': 3, 'WIL': 1}
+mean product, correlation 0.112383 0.26254
+pairs pairs/passages 53 36 mean 0.08876 tail 0.00700 boot95 0.03000 pass True
+within 3 combined SE True
