@@ -1,0 +1,2 @@
+18 toy packets per program, exact joint and split decoding
+6 held-out perturbations invariant, bucket and selector checks passed

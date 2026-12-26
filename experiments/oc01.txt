@@ -1,0 +1,2 @@
+north 5020 bytes 1596 compressed 167 roundtrips twice 4dfbed7998c3897e83992dc4d47f76585d1b59a8a4220f5ea5495d0c6ac833e9
+south 5515 bytes 1622 compressed 167 roundtrips twice 1a86c4d103034cdf6d9d0005ae85bd355f52574972dabbd29d516b06e50c904e
