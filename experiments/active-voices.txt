@@ -1,0 +1,31 @@
+AV-01 hashes and integrations verified. 846 anchors, 806 resolved, 98/323 C first
+joined 262 W C and edge maxima [182, 120] [186, 126] gap 15.75006688
+plain 544 W C and edge maxima [245, 342] [252, 357] gap 0.00000000
+AV-02 n, one C label, zero W, W observed at zero W
+distances in counts: full optional_old optional_new optional_both keep_second
+joined 262 190 19 4
+  gaps 15.7500669 8.9586451 13.6919249 5.5529150 6.7239506
+  one C only, full and optional 16.3616720 14.7058020
+plain 544 407 80 7
+  gaps 0.0000000 0.0000000 0.0000000 0.0000000 0.0000000
+  one C only, full and optional 0.0000000 0.0000000
+AV-03 joined n baseline and optional both
+omit 061 159 16.9660818 14.0114471
+omit 078 249 15.2755175 6.3193233
+omit 085 203 10.0190272 1.4013097
+omit 090 238 12.6272782 2.9765622
+omit 091 246 16.5925446 6.7299660
+omit 097 258 13.1355306 2.9210012
+omit 100 252 15.7311656 5.8035376
+omit 103 249 16.0441254 5.8756442
+omit 106 253 14.8835675 4.6587105
+omit 114 257 13.8322070 3.5746352
+omit 115 260 14.4952461 4.6643044
+omit 119 260 15.0751287 4.6295254
+omit 134 260 16.7783029 6.9498625
+exclude adjacent 262 15.8193883 5.6003318
+within-slot 262 4.3730413 0.0000000
+within-slot plus .001/s 262 0.0000000 0.0000000
+nonzero W 243 11.7500669 1.5529150
+one second 262 0.0000000 0.0000000
+AV-04 verified 5 synthetic corners and 14 field programs, max discrepancy below 0.00001
