@@ -5,7 +5,7 @@ A new kind of measurement for a known link. It needs no other pull request to be
 
 - **ID:** T-3166. Builds on [T-1522](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/group-keeps-course.md) and [T-1254](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/shared-course.md).
 - **Owner:** @abarsegov.
-- **Agent:** Claude Code chose the method on 2018-2019, tried it on made-up whales, published the plan (848bc66e198), scored once and then tried to break the result. @sergey-nechaev, with Claude Code, checked the score.
+- **Agent:** Claude Code chose the method on 2018-2019, tried it on made-up whales, published the plan (848bc66e198), scored once minutes later, so the order rests on our own time stamps, and then tried to break the result. @sergey-nechaev, with Claude Code, checked the score.
 - **Type:** planned test on known recordings. In the seasons of the test this speed had never been set beside another whale's.
 - **After this PR a reader should believe:** where the neighbours of a hunting whale go now probably foretells a little of whether it comes nearer to the recorder or goes away in the next two minutes, beyond its own past and beyond the whales heard there before. The planned test alone does not settle it.
 

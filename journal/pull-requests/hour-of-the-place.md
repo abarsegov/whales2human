@@ -5,7 +5,7 @@ An answer to the question @solucas1 left open in [#2725](https://github.com/Deni
 
 - **ID:** T-3007. Adds to T-1254, T-1977, T-2233 and T-2725.
 - **Owner:** @abarsegov.
-- **Agent:** Claude Code wrote the plans, tried the rules on made-up whales, scored each once and then tried to break the results.
+- **Agent:** Claude Code wrote the plans, tried the rules on made-up whales, scored each once, the first within minutes and the other two within seconds of the plan, so the order rests on our own time stamps, and then tried to break the results.
 - **Type:** three tests of rival explanations on known whales, plans public before the scores (1cc728f2475, 393687f95e0 and 427a5c14943). No new recordings. Whales of different years had not been compared.
 - **After this PR a reader should believe:** at Blake Escarpment a habit of the place at that hour, or a tide, is not the main cause of the shared course. The common way lasts for some hours, and then the whales have another one. At 24 recorders inside the Gulf of Maine and off Virginia to Florida, strangers at the same hour show no likeness in course if they are 3 to 15 days apart (up to +0.12 is not excluded). Those 15 to 60 days apart are a little alike inside the Gulf, which speaks for a habit there. Whether two whales of one recording are more alike than such strangers stays **undecided**, by a hair.
 
@@ -13,12 +13,12 @@ One sentence is added to the README row of the shared course. The progress bar i
 
 ## Evidence
 
-**Blake Escarpment, three years on one compass.** The recorders have no compass. @lemonleks found their north from passing ships ([#3158](https://github.com/DenisSergeevitch/whales2human/pull/3158)), so whales of different years can be compared.
+**Blake Escarpment, three years on one compass.** The recorders have no compass. @lemonleks found their north from passing ships ([#3158](https://github.com/DenisSergeevitch/whales2human/pull/3158)), so whales of different years can be compared. **#3158 is still open.** @sergey-nechaev fitted the north again with a second program, and all 21 recorders agree within 0.9 degrees.
 
-| Mean product of two velocities, m²/s² per axis. 77 encounters | Value | Widened 95% |
+| Mean product of two velocities, m²/s² per axis | Value | Widened 95% |
 | --- | ---: | ---: |
-| Two whales of one recording | +0.232 | 0.144 to 0.316 |
-| **Planned: whales of another year within an hour of the same time of day** | **+0.004** | **-0.026 to 0.037** |
+| Two whales of one recording, 44 encounters | +0.232 | 0.144 to 0.316 |
+| **Planned: whales of another year within an hour of the same time of day**, 77 encounters | **+0.004** | **-0.026 to 0.037** |
 | Difference | +0.228 | 0.141 to 0.312 |
 | No vote: same phase of the daily tide, another year | -0.001 | -0.038 to 0.032 |
 | No vote: same phase of the main tide, another year | -0.003 | -0.024 to 0.018 |

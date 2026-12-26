@@ -5,9 +5,9 @@ Takes away two rivals of the shared course by the movements of the whales themse
 
 - **ID:** T-3173. About [T-1254](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/shared-course.md) and [T-1522](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/group-keeps-course.md).
 - **Owner:** @abarsegov.
-- **Agent:** Claude Code chose the method on 2018-2019, tried it on made-up whales, published the plans (1ec214117de and 9607e5ecd55), scored each once and then tried to break the results. @sergey-nechaev, with Claude Code, checked both scores, the first with a second program.
+- **Agent:** Claude Code chose the method on 2018-2019, tried it on made-up whales, published the plans (1ec214117de and 9607e5ecd55), scored each once within seconds or minutes, so the order rests on our own time stamps, and then tried to break the results. @sergey-nechaev, with Claude Code, checked both scores, the first with a second program.
 - **Type:** two planned tests on known recordings. Neither the speed on the common way nor a common line had been looked at in the seasons of the test.
-- **After this PR a reader should believe:** neither a current alone nor a fixed line of the place makes hunting whales swim the same way. A weak current may add a little.
+- **After this PR a reader should believe:** neither a current alone nor one fixed line of the place for most groups makes hunting whales swim the same way. A weak current may add a little. A loose line stays possible, and so does a line that up to half of the groups follow (51% in the test, 37% over all seasons, would give the upper end of the widened interval).
 
 One row is added to the README, and two pages that name the current as a rival get a link. The progress bar is unchanged.
 

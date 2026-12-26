@@ -1,4 +1,4 @@
-<!-- Title: [T-3136] Bent sound does not make hunting whales look equally deep (planned check, three places, held) -->
+<!-- Title: [T-3136] Bent sound does not make hunting whales look equally deep at Blake Escarpment (planned check held). At two other places it depends on whose tracks are used -->
 A check of our own shared depth, T-1257 and T-2559, against a rival nobody had tested: water that bends the sound differently from hour to hour. It needs no other pull request to be merged first.
 
 ## One claim
@@ -7,7 +7,7 @@ A check of our own shared depth, T-1257 and T-2559, against a rival nobody had t
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code measured the echo errors, tried the method on made worlds, published the plan (c4d8efc4708) and then scored once. @siriusfreak recounted the planned scores with other code and got the same. @GusevV1987 ran the plan on tracks of their own.
 - **Type:** planned check of known findings on known recordings. No new whales.
-- **After this PR a reader should believe:** two whales of one recording look equally deep because they are at similar depths, and not because the water bends the sound of both.
+- **After this PR a reader should believe:** at Blake Escarpment two whales of one recording look equally deep because they are at similar depths, and not because the water bends the sound of both. At Savannah Deep and Wilmington our tracks say so too, and those of @GusevV1987 do not decide it.
 
 **No row of the README changes.** The two pages on shared depth get one paragraph each. The progress bar is unchanged.
 
