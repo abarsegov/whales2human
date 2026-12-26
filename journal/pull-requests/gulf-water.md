@@ -1,7 +1,7 @@
-<!-- Title: [T-3410] Whales at the entrance to the Gulf of Maine go with the tide. Further in, a model's water fell short in a planned test, but is not ruled out -->
+<!-- Title: [T-3410] Whales at the entrance to the Gulf of Maine go with the tide rather than against it. Further in, water is not ruled out as the cause of their common course -->
 Water carries all whales alike. That is the oldest objection to every "whales swim the same way" in this repository, [T-2233](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/gulf-course.md) among them. This asks how much the water does in the Gulf of Maine. It needs no other pull request to be merged first.
 
-> **Correction under way, 26 December 2026, 15:18 UTC. Please do not merge yet.** The tide used for test 1 had the axes of the model's grid, 32 degrees off true east and north. With true axes the three foretold norths are 15, 49 and 21 degrees from those of the ships, mean cosine +0.85, limit 0.80. "With the tide" still holds by the rule, but not with the agreement given below. Tests 2 and 3 use another table, which is right.
+> **Corrected on 26 December 2026.** The tide used for test 1 had the axes of the model's grid, 32 degrees off true east and north. That was our mistake. With true axes the three foretold norths are 15, 49 and 21 degrees from those of the ships, not 17, 17 and 11, and the mean cosine is +0.85, not +0.97. The rule, 0.80 or more, is still met, narrowly. Tests 2 and 3 use another table, which was right. Page and records say so.
 
 ## One claim
 
@@ -9,23 +9,23 @@ Water carries all whales alike. That is the oldest objection to every "whales sw
 - **Owner:** @abarsegov. Norths of the recorders by @lemonleks.
 - **Agent:** Claude Code wrote both plans and made them public, scored each once, then tried to break the results.
 - **Type:** three planned tests on known recordings of whales. No new whales.
-- **After this PR a reader should believe:** at the entrance to the Gulf the water, or whales that go along with it, makes a part of the common course. Further in, the water of an ocean model fell short in the planned test, which took 1 m/s for every whale. With speeds measured elsewhere the margin is gone. With distances then measured inside the Gulf water stays possible by a third plan, so it is not ruled out there.
+- **After this PR a reader should believe:** at the entrance to the Gulf whales go with the tide rather than against it, so water, or whales that go along with it, makes a part of the common course. Further in, the water of an ocean model fell short in the planned test, which took 1 m/s for every whale. With speeds measured elsewhere the margin is gone. With distances then measured inside the Gulf water stays possible by a third plan, so it is not ruled out there.
 
 **One row of the README is new, one changes.** The row on the course inside the Gulf said that other currents are not excluded. It now says that those of a model fell short in a planned test, but are not ruled out. The progress bar is unchanged.
 
 ## Evidence
 
-**1. At the entrance: with the tide or against it?** The recorders have no compass. From the whales and a model of the tide we foretold where north lies at three of them if whales go with the stream (651977f565b, 26 December 2026, 11:36 UTC). Ships that @lemonleks heard then gave the norths.
+**1. At the entrance: with the tide or against it?** The recorders have no compass. From the whales and a model of the tide we foretold where north lies at three of them if whales go with the stream (651977f565b, 26 December 2026, 11:36 UTC). Ships that @lemonleks heard then gave the norths. The table has the forecast with true axes. The angle of the grid stands in the model's own file and leaves nothing to choose, but we put it in after we knew the ships.
 
 | Recorder | Whales | Foretold | 95% | By ships | Apart |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 2022 | 2,203 | 249° | ± 36 | 232° | 17° |
-| 2023 | 2,123 | 310° | ± 28 | 327° | 17° |
-| 2024 | 1,436 | 243° | ± 50 | 233° | 11° |
+| 2022 | 2,203 | 217° | ± 36 | 232° | 15° |
+| 2023 | 2,123 | 278° | ± 28 | 327° | **49°** |
+| 2024 | 1,436 | 211° | ± 50 | 233° | 21° |
 
-Mean cosine +0.97. The limit was +0.80, which three norths at random reach in 2.5%.
+Mean cosine +0.85. The limit was +0.80, which three norths at random reach in 2.5%. **The verdict hangs on the tide one takes:** the same model read at the recorder itself gives +0.76, below the limit, and a second model +0.92 and +0.96. None is near "against".
 
-**@lemonleks asked the same at the same time** in [#3356](https://github.com/DenisSergeevitch/whales2human/pull/3356), with an older plan (11:04 UTC), other tracks, another rule and the same answer. The ships are the same, so for north the two are one measurement. Two of the three norths stood in their public branch 16 minutes before our plan. We had not seen it, and only our word stands for this.
+**@lemonleks asked the same at the same time** in [#3356](https://github.com/DenisSergeevitch/whales2human/pull/3356), with an older plan (11:04 UTC), other tracks, another rule and the same answer. They used our table of the tide, so our mistake is in their numbers too, and we have told them there. The ships are the same, so for north the two are one measurement. Two of the three norths stood in their public branch 16 minutes before our plan. We had not seen it, and only our word stands for this.
 
 **2. Inside the Gulf: is water alone enough?** ([plan](https://github.com/abarsegov/whales2human/blob/claude/gulf-water/experiments/gulf-water/plan.md) c8be1ff30e4, 11:52 UTC, before any current of the model was put to the whales.) Whales of different days are not alike. We let one and the same water of NOAA's model carry both, and counted how often they are as much alike as the 472 real pairs, +0.30.
 
@@ -65,7 +65,7 @@ Mean cosine +0.97. The limit was +0.80, which three norths at random reach in 2.
 
 **Commands** (Python 3.11, numpy), in `experiments/gulf-water`:
 
-- `python3 north.py score 2022:231.9:-1 2023:326.8:-1 2024:232.8:-1`, expect `MEAN COSINE +0.97, limit 0.797: CARRIED BY THE TIDE`
+- `python3 north.py score 2022:231.9:-1 2023:326.8:-1 2024:232.8:-1`, expect `MEAN COSINE +0.85, limit 0.797: CARRIED BY THE TIDE`. With `--as-scored` it is +0.97, as first scored
 - `python3 carry.py score currents.csv.gz`, four minutes, expect `WATER ALONE DOES NOT MAKE IT`
 - `python3 near_water.py score currents.csv.gz`, three minutes, expect `WATER ALONE STAYS POSSIBLE`
 
