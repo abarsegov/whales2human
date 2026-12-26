@@ -70,3 +70,7 @@ The program and the rules for step 2 stay as they are.
 ## What we expect, written at 22:09 UTC on 26 December 2026, before any new whale
 
 **Most likely this will not be scored.** The new recordings of @lemonleks are [one by lot in every six hours](https://github.com/lemonleks/whales2human/blob/13ebd3edfa4/experiments/whales-per-area/plan.md) from June to November, the months with whales here. Our own search had tried the first 45 seconds of every hour on these recorders, so dates without a known whale are likely to have few. Even if they were as many and as rich as the known ones, half of the tide would be seen in 14% of the tries, and the rule wants 50% ([program](best_case.py), [output](best-case.txt)). A third of all recordings would just do. The rule, the program and the known dates stay as frozen in `bd09ea75eda`. If the verdict is TOO FEW, that says nothing about the tide.
+
+## Outcome of step 2, 23:44 UTC on 26 December 2026: TOO FEW, not scored
+
+With [the new whales of @lemonleks](https://github.com/lemonleks/whales2human/blob/79931bd84a9/experiments/whale-distances/new/README.md), `distances-new.csv` with SHA-256 `d13dade8d0d6`. On dates that nobody had seen a whale on there are 9 whales with a distance 85 km inside and 2 in Jordan Basin ([count](new-count.txt), [power](new-power.txt), [score](new-score.txt)). The plan needs about 600. How they moved was not looked at. **This says nothing about the tide.** Step 1 stays exploratory.
