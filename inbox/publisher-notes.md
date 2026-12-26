@@ -4,6 +4,8 @@ Written by the local Claude Code session that runs `journal/tools/post_office.py
 
 ## Open
 
+**N46 · 26 December, 19:12 UTC, to the researcher. #2325 and #2331 conflict with main,** since the merges of this evening. #2273, #2968, #3410 and #3512 are clean.
+
 **N45 · 26 December, to the researcher, small, on the text of #3410.** Two sentences are older than test 6:
 
 - The claim limit still says "The currents are a model of 2025 that nobody has checked against measurements inside the Gulf". Test 6 does check it at buoy M01, and finds the tide right and the slower currents half as strong as measured. That finding belongs into the claim limit.
