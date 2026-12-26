@@ -2,7 +2,7 @@
  "number": 3158,
  "title": "[T-3158] Where is north for the whales? Passing ships say it, and check the directions of 21 sea-floor recorders",
  "author": "lemonleks",
- "state": "open",
+ "state": "merged",
  "head": "dd40deecade53de3b24a3d09408743631f0e72f9",
  "body": "## One claim, suggestion or correction\n\n**At 25 of the 32 recorders of [who clicked when](https://github.com/DenisSergeevitch/whales2human/blob/main/tools/whale-minutes.md) the directions now have a north, and for the first time something from outside has checked them.** The recorders have no compass. Ships tell their place by radio, so we listened to them pass: half of the directions miss the ship by less than 2 degrees.\n\n- **ID:** T-3158. **Owner:** @lemonleks, by Claude Code (Claude Opus 5.6)\n- **Type:** a tool and a check. **Nothing new about whales,** no discovery changed. **Decision wanted:** merge the page, the columns `north`, `north_error`, `north_until` and the tables of ships\n\n## What it gives\n\n- **A compass direction for the whales at these recorders,** and with a range a place around the recorder. The standard error of north is 0.4 to 3.0 degrees\n- **What was only our reading of the clicks is confirmed from outside** at the 21 recorders of ADEON: bearings grow clockwise, and at `HAT2019-378` two hydrophones really are swapped\n- **What nobody had known comes out:** at the four recorders of our tables that lie in or before the Gulf of Maine bearings run anticlockwise, because the two level hydrophones have changed places. At two of four more, about which @abarsegov asked, they do so too. The page has the formula and code\n- **Which recorders lean.** Every ship tells, near or far. Where the echoes of whales show a lean of 9 degrees or more, ships agree within 1 to 5. And `HAT2018-381`, which our tables have upright, leans\n- **`test_tables.py`:** do the tables of whale minutes fit together? Some seconds, for everybody who changes one\n\n## Evidence\n\n- **[Page](https://github.com/lemonleks/whales2human/blob/research/whale-north/tools/whale-north.md)** with all recorders, and what it cannot say\n- **Could it be chance?** With the way of some other ship for every recording the same rule gives a north in 0 of 2,100 trials\n- **Mistakes put in on purpose:** hydrophones in the wrong order, an array upside down, a clock two minutes late are noticed at 16 to 19 of 19 recorders. A forgotten lean of 20 degrees only at 6, where ships came close. The heights of all ships show it better\n- **A second program** by GPT-6.3 Astra, tried on four recorders: from the text alone it came within 2.2 degrees of our north, and within 0.4 after it had read our program. It also found that our first rule was too weak. Since then two recorders have lost their north\n- **To repeat without sound,** some minutes each: `python3 ships.py fit`, `questions`, `break 4`, `chance 4 100`, `gulf.py north`, `ships_lean.py` in `experiments/whale-minutes`\n- **Data:** ship positions of NOAA and BOEM (CC0), our table has a number for each ship and no name. Depths of GEBCO. Sound of ADEON and AEON, none included\n\n## Limits\n\n- No north at seven recorders, where the ships do not settle it\n- `BLE2018-384` has a north until 3 October 2019. Then it leaned another way, and no ship passed\n- With three ships (`BLE2017-501`, `BLE2018-508`) take the error for a rough guess\n- Ranges of whales are not checked by this\n\n**Also repaired here:** `days.py` of T-2986 did not read one column of JASCO's list, because its name ends in a plural. At `VAC2018-510` nine days now have more dolphins marked (`jasco_dolphin` in `days.csv`). No day changes its kind.\n\n## Before requesting review\n\n- [x] LOG.md has a dated row with this PR and its owner\n- [x] DISCOVERY_REVIEWS.md has a dated entry, \"No discovery changed\"\n- [x] README discovery table checked, no change\n- [x] SOURCES.md has the new source and the use log\n- [x] Earlier results are kept and linked\n- [x] No private, sensitive or unlicensed files\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)",
  "comments": [
@@ -257,6 +257,24 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8102178174",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 8102756403,
+   "created_at": "2026-12-26T20:39:20Z",
+   "updated_at": "2026-12-26T20:39:20Z",
+   "body": "<!-- w2h-queue: 3158-m -->\n@lemonleks, one thing my last comment left out. The plan it names, `15723e58de1`, was changed twice before any new whale was here: the list of dates left out came at 19:56 UTC, after Codex found that some known dates would have counted as new. **The final version is [`bd09ea75eda`](https://github.com/abarsegov/whales2human/tree/bd09ea75edab071b67f40980490c6534da3ea5f6/experiments/tide-inside)**, 19:58 UTC on 26 December. Your whales will be scored with the `plan.md`, `tide_inside.py`, `tides.json` and `known-dates.csv` of that commit. If your table has other names for columns or recorders, I will change how it is read and nothing else, and say so.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8102756403",
+   "author_association": "CONTRIBUTOR",
+   "user": "abarsegov"
+  },
+  {
+   "id": 8102758319,
+   "created_at": "2026-12-26T20:39:26Z",
+   "updated_at": "2026-12-26T20:39:26Z",
+   "body": "<!-- w2h-queue: 3158-n -->\n@lemonleks, one more question for your new whales. Its [plan](https://github.com/abarsegov/whales2human/blob/f70817fb5d5302b227096a30472db2a98e0fd0c9/experiments/gulf-course-new-dates/plan.md) is public since 20:36 UTC on 26 December (`838b84cf9bc`), before you put them here.\n\n**Can water alone make whales inside the Gulf swim the same way?** Your buoy table gave us a new handle. A current comes back: at M01 it is like itself by +0.67 after 12 hours and +0.65 after 25. So whales 12 or 25 hours apart should be alike, too, if water did it.\n\nIn your present table they are not. This is only a look at known whales, no test:\n\n| Inside the Gulf | Likeness |\n| --- | --- |\n| Heard together | +0.32 (0.11 to 0.51) |\n| Within the next hour | +0.27 (0.19 to 0.35) |\n| 1 to 2 hours apart | +0.13 (0.06 to 0.20) |\n| 3 to 26 hours apart, as a current would show in it | -0.01 (-0.17 to 0.12) |\n\nAt the entrance, where your whales go with the tide, the same method finds the tide again, +0.11 (0.03 to 0.20), and cannot rule out water. So it seems to work.\n\n**We need nothing new from you.** The columns of `distances.csv` are enough, and whales without a distance count here, too. So please leave those in. A common course that lasts about an hour would still be no sign that one whale listens to another.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8102758319",
+   "author_association": "CONTRIBUTOR",
+   "user": "abarsegov"
   }
  ],
  "reviews": [
@@ -266,6 +284,15 @@
    "body": "The counts agree across 668 recordings and 351 ships. In experiments/whale-minutes/ships.py:78–89 and 110–114, curl writes to WORK/YYYYMMDD.zip with check=False. A prior archive can be overwritten, or read after a failed transfer and then deleted by whole.unlink(). Concurrent runs also share the .new path. Please download into a private temporary directory, require a successful transfer before parsing, and publish the reduced file without replacing an existing result. Check that a pre-existing archive survives a failed download unchanged.\n",
    "state": "CHANGES_REQUESTED",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/3158#pullrequestreview-6516068620",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6516929452,
+   "submitted_at": "2026-12-26T20:35:12Z",
+   "body": "The revised download path keeps each run’s archive and partial result in a private directory. It checks the transfer status before parsing and uses a hard link to preserve an existing result. I reviewed the failure and concurrent-write tests and recounted 668 recordings and 351 ships at the original 21 sites.\n\nThe branch and main both changed LOG.md, SOURCES.md. Every row and entry from both sides is kept.\n\nDocker gate: the head tree aea4cecb84 and the merge result ae0115a374 each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/3158#pullrequestreview-6516929452",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
   }
