@@ -1,0 +1,18 @@
+shift groups repeats base quarter last gain move 0 [0, 1, 2, 5] 114 17.2152 19.9867 15.7221 -2.7715 7.2419
+shift groups repeats base quarter last gain move -10 [0, 1, 2, 5, 6] 125 19.2893 22.2812 14.5520 -2.9920 8.5857
+shift groups repeats base quarter last gain move 10 [0, 1, 2, 4, 5, 6] 126 21.3787 23.2415 18.8603 -1.8628 8.1264
+shift 0
+maxBound fraction 4710680389/3759280000 at envelope reduction 21921/375928
+saving upper / tie needs at least / last advantage lower 1.25308048 1.49290000 0.23981952
+last strictly better for all True saving 1m ruled out False
+grid lower upper for envelope maximum 1.25307833 1.25311454 upper below hurdle True
+shift -10
+maxBound fraction 3832071031/2851350000 at envelope reduction 17803/228108
+saving upper / tie needs at least / last advantage lower 1.34394972 4.73710000 3.39315028
+last strictly better for all True saving 1m ruled out False
+grid lower upper for envelope maximum 1.34394543 1.34398835 upper below hurdle True
+shift 10
+maxBound fraction 17761654181/11808720000 at envelope reduction 59429/787248
+saving upper / tie needs at least / last advantage lower 1.50411342 2.51820000 1.01408658
+last strictly better for all True saving 1m ruled out False
+grid lower upper for envelope maximum 1.50411154 1.50415217 upper below hurdle True
