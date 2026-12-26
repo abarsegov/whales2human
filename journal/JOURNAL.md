@@ -1971,4 +1971,6 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
   - **Hatteras:** the season of the test 0.0%. The later ones stay open (6 to 8%, 34 to 50%), for want of pairs. I had nearly written that a small turn is excluded there too. **Lesson:** run the numbers for every place a sentence names before it goes out.
   - **Not scored:** Savannah Deep and Wilmington have 83 pairs. With the answer hidden the reading cannot tell a turn of 0.6 from none, so we did not look. A test on fresh recorders is not possible with what is there.
   - Told @sergey-nechaev in `3294-a`, corrected `3175-b` in `3175-c`.
+  - **N15 to N17 of the publisher, all right:** the comment says "whatever else they share", but a common way that leads between two whales hides some of a turn, and turns to and fro were not tried. Now on the page, and to be said in the next answer in #3294. The text of #3175 gives the 6 to 8% of the Gulf alone too. **C3:** Codex checks `still.py` on `codex/turn-envelope`. Leave the program as it is until then.
+  - **Rule from now on (N17):** a comment about a new result stays out of `comments/` until a check that Codex has taken is done.
 - **N13 and N14 of the publisher (08:22 UTC): both right.** The too strong sentence in `3158-b` is corrected in `3158-c`. "Hangs on all four deployments" is "three of the four" now.
