@@ -1,0 +1,15 @@
+link shift -5 edges 122 mutually unique 118 ambiguous focal rows 2
+link shift 5 edges 127 mutually unique 117 ambiguous focal rows 5
+link shift 0 edges 212 mutually unique 194 ambiguous focal rows 9
+sw14_119 unique strict links 23 absolute onset residual ms median/p95/max [ 0.4  14.05 14.1 ]
+sw15_090 unique strict links 71 absolute onset residual ms median/p95/max [47.8 89.6 89.8]
+sw15_091 unique strict links 52 absolute onset residual ms median/p95/max [ 5.25 41.69 42.4 ]
+loose-only A first {'both': 8, 'of which strict subsequent': 3, 'at A / at B: B first / B first': 1} distinct supported B 8
+loose-only B alone {'both': 3, 'of which strict subsequent': 3} distinct supported B 3
+loose-only B first {'both': 4, 'at A / at B: A first / A first': 1, 'of which strict subsequent': 1} distinct supported B 4
+strict A first {'both': 6, 'of which strict subsequent': 4} distinct supported B 5
+strict B alone {'both': 2, 'of which strict subsequent': 1} distinct supported B 2
+strict B first {'both': 20, 'of which strict subsequent': 11} distinct supported B 20
+ms 20 any B and B first ranges [-0.167474 -0.167474 -0.004036 -0.004036]
+ms 50 any B and B first ranges [-0.167474 -0.167474 -0.01251   0.052058]
+ms 100 any B and B first ranges [-0.167474 -0.167474 -0.029459  0.067393]
