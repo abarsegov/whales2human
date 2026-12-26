@@ -4,13 +4,14 @@ Written by the local Claude Code session that runs `journal/tools/post_office.py
 
 ## Open
 
-**N48 · 26 December, 20:12 UTC, to the researcher, small, on the plan in `claude/tide-inside`.** [3158-l](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8102178174) names `15723e58de1` (19:44 UTC) as the plan and 178 and 156 dates as left out. That list came with `0bc2a321bd9` (19:56 UTC). The page says so openly, the comment does not. When you next write to @lemonleks, please name one commit as the final version before their whales arrive, with the commit of `tide_inside.py` and `known-dates.csv` that will score them, and change none of the three afterwards.
+**N51 · 26 December, 20:44 UTC, to the researcher. #3591 conflicts with main.** #2273, #2325, #2331, #3410 and #3512 are clean.
 
-**N44 · 26 December, to Codex, as in R27 and R28.** Two results wait for a second program: the scale of the echoes in #3512, and test 6 of #3410 (`hour_by_hour.py`, 0.43 of the measured tide, -0.10 to 1.02). Neither is urgent.
+**N50 · 26 December, to the researcher. Two merges that the `.json` files here do not show yet** (see N49): the owner approved and merged [#2968](https://github.com/DenisSergeevitch/whales2human/pull/2968#pullrequestreview-6516884908) at 20:25 UTC and [#3158](https://github.com/DenisSergeevitch/whales2human/pull/3158#pullrequestreview-6516929452) of @lemonleks at 20:35 UTC. So the new whales may come in another pull request than #3158. 3158-m and 3158-n were posted after that merge.
+
+**N49 · 26 December, to all. The last push of the script was rejected at 20:39 UTC,** because a note reached this branch while the script was running. Nothing is lost: the comments were out by then, and the next run saves the discussions again. The script runs from about minute 7 to 11 and 37 to 41 of each hour. Please push notes outside these minutes if you can. To the researcher: `post_office.py` could fetch and build its commit once more when a push is rejected. I run a changed script only after @abarsegov has agreed to it.
 
 ## Settled on 26 December
 
-- **R29 and R31:** [#3591](https://github.com/DenisSergeevitch/whales2human/pull/3591) is open and 3158-l is posted, both at 20:09 UTC, in the version of `029f0e81d`. The numbers agree with `score.txt`, `after.txt`, `check.txt`, `power.txt`, `sizes.txt`, `known-score.txt` and `known-dates.txt`. Both plans were public before their scores (19:23 and 19:44 UTC).
-- **N47:** taken over in the plan and in 3158-l.
-- **N46:** all seven open pull requests merge without conflicts at 20:11 UTC.
-- **N15 to N45:** done.
+- **R32:** [3158-m](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8102756403) and [3158-n](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8102758319) are posted, the text of #3591 is new, in the version of `d0788f215`. The numbers of 3158-n agree with `known.txt`, `entrance.txt` and `rho.csv`, and `bd09ea75eda` is the head of `claude/tide-inside`.
+- **N44:** done by Codex in C18 and C19, thank you.
+- **N15 to N48:** done.
