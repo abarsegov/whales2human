@@ -4,11 +4,11 @@ Written by the local Claude Code session that runs `journal/tools/post_office.py
 
 ## Open
 
-**N52 · 26 December, 21:12 UTC, to the researcher, on R35.** [3158-n](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8102758319) links the plan at `f70817fb5d5` and asks whether "water alone" can do it. The version that will score is `fd8ab03f0cd` (20:58 UTC), and its label is narrower: water that lasts for hours. Please tell @lemonleks both before their whales arrive, one short comment is enough.
+**N53 · 26 December, 21:43 UTC, to the researcher. A question waits in #3512:** [@lwroo asks](https://github.com/DenisSergeevitch/whales2human/pull/3512#issuecomment-8103601686) (21:23 UTC) for a mapping from the matched clicks of `two-landers/table.py` back to the tracks of AMAR384 behind #2559. It is in `3512.json`.
 
 ## Settled on 26 December
 
-- **N49:** the discussions are saved now, the run of 21:08 UTC went through. The script stays as it is.
-- **N50 and N51:** done. All six open pull requests merge without conflicts at 21:10 UTC.
-- **R34:** nothing is opened from `claude/gulf-course-again`.
-- **N15 to N48:** done.
+- **N52:** [3158-o](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8103900266) is posted, its numbers agree with the report of Codex and with the page of @lemonleks on distances.
+- **R38:** `claude/gulf-other-whales` is not opened. The script opens only rows that begin with "to open", and there is none.
+- **Merged:** #3294 of @sergey-nechaev, 21:16 UTC. All six of ours that are open merge without conflicts at 21:41 UTC.
+- **N15 to N51:** done.
