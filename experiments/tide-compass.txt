@@ -1,0 +1,50 @@
+TCY-01
+504 N sign zero mean top 699 -1 -12.740 +0.1184180 +0.0928614
+696 N sign zero mean top 324 1 -87.700 -0.2382996 -0.1483930
+929 N sign zero mean top 530 1 +99.600 +0.1895380 +0.1565670
+507 N sign zero mean top 573 -1 +75.120 +0.0340262 +0.0266265
+504 wrong arm order at fixed north +0.1795578
+929 wrong arm order at fixed north +0.1342748
+north signs -1 -1 504 929 +0.1176296 +0.1849351
+north signs -1 1 504 929 +0.1176296 +0.1941142
+north signs 1 -1 504 929 +0.1191996 +0.1849351
+north signs 1 1 504 929 +0.1191996 +0.1941142
+
+TCY-02
+replay Jordan mean +0.144055 +0.010347 +0.255979 weights +0.639518 +0.360482 weeks 30 22 skipped 0
+replay joint mean +0.063869 -0.016048 +0.127145 weights +0.198510 +0.015357 +0.111067 +0.675067 weeks 30 19 22 21 skipped 0
+replay Jordan top +0.117145 +0.006811 +0.212699 weights +0.618812 +0.381188 weeks 30 22 skipped 0
+replay joint top +0.051287 -0.011437 +0.107018 weights +0.185158 +0.013044 +0.112971 +0.688827 weeks 30 19 22 21 skipped 0
+Jordan 1 units 64 53 skipped 0 fixed +0.144055 -0.032907 +0.311717 new +0.157030 -0.009260 +0.315034
+Jordan runs units 35 27 skipped 0 fixed +0.144055 +0.009437 +0.258258 new +0.144872 +0.010579 +0.259277
+Jordan 7 units 30 22 skipped 0 fixed +0.144055 +0.010263 +0.255052 new +0.144187 +0.010627 +0.254856
+Jordan 14 units 17 15 skipped 0 fixed +0.144055 +0.004369 +0.259007 new +0.141605 +0.002859 +0.256213
+Jordan 28 units 11 10 skipped 0 fixed +0.144055 -0.020616 +0.247361 new +0.148462 -0.015128 +0.253213
+Jordan common-week units 52 52 skipped 0 fixed +0.144055 +0.008315 +0.256744 new +0.144279 +0.008109 +0.257057
+Jordan week origin 1 skipped 0 fixed +0.144055 +0.003916 +0.263038 new +0.143205 +0.002331 +0.261460
+Jordan week origin 2 skipped 0 fixed +0.144055 +0.006425 +0.264694 new +0.141499 +0.004312 +0.262912
+Jordan week origin 3 skipped 0 fixed +0.144055 +0.004481 +0.254728 new +0.142460 +0.003053 +0.252008
+Jordan week origin 4 skipped 0 fixed +0.144055 -0.002650 +0.253161 new +0.145231 -0.000569 +0.252847
+Jordan week origin 5 skipped 0 fixed +0.144055 +0.009271 +0.269441 new +0.141890 +0.008048 +0.267987
+Jordan week origin 6 skipped 0 fixed +0.144055 -0.035488 +0.328090 new +0.156581 -0.020634 +0.322127
+Jordan drop one recorder-month block, n min max 21 +0.075342 +0.191216
+joint 1 units 64 44 53 67 skipped 0 fixed +0.063869 -0.013146 +0.130430 new +0.049438 -0.022261 +0.106246
+joint runs units 35 22 27 23 skipped 0 fixed +0.063869 -0.009543 +0.132308 new +0.064815 -0.008762 +0.133254
+joint 7 units 30 19 22 21 skipped 0 fixed +0.063869 -0.011905 +0.128203 new +0.063776 -0.012059 +0.128145
+joint 14 units 17 13 15 13 skipped 0 fixed +0.063869 -0.005779 +0.123057 new +0.057190 -0.012450 +0.117338
+joint 28 units 11 9 10 10 skipped 9 fixed +0.063869 -0.010270 +0.137842 new +0.079411 -0.004753 +0.152934
+joint common-week units 83 83 83 83 skipped 0 fixed +0.063869 -0.014470 +0.130514 new +0.065461 -0.013016 +0.131834
+joint week origin 1 skipped 0 fixed +0.063869 -0.013697 +0.134181 new +0.065619 -0.011983 +0.135318
+joint week origin 2 skipped 0 fixed +0.063869 -0.004345 +0.121385 new +0.054319 -0.011245 +0.110010
+joint week origin 3 skipped 0 fixed +0.063869 -0.001509 +0.125909 new +0.056646 -0.007005 +0.119687
+joint week origin 4 skipped 0 fixed +0.063869 -0.001519 +0.132802 new +0.060762 -0.004326 +0.130020
+joint week origin 5 skipped 0 fixed +0.063869 +0.000875 +0.132770 new +0.059055 -0.002336 +0.128089
+joint week origin 6 skipped 0 fixed +0.063869 -0.020754 +0.141918 new +0.053479 -0.030801 +0.124085
+joint drop one recorder-month block, n min max 40 +0.042540 +0.078508
+
+TCY-03
+midpoint lean degrees median max +1.743502 +3.590817
+height 0 down cross exact-max linear-max +0.000020 -0.000020 +0.000039 +0.000000 linear degrees per 0.1 m/s for .144 inf
+height 5 down cross exact-max linear-max -0.000059 +0.000498 +0.002190 +0.002183 linear degrees per 0.1 m/s for .144 65.964
+height 10 down cross exact-max linear-max -0.000138 +0.001022 +0.004402 +0.004400 linear degrees per 0.1 m/s for .144 32.729
+height 20 down cross exact-max linear-max -0.000302 +0.002128 +0.009075 +0.009082 linear degrees per 0.1 m/s for .144 15.856
