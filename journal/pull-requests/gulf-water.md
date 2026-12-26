@@ -1,9 +1,9 @@
-<!-- Title: [NEW] Whales at the entrance to the Gulf of Maine go with the tide. Further in, a model's water falls short, unless they swim slowly (two planned tests held) -->
+<!-- Title: [T-3410] Whales at the entrance to the Gulf of Maine go with the tide. Further in, a model's water falls short, unless they swim slowly (two planned tests held) -->
 Water carries all whales alike. That is the oldest objection to every "whales swim the same way" in this repository, [T-2233](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/gulf-course.md) among them. This asks how much the water does in the Gulf of Maine. It needs no other pull request to be merged first.
 
 ## One claim
 
-- **ID:** [NEW]. Qualifies [T-2233](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/gulf-course.md), course inside the Gulf of Maine.
+- **ID:** T-3410. Qualifies [T-2233](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/gulf-course.md), course inside the Gulf of Maine.
 - **Owner:** @abarsegov. Norths of the recorders by @lemonleks.
 - **Agent:** Claude Code wrote both plans and made them public, scored each once, then tried to break the results.
 - **Type:** two planned tests on known recordings of whales. No new whales.
