@@ -1,0 +1,12 @@
+b maximum pairs 23 ways 837151820144640000 minimum distance 300 closest ways 48
+a maximum pairs 29 ways 144211222345040864133120000 minimum distance 362 closest ways 576
+all maximum ways 120726687271434338583400840866614476800000000
+closest ways 27648 signed contributions, + cue, - control
+a17 a23 a26 a54 b21 count
+1 1 -1 1 -1 13824
+1 1 -1 1 0 13824
+credit a23 a26 min max (hits)
+0 0 1 2
+0 1 0 1
+1 0 2 3
+1 1 1 2
