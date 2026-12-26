@@ -19,7 +19,7 @@ import numpy as np
 if not __debug__:
     raise RuntimeError('Enable assertions')
 stage, upstream, table, pressure = sys.argv[1:]
-assert stage in ('support','main','rotate','stress','plant','all')
+assert stage in ('support','main','rotate','stress','plant','all','library')
 source = Path(upstream)
 dates = ('078','090','091')
 
