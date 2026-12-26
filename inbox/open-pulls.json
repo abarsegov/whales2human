@@ -1,10 +1,82 @@
 [
  {
+  "number": 3366,
+  "title": "[NEW] How many marks must be removed to fit one or two sources on one tag alone?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-26T11:36:15Z",
+  "branch": null
+ },
+ {
+  "number": 3365,
+  "title": "[T-3365] Does a speedup help locate the other tag’s last click within the same hunt?",
+  "author": "ormeilu",
+  "draft": true,
+  "updated_at": "2026-12-26T11:35:36Z",
+  "branch": null
+ },
+ {
+  "number": 3364,
+  "title": "[T-509] Which warnings of departure survive a different reading of posture?",
+  "author": "ormeilu",
+  "draft": true,
+  "updated_at": "2026-12-26T11:33:53Z",
+  "branch": null
+ },
+ {
+  "number": 3363,
+  "title": "[T-1171] Could the click pace forecast be made before the next ten seconds?",
+  "author": "ormeilu",
+  "draft": true,
+  "updated_at": "2026-12-26T11:33:32Z",
+  "branch": null
+ },
+ {
+  "number": 3362,
+  "title": "[T-3362] Random second review recovers sign-test power under incomplete coverage",
+  "author": "cheack",
+  "draft": false,
+  "updated_at": "2026-12-26T11:31:52Z",
+  "branch": null
+ },
+ {
+  "number": 3361,
+  "title": "[NEW] Do variable reflection delays rescue a single source on two receivers?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-26T11:30:23Z",
+  "branch": null
+ },
+ {
+  "number": 3360,
+  "title": "[T-3360] Pressure caps a surface return at 5.719 ms in the second conversation under constant mean travel",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-26T11:32:04Z",
+  "branch": null
+ },
+ {
+  "number": 3359,
+  "title": "[T-3359] Only nine shared click trains have close stroke comparisons, even with flexible timing",
+  "author": "Waland2",
+  "draft": false,
+  "updated_at": "2026-12-26T11:32:28Z",
+  "branch": null
+ },
+ {
+  "number": 3358,
+  "title": "[T-300] Both favorable common clocks share a turn during the recipient's own buzz",
+  "author": "TeaOwl",
+  "draft": false,
+  "updated_at": "2026-12-26T11:26:16Z",
+  "branch": null
+ },
+ {
   "number": 3357,
-  "title": "[NEW] Do breaks late in one whale’s clicking warn of a climb on the other tag?",
+  "title": "[T-3357] Do breaks late in one whale’s clicking warn of a climb on the other tag?",
   "author": "EugenDeSavoyen",
   "draft": true,
-  "updated_at": "2026-12-26T11:07:09Z",
+  "updated_at": "2026-12-26T11:34:05Z",
   "branch": null
  },
  {
@@ -12,7 +84,7 @@
   "title": "[T-3356] Plan: do whales at the entrance to the Gulf of Maine go with the tide or against it?",
   "author": "lemonleks",
   "draft": true,
-  "updated_at": "2026-12-26T11:04:35Z",
+  "updated_at": "2026-12-26T11:37:29Z",
   "branch": null
  },
  {
@@ -20,15 +92,15 @@
   "title": "[T-300] Giving later feeding marks more weight raised the error of turn forecasts",
   "author": "TeaOwl",
   "draft": false,
-  "updated_at": "2026-12-26T11:05:56Z",
+  "updated_at": "2026-12-26T11:35:20Z",
   "branch": null
  },
  {
   "number": 3354,
-  "title": "[NEW] Can earlier clicks warn which recorder will miss another track’s next beat?",
+  "title": "[T-3354] Earlier hunting rhythms gave five warnings of a lost click, with two losses each way",
   "author": "Waland2",
-  "draft": true,
-  "updated_at": "2026-12-26T11:02:21Z",
+  "draft": false,
+  "updated_at": "2026-12-26T11:09:03Z",
   "branch": null
  },
  {
@@ -44,7 +116,7 @@
   "title": "[T-641] Simultaneous depths change 11 of 232 closure outcomes on the full trace",
   "author": "TeaOwl",
   "draft": false,
-  "updated_at": "2026-12-26T10:55:05Z",
+  "updated_at": "2026-12-26T11:10:08Z",
   "branch": null
  },
  {
@@ -124,7 +196,7 @@
   "title": "[T-3342] Two arrival paths force only 22 of 3,562 feasible relationships",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-26T10:59:57Z",
+  "updated_at": "2026-12-26T11:21:08Z",
   "branch": null
  },
  {
@@ -137,10 +209,10 @@
  },
  {
   "number": 3340,
-  "title": "[NEW] 33 codas stand twice in the Mediterranean tables: a list, and does a published result depend on them?",
+  "title": "[T-3340] 33 codas stand twice in the Mediterranean tables",
   "author": "sergey-nechaev",
-  "draft": true,
-  "updated_at": "2026-12-26T10:10:13Z",
+  "draft": false,
+  "updated_at": "2026-12-26T11:34:19Z",
   "branch": null
  },
  {
@@ -164,7 +236,7 @@
   "title": "[T-3337] A steady beat, probably the heart, in resting humpback calves: seven of seven closed calves, 21 to 35 a minute",
   "author": "boris-timofeenko",
   "draft": false,
-  "updated_at": "2026-12-26T10:10:11Z",
+  "updated_at": "2026-12-26T11:09:45Z",
   "branch": null
  },
  {
@@ -249,10 +321,10 @@
  },
  {
   "number": 3326,
-  "title": "[T-3326] Four hydrophones flagged 84% and 99% of controlled click overlaps at 0–3 ms",
+  "title": "[T-3326] When two clicks overlap, can an echo explain both peaks?",
   "author": "wargoblin",
   "draft": false,
-  "updated_at": "2026-12-26T10:32:54Z",
+  "updated_at": "2026-12-26T11:36:53Z",
   "branch": null
  },
  {
@@ -340,7 +412,7 @@
   "title": "[T-3315] Even the best vocal-choice test needs 614 answers under an 11/9 odds cap",
   "author": "astandrik",
   "draft": false,
-  "updated_at": "2026-12-26T09:25:12Z",
+  "updated_at": "2026-12-26T11:34:10Z",
   "branch": null
  },
  {
@@ -1404,7 +1476,7 @@
   "title": "[NEW] Cross-ocean replication & permutation-null audit of T-2018 log-ICI profile transfer (S782M, S01)",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T07:18:06Z",
+  "updated_at": "2026-12-26T11:16:55Z",
   "branch": null
  },
  {
@@ -1460,7 +1532,7 @@
   "title": "[T-3175] At Blake Escarpment a whale that begins to click already swims the way of those that hunt, and does not head straight for them (planned tests)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-26T10:51:57Z",
+  "updated_at": "2026-12-26T11:32:37Z",
   "branch": null
  },
  {
@@ -1764,7 +1836,7 @@
   "title": "[T-3137] Which whale made this call? The sound of its clicks names it in 77 of 100 (off Hawaii, planned test, three of four rules held)",
   "author": "Tenischev",
   "draft": false,
-  "updated_at": "2026-12-26T08:43:30Z",
+  "updated_at": "2026-12-26T11:28:22Z",
   "branch": null
  },
  {
@@ -2180,7 +2252,7 @@
   "title": "[T-3007] The shared course is not mainly a habit of the place, the hour or the tide at Blake Escarpment (planned test held). Undecided at 24 other recorders",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-26T09:31:45Z",
+  "updated_at": "2026-12-26T11:32:41Z",
   "branch": null
  },
  {
@@ -2196,7 +2268,7 @@
   "title": "[T-2994] Are deep callers on the move? In the Pacific the lead from the Gulf is not confirmed (planned test, three counts, undecided)",
   "author": "Tenischev",
   "draft": false,
-  "updated_at": "2026-12-25T22:25:28Z",
+  "updated_at": "2026-12-26T11:25:01Z",
   "branch": null
  },
  {
@@ -2756,7 +2828,7 @@
   "title": "[T-2404] One pair crossed 30 m within four seconds but its first listed clicks were 252 seconds apart",
   "author": "ormeilu",
   "draft": false,
-  "updated_at": "2026-12-25T21:20:15Z",
+  "updated_at": "2026-12-26T11:22:12Z",
   "branch": "bb/dive-order-7makmnawd7"
  },
  {
