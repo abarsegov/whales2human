@@ -1,0 +1,26 @@
+Z119-01 pressure sample rates 10.0 10.0
+matches 69 [('A', 6), ('B', 15), ('conflict', 37), ('third', 11)] anchors 5
+temporal components with calls / ambiguous / possible contact edges
+7/7/11 5/5/7 15/0/29 6/6/9 2/2/1 1/0/0 1/0/0 1/0/0 3/0/2 17/17/31
+largest 10s forward neighborhood including self 4
+Z119-02 synthetic exhaustive checks passed
+order objective change_budget lower_limit optimum
+False anchors 0 0 5
+False anchors 1 0 5
+False anchors 2 0 6
+False anchors 3 0 7
+False anchors None 0 34
+False disjoint None 0 18
+False edits None 10 6
+True anchors None 0 34
+True disjoint None 0 18
+True edits None 10 6
+Z119-03 all assignments 450283905890997363 peak remembered symbols 6
+order False max 34 at least ten 443990022058808164 minimum edits 6 ways at minimum 312
+order True max 34 at least ten 443990022058808164 minimum edits 6 ways at minimum 312
+fixed disjoint 1 overall disjoint upper bound 18
+fixed order failures 0
+step 1 checks and temporal bounds agree
+Z119-04 attempts by budget through first passing assignment [(6, 1)]
+edits 6 anchors 10 distinct calls 12 max reuse 5 disjoint 3
+order 10 of 10 depth 26 of 27 unchecked 0 file clocks 0
