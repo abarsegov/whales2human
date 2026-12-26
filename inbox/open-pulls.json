@@ -1,42 +1,154 @@
 [
  {
+  "number": 3211,
+  "title": "[T-3211] Does clustering of buzz minutes warn of continued feeding activity?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T05:34:15Z",
+  "branch": null
+ },
+ {
+  "number": 3210,
+  "title": "[T-3210] Does descent pace forecast the same dive's ascent transit?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T05:34:15Z",
+  "branch": null
+ },
+ {
+  "number": 3209,
+  "title": "[T-806] Compare caller rhythm with within-session catalogue rank",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T05:33:59Z",
+  "branch": null
+ },
+ {
+  "number": 3208,
+  "title": "[T-3208] Does stereo spectral tilt persist within a recorded coda?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T05:33:14Z",
+  "branch": null
+ },
+ {
+  "number": 3207,
+  "title": "[T-3207] Test whether adjacent coda gaps anticorrelate across paired tags",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T05:33:13Z",
+  "branch": null
+ },
+ {
+  "number": 3206,
+  "title": "[T-624] Does a fresh echo improve the forecast of the next marked range?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T05:32:56Z",
+  "branch": null
+ },
+ {
+  "number": 3205,
+  "title": "[T-3205] Does buzz peak rate predict effort in the same whale's next pursuit?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T05:33:13Z",
+  "branch": null
+ },
+ {
+  "number": 3204,
+  "title": "[T-2856] Test whether one Mauritius delay repair changes the assigned sender",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T05:31:27Z",
+  "branch": null
+ },
+ {
+  "number": 3203,
+  "title": "[T-1645] Compare direct pair history with shared third parties in Dominica",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T05:31:25Z",
+  "branch": null
+ },
+ {
+  "number": 3202,
+  "title": "[T-3202] Do Pacific clan identity codas occur earlier in the catalogue at equal click count?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T05:31:50Z",
+  "branch": null
+ },
+ {
+  "number": 3201,
+  "title": "[T-640] Require one clock offset across adjacent caller switches",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-26T05:22:53Z",
+  "branch": null
+ },
+ {
+  "number": 3200,
+  "title": "[T-3047] One four-second return changes when eleven clicks are grouped differently",
+  "author": "v-boop-bop",
+  "draft": false,
+  "updated_at": "2026-12-26T05:26:18Z",
+  "branch": null
+ },
+ {
+  "number": 3199,
+  "title": "[T-2848] The scores of each end are public: both readings of the two-end rule can be counted again",
+  "author": "crimeacs",
+  "draft": false,
+  "updated_at": "2026-12-26T05:11:49Z",
+  "branch": null
+ },
+ {
+  "number": 3198,
+  "title": "[T-3198] What does a hunting sperm whale do when another one makes a coda? The plan, public before the score",
+  "author": "sergey-nechaev",
+  "draft": true,
+  "updated_at": "2026-12-26T05:36:39Z",
+  "branch": null
+ },
+ {
   "number": 3197,
   "title": "[T-2357] Can a missed-click echo explain a close second start?",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-26T05:07:19Z",
+  "draft": false,
+  "updated_at": "2026-12-26T05:13:16Z",
   "branch": null
  },
  {
   "number": 3196,
   "title": "[T-113] Which Azores movement starts can follow a marked sound from a different whale?",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-26T05:07:07Z",
+  "draft": false,
+  "updated_at": "2026-12-26T05:13:15Z",
   "branch": null
  },
  {
   "number": 3195,
   "title": "[T-1254] Test shared horizontal motion against common angular drift at Blake Escarpment",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-26T05:06:55Z",
+  "draft": false,
+  "updated_at": "2026-12-26T05:13:14Z",
   "branch": null
  },
  {
   "number": 3194,
   "title": "[T02] Does ordered coda resemblance forecast the next marked wearer?",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-26T05:06:41Z",
+  "draft": false,
+  "updated_at": "2026-12-26T05:13:12Z",
   "branch": null
  },
  {
   "number": 3193,
   "title": "[T-640] Test reversed caller credits against surface reflections",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-26T05:06:30Z",
+  "draft": false,
+  "updated_at": "2026-12-26T05:12:46Z",
   "branch": null
  },
  {
@@ -84,7 +196,7 @@
   "title": "[T-3187] Two views of one event account for 312 of 492 close timing matches in Dominica",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-26T04:40:48Z",
+  "updated_at": "2026-12-26T05:12:13Z",
   "branch": null
  },
  {
@@ -92,7 +204,7 @@
   "title": "[T-2069] A five-second gap in one click train did not predict more breaks in the other",
   "author": "Undegress",
   "draft": false,
-  "updated_at": "2026-12-26T04:44:48Z",
+  "updated_at": "2026-12-26T05:16:31Z",
   "branch": null
  },
  {
@@ -580,7 +692,7 @@
   "title": "T-3125: Watkins 4-channel Witness v2 and joint 4-channel 3D TDOA tracker benchmark (both frozen gates FAIL)",
   "author": "antonakulov",
   "draft": false,
-  "updated_at": "2026-12-25T23:01:55Z",
+  "updated_at": "2026-12-26T05:22:57Z",
   "branch": null
  },
  {
@@ -588,7 +700,7 @@
   "title": "[T-2510] Two more shared 5R1 events have conflicting focal labels",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-25T21:57:39Z",
+  "updated_at": "2026-12-26T05:19:42Z",
   "branch": null
  },
  {
@@ -756,7 +868,7 @@
   "title": "[T-3099] Do hunting sperm whales react to a coda? Not answered: most of our \"codas\" were probably none",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-26T04:57:30Z",
+  "updated_at": "2026-12-26T05:37:01Z",
   "branch": null
  },
  {
@@ -772,7 +884,7 @@
   "title": "[T-2686] Fixed earlier directions recover 94/114 matches and accept 53/116 outside bearings",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-26T03:00:17Z",
+  "updated_at": "2026-12-26T05:19:37Z",
   "branch": null
  },
  {
@@ -932,15 +1044,7 @@
   "title": "[T-2990] Tempo-normalized four-gap order loses to raw gap multiset for click-five coda termination",
   "author": "apodgaiko",
   "draft": false,
-  "updated_at": "2026-12-25T15:59:17Z",
-  "branch": null
- },
- {
-  "number": 2988,
-  "title": "[T-2988] A hunting sperm whale does not climb by 18 m when a neighbour's depth track ends: +3.5 m (-1.0 to +7.3), a strong following refuted",
-  "author": "apodgaiko",
-  "draft": false,
-  "updated_at": "2026-12-25T22:56:09Z",
+  "updated_at": "2026-12-26T05:25:47Z",
   "branch": null
  },
  {
