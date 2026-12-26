@@ -25,6 +25,16 @@
    "user": "abarsegov"
   }
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6514745428,
+   "submitted_at": "2026-12-26T13:31:06Z",
+   "body": "I recovered 1,121 cases, but the plan requires 120 seconds of overlap and 12° separation. `velocity.py` uses `heading.read`’s `apart` flag, where `adeon/heading.py` accepts 5° and `neighbours.separation` allows 20 seconds of overlap. In 130 cases even the largest eligible window bearing difference is below 12° (a different measure from track separation). Please document any stricter upstream filter or rerun the planned rule and update the duplicate control and encounter results. Also, `velocity.py:120` projects the forecasts onto the next window’s measured bearing, which changes by up to 33.07°. Please score with a bearing available at forecast time or describe the radial result throughout as conditional on the future bearing.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/3166#pullrequestreview-6514745428",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }

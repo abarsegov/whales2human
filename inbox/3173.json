@@ -25,6 +25,16 @@
    "user": "abarsegov"
   }
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6514796848,
+   "submitted_at": "2026-12-26T13:42:34Z",
+   "body": "I reproduced +0.088 for speed and +0.006 for the shared line from `experiments/swim-or-drift/windows.csv.gz`. The discovery and README count 227 whales in the second test, but 40 qualifying tracks fall on seven recorder-days marked `other` in [T-3162’s day inventory](https://github.com/lemonleks/whales2human/blob/e44a9c5c2c945086a654a11769e7a5e05e843b3d/experiments/whale-minutes/days.csv), including BLE2019-705 on 2020-05-03. The flag is a warning about species, and tracks across recordings can repeat a whale.\n\nExcluding those days leaves 187 tracks on 42 days and moves the line score to +0.025. The speed share stays near +0.091 on 38 days. Please keep the planned results, repeat both widened intervals and decision checks without flagged days, and report tracks as the counting unit. Qualify the discovery and README conclusions to the current and fixed-line models tested, especially if either bound crosses its threshold.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/3173#pullrequestreview-6514796848",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }
