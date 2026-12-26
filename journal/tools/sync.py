@@ -32,6 +32,7 @@ BRANCHES = {                                                                # me
     "claude/gulf-water": (3410, None),
     "claude/nearer-together": (3591, None),
     "claude/two-landers": (3512, None),
+    "claude/gulf-other-whales": (0, None),
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")

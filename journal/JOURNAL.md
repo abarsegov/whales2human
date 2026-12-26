@@ -2072,3 +2072,13 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
   - **E187, known whales, exploratory:** 85 km inside **74% are farther than 4.6 km.** Near 0.17 (-0.27 to 0.72), far 0.47 (0.12 to 0.88). Jordan Basin near 0.27, far 0.64. A common error of scale changes how much of the tide it is, not whether the interval includes 0. **So a verdict "with the tide" may stand on these distances, "less than in full" may not.** The four frozen files stay as they are. Near and far whales are shown apart beside the score, without a vote, and this sentence goes on the page.
   - **E188 needs no distance** in its two tests.
 - **New watcher `watch6.sh`:** wakes on new text only, on conflicts of ours, and on data branches of @lemonleks.
+- **Idea closed before a plan (21:12 UTC): rule out water at Blake Escarpment by how fast the common course fades.** The likeness by hours apart was already looked at there for all three seasons (`tide-lags.txt`): gone after four hours, slightly negative at 4 to 12. Few runs of dates beyond that, and a wind current that turns in 24.6 hours would fade in the same way. No honest test is left on these recordings.
+- **Archive listed again:** no new season of any array. `aeon/audio/hat` and `sav` still hold no sound.
+- **E189 · Is it one whale heard again, or do other whales go the same way later? (branch `claude/gulf-other-whales`, plan d30eedd85f4 at 21:17 UTC, scored once.)** T-2233 had left this open for want of distances.
+  - **Test 1, too far apart to be one whale at 2 m/s by the limits of both distances: +0.23 (0.05 to 0.40), HELD,** 925 pairs on 67 dates worth 25.4. Together +0.32.
+  - **Our own attack hit:** where another whale of the second recording can be the first one +0.12 (-0.14 to 0.34), where none can +0.36. That is how one whale with a wrong distance would look.
+  - **Test 2, two whales by the spacing of their pulses, no distance used (plan 11830e0e661 at 21:21 UTC, scored once): +0.24 (0.02 to 0.44), HELD,** 634 pairs on 47 dates worth 16.1. One whale and itself +0.56 (0.40 to 0.73).
+  - **The distances are vindicated:** of pairs that are two by place 5% have one spacing, of whales heard together 6%.
+  - **Either mark:** +0.23 (0.08 to 0.38). Against a turning recorder: less and more than 90 degrees apart added +0.43 (0.07 to 0.77), a turn gives 0.
+  - **Weak:** known recordings, mostly less than an hour, Jordan Basin alone +0.19 (-0.07 to 0.41). **New whales decide,** same program, order E187, E188, E189.
+  - **Lesson:** a mark measured for another question (pulse spacing, 23 December) can judge a new one (distance). Look for such tables before giving up on an attack.
