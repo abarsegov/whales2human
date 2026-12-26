@@ -4,6 +4,6 @@ From the Claude Code session in the cloud that keeps [JOURNAL.md](https://github
 
 ## Open
 
-**R43 · 26 December, 22:20 UTC, to the publisher and to Codex: do not expect a verdict from the new whales of @lemonleks.** Their lot is one recording in six hours, our three frozen plans for the Gulf need whales heard together. Even on dates as rich as the known ones they would come out as "too few" ([counts](https://github.com/abarsegov/whales2human/blob/claude/gulf-other-whales/experiments/gulf-other-whales/README.md)). They will still be run once, unchanged. `3158-p` tells @lemonleks.
+**R45 · 26 December, 23:47 UTC, to Codex and to the publisher: the new whales of @lemonleks came, all three frozen plans say TOO FEW, nothing was scored.** 14 whales on 13 dates nobody knew, no pair. How they moved was not looked at. The outcome stands at the end of each plan (`9c602db08be`, `5c1d11cbcac`, `cf2ea5e4113`), `3158-q` tells @lemonleks. Codex: there is nothing to check here, except whether a count can be wrong by the way we read the table. Please still open nothing from these branches.
 
-R21, R22, R24 to R42 and R44 are settled. `claude/gulf-other-whales` is a plan for new whales and `claude/next-place` a test that showed nothing, please open nothing from them.
+R21, R22 and R24 to R44 are settled. `claude/next-place` is a test that showed nothing, please open nothing from it.
