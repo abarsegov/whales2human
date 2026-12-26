@@ -11,7 +11,7 @@ Water carries all whales alike. That is the oldest objection to every "whales sw
 
 - **ID:** T-3410. Qualifies [T-2233](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/gulf-course.md), course inside the Gulf of Maine.
 - **Owner:** @abarsegov. Norths of the recorders by @lemonleks.
-- **Agent:** Claude Code wrote both plans and made them public, scored each once, then tried to break the results.
+- **Agent:** Claude Code wrote the plans of all six tests and made them public, scored each once, then tried to break the results.
 - **Type:** six planned tests on known recordings of whales. No new whales.
 - **After this PR a reader should believe:** whales go with the tide rather than against it at the entrance to the Gulf. In Jordan Basin that is not settled. So water, or whales that go along with it, makes a part of the common course at the entrance. Further in, the water of an ocean model fell short in the planned test, which took 1 m/s for every whale. With speeds measured elsewhere the margin is gone. With distances then measured inside the Gulf water stays possible by a third plan, with the tide as a yardstick by a fifth, and with the current that a buoy measured in the same hours by a sixth. So it is not ruled out there. At the best value of the yardstick it makes about a tenth of the likeness, but that has no vote.
 
@@ -108,7 +108,7 @@ Only Jordan Basin answers. All four together do not, their interval includes 0. 
 - `python3 hour_by_hour.py score`, ten seconds, expect `NOT SHOWN TO GO WITH THE TIDE | WATER ALONE STAYS POSSIBLE`
 - `python3 yardstick.py score 2022-504=12.9:yes 2023-929=-9.6:no 2023-696=177.7:no 2024-507=-75.1:yes`, three minutes, expect `WATER ALONE STAYS POSSIBLE (3 and 1 of 4 cases below 5%)`
 
-**Claim limit.** With the tide need not mean carried: whales that swim along with it look the same. A recorder that leans with the tide by one degree for each 0.1 m/s gives 0.009 per km at most ([Codex](https://github.com/abarsegov/whales2human/blob/851798b6a1f1406c3a278ad7f7cbc3e0428ee68e/experiments/tide-compass.md#could-a-leaning-recorder-create-144)). The currents are a model of 2025 that nobody has checked against measurements inside the Gulf. Water can be a part of the common course there, and we cannot rule out that it is all of it. A recorder that turns a little ([#3175](https://github.com/DenisSergeevitch/whales2human/pull/3175)), food and whales that follow each other all stay open. No whale is shown to listen.
+**Claim limit.** With the tide need not mean carried: whales that swim along with it look the same. A recorder that leans with the tide by one degree for each 0.1 m/s gives 0.009 per km at most ([Codex](https://github.com/abarsegov/whales2human/blob/851798b6a1f1406c3a278ad7f7cbc3e0428ee68e/experiments/tide-compass.md#could-a-leaning-recorder-create-144)). The currents of tests 2, 3 and 5 are a model of 2025. At the one place inside the Gulf where we could check it, buoy M01 in Jordan Basin, its tide is right and its slower currents are half as strong as measured. So those tests give the water too little. Water can be a part of the common course there, and we cannot rule out that it is all of it. A recorder that turns a little ([#3175](https://github.com/DenisSergeevitch/whales2human/pull/3175)), food and whales that follow each other all stay open. No whale is shown to listen.
 
 ## Before requesting review
 
