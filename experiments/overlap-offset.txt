@@ -1,0 +1,96 @@
+OO-01 data hashes OK. S01 / S04 dropped on input 8 0
+Cells: T after overlap, T after none, S after overlap, S after none
+dev dates, units, scored 7 153 1020 27/264 241/399 123/195 65/162
+  ABA 1/191 188/316 covered, repeat 16 0
+  ABC 26/73 53/83 covered, repeat 2 1
+may dates, units, scored 2 17 147 3/34 27/54 20/31 12/28
+  ABA 3/34 27/54 covered, repeat 4 1
+  ABC none covered, repeat 0 0
+later dates, units, scored 6 66 207 0/21 26/60 40/64 20/62
+  ABA 0/21 26/60 covered, repeat 1 0
+  ABC none covered, repeat 0 0
+OO-02 complete schedule offsets, 499
+may T S G -0.41176 +0.21659 +0.62835 n 147 defined 499
+  median -0.30483 +0.27069 +0.58655 signs, G>=, both 467 217 99
+  2.5%, 97.5% -0.60363 +0.00110 +0.15022 +0.05494 +0.46608 +0.90906
+  shifted n min, median, max 130 147 159
+2018-05-20 T S G -0.45143 +0.26667 +0.71810 n 107 defined 499
+  median -0.36667 +0.22360 +0.58997 signs, G>=, both 410 151 33
+2018-05-23 T S G -0.36842 +0.00000 +0.36842 n 40 defined 498
+  median -0.35000 +0.37500 +0.67556 signs, G>=, both 417 413 240
+dev T S G -0.50174 +0.22953 +0.73127 n 1020 defined 499
+  median -0.23624 +0.27256 +0.51614 signs, G>=, both 499 0 0
+  2.5%, 97.5% -0.40584 +0.14546 +0.35428 -0.10003 +0.39892 +0.67009
+  shifted n min, median, max 1138 1230 1317
+2014-04-16 T S G -0.62500 +0.43452 +1.05952 n 42 defined 486
+  median -0.23571 +0.27451 +0.51338 signs, G>=, both 394 37 7
+2014-04-24 T S G NA NA NA n 20 defined 21
+  median -0.85714 +1.00000 +1.85714 signs, G>=, both 15 NA NA
+2014-04-29 T S G -0.75000 +0.33333 +1.08333 n 21 defined 435
+  median -0.26667 +0.50000 +0.61905 signs, G>=, both 257 114 21
+2015-03-02 T S G -0.41723 +0.18901 +0.60623 n 569 defined 499
+  median -0.23936 +0.22679 +0.47931 signs, G>=, both 494 118 26
+2015-03-19 T S G -0.14394 +0.31469 +0.45862 n 59 defined 499
+  median -0.13571 +0.19048 +0.30402 signs, G>=, both 301 152 67
+2015-03-26 T S G -0.68417 -0.02558 +0.65859 n 165 defined 499
+  median -0.37037 +0.26187 +0.64252 signs, G>=, both 451 232 16
+2015-03-31 T S G -0.82927 +0.27722 +1.10649 n 144 defined 499
+  median -0.31189 +0.14583 +0.50572 signs, G>=, both 442 0 0
+later T S G -0.43333 +0.30242 +0.73575 n 207 defined 499
+  median -0.15591 +0.34660 +0.51588 signs, G>=, both 495 9 0
+  2.5%, 97.5% -0.36530 +0.15543 +0.24728 -0.03053 +0.50745 +0.72905
+  shifted n min, median, max 238 284 330
+2015-04-01 T S G -0.28571 +0.45238 +0.73810 n 60 defined 476
+  median -0.08929 +0.42000 +0.51663 signs, G>=, both 368 113 54
+2015-04-07 T S G -0.50000 +0.66667 +1.16667 n 7 defined 73
+  median -0.50000 +0.10000 +0.91667 signs, G>=, both 53 20 4
+2015-04-10 T S G -0.57692 +0.09150 +0.66843 n 73 defined 498
+  median -0.25365 +0.19809 +0.50062 signs, G>=, both 432 108 28
+2016-04-24 T S G NA NA NA n 9 defined 0
+2016-05-12 T S G -0.45455 +0.29469 +0.74923 n 48 defined 495
+  median -0.17073 +0.24706 +0.48059 signs, G>=, both 411 97 30
+2016-05-13 T S G NA NA NA n 10 defined 185
+  median -0.40000 -0.33333 +0.06667 signs, G>=, both 24 NA NA
+OO-03 May robustness and secondary S01 diagnostics
+may no screen T S G -0.41176 +0.21659 +0.62835 n 147 defined 499
+  median -0.30986 +0.27232 +0.60359 signs, G>=, both 471 229 113
+  2.5%, 97.5% -0.60854 +0.01596 +0.15939 +0.05494 +0.47667 +0.91461
+  shifted n min, median, max 136 148 161
+may double T S G -0.41176 +0.21659 +0.62835 n 147 defined 499
+  median -0.28373 +0.24231 +0.52160 signs, G>=, both 457 158 64
+  2.5%, 97.5% -0.51876 -0.02200 +0.12446 +0.04752 +0.47128 +0.85199
+  shifted n min, median, max 131 147 160
+may drop 15+16 T S G -0.41176 +0.16809 +0.57986 n 141 defined 499
+  median -0.30556 +0.24038 +0.55050 signs, G>=, both 458 222 84
+  2.5%, 97.5% -0.59634 -0.02493 +0.12861 +0.04522 +0.43875 +0.87142
+  shifted n min, median, max 124 140 150
+omit one of 17, defined, min, max 17 +0.56414 +0.84031
+dev no screen T S G -0.52465 +0.16556 +0.69021 n 1137 defined 499
+  median -0.23668 +0.27185 +0.51955 signs, G>=, both 499 6 0
+  2.5%, 97.5% -0.40838 +0.13628 +0.34612 -0.09945 +0.39702 +0.66673
+  shifted n min, median, max 1155 1242 1326
+dev double T S G -0.50174 +0.22953 +0.73127 n 1020 defined 499
+  median -0.19134 +0.26118 +0.45885 signs, G>=, both 499 1 0
+  2.5%, 97.5% -0.35522 +0.13382 +0.27307 -0.05614 +0.38452 +0.63276
+  shifted n min, median, max 1129 1242 1327
+later no screen T S G -0.47945 +0.27629 +0.75574 n 247 defined 499
+  median -0.15934 +0.35948 +0.52900 signs, G>=, both 495 9 0
+  2.5%, 97.5% -0.37708 +0.17660 +0.26508 -0.03139 +0.51381 +0.74058
+  shifted n min, median, max 249 287 334
+later double T S G -0.43333 +0.30242 +0.73575 n 207 defined 499
+  median -0.14286 +0.30496 +0.45670 signs, G>=, both 489 3 0
+  2.5%, 97.5% -0.31735 +0.03563 +0.13100 -0.03877 +0.48402 +0.68045
+  shifted n min, median, max 241 288 334
+OO-04 independent change indices, flags, internal gaps, parent timing
+pass 0 1 1 236 1374
+pass 0 1 0 236 1531
+pass 0 2 1 236 1374
+pass 1 1 1 236 1701
+pass 1 1 0 236 1712
+pass 1 2 1 236 1637
+pass 250 1 1 236 1734
+pass 250 1 0 236 1746
+pass 250 2 1 236 1729
+pass 499 1 1 236 1707
+pass 499 1 0 236 1719
+pass 499 2 1 236 1709
