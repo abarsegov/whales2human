@@ -1,18 +1,26 @@
 [
  {
+  "number": 3175,
+  "title": "[NEW] A whale that begins to click already swims the way of those that hunt, and not towards them (two planned tests, 24 days)",
+  "author": "abarsegov",
+  "draft": false,
+  "updated_at": "2026-12-26T03:24:12Z",
+  "branch": null
+ },
+ {
   "number": 3174,
   "title": "[T-3174] Did a sperm whale make this row of 5 to 14 clicks? A plan for a small network, nothing taught yet",
   "author": "lemonleks",
   "draft": true,
-  "updated_at": "2026-12-26T02:58:42Z",
+  "updated_at": "2026-12-26T03:22:30Z",
   "branch": null
  },
  {
   "number": 3173,
-  "title": "[NEW] Neither the water alone nor a line of the sea floor gives hunting whales their common course (two planned tests)",
+  "title": "[T-3173] Neither the water alone nor a line of the sea floor gives hunting whales their common course (two planned tests)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-26T02:51:51Z",
+  "updated_at": "2026-12-26T03:20:05Z",
   "branch": null
  },
  {
@@ -36,7 +44,7 @@
   "title": "[T-3170] Rows of clicks that look like codas come from sperm whales at Blake Escarpment, not shown where none is near",
   "author": "sergey-nechaev",
   "draft": false,
-  "updated_at": "2026-12-26T02:34:36Z",
+  "updated_at": "2026-12-26T03:38:03Z",
   "branch": null
  },
  {
@@ -68,7 +76,7 @@
   "title": "[T-3166] Neighbours foretell how fast a hunting whale comes nearer or goes away (planned test, 43 days, held narrowly)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-26T02:48:23Z",
+  "updated_at": "2026-12-26T03:18:46Z",
   "branch": null
  },
  {
@@ -100,7 +108,7 @@
   "title": "[T-3162] Which published results rest on directions and days that turned out wrong? 148 looked up, 44 run again",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-26T01:19:51Z",
+  "updated_at": "2026-12-26T03:27:15Z",
   "branch": null
  },
  {
@@ -129,10 +137,10 @@
  },
  {
   "number": 3158,
-  "title": "[T-3158] Where is north for the whales? Passing ships say it, and check the directions of 23 sea-floor recorders",
+  "title": "[T-3158] Where is north for the whales? Passing ships say it, and check the directions of 21 sea-floor recorders",
   "author": "lemonleks",
-  "draft": true,
-  "updated_at": "2026-12-26T01:07:47Z",
+  "draft": false,
+  "updated_at": "2026-12-26T03:17:27Z",
   "branch": null
  },
  {
@@ -300,7 +308,7 @@
   "title": "[T-3137] Which whale made this call? The sound of its clicks names it in 77 of 100 (off Hawaii, planned test, three of four rules held)",
   "author": "Tenischev",
   "draft": false,
-  "updated_at": "2026-12-25T23:18:00Z",
+  "updated_at": "2026-12-26T03:20:18Z",
   "branch": null
  },
  {
@@ -572,7 +580,7 @@
   "title": "[T-3099] Do hunting sperm whales react to a coda? Not answered: most of our \"codas\" were probably none",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-26T02:22:29Z",
+  "updated_at": "2026-12-26T03:36:45Z",
   "branch": null
  },
  {
