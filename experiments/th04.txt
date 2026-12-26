@@ -1,0 +1,10 @@
+panel bottom D chosen minus rival, G over pooled, H over own, bits per choice
+current vs 4s 10s -0.03566421 -0.00760398
+before late-minutes dates 155 11 gains +0.10797809 -0.42464679 -1.90668312
+main late-minutes dates 96 4 gains -0.17268845 -0.45630147 -1.95870902
+strict late-minutes dates 65 3 gains +0.13365144 -0.43113576 -1.80232432
+panel buoy D chosen minus rival, G over pooled, H over own, bits per choice
+current vs 4s 10s +0.01249017 -0.06185100
+before late-minutes dates 15 6 gains -0.21240600 -0.95163888 -2.69196517
+main late-minutes dates 14 5 gains -0.16945828 -0.91239586 -2.87549969
+strict late-minutes dates 8 3 gains +0.27167722 -0.84734417 -2.77011891

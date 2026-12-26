@@ -1,0 +1,4 @@
+planted False 400 first D G H +0.46000000 -0.18756753 +0.19379245 +2.91768229
+planted True 400 first D G H +0.96000000 +15.72604950 +18.66687891 +19.94250533
+pass True
+exact encoder traces, packet reconstructions and prefix checks passed

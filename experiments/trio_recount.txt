@@ -1,0 +1,8 @@
+bottom
+  before: triples=274 site-minutes=155 nights=11 directed-target-choices-with-late-gap=796 / 822
+  primary: triples=153 site-minutes=96 nights=4 directed-target-choices-with-late-gap=444 / 459
+  strict: triples=100 site-minutes=65 nights=3 directed-target-choices-with-late-gap=289 / 300
+buoy
+  before: triples=75 site-minutes=17 nights=6 directed-target-choices-with-late-gap=189 / 225
+  primary: triples=71 site-minutes=16 nights=5 directed-target-choices-with-late-gap=183 / 213
+  strict: triples=44 site-minutes=9 nights=3 directed-target-choices-with-late-gap=113 / 132

@@ -1,0 +1,10 @@
+panel bottom D chosen minus rival, G over pooled, H over own, bits per choice
+last False choices 459 targets 313 dates 4
+ordinary -0.17268845 -0.45630147 -1.95870902 one per target -0.16717390 -0.45874702 -1.97266466
+last True choices 411 targets 297 dates 4
+ordinary -0.14389034 -0.39494044 -1.86300574 one per target -0.13849081 -0.39554234 -1.88361367
+panel buoy D chosen minus rival, G over pooled, H over own, bits per choice
+last False choices 213 targets 58 dates 5
+ordinary -0.16945828 -0.91239586 -2.87549969 one per target -0.17279314 -0.91310788 -2.88241663
+last True choices 185 targets 48 dates 5
+ordinary -0.06273670 -0.87062355 -3.14284308 one per target -0.07010324 -0.88823225 -3.17923735
