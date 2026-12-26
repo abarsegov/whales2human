@@ -175,7 +175,7 @@ def merge(where, ref, message):
 
 def needed(where, b, parents):
     """does the branch conflict with main, or lack work of a branch it builds on?"""
-    if git(where, "merge-tree", "--write-tree", "upstream/main", b, check=False).returncode:
+    if git(where, "-c", "merge.renames=false", "merge-tree", "--write-tree", "upstream/main", b, check=False).returncode:
         return True
     return any(git(where, "rev-list", "--no-merges", "-n", "1", x, "--not", b, "upstream/main").stdout for x in parents)
 
@@ -231,7 +231,7 @@ def main():
             continue
         if not dry:
             git(where, "push", "-q", "origin", b)
-        clean = git(here, "merge-tree", "--write-tree", "upstream/main", b, check=False).returncode == 0
+        clean = git(here, "-c", "merge.renames=false", "merge-tree", "--write-tree", "upstream/main", b, check=False).returncode == 0
         print(f"#{n} {b}: at main {head}, {'clean' if clean else 'STILL CONFLICTS'}, "
               f"{'pull request found' if f'refs/pull/{n}/' in numbers else 'NO PULL REQUEST'}")
 
