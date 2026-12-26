@@ -1914,3 +1914,11 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
   - Left out by this check: a recorder that tilts (#2725: some 2 degrees a minute needed).
   - In #3166 as a section, reply `3195-a` queued. Commit 1c1015571dc.
 - **Others on our questions, read 06:20 UTC:** #3186 by @Undegress asks T-2069 at five seconds and finds nothing either (-1.3 points, -6.4 to 3.4). #3198 by @sergey-nechaev and @lemonleks: what a hunting whale does when another makes a coda at Blake Escarpment. Plan public, score not before 27 December. This is the strongest open test of a listener. Do not look at these moments and do not repeat it.
+- **E169 · Is the common way at Blake Escarpment a habit of the place at that hour? (2026-12-26, plan 393687f95e0 public 06:52:49 UTC, scored 06:52:53, HELD: not the main cause).** In #3007, the same question as E140.
+  - New: north of four recorders from ships (#3158) lets whales of different years be compared. `years.py`, `ways.csv` (1,876 whales, 821 recordings, 77 encounters).
+  - **Whales of other years at the same hour +0.004 (widened -0.026 to 0.037), two whales of one recording +0.232 (0.144 to 0.316).** Made worlds: a habit that makes half is found in 98%, a quarter in 60%.
+  - Tides by phase across years: 12.42 h -0.003, 23.93 h -0.001 (to 0.032), 25.82 h +0.010 (to 0.049). **The daily tides that E033 left open are closed.**
+  - Control: recordings of one stay +0.21 up to half an hour apart, +0.15 up to 1.5 h, +0.05 up to 4 h, then nothing. **The common way is new every few hours.**
+  - Attacks passed: best of all norths +0.02, other widths, direction only, each pair of years, without the heaviest encounter, tracks of #2986 with another rule (+0.19 and +0.006).
+  - Rivals gone at this place: recorder that turns (E168), water alone, a fixed line, the tides, a habit of the hour, a usual way of the year. **Left: food that moves, a way agreed on before the dive, whales that mind each other.**
+  - Bearings: ours + theirs = 76.0, 135.6, 121.1, 56.9 degrees at ble501, ble508, ble384 (before 3 October 2019), ble705.

@@ -1,17 +1,35 @@
-<!-- Title: [T-3007] Is the shared course only a habit of the place at that hour? Undecided at 24 recorders -->
-An answer to the question @solucas1 left open in #2725. Uses the tables of #2388.
+<!-- Title: [T-3007] The shared course is not mainly a habit of the place, the hour or the tide at Blake Escarpment (planned test held). Undecided at 24 other recorders -->
+An answer to the question @solucas1 left open in [#2725](https://github.com/DenisSergeevitch/whales2human/pull/2725). Two planned tests: one at 24 recorders, undecided, and since 26 December one at Blake Escarpment, which decides it there. It needs no other pull request to be merged first.
 
 ## One claim
 
-- **ID:** T-3007. Adds to T-2233 and T-2725.
+- **ID:** T-3007. Adds to T-1254, T-1977, T-2233 and T-2725.
 - **Owner:** @abarsegov.
-- **Agent:** Claude Code wrote the plan, tried the rule on made-up courses, scored once and looked for the reason of the low score afterwards.
-- **Type:** test of a rival explanation on known whales, plan public before the score (1cc728f2475). No new recordings.
-- **After this PR a reader should believe:** at 24 recorders inside the Gulf of Maine and off Virginia to Florida, strangers at the same hour show no likeness in course if they are 3 to 15 days apart (up to +0.12 is not excluded). Those 15 to 60 days apart are a little alike inside the Gulf, which speaks for a habit there. Whether two whales of one recording are more alike than such strangers stays **undecided**, by a hair.
+- **Agent:** Claude Code wrote both plans, tried the rules on made-up whales, scored each once and then tried to break the results.
+- **Type:** two tests of a rival explanation on known whales, plans public before the scores (1cc728f2475 and 393687f95e0). No new recordings. Whales of different years had not been compared.
+- **After this PR a reader should believe:** at Blake Escarpment a habit of the place at that hour, or a tide, is not the main cause of the shared course. The common way lasts for some hours, and then the whales have another one. At 24 recorders inside the Gulf of Maine and off Virginia to Florida, strangers at the same hour show no likeness in course if they are 3 to 15 days apart (up to +0.12 is not excluded). Those 15 to 60 days apart are a little alike inside the Gulf, which speaks for a habit there. Whether two whales of one recording are more alike than such strangers stays **undecided**, by a hair.
 
-No README row changes. The progress bar is unchanged.
+One sentence is added to the README row of the shared course. The progress bar is unchanged.
 
 ## Evidence
+
+**Blake Escarpment, three years on one compass.** The recorders have no compass. @lemonleks found their north from passing ships ([#3158](https://github.com/DenisSergeevitch/whales2human/pull/3158)), so whales of different years can be compared.
+
+| Mean product of two velocities, m²/s² per axis. 77 encounters | Value | Widened 95% |
+| --- | ---: | ---: |
+| Two whales of one recording | +0.232 | 0.144 to 0.316 |
+| **Planned: whales of another year within an hour of the same time of day** | **+0.004** | **-0.026 to 0.037** |
+| Difference | +0.228 | 0.141 to 0.312 |
+| No vote: same phase of the daily tide, another year | -0.001 | -0.038 to 0.032 |
+| No vote: same phase of the main tide, another year | -0.003 | -0.024 to 0.018 |
+
+- **Could it fail?** A habit that makes half of the common way is found in 98% of 200 made worlds, one that makes a quarter in 60%. None is called one in 0%.
+- **The measure sees a common way where there is one:** recordings of one stay up to half an hour apart +0.21, 1.5 to 4 hours +0.05, later nothing.
+- **Not a wrong north:** with the norths that suit a habit best the value is +0.02.
+- **Not our tracks:** the tables of #2986 with a simpler rule give +0.19 and +0.006.
+- **Not excluded:** a habit of a few days, tides that lose their phase within days, and all other places.
+
+**24 recorders elsewhere**
 
 | | Two whales of one recording | Stranger of the same hour, 3 to 15 days away | Difference | |
 | --- | ---: | ---: | ---: | --- |
@@ -26,7 +44,7 @@ No README row changes. The progress bar is unchanged.
 - **Not excluded:** a habit that changes from week to week, and at the entrance the tide. @solucas1 recounted all planned numbers here and showed that the hour of the clock does not take out a lunar tide. Our split agrees with theirs: against strangers in the same tide the difference at the entrance is +0.10 (-0.06 to +0.27). Added to the page after the score.
 - **Also in this PR:** @GusevV1987 counted the tables of #2388 again from the sound after its merge, pace +0.31 (0.08 to 0.52) and course +0.21 (0.07 to 0.34) on all their pairs, with bearings that agree at AMAR504 and only in part at AMAR696. `discoveries/gulf-second-look.md` says so now.
 - **Sources:** S-AEON and SADEON in SOURCES.md. Published tables of tracks only.
-- **Replay:** `python3 hour.py score inside,south` in `experiments/place-hour`, one minute, numpy.
+- **Replay:** `python3 years.py score` and `python3 hour.py score inside,south` in `experiments/place-hour`, one minute each, numpy.
 
 ## Before requesting review
 
