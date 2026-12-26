@@ -51,6 +51,8 @@ The likeness of whales hours apart is fitted to how alike the current is after t
 
 **Does it go wrong?** We dealt every known whale a turn of another day and let the measured current carry them all, 1 to 4 times as strong as measured ([output](made-up.txt)). Water alone was wrongly ruled out in at most 1% of 200 tries. It takes more than four times the measured current to make whales as alike as they are.
 
+**Does it see a tide that is there?** (Added at 20:37 UTC, after the plan was public. No vote, no rule changed.) At the entrance of the Gulf whales [go along with the tide](https://github.com/DenisSergeevitch/whales2human/pull/3356). There 1,088 known whales 3 to 26 hours apart are alike with the period of the tide, +0.11 (0.03 to 0.20), and water alone is not ruled out: whales heard together +0.12, by whales hours apart +0.10, difference -0.02 (-0.23 to 0.19) ([output](entrance.txt)). Inside, the same measure of the tide gives -0.01 (-0.09 to 0.06).
+
 ## Too few whales
 
 Nothing is scored if the stretches are worth fewer than 12 equal ones for test 1 or 14 for test 2. The [chance to see it](power.txt) is then about one half if the likeness is as large as in the known whales, and about one fifth if it is two thirds of that. **So "not confirmed" would say little.**

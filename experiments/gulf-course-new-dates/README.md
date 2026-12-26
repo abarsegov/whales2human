@@ -7,6 +7,7 @@ python3 rho.py M01-currents.csv.gz                      # rho.csv
 python3 same_way.py known distances.csv                 # known.txt, whales already seen
 python3 same_way.py power distances.csv                 # power.txt
 python3 same_way.py water distances.csv M01-currents.csv.gz    # made-up.txt
+python3 entrance.py distances.csv                       # entrance.txt, whales already seen where the tide carries them
 ```
 
 Python 3.11 or later with numpy and scipy. Every draw has a fixed seed.
