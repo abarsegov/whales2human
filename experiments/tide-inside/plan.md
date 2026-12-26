@@ -47,6 +47,10 @@ All new whales, also on dates with known ones. Without the heaviest stretch. No 
 - **A recorder that leans with the tide** could fake a change of bearing. It would do so by the same angle for near and far whales. In #3410 that gave 0.009 per km at most, which is about 0.06 of the tide at 7 km, the distance in the middle here. Not repeated here. (Sentence made exact after step 1, it had said "a tenth of what we would need".)
 - **Whether whales follow each other.** This is about the water alone.
 
+## Left out above, added at 19:50 UTC
+
+The plan does not say all that we had seen of the recorder of 2023. Besides the guess of its north we had put 230 of its whales to this tide without distances, after another score: **+0.141 per km (0.030 to 0.256), told from 0** ([output](https://github.com/abarsegov/whales2human/blob/claude/gulf-water/experiments/gulf-water/yardstick-after.txt)). It is the same recorder that shows the tide alone in step 1. So step 1 repeats something known there. The other session of @abarsegov noticed the gap. It touches step 1 only, which has no vote.
+
 ## Outcome of step 1, 19:44 UTC
 
 **Whales already known go along with 0.40 (0.10 to 0.68) of the tide** 85 km inside, 1,034 whales in 77 stretches, worth 12.6 equal ones ([output](known-score.txt)). By the rule: with the tide, less than in full. **It is exploratory, as said above, and no finding yet.** Jordan Basin gives 0.46 (0.01 to 1.00).
