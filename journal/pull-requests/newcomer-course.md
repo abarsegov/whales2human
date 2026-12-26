@@ -9,7 +9,7 @@ Takes the forecast to whales that have only just begun to click. Until now every
 - **Type:** five planned tests on known recordings. Newcomers alone had not been looked at in the seasons of the test, nor had the direction to the hunters.
 - **After this PR a reader should believe:** at Blake Escarpment a whale swims the common way from the first minutes of its dive, so that way is not first found at the depth of the hunt. And it does not head for the whales it could hear at 0.30 m/s or more, a third of its speed. A slower approach is not excluded. At seven other places whales first heard later in a recording move the way of those heard before them. A turning recorder does not make this, if those in the Gulf of Maine stand as still as those further south.
 
-One row is added to the README, and the row on the Gulf of Maine says that a turning recorder is not excluded there. Its page gets a section on this. The page of the shared course gets a sentence, and the page on the stop of a newcomer a link. The progress bar is unchanged.
+One row is added to the README, and the row on the Gulf of Maine says that a turning recorder is unlikely there. Its page gets a section on this. The page of the shared course gets a sentence, and the page on the stop of a newcomer a link. The progress bar is unchanged.
 
 ## Evidence
 
