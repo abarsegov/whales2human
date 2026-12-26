@@ -1,0 +1,34 @@
+85 km inside, as planned: 1034 whales in 77 stretches, worth 12.6 equal ones, go along with 0.40 (0.10 to 0.68) of the tide
+    without the heaviest stretch 0.42 (0.06 to 0.74)
+    no way of their own for a stretch 0.43 (0.10 to 0.77) | a stronger one 0.38 (0.06 to 0.66)
+    distances: low limit: 1034 whales in 77 stretches, worth 12.6 equal ones, go along with 0.32 (0.08 to 0.55) of the tide
+    distances: high limit: 848 whales in 72 stretches, worth 11.6 equal ones, go along with 0.47 (0.05 to 0.86) of the tide
+    only sure distances: 357 whales in 51 stretches, worth 13.1 equal ones, go along with 0.52 (0.11 to 0.94) of the tide
+    tide of the strongest level: 1034 whales in 77 stretches, worth 13.3 equal ones, go along with 0.38 (0.16 to 0.59) of the tide
+    AE22023-705 alone: 183 whales in 24 stretches, worth 6.5 equal ones, go along with 1.02 (0.34 to 2.39) of the tide
+    AEON2-507 alone: 352 whales in 28 stretches, worth 4.5 equal ones, go along with 0.34 (-0.48 to 0.79) of the tide
+    AEON2ECS-507 alone: 499 whales in 25 stretches, worth 5.6 equal ones, go along with 0.21 (-0.55 to 0.93) of the tide
+    June to November: 1023 whales in 68 stretches, worth 12.3 equal ones, go along with 0.40 (0.10 to 0.68) of the tide
+    tide of -6.2 hours: 1034 whales in 77 stretches, worth 12.7 equal ones, go along with -0.42 (-0.70 to -0.12) of the tide
+    tide of -3.1 hours: 1034 whales in 77 stretches, worth 14.5 equal ones, go along with 0.11 (-0.23 to 0.49) of the tide
+    tide of -1 hours: 1034 whales in 77 stretches, worth 12.4 equal ones, go along with 0.39 (0.13 to 0.67) of the tide
+    tide of +1 hours: 1034 whales in 77 stretches, worth 13.7 equal ones, go along with 0.31 (-0.07 to 0.65) of the tide
+    tide of +3.1 hours: 1034 whales in 77 stretches, worth 14.1 equal ones, go along with -0.11 (-0.49 to 0.24) of the tide
+    tide of +6.2 hours: 1034 whales in 77 stretches, worth 11.7 equal ones, go along with -0.37 (-0.68 to -0.06) of the tide
+Jordan Basin, as planned: 1083 whales in 62 stretches, worth 13.8 equal ones, go along with 0.46 (0.01 to 1.00) of the tide
+    without the heaviest stretch 0.54 (-0.01 to 1.11)
+    no way of their own for a stretch 0.47 (-0.02 to 1.01) | a stronger one 0.46 (0.01 to 1.05)
+    distances: low limit: 1083 whales in 62 stretches, worth 14.5 equal ones, go along with 0.32 (-0.06 to 0.76) of the tide
+    distances: high limit: 969 whales in 60 stretches, worth 10.8 equal ones, go along with 0.59 (-0.24 to 1.55) of the tide
+    only sure distances: 299 whales in 32 stretches, worth 6.6 equal ones, go along with 1.07 (-0.29 to 2.88) of the tide
+    tide of the strongest level: 1083 whales in 62 stretches, worth 13.6 equal ones, go along with 0.36 (-0.01 to 0.83) of the tide
+    AEON4-504 alone: 625 whales in 35 stretches, worth 7.1 equal ones, go along with 0.34 (0.00 to 0.96) of the tide
+    AEON4JOB-929 alone: 458 whales in 27 stretches, worth 7.2 equal ones, go along with 0.62 (-0.55 to 1.74) of the tide
+    December to May: 394 whales in 22 stretches, worth 3.4 equal ones, go along with 0.51 (-0.25 to 2.51) of the tide
+    June to November: 689 whales in 40 stretches, worth 11.1 equal ones, go along with 0.43 (-0.25 to 1.10) of the tide
+    tide of -6.2 hours: 1083 whales in 62 stretches, worth 13.3 equal ones, go along with -0.38 (-0.90 to 0.06) of the tide
+    tide of -3.1 hours: 1083 whales in 62 stretches, worth 14.6 equal ones, go along with 0.09 (-0.70 to 0.82) of the tide
+    tide of -1 hours: 1083 whales in 62 stretches, worth 14.5 equal ones, go along with 0.46 (-0.03 to 0.95) of the tide
+    tide of +1 hours: 1083 whales in 62 stretches, worth 13.7 equal ones, go along with 0.36 (-0.20 to 1.02) of the tide
+    tide of +3.1 hours: 1083 whales in 62 stretches, worth 15.2 equal ones, go along with -0.02 (-0.79 to 0.79) of the tide
+    tide of +6.2 hours: 1083 whales in 62 stretches, worth 13.0 equal ones, go along with -0.43 (-0.97 to 0.00) of the tide

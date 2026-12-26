@@ -44,5 +44,15 @@ All new whales, also on dates with known ones. Without the heaviest stretch. No 
 ## What it cannot show
 
 - **Carried or swimming:** whales that swim with the tide look like whales that it carries.
-- **A recorder that leans with the tide** could fake a change of bearing. It would do so by the same angle for near and far whales. That was looked at in #3410 and gives a tenth of what we would need at most. Not repeated here.
+- **A recorder that leans with the tide** could fake a change of bearing. It would do so by the same angle for near and far whales. In #3410 that gave 0.009 per km at most, which is about 0.06 of the tide at 7 km, the distance in the middle here. Not repeated here. (Sentence made exact after step 1, it had said "a tenth of what we would need".)
 - **Whether whales follow each other.** This is about the water alone.
+
+## Outcome of step 1, 19:44 UTC
+
+**Whales already known go along with 0.40 (0.10 to 0.68) of the tide** 85 km inside, 1,034 whales in 77 stretches, worth 12.6 equal ones ([output](known-score.txt)). By the rule: with the tide, less than in full. **It is exploratory, as said above, and no finding yet.** Jordan Basin gives 0.46 (0.01 to 1.00).
+
+What speaks for it ([output](known-after.txt)): six hours earlier or later the sign turns round, -0.42 and -0.37, as it must. Without the heaviest stretch 0.42 (0.06 to 0.74), sure distances 0.52 (0.11 to 0.94), without a steady way 0.43 (0.10 to 0.77).
+
+What does not: of three recorders only that of 2023 shows it alone, 1.02 (0.34 to 2.39). The other two give 0.34 (-0.48 to 0.79) and 0.21 (-0.55 to 0.93). Nearly all whales are from June to November.
+
+The program and the rules for step 2 stay as they are.
