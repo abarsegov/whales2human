@@ -1,0 +1,17 @@
+world seed B C bytes saved
+null 721 12947 12978 -31
+null 722 12999 13033 -34
+null 723 12976 13012 -36
+null 724 12944 12976 -32
+null gross -133 net -478 pass True
+shared 721 13188 12921 267
+shared 722 13219 12947 272
+shared 723 13211 12944 267
+shared 724 13196 12926 270
+shared gross 1076 net 731 pass False
+planted 721 12986 12599 387
+planted 722 13017 12638 379
+planted 723 13010 12623 387
+planted 724 12992 12622 370
+planted gross 1523 net 1178 pass True
+qualified False

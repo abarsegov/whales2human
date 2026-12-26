@@ -1,0 +1,9 @@
+# AS-05 · Can a common tempo be distinguished from the exact partner sequence?
+
+26 December 2026 UTC · @abarsegov with OpenAI Codex. This is an extra synthetic check proposed **after** [AS-02](as02.txt) gave a 731-byte net saving under a shared tempo without interaction, and [AS-03](as03.txt) lost on all eight series. It cannot change that verdict. No more biological data, searches for features or candidate changes.
+
+Use four new seeds 925–928, 12,000 X gaps each, and the AS-02 independent generators with the alternating 20 s tempo schedule. Compare two worlds. In the first the X gap centre is chosen with a fair coin exactly as in the shared-tempo null. In the second retain that same varying tempo for X and Y and impose the original AS-02 rule using the most recent Y mark, age below 240 ms, with 10% flips. The choice uses age in absolute milliseconds. Use identical Y streams in both worlds. Neither stream sees the other's future.
+
+For each world measure actual packet lengths B and C with each X against every Y. Require full reconstruction. Report the four true pairs' gross and net savings and the mean gross saving for a reassignment in which none of the four Y streams stays with its original X. All reassignments preserve the tempo schedule and each complete side stream. They change the exact marks. Both B and C get the assigned Y. The same program cost cancels in differences.
+
+Primary statistic is total B minus C bytes under the true pairing, ranked among all 24 bijections of Y to X. Give the number at least as good including ties. Require unique best for the imposed interaction and no unique best for the shared null. Also report the true total against the best wrong assignment and the mean over the nine with no fixed pair. A fail on either test leaves this diagnostic unqualified. A pass on one small made-up set cannot validate exchangeability or inference on whales.
