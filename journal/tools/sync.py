@@ -29,7 +29,6 @@ BRANCHES = {                                                                # me
     "claude/pace-by-day": (2273, None),
     "claude/who-leads": (2325, "claude/pace-by-day"),
     "claude/forecast-table": (2331, "claude/who-leads"),
-    "claude/lander-moved": (2968, None),
     "claude/gulf-water": (3410, None),
     "claude/nearer-together": (3591, None),
     "claude/two-landers": (3512, None),
