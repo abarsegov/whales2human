@@ -1,0 +1,46 @@
+<!-- Title: [NEW] The water alone does not carry hunting whales on their common course (planned test, 44 days) -->
+Takes away the oldest rival of the shared course, a current, by the speeds of the whales themselves. It needs no other pull request to be merged first.
+
+## One claim
+
+- **ID:** new. About [T-1254](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/shared-course.md) and [T-1522](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/group-keeps-course.md).
+- **Owner:** @abarsegov.
+- **Agent:** Claude Code chose the method on 2018-2019, tried it on made-up whales, published the plan (1ec214117de), scored once and then tried to break the result. No person has checked it yet.
+- **Type:** planned test on known recordings. Whether the fast whales are those that go the common way had not been looked at in the seasons of the test.
+- **After this PR a reader should believe:** a current alone does not make hunting whales swim the same way. A weak current may add a little.
+
+One row is added to the README, and two pages that name the current as a rival get a link. The progress bar is unchanged.
+
+## Evidence
+
+- **The idea:** whoever swims with a current is fast over the ground, whoever swims against it is slow. A common direction that whales only choose makes nobody fast.
+- **The score:** the likeness of two whales' velocities is split into "same way" and "faster on that way". The score is the share of the second part.
+- **Rule, public before:** water alone is ruled out if the interval, widened for few and unequal days, ends below what made-up whales give that are carried by water.
+
+| | Share by speed | Widened | Whales, days |
+| --- | ---: | ---: | ---: |
+| **Planned test** | **+0.09 (0.00 to 0.15)** | **-0.03 to 0.16** | 216 on 44 |
+| Made-up whales, carried by water | +0.23 | | |
+| Made-up whales, a direction is chosen | +0.03 | | |
+| All three seasons, a summary and no test | +0.10 (0.04 to 0.15) | 0.02 to 0.16 | 450 on 66 |
+
+- **Could it fail?** 200 worlds each: with water alone, in five variants, the rule is wrong in 0 to 4%. With a chosen direction it is met in 98%.
+- **Real whales on a made-up current:** each turned by an angle of its own, which destroys the common course and keeps real speeds and errors. The score finds the current, +0.22, and none of 400 is as low as the real one.
+- **How much water is possible?** Half or more is unlikely (2.8% of worlds in the test, 0.2% over all seasons). A tenth fits well.
+- **Open:** something small adds speed. The few whales that go against the others are slow. A weak current, whales that stay to feed, or whales a little faster in company would all do that.
+- **Claim limit:** no sign of listening. Food or the sea floor can give whales one direction too. Whales that *choose* to go with a current may be carried more. 192 of the 216 whales are from Blake Escarpment.
+- **Sources:** SADEON and SHYCOM in SOURCES.md, nothing read or downloaded again. The table of windows is ours. No audio included.
+- **Replay:** `experiments/README.md#swim-or-drift`, ten seconds for the score, numpy.
+
+## Before requesting review
+
+- [x] I linked this PR and its owner in LOG.md and updated the open track.
+- [x] I added a dated entry in DISCOVERY_REVIEWS.md with this PR link.
+- [x] I checked the README discovery table and edited it only if a finding changed.
+- [x] I updated the SOURCES.md use log and checked researcher credit, even for reused inputs.
+- [x] I kept earlier results and linked any correction or failed theory.
+- [x] I checked that no private, sensitive or unlicensed files are in the diff.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv
