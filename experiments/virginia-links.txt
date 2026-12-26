@@ -1,0 +1,27 @@
+forecasts / follow-up / slow / recordings / days 1909 1344 38 26 23
+slow forecasts [('AE22023-705', 6), ('HAT2018-381', 2), ('VAC2018-506', 1), ('VAC2018-510', 13), ('VAC2019-510', 16)]
+listed / with measured / with double 40 35 30
+all measured 70 [('double', 55), ('other', 15)]
+two 510s forecasts / recordings / days / unlisted forecasts 29 19 17 0
+matched whole-file measured paths in scope 37 [('double', 31), ('other', 6)]
+checked forecast prefixes with both interval fields 29
+history threshold printed
+slow references by role [(('focal', 'absent'), 3), (('focal', 'double'), 9), (('focal', 'other'), 7), (('neighbour', 'absent'), 9), (('neighbour', 'double'), 12), (('neighbour', 'other'), 7)]
+unique slow tracks 34 [('absent', 10), ('double', 19), ('other', 5)]
+measurement sets per forecast [('absent', 3), ('absent+double', 7), ('double', 9), ('other', 10)] no qualifying history 0
+double on slow role [('focal', 4), ('focal+neighbour', 5), ('neighbour', 7), ('neither', 13)] any 16 / 29 recordings 14 days 12
+double anywhere in recording 21 / 29
+measured refs / all history IDs retained / minimum fraction / refs with later clicks 35 35 1.000000 29
+measured distinct paths with any post-cut use / distinct paths 20 / 24
+double refs / all history IDs retained / minimum fraction / refs with later clicks 21 21 1.000000 16
+double distinct paths with any post-cut use / distinct paths 15 / 19
+history threshold raw
+slow references by role [(('focal', 'absent'), 3), (('focal', 'double'), 9), (('focal', 'other'), 7), (('neighbour', 'absent'), 9), (('neighbour', 'double'), 12), (('neighbour', 'other'), 7)]
+unique slow tracks 34 [('absent', 10), ('double', 19), ('other', 5)]
+measurement sets per forecast [('absent', 3), ('absent+double', 7), ('double', 9), ('other', 10)] no qualifying history 0
+double on slow role [('focal', 4), ('focal+neighbour', 5), ('neighbour', 7), ('neither', 13)] any 16 / 29 recordings 14 days 12
+double anywhere in recording 21 / 29
+measured refs / all history IDs retained / minimum fraction / refs with later clicks 35 35 1.000000 29
+measured distinct paths with any post-cut use / distinct paths 20 / 24
+double refs / all history IDs retained / minimum fraction / refs with later clicks 21 21 1.000000 16
+double distinct paths with any post-cut use / distinct paths 15 / 19
