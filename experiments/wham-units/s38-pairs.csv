@@ -1,0 +1,11 @@
+case,both_detected,H_only,P_only,neither_detected,both_calls,prefix_only,transfer_only,neither_call,eligible_views,beat_fair,failed_shift,failed_wave,failed_both,failed_either,failed_other_only,transfers
+Binary,20,0,1,3,21,3,0,0,96,83,0,0,0,0,0,83
+M0,15,0,6,3,19,1,2,2,96,77,0,0,0,0,0,77
+M2,11,0,10,3,17,1,5,1,96,73,0,0,0,0,0,73
+Uniform,5,0,16,3,11,1,11,1,96,55,0,0,0,0,0,55
+Random,,,,,0,6,0,18,96,0,0,0,0,0,0,0
+Drift,,,,,0,1,0,23,96,15,11,0,0,11,4,0
+Wave,,,,,0,2,0,22,96,6,6,6,6,6,0,0
+Spin,,,,,0,14,0,10,96,65,65,65,65,65,0,0
+Noise,,,,,0,0,0,24,0,0,0,0,0,0,0,0
+Flip,,,,,0,24,0,0,96,0,0,0,0,0,0,0
