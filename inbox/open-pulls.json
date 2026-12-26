@@ -1,82 +1,186 @@
 [
  {
+  "number": 3224,
+  "title": "[T-3224] Bound two direct fin-whale sources and the order of the next note",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T06:06:08Z",
+  "branch": null
+ },
+ {
+  "number": 3223,
+  "title": "[T-3223] Can a call mark improve the next-lunge forecast for a tagged blue whale?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T06:06:07Z",
+  "branch": null
+ },
+ {
+  "number": 3222,
+  "title": "[T-3222] Does delaying the wearer's own forecast help when three slots are active?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-26T06:05:10Z",
+  "branch": null
+ },
+ {
+  "number": 3221,
+  "title": "[T-3221] Does the AMI addressee speak next when recency points elsewhere?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T06:03:41Z",
+  "branch": null
+ },
+ {
+  "number": 3220,
+  "title": "[T-3220] Does a feeding buzz precede a stroke reduction on the other tag first?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T06:03:41Z",
+  "branch": null
+ },
+ {
+  "number": 3219,
+  "title": "[T-3219] Do shared photo-ID unit labels improve Galápagos coda-length forecasts?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T06:02:25Z",
+  "branch": null
+ },
+ {
+  "number": 3218,
+  "title": "[T-2827] Separate detector-backed slow ticks in the hunting-click loss audit",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T06:02:12Z",
+  "branch": null
+ },
+ {
+  "number": 3217,
+  "title": "[T-3217] Bracket Hawaiian pulse spacing on both ends of the array",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T06:02:24Z",
+  "branch": null
+ },
+ {
+  "number": 3216,
+  "title": "[T-3216] Does a marked pair resume in the same order after a third role enters?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T06:02:24Z",
+  "branch": null
+ },
+ {
+  "number": 3215,
+  "title": "[T-2555] Bound individual dolphin playback reactions when the scored male is unknown",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T06:00:40Z",
+  "branch": null
+ },
+ {
+  "number": 3214,
+  "title": "[T-3214] Does a brief interruption of descent follow a marked outside coda?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T06:00:51Z",
+  "branch": null
+ },
+ {
+  "number": 3213,
+  "title": "[T-3213] Do the sperm whales of Blake Escarpment say what those of Dominica say? A plan, nothing searched yet",
+  "author": "lemonleks",
+  "draft": true,
+  "updated_at": "2026-12-26T05:54:49Z",
+  "branch": null
+ },
+ {
+  "number": 3212,
+  "title": "[T-3212] Can a third click still change the forecast of who starts next?",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-26T05:52:38Z",
+  "branch": null
+ },
+ {
   "number": 3211,
   "title": "[T-3211] Does clustering of buzz minutes warn of continued feeding activity?",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-26T05:34:15Z",
+  "draft": false,
+  "updated_at": "2026-12-26T05:48:11Z",
   "branch": null
  },
  {
   "number": 3210,
   "title": "[T-3210] Does descent pace forecast the same dive's ascent transit?",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-26T05:34:15Z",
+  "draft": false,
+  "updated_at": "2026-12-26T05:48:09Z",
   "branch": null
  },
  {
   "number": 3209,
   "title": "[T-806] Compare caller rhythm with within-session catalogue rank",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-26T05:33:59Z",
+  "draft": false,
+  "updated_at": "2026-12-26T05:47:42Z",
   "branch": null
  },
  {
   "number": 3208,
   "title": "[T-3208] Does stereo spectral tilt persist within a recorded coda?",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-26T05:33:14Z",
+  "draft": false,
+  "updated_at": "2026-12-26T05:48:12Z",
   "branch": null
  },
  {
   "number": 3207,
   "title": "[T-3207] Test whether adjacent coda gaps anticorrelate across paired tags",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-26T05:33:13Z",
+  "draft": false,
+  "updated_at": "2026-12-26T05:46:45Z",
   "branch": null
  },
  {
   "number": 3206,
   "title": "[T-624] Does a fresh echo improve the forecast of the next marked range?",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-26T05:32:56Z",
+  "draft": false,
+  "updated_at": "2026-12-26T05:46:44Z",
   "branch": null
  },
  {
   "number": 3205,
   "title": "[T-3205] Does buzz peak rate predict effort in the same whale's next pursuit?",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-26T05:33:13Z",
+  "draft": false,
+  "updated_at": "2026-12-26T05:45:14Z",
   "branch": null
  },
  {
   "number": 3204,
   "title": "[T-2856] Test whether one Mauritius delay repair changes the assigned sender",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-26T05:31:27Z",
+  "draft": false,
+  "updated_at": "2026-12-26T05:45:15Z",
   "branch": null
  },
  {
   "number": 3203,
   "title": "[T-1645] Compare direct pair history with shared third parties in Dominica",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-26T05:31:25Z",
+  "draft": false,
+  "updated_at": "2026-12-26T05:45:13Z",
   "branch": null
  },
  {
   "number": 3202,
   "title": "[T-3202] Do Pacific clan identity codas occur earlier in the catalogue at equal click count?",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-26T05:31:50Z",
+  "draft": false,
+  "updated_at": "2026-12-26T05:45:11Z",
   "branch": null
  },
  {
@@ -84,7 +188,7 @@
   "title": "[T-640] Require one clock offset across adjacent caller switches",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-26T05:22:53Z",
+  "updated_at": "2026-12-26T06:03:36Z",
   "branch": null
  },
  {
@@ -404,7 +508,7 @@
   "title": "[T-3054] Three mixed groups have source-tag stereo and two fit all clock controls",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-26T02:39:04Z",
+  "updated_at": "2026-12-26T06:03:30Z",
   "branch": null
  },
  {
@@ -420,7 +524,7 @@
   "title": "[T02] A gap in other whales’ clicks matched the timing forecast from marked coda starts",
   "author": "ivan-magda",
   "draft": false,
-  "updated_at": "2026-12-26T01:12:34Z",
+  "updated_at": "2026-12-26T05:39:27Z",
   "branch": null
  },
  {
@@ -636,7 +740,7 @@
   "title": "[T-2930] Audit recorded follow-up for missing AEON pace rows",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-26T02:34:23Z",
+  "updated_at": "2026-12-26T05:43:07Z",
   "branch": null
  },
  {
@@ -644,7 +748,7 @@
   "title": "[T-2399] Does the quiet-turn profile follow the marked return or the projected beat?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-26T02:34:16Z",
+  "updated_at": "2026-12-26T05:43:01Z",
   "branch": null
  },
  {
@@ -708,7 +812,7 @@
   "title": "[T-3123] Can concurrent click trains expose a missing pulse-spacing reference?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-26T02:33:16Z",
+  "updated_at": "2026-12-26T05:43:01Z",
   "branch": null
  },
  {
@@ -780,7 +884,7 @@
   "title": "[T-3114] Test a common surface source for four-buoy short pairs",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-26T02:32:42Z",
+  "updated_at": "2026-12-26T05:42:54Z",
   "branch": null
  },
  {
@@ -788,7 +892,7 @@
   "title": "[T-3113] Refit the opener forecast under every excluded-label completion",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-26T02:32:36Z",
+  "updated_at": "2026-12-26T05:42:54Z",
   "branch": null
  },
  {
@@ -860,7 +964,7 @@
   "title": "[T-2859] Does merging slow-click rows erase close-direction caller credits?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-26T02:32:29Z",
+  "updated_at": "2026-12-26T05:42:47Z",
   "branch": null
  },
  {
@@ -876,7 +980,7 @@
   "title": "[T-2907] Audit record-edge selection in the late rest clock",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-26T02:32:29Z",
+  "updated_at": "2026-12-26T05:42:47Z",
   "branch": null
  },
  {
@@ -948,7 +1052,7 @@
   "title": "[T-2821] Condition the descent near-start excess on each second's coda counts",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-26T02:32:22Z",
+  "updated_at": "2026-12-26T05:42:40Z",
   "branch": null
  },
  {
@@ -956,7 +1060,7 @@
   "title": "[T-2856] Check whether Mauritius acoustic displacements track the matching optical marks",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-26T02:32:22Z",
+  "updated_at": "2026-12-26T05:42:41Z",
   "branch": null
  },
  {
@@ -972,7 +1076,7 @@
   "title": "[T-2868] Check whether a companion's preceding turn forecasts the next turn",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-26T02:31:11Z",
+  "updated_at": "2026-12-26T05:42:34Z",
   "branch": null
  },
  {
@@ -996,7 +1100,7 @@
   "title": "[T-2736] Cross returning caller profiles with recorded company",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-26T02:30:56Z",
+  "updated_at": "2026-12-26T05:42:34Z",
   "branch": null
  },
  {
@@ -1029,14 +1133,6 @@
   "author": "Tenischev",
   "draft": false,
   "updated_at": "2026-12-25T22:25:28Z",
-  "branch": null
- },
- {
-  "number": 2992,
-  "title": "[T-2992] The 14.73-point excess near long returns falls to 9.50 after screening shared clicks",
-  "author": "weals-theater",
-  "draft": false,
-  "updated_at": "2026-12-25T22:59:56Z",
   "branch": null
  },
  {
@@ -1166,14 +1262,6 @@
   "draft": false,
   "updated_at": "2026-12-25T16:11:26Z",
   "branch": "research/s299r-sea-state-click-pace"
- },
- {
-  "number": 2919,
-  "title": "[T-2919] Which neighbouring wait ends first? Compare equal elapsed time with both real ends",
-  "author": "weals-theater",
-  "draft": false,
-  "updated_at": "2026-12-25T19:54:18Z",
-  "branch": "research/neighbouring-waits-25dec-b0a770"
  },
  {
   "number": 2917,
@@ -1516,7 +1604,7 @@
   "title": "[T-2503] All eleven next-day queries selected the same anonymous recording",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-24T02:51:14Z",
+  "updated_at": "2026-12-26T06:02:04Z",
   "branch": "id-pcmnext"
  },
  {
@@ -1524,7 +1612,7 @@
   "title": "[T-2500] Both historical rules suggest incompatible names on 81 of 160 pooled codas",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-24T02:51:10Z",
+  "updated_at": "2026-12-26T06:02:01Z",
   "branch": "id-calfset"
  },
  {
@@ -2540,7 +2628,7 @@
   "title": "[T02] Lead with the failed date check and restore both source links for #420",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-25T15:46:44Z",
+  "updated_at": "2026-12-26T05:40:18Z",
   "branch": "research/return-share-title"
  },
  {
