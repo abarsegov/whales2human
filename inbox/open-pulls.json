@@ -1,10 +1,130 @@
 [
  {
-  "number": 3336,
-  "title": "[NEW] Does current rhythm improve a single displacement forecast?",
-  "author": "loglapa",
+  "number": 3351,
+  "title": "[T-340] Does fixing the recipient record alone erase an advantage over Azores controls?",
+  "author": "TeaOwl",
   "draft": true,
-  "updated_at": "2026-12-26T10:03:12Z",
+  "updated_at": "2026-12-26T10:36:32Z",
+  "branch": null
+ },
+ {
+  "number": 3350,
+  "title": "[NEW] Can one stationary source and one mirror fit both conversations?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-26T10:35:56Z",
+  "branch": null
+ },
+ {
+  "number": 3349,
+  "title": "[NEW] How much can two moving paths match from the same two complete lists?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-26T10:35:37Z",
+  "branch": null
+ },
+ {
+  "number": 3348,
+  "title": "[T-3348] Does a speedup on one tag forecast the other hunt ending?",
+  "author": "Waland2",
+  "draft": true,
+  "updated_at": "2026-12-26T10:34:46Z",
+  "branch": null
+ },
+ {
+  "number": 3347,
+  "title": "[T-170] Four individual buzz minutes each reverse the stroke forecast gain",
+  "author": "TeaOwl",
+  "draft": false,
+  "updated_at": "2026-12-26T10:34:46Z",
+  "branch": null
+ },
+ {
+  "number": 3346,
+  "title": "[T-3346] Predicting a narrower depth range after a stretched ending increased error by 10 cm",
+  "author": "loglapa",
+  "draft": false,
+  "updated_at": "2026-12-26T10:26:29Z",
+  "branch": null
+ },
+ {
+  "number": 3345,
+  "title": "[T-3345] Restoring unused clicks reverses the one-path coverage test",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-26T10:29:58Z",
+  "branch": null
+ },
+ {
+  "number": 3344,
+  "title": "[T-175] Restoring 49 test cases reversed the gain from a break in feeding buzzes",
+  "author": "TeaOwl",
+  "draft": false,
+  "updated_at": "2026-12-26T10:25:04Z",
+  "branch": null
+ },
+ {
+  "number": 3343,
+  "title": "[T-3343] Audit encounter sign tests when scoreability depends on the outcome",
+  "author": "cheack",
+  "draft": false,
+  "updated_at": "2026-12-26T10:19:19Z",
+  "branch": null
+ },
+ {
+  "number": 3342,
+  "title": "[T-3342] Two arrival paths force only 22 of 3,562 feasible relationships",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-26T10:23:23Z",
+  "branch": null
+ },
+ {
+  "number": 3341,
+  "title": "[T-3341] S09 biometric rival-size (\"IFF\") yielding and asymmetric pace/level test (well-powered null)",
+  "author": "kirill-developer",
+  "draft": false,
+  "updated_at": "2026-12-26T10:17:23Z",
+  "branch": null
+ },
+ {
+  "number": 3340,
+  "title": "[NEW] 33 codas stand twice in the Mediterranean tables: a list, and does a published result depend on them?",
+  "author": "sergey-nechaev",
+  "draft": true,
+  "updated_at": "2026-12-26T10:10:13Z",
+  "branch": null
+ },
+ {
+  "number": 3339,
+  "title": "[T-3339] Few close clicks flag split trains, but only 23 of 52 flags have similar paths",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-26T10:22:05Z",
+  "branch": null
+ },
+ {
+  "number": 3338,
+  "title": "[T-3338] Eight apparent slow-click replies came from four marks on one tag",
+  "author": "Waland2",
+  "draft": false,
+  "updated_at": "2026-12-26T10:20:32Z",
+  "branch": null
+ },
+ {
+  "number": 3337,
+  "title": "[T-3337] A steady beat, probably the heart, in resting humpback calves: seven of seven closed calves, 21 to 35 a minute",
+  "author": "boris-timofeenko",
+  "draft": false,
+  "updated_at": "2026-12-26T10:10:11Z",
+  "branch": null
+ },
+ {
+  "number": 3336,
+  "title": "[T-3336] Repeating the last depth change beat braking after a stretched ending with equal date weights",
+  "author": "loglapa",
+  "draft": false,
+  "updated_at": "2026-12-26T10:08:08Z",
   "branch": null
  },
  {
@@ -17,18 +137,18 @@
  },
  {
   "number": 3334,
-  "title": "[T-746] Which missing feeding marks changed the ranking of companion movement?",
+  "title": "[T-746] Restoring missing buzz marks raises the ranking ceiling from 43.01% to 51.69%",
   "author": "TeaOwl",
-  "draft": true,
-  "updated_at": "2026-12-26T10:01:04Z",
+  "draft": false,
+  "updated_at": "2026-12-26T10:16:25Z",
   "branch": null
  },
  {
   "number": 3333,
-  "title": "[T-3333] Could a second reading make the forward pace test decidable?",
+  "title": "[T-3333] Even perfect forecasts could not pass the pace follow-up rule",
   "author": "khakhulin",
-  "draft": true,
-  "updated_at": "2026-12-26T09:57:15Z",
+  "draft": false,
+  "updated_at": "2026-12-26T10:12:49Z",
   "branch": null
  },
  {
@@ -81,10 +201,10 @@
  },
  {
   "number": 3326,
-  "title": "[T-3326] Shorter peak spacing found both directions in 13 of 24 close pairs, up from one",
+  "title": "[T-3326] Four hydrophones flagged 84% and 99% of controlled click overlaps at 0–3 ms",
   "author": "wargoblin",
   "draft": false,
-  "updated_at": "2026-12-26T10:03:33Z",
+  "updated_at": "2026-12-26T10:32:54Z",
   "branch": null
  },
  {
@@ -1132,7 +1252,7 @@
   "title": "[T-1254] Test shared horizontal motion against common angular drift at Blake Escarpment",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-26T06:58:31Z",
+  "updated_at": "2026-12-26T10:36:53Z",
   "branch": null
  },
  {
@@ -1428,7 +1548,7 @@
   "title": "[T-3158] Where is north for the whales? Passing ships say it, and check the directions of 21 sea-floor recorders",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-26T09:09:13Z",
+  "updated_at": "2026-12-26T10:33:02Z",
   "branch": null
  },
  {
@@ -1548,7 +1668,7 @@
   "title": "[T-3143] S09 cross-cluster broadband acoustic gaze after neighbour pauses and restarts (well-powered null)",
   "author": "kirill-developer",
   "draft": false,
-  "updated_at": "2026-12-26T01:00:27Z",
+  "updated_at": "2026-12-26T10:10:41Z",
   "branch": null
  },
  {
@@ -1804,7 +1924,7 @@
   "title": "[T-3111] Independent sources also produce excess timing triples",
   "author": "mussolene",
   "draft": false,
-  "updated_at": "2026-12-26T09:48:57Z",
+  "updated_at": "2026-12-26T10:22:33Z",
   "branch": null
  },
  {
@@ -2220,7 +2340,7 @@
   "title": "[T-2866] No average fall in sperm whale clicks in the 20 seconds after lightning near them (+2.4%, -4 to +8), a brief fall after a first flash stays open",
   "author": "boris-timofeenko",
   "draft": false,
-  "updated_at": "2026-12-25T19:47:12Z",
+  "updated_at": "2026-12-26T10:12:08Z",
   "branch": "research/thunder-second"
  },
  {
@@ -2356,7 +2476,7 @@
   "title": "[T-1268] 230 of 356 switches followed short pauses, against 243 with the same order and rhythm",
   "author": "d0kukin",
   "draft": false,
-  "updated_at": "2026-12-24T14:20:57Z",
+  "updated_at": "2026-12-26T10:30:53Z",
   "branch": "research/switch-distribution"
  },
  {
