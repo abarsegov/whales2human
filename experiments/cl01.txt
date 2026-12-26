@@ -1,0 +1,1 @@
+CL check passed: role invariance, distance symmetry, training isolation, degenerate fixture, synthetic shape
