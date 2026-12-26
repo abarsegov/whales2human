@@ -1,0 +1,17 @@
+CV-01 241 windows 503 flippable 21
+assignments 2097152 nonpositive 3190 min switches 7
+singles 213 229 min/max gain -0.000932490 0.012222078 nearest to zero 5.65473565259e-07
+CV-02 monotone loses 40 of 3190
+infimum rate 37/464437 79.666348719 ppm not attained minimizers 4
+witness ppm 80 switches 12 pair gain -0.000209164
+forward interval checks PASS 3190
+CV-03 continuous bounded error, replay of all gates
+241a all changed bins 7
+241b all changed bins 9
+variable 1121 singles 559 H-F, C-F +0.017194585 +0.007062303 rotation tail 5 RETIRE
+C-F by pair -0.000209164 +0.001088722 -0.002018230 +0.029387884
+241a all changed bins 7
+241b all changed bins 7
+monotone 1121 singles 559 H-F, C-F +0.017194585 +0.007062303 rotation tail 5 RETIRE
+C-F by pair -0.000209164 +0.001088722 -0.002018230 +0.029387884
+order, masks and both scorers PASS
