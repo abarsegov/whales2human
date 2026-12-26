@@ -34781,24 +34781,6 @@ The first two commands are the planned tests of the course. Expect **+0.37 (0.24
 
 **From the audio**: as for [click pace in the Gulf](#click-pace-in-the-gulf-of-maine), with `aeon4/aeon_aeon4_amar679`, `aeon3/aeon_aeon3_amar509` and `aeon3-geb/aeon_aeon3-geb_amar501`, the last with `flat.py track`. **The currents**, some 2 GB read and not kept, with h5py: `python3 water.py read series.npz`, `python3 water.py fit series.npz tides.json`, `python3 depths.py series.npz`, `python3 second_model.py read necofs.npz` and `python3 second_model.py fit necofs.npz tides.json`. No step needs a manual decision.
 
-## Other whales later inside the Gulf
-
-[Page](../discoveries/gulf-way-lasts.md), plans: [by place](gulf-other-whales/plan.md), [by pulses](gulf-other-whales/plan-pulses.md). **Without the audio**, Python 3.11 with numpy and scipy. `D` is [distances.csv](https://github.com/lemonleks/whales2human/blob/788f900dd6b/experiments/whale-distances/distances.csv) of @lemonleks, SHA-256 `6820c3f0ce14d4`…, saved outside the repository.
-
-```sh
-cd experiments/gulf-other-whales
-python3 other_whales.py score $D    # score.txt. Expect +0.23 (+0.05 to +0.40), THE WAY LASTS BEYOND ONE WHALE
-python3 marks.py score $D           # marks-score.txt. Expect +0.24 (+0.02 to +0.44), THE WAY LASTS BEYOND ONE WHALE
-python3 other_whales.py count $D    # count.txt, and power, after
-python3 marks.py count $D           # marks-count.txt, and power
-python3 attacks.py $D               # attacks.txt
-python3 together.py $D              # together.txt, both marks and what could fool them
-python3 turns.py $D                 # turns.txt, recorders that turn, made up
-python3 figure.py gulf-other-whales.png    # needs matplotlib
-```
-
-Each takes seconds, `power` half a minute. The rules for a pair, a likeness and a stretch of dates are those of [same_way.py](gulf-course-new-dates/same_way.py). Its own [plan](gulf-course-new-dates/plan.md), whether water alone can make the common course, is frozen as `fd8ab03f0cd`, waits for new whales and has no result yet.
-
 ## Course, depth and slow clicks, measured again from the sound
 
 [Course inside the Gulf of Maine](aeon/from-sound/README.md) · [Shared depth at two more places](depth-elsewhere/from-sound/README.md) · [Slow clicks and company](slow-audience/from-sound/README.md). Rebuilds of T-2233, T-2559 and T-2122 with other programs. From the repository root, **without the audio**, under a minute each with Python 3, numpy, pandas and scipy:
@@ -49548,6 +49530,25 @@ python -I experiments/known-stop/recount.py "$D"
 
 Expect 24 links, 12 early vs 5527/693 and 1 late vs 16319/19320.
 Deep late ends give 0 vs 43/28 with A's other durations. No manual classification.
+
+## Stop schedules
+
+[T-1328 audit](stop-schedules/README.md) · [Plan and versions](stop-schedules/plan.md) · [Shuffles and all links](stop-schedules/output.txt) · [Exact check](stop-schedules/exact.txt).
+
+Set `D` to an external directory containing Marques and the field teams’ [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)
+`clall.txt` ([download](#depth-at-click-times)) and Wensveen et al.’s [S160W](../SOURCES.md#s160w-norway-2019-paired-tags)
+[Supplementary_data.Rdata](https://github.com/PaulWens/sperm-whale-RL-v-Distance/blob/0a36e4c7cccc514bf19796b3ae5f087bda9d4904/Supplementary_data.Rdata).
+Both programs verify the file hashes. Tested with Python 3.12.14, no manual scoring.
+
+```sh
+python3.12 -m venv "$D/env"
+"$D/env/bin/python" -m pip install numpy==2.2.6 rdata==0.11.2 pandas==2.2.3 xarray==2026.9.0
+"$D/env/bin/python" -I experiments/stop-schedules/audit.py "$D"
+"$D/env/bin/python" -I experiments/stop-schedules/check.py "$D"
+```
+
+Expect 24 links on 23 later runs, 3 endings before and 13 after, only 1 after the gap is knowable.
+Keeping A fixed and requiring B’s run to fit gives pooled and contrast p .029405 and .048370 in simulation, .029057 and .048302 by exact count.
 
 ## Silence or schedule
 
