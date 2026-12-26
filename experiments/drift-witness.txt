@@ -1,0 +1,28 @@
+GD-06 feasible, infeasible, singular and drift checks passed
+GD-07 variances and margins x1000, 10000 resamples
+S02 base units 87 cells feasible/total 103 121 bootstrap 10000 omissions 87 feasible True
+ margins and deletion minima +23.735802 +63.311942 +35.680626 +27.785163 +16.276127 +43.601378 +30.038102 +22.502511
+ V +13.892582 +16.473120 +7.262682 +13.892582 parent and weak +3.875586 +1.379737 error <1e-8
+ upper triangle S +28.074191 +12.855704 +11.209320 +6.212641 +29.362612 +13.789706 +9.077189 +25.686107 +15.181976 +25.041740
+S01 base units 72 cells feasible/total 104 124 bootstrap 10000 omissions 72 feasible True
+ margins and deletion minima +12.961448 +32.639175 +26.667005 +20.421837 +12.592022 +31.234156 +25.673438 +19.454026
+ V +10.210918 +7.476085 +5.485362 +10.210918 parent and weak +4.251699 +2.428516 error <1e-8
+ upper triangle S +34.049080 +22.320229 +13.007647 +12.454845 +26.849229 +11.775100 +10.009238 +14.520647 +9.200054 +18.578773
+S02 floor units 81 cells feasible/total 94 111 bootstrap 10000 omissions 81 feasible True
+ margins and deletion minima +10.770331 +37.899090 +18.255492 +23.843587 +9.739882 +32.025433 +16.962482 +20.545154
+ V +14.715841 +7.727749 +3.042582 +9.127746 parent and weak +3.225950 +1.849771 error <1e-8
+S02 pooled units 126 cells feasible/total 101 126 bootstrap 10000 omissions 126 feasible True
+ margins and deletion minima +46.027177 +157.807456 +135.144320 +154.870244 +40.559914 +138.162099 +117.166645 +138.378490
+ V +87.298084 +23.503124 +22.524053 +67.572160 parent and weak +21.848120 +12.468442 error <1e-8
+S01 floor units 72 cells feasible/total 104 122 bootstrap 10000 omissions 72 feasible True
+ margins and deletion minima +12.579721 +32.242888 +25.735429 +20.239153 +12.204919 +30.832288 +24.974973 +19.268769
+ V +10.119577 +7.374437 +5.205284 +10.119577 parent and weak +3.926639 +2.533877 error <1e-8
+S01 pooled units 78 cells feasible/total 60 84 bootstrap 10000 omissions 78 feasible True
+ margins and deletion minima +22.343938 +66.383044 +43.053946 +42.405176 +21.559224 +60.939647 +40.536892 +33.466191
+ V +21.202588 +15.060152 +7.283786 +21.202588 parent and weak +24.027461 +10.164723 error <1e-8
+S01 unpaired units 71 cells feasible/total 98 118 bootstrap 10000 omissions 71 feasible True
+ margins and deletion minima +13.059064 +32.873295 +26.836637 +20.532741 +12.685755 +31.451550 +25.831300 +19.552688
+ V +10.266370 +7.535642 +5.523422 +10.266370 parent and weak +4.312379 +2.456634 error <1e-8
+S01 id units 33 cells feasible/total 36 50 bootstrap 10000 omissions 33 feasible True
+ margins and deletion minima +10.908724 +22.880437 +26.380166 +16.534430 +9.975896 +20.070147 +24.292041 +14.265618
+ V +8.267215 +4.871074 +6.037650 +8.267215 parent and weak +3.477149 +2.636644 error <1e-8

@@ -13,7 +13,7 @@ import numpy as np
 if not __debug__:
     raise RuntimeError("Enable assertions")
 stage,reader,pacific,dominica,pairs = sys.argv[1:]
-assert stage in ('rebuild','main','stress','all')
+assert stage in ('rebuild','main','stress','all','library')
 assert sha256(Path(reader).read_bytes()).hexdigest()=='6f7ce4df39812afad03440bcdb33ef6a59deb530a65b69843be9d5d8c26e3307'
 api = runpy.run_path(reader)
 exact = runpy.run_path(str(Path(__file__).with_name('drift_exact.py')))
