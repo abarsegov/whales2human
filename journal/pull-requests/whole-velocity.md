@@ -1,9 +1,9 @@
-<!-- Title: [NEW] Neighbours foretell how fast a hunting whale comes nearer or goes away (planned test, 43 days, held narrowly) -->
+<!-- Title: [T-3166] Neighbours foretell how fast a hunting whale comes nearer or goes away (planned test, 43 days, held narrowly) -->
 A new kind of measurement for a known link. It needs no other pull request to be merged first.
 
 ## One claim
 
-- **ID:** new. Builds on [T-1522](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/group-keeps-course.md) and [T-1254](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/shared-course.md).
+- **ID:** T-3166. Builds on [T-1522](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/group-keeps-course.md) and [T-1254](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/shared-course.md).
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code chose the method on 2018-2019, tried it on made-up whales, published the plan (848bc66e198), scored once and then tried to break the result. No person has checked it yet.
 - **Type:** planned test on known recordings. In the seasons of the test this speed had never been set beside another whale's.
