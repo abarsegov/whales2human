@@ -1,0 +1,16 @@
+OO-06 rows matched 399
+first, next, touching ABA, with A-A overlap
+1 1 3 3
+1 0 31 0
+0 1 27 0
+0 0 27 0
+repeats by A focal=0/1 2 1
+units and count [('sw140b_Coda_25', 3)]
+pairs of repeats sharing any row, distinct rows 0 9
+nested 0
+interleaved 3
+separate 2
+both 3
+differing 3
+aa below 1/5 ms 1 2
+adjacent below 1/5 ms 0 1
