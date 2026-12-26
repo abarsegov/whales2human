@@ -1,0 +1,32 @@
+BC-01
+prior S01 links 10 0 2 28 61 116 33 86 0 26 60 52
+full detections 27885 25287 blocks votes edges 443 11 434
+full displaced votes 0 0 0 0 0 0 apparent ppm -5.790516696
+
+BC-02
+line peak ties votes-1450 strongest-rival common outer groups family-lead five-vote-lead
+2061 0 53 0 0 0 0 0 False False
+2067 0 53 0 0 0 0 0 False False
+2100 0 53 0 0 0 0 0 False False
+2152 6 1 6 0 6 0 1 True True
+2227 9 1 9 0 9 0 2 True True
+2398 0 53 0 0 0 0 0 False False
+2472 6 1 6 0 6 0 1 True True
+
+BC-03
+independent sweep matched all 53 photo centres
+line peak ties votes-1450 rival group-deletions-passing/total long-pairs ppm rate-ok support
+2061 0 323 0 0 0/0 0 NA False False
+2067 0 323 0 0 0/0 0 NA False False
+2100 0 323 0 0 0/0 0 NA False False
+2152 6 1 6 0 0/1 0 NA False False
+2227 9 1 9 0 1/2 18 -5.7778550 True False
+2398 0 323 0 0 0/0 0 NA False False
+2472 6 1 6 0 0/1 0 NA False False
+
+BC-04
+centres scenarios kept sound speed state; public S01 lines retained
+1289 1312 24 4 4 3 4 2061 2067 2100 2227
+1448 1452 5 7 7 6 7 2061 2067 2100 2152 2227 2398 2472
+1588 1611 24 3 3 3 3 2061 2398 2472
+strong prior support 0; no subsecond movement verdict
