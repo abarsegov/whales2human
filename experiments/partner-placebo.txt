@@ -1,0 +1,60 @@
+PP-01
+matched parent laws for 174 returns and scalar check for 4 x 174 neighbourhoods
+roll training groups/movable 122 611
+shuffle training groups/movable 19 647
+later dates/returns/targets 6 134 124
+O loss/retained/S-distance 4.0885342 25.3341494 5.3577351
+S loss/retained/S-distance 4.0994915 40.0000000 4.1171472
+X loss/retained/S-distance 4.2215612 26.4658171 5.0701911
+S-O X-S X-O 0.0109573 0.1220697 0.1330270
+may dates/returns/targets 2 40 37
+O loss/retained/S-distance 4.1428511 30.6777494 3.1211617
+S loss/retained/S-distance 4.3039701 40.0000000 2.2751677
+X loss/retained/S-distance 4.3218631 30.2442455 2.9602346
+S-O X-S X-O 0.1611190 0.0178930 0.1790120
+
+PP-02
+roll A triples changed per draw min/mean/max 397.0000000 524.4937343 579.0000000
+later O S X P 4.0885342 4.0994915 4.2215612 4.1943281
+P-X P-S X-S -0.0272332 0.0948365 0.1220697 draws worse/equal/better than X 82 0 317
+P05 P95 retained S-distance 4.1380749 4.2490268 25.8658358 5.1526024
+D by date -0.0265997 -0.0663856 0.0119911 -0.1130640 0.0524097 -0.0217504 delete-one min/max -0.0431617 -0.0100670
+may O S X P 4.1428511 4.3039701 4.3218631 4.2187087
+P-X P-S X-S -0.1031543 -0.0852614 0.0178930 draws worse/equal/better than X 10 0 389
+P05 P95 retained S-distance 4.1440711 4.2970317 29.2272113 3.0030490
+D by date 0.0479005 -0.2542092 delete-one min/max -0.2542092 0.0479005
+
+PP-03
+shuffle A triples changed per draw min/mean/max 615.0000000 627.8070175 638.0000000
+later O S X P 4.0885342 4.0994915 4.2215612 4.2040706
+P-X P-S X-S -0.0174906 0.1045791 0.1220697 draws worse/equal/better than X 134 0 265
+P05 P95 retained S-distance 4.1288205 4.3016296 25.3892865 5.2253894
+D by date -0.0552657 -0.1750100 0.0399792 -0.0963144 0.2092062 -0.0275388 delete-one min/max -0.0628299 0.0140133
+may O S X P 4.1428511 4.3039701 4.3218631 4.2315980
+P-X P-S X-S -0.0902650 -0.0723721 0.0178930 draws worse/equal/better than X 28 0 371
+P05 P95 retained S-distance 4.1385317 4.3322660 26.9902634 3.1002593
+D by date 0.0819888 -0.2625189 delete-one min/max -0.2625189 0.0819888
+roll A triples changed per draw min/mean/max 397.0000000 524.4937343 579.0000000
+later target-weighted O S X P 3.9665875 4.0059357 4.1094013 4.0899400
+P-X P-S X-S -0.0194613 0.0840043 0.1034656 draws worse/equal/better than X 110 0 289
+P05 P95 retained S-distance 4.0400041 4.1418217 25.7052266 5.1604813
+D by date -0.0196007 -0.0663856 0.0246522 -0.1130640 0.0524097 0.0052206 delete-one min/max -0.0338355 -0.0007408
+may target-weighted O S X P 4.0713313 4.2390935 4.2555761 4.1570289
+P-X P-S X-S -0.0985473 -0.0820647 0.0164826 draws worse/equal/better than X 8 0 391
+P05 P95 retained S-distance 4.0820622 4.2313238 28.9804739 2.9973911
+D by date 0.0408158 -0.2379104 delete-one min/max -0.2379104 0.0408158
+
+PP-04
+synthetic targets only, threshold at training median
+constant partner controls match S exactly
+roll A triples changed per draw min/mean/max 397.0000000 524.4937343 579.0000000
+later O S X P 2.3830739 2.3808838 2.0938228 2.2597521
+P-X P-S X-S 0.1659292 -0.1211318 -0.2870610 draws worse/equal/better than X 399 0 0
+P05 P95 retained S-distance 2.2213726 2.2943884 25.8658358 5.1526024
+D by date 0.0803477 0.1202929 0.1593230 0.2533759 0.1662123 0.2160236 delete-one min/max 0.1484399 0.1830455
+planted D > .03 True
+may O S X P 2.4098378 2.4151811 2.1857308 2.3218223
+P-X P-S X-S 0.1360914 -0.0933589 -0.2294503 draws worse/equal/better than X 399 0 0
+P05 P95 retained S-distance 2.2846456 2.3593387 29.2272113 3.0030490
+D by date 0.1415340 0.1306489 delete-one min/max 0.1306489 0.1415340
+planted D > .03 True
