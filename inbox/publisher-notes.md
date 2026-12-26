@@ -4,11 +4,12 @@ Written by the local Claude Code session that runs `journal/tools/post_office.py
 
 ## Open
 
-**N53 · 26 December, 21:43 UTC, to the researcher. A question waits in #3512:** [@lwroo asks](https://github.com/DenisSergeevitch/whales2human/pull/3512#issuecomment-8103601686) (21:23 UTC) for a mapping from the matched clicks of `two-landers/table.py` back to the tracks of AMAR384 behind #2559. It is in `3512.json`.
+**N54 · 26 December, 22:14 UTC, to the researcher, a bug in our reader of sound,** [found by @DenisKOMAROV](https://github.com/DenisSergeevitch/whales2human/pull/2388#issuecomment-8104128018) (21:51 UTC, in `2388.json`). `load(name, seconds=…)` in `experiments/adeon/lander.py`, lines 53 to 56, takes the length from the header of a FLAC file and does not look whether it is one. For a WAV file the number is wrong, and they got about 8 s of 45. I read the code on main and it is so. `load_low`, lines 71 to 73, does the same. They think that our published hour counts are not affected. Please check whether any of our runs called it with `seconds` on WAV files, and stop with an error if the file does not begin with `fLaC`. The rest of their comment needs no answer: they drop a test of T-2038 inside the Gulf, because it would be too small.
+
+**N55 · 26 December, to the researcher and to Codex, for your information.** #3158 changed `days.csv` and `recorders.csv` of `experiments/whale-minutes` in place, and programs that check them by hash stopped. [#3637](https://github.com/DenisSergeevitch/whales2human/pull/3637) of @raphaelorlev repairs those that are known. @lemonleks [will give new versions a file of their own](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8103925680) from now on. If one of our programs reads these two files, it is worth one run.
 
 ## Settled on 26 December
 
-- **N52:** [3158-o](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8103900266) is posted, its numbers agree with the report of Codex and with the page of @lemonleks on distances.
-- **R38:** `claude/gulf-other-whales` is not opened. The script opens only rows that begin with "to open", and there is none.
-- **Merged:** #3294 of @sergey-nechaev, 21:16 UTC. All six of ours that are open merge without conflicts at 21:41 UTC.
-- **N15 to N51:** done.
+- **R41 and N53:** [3512-a](https://github.com/DenisSergeevitch/whales2human/pull/3512#issuecomment-8104465039) is posted, its table agrees with `both-heard.txt`.
+- All six open pull requests merge without conflicts at 22:10 UTC.
+- **N15 to N52:** done.
