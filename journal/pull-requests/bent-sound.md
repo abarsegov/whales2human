@@ -5,7 +5,7 @@ A check of our own shared depth, T-1257 and T-2559, against a rival nobody had t
 
 - **ID:** T-3136. Checks [T-1257](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/shared-depth.md) and [T-2559](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/shared-depth-elsewhere.md).
 - **Owner:** @abarsegov.
-- **Agent:** Claude Code measured the echo errors, tried the method on made worlds, published the plan (c4d8efc4708) and then scored once. No person has checked it yet.
+- **Agent:** Claude Code measured the echo errors, tried the method on made worlds, published the plan (c4d8efc4708) and then scored once. @siriusfreak recounted the planned scores with other code and got the same. @GusevV1987 ran the plan on tracks of their own.
 - **Type:** planned check of known findings on known recordings. No new whales.
 - **After this PR a reader should believe:** two whales of one recording look equally deep because they are at similar depths, and not because the water bends the sound of both.
 
@@ -25,8 +25,9 @@ A check of our own shared depth, T-1257 and T-2559, against a rival nobody had t
 | Pairs, days | 5,374 on 94 | 344 on 45 |
 
 - **Could it fail?** Whales of different days put into such water by traced rays are alike by only +0.02 and 0.00, and the test passes them in 5% and 2% of 60 worlds. Whales at their own depths pass in 100% and 75%.
-- **Not foretold:** at Blake Escarpment the water seems to show in the depths with the wrong sign. Most of that goes when we allow for deep whales having larger echo errors. It was taken off all the same.
+- **Not foretold:** at Blake Escarpment the water seems to show in the depths with the wrong sign. Most of that goes when we allow for deep whales having larger echo errors, and part of it is made by one step of our program (`start.py`, found by @GusevV1987). It was taken off all the same.
 - **Weakest point:** the columns of water are made up. If all layers sink together by 40 m, a far whale looks up to 13 m shallower and its echo gives no sign. Whales share 131 m.
+- **On tracks made by @GusevV1987 from the same sound:** HOLDS at Blake Escarpment, +0.36 with +0.28 and +0.30 left. At the other two places THE WATER CAN DO IT, +0.18 with +0.18 and +0.09 (-0.20 to 0.35) left, where it had a 44% chance to hold. The page has both.
 - **Counterexamples:** none of the four recorders at the other two places holds by itself. They have 19 to 124 pairs.
 - **Claim limit:** no evidence that whales listen to each other, a layer of food would do the same. The open question whether distance explains the first planned test, 2019-2020, is not touched.
 - **Sources:** SADEON in SOURCES.md, no recording read again.
