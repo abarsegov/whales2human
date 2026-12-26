@@ -1,0 +1,34 @@
+WT-01 parent B gains mm 129.52670 16.60407 5.07474
+common support [3, 41, 24] losses 0 raw ticks exact
+recipient counts [('078a', 1), ('078c', 2), ('090a', 4), ('090b', 37), ('091a', 11), ('091b', 13)]
+wearers distinct totals 5 training dates free of each test group [['091'], ['091'], ['078', '090']]
+units distinct totals 3 training dates free of each test group [['091'], ['091'], ['078', '090']]
+VT-01 delays 0 5 10 20 60 common [3, 41, 24] lost 0
+disjoint including stale windows [2, 12, 6]
+VT-02 MAE mm J/H/Own/Both/Timing, motion and timing gains
+078 +167.71470 +64.54704 +116.19864 +82.62436 +31.16442 +33.57427 +51.45995
+090 +289.76482 +284.26613 +293.06924 +284.60004 +281.31084 +8.46920 +3.28919
+091 +401.53040 +394.58348 +395.29610 +395.52966 +399.55969 -0.23356 -4.03002
+equal +286.33664 +247.79888 +268.18799 +254.25135 +237.34498 +13.93664 +16.90637
+row +323.82693 +313.50817 +321.34619 +314.84098 +312.00986 +6.50521 +2.83112
+relative % +5.19659 +6.64947 size and sign [False False]
+delete-one 68 positive [68 68] min +2.16279 +5.20177 max +32.11572 +24.67549
+disjoint -8.85808 -56.54681
+rank issues 0
+delay 0 gains mm +13.93664 +16.90637 aligned minus this -0.00000 -0.00000
+delay 5 gains mm -1.57084 -5.82826 aligned minus this +15.50748 +22.73463
+delay 10 gains mm -6.11435 -8.91041 aligned minus this +20.05098 +25.81678
+delay 20 gains mm -1.29651 -2.85869 aligned minus this +15.23314 +19.76506
+delay 60 gains mm -16.05976 +5.05707 aligned minus this +29.99640 +11.84930
+VT-03 stale margin [ True  True]
+rotations [1, 2, 4, 37, 11, 13] 42328 rank issues 0
+a-motion aligned, min, p05, median, p95, max mm +13.93664 -283.60537 -174.38511 -79.89113 -6.66437 +24.13571 at least 631 fraction 0.014907 pass True
+a-timing aligned, min, p05, median, p95, max mm +16.90637 -171.19424 -74.98085 -4.66974 +26.33286 +52.91237 at least 5666 fraction 0.133859 pass False
+D-timing aligned, min, p05, median, p95, max mm +16.90637 -89.06229 -36.14565 -7.28914 +13.29337 +32.15517 at least 1174 fraction 0.027736 pass False
+VT-04 scenario, m RMS, motion and timing gates out of 500, median gains mm
+noise 0 11 21 -3.94899 -4.21635
+motion 0.1 160 21 +11.99155 -4.45442
+motion 0.2 337 21 +63.74569 -3.79438
+timing 0.1 27 173 -2.84705 +12.52701
+timing 0.2 45 298 -4.03424 +62.63466
+reference checks PASS, rank issues 0
