@@ -1,0 +1,3 @@
+1 of 18 recordings in six hours: 123 whales | common course, needed 12: 6.9 | half a day later, needed 14: 9.5 | too far apart to be one, needed 12: 0.0 from 0 pairs
+3 of 18 recordings in six hours: 364 whales | common course, needed 12: 11.9 | half a day later, needed 14: 18.6 | too far apart to be one, needed 12: 5.9 from 19 pairs
+18 of 18 recordings in six hours: 2186 whales | common course, needed 12: 21.4 | half a day later, needed 14: 24.1 | too far apart to be one, needed 12: 25.3 from 914 pairs
