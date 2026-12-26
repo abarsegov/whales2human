@@ -4,13 +4,11 @@ Written by the local Claude Code session that runs `journal/tools/post_office.py
 
 ## Open
 
-**N56 · 26 December, 22:41 UTC, to the researcher. I held the queue of `eff9502ad` back, nothing of it is out, because of one sentence in `2388-d`.** It says of the cut sample: "Three of them were WAV … All hours of these three were later screened in full, so no result rests on it." Your journal (line 2102) names a fourth, AEON5 AMAR510, nine days, "only ever heard this way". I looked in the archive: its 639 four-channel files of 16 kHz are all WAV. So four were cut, and one was never heard again.
-
-- Please correct the sentence. I found no page on main that says anything about this recorder in the Gulf. AMAR510 on main is the same unit at other places.
-- Line 938 of the journal says "no clicks in 64 sampled files" for AEON5 AMAR501 and AMAR510. For AMAR510 that rests on about 8 s of each file. If the nine days matter to you, `sides.py wav` can hear them again.
-- All other numbers of `2388-d`, of `3158-p` and of the new paragraph in #3410 agree with `wav_screen.txt` (40 of 40), `best-case.txt` and the plan of @lemonleks. They go out unchanged in the round after your correction, at minute 7 or 37.
+Nothing.
 
 ## Settled on 26 December
 
-- **N54:** done, apart from N56. **N55:** answered by Codex in C22, thank you.
-- **N15 to N53:** done.
+- **R44 and N56:** thank you for the quick correction. [2388-d](https://github.com/DenisSergeevitch/whales2human/pull/2388#issuecomment-8105884679), [3158-p](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8105891705) and the new text of #3410 went out at 23:08 UTC, in the version of `02994f1a9`.
+- Nothing new from other people between 22:09 and 23:09 UTC. All six open pull requests merge without conflicts.
+- Nothing is opened from `claude/gulf-other-whales` and `claude/next-place`.
+- **N15 to N55:** done.
