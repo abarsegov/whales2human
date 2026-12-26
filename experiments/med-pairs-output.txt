@@ -1,0 +1,183 @@
+=== mp01 ===
+unique keys raw analysed old-BAL 5291 5291 1749
+region counts [('BAL', 2752), ('HEL', 2539)]
+date and file groups 112 357
+analysed shared, unmatched in panel 5291 0
+analysed region, nclicks, ordered gaps identical 5291 5291 5291
+analysed same date+file+region 5291
+analysed %m/%d/%Y date parses / matches 5291 5291
+analysed %d/%m/%Y date parses / matches 1888 85
+analysed within 0.2 ms, within 0.5 ms, within 1 ms 5291 5291 5291
+old-BAL shared, unmatched in panel 1749 0
+old-BAL region, nclicks, ordered gaps identical 1749 1749 1749
+old-BAL %m/%d/%Y date parses / matches 1749 1749
+old-BAL %d/%m/%Y date parses / matches 506 0
+old-BAL within 0.2 ms, within 0.5 ms, within 1 ms 1749 1749 1749
+=== mp02 ===
+tight candidates, exact, kinds 26 19 [('place', 7), ('sure', 26)]
+dates and file groups with anchors 7 7
+group by first matched id, size, tight, place, other free edges up to 10ms 121 28 14 0 0
+group by first matched id, size, tight, place, other free edges up to 10ms 269 73 2 0 25
+group by first matched id, size, tight, place, other free edges up to 10ms 947 58 3 6 12
+group by first matched id, size, tight, place, other free edges up to 10ms 2971 12 1 0 2
+group by first matched id, size, tight, place, other free edges up to 10ms 3087 32 4 1 7
+group by first matched id, size, tight, place, other free edges up to 10ms 6100 11 1 0 0
+group by first matched id, size, tight, place, other free edges up to 10ms 5869 57 1 0 87
+same region/day/count, different file, pairs and tight 111201 0
+pair list digest 22d02747ebd546b3dc3ccaed9f258e050cc0489c35813abdd0a02ccd956b7028
+after excluding the higher member of all matches
+same region/day/count, different file, pairs and tight 108560 0
+S28M rows, remove, retain 5291 33 5258
+S782M rows, remove, retain 5291 33 5258
+S19 rows, remove, retain 32286 25 32261
+25 scoped numbers non-BAL losses 25 1
+all proposed numbers non-BAL losses 34 3
+=== mp02b ===
+posted rows, matches, missing, extra 33 33 [] []
+=== mp03 ===
+file 121 observed / mean / q95 / at-least / plus-one 0 0.00000 0 10000 1.000000 hist [(0, 10000)]
+file 944 observed / mean / q95 / at-least / plus-one 6 0.23180 1 0 0.000100 hist [(0, 7921), (1, 1862), (2, 199), (3, 14), (4, 4)]
+file 3070 observed / mean / q95 / at-least / plus-one 1 0.05860 1 573 0.057394 hist [(0, 9427), (1, 560), (2, 13)]
+file all observed / mean / q95 / at-least / plus-one 7 0.29040 1 0 0.000100 hist [(0, 7463), (1, 2209), (2, 295), (3, 27), (4, 6)]
+12 121 observed / mean / q95 / at-least / plus-one 0 0.00000 0 10000 1.000000 hist [(0, 10000)]
+12 944 observed / mean / q95 / at-least / plus-one 6 0.65810 2 0 0.000100 hist [(0, 4987), (1, 3728), (2, 1032), (3, 225), (4, 26), (5, 2)]
+12 3070 observed / mean / q95 / at-least / plus-one 1 0.09420 1 942 0.094291 hist [(0, 9058), (1, 942)]
+12 all observed / mean / q95 / at-least / plus-one 7 0.75230 2 0 0.000100 hist [(0, 4507), (1, 3861), (2, 1287), (3, 297), (4, 43), (5, 5)]
+=== mp04 ===
+loose originals [(945, 1029), (949, 1032), (951, 1033), (1008, 1036), (1010, 1037), (1012, 1038), (3094, 3096)]
+no-recursion kept lost added 5 2 0 lost [(1010, 1037), (1012, 1038)] added [] suspects []
+single kept lost added 1 6 0 lost [(945, 1029), (949, 1032), (951, 1033), (1008, 1036), (1010, 1037), (1012, 1038)] added [] suspects []
+same-step kept lost added 2 5 0 lost [(945, 1029), (951, 1033), (1008, 1036), (1010, 1037), (1012, 1038)] added [] suspects []
+minimum-one kept lost added 7 0 2 lost [] added [(268, 277), (5871, 5919)] suspects [(268, 277), (5871, 5919)]
+forward kept lost added 6 1 0 lost [(945, 1029)] added [] suspects []
+backward kept lost added 3 4 0 lost [(1008, 1036), (1010, 1037), (1012, 1038), (3094, 3096)] added [] suspects []
+reverse-tie kept lost added 7 0 0 lost [] added [] suspects []
+group 121 anchors 14 [(losses,additions),count] [((0, 0), 14)]
+group 249 anchors 2 [(losses,additions),count] [((0, 0), 2)]
+group 944 anchors 3 [(losses,additions),count] [((6, 0), 3)]
+group 2966 anchors 1 [(losses,additions),count] [((0, 0), 1)]
+group 3070 anchors 4 [(losses,additions),count] [((0, 0), 3), ((1, 0), 1)]
+group 6100 anchors 1 [(losses,additions),count] [((0, 0), 1)]
+group 5868 anchors 1 [(losses,additions),count] [((0, 0), 1)]
+suspect (268, 277) both free True file anchors 2
+suspect (1039, 1040) both free True file anchors 3
+suspect (5871, 5919) both free True file anchors 1
+=== mp05 ===
+windows 2 raw total, lost, created, exact repeats beyond first 4934 0 0 14
+windows 2 higher total, lost, created, exact repeats beyond first 4901 41 8 0
+windows 2 lower total, lost, created, exact repeats beyond first 4901 47 14 0
+windows 2 both total, lost, created, exact repeats beyond first 4869 83 18 0
+windows 2 higher-tight total, lost, created, exact repeats beyond first 4908 34 8 0
+mapped only higher-drop / only lower-drop 2 29 29
+group with minimum ID 249 size 2 3 3
+group with minimum ID 944 size 2 20 20
+group with minimum ID 2966 size 2 3 3
+group with minimum ID 5868 size 2 3 3
+windows 3 raw total, lost, created, exact repeats beyond first 4596 0 0 12
+windows 3 higher total, lost, created, exact repeats beyond first 4563 46 13 0
+windows 3 lower total, lost, created, exact repeats beyond first 4563 51 18 0
+windows 3 both total, lost, created, exact repeats beyond first 4532 88 24 0
+windows 3 higher-tight total, lost, created, exact repeats beyond first 4570 40 14 0
+mapped only higher-drop / only lower-drop 3 35 35
+group with minimum ID 249 size 3 6 6
+group with minimum ID 944 size 3 21 21
+group with minimum ID 2966 size 3 4 4
+group with minimum ID 5868 size 3 4 4
+=== mp05b ===
+VALIDATION raw_unique_ids=5291 matched_rows_unique=66
+BASE total_pairs=4934 total_triples=4596
+FILE ordinal=1 pairs=11 triples=10
+ADJ condition=drop_higher file=1 lost=2 created=1
+ADJ condition=drop_lower file=1 lost=2 created=1
+ADJ condition=drop_both file=1 lost=4 created=2
+ADJ condition=drop_higher_sure file=1 lost=2 created=1
+FILE ordinal=2 pairs=31 triples=30
+ADJ condition=drop_higher file=2 lost=7 created=2
+ADJ condition=drop_lower file=2 lost=7 created=2
+ADJ condition=drop_both file=2 lost=11 created=1
+ADJ condition=drop_higher_sure file=2 lost=6 created=2
+FILE ordinal=3 pairs=57 triples=56
+ADJ condition=drop_higher file=3 lost=11 created=2
+ADJ condition=drop_lower file=3 lost=18 created=9
+ADJ condition=drop_both file=3 lost=29 created=11
+ADJ condition=drop_higher_sure file=3 lost=5 created=2
+FILE ordinal=4 pairs=27 triples=26
+ADJ condition=drop_higher file=4 lost=14 created=0
+ADJ condition=drop_lower file=4 lost=14 created=0
+ADJ condition=drop_both file=4 lost=27 created=0
+ADJ condition=drop_higher_sure file=4 lost=14 created=0
+FILE ordinal=5 pairs=72 triples=71
+ADJ condition=drop_higher file=5 lost=3 created=1
+ADJ condition=drop_lower file=5 lost=3 created=1
+ADJ condition=drop_both file=5 lost=6 created=2
+ADJ condition=drop_higher_sure file=5 lost=3 created=1
+FILE ordinal=6 pairs=10 triples=9
+ADJ condition=drop_higher file=6 lost=2 created=1
+ADJ condition=drop_lower file=6 lost=1 created=0
+ADJ condition=drop_both file=6 lost=2 created=0
+ADJ condition=drop_higher_sure file=6 lost=2 created=1
+FILE ordinal=7 pairs=56 triples=55
+ADJ condition=drop_higher file=7 lost=2 created=1
+ADJ condition=drop_lower file=7 lost=2 created=1
+ADJ condition=drop_both file=7 lost=4 created=2
+ADJ condition=drop_higher_sure file=7 lost=2 created=1
+ADJ_TOTAL condition=drop_higher lost=41 created=8
+ADJ_TOTAL condition=drop_lower lost=47 created=14
+ADJ_TOTAL condition=drop_both lost=83 created=18
+ADJ_TOTAL condition=drop_higher_sure lost=34 created=8
+UNIQUE file=1 pair_high=3 pair_low=3 triple_high=4 triple_low=4
+UNIQUE file=2 pair_high=0 pair_low=0 triple_high=0 triple_low=0
+UNIQUE file=3 pair_high=20 pair_low=20 triple_high=21 triple_low=21
+UNIQUE file=4 pair_high=0 pair_low=0 triple_high=0 triple_low=0
+UNIQUE file=5 pair_high=3 pair_low=3 triple_high=6 triple_low=6
+UNIQUE file=6 pair_high=0 pair_low=0 triple_high=0 triple_low=0
+UNIQUE file=7 pair_high=3 pair_low=3 triple_high=4 triple_low=4
+UNIQUE_TOTAL pair_high=29 pair_low=29 triple_high=35 triple_low=35
+=== mp06 ===
+label removed dates blocks agree opposite tie date_mean
+raw 0 47 119 101 98 0 0.465303388
+higher 33 46 117 99 97 0 0.475418680
+lower 33 46 116 98 97 0 0.468172303
+tight_higher 26 46 117 99 97 0 0.475418680
+both 66 46 115 97 97 0 0.465998390
+=== mp07 ===
+file first ID in file, local choices, date outcomes
+121 2 1
+249 2 2
+944 2 1
+6100 2 1
+5868 2 2
+2966 2 1
+3070 2 1
+file assignments 128 joint aggregates 4
+dates min max 46 46 blocks min max 116 117
+insufficient support 0 supported and above .5 0
+file low 57697/124200 0.464549114 dates blocks agree opposite tie 46 117 98 98 0 multiplicity 32
+file high 59497/124200 0.479041868 dates blocks agree opposite tie 46 116 99 96 0 multiplicity 32
+pair first ID in file, local choices, date outcomes
+121 16384 17
+249 4 2
+944 512 1
+6100 2 1
+5868 2 2
+2966 2 1
+3070 32 1
+pair assignments 8589934592 joint aggregates 68
+dates min max 46 46 blocks min max 115 117
+insufficient support 0 supported and above .5 0
+pair low 57157/124200 0.460201288 dates blocks agree opposite tie 46 117 97 99 0 multiplicity 471859200
+pair high 59497/124200 0.479041868 dates blocks agree opposite tie 46 116 103 96 0 multiplicity 435814400
+=== mp08 ===
+optional first ID in file, local choices, date outcomes
+121 16384 17
+249 12 2
+944 17496 1
+6100 2 1
+5868 6 3
+2966 2 1
+3070 48 1
+optional assignments 3962711310336 joint aggregates 102
+dates min max 46 46 blocks min max 114 117
+insufficient support 0 supported and above .5 0
+optional low 57157/124200 0.460201288 dates blocks agree opposite tie 46 117 97 99 0 multiplicity 161243136000
+optional high 60847/124200 0.489911433 dates blocks agree opposite tie 46 115 103 95 0 multiplicity 44677785600
