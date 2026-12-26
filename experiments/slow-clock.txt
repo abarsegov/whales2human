@@ -1,0 +1,16 @@
+forecasts / follow-up / slow / recordings / days 1909 1344 38 26 23
+slow forecasts [('AE22023-705', 6), ('HAT2018-381', 2), ('VAC2018-506', 1), ('VAC2018-510', 13), ('VAC2019-510', 16)]
+own only / neighbour only / both 7 14 17
+slow references / file-cutoff-track / unique file-track 57 47 42
+overlapping window pairs differing inside common span 0
+VP input, kept, training marks, later marks 42 39 1027 904
+days files tracks passing, maximum later fraction 21 23 39 0 0.300000
+weighted pass, mark fraction, tick fraction, minus, plus
+all 0.000000 0.055230 0.043941 0.055385 0.055605
+omitting each date, min max 0.000000 0.000000
+Virginia 35 0.000000 0.051204 0.039011 0.054757 0.060615
+26May 7 0.000000 0.035947 0.026910 0.063508 0.035628
+omit26May 32 0.000000 0.056195 0.044793 0.054979 0.056604
+shuffled panels median min max 0.000000 0.000000 0.000000
+planted panels median min max 1.000000 0.952381 1.000000
+periodic timing common False
