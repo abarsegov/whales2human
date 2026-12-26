@@ -1,0 +1,15 @@
+855 whales in 661 recordings, 153 station-days
+  all pairs                          +0.09  95% [-0.11, +0.40]  113 pairs, 32 station-days, 17 of them above 0
+  strangers                          +0.05  95% below +0.24, p 0.3648
+  hat                                +0.96  95% [+0.76, +1.00]  6 pairs, 5 station-days, 4 of them above 0
+    without hat                      +0.05  95% [-0.15, +0.33]  107 pairs, 27 station-days, 13 of them above 0
+  jax                                +0.99  95% [-1.00, +1.00]  9 pairs, 3 station-days, 2 of them above 0
+    without jax                      +0.01  95% [-0.17, +0.28]  104 pairs, 29 station-days, 15 of them above 0
+  vac                                -0.04  95% [-0.25, +0.20]  98 pairs, 24 station-days, 11 of them above 0
+    without vac                      +0.98  95% [+0.91, +1.00]  15 pairs, 8 station-days, 6 of them above 0
+  plain product, same side           +0.00  95% [-0.21, +0.23]  70 pairs, 26 station-days
+  plain product, across              +0.08  95% [-0.50, +0.36]  27 pairs, 13 station-days
+  plain product, opposite sides      -0.17  95% [-0.82, +0.73]  16 pairs, 8 station-days
+  without the two heaviest days      +0.16  95% [-0.17, +0.50]  71 pairs, 30 station-days, 16 of them above 0
+  days in a row as one               +0.09  95% [-0.14, +0.55]  24 encounters
+  vertical wrong by 10 degrees, six ways: +nan +nan +nan +nan +nan +nan
