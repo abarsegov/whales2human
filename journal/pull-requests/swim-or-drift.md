@@ -1,9 +1,9 @@
-<!-- Title: [NEW] Neither the water alone nor a line of the sea floor gives hunting whales their common course (two planned tests) -->
+<!-- Title: [T-3173] Neither the water alone nor a line of the sea floor gives hunting whales their common course (two planned tests) -->
 Takes away two rivals of the shared course by the movements of the whales themselves: a current, and a line of the sea floor that they follow this way or that. It needs no other pull request to be merged first.
 
 ## One claim
 
-- **ID:** new. About [T-1254](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/shared-course.md) and [T-1522](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/group-keeps-course.md).
+- **ID:** T-3173. About [T-1254](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/shared-course.md) and [T-1522](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/group-keeps-course.md).
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code chose the method on 2018-2019, tried it on made-up whales, published the plans (1ec214117de and 9607e5ecd55), scored each once and then tried to break the results. No person has checked it yet.
 - **Type:** two planned tests on known recordings. Neither the speed on the common way nor a common line had been looked at in the seasons of the test.
