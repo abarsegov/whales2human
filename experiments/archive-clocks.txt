@@ -1,0 +1,13 @@
+CT-01 native and UTC keys
+241a buzz rows 448 range and last-first us 10.251999 -1.192093
+241a minute rows 1257 range and last-first us 0.000000 0.000000
+241a all event minus minute offset range, ms 40.621758 40.632010
+241a used unique missing duplicate depth-missing depth-conflict spacing-break 675 0 675 0 0 0 0
+241b buzz rows 388 range and last-first us 10.013580 4.529953
+241b used unique missing duplicate depth-missing depth-conflict spacing-break 675 0 675 0 0 0 0
+valid for elapsed comparison False
+CT-02 nominal scoring
+UTC 241a altered flags, changed memberships all/relevant 0 0 0 of 10
+UTC 241b altered flags, changed memberships all/relevant 0 0 0 of 11
+UTC singles 556 241 C-F, means H-F C-F +0.009393173 +0.019960698 +0.009462888 wins 3
+independent forecast checks PASS
