@@ -1,0 +1,18 @@
+cut 90 pairs/recordings/days/encounters 354 271 128 50 observed 0.327115
+period fitted-rms variance-share mean inside 2 0.06159 0.010536 0.112292 True
+period fitted-rms variance-share mean inside 4 0.17594 0.085982 0.676412 True
+period fitted-rms variance-share mean inside 8 0.44641 0.553559 2.596427 False
+period fitted-rms variance-share mean inside 16 0.5571 0.862099 3.260559 False
+period fitted-rms variance-share mean inside 32 0.58896 0.963529 3.422228 False
+cut 45 pairs/recordings/days/encounters 267 215 114 46 observed 0.370259
+period fitted-rms variance-share mean inside 2 0.06095 0.010318 0.107789 True
+period fitted-rms variance-share mean inside 4 0.17415 0.084243 0.67323 True
+period fitted-rms variance-share mean inside 8 0.44412 0.547889 2.668261 False
+period fitted-rms variance-share mean inside 16 0.55626 0.859522 3.357212 False
+period fitted-rms variance-share mean inside 32 0.58873 0.962783 3.523961 False
+cut 30 pairs/recordings/days/encounters 180 148 85 34 observed 0.59692
+period fitted-rms variance-share mean inside 2 0.06057 0.010189 0.104996 True
+period fitted-rms variance-share mean inside 4 0.17323 0.083361 0.653303 True
+period fitted-rms variance-share mean inside 8 0.44239 0.543624 2.649896 False
+period fitted-rms variance-share mean inside 16 0.55562 0.857541 3.360061 False
+period fitted-rms variance-share mean inside 32 0.58855 0.962208 3.532414 False

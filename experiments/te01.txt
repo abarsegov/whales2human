@@ -1,0 +1,12 @@
+cut 90 pairs/recordings/days/encounters 354 271 128 50 observed 0.327115
+Gaussian .10 .20 .40 .60 0.31860 0.98393 2.37423 3.47554
+quadrature max absolute discrepancy 3e-07
+widened agreement, inverted rate 0.91 0.18974
+cut 45 pairs/recordings/days/encounters 267 215 114 46 observed 0.370259
+Gaussian .10 .20 .40 .60 0.32896 1.02012 2.45773 3.57884
+quadrature max absolute discrepancy 3.1e-07
+widened agreement, inverted rate 1.13 0.21457
+cut 30 pairs/recordings/days/encounters 180 148 85 34 observed 0.59692
+Gaussian .10 .20 .40 .60 0.31560 1.00147 2.44778 3.58918
+quadrature max absolute discrepancy 3.1e-07
+widened agreement, inverted rate 1.47 0.26212

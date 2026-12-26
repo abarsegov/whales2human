@@ -1,0 +1,30 @@
+cut 90 pairs/recordings/days/encounters 354 271 128 50 observed 0.327115
+single-pair recordings and weight 218 0.72347
+rms fraction mean inside 0.2 0.0 0.983926 False
+rms fraction mean inside 0.2 0.25 0.721937 True
+rms fraction mean inside 0.2 0.5 0.459948 True
+rms fraction mean inside 0.2 1.0 -0.06403 True
+rms fraction mean inside 0.3 0.0 1.705662 False
+rms fraction mean inside 0.3 0.25 1.487079 False
+rms fraction mean inside 0.3 0.5 1.268497 False
+rms fraction mean inside 0.3 1.0 0.831331 True
+cut 45 pairs/recordings/days/encounters 267 215 114 46 observed 0.370259
+single-pair recordings and weight 182 0.77806
+rms fraction mean inside 0.2 0.0 1.02012 True
+rms fraction mean inside 0.2 0.25 0.746759 True
+rms fraction mean inside 0.2 0.5 0.473398 True
+rms fraction mean inside 0.2 1.0 -0.073324 True
+rms fraction mean inside 0.3 0.0 1.768967 False
+rms fraction mean inside 0.3 0.25 1.541341 False
+rms fraction mean inside 0.3 0.5 1.313716 False
+rms fraction mean inside 0.3 1.0 0.858465 True
+cut 30 pairs/recordings/days/encounters 180 148 85 34 observed 0.59692
+single-pair recordings and weight 128 0.80144
+rms fraction mean inside 0.2 0.0 1.001465 True
+rms fraction mean inside 0.2 0.25 0.731855 True
+rms fraction mean inside 0.2 0.5 0.462244 True
+rms fraction mean inside 0.2 1.0 -0.076978 True
+rms fraction mean inside 0.3 0.0 1.751426 False
+rms fraction mean inside 0.3 0.25 1.525635 False
+rms fraction mean inside 0.3 0.5 1.299844 True
+rms fraction mean inside 0.3 1.0 0.848263 True

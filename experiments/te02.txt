@@ -1,0 +1,15 @@
+cut 90 pairs/recordings/days/encounters 354 271 128 50 observed 0.327115
+duty speed rms mean inside 1.0 0.4 0.4 3.295841 False
+duty speed rms mean inside 0.25 0.8 0.4 1.553904 False
+duty speed rms mean inside 0.1 1.26491 0.4 0.771843 True
+duty speed rms mean inside 0.05 1.78885 0.4 0.422486 True
+cut 45 pairs/recordings/days/encounters 267 215 114 46 observed 0.370259
+duty speed rms mean inside 1.0 0.4 0.4 3.433518 False
+duty speed rms mean inside 0.25 0.8 0.4 1.596759 False
+duty speed rms mean inside 0.1 1.26491 0.4 0.782478 True
+duty speed rms mean inside 0.05 1.78885 0.4 0.424861 True
+cut 30 pairs/recordings/days/encounters 180 148 85 34 observed 0.59692
+duty speed rms mean inside 1.0 0.4 0.4 3.385866 False
+duty speed rms mean inside 0.25 0.8 0.4 1.615313 False
+duty speed rms mean inside 0.1 1.26491 0.4 0.794521 True
+duty speed rms mean inside 0.05 1.78885 0.4 0.429097 True
