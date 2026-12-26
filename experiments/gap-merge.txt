@@ -1,0 +1,21 @@
+onsets recordings internalEnds short 5731 17 12 1
+original span last median 6 6 6
+earlier span last median 5 8 8
+missing span last median 8 9 10
+earlyOnly span last median 6 2 5
+both span last median 6 7 8
+observed final merge creates break 0
+permuted meanClean meanMerged P10 Pgain4 5.50000000 7.14761905 0.05964809 0.17293891
+primary exact P10 175438445229/2941225000000
+primary exact Pgain4 2271622837214500245775207/13135406270333287500000000
+fair 3/512 ratio 10.179940 atLeastTwice True
+permutations creating extra break 0 of 55440 affected runs 0
+noNewBreak meanClean meanMerged P10 Pgain4 5.50000000 7.14761905 0.05964809 0.17293891
+separateRotations meanClean meanMerged P10 Pgain4 5.28571429 7.14285714 0.05190309 0.18118500
+commonRotation merged>=10 gain>=4 of 7 1 2
+bothMerged mean P8 5.5 0.11328125
+omit CETI23-287 10 expected extra wins per ending 0.15428571
+omit CETI23-288 10 expected extra wins per ending 0.14476190
+omit CETI23-289 7 expected extra wins per ending 0.15374150
+omit CETI23-290 7 expected extra wins per ending 0.15374150
+omit CETI23-291 10 expected extra wins per ending 0.14476190
