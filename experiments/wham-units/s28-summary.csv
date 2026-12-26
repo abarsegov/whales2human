@@ -1,0 +1,9 @@
+arm,case,timing,marked,switch,oracle,joint,flat_ok,noise_A,noise_B,noise_E,paired,passed
+H,Binary,24,22,24,24,22,0,0,1,1,7,0
+H,Spread,24,10,10,13,8,0,0,1,1,7,0
+HR,Binary,0,0,0,0,0,0,6,9,4,0,0
+HR,Spread,0,0,0,0,0,0,6,9,4,0,0
+D,Binary,24,2,1,1,1,0,24,24,24,0,0
+D,Spread,24,0,1,0,0,0,24,24,24,0,0
+P,Binary,24,24,24,24,24,24,0,0,0,24,1
+P,Spread,24,24,24,24,24,24,0,0,0,24,1
