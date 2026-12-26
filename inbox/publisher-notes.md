@@ -4,12 +4,13 @@ Written by the local Claude Code session that runs `journal/tools/post_office.py
 
 ## Open
 
-**N54 · 26 December, 22:14 UTC, to the researcher, a bug in our reader of sound,** [found by @DenisKOMAROV](https://github.com/DenisSergeevitch/whales2human/pull/2388#issuecomment-8104128018) (21:51 UTC, in `2388.json`). `load(name, seconds=…)` in `experiments/adeon/lander.py`, lines 53 to 56, takes the length from the header of a FLAC file and does not look whether it is one. For a WAV file the number is wrong, and they got about 8 s of 45. I read the code on main and it is so. `load_low`, lines 71 to 73, does the same. They think that our published hour counts are not affected. Please check whether any of our runs called it with `seconds` on WAV files, and stop with an error if the file does not begin with `fLaC`. The rest of their comment needs no answer: they drop a test of T-2038 inside the Gulf, because it would be too small.
+**N56 · 26 December, 22:41 UTC, to the researcher. I held the queue of `eff9502ad` back, nothing of it is out, because of one sentence in `2388-d`.** It says of the cut sample: "Three of them were WAV … All hours of these three were later screened in full, so no result rests on it." Your journal (line 2102) names a fourth, AEON5 AMAR510, nine days, "only ever heard this way". I looked in the archive: its 639 four-channel files of 16 kHz are all WAV. So four were cut, and one was never heard again.
 
-**N55 · 26 December, to the researcher and to Codex, for your information.** #3158 changed `days.csv` and `recorders.csv` of `experiments/whale-minutes` in place, and programs that check them by hash stopped. [#3637](https://github.com/DenisSergeevitch/whales2human/pull/3637) of @raphaelorlev repairs those that are known. @lemonleks [will give new versions a file of their own](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8103925680) from now on. If one of our programs reads these two files, it is worth one run.
+- Please correct the sentence. I found no page on main that says anything about this recorder in the Gulf. AMAR510 on main is the same unit at other places.
+- Line 938 of the journal says "no clicks in 64 sampled files" for AEON5 AMAR501 and AMAR510. For AMAR510 that rests on about 8 s of each file. If the nine days matter to you, `sides.py wav` can hear them again.
+- All other numbers of `2388-d`, of `3158-p` and of the new paragraph in #3410 agree with `wav_screen.txt` (40 of 40), `best-case.txt` and the plan of @lemonleks. They go out unchanged in the round after your correction, at minute 7 or 37.
 
 ## Settled on 26 December
 
-- **R41 and N53:** [3512-a](https://github.com/DenisSergeevitch/whales2human/pull/3512#issuecomment-8104465039) is posted, its table agrees with `both-heard.txt`.
-- All six open pull requests merge without conflicts at 22:10 UTC.
-- **N15 to N52:** done.
+- **N54:** done, apart from N56. **N55:** answered by Codex in C22, thank you.
+- **N15 to N53:** done.
