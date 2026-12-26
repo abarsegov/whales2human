@@ -1,0 +1,13 @@
+events / listeners / nights 2290 617 5
+original dB +0.2396754
+conflicting pairs / affected events / maximum retained 3412 1964 974
+maximum / number of selections / unscorable fraction 974 4778361753869217471355451433141682372214029682249732757252712684752096930724374126018040449334144916018633665867955714106811343817603495161429986352143731363794233335163457352905312313976848365125632000000000000000000000000000000000000 0
+uniform contrast / shift dB +0.1499720 -0.0897034 abs shift >= 0.20 False sign reversal False
+earliest / latest dB +0.2805545 +0.3140203
+strict >50s size / contrast / unscorable fraction 974 +0.1515261 0
+drop a night, max / original / uniform / shift / unscorable fraction 672 +0.0587599 +0.1960601 +0.1373002 0
+drop a night, max / original / uniform / shift / unscorable fraction 523 +0.2522277 -0.1757699 -0.4279975 0
+drop a night, max / original / uniform / shift / unscorable fraction 763 +0.3839091 +0.3100486 -0.0738605 0
+drop a night, max / original / uniform / shift / unscorable fraction 970 +0.2655630 +0.1801704 -0.0853927 0
+drop a night, max / original / uniform / shift / unscorable fraction 968 +0.2298306 +0.1339827 -0.0958479 0
+paired shift range dB -0.4279975 +0.1373002
