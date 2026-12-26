@@ -1,0 +1,46 @@
+"""S36. Lock the unchanged S34 Full Conditional rule on every track."""
+import sys,time,json
+from pathlib import Path
+import numpy as np
+ROOT=Path(__file__).resolve().parent
+sys.path.insert(0,str(ROOT))
+from s36_select import ARMS,VIEWS,WINDOWS,spans,TRACKS,LOCK,sha,code
+from s34_propose import choose,read,save
+PROP=ROOT/'s36-proposals.csv'
+PROPOSED=ROOT/'s36-proposed.json'
+
+
+def conditional(signs):
+    _,c=choose(signs)
+    assert c['rule']=='Conditional'
+    return c
+
+
+def main():
+    if not __debug__:
+        raise RuntimeError('Assertions required')
+    start=time.process_time()
+    assert code('s34_propose.py')=='d73ceca4f4d8de6b7b9d8b48051fb6fdc3bd466e75d00ab4ba68d683f1a3c624'
+    lock=json.loads(LOCK.read_text())
+    assert sha(TRACKS)==lock['predictions'] and code('s36_select.py')==lock['script']
+    with np.load(TRACKS,allow_pickle=False) as z:
+        keys=list(zip(z['draw'],z['case'],z['view']))
+        scores=z['pred'][:,:,:,1]
+        masks=z['keep'].astype(bool)
+        assert tuple(z['arms'])==ARMS
+    tasks=[]
+    for i,(d,c,v) in enumerate(keys):
+        for a,arm in enumerate(ARMS):
+            x=np.where(scores[i,a,masks[i,a]]>=0,1,-1)
+            tasks.append((dict(draw=d,case=c,arm=arm,view=v,window='Full'),x))
+    rows=[dict(**meta,**conditional(x)) for meta,x in sorted(tasks,key=lambda x:len(x[1]))]
+    assert len(rows)==3840
+    save(PROP,rows)
+    with PROPOSED.open('x') as f:
+        json.dump(dict(lock=sha(LOCK),proposals=sha(PROP),code=code('s36_propose.py'),
+                       counter=code('s34_propose.py'),cpu=time.process_time()-start),f,indent=2)
+    print('Sealed 3840 Conditional searches',sha(PROPOSED))
+
+
+if __name__=='__main__':
+    main()
