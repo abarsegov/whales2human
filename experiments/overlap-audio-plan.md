@@ -1,0 +1,11 @@
+# OO-07 · Do the three overlapping triples have separate acoustic support?
+
+Post hoc after [OO-06](overlap-role.txt), 26 December 2026 UTC. Closest reference [#3483](https://github.com/DenisSergeevitch/whales2human/pull/3483). Same reused sw140b_Coda_25 worksheet and matching mono FLAC in [S04](../SOURCES.md#s04-may-recordings), one recorder on 20 May 2018. No audio or waits released. Prior analyses used this audio and the labels. No independent replication, time alignment to other sensors or source assignment. No propagation inference. Check the two digests and 60 kHz mono sampling. Use worksheet seconds on the clip clock, rounding to nearest sample. Do not optimize delay or detection settings.
+
+For each of the three previously selected A-B-A triples check five marks needed to establish the unusual ordering. They are the first clicks of each of the three codas, the last click of the first A and the last click of B. For a conservative positive screen require all five satisfy all of the following.
+
+1. In the waveform after a zero-phase fourth-order Butterworth 2–20 kHz bandpass, the maximum mean square of a 0.4 ms window centered within ±1 ms of the mark exceeds the median mean square of adjacent 0.4 ms windows by at least 10 dB. Use 10–50 ms before and after for background, omitting any window centered within 3 ms of any worksheet click, require ≥25 left. No peak shifting across marks.
+2. No other annotated click anywhere on the sheet within 5 ms of that mark. Also report the 1 ms version. Retain weak, colliding and unassessable endpoints in the denominator. Require order to survive ±1 ms independent per mark for the three starts and for both ends relative to the third start.
+3. Repeat at pseudo-marks ±20 and ±40 ms from the five, retaining only controls with no annotation within 5 ms. These are nearby background checks, not noise-free samples. Run a second calculation of the bandpassed energy ratios with explicit sample windows at the five real marks. Also count how many full rows have at least three marks passing levels and 5 ms separation.
+
+Even a pass demonstrates only isolated energy near the required annotation times. A nearby echo, an unmarked source, or the wrong assignment remains possible. No recording-based claim that a single whale made two overlapping codas. No new fitted model, exclusion or vote.
