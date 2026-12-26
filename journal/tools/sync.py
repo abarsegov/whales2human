@@ -25,17 +25,17 @@ import settle  # noqa: E402
 
 MAIN = "https://github.com/DenisSergeevitch/whales2human"
 # branch: (pull request, branches it builds on)
-BRANCHES = {                                                                # merged and taken out: #1254 to #1257, #1522, #1523, #1613, #1614, #1782, #1977, #1978, #2038, #2069, #2097, #2122, #2135, #1976, #1979, #2558, #2559, #2560, #2564, #2666, #2719, #2158, #2272, #2311, #2788, #2022, #2150, #2310, #2388, #2787, #2859, #2868, #2389, #2700, #2967
+BRANCHES = {                                                                # merged and taken out: #1254 to #1257, #1522, #1523, #1613, #1614, #1782, #1977, #1978, #2038, #2069, #2097, #2122, #2135, #1976, #1979, #2558, #2559, #2560, #2564, #2666, #2719, #2158, #2272, #2311, #2788, #2022, #2150, #2310, #2388, #2787, #2859, #2868, #2389, #2700, #2967, #2969
     "claude/pace-by-day": (2273, None),
     "claude/who-leads": (2325, "claude/pace-by-day"),
     "claude/forecast-table": (2331, "claude/who-leads"),
     "claude/lander-moved": (2968, None),
-    "claude/interval-width": (2969, None),
     "claude/hour-of-the-place": (3007, None),
     "claude/bent-sound": (3136, None),
     "claude/whole-velocity": (3166, None),
     "claude/swim-or-drift": (3173, None),
     "claude/newcomer-course": (3175, None),
+    "claude/gulf-water": (0, None),
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")
@@ -156,7 +156,7 @@ def twice(where, ref):
 
 def merge(where, ref, message):
     bases = git(where, "merge-base", "--all", "HEAD", ref).stdout.split()
-    git(where, "-c", "merge.conflictStyle=diff3", "merge", "--no-commit", "--no-ff", ref, check=False)
+    git(where, "-c", "merge.conflictStyle=diff3", "-c", "merge.renames=false", "merge", "--no-commit", "--no-ff", ref, check=False)
     trouble = []
     for f in git(where, "diff", "--name-only", "--diff-filter=U").stdout.split():
         if not settle.rebuild(where, f, ref):

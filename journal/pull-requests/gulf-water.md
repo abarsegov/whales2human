@@ -1,0 +1,64 @@
+<!-- Title: [NEW] Whales at the entrance to the Gulf of Maine go with the tide. Further in, water alone does not make them swim alike (two planned tests held) -->
+Water carries all whales alike. That is the oldest objection to every "whales swim the same way" in this repository, [T-2233](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/gulf-course.md) among them. This asks how much the water does in the Gulf of Maine. It needs no other pull request to be merged first.
+
+## One claim
+
+- **ID:** [NEW]. Qualifies [T-2233](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/gulf-course.md), course inside the Gulf of Maine.
+- **Owner:** @abarsegov. Norths of the recorders by @lemonleks.
+- **Agent:** Claude Code wrote both plans and made them public, scored each once, then tried to break the results.
+- **Type:** two planned tests on known recordings of whales. No new whales.
+- **After this PR a reader should believe:** at the entrance to the Gulf the water, or whales that go along with it, makes a part of the common course. Further in, the water of an ocean model is not enough to make it.
+
+**One row of the README is new, one changes.** The row on the course inside the Gulf said that other currents are not excluded. It now says that those of a model are too slow. The progress bar is unchanged.
+
+## Evidence
+
+**1. At the entrance: with the tide or against it?** The recorders have no compass. From the whales and a model of the tide we foretold where north lies at three of them if whales go with the stream (651977f565b, 26 December 2026, 11:36 UTC). Ships that @lemonleks heard then gave the norths.
+
+| Recorder | Whales | Foretold | 95% | By ships | Apart |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 2022 | 2,203 | 249° | ± 36 | 232° | 17° |
+| 2023 | 2,123 | 310° | ± 28 | 327° | 17° |
+| 2024 | 1,436 | 243° | ± 50 | 233° | 11° |
+
+Mean cosine +0.97. The limit was +0.80, which three norths at random reach in 2.5%.
+
+**@lemonleks asked the same at the same time** in [#3356](https://github.com/DenisSergeevitch/whales2human/pull/3356), with an older plan (11:04 UTC), other tracks, another rule and the same answer. The ships are the same, so for north the two are one measurement. Two of the three norths stood in their public branch 16 minutes before our plan. We had not seen it, and only our word stands for this.
+
+**2. Inside the Gulf: is water alone enough?** ([plan](https://github.com/abarsegov/whales2human/blob/claude/gulf-water/experiments/gulf-water/plan.md) c8be1ff30e4, 11:52 UTC, before any current of the model was put to the whales.) Whales of different days are not alike. We let one and the same water of NOAA's model carry both, and counted how often they are as much alike as the 472 real pairs, +0.30.
+
+| Water | As much alike as real pairs | Limit |
+| --- | ---: | ---: |
+| Model, mean of 100 to 200 m | 0.0% | 5% |
+| The same, 1.5 times as strong | 0.1% | 5% |
+| Model, strongest level below 50 m | 0.0% | 5% |
+| The same, 1.5 times as strong | 1.4% | 5% |
+
+**Tried to break it, after the score:**
+
+- For made-up whales with known distances the method gives the water two to three times too much, so it errs on the side of the water.
+- One current for a whole run of dates: 0.0, 0.4, 0.0 and 2.5%.
+- **The planned test does not count the error of the real likeness.** With the whales drawn again too it is 1.1 and 1.9%, and at 1.5 times the strength 3.9 and **8.4%**. All pairs come from 53 runs of dates that weigh as much as 10 of one size.
+- **At one place, 85 km inside, nothing is decided:** 3.1 and 8.5%, and 29.5% at 1.5 times the strongest level. The result rests on Jordan Basin, 363 of 472 pairs.
+
+**Data:** our published bearings of #2022, #2233 and #2388, no recording read again. Currents of [S-GOMOFS](https://github.com/DenisSergeevitch/whales2human/blob/main/SOURCES.md#s-gomofs-tides-in-the-gulf-of-maine), 734 files of 2025, single numbers. Our table of them is included.
+
+**Commands** (Python 3.11, numpy), in `experiments/gulf-water`:
+
+- `python3 north.py score 2022:231.9:-1 2023:326.8:-1 2024:232.8:-1`, expect `MEAN COSINE +0.97, limit 0.797: CARRIED BY THE TIDE`
+- `python3 carry.py score currents.csv.gz`, four minutes, expect `WATER ALONE DOES NOT MAKE IT`
+
+**Claim limit.** With the tide need not mean carried: whales that swim along with it look the same. The currents are a model of 2025 that nobody has checked against measurements inside the Gulf. Water can be a part of the common course there. A recorder that turns a little ([#3175](https://github.com/DenisSergeevitch/whales2human/pull/3175)), food and whales that follow each other all stay open. No whale is shown to listen.
+
+## Before requesting review
+
+- [x] I linked this PR and its owner in LOG.md and updated the open track.
+- [x] I added a dated entry in DISCOVERY_REVIEWS.md with this PR link and what changed or “No discovery changed.”
+- [x] I checked the README discovery table and edited it only if a finding changed.
+- [x] I updated the SOURCES.md use log and checked researcher credit, even for reused inputs.
+- [x] I kept earlier results and linked any correction or failed theory.
+- [x] I checked that no private, sensitive or unlicensed files are in the diff.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv
