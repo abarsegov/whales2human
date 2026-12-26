@@ -34,7 +34,7 @@ One sentence is added to the README row of the shared course. The progress bar i
 | Planned (427a5c14943) | Score | Widened 95% | By the rule |
 | --- | ---: | ---: | --- |
 | Hatteras, Virginia, Jacksonville and Wilmington, same hour | +0.051 | -0.041 to 0.150 | undecided |
-| Cape Hatteras alone, any hour: a current that is the same every year | +0.005 | -0.049 to 0.116 | not the main cause, but it hangs on all four deployments |
+| Cape Hatteras alone, any hour: a current that is the same every year | +0.005 | -0.049 to 0.116 | not the main cause, but it hangs on three of the four deployments |
 
 The limit was 0.125. Without `HAT2017-509`, `HAT2018-381` or `HAT2019-378` the upper end of the second line is 0.143, 0.163 or 0.153, which would be undecided. So it is a hint against a steady current and no answer. A current of some hours or days is not touched.
 
@@ -54,7 +54,8 @@ The limit was 0.125. Without `HAT2017-509`, `HAT2018-381` or `HAT2019-378` the u
 - **Weakest point:** the pairs scored +0.17 and not the published +0.28, since the drift comes from whole tracks and only pairs with a stranger count. At that size the test finds 44%. We could have seen this before the score.
 - **Not excluded:** a habit that changes from week to week, and at the entrance the tide. @solucas1 recounted all planned numbers here and showed that the hour of the clock does not take out a lunar tide. Our split agrees with theirs: against strangers in the same tide the difference at the entrance is +0.10 (-0.06 to +0.27). Added to the page after the score.
 - **Also in this PR:** @GusevV1987 counted the tables of #2388 again from the sound after its merge, pace +0.31 (0.08 to 0.52) and course +0.21 (0.07 to 0.34) on all their pairs, with bearings that agree at AMAR504 and only in part at AMAR696. `discoveries/gulf-second-look.md` says so now.
-- **Sources:** S-AEON and SADEON in SOURCES.md. Published tables of tracks only.
+- **Also on the page of T-1976 (Hatteras):** what passing ships say about a recorder that turns, from #3294 by @sergey-nechaev, with our own recount. Unlikely in the season of its test, possible in the two later ones.
+- **Sources:** S-AEON and SADEON in SOURCES.md. Published tables of tracks only, and `stretches.csv` of #3294, not copied.
 - **Replay:** `python3 years.py score`, `python3 elsewhere.py score` and `python3 hour.py score inside,south` in `experiments/place-hour`, one minute each, numpy.
 
 ## Before requesting review
