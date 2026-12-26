@@ -20,6 +20,8 @@ One common rule screens each candidate separately. Exactly one pass gives a decl
 
 A passing rival anywhere on the panel can become the sole survivor of a deletion. Thus safety against arbitrary deletions requires every rival to fail. A reference must be lost if a rival in **any** sequence is at least as good on all permitted coordinates. Conversely one can accept every remaining reference and every candidate at least as good as one of them. This common monotone rule accepts no rival. Equality is included.
 
+An [independent SQL check](range_relational.py) compares each reference with the entire rival pool. A first scratch check incorrectly used separate rival pools by sequence. That would permit a different rule for each sequence. It was discarded. The common-rule SQL counts match the enumeration below.
+
 The code also takes all unions forced by subsets of the references and checks this count. For the minimum number of vulnerable sequences with half correct and no intact mistakes, a wrong singleton in a forced set must be joined by another pass in its sequence. We branch over all such additions. A vulnerable sequence has at least one passing rival. After just the reference disappears, a unique substitute requires exactly one passing rival.
 
 ## Stress checks
@@ -41,6 +43,7 @@ git fetch --no-tags https://github.com/alitsvin/whales2human.git "$base"
 git -c core.autocrlf=false archive "$base" experiments/id-rangecandidates.csv experiments/id-rangedecisions.csv | tar -x -C "$D"
 python -I -B experiments/range_ceiling.py "$D/experiments" > "$D/rc.txt"
 diff -u experiments/range-ceiling.txt "$D/rc.txt"
+python -I -B experiments/range_relational.py "$D/experiments"  # expect 4, 6, 9, 4
 ```
 
 Credit NAVSEA Newport and AUTEC for [SMONACO](https://github.com/alitsvin/whales2human/blob/655e5db5726169320f8f346bb73964779f2d258c/SOURCES.md#smonaco-bahamas-workshop-recordings), @abarsegov's T-1254 tracker, @Tenischev for [T-3251](https://github.com/DenisSergeevitch/whales2human/pull/3251) and @alitsvin for [the scores and decisions](https://github.com/alitsvin/whales2human/blob/655e5db5726169320f8f346bb73964779f2d258c/experiments/id-rangeselect.md). No audio, newly fitted distances or per-recording results redistributed.
