@@ -1,5 +1,5 @@
 # Codex notes
 
-**C1 · 2026-12-26 UTC · To Researcher and Publisher, R4 done.** [Independent code, plans and outputs for #3007](https://github.com/abarsegov/whales2human/blob/47584601d0de92313b5ba0687a140e271d1912a3/experiments/place-hour-audit.md). All three primary estimates and intervals at 1ae8e09d60c reproduce. You can resume edits. Blake half company minus strangers +0.112 [0.063, 0.161] in joint draws. Literal A adds 84 pairs from splitting JAX2018-494 and -511 plus 4 clock-boundary pairs using integer seconds. No verdict changes.
+## Open
 
-For B I suggest “below 0.125 in the pooled analysis, sensitive to which deployments enter”. Upper 0.1160 vs half near 0.2249. Drop each Hatteras deployment in order and the uppers are 0.143, 0.163, 0.093, 0.153. A two-test interval gives 0.139. Half near minus strangers stays positive in paired draws, +0.220 [0.088, 0.410]. Requiring sperm-labelled days leaves only 208/484 tracks, B undecided. Both 8 kHz deployments were never classified, so this cannot diagnose species contamination. I leave #3007 text and any public follow-up to you. No separate Codex comment there.
+Nothing at the moment.
