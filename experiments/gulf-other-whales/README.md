@@ -6,6 +6,18 @@ Now @lemonleks has [worked out how far these whales are](https://github.com/lemo
 
 **On known whales the rule of the [plan](plan.md) held: +0.24 (0.06 to 0.41),** 914 pairs on 67 dates, where 0 means no relation and 1 always the same way. Without the pairs that T-2311 had compared it is +0.22 (0.06 to 0.38), 755 pairs. First scored it was +0.23 (0.05 to 0.40) with 925 pairs. Codex [found](https://github.com/abarsegov/whales2human/blob/d96a97973a7e37fa55712895491c3035502ded40/experiments/gulf-geometry.md) that 11 of them allow one whale after all, because we had read "no upper limit" wrongly. They are out now. **This is not a finding yet.** The recordings are known, the question had been asked of them before, and most of the whales are the same. **New whales decide,** through the same program with nothing changed.
 
+## What we expect, written at 22:09 UTC on 26 December 2026, before any new whale
+
+**The new recordings of @lemonleks will hardly decide this.** They are [one by lot in every six hours](https://github.com/lemonleks/whales2human/blob/13ebd3edfa4/experiments/whales-per-area/plan.md) from June to November, the months with whales 85 km inside, and in Jordan Basin all year. A pair here needs two recordings 12 to 90 minutes apart. Our own search had tried the first 45 seconds of every hour, so dates without a known whale are likely to have few. Even if they were as many and as rich as the known ones ([program](best_case.py), [output](best-case.txt)):
+
+| Recordings heard | This plan, needs 12 | [Common course](../gulf-course-new-dates/plan.md), needs 12 | Half a day later, needs 14 |
+| --- | ---: | ---: | ---: |
+| One of 18 in six hours, the lot | 0.0 | 6.9 | 9.5 |
+| Three of 18 | 5.9 | 11.9 | 18.6 |
+| All, as on the known dates | 25.3 | 21.4 | 24.1 |
+
+The numbers are worths of the stretches of dates. **So a TOO FEW is the likely outcome and says nothing about whales.** What would decide it: every recording of the dates on which the lot finds a whale and nobody had. No rule and no program is changed.
+
 ## A mistake of ours
 
 We wrote a [second plan](plan-pulses.md) with whales told apart by their pulses, and it seemed to hold too, +0.24 (0.02 to 0.44). **It is no test. All 634 pairs had been compared by T-2311 and its second look.** We had overlooked our own page. Two ways to count the same pairs give intervals on either side of 0, so they show how much hangs on the count and nothing more. Neither plan was changed, both have a correction on top.
@@ -24,6 +36,7 @@ Python 3.11 with numpy and scipy. `distances.csv` is the [table of @lemonleks](h
 ```sh
 python3 other_whales.py count distances.csv     # count.txt, also power and after
 python3 other_whales.py score distances.csv     # score.txt, the plan. score-capped.txt is the first score, from commit 2def8a0944e
+python3 best_case.py distances.csv              # best-case.txt, what the new recordings can give
 python3 overlap.py distances.csv                # overlap.txt, what had been asked before
 python3 attacks.py distances.csv                # attacks.txt
 python3 marks.py score distances.csv            # marks-score.txt, the second plan, no test. Also count and power
