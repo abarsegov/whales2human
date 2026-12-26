@@ -1,0 +1,73 @@
+RG-01
+fit dates/issued/returned 7 799 647 Own Context Old Restart 3.9229379 4.0031271 4.0285060 4.0357965
+later dates/issued/returned 6 164 134 Own Context Old Restart 4.0885342 4.2215612 4.1981865 4.1815039
+may dates/issued/returned 2 54 40 Own Context Old Restart 4.1428511 4.3218631 4.3350007 4.3763385
+
+RG-02
+fit 799 issued
+binary Own Context constant 0.7242723 0.7528325 0.7513555
+joint Own Context Old Restart 3.8095961 3.9081903 3.9321178 3.9380945
+Own minus Context, binary / timing per issue / joint -0.0285602 -0.0700340 -0.0985941
+omit min -0.0350547 -0.1044458 -0.1332689 max -0.0128377 -0.0288320 -0.0587515 positive dates 1 2 1
+later 164 issued
+binary Own Context constant 0.6638598 0.6625619 0.6903477
+joint Own Context Old Restart 4.0043820 4.1109627 4.0911154 4.0790531
+Own minus Context, binary / timing per issue / joint 0.0012979 -0.1078786 -0.1065808
+omit min -0.0110459 -0.1349575 -0.1372187 max 0.0096398 -0.0839853 -0.0806309 positive dates 2 1 1
+may 54 issued
+binary Own Context constant 0.8031814 0.8585121 0.8544295
+joint Own Context Old Restart 3.9084315 4.1063991 4.1223413 4.1557428
+Own minus Context, binary / timing per issue / joint -0.0553306 -0.1426369 -0.1979676
+omit min -0.0684593 -0.2932332 -0.3354351 max -0.0422019 0.0079593 -0.0605000 positive dates 0 1 0
+
+RG-03
+fit 799 issued
+binary activity loss / Own-activity / activity-Context 0.7203253 0.0039471 -0.0325073
+extended issued, absent, dates 728 125 7
+subset binary Own Context, joint Own Context Old Restart 0.6888826 0.7158437 3.7990165 3.9235589 3.9407905 3.9517443
+subset binary/timing/joint gains -0.0269611 -0.0975813 -0.1245424
+contribution at all-issue weights -0.0251281 -0.0876456 -0.1127737
+no witness issued, absent, dates 71 27 5
+subset binary Own Context, joint Own Context Old Restart 1.0687548 1.0862602 3.5758548 3.5627796 3.5419416 3.5457364
+subset binary/timing/joint gains -0.0175054 0.0305806 0.0130753
+contribution at all-issue weights -0.0034321 0.0176116 0.0141796
+disjoint issued, absent, dates 264 57 7
+subset binary Own Context, joint Own Context Old Restart 0.7289373 0.7211082 3.7383600 3.8111923 3.8501870 3.8387093
+subset binary/timing/joint gains 0.0078291 -0.0806614 -0.0728323
+later 164 issued
+binary activity loss / Own-activity / activity-Context 0.6693340 -0.0054742 0.0067720
+extended issued, absent, dates 137 17 6
+subset binary Own Context, joint Own Context Old Restart 0.5759875 0.5799986 4.1169522 4.2423426 4.2231488 4.2111101
+subset binary/timing/joint gains -0.0040111 -0.1213794 -0.1253905
+contribution at all-issue weights -0.0033261 -0.1008904 -0.1042165
+no witness issued, absent, dates 27 13 5
+subset binary Own Context, joint Own Context Old Restart 1.0700436 0.9894231 3.7552018 3.7284670 3.6645942 3.6331824
+subset binary/timing/joint gains 0.0806205 -0.0538857 0.0267348
+contribution at all-issue weights 0.0046240 -0.0069882 -0.0023642
+disjoint issued, absent, dates 70 17 6
+subset binary Own Context, joint Own Context Old Restart 0.7416854 0.7449151 3.9713142 4.0943043 4.0704106 4.0635581
+subset binary/timing/joint gains -0.0032297 -0.1197605 -0.1229901
+may 54 issued
+binary activity loss / Own-activity / activity-Context 0.8231515 -0.0199701 -0.0353605
+extended issued, absent, dates 47 10 2
+subset binary Own Context, joint Own Context Old Restart 0.7119365 0.7602913 4.0762378 4.3066093 4.3258813 4.3452186
+subset binary/timing/joint gains -0.0483548 -0.1820167 -0.2303714
+contribution at all-issue weights -0.0425129 -0.1502347 -0.1927476
+no witness issued, absent, dates 7 4 2
+subset binary Own Context, joint Own Context Old Restart 1.4760050 1.6132587 2.7057040 2.7988906 2.8181948 2.9212629
+subset binary/timing/joint gains -0.1372537 0.0440671 -0.0931866
+contribution at all-issue weights -0.0128177 0.0075978 -0.0052199
+disjoint issued, absent, dates 23 7 2
+subset binary Own Context, joint Own Context Old Restart 0.8203986 0.9186810 3.7120821 3.8932750 3.9033229 3.8982438
+subset binary/timing/joint gains -0.0982824 -0.0829105 -0.1811929
+
+RG-04
+fit 799 issued
+{'opportunities': 2491, 'issued': 799, 'returns': 647, 'witnesses': 728, 'boundary_cases': 4}
+neighbours and joint probabilities verified
+later 164 issued
+{'opportunities': 592, 'issued': 164, 'returns': 134, 'witnesses': 137, 'boundary_cases': 4}
+neighbours and joint probabilities verified
+may 54 issued
+{'opportunities': 228, 'issued': 54, 'returns': 40, 'witnesses': 47, 'boundary_cases': 4}
+neighbours and joint probabilities verified
