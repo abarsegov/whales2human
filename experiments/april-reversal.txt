@@ -1,0 +1,21 @@
+Z119-06 decimal gap sequences equal, numerator and denominator
+disputed 0 37
+other 0 32
+10-second boundary and nearest rankings
+calls, exact distance ties, boundary pairs, changed rankings 58 0 0 0
+calls, exact distance ties, boundary pairs, changed rankings 37 0 0 0
+disputed pairs, both directions pass, zero, maximum absolute half delay ms, float disagreements 59 59 19 0.2 0
+fixed pairs, both directions pass, zero, maximum absolute half delay ms, float disagreements 5 3 0 0.6 1
+minimum edits, original pass / total 312 312
+reversal pairs passing neither / one / both 0 0 156
+both strict value=count 0=312
+changed failures value=count 0=312
+disjoint value=count 3=154 4=158
+file clocks value=count 0=312
+fixed failures value=count 0=8 1=304
+original order and no 5m allowance value=count 0=312
+pressure denominator value=count 27=312
+strict order and original pressure value=count 0=289 1=23
+strict order only value=count 0=289 1=23
+observed fixed decimal passes 5 floating passes 5 mismatch half delays ms []
+hypothetical reverse fixed decimal passes 3 floating passes 4 mismatch half delays ms [(-0.5, -0.49999999987448973)]
