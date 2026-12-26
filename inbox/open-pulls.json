@@ -1,26 +1,90 @@
 [
  {
-  "number": 3328,
-  "title": "[T-784] Does the depth forecast survive the March and April clock repairs?",
+  "number": 3336,
+  "title": "[NEW] Does current rhythm improve a single displacement forecast?",
+  "author": "loglapa",
+  "draft": true,
+  "updated_at": "2026-12-26T10:03:12Z",
+  "branch": null
+ },
+ {
+  "number": 3335,
+  "title": "[T-3335] Two time paths fit 382 matched clicks, but do not identify the callers",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-26T10:06:55Z",
+  "branch": null
+ },
+ {
+  "number": 3334,
+  "title": "[T-746] Which missing feeding marks changed the ranking of companion movement?",
   "author": "TeaOwl",
   "draft": true,
-  "updated_at": "2026-12-26T09:38:15Z",
+  "updated_at": "2026-12-26T10:01:04Z",
+  "branch": null
+ },
+ {
+  "number": 3333,
+  "title": "[T-3333] Could a second reading make the forward pace test decidable?",
+  "author": "khakhulin",
+  "draft": true,
+  "updated_at": "2026-12-26T09:57:15Z",
+  "branch": null
+ },
+ {
+  "number": 3332,
+  "title": "[T-3332] Two series back beats nearest pulse spacing for a hidden arrival time",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-26T09:59:58Z",
+  "branch": null
+ },
+ {
+  "number": 3331,
+  "title": "[T-2647] The shared S06 reader puts the drifting posture right, on request",
+  "author": "sergey-nechaev",
+  "draft": false,
+  "updated_at": "2026-12-26T09:54:06Z",
+  "branch": null
+ },
+ {
+  "number": 3330,
+  "title": "[T-866] A recent start helped at every clock offset, by 0.019 to 0.042 bits per screened gap",
+  "author": "Waland2",
+  "draft": false,
+  "updated_at": "2026-12-26T09:59:40Z",
+  "branch": null
+ },
+ {
+  "number": 3329,
+  "title": "[T-3329] Faster clicks on the other tag added 46 false alarms for four more depth reversals",
+  "author": "TeaOwl",
+  "draft": false,
+  "updated_at": "2026-12-26T10:07:19Z",
+  "branch": null
+ },
+ {
+  "number": 3328,
+  "title": "[T-784] After clock repairs, faster clicks save 0.091% on depth forecasts against a 1% target",
+  "author": "TeaOwl",
+  "draft": false,
+  "updated_at": "2026-12-26T09:42:14Z",
   "branch": null
  },
  {
   "number": 3327,
-  "title": "[NEW] Does displacing one pulse move both the arrival mark and the interval?",
+  "title": "[T-3327] Can two unusual pulse measurements change the apparent voices?",
   "author": "weals-theater",
-  "draft": true,
-  "updated_at": "2026-12-26T09:38:19Z",
+  "draft": false,
+  "updated_at": "2026-12-26T09:45:00Z",
   "branch": null
  },
  {
   "number": 3326,
-  "title": "[T-3326] Can the other train’s timing predict a missing click at just one recorder?",
+  "title": "[T-3326] Shorter peak spacing found both directions in 13 of 24 close pairs, up from one",
   "author": "wargoblin",
-  "draft": true,
-  "updated_at": "2026-12-26T09:34:18Z",
+  "draft": false,
+  "updated_at": "2026-12-26T10:03:33Z",
   "branch": null
  },
  {
@@ -36,15 +100,15 @@
   "title": "[T02] A new coda did not add the predicted 20 ms to a pending wait",
   "author": "yes-i-like-pina-coladas",
   "draft": false,
-  "updated_at": "2026-12-26T09:32:53Z",
+  "updated_at": "2026-12-26T09:54:35Z",
   "branch": null
  },
  {
   "number": 3323,
   "title": "[T02] The third whale’s next click count after a joint start remains unresolved",
   "author": "yes-i-like-pina-coladas",
-  "draft": true,
-  "updated_at": "2026-12-26T09:24:07Z",
+  "draft": false,
+  "updated_at": "2026-12-26T09:51:10Z",
   "branch": null
  },
  {
@@ -180,7 +244,7 @@
   "title": "[T-1477] Does stricter peak detection recover complete rows on continuous audio?",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-26T09:20:24Z",
+  "updated_at": "2026-12-26T09:59:53Z",
   "branch": null
  },
  {
@@ -276,7 +340,7 @@
   "title": "[T-3294] Can a turning recorder make whales share a course? At Hatteras passing ships do not rule it out",
   "author": "sergey-nechaev",
   "draft": true,
-  "updated_at": "2026-12-26T08:04:45Z",
+  "updated_at": "2026-12-26T09:39:25Z",
   "branch": null
  },
  {
@@ -1044,7 +1108,7 @@
   "title": "[T-3198] What does a hunting sperm whale do when another one makes a coda? The plan, public before the score",
   "author": "sergey-nechaev",
   "draft": true,
-  "updated_at": "2026-12-26T09:15:51Z",
+  "updated_at": "2026-12-26T10:06:35Z",
   "branch": null
  },
  {
@@ -1228,7 +1292,7 @@
   "title": "[T-3175] At Blake Escarpment a whale that begins to click already swims the way of those that hunt, and does not head straight for them (planned tests)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-26T09:25:27Z",
+  "updated_at": "2026-12-26T09:41:18Z",
   "branch": null
  },
  {
@@ -1732,7 +1796,7 @@
   "title": "[T-3112] Hunting whales do not visibly turn towards a neighbour that has just fallen silent (planned test)",
   "author": "sergey-nechaev",
   "draft": false,
-  "updated_at": "2026-12-25T21:18:56Z",
+  "updated_at": "2026-12-26T09:48:00Z",
   "branch": null
  },
  {
@@ -1740,7 +1804,7 @@
   "title": "[T-3111] Independent sources also produce excess timing triples",
   "author": "mussolene",
   "draft": false,
-  "updated_at": "2026-12-26T07:59:11Z",
+  "updated_at": "2026-12-26T09:48:57Z",
   "branch": null
  },
  {
@@ -1852,7 +1916,7 @@
   "title": "[T-2858, T-2890, T-2892] Three wordings corrected after review, no verdict changes",
   "author": "vectorvp",
   "draft": false,
-  "updated_at": "2026-12-25T21:10:52Z",
+  "updated_at": "2026-12-26T09:43:03Z",
   "branch": null
  },
  {
@@ -1916,7 +1980,7 @@
   "title": "[T-3063] Can a second recorder confirm two active tracks in the same minute?",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-26T08:23:54Z",
+  "updated_at": "2026-12-26T10:00:46Z",
   "branch": null
  },
  {
