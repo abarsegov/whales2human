@@ -1,0 +1,12 @@
+Selection {'own': 497, 'double': 102, 'kept': 160, 'shallow': 80, 'margins': 155}
+Copy rule loose supported 160 multiple candidates 27 exclusive 160
+Copy rule strict supported 118 multiple candidates 0 exclusive 118
+caller, strict positive/total, loose-only positive/total, distinct first, distinct any, first used by both groups, maximum first reuse
+all 28/118 17/42 38 51 3 3
+First use multiplicity -> number of B rows {1: 32, 2: 5, 3: 1}
+sw14_119a 3/8 2/10 5 10 0 1
+sw14_119b 5/15 1/1 4 4 0 3
+sw15_090a 1/53 3/19 3 3 1 2
+sw15_090b 2/14 4/5 5 7 1 2
+sw15_091a 8/11 3/3 9 12 1 2
+sw15_091b 9/17 4/4 12 15 0 2

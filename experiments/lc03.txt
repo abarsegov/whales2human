@@ -1,0 +1,18 @@
+Distinct first B, after strict, after loose-only, shared 38 25 16 3
+shift 0 loose matched B 38 by group 25 16 one-to-one 38
+shift 0 strict matched B 26 by group 17 11 one-to-one 26
+shift -5 loose matched B 24 by group 14 11 one-to-one 24
+shift -5 strict matched B 0 by group 0 0 one-to-one 0
+shift 5 loose matched B 22 by group 13 10 one-to-one 22
+shift 5 strict matched B 0 by group 0 0 one-to-one 0
+Directed exchanges 19 mixed 15 windows in mixed 147
+original strict/loose-only successes 28 17 pooled -0.16747
+  exchange -0.13175 date -0.19489 date:n,mixed gap {'sw14_119': (3, -0.22222), 'sw15_090': (9, -0.03704), 'sw15_091': (3, -0.3254)}
+latest strict/loose-only successes 25 13 pooled -0.09766
+  exchange -0.01841 date -0.09242 date:n,mixed gap {'sw14_119': (3, -0.26667), 'sw15_090': (9, 0.09259), 'sw15_091': (3, -0.10317)}
+race strict/loose-only successes 22 8 pooled -0.00404
+  exchange 0.0946 date 0.05891 date:n,mixed gap {'sw14_119': (3, 0.04444), 'sw15_090': (9, 0.14815), 'sw15_091': (3, -0.01587)}
+loose-B strict/loose-only successes 28 17 pooled -0.16747
+  exchange -0.13175 date -0.19489 date:n,mixed gap {'sw14_119': (3, -0.22222), 'sw15_090': (9, -0.03704), 'sw15_091': (3, -0.3254)}
+strict-B strict/loose-only successes 19 12 pooled -0.1247
+  exchange -0.16603 date -0.21499 date:n,mixed gap {'sw14_119': (3, -0.37778), 'sw15_090': (9, -0.09259), 'sw15_091': (3, -0.1746)}
