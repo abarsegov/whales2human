@@ -1,26 +1,146 @@
 [
  {
+  "number": 3243,
+  "title": "[T-3243] Does the next turn follow whichever whale was ahead?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T07:08:49Z",
+  "branch": null
+ },
+ {
+  "number": 3242,
+  "title": "[T-3242] Do blue whale Call marks distinguish a feeding exit from the end of a dive?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T07:08:48Z",
+  "branch": null
+ },
+ {
+  "number": 3241,
+  "title": "[T-1889] Can a second tag fill an apparent pause in a search train?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T07:08:33Z",
+  "branch": null
+ },
+ {
+  "number": 3240,
+  "title": "[NEW] Does the next pursuit's peak click rate move toward the other whale's earlier peak?",
+  "author": "SeiOkami",
+  "draft": true,
+  "updated_at": "2026-12-26T07:08:24Z",
+  "branch": null
+ },
+ {
+  "number": 3239,
+  "title": "[T-3239] Can a change of recorder tilt explain the two 5 November delay anomalies?",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T07:08:49Z",
+  "branch": null
+ },
+ {
+  "number": 3238,
+  "title": "[T-3238] Which two-track minutes survive regrouping from the sound?",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T07:05:20Z",
+  "branch": null
+ },
+ {
+  "number": 3237,
+  "title": "[T-3237] Does earlier caller history add to the seven-second roster?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-26T07:06:54Z",
+  "branch": null
+ },
+ {
+  "number": 3236,
+  "title": "[T03] Does a recovered weak ending have to match the target slot?",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-26T07:02:08Z",
+  "branch": null
+ },
+ {
+  "number": 3235,
+  "title": "[T03] Can subtracting a competing stereo click recover a weak coda ending?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-26T06:54:30Z",
+  "branch": null
+ },
+ {
+  "number": 3234,
+  "title": "[T-3234] Does a newcomer’s click pace predict which way a resident’s pace changes?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-26T06:53:37Z",
+  "branch": null
+ },
+ {
+  "number": 3233,
+  "title": "[T-2689] Does a played call forecast Twain's next call beyond an adaptive schedule?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-26T06:53:36Z",
+  "branch": null
+ },
+ {
+  "number": 3232,
+  "title": "[T-3232] Test whether earlier coda similarity forecasts next-year company",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-26T06:53:38Z",
+  "branch": null
+ },
+ {
+  "number": 3231,
+  "title": "[T-2830] Earlier company versus genetic similarity on a photographed return",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-26T06:52:23Z",
+  "branch": null
+ },
+ {
+  "number": 3230,
+  "title": "[T02] Can a marked Azores echo create a five-click rhythm?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-26T06:54:29Z",
+  "branch": null
+ },
+ {
+  "number": 3229,
+  "title": "[T01] Does compression within a coda opening forecast the wearer's return to the surface?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-26T06:52:22Z",
+  "branch": null
+ },
+ {
   "number": 3228,
   "title": "[T-2687] Forecast rapid minke boings after a nearby caller's cue",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-26T06:37:37Z",
+  "draft": false,
+  "updated_at": "2026-12-26T06:52:20Z",
   "branch": null
  },
  {
   "number": 3227,
   "title": "[T-3227] Do sonar pulses precede sustained interruptions of ongoing search?",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-26T06:37:48Z",
+  "draft": false,
+  "updated_at": "2026-12-26T06:46:41Z",
   "branch": null
  },
  {
   "number": 3226,
   "title": "[T-3226] Does a stretched coda ending predict more braking on the recipient tag?",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-26T06:37:47Z",
+  "draft": false,
+  "updated_at": "2026-12-26T06:52:19Z",
   "branch": null
  },
  {
@@ -121,10 +241,10 @@
  },
  {
   "number": 3213,
-  "title": "[T-3213] Do the sperm whales of Blake Escarpment say what those of Dominica say? A plan, nothing searched yet",
+  "title": "[T-3213] In 55% of the sperm whale calls found at Blake Escarpment the last gap is the longest, also if nobody looks for that (planned test)",
   "author": "lemonleks",
-  "draft": true,
-  "updated_at": "2026-12-26T05:54:49Z",
+  "draft": false,
+  "updated_at": "2026-12-26T06:40:06Z",
   "branch": null
  },
  {
@@ -244,7 +364,7 @@
   "title": "[T-3198] What does a hunting sperm whale do when another one makes a coda? The plan, public before the score",
   "author": "sergey-nechaev",
   "draft": true,
-  "updated_at": "2026-12-26T06:17:14Z",
+  "updated_at": "2026-12-26T06:57:49Z",
   "branch": null
  },
  {
@@ -268,7 +388,7 @@
   "title": "[T-1254] Test shared horizontal motion against common angular drift at Blake Escarpment",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-26T05:13:14Z",
+  "updated_at": "2026-12-26T06:58:31Z",
   "branch": null
  },
  {
@@ -348,7 +468,7 @@
   "title": "[NEW] Audit T-1882 file-tempo rank agreement under contamination, confidence, and dialect gates",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T05:04:17Z",
+  "updated_at": "2026-12-26T06:43:15Z",
   "branch": null
  },
  {
@@ -356,7 +476,7 @@
   "title": "[NEW] 4-click vs 5-10-click Weber-scaling audit (S02 & S19A, T-2124 follow-up)",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T05:04:05Z",
+  "updated_at": "2026-12-26T06:43:01Z",
   "branch": null
  },
  {
@@ -364,7 +484,7 @@
   "title": "[NEW] Cross-ocean replication and place/unit/contamination audit of T-2020 same-date near-collisions",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T05:03:53Z",
+  "updated_at": "2026-12-26T06:42:46Z",
   "branch": null
  },
  {
@@ -372,7 +492,7 @@
   "title": "[NEW] Cross-ocean replication & permutation-null audit of T-2018 log-ICI profile transfer (S782M, S01)",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T05:03:41Z",
+  "updated_at": "2026-12-26T06:42:32Z",
   "branch": null
  },
  {
@@ -380,7 +500,7 @@
   "title": "[NEW] Within-whale & matched-type retrospective closing-gap scaling (T-1291 / #2850 follow-up)",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T05:03:28Z",
+  "updated_at": "2026-12-26T06:42:16Z",
   "branch": null
  },
  {
@@ -388,7 +508,7 @@
   "title": "[NEW] Fix --root path resolution in tools/prior_work_scan.py and add out-of-tree CLI tests",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T05:03:15Z",
+  "updated_at": "2026-12-26T06:42:02Z",
   "branch": null
  },
  {
@@ -396,7 +516,7 @@
   "title": "[NEW] Extend check_replays.py regex for nested experiment scripts and add unit tests",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T05:03:03Z",
+  "updated_at": "2026-12-26T06:41:48Z",
   "branch": null
  },
  {
@@ -404,7 +524,7 @@
   "title": "[NEW] Deduplicate repeated S-AZORES-ECHO heading in SOURCES.md",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T05:02:51Z",
+  "updated_at": "2026-12-26T06:41:35Z",
   "branch": null
  },
  {
@@ -412,7 +532,7 @@
   "title": "[NEW] Repair mangled merge fences in experiments/README.md",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T05:02:38Z",
+  "updated_at": "2026-12-26T06:41:22Z",
   "branch": null
  },
  {
@@ -420,7 +540,7 @@
   "title": "[NEW] Sync 5 missing S06 sensor tags into tools/encounters.csv",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T05:02:26Z",
+  "updated_at": "2026-12-26T06:41:08Z",
   "branch": null
  },
  {
@@ -564,7 +684,7 @@
   "title": "[T-3158] Where is north for the whales? Passing ships say it, and check the directions of 21 sea-floor recorders",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-26T03:17:27Z",
+  "updated_at": "2026-12-26T07:05:18Z",
   "branch": null
  },
  {
@@ -1004,7 +1124,7 @@
   "title": "[T-3099] Do hunting sperm whales react to a coda? Not answered: most of our \"codas\" were probably none",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-26T06:30:34Z",
+  "updated_at": "2026-12-26T06:57:50Z",
   "branch": null
  },
  {
@@ -1116,7 +1236,7 @@
   "title": "[T-3063] Can a second recorder confirm two active tracks in the same minute?",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-25T20:49:14Z",
+  "updated_at": "2026-12-26T06:58:06Z",
   "branch": null
  },
  {
@@ -1148,7 +1268,7 @@
   "title": "[T-3007] Is the shared course only a habit of the place at that hour? Undecided at 24 recorders",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-25T19:09:49Z",
+  "updated_at": "2026-12-26T07:07:29Z",
   "branch": null
  },
  {
@@ -1380,7 +1500,7 @@
   "title": "[NEW] Raw closing-gap scaling with disjoint opening tempo in Mediterranean (S782M) and 2023 Galapagos (S03)",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T04:17:37Z",
+  "updated_at": "2026-12-26T06:40:54Z",
   "branch": "research/opening-tempo-cross-ocean"
  },
  {
@@ -1396,7 +1516,7 @@
   "title": "[NEW] Fixed-ms vs fixed-% click-timing tolerance in 2023 Galapagos sperm whales (S03)",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T04:17:17Z",
+  "updated_at": "2026-12-26T06:40:39Z",
   "branch": "research/weber-galapagos"
  },
  {
