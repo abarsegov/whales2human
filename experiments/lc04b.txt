@@ -1,0 +1,18 @@
+window float vs decimal discrepancies 0
+Bfirst float vs decimal discrepancies 0
+all strict 118 {'Bfirst': 22, 'none': 17, 'Aonly': 73, 'AthenB': 6} ties 0 Bfirst with overlapping A start 0
+ Intervening A: occurrences, distinct, distinct eligible 7 6 5
+all loose-only 42 {'Bfirst': 8, 'Aonly': 23, 'AthenB': 9, 'none': 2} ties 0 Bfirst with overlapping A start 0
+ Intervening A: occurrences, distinct, distinct eligible 9 9 9
+  Strict minus loose-only: any B, B first, A then B [-0.167474, -0.004036, -0.163438]
+no concurrent strict 113 {'Bfirst': 18, 'none': 16, 'Aonly': 73, 'AthenB': 6} ties 0 Bfirst with overlapping A start 0
+no concurrent loose-only 35 {'Aonly': 23, 'AthenB': 6, 'none': 2, 'Bfirst': 4} ties 0 Bfirst with overlapping A start 0
+  Strict minus loose-only: any B, B first, A then B [-0.073325, 0.045006, -0.118331]
+no B flag strict 98 {'Bfirst': 10, 'none': 15, 'Aonly': 71, 'AthenB': 2} ties 0 Bfirst with overlapping A start 0
+no B flag loose-only 29 {'Aonly': 23, 'none': 2, 'AthenB': 2, 'Bfirst': 2} ties 0 Bfirst with overlapping A start 0
+  Strict minus loose-only: any B, B first, A then B [-0.015482, 0.033075, -0.048557]
+sw14_119 offset points 23 distinct pairs of gap numerators 5
+sw15_090 offset points 21 distinct pairs of gap numerators 10
+sw15_091 offset points 51 distinct pairs of gap numerators 15
+any B range -0.175948 -0.158999
+B first range -0.148507 0.067393
