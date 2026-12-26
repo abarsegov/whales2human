@@ -1,0 +1,26 @@
+long replay n/blocks 78 6 Brier order: prevalence nuisance plus-sound
+equal blocks 0.19587 0.23144 0.22203 equal rows 0.24339 0.27150 0.27363
+gain over nuisance 0.00941 -0.00213 blocks improved 4 slopes positive 6 passes HR05 False
+informative 5 within AUC nuisance plus-sound 0.55591 0.56316
+held labels changed, same predictions in all folds
+omit July 19 n/blocks 49 5 Brier order: prevalence nuisance plus-sound
+equal blocks 0.13754 0.15698 0.16667 equal rows 0.15204 0.18637 0.20203
+gain over nuisance -0.00968 -0.01566 blocks improved 3 slopes positive 5 passes HR05 False
+informative 4 within AUC nuisance plus-sound 0.43700 0.45495
+held labels changed, same predictions in all folds
+disjoint n/blocks 55 6 Brier order: prevalence nuisance plus-sound
+equal blocks 0.19552 0.22183 0.21449 equal rows 0.25258 0.28419 0.28582
+gain over nuisance 0.00734 -0.00163 blocks improved 4 slopes positive 6 passes HR05 False
+informative 4 within AUC nuisance plus-sound 0.53153 0.55447
+held labels changed, same predictions in all folds
+catalogue consecutive n/blocks 55 6 Brier order: prevalence nuisance plus-sound
+equal blocks 0.17080 0.21354 0.21477 equal rows 0.20141 0.20544 0.21010
+gain over nuisance -0.00123 -0.00465 blocks improved 2 slopes positive 4 passes HR05 False
+informative 5 within AUC nuisance plus-sound 0.71135 0.67921
+held labels changed, same predictions in all folds
+positive gain in all three controls False
+short diagnostic n/blocks 23 6 Brier order: prevalence nuisance plus-sound
+equal blocks 0.27417 0.29957 0.31670 equal rows 0.26559 0.28143 0.28414
+gain over nuisance -0.01713 -0.00271 blocks improved 4 slopes positive 0 passes HR05 False
+informative 4 within AUC nuisance plus-sound 0.54167 0.59375
+held labels changed, same predictions in all folds

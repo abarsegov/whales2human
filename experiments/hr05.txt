@@ -1,0 +1,10 @@
+2017-07-15 n/A 7 2 Brier 0.20466 0.20003 0.19534 voice slope 0.3347 within AUC 0.5000 0.6000
+2017-07-19 n/A 29 15 Brier 0.36097 0.37722 0.37203 voice slope 0.1280 within AUC 0.5476 0.5857
+2017-07-31 n/A 13 2 Brier 0.16426 0.20968 0.19368 voice slope 0.2564 within AUC 0.5909 0.5455
+2017-08-19 n/A 1 0 Brier 0.09715 0.18564 0.11016 voice slope 0.3352 within AUC NA NA
+2017-09-18 n/A 15 2 Brier 0.16216 0.25852 0.28323 voice slope 0.4934 within AUC 0.3077 0.3846
+2017-10-28 n/A 13 3 Brier 0.18604 0.15758 0.17772 voice slope 0.4536 within AUC 0.8333 0.7000
+long n/blocks 78 6 Brier order: prevalence nuisance plus-sound
+equal blocks 0.19587 0.23144 0.22203 equal rows 0.24339 0.27150 0.27363
+gain over nuisance 0.00941 -0.00213 blocks improved 4 slopes positive 6 passes HR05 False
+informative 5 within AUC nuisance plus-sound 0.55591 0.56316
