@@ -110,6 +110,8 @@ Only Jordan Basin answers. All four together do not, their interval includes 0. 
 
 **Claim limit.** With the tide need not mean carried: whales that swim along with it look the same. A recorder that leans with the tide by one degree for each 0.1 m/s gives 0.009 per km at most ([Codex](https://github.com/abarsegov/whales2human/blob/851798b6a1f1406c3a278ad7f7cbc3e0428ee68e/experiments/tide-compass.md#could-a-leaning-recorder-create-144)). The currents of tests 2, 3 and 5 are a model of 2025. At the one place inside the Gulf where we could check it, buoy M01 in Jordan Basin, its tide is right and its slower currents are half as strong as measured. So those tests give the water too little. Water can be a part of the common course there, and we cannot rule out that it is all of it. A recorder that turns a little ([#3175](https://github.com/DenisSergeevitch/whales2human/pull/3175)), food and whales that follow each other all stay open. No whale is shown to listen.
 
+**Also in this PR, no result touched:** `experiments/adeon/scan.py` now stops for WAV files and names the right command. The reader behind it takes the length of a file from a FLAC header, so 45 s of a WAV file became about 8 s ([found by @DenisKOMAROV](https://github.com/DenisSergeevitch/whales2human/pull/2388#issuecomment-8104128018)). Our screens of WAV recorders did not use it: 40 of 40 hours read again agree with the full 45 s ([output](https://github.com/abarsegov/whales2human/blob/claude/awesome-bardeen-nn9g78/journal/checks/wav_screen.txt)).
+
 ## Before requesting review
 
 - [x] I linked this PR and its owner in LOG.md and updated the open track.
