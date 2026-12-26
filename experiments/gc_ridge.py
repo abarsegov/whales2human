@@ -64,8 +64,10 @@ def fit(train, test, both=True):
     test block is required to occur in ``train`` so that a missing-group typo
     cannot silently turn into an in-sample prediction.
     """
-    if not train or not test:
-        return np.empty(0, dtype=float) if not test else np.empty(len(test), dtype=float)
+    if not train:
+        raise ValueError('empty training sample')
+    if not test:
+        return np.empty(0, dtype=float)
     train_rows = [pair[0] for pair in train]
     train_y = np.asarray([pair[1] for pair in train], dtype=float)
     train_g = np.asarray([row.group for row in train_rows])

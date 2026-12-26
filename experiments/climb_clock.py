@@ -186,9 +186,43 @@ def grid(panels):
                 close(check.w, w)
             describe(label, h, ref, w, b, c, q.y[idx], q.s[idx])
 
+def delete(panels):
+    from dataclasses import replace
+
+    base = panels[0]
+    keep = [k for k, i in base.idx.items()
+            if all(k in q.idx and q.rows[q.idx[k]].a == base.rows[i].a
+                   and q.s[q.idx[k]] == base.s[i] for q in panels.values())]
+    print("Fixed-pair rows, held-out ridge refitted after each exclusion.")
+    print("Columns: -3 -2 -1 0 +1 +2 +3 seconds. Positive = step reduces MSE in m^2.")
+    for omit in [*base.groups, "merged"]:
+        gains = []
+        for h, q in panels.items():
+            data = [q.data[q.idx[k]] for k in keep]
+            if omit == "merged":
+                data = [(replace(r, group=r.merged), y) for r, y in data]
+            else:
+                data = [(r, y) for r, y in data if r.group != omit]
+            check = score.panel(data)
+            w = weights(data)
+            b, c = fit(data, data, both=False), fit(data, data)
+            close(check.p, b)
+            close(check.c, c)
+            close(check.w, w)
+            step = (check.y-c-10*check.s)**2
+            gains.append([w @ ((check.y-pred)**2 - step) for pred in (b, c)])
+            close(gains[-1], [check.b-check.bet, check.context-check.bet])
+            if h == 0:
+                by = Counter((r.group, r.sign) for r, _ in data)
+                print("omit", omit, "n", len(data), "blocks", len(check.groups),
+                      "support", int(check.support), "block:early/late",
+                      *(f"{g}:{by[g,-1]}/{by[g,1]}" for g in check.groups))
+        for name, results in zip(("B", "context"), np.transpose(gains)):
+            print(name, *(f"{x:+.4f}" for x in results))
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=["verify", "swap", "account", "grid"])
+    parser.add_argument("stage", choices=["verify", "swap", "account", "grid", "delete"])
     parser.add_argument("inputs", type=Path)
     parser.add_argument("source", type=Path, help="pinned gaps-before-climb directory")
     args = parser.parse_args()
@@ -201,7 +235,7 @@ if __name__ == "__main__":
     import score
     with redirect_stdout(io.StringIO()):
         days = read(args.inputs)
-    shifts = range(-3, 4) if args.stage == "grid" else PUBLISHED
+    shifts = range(-3, 4) if args.stage in ("grid", "delete") else PUBLISHED
     panels = {h: collect(days, h) for h in shifts}
     if args.stage == "verify":
         verify(panels)
@@ -209,5 +243,7 @@ if __name__ == "__main__":
         swap(panels)
     elif args.stage == "account":
         account(panels, days)
+    elif args.stage == "delete":
+        delete(panels)
     else:
         grid(panels)
