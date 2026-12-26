@@ -95,8 +95,9 @@ def simulate(rng, seconds):
         history.append(results)
     for rate, row in zip(RATES, np.array(history).transpose(1, 0, 2)):
         diff = row[:, :2]-row[:, 2:]
+        discordant = [int((diff[:, 1] == s).sum()) for s in (1, -1)] if EACH < 4 else []
         print(seconds, rate, ' '.join(f'{x:.6f}' for x in [
-            *row.mean(0), *diff.mean(0), *(diff.std(0, ddof=1)/np.sqrt(TRIALS))]), flush=True)
+            *row.mean(0), *diff.mean(0), *(diff.std(0, ddof=1)/np.sqrt(TRIALS))]), *discordant, flush=True)
 
 
 if __name__ == '__main__':
@@ -107,3 +108,11 @@ if __name__ == '__main__':
         print('seconds rate frozen_dB frozen_pass rebuilt_dB rebuilt_pass diff_dB diff_pass SE_dB SE_pass')
         for length in LENGTHS:
             simulate(rng, length)
+    elif sys.argv[1] == 'size':
+        for EACH in (1, 2):
+            N = GROUPS*EACH
+            rng = np.random.default_rng(319826+EACH)
+            print('recordings', N, 'opportunities', 3*N)
+            print('seconds rate frozen_dB frozen_pass rebuilt_dB rebuilt_pass diff_dB diff_pass SE_dB SE_pass frozen_only rebuilt_only')
+            for length in LENGTHS:
+                simulate(rng, length)
