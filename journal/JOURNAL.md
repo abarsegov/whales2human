@@ -2039,5 +2039,5 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **E184 · Is it the water of the very hour? Jordan Basin with buoy M01 and the distances of @lemonleks (plan 1e85d477672 at 18:48 UTC, scored at 18:49). OPEN.** 1,045 whales go along with 0.43 of the measured tide (-0.10 to 1.02). Pairs share 0.43 m/s (0.19 to 0.56), water alone gives 0.23 and 0.32 and is as strong in 10.6 and 24.2% (18.6 and 32.0% without the heaviest run). Weak test, 22 runs of dates. "In Jordan Basin they seem to" taken back in #3410.
 - **E185 · Tests 3 and 5 of #3410 with the distances of @lemonleks (announced 2223761df2d). Verdicts unchanged:** at most 6.6 and 5.0%, without four days 12.2 and 9.1%.
 - **Learnt about the model:** at M01 its tide is right and its slower currents half as strong as measured. Any test that uses GoMOFS for more than the tide needs a margin of two for the rest.
-- **#3166 merged** at 18:53 UTC. All open branches merge cleanly into main bd6acd98.
+- **#3166 merged** at 18:53 UTC, **#3173** at 19:00.
 - **Lesson:** a note to a colleague offered as new what #3325 had done. Read the whole chain of pull requests of a person before proposing a test to them (N42).
