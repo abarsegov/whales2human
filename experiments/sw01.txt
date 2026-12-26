@@ -1,0 +1,7 @@
+nominal sender matched controls unique-controls hits target-ranks
+a 48 452 312 0 0
+b 38 323 178 8 4
+n unique cue targets, combined, shared across arms 4 5 2
+raw percent cue control difference 9.30233 3.41224 5.89009
+screened percent cue control difference 4.65116 1.66805 2.98311
+first-mark uses span less than 10 s in every setting

@@ -1,0 +1,9 @@
+a pairs 29 minimum_distance_seconds 362
+a maximum_count raw=-1:0 screened=-1:0 credit=-1:0
+a minimum_distance raw=-1:0 screened=-1:0 credit=-1:0
+b pairs 23 minimum_distance_seconds 300
+b maximum_count raw=2:2 screened=2:2 credit=1:3
+b minimum_distance raw=2:2 screened=2:2 credit=1:3
+pooled pairs 52 minimum_distance_seconds 662
+pooled maximum_count raw=1:2 screened=1:2 credit=0:3
+pooled minimum_distance raw=1:2 screened=1:2 credit=0:3
