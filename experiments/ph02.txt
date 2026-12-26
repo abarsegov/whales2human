@@ -1,0 +1,11 @@
+Input fingerprint: ef1845280969c04e53922d800995ef757451a0dce77b93d8ad2050fb2d10141e
+Track filters: {'short': 690, 'low fit': 15, 'kept': 1714, 'missing fit kept': 0, 'missing kind kept': 429, 'other': 7}
+Tracks by site: {'HAT': 484, 'JAX': 231, 'VAC': 776, 'WIL': 223} recordings 1413 site-days 407 encounters 194
+Other deployment vs code label, >30 days: 990 exact 30 days across deployments: 0
+A pairs 21475 encounters 194 effective 20.69 widening 1.20864 +0.051429 -0.040847 +0.149655 near pairs 2933 near 0.476246
+Literal mask: - 0 + 88 score +0.051529
+Literal widened +0.051529 -0.040807 +0.149754
+Verdict: undecided
+B pairs 79064 encounters 81 effective 25.03 widening 1.23445 +0.005413 -0.048723 +0.116017 near pairs 836 near 0.449877
+Literal mask: - 0 + 0 score +0.005413
+Verdict: not main

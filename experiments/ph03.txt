@@ -1,0 +1,16 @@
+Input fingerprint: ef1845280969c04e53922d800995ef757451a0dce77b93d8ad2050fb2d10141e
+Track filters: {'short': 690, 'low fit': 15, 'kept': 1714, 'missing fit kept': 0, 'missing kind kept': 429, 'other': 7}
+Tracks by site: {'HAT': 484, 'JAX': 231, 'VAC': 776, 'WIL': 223} recordings 1413 site-days 407 encounters 194
+Other deployment vs code label, >30 days: 990 exact 30 days across deployments: 0
+A pairs 21475 encounters 194 effective 20.69 widening 1.20864 +0.051429 -0.040847 +0.149655 near pairs 2933 near 0.476246
+Strict threshold and minimum benchmark +0.149655 +0.299311 half control +0.238123 97.5% +0.051429 -0.056654 +0.174996
+near pairs 2933 encounters 117 effective 20.86 joint valid 4000 reference +0.476246 +0.351830 +0.626658 half minus cross +0.186694 +0.084342 +0.307381
+overlap pairs 170 encounters 40 effective 17.37 joint valid 4000 reference +0.703870 +0.330072 +0.943931 half minus cross +0.300506 +0.098055 +0.472830
+B pairs 79064 encounters 81 effective 25.03 widening 1.23445 +0.005413 -0.048723 +0.116017 near pairs 836 near 0.449877
+Strict threshold and minimum benchmark +0.116017 +0.232034 half control +0.224938 97.5% +0.005413 -0.057076 +0.139478
+near pairs 836 encounters 43 effective 7.87 joint valid 4000 reference +0.449877 +0.154481 +0.866372 half minus cross +0.219525 +0.087633 +0.409594
+overlap pairs 34 encounters 14 effective 4.44 joint valid 4000 reference +0.880130 +0.588416 +1.059912 half minus cross +0.434652 +0.215998 +0.559120
+Omit HAT2017-509 66491 67 +0.006702 -0.058898 +0.143282
+Omit HAT2018-381 24920 71 +0.025829 -0.090368 +0.162566
+Omit HAT2018-501 43301 59 -0.009107 -0.075273 +0.092639
+Omit HAT2019-378 23416 46 -0.003894 -0.106259 +0.153230

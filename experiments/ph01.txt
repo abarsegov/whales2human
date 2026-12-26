@@ -1,0 +1,11 @@
+Boundary check (rounded seconds versus original hours): 0 changed pairs
+Recordings 821; whale rows 1876; encounters 77; company pairs 1871; cross-season same-hour recording pairs 18737
+Active encounters: company 44, strangers 77, union 77; widening 1.347, 1.272
+Company: +0.2319 [+0.1439, +0.3165] widened
+Strangers: +0.0042 [-0.0259, +0.0367] widened
+Company minus strangers: +0.2276 [+0.1406, +0.3120] widened
+Company/2 minus strangers: +0.1117 [+0.0627, +0.1609] widened
+Company excluding heaviest encounter 20 (17.0% of weight): +0.2148
+Exclude season 0: recordings 542, stranger pairs 6350, company +0.1835, strangers +0.0003, difference +0.1832
+Exclude season 1: recordings 568, stranger pairs 6604, company +0.2304, strangers +0.0053, difference +0.2251
+Exclude season 2: recordings 532, stranger pairs 5783, company +0.2903, strangers +0.0082, difference +0.2822

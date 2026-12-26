@@ -1,0 +1,5 @@
+# PH-04 • What stays on days classified as sperm whale days?
+
+26 Dec 2026 UTC · @abarsegov with OpenAI Codex. Follow-up to [PH-02](ph02.txt), using its pins, encounter definition, primary masks, intervals and decision rules. The previous code included 429 tracks without a positive kind. The #2986 classifier in days.py permits an empty label. Test whether the fixed 0.125 exclusion for B and undecided A persist when requiring both dates marked sperm. Count absent versus explicitly unclassified separately. Rebuild encounters after selection, and as a control retain the original encounter blocks to separate splitting from pair removal. Compare primary scores, upper limits, effective counts and near control. Report if a decision changes, without promoting this selective subset above the planned test. More clicks and more whales may change classification. These are day labels, not track identities.
+
+As bookkeeping identify deployments and causes for each literal-only A pair. Check if the mismatch also arises for any Hatteras pair. This is a post hoc sensitivity check on spent data. No new external evidence.
