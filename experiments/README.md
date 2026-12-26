@@ -34793,6 +34793,7 @@ python3 other_whales.py count $D    # count.txt, and power, after
 python3 marks.py count $D           # marks-count.txt, and power
 python3 attacks.py $D               # attacks.txt
 python3 together.py $D              # together.txt, both marks and what could fool them
+python3 turns.py $D                 # turns.txt, recorders that turn, made up
 python3 figure.py gulf-other-whales.png    # needs matplotlib
 ```
 

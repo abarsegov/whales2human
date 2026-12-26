@@ -14,6 +14,7 @@ After the score ([attacks](attacks.txt)) and the [second plan](plan-pulses.md), 
 ```sh
 python3 together.py distances.csv       # together.txt, both marks, no vote
 python3 attacks.py distances.csv        # attacks.txt, no vote
+python3 turns.py distances.csv          # turns.txt, recorders that turn, made up
 python3 marks.py count distances.csv    # marks-count.txt
 python3 marks.py power distances.csv    # marks-power.txt, made-up ways only
 python3 marks.py score distances.csv    # marks-score.txt
