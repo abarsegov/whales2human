@@ -1,7 +1,7 @@
-<!-- Title: [NEW] Hunting whales are as far away as the echoes of their clicks say: two landers side by side, planned test, 0.98 times (0.85 to 1.05) -->
+<!-- Title: [T-3512] Hunting whales are as far away as the echoes of their clicks say: two landers side by side, planned test, 0.98 times (0.85 to 1.05) -->
 ## One claim
 
-- **ID:** new track, about the ruler behind T-1254, T-1257, T-2097 and T-2559.
+- **ID:** T-3512, new track, about the ruler behind T-1254, T-1257, T-2097 and T-2559.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code chose the test, tried it on made-up whales, wrote the plan and scored it once.
 - **Type:** new result on our method, from recordings used before. Nothing here is about what whales do.
