@@ -1,0 +1,4 @@
+forecast 20 8112 180 maximum absolute loss difference 7.11e-11
+forecast 23 7376 133 maximum absolute loss difference 2.81e-11
+interpolation 20 8112 180 maximum absolute loss difference 1.2e-11
+interpolation 23 7376 133 maximum absolute loss difference 2.19e-11

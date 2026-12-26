@@ -1,0 +1,26 @@
+interpolation 20 files 9 masks 507 bins 8112 hits 180 own pooled augmented gain 0.141984195 0.139607143 0.139680820 -0.000073677
+interpolation 23 files 8 masks 461 bins 7376 hits 133 own pooled augmented gain 0.122250679 0.121165311 0.121168036 -0.000002725
+interpolation mean -0.000038201
+forecast 20 files 9 masks 507 bins 8112 hits 180 own pooled augmented gain 0.146909978 0.144597630 0.144414817 0.000182813
+forecast 23 files 8 masks 461 bins 7376 hits 133 own pooled augmented gain 0.126720000 0.125624594 0.125539100 0.000085494
+forecast mean +0.000134154
+gates [('above_negative', False), ('all_file_deletions', False), ('both_days', False), ('practical', False), ('sensitivity', True)]
+deletions file and refit interpolation gain
+sw140a_Coda_15 -0.000125616
+sw140a_Coda_16 2.0699e-05
+sw140a_Coda_2 3.6579e-05
+sw140a_Coda_3 3.8014e-05
+sw140b_Coda_11 -0.000152344
+sw140b_Coda_12 -1.8727e-05
+sw140b_Coda_13 -0.000157705
+sw140b_Coda_14 -3.6335e-05
+sw140b_Coda_25 7.0857e-05
+sw143a_Coda_1 -1.8699e-05
+sw143a_Coda_2 -4.8597e-05
+sw143a_Coda_3 2.5792e-05
+sw143a_Coda_4 -4.5414e-05
+sw143a_Coda_5 -0.000117811
+sw143a_Coda_6 -3.6337e-05
+sw143a_Coda_7 0.000114206
+sw143a_Coda_9 -8.3112e-05
+rank 0.65 three-family 1.0
