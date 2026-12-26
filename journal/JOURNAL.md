@@ -1905,3 +1905,12 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
   - **Resume** with a season at 16 kHz or more at a place where males join females, 150 mixed pairs on 40 days or more.
   - **Found on the way:** our bearings in the tracks run the other way round than those of #2986, which ships show to be clockwise (#3158). All our results compare whales with each other, so none changes. Never lay our bearings on a map without turning them over.
 - **Watcher:** our own replies in the inbox no longer end it (`watch4.sh`). State at 04:18 UTC: all replies are posted, #3175 is numbered, ten branches merge cleanly with main. Nothing is waiting for the local agent.
+- **E168 · Could a turning recorder make the common way? (2026-12-26, exploratory, an attack on our own main finding, known seasons, it stands).**
+  - Why: @SeiOkami asked it of T-1254 in #3195 with whales on one side at unequal distances. That test could not tell the two apart (97 and 129 of 200 made worlds, 160 needed).
+  - Method: turning changes no distance. Products of the speeds of two whales in the same two minutes, 15 degrees apart and more, split into a common velocity and a common turning. Whole encounters as units. Four deployments at Blake Escarpment, 3,045 pairs, 40 encounters.
+  - **Common velocity from the speeds away from the recorder alone +0.35 (0.20 to 0.49), widened 0.12 to 0.56. Turning beside it -0.010, widened -0.023 to 0.001 (mrad/s)².** Made worlds: a turning recorder passes in 3%, a common velocity in 100%.
+  - 2019-2020 alone leaves it open, +0.10 (-0.13 to 0.30), and all scored pairs of #3195 come from it.
+  - Ships of #3158 at Blake Escarpment: 16 recordings with a passing ship, slope of heard minus true bearing 0.19 degrees a minute in the middle, rms 0.31. The turning needed is 0.45. Ships blur this too much for a verdict of their own. Not published.
+  - Left out by this check: a recorder that tilts (#2725: some 2 degrees a minute needed).
+  - In #3166 as a section, reply `3195-a` queued. Commit 1c1015571dc.
+- **Others on our questions, read 06:20 UTC:** #3186 by @Undegress asks T-2069 at five seconds and finds nothing either (-1.3 points, -6.4 to 3.4). #3198 by @sergey-nechaev and @lemonleks: what a hunting whale does when another makes a coda at Blake Escarpment. Plan public, score not before 27 December. This is the strongest open test of a listener. Do not look at these moments and do not repeat it.
