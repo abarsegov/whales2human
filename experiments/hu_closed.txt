@@ -1,0 +1,103 @@
+[calreport.out]
+A cutoffs [0.0039741 0.0592825 0.0804795] distinct 199 199 199
+B cutoffs [-0.0051936  0.0851038  0.0855975] distinct 199 199 199
+[hu-null.txt]
+A D C L [3 1 4] mean retained 15897.275
+A any 8/120 [0.034,0.126] drop 5..13
+B D C L [3 3 4] mean retained 14381.216666666667
+B any 10/120 [0.046,0.147] drop 5..14
+[hu-D.txt]
+AD1 D C L [1 1 1]
+AD1 alone 1/60 [0.003,0.089] drop 1..5
+AD1 wrong 1/60 [0.003,0.089] drop 1..2
+AD1 AUC p05,50,95 [0.52067 0.54366 0.56934] gap 0.48959 difference 0.04911 eligibility 10 196.5
+AD1 local 0/60 [0.000,0.060] drop 0..0
+AD1 joint 0/60 [0.000,0.060] drop 0..0
+AD2 D C L [1 0 2]
+AD2 alone 1/60 [0.003,0.089] drop 1..5
+AD2 wrong 0/60 [0.000,0.060] drop 0..0
+AD2 AUC p05,50,95 [0.51878 0.54552 0.5721 ] gap 0.48076 difference 0.06098 eligibility 10 198.5
+AD2 local 0/60 [0.000,0.060] drop 0..0
+AD2 joint 0/60 [0.000,0.060] drop 0..0
+AD3 D C L [3 0 1]
+AD3 alone 3/60 [0.017,0.137] drop 2..10
+AD3 wrong 0/60 [0.000,0.060] drop 0..1
+AD3 AUC p05,50,95 [0.52235 0.54324 0.58463] gap 0.49909 difference 0.04819 eligibility 10 197.0
+AD3 local 0/60 [0.000,0.060] drop 0..2
+AD3 joint 0/60 [0.000,0.060] drop 0..0
+BD1 D C L [4 3 1]
+BD1 alone 4/60 [0.026,0.159] drop 1..3
+BD1 wrong 3/60 [0.017,0.137] drop 0..4
+BD1 AUC p05,50,95 [0.51408 0.54635 0.58057] gap 0.49103 difference 0.05096 eligibility 10 169.0
+BD1 local 0/60 [0.000,0.060] drop 0..1
+BD1 joint 0/60 [0.000,0.060] drop 0..0
+BD2 D C L [1 2 1]
+BD2 alone 1/60 [0.003,0.089] drop 0..2
+BD2 wrong 2/60 [0.009,0.114] drop 0..3
+BD2 AUC p05,50,95 [0.50794 0.54762 0.57952] gap 0.49652 difference 0.04478 eligibility 10 167.5
+BD2 local 1/60 [0.003,0.089] drop 0..2
+BD2 joint 0/60 [0.000,0.060] drop 0..0
+BD3 D C L [7 1 0]
+BD3 alone 7/60 [0.058,0.222] drop 0..7
+BD3 wrong 1/60 [0.003,0.089] drop 0..1
+BD3 AUC p05,50,95 [0.51739 0.54958 0.58725] gap 0.49291 difference 0.07094 eligibility 10 168.0
+BD3 local 0/60 [0.000,0.060] drop 0..2
+BD3 joint 0/60 [0.000,0.060] drop 0..0
+[hu-C.txt]
+AC1 D C L [ 0 10  1]
+AC1 alone 10/60 [0.093,0.280] drop 7..10
+AC1 wrong 0/60 [0.000,0.060] drop 0..2
+AC2 D C L [ 0 57  0]
+AC2 alone 57/60 [0.863,0.983] drop 53..59
+AC2 wrong 0/60 [0.000,0.060] drop 0..0
+AC3 D C L [ 0 60  3]
+AC3 alone 60/60 [0.940,1.000] drop 60..60
+AC3 wrong 0/60 [0.000,0.060] drop 0..0
+BC1 D C L [6 4 0]
+BC1 alone 4/60 [0.026,0.159] drop 2..6
+BC1 wrong 6/60 [0.047,0.201] drop 2..6
+BC2 D C L [ 0 45  1]
+BC2 alone 45/60 [0.628,0.842] drop 32..41
+BC2 wrong 0/60 [0.000,0.060] drop 0..0
+BC3 D C L [ 1 60  1]
+BC3 alone 59/60 [0.911,0.997] drop 59..60
+BC3 wrong 1/60 [0.003,0.089] drop 0..1
+[hu-L.txt]
+AL1 D C L [0 5 9]
+AL1 hit 9/60 [0.081,0.261] drop 5..11
+AL1 sham 1/60 [0.003,0.089] drop 0..2
+AL1 mean injected 0.04966 paired hit only/sham only 8 0
+AL2 D C L [ 0  8 60]
+AL2 hit 60/60 [0.940,1.000] drop 52..60
+AL2 sham 1/60 [0.003,0.089] drop 0..1
+AL2 mean injected 0.14619 paired hit only/sham only 59 0
+AL3 D C L [ 0  7 60]
+AL3 hit 60/60 [0.940,1.000] drop 60..60
+AL3 sham 0/60 [0.000,0.060] drop 0..3
+AL3 mean injected 0.28918 paired hit only/sham only 60 0
+AL3 reverse 0/60 [0.000,0.060] drop 0..0
+BL1 D C L [0 1 1]
+BL1 hit 1/60 [0.003,0.089] drop 0..3
+BL1 sham 0/60 [0.000,0.060] drop 0..0
+BL1 mean injected 0.04915 paired hit only/sham only 1 0
+BL2 D C L [ 2  2 49]
+BL2 hit 49/60 [0.701,0.894] drop 28..48
+BL2 sham 1/60 [0.003,0.089] drop 0..1
+BL2 mean injected 0.14717 paired hit only/sham only 48 0
+BL3 D C L [ 1  2 60]
+BL3 hit 60/60 [0.940,1.000] drop 60..60
+BL3 sham 1/60 [0.003,0.089] drop 0..3
+BL3 mean injected 0.28896 paired hit only/sham only 59 0
+BL3 reverse 0/60 [0.000,0.060] drop 0..0
+[hu09.out]
+A median AUC actual, zero 0.543237 0.534583 paired d05,d50,d95 [-0.025863  0.009962  0.037547] positive 38 tied 0 of 60
+B median AUC actual, zero 0.549578 0.552519 paired d05,d50,d95 [-3.7798e-02  2.0000e-05  3.3464e-02] positive 30 tied 0 of 60
+[hu-flat.txt]
+median two-event detector & position, same eligible, 13-event detector & position, n2 n13 groups13
+B flat 0.554103 0.575096 0.541434 0.569981 0.504258 0.500851 168.000000 110.000000 10.000000
+actual minus control [-0.038916 -0.000321  0.037596] above 27 of 60
+zero scores at distance 0..11 from right edge [1.     1.     1.     1.     0.0691 0.0687 0.0686 0.0686 0.0686 0.0686
+ 0.0686 0.0686]
+[hu-verify1.txt]
+assessment corpora 1320 rank decisions checked 59400
+calibration worlds 398 unique family-stage-level-replicate IDs 1718

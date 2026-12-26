@@ -1,0 +1,15 @@
+[hu-prepare.txt]
+input rows 400 eligible before labels 396 excluded [('short_or_unordered', 4)]
+[hu-speech-lock.txt]
+frozen utterance predictions 396 f9d97889d43431c4454e7c29b5055315c01be3a1c4cf697ae1f7c63e0bf00b09
+[hu08.out]
+speakers 40 counts [('other_events', 20592), ('utterances', 396), ('word_starts', 7858)]
+AUC 0.5230433 gap 0.5287179 difference -0.0056746 rotations below 999/999
+rotation p05 p50 p95 [0.492352 0.499438 0.507329]
+drop-speaker range 0.5216466 0.5242951
+informative False
+[hu-speech-edge.txt]
+speech mean two-event detector & position, same eligible, 13-event detector & position, n2 n13 speakers13
+0.523043 0.502196 0.522255 0.498331 0.525030 0.510494 396.000000 330.000000 40.000000
+zero scores at distance 0..11 from right edge [1.     1.     1.     1.     0.0076 0.0076 0.0076 0.0076 0.0076 0.0076
+ 0.0076 0.0076]
