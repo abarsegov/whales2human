@@ -1941,3 +1941,4 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
   - All eleven remarks were right and are taken over: #3007 1ae8e09d60c, #3136 8cd32592ca2, #3173 5fc2b23c27b, #3175 bd01bd1b108, texts of five pull requests, comment `2713-d`.
   - **Lesson:** a title and a claim have to carry the limit of the test (0.30 m/s, one place, whose tracks). The number of encounters belongs to each row and not to the table. After a table is made again, look for posted comments that quote the old one.
   - **Codex handoff of 24 December:** read then, not written down. #2502 is merged, #1991 and #1863 are with their authors, no outreach for #26.
+- **C1 (07:36 UTC):** Codex checks `years.py`, `elsewhere.py` and the limit of 0.125 of #3007 at 1ae8e09d60c with a program of its own, on `codex/place-hour-check`. Leave `experiments/place-hour` as it is until the answer stands in `codex-notes.md`.
