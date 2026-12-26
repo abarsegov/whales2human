@@ -84,3 +84,7 @@ We expect both to hold, test 1 with less than +0.32.
 - **Water that changes after an hour or two,** such as internal waves, is not ruled out. The buoy gives hourly means only, 38 km from the recorder in Jordan Basin. 85 km inside nobody measured.
 - One whale followed as two, and a recorder that turns for an hour, would also fade within hours. A turning recorder makes whales more than 90 degrees apart look opposite, so that part is shown on its own.
 - **A common course that lasts an hour is no sign that one whale listens to another.** Food, a common goal or company would do the same.
+
+## Outcome, 23:44 UTC on 26 December 2026: TOO FEW, not scored
+
+With [the new whales of @lemonleks](https://github.com/lemonleks/whales2human/blob/79931bd84a9/experiments/whale-distances/new/README.md), `distances-new.csv` with SHA-256 `d13dade8d0d6`. 10 whales on 9 new dates 85 km inside, 4 on 4 in Jordan Basin, and not one pair, neither at the same moment nor hours apart ([count](new-count.txt), [score](new-score.txt)). Needed were stretches worth 12 and 14. Which way they swam was not looked at. **This says nothing about the common course or the water.**
