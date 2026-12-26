@@ -1,25 +1,25 @@
 -- both marks
-two whales by either mark, one whale by neither: +0.23 (+0.08 to +0.38), 1389 pairs on 75 dates in 53 stretches worth 24.2
-two by place, spacing does not tell: +0.20 (+0.04 to +0.36), 755 pairs on 67 dates in 48 stretches worth 26.4
+two whales by either mark, one whale by neither: +0.24 (+0.08 to +0.39), 1380 pairs on 75 dates in 53 stretches worth 24.1
+two by place, spacing does not tell: +0.21 (+0.04 to +0.37), 746 pairs on 67 dates in 48 stretches worth 26.3
 two by place, one by spacing: +0.42 (-2.59 to +1.64), 9 pairs on 6 dates in 5 stretches worth 3.1
 one by spacing, and by place it can be: +0.57 (+0.41 to +0.74), 296 pairs on 43 dates in 31 stretches worth 21.6
 strangers for the first line -0.03, 0.00% as high
-without the heaviest stretch +0.23 (+0.06 to +0.39)
+without the heaviest stretch +0.23 (+0.07 to +0.40)
 without any one stretch +0.21 to +0.28, stretches above 0: 37 of 53
-  85 km inside: +0.29 (+0.14 to +0.46), 416 pairs on 44 dates in 35 stretches worth 20.6
-  Jordan Basin: +0.19 (-0.07 to +0.41), 973 pairs on 32 dates in 21 stretches worth 11.5
-  0.2 to 0.5 hours: +0.27 (+0.09 to +0.44), 676 pairs on 67 dates in 47 stretches worth 24.1
-  0.5 to 1 hours: +0.19 (-0.03 to +0.39), 459 pairs on 54 dates in 40 stretches worth 21.8
-  1 to 1.5 hours: +0.21 (-0.00 to +0.47), 254 pairs on 44 dates in 31 stretches worth 16.1
-  0.5 of the tide taken off, both with a distance: +0.23 (+0.07 to +0.38), 1373 pairs on 75 dates in 53 stretches worth 24.1
-  1.0 of the tide taken off, both with a distance: +0.23 (+0.07 to +0.38), 1373 pairs on 75 dates in 53 stretches worth 24.2
+  85 km inside: +0.30 (+0.14 to +0.47), 409 pairs on 44 dates in 35 stretches worth 20.6
+  Jordan Basin: +0.19 (-0.07 to +0.41), 971 pairs on 32 dates in 21 stretches worth 11.5
+  0.2 to 0.5 hours: +0.27 (+0.09 to +0.44), 673 pairs on 67 dates in 47 stretches worth 24.1
+  0.5 to 1 hours: +0.18 (-0.03 to +0.39), 454 pairs on 54 dates in 40 stretches worth 21.3
+  1 to 1.5 hours: +0.22 (+0.00 to +0.48), 253 pairs on 44 dates in 31 stretches worth 16.0
+  0.5 of the tide taken off, both with a distance: +0.23 (+0.08 to +0.38), 1364 pairs on 75 dates in 53 stretches worth 24.0
+  1.0 of the tide taken off, both with a distance: +0.23 (+0.07 to +0.38), 1364 pairs on 75 dates in 53 stretches worth 24.1
 -- can one whale be read as two?
 each alone in its recording, within 5 degrees and 0.5 hours: one spacing 38, two 2, 5% two, neither 166
-each alone in its recording, 12 degrees apart or more, can be one by place: one spacing 56, two 32, 36% two, neither 190
+each alone in its recording, 12 degrees apart or more, can be one by place: one spacing 56, two 32, 36% two, neither 191
 -- a recorder that turns: less and more than 90 degrees apart added, 0 for a turn
-  less than 90 degrees apart: +0.28 (+0.14 to +0.43), 876 pairs on 66 dates in 46 stretches worth 23.8
+  less than 90 degrees apart: +0.29 (+0.14 to +0.44), 867 pairs on 66 dates in 46 stretches worth 23.7
   more than 90 degrees apart: +0.14 (-0.14 to +0.40), 512 pairs on 34 dates in 27 stretches worth 12.7
-  added +0.43 (+0.07 to +0.77)
+  added +0.44 (+0.08 to +0.78)
   with whales heard together +0.47 (+0.11 to +0.81)
 -- one whale less two whales, from the same stretches
-  +0.34 (+0.12 to +0.57)
+  +0.33 (+0.11 to +0.57)

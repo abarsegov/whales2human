@@ -26,7 +26,7 @@ def read(path):
     for w in S.read(path):
         r = limits[w["ear"], w["rec"], w["id"]]
         if w["d"]:
-            out.append(w | {"low": float(r["low"] or r["distance"]), "high": float(r["high"] or r["distance"]), "sure": r["sure"] == "yes"})
+            out.append(w | {"low": float(r["low"] or r["distance"]), "high": float(r["high"] or "inf"), "sure": r["sure"] == "yes"})
     return out
 
 
@@ -35,8 +35,15 @@ def between(a, b, least=True):
     c = np.cos(np.radians(S.gap(a, b)))
     if not least:
         return float(np.sqrt(max(a["d"] ** 2 + b["d"] ** 2 - 2 * a["d"] * b["d"] * c, 0)))
-    x, y = np.linspace(a["low"], a["high"], 41)[:, None], np.linspace(b["low"], b["high"], 41)[None]
+    # an empty "high" is no upper limit. The least is reached with one of the two at its lower limit and the other as near to it as its own limits allow
+    x, y = np.array([a["low"], np.clip(b["low"] * c, a["low"], a["high"])]), np.array([np.clip(a["low"] * c, b["low"], b["high"]), b["low"]])
     return float(np.sqrt(np.maximum(x * x + y * y - 2 * x * y * c, 0)).min())
+
+
+def sturdy(a, b):
+    """still too far apart to be one whale if either of the two distances is thrown away, whichever it is"""
+    free = {"low": 0.0, "high": float("inf")}
+    return min(between(a | free, b), between(a, b | free)) > SPEED * 3600 * abs(a["h"] - b["h"])
 
 
 def split(W, speed=SPEED, least=True, hours=HOURS):
@@ -135,6 +142,8 @@ def main(what, table, pool=None, known=None):
     S.tell("  too far apart by the distance itself, not by the least one", split(W, least=False)[0])
     S.tell("  both distances sure", [p for p in other if p[0]["sure"] and p[1]["sure"]])
     S.tell("  both up to 4.6 km, as tested with ships", [p for p in other if max(p[0]["d"], p[1]["d"]) <= 4600])
+    S.tell("  still too far apart if either distance is wrong by any amount", [p for p in other if sturdy(*p)])
+    S.tell("  one whale if one of the distances is wrong enough", [p for p in other if not sturdy(*p)])
     for place in S.NAME:
         S.tell(f"  {S.NAME[place]}", [p for p in other if p[0]["place"] == place])
     for ear in sorted({p[0]["ear"] for p in other}):

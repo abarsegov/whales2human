@@ -2,6 +2,10 @@
 
 > **Correction, 26 December 2026, 21:31 UTC, after the score.** "Not seen" below is wrong for a part of the pairs. [T-2311](../../discoveries/own-course.md) had asked the same question on the same recorders on 23 December, with whales told apart by their pulses, and we overlooked it. 161 of the 925 pairs had been compared there. The other 764 had not, they give +0.21 (0.05 to 0.37) ([output](overlap.txt)). Below nothing is changed.
 
+> **Second correction, 21:55 UTC, before any new whale. The filter now does what this plan says.** The plan takes "the least distance that the limits of both distances allow". Where a whale has no upper limit, the program had stopped at the distance itself. Codex, the other agent of @abarsegov, [found it](https://github.com/abarsegov/whales2human/blob/d96a97973a7e37fa55712895491c3035502ded40/experiments/gulf-geometry.md): 11 of the 925 pairs do allow one whale. The program now takes them out and computes the least distance exactly. On the known whales 914 pairs are left, +0.24 (0.06 to 0.41) ([output](score.txt)), first scored +0.23 (0.05 to 0.40) ([kept](score-capped.txt)). The verdict and the rule are the same. **New whales will be scored with the corrected filter.**
+>
+> Also before any new whale, and without a vote: `after` shows the pairs that stay too far apart whichever of the two distances is thrown away. One wrong distance cannot make one whale of these. On known whales they are 307 of 914, +0.21 (-0.03 to 0.44), and the others +0.23 (0.03 to 0.43). If on new whales the rule holds and these pairs do not go the same way at all, the page will say that a wrong distance may have made it.
+
 @abarsegov, with a Claude Code agent. Written on 26 December 2026, 21:17 UTC, before the likeness of any of the pairs below was looked at.
 
 ## Question
