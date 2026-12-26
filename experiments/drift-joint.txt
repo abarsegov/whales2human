@@ -1,0 +1,14 @@
+CX-01 monotone rate intersection
+ppm 79.666348719 feasible losing masks 0
+ppm 80.000000000 feasible losing masks 4
+241a nondecreasing
+241b nonincreasing
+joint 1121 singles 559 H-F, C-F +0.017194585 +0.007062303 rotation tail 5 RETIRE
+C-F by pair -0.000209164 +0.001088722 -0.002018230 +0.029387884
+relevant switches 12 order PASS
+241a concordant used minutes 675 positive 270
+241b concordant used minutes 675 positive 246
+CX-02 distinct used tag-minutes 1350 min changed 12 minimizers 3 maximum 28
+first minimum per tag 5 7
+joint witness per tag 8 11
+independent flag recount PASS
