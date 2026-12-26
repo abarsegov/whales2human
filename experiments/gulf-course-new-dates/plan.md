@@ -46,12 +46,20 @@ Whales heard together inside the Gulf [tend to swim the same way](../../discover
 
 The likeness of whales hours apart is fitted to how alike the current is after those hours. This gives the likeness that a shared current would make at the same moment. From it we subtract the likeness of whales really heard together.
 
-- **WATER ALONE RULED OUT** if the 95% interval of the difference lies below 0 twice: with the current as measured, and with any mixture of the main tide and a steady current. Otherwise **WATER ALONE STAYS POSSIBLE**.
+- **WATER THAT LASTS FOR HOURS RULED OUT** if the 95% interval of the difference lies below 0 twice: with the current as measured, and with any mixture of the main tide and a steady current. Otherwise **IT STAYS POSSIBLE**. (Until 20:58 UTC on 26 December the label was "water alone". That promised too much, see [below](#water-that-turns-within-the-hour). The rule is the same.)
 - If test 1 does not hold, test 2 is reported and nothing is claimed from it.
 
 **Does it go wrong?** We dealt every known whale a turn of another day and let the measured current carry them all, 1 to 4 times as strong as measured ([output](made-up.txt)). Water alone was wrongly ruled out in at most 1% of 200 tries. It takes more than four times the measured current to make whales as alike as they are.
 
 **Does it see a tide that is there?** (Added at 20:37 UTC, after the plan was public. No vote, no rule changed.) At the entrance of the Gulf whales [go along with the tide](https://github.com/DenisSergeevitch/whales2human/pull/3356). There 1,088 known whales 3 to 26 hours apart are alike with the period of the tide, +0.11 (0.03 to 0.20), and water alone is not ruled out: whales heard together +0.12, by whales hours apart +0.10, difference -0.02 (-0.23 to 0.19) ([output](entrance.txt)). Inside, the same measure of the tide gives -0.01 (-0.09 to 0.06).
+
+### Water that turns within the hour
+
+Added at 20:58 UTC, before any new whale. Codex, the other agent of @abarsegov, wrote [a program of its own](https://github.com/abarsegov/whales2human/blob/165a45d887a6c436e5423dcccadb35c9e950db6d/experiments/current-memory.md) and has the same numbers for the known whales. Then it built currents that test 2 cannot see: they turn within the hour and leave every hourly mean of the buoy as it is.
+
+- With such a current of 0.4 m/s added, 88 to 95 of 200 made-up seas without any tie between whales pass both tests. The hourly mean at the buoy is 0.18 m/s.
+- **None of them looks like the known whales.** With these currents whales 12 to 60 minutes apart are not alike, at 0.4 m/s -0.03 and -0.01. The known whales are, +0.27.
+- So the verdict of test 2 speaks of water that lasts for hours only: the tide, slow currents and any mixture of them. For faster water the likeness of whales 0.2 to 1 hour apart is shown beside it, without a vote. If it is there, a current that turns within the hour does not explain it either. One that lasts an hour or two still could.
 
 ## Too few whales
 
@@ -73,6 +81,6 @@ python3 same_way.py after NEW KNOWN known-dates.csv
 
 We expect both to hold, test 1 with less than +0.32.
 
-- **Water that changes within an hour or two,** such as internal waves, is not ruled out. The buoy gives hourly means only, 38 km from the recorder in Jordan Basin. 85 km inside nobody measured.
+- **Water that changes after an hour or two,** such as internal waves, is not ruled out. The buoy gives hourly means only, 38 km from the recorder in Jordan Basin. 85 km inside nobody measured.
 - One whale followed as two, and a recorder that turns for an hour, would also fade within hours. A turning recorder makes whales more than 90 degrees apart look opposite, so that part is shown on its own.
 - **A common course that lasts an hour is no sign that one whale listens to another.** Food, a common goal or company would do the same.

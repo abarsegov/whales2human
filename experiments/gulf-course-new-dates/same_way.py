@@ -350,9 +350,9 @@ def main(what, *a):
         else:
             print("TEST 1: TOO FEW, not scored")
         if enough[1] or what == "known":
-            print("TEST 2, can water alone do it?")
+            print("TEST 2, can water that lasts for hours do it alone?")
             up = [say(P, Q, k, name=t) for k, t in (("mean", "current as measured"), ("mix", "any mixture of tide and steady current"))]
-            print("  BY THE RULE:", "WATER ALONE RULED OUT" if max(up) < 0 else "WATER ALONE STAYS POSSIBLE")
+            print("  BY THE RULE:", "WATER THAT LASTS FOR HOURS RULED OUT" if max(up) < 0 else "IT STAYS POSSIBLE")
         else:
             print("TEST 2: TOO FEW, not scored")
     if what in ("after", "known"):

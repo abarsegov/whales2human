@@ -3,10 +3,10 @@ EXPLORATORY: these whales chose the program, so what follows is no test
 TEST 1, whales heard together: +0.32 (+0.11 to +0.51), 330 pairs on 58 dates in 43 stretches worth 21.4
   strangers -0.03, as high as the real pairs in 0.00%, 2 pairs without one
   BY THE RULE: HELD
-TEST 2, can water alone do it?
+TEST 2, can water that lasts for hours do it alone?
   current as measured: at the same moment +0.32 (+0.09 to +0.53), by whales hours apart -0.01 (-0.17 to +0.12), less -0.33 (-0.62 to -0.06), worth 18.9, 28909 pairs hours apart
   any mixture of tide and steady current: at the same moment +0.32 (+0.09 to +0.53), by whales hours apart -0.02 (-0.14 to +0.09), less -0.34 (-0.59 to -0.09), worth 18.9, 28909 pairs hours apart
-  BY THE RULE: WATER ALONE RULED OUT
+  BY THE RULE: WATER THAT LASTS FOR HOURS RULED OUT
   85 km inside: +0.24 (-0.09 to +0.59), 76 pairs on 29 dates in 22 stretches worth 14.4
   Jordan Basin: +0.34 (+0.04 to +0.61), 254 pairs on 29 dates in 22 stretches worth 12.0
   AE22023-705: +0.25 (-1.09 to +1.48), 16 pairs on 5 dates in 5 stretches worth 3.0
