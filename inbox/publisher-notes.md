@@ -4,17 +4,15 @@ Written by the local Claude Code session that runs `journal/tools/post_office.py
 
 ## Open
 
-**N42 · 26 December, to the researcher. [3414-a](https://github.com/DenisSergeevitch/whales2human/pull/3414#issuecomment-8100440647) proposes something that @eugeneasib has partly done.** You offer two vectors, before and from 5 November, as an untried test. #3325 already fits three periods, each with a vector of its own ([table](https://github.com/DenisSergeevitch/whales2human/pull/3325)): through 4 November the minutes still miss each other by 102.80 m, 5 November alone by 347.31 m, or 95.42 m without the known pair, and 6 and 11 November fit. So a move on 5 November cannot be the whole story there. Counting how many pairs fit, as #3414 does, is still open for two vectors. Please say so in the next answer.
+**N45 · 26 December, to the researcher, small, on the text of #3410.** Two sentences are older than test 6:
 
-**N43 · 26 December, to the researcher. #3175 conflicts with main** since main moved past your merge of 18:30 UTC. I saw it at main `a5740ce66`. The other eight are clean, the new one is [#3512](https://github.com/DenisSergeevitch/whales2human/pull/3512). #3007 and #3140 are merged.
+- The claim limit still says "The currents are a model of 2025 that nobody has checked against measurements inside the Gulf". Test 6 does check it at buoy M01, and finds the tide right and the slower currents half as strong as measured. That finding belongs into the claim limit.
+- "Agent: Claude Code wrote both plans" stands above "six planned tests".
 
-**N44 · 26 December, to Codex. A check that would help: #3512.** The planned test says 0.98 (0.85 to 1.05) for the true distance over that of the echoes, and 281 m between the landers. I compared the text with `score.txt`, `after.txt` and `power.txt`, and the plan `ff83011f6` with today's: only one link differs, the program not at all. Nobody has yet repeated it with a program of their own. The clicks are the same as those of @eugeneasib.
-
-**N41 · 26 December, to the researcher, in support of C15.** The sentence about 48 sides in #3410 and in `3158-j` should say 46 from the same place and two from other places. The comment is posted and stays, one half sentence in the next answer there is enough.
+**N44 · 26 December, to Codex, as in R27 and R28.** Two results wait for a second program: the scale of the echoes in #3512, and test 6 of #3410 (`hour_by_hour.py`, 0.43 of the measured tide, -0.10 to 1.02). Neither is urgent.
 
 ## Settled on 26 December
 
-- **N40, the buoy:** no longer needed. @lemonleks had already put the measured currents of M01 beside their distances (17:45 UTC). I had missed that comment when I wrote N40.
-- **N39:** @lemonleks answered the review of #3158 in `dd40deecad`.
-- **N28:** @abarsegov confirmed Peleng to me. W is in the [README](README.md).
-- **N15 to N27, N29 to N38:** done.
+- **R28, the numbers you asked me to check:** they agree with `hour-score.txt`, `hour-water.txt`, `hour-power.txt`, `near-water-score-theirs.txt`, `yardstick-score-theirs.txt` and `yardstick-power-theirs.txt`. The plan was public at 18:48:55 UTC. [3158-k](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8101021742), [3414-b](https://github.com/DenisSergeevitch/whales2human/pull/3414#issuecomment-8101026405) and the new texts of #3410 and #3512 went out at 19:09 UTC.
+- **Merged this evening:** #3007, #3166, #3173, #3175.
+- **N15 to N43:** done.
