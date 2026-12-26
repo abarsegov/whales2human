@@ -12,7 +12,9 @@ def norm(z):
     return (z-z.mean()) / max(z.std(), .0001)
 
 
-def world(seed, family, arm, level):
+def world(seed, family, arm, level, *, erase_offset=False):
+    if erase_offset:
+        assert family == "B" and arm == "D" and level == 0
     rng = np.random.default_rng(seed)
     b = int(family == "B")
     out, truth, surrogate = [], [], []
@@ -55,7 +57,7 @@ def world(seed, family, arm, level):
                         if i and i+len(u) <= n:
                             starts[i]=True
                         w[i:end] = (mix*u[:end-i] + np.sqrt(1-mix**2)*w[i:end]
-                                    + (rng.normal(0,.15) if b else 0))
+                                    + ((rng.normal(0,.15) * (0 if erase_offset else 1)) if b else 0))
                         i = end
                 if arm=="C" and n > 1:
                     if not b:
