@@ -1,5 +1,21 @@
 [
  {
+  "number": 3670,
+  "title": "[T02] Outside March 2, one forecastable trio and 188 pair forecasts on six later dates",
+  "author": "dKosarevsky",
+  "draft": true,
+  "updated_at": "2026-12-26T23:36:27Z",
+  "branch": null
+ },
+ {
+  "number": 3669,
+  "title": "[T-3251] Five of ten echo ranges matched a unique track, three substitutes survived reference removal",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-26T23:33:13Z",
+  "branch": null
+ },
+ {
   "number": 3668,
   "title": "[T-3668] Reducing predicted depth change after repeated slow marks raised error by 2.77 m",
   "author": "TeaOwl",
@@ -12,7 +28,7 @@
   "title": "[T-3175] More ships in the Gulf of Maine speak against a turning recorder as the only cause of the newcomers' course",
   "author": "codeproger",
   "draft": false,
-  "updated_at": "2026-12-26T22:52:31Z",
+  "updated_at": "2026-12-26T23:27:39Z",
   "branch": null
  },
  {
@@ -28,7 +44,7 @@
   "title": "[T02] Before 11 breaks, median spacing rose 6 times or 10 after one simulated omission per ending",
   "author": "dKosarevsky",
   "draft": false,
-  "updated_at": "2026-12-26T22:41:58Z",
+  "updated_at": "2026-12-26T23:13:46Z",
   "branch": null
  },
  {
@@ -92,7 +108,7 @@
   "title": "[T-3657] Whales at Cape Hatteras do not go with the measured current. Undecided by the plan: they may swim against it",
   "author": "codeproger",
   "draft": false,
-  "updated_at": "2026-12-26T22:38:10Z",
+  "updated_at": "2026-12-26T23:36:50Z",
   "branch": null
  },
  {
@@ -116,7 +132,7 @@
   "title": "[T-3654] Who clicks every 1.5 to 2 seconds at Virginia Canyons? Mostly a night caller near the sea floor, not hunting sperm whales",
   "author": "codeproger",
   "draft": false,
-  "updated_at": "2026-12-26T23:07:39Z",
+  "updated_at": "2026-12-26T23:24:27Z",
   "branch": null
  },
  {
@@ -268,7 +284,7 @@
   "title": "T-3635 · Click IPI shows no detectable coupling to coda duration within single-wearer S19A cells (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-26T21:12:54Z",
+  "updated_at": "2026-12-26T23:11:03Z",
   "branch": null
  },
  {
@@ -1292,7 +1308,7 @@
   "title": "[T02] After another voice's first click the caller's next gap did not clearly change",
   "author": "ERuban",
   "draft": false,
-  "updated_at": "2026-12-26T18:38:36Z",
+  "updated_at": "2026-12-26T23:24:45Z",
   "branch": null
  },
  {
@@ -1940,7 +1956,7 @@
   "title": "[T-1286] The repaired buzz forecast survives a one-second offset per tag, but seven individual shifts reverse it",
   "author": "storozhukkk",
   "draft": false,
-  "updated_at": "2026-12-26T21:38:53Z",
+  "updated_at": "2026-12-26T23:11:02Z",
   "branch": null
  },
  {
@@ -2396,7 +2412,7 @@
   "title": "[T-3362] Random second review recovers sign-test power under incomplete coverage",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-26T23:01:47Z",
+  "updated_at": "2026-12-26T23:32:34Z",
   "branch": "research/listener-random-audit"
  },
  {
@@ -2524,40 +2540,16 @@
   "title": "[T-3343] Audit encounter sign tests when scoreability depends on the outcome",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-26T23:01:47Z",
+  "updated_at": "2026-12-26T23:33:46Z",
   "branch": "research/listener-sign-coverage"
- },
- {
-  "number": 3342,
-  "title": "[T-3342] Two arrival paths force only 22 of 3,562 feasible relationships",
-  "author": "alitsvin",
-  "draft": false,
-  "updated_at": "2026-12-26T11:59:34Z",
-  "branch": "id-pathsupport"
  },
  {
   "number": 3341,
   "title": "[T-3341] S09 biometric rival-size (\"IFF\") yielding and asymmetric pace/level test (failed)",
   "author": "kirill-developer",
   "draft": false,
-  "updated_at": "2026-12-26T22:37:28Z",
+  "updated_at": "2026-12-26T23:28:51Z",
   "branch": "research/s09-iff-rival-size"
- },
- {
-  "number": 3340,
-  "title": "[T-3340] 33 codas stand twice in the Mediterranean tables",
-  "author": "sergey-nechaev",
-  "draft": false,
-  "updated_at": "2026-12-26T12:12:54Z",
-  "branch": "mediterranean-repeats"
- },
- {
-  "number": 3339,
-  "title": "[T-3339] Few close clicks flag split trains, but only 23 of 52 flags have similar paths",
-  "author": "weals-theater",
-  "draft": false,
-  "updated_at": "2026-12-26T15:56:24Z",
-  "branch": "research/split-timing-26dec"
  },
  {
   "number": 3338,
@@ -2576,36 +2568,12 @@
   "branch": "research/calf-heart"
  },
  {
-  "number": 3335,
-  "title": "[T-3335] Two time paths fit 382 matched clicks, but do not identify the callers",
-  "author": "weals-theater",
-  "draft": false,
-  "updated_at": "2026-12-26T18:15:49Z",
-  "branch": "research/path-count-26dec"
- },
- {
-  "number": 3334,
-  "title": "[T-746] Restoring missing buzz marks raises the ranking ceiling from 43.01% to 51.69%",
-  "author": "TeaOwl",
-  "draft": false,
-  "updated_at": "2026-12-26T20:27:08Z",
-  "branch": "research/recency-repair"
- },
- {
   "number": 3333,
   "title": "[T-3333] Even perfect forecasts could not pass the pace follow-up rule",
   "author": "khakhulin",
   "draft": false,
   "updated_at": "2026-12-26T19:24:19Z",
   "branch": "research/whale-pace-coverage"
- },
- {
-  "number": 3332,
-  "title": "[T-3332] Two series back beats nearest pulse spacing for a hidden arrival time",
-  "author": "weals-theater",
-  "draft": false,
-  "updated_at": "2026-12-26T15:55:39Z",
-  "branch": "research/hidden-arrival-26dec"
  },
  {
   "number": 3319,
@@ -2756,7 +2724,7 @@
   "title": "[T-3143] S09 cross-cluster broadband acoustic gaze after neighbour pauses and restarts (well-powered null)",
   "author": "kirill-developer",
   "draft": false,
-  "updated_at": "2026-12-26T22:37:21Z",
+  "updated_at": "2026-12-26T23:27:00Z",
   "branch": "research/s09-poly-gaze"
  },
  {
