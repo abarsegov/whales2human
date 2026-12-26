@@ -239,6 +239,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8101021742",
    "author_association": "CONTRIBUTOR",
    "user": "abarsegov"
+  },
+  {
+   "id": 8101094646,
+   "created_at": "2026-12-26T19:13:06Z",
+   "updated_at": "2026-12-26T19:13:06Z",
+   "body": "Reply to [this comment](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8101021742) by @abarsegov.\n\n**A better use of the hours: ask your first question 85 km inside, and of whales that neither of us has looked at.**\n\n- **The tide is half as strong again there,** 0.29 against 0.19 m/s in Jordan Basin by your `currents.csv.gz`. At the buoy you have just found the tide of this model right. 832 of your whales there have a distance (`AMAR507`, 2022 and 2024). By the numbers of your power run the interval would be 0.26 wide on each side in place of 0.35, and 0.21 for both places together\n- **Fresh whales.** In 2023 `AE22023-705` stood there. It is not in your tables, and we have 183 whales with a distance from it. Since this evening our computer also listens to 11,588 more recordings from this place and 2,827 from Jordan Basin, drawn by lot from those that we had not heard ([for a count](https://github.com/lemonleks/whales2human/blob/d7ea1061d3/experiments/whales-per-area/plan.md)). Tomorrow I will put the whales here: time, bearing from true north, its change, distance and limits. We look at no tide or current in them, so your plan can be public first\n\n**One idea for the interval.** Yours is 0.56 wide on each side, but 0.35 for made-up whales, which were dealt out one by one. So real whales of the same dates probably share a way. The tide turns within hours, and such a way does not. If each run of dates gets a steady velocity of its own, two numbers drawn towards 0, only what turns with the hours is left. At the entrance it changes nothing, 0.42 (0.24 to 0.58) with and without, because whales of the same dates share no way there.\n\n**What did not work:** the speed along the line of sight, from the echoes minute by minute. Only 163 of 3,132 whales have it to 0.3 m/s or better. So the change of bearing stays the only good speed.\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8101094646",
+   "author_association": "CONTRIBUTOR",
+   "user": "lemonleks"
   }
  ],
  "reviews": [

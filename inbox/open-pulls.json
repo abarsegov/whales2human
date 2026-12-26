@@ -1,10 +1,170 @@
 [
  {
+  "number": 3552,
+  "title": "[T-3552] Previous delay wins on one date and shifted predictions beat both fits",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T19:37:40Z",
+  "branch": null
+ },
+ {
+  "number": 3551,
+  "title": "Cross-ocean scale-invariant rhythm evenness (Delta_E) scaling with click count (HETEROGENEOUS_OR_NULL)",
+  "author": "lebedevilya",
+  "draft": false,
+  "updated_at": "2026-12-26T19:37:22Z",
+  "branch": null
+ },
+ {
+  "number": 3550,
+  "title": "Usage frequency vs. within-type timing precision across three oceans (S02, S782M, S01) — NULL_OR_MIXED",
+  "author": "lebedevilya",
+  "draft": false,
+  "updated_at": "2026-12-26T19:37:07Z",
+  "branch": null
+ },
+ {
+  "number": 3549,
+  "title": "[T-3549] Does the timing pattern common to two calls predict movement?",
+  "author": "loglapa",
+  "draft": true,
+  "updated_at": "2026-12-26T19:35:58Z",
+  "branch": null
+ },
+ {
+  "number": 3548,
+  "title": "S03 vowel-switch localization across rhythm gaps (NULL)",
+  "author": "lebedevilya",
+  "draft": false,
+  "updated_at": "2026-12-26T19:36:52Z",
+  "branch": null
+ },
+ {
+  "number": 3547,
+  "title": "[T-3547] Same-end curvature can change the two-train contrast by at most one path maximum",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T19:36:19Z",
+  "branch": null
+ },
+ {
+  "number": 3546,
+  "title": "W2-4: Within-coda per-click IPI drift and speed-stability / focal / overlap precision (S19A)",
+  "author": "lebedevilya",
+  "draft": false,
+  "updated_at": "2026-12-26T19:35:46Z",
+  "branch": null
+ },
+ {
+  "number": 3545,
+  "title": "Sympatric vs. allopatric acoustic character displacement across Pacific clans (S02)",
+  "author": "lebedevilya",
+  "draft": false,
+  "updated_at": "2026-12-26T19:35:30Z",
+  "branch": null
+ },
+ {
+  "number": 3544,
+  "title": "[NEW] Cross-ocean small-integer rhythm-ratio quantization in sperm whale codas (ISOCHRONY_ONLY)",
+  "author": "lebedevilya",
+  "draft": false,
+  "updated_at": "2026-12-26T19:35:15Z",
+  "branch": null
+ },
+ {
+  "number": 3543,
+  "title": "[T-3543] Changing lag representatives alone leaves at least 27.91 m unexplained",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T19:33:46Z",
+  "branch": null
+ },
+ {
+  "number": 3542,
+  "title": "[T-3542] First crossings find more hidden arrivals with loud copies but fail the full test",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T19:32:05Z",
+  "branch": null
+ },
+ {
+  "number": 3541,
+  "title": "[T-3541] Two sight lines cannot guarantee a baseline choice with a free clock",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T19:30:53Z",
+  "branch": null
+ },
+ {
+  "number": 3540,
+  "title": "[T-3540] Two ordered streams allow both signs of persistence, but ±5 s receiver times preserve a positive mean",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-26T19:33:37Z",
+  "branch": null
+ },
+ {
+  "number": 3539,
+  "title": "[T-3539] Averaging two calls failed to improve reliably on a single call",
+  "author": "loglapa",
+  "draft": false,
+  "updated_at": "2026-12-26T19:34:37Z",
+  "branch": null
+ },
+ {
+  "number": 3538,
+  "title": "[T-3538] All 3,939 EM710 survey records predate the release by nearly a week",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T19:29:31Z",
+  "branch": null
+ },
+ {
+  "number": 3537,
+  "title": "[T-3537] Two days of joint BLE recording yield no nearby AIS track",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-26T19:28:39Z",
+  "branch": null
+ },
+ {
+  "number": 3536,
+  "title": "[T-3536] Bearing recovered 125 of 145 early links but accepted 68 substitutes",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-26T19:21:02Z",
+  "branch": null
+ },
+ {
+  "number": 3535,
+  "title": "[T-3535] Pairing in catalogue order reverses both transfers of a single-step timing model",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-26T19:24:17Z",
+  "branch": null
+ },
+ {
+  "number": 3534,
+  "title": "[T-1627] A search through interleaved clicks recovered 25 of 28 planted offsets but no new tag clock",
+  "author": "raphaelorlev",
+  "draft": false,
+  "updated_at": "2026-12-26T19:21:34Z",
+  "branch": null
+ },
+ {
+  "number": 3533,
+  "title": "[T-3533] Does timing change in either direction predict the same movement? No forecast passed",
+  "author": "loglapa",
+  "draft": false,
+  "updated_at": "2026-12-26T19:34:37Z",
+  "branch": null
+ },
+ {
   "number": 3532,
   "title": "Expand check_whale_guides.py to validate all .agents/skills/ and add offline unit tests",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T19:07:36Z",
+  "updated_at": "2026-12-26T19:17:19Z",
   "branch": null
  },
  {
@@ -17,10 +177,10 @@
  },
  {
   "number": 3530,
-  "title": "[T-3530] Does the rate of timing change predict vertical travel?",
+  "title": "[T-3530] Does faster change in click timing predict more movement? No forecast passed across ten batches",
   "author": "loglapa",
-  "draft": true,
-  "updated_at": "2026-12-26T19:04:25Z",
+  "draft": false,
+  "updated_at": "2026-12-26T19:34:37Z",
   "branch": null
  },
  {
@@ -36,7 +196,7 @@
   "title": "[T-3528] Whole paths bound one-caller compatibility in a right whale link model",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-26T19:06:38Z",
+  "updated_at": "2026-12-26T19:11:08Z",
   "branch": null
  },
  {
@@ -60,7 +220,7 @@
   "title": "[T-3525] Test changes between calls in 20,000 movement forecasts",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-26T19:01:10Z",
+  "updated_at": "2026-12-26T19:34:37Z",
   "branch": null
  },
  {
@@ -76,7 +236,7 @@
   "title": "[T-3523] Neighbour timing survives a contrast cancelling unequal gap variances in two catalogues",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-26T18:54:44Z",
+  "updated_at": "2026-12-26T19:13:17Z",
   "branch": null
  },
  {
@@ -92,7 +252,7 @@
   "title": "T-3521 · Post-peak acoustic duration is shorter than pre-peak duration in deep S429C dives (SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-26T18:53:34Z",
+  "updated_at": "2026-12-26T19:13:30Z",
   "branch": null
  },
  {
@@ -100,7 +260,7 @@
   "title": "[T-3520] Test ten directional timing rules across 20,000 vertical travel forecasts",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-26T18:54:34Z",
+  "updated_at": "2026-12-26T19:34:37Z",
   "branch": null
  },
  {
@@ -113,10 +273,10 @@
  },
  {
   "number": 3518,
-  "title": "[T-1362] Click delays from other dives preserve all seven Gulf departure orders in 56 of 70 assignments",
+  "title": "[T-1362] Other click delays fit seven Gulf departures, with no clear timing gain on 11 other dates",
   "author": "vellitbot",
   "draft": false,
-  "updated_at": "2026-12-26T18:56:47Z",
+  "updated_at": "2026-12-26T19:15:24Z",
   "branch": null
  },
  {
@@ -132,15 +292,15 @@
   "title": "[T-3516] Recent speed beat all 2,000 timing interactions after fitting separate effects",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-26T18:47:25Z",
+  "updated_at": "2026-12-26T19:34:37Z",
   "branch": null
  },
  {
   "number": 3515,
-  "title": "[T-3145] Can the test recover a click shift timed from past arrivals alone?",
+  "title": "[T-3145] A 2.2 ms shift timed from past clicks exceeded the reported upper limit in all 64 simulations",
   "author": "raphaelorlev",
-  "draft": true,
-  "updated_at": "2026-12-26T18:52:32Z",
+  "draft": false,
+  "updated_at": "2026-12-26T19:36:20Z",
   "branch": null
  },
  {
@@ -161,10 +321,10 @@
  },
  {
   "number": 3512,
-  "title": "[NEW] Hunting whales are as far away as the echoes of their clicks say: two landers side by side, planned test, 0.98 times (0.85 to 1.05)",
+  "title": "[T-3512] Hunting whales are as far away as the echoes of their clicks say: two landers side by side, planned test, 0.98 times (0.85 to 1.05)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-26T18:44:18Z",
+  "updated_at": "2026-12-26T19:08:43Z",
   "branch": null
  },
  {
@@ -188,7 +348,7 @@
   "title": "[T-3509] Four-second travel error fell 7.49% but shifted timing often did as well",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-26T18:41:12Z",
+  "updated_at": "2026-12-26T19:34:37Z",
   "branch": null
  },
  {
@@ -220,7 +380,7 @@
   "title": "[T-3505] Recent speed beat all 2,000 click-timing forecasts for depth range crossings",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-26T18:32:26Z",
+  "updated_at": "2026-12-26T19:34:37Z",
   "branch": null
  },
  {
@@ -236,7 +396,7 @@
   "title": "[T-2061] One swim past the target changes one of three results on movement toward a buzz",
   "author": "raphaelorlev",
   "draft": false,
-  "updated_at": "2026-12-26T19:04:40Z",
+  "updated_at": "2026-12-26T19:27:58Z",
   "branch": null
  },
  {
@@ -252,7 +412,7 @@
   "title": "[T-3501] Does timing predict departure magnitude when directions vary?",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-26T18:57:53Z",
+  "updated_at": "2026-12-26T19:34:37Z",
   "branch": null
  },
  {
@@ -284,7 +444,7 @@
   "title": "[T-3497] Test 200 forecasts of listener depth using call timing and prior movement",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-26T18:57:53Z",
+  "updated_at": "2026-12-26T19:34:37Z",
   "branch": null
  },
  {
@@ -308,7 +468,7 @@
   "title": "[T-3494] Direct timing corrections recovered all 20 planted effects but gave no stable forecast",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-26T18:57:53Z",
+  "updated_at": "2026-12-26T19:34:37Z",
   "branch": null
  },
  {
@@ -324,7 +484,7 @@
   "title": "[T-3492] Continuing recent speed beat 20 timing corrections learned on other dates",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-26T18:57:53Z",
+  "updated_at": "2026-12-26T19:34:37Z",
   "branch": null
  },
  {
@@ -356,7 +516,7 @@
   "title": "[T-3488] Four click patterns and five movement paths yielded no reliable forecast",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-26T18:57:53Z",
+  "updated_at": "2026-12-26T19:34:37Z",
   "branch": null
  },
  {
@@ -868,7 +1028,7 @@
   "title": "[T-3424] A peak-count rule gave one false alarm and no agreed turns in nine windows",
   "author": "mussolene",
   "draft": false,
-  "updated_at": "2026-12-26T15:20:20Z",
+  "updated_at": "2026-12-26T19:24:10Z",
   "branch": null
  },
  {
@@ -892,7 +1052,7 @@
   "title": "[T-3421] Multi-site pilot-whale silence replication, sperm-whale contrast, and spatial placebo (well-powered double null)",
   "author": "kirill-developer",
   "draft": false,
-  "updated_at": "2026-12-26T16:26:12Z",
+  "updated_at": "2026-12-26T19:24:06Z",
   "branch": null
  },
  {
@@ -908,7 +1068,7 @@
   "title": "[T-3419] Adding a neighbour’s click pace cut correct drift forecasts from 208 to 194 of 304",
   "author": "djsaijr",
   "draft": false,
-  "updated_at": "2026-12-26T17:09:09Z",
+  "updated_at": "2026-12-26T19:24:03Z",
   "branch": null
  },
  {
@@ -948,7 +1108,7 @@
   "title": "[T-3414] One projection fits 57 of 60 BLE file pairs, at most 11 within 89 m",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-26T18:39:52Z",
+  "updated_at": "2026-12-26T19:09:37Z",
   "branch": null
  },
  {
@@ -977,10 +1137,10 @@
  },
  {
   "number": 3410,
-  "title": "[T-3410] Whales at the entrance to the Gulf of Maine go with the tide, and in Jordan Basin they seem to. Water is not ruled out as the cause of their common course inside",
+  "title": "[T-3410] Whales at the entrance to the Gulf of Maine go with the tide. Inside, water is not ruled out as the cause of their common course",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-26T19:03:21Z",
+  "updated_at": "2026-12-26T19:09:07Z",
   "branch": "claude/gulf-water"
  },
  {
@@ -1428,7 +1588,7 @@
   "title": "[T-3353] Widening after every call beat using a stretched ending as a warning",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-26T18:13:54Z",
+  "updated_at": "2026-12-26T19:34:37Z",
   "branch": "research/paired-following"
  },
  {
@@ -1468,7 +1628,7 @@
   "title": "[T-3348] A speedup on the other tag saved 0.84% of forecast error against a 3% target",
   "author": "Waland2",
   "draft": false,
-  "updated_at": "2026-12-26T15:22:42Z",
+  "updated_at": "2026-12-26T19:37:24Z",
   "branch": "research/w2h-20261226-c3"
  },
  {
@@ -1484,7 +1644,7 @@
   "title": "[T-3346] Predicting a narrower depth range after a stretched ending increased error by 10 cm",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-26T18:13:54Z",
+  "updated_at": "2026-12-26T19:37:11Z",
   "branch": "research/paired-range"
  },
  {
@@ -1560,14 +1720,6 @@
   "branch": "research/calf-heart"
  },
  {
-  "number": 3336,
-  "title": "[T-3336] Repeating the last depth change beat braking after a stretched ending with equal date weights",
-  "author": "loglapa",
-  "draft": false,
-  "updated_at": "2026-12-26T18:13:54Z",
-  "branch": "research/paired-once"
- },
- {
   "number": 3335,
   "title": "[T-3335] Two time paths fit 382 matched clicks, but do not identify the callers",
   "author": "weals-theater",
@@ -1588,7 +1740,7 @@
   "title": "[T-3333] Even perfect forecasts could not pass the pace follow-up rule",
   "author": "khakhulin",
   "draft": false,
-  "updated_at": "2026-12-26T10:12:49Z",
+  "updated_at": "2026-12-26T19:24:19Z",
   "branch": "research/whale-pace-coverage"
  },
  {
@@ -1612,7 +1764,7 @@
   "title": "[T-866] A recent start helped at every clock offset, by 0.019 to 0.042 bits per screened gap",
   "author": "Waland2",
   "draft": false,
-  "updated_at": "2026-12-26T09:59:40Z",
+  "updated_at": "2026-12-26T19:24:15Z",
   "branch": "research/w2h-20261226-c1"
  },
  {
@@ -1700,7 +1852,7 @@
   "title": "[T-1328] Leaving room for the next click run changes the timing result only when doubtful starts count",
   "author": "ivan-magda",
   "draft": false,
-  "updated_at": "2026-12-26T18:40:58Z",
+  "updated_at": "2026-12-26T19:34:55Z",
   "branch": "audit/stop-schedules"
  },
  {
@@ -1710,14 +1862,6 @@
   "draft": false,
   "updated_at": "2026-12-26T17:56:12Z",
   "branch": "recorder-turns"
- },
- {
-  "number": 3290,
-  "title": "[T-3290] One five-click series carries the third acoustic group in a disputed conversation",
-  "author": "weals-theater",
-  "draft": false,
-  "updated_at": "2026-12-26T15:50:57Z",
-  "branch": "research/four-sources-26dec-728fc1"
  },
  {
   "number": 3289,
@@ -1768,14 +1912,6 @@
   "branch": "caller-ascent-coda-stay"
  },
  {
-  "number": 3264,
-  "title": "[T-3264] Two first third-number entries are repeats in matching four-start sequences",
-  "author": "weals-theater",
-  "draft": false,
-  "updated_at": "2026-12-26T18:34:07Z",
-  "branch": "research/before-third-26dec-5ec71c"
- },
- {
   "number": 3263,
   "title": "[T-3263] Only 4 of 32 opener completions keep a 2% Brier gain after every date removal",
   "author": "astandrik",
@@ -1822,14 +1958,6 @@
   "draft": true,
   "updated_at": "2026-12-26T15:00:36Z",
   "branch": "w2h/261226-cce11f47/43"
- },
- {
-  "number": 3252,
-  "title": "[T-3252] Matching search activity left 12 stroke comparisons and none also matched movement closely",
-  "author": "ivan-magda",
-  "draft": false,
-  "updated_at": "2026-12-26T18:40:11Z",
-  "branch": "research/search-before-strokes"
  },
  {
   "number": 3251,
@@ -1912,14 +2040,6 @@
   "branch": "w2h/261226-cce11f47/41"
  },
  {
-  "number": 3237,
-  "title": "[T-3237] Test whether older caller history improves return timing beyond seven seconds",
-  "author": "weals-theater",
-  "draft": false,
-  "updated_at": "2026-12-26T18:41:15Z",
-  "branch": "research/first-or-back-26dec-f358c1"
- },
- {
   "number": 3225,
   "title": "[T-2856] Check whether to withhold a sole recent name in Mauritius",
   "author": "alitsvin",
@@ -1996,7 +2116,7 @@
   "title": "[T-3158] Where is north for the whales? Passing ships say it, and check the directions of 21 sea-floor recorders",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-26T17:51:22Z",
+  "updated_at": "2026-12-26T19:13:06Z",
   "branch": "research/whale-north"
  },
  {
@@ -2188,7 +2308,7 @@
   "title": "[T-2847] A pattern of rhythm and sound does not find diving calls at sea",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-26T17:14:06Z",
+  "updated_at": "2026-12-26T19:15:23Z",
   "branch": "dive-call-search"
  },
  {
