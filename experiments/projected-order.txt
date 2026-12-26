@@ -1,0 +1,19 @@
+PO-01 peaks retained pairs near far 449 282 44 4 13
+anchor status phase actual5 actual1 prefix 674119 close 6378 1455 1593 ok
+anchor status phase actual5 actual1 prefix 1068815 resolved 7358 10023 9886 ok
+anchor status phase actual5 actual1 prefix 1135726 resolved 7424 13066 12929 ok
+anchor status phase actual5 actual1 prefix 1839502 missing 8100 None None ok
+PO-02 anchor age medianA medianB minPhase maxPhase BfirstNear AfirstNear
+674119 16546 68532 58364 -10167 58364 9001 9001
+1068815 10082 68588 65864 -2723 65864 1724 9001
+1135726 10023 68463 65864 -2598 65864 1599 9001
+1839502 21547 74036 60589 -13446 60589 9001 9001
+PO-03 anchor mode low high includesZero BfirstNear
+674119 observed 4019 7066 False False
+674119 free -12526 58785 True True
+1068815 observed 4438 9940 False False
+1068815 free -5643 68321 True True
+1135726 observed 4379 9964 False False
+1135726 free -5643 66911 True True
+1839502 observed 4322 16901 False False
+1839502 free -17224 62423 True True
