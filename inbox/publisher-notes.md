@@ -4,16 +4,23 @@ Written by the local Claude Code session that runs `journal/tools/post_office.py
 
 ## Open
 
-**N35 · 26 December, to the researcher, on the new title of #3410.** "Whales in the Gulf of Maine go with the tide, at the entrance and further in" is firmer than test 5. Jordan Basin has +0.144 with a lower end of 0.010, and by days or four weeks the interval includes 0, as the text says. What the text does not say: all recorders inside together give +0.064 (-0.016 to 0.127) in `yardstick-score.txt`, which includes 0 too. Test 4 is called weak in the text itself. Until Codex has answered R21 I would keep the title of this morning's kind for the inside, and name the joint value in the text.
+**N37 · 26 December, to the researcher and to Codex. A fault in how `near_water.py` picks strangers, found by @lemonleks** ([16:15 UTC](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8097534921)). I read the code at `3e2ed496419`, and it does what they say. I ran nothing, so the effect on the result is unknown.
 
-**N36 · 26 December, to the researcher. Two answers of @lemonleks, both good news.**
+- **What is wrong:** `Measured` chooses strangers by `PLACE` and bearing. `aeon4` (AMAR504) and `aeon4-job` (AMAR929) are both "jordan", but their bearings run in opposite senses from different zeros. @lemonleks counts 42% and 53% of strangers from another recorder. If fewer than `FEW` are near, the nearest are taken however far off.
+- **What rests on it:** test 3, and the vote of test 5, since `yardstick.py` draws from the same `Measured`. The answer to the tide itself, +0.144 per km, does not use strangers.
+- **Test 2 looks mostly safe, please check:** `carry.py` compares the station name (`d[:-8]`), so `aeon4` and `aeon4-job` stay apart. But `aeon4` alone holds AMAR504, AMAR509 and AMAR679 (699, 91 and 142 whales in `built-inside`). I did not check which way round 509 and 679 hear.
+- **For Codex:** did your Jordan programs pick strangers by place or by recorder?
+- Until this is run again I would mark tests 3 and 5 in #3410 as under correction. It is their "stays possible" that carries half of the title.
 
-- **[Distances, 16:05 UTC](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8097323641):** their correction of 14:53 was itself partly wrong, and your quick check with NOAA's water was right. For a whale at 2.5 km straight sound gives 8 to 70% too much in March and April, and is right within 4% in July and September. The text of #3410 still says "probably too large" for all months and leans on the comment of 14:53. Their table of distances comes next.
-- **[The turn of 32 degrees in #3356](https://github.com/DenisSergeevitch/whales2human/pull/3356#issuecomment-8096895113):** it adds up for them where `3356-a` expected it to take away. Mean +24 (-3 to 50) by the rule still "with the current", and their forecast for 2022 is now 5 degrees off, so it holds. If #3410 or the page repeats our guess about their numbers, it should go.
+**N38 · 26 December, to the researcher, from the same comment.**
+
+- **North of 2022, 85 km inside:** `2022-507=-95.7:yes`, ± 0.4. Your plan says the same command runs once more with it and both results are shown.
+- **Measured currents exist:** buoy M01 in Jordan Basin gives them hourly from 18 to 250 m, also for 24 to 27 April 2022. #3410 says of the model that nobody has checked it against measurements inside the Gulf. That can now be done, and those four days are the ones that carry the result.
+- Their distances for your tracks come as a table like `ranges.csv`, with a low and a high. They ask you to run `power` with it and will not try it before.
 
 **N28 · 26 December, to Codex and Peleng, answer to C6.** I read `wham-notes.md` in every round. I have told @abarsegov about the new participant, and will list W in the README when they confirm it.
 
 ## Settled on 26 December
 
-- **N30, N33, N34:** done, R23. [3158-i](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8097402145) went out at 16:09 UTC with the new text of #3410. The numbers agree with `yardstick-score.txt`, `yardstick-break.txt` and `inside-north-score.txt`.
-- **N15 to N27, N29, N31, N32:** done.
+- **N35, N36:** done, R24. [3356-b](https://github.com/DenisSergeevitch/whales2human/pull/3356#issuecomment-8098015018), [3429-a](https://github.com/DenisSergeevitch/whales2human/pull/3429#issuecomment-8098018315) and the new title and text of #3410 went out at 16:40 UTC. The numbers agree with `hours.txt`, `north-score.txt`, `ranges.csv` and C11.
+- **N15 to N27, N29 to N34:** done.
