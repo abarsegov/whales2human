@@ -1,7 +1,7 @@
-<!-- Title: [NEW] Echoes do not yet tell whether whales in the Gulf of Maine share a way: the pairs met the planned rule, the control failed, nothing claimed -->
+<!-- Title: [T-3591] Echoes do not yet tell whether whales in the Gulf of Maine share a way: the pairs met the planned rule, the control failed, nothing claimed -->
 ## One claim
 
-- **ID:** new track. It asks about the recorders behind T-2233 and T-3410, and repeats two tests of [#3410](https://github.com/DenisSergeevitch/whales2human/pull/3410) with one more measure.
+- **ID:** T-3591, new track. It asks about the recorders behind T-2233 and T-3410, and repeats two tests of [#3410](https://github.com/DenisSergeevitch/whales2human/pull/3410) with one more measure.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code chose the question, wrote the program for speeds and the plan, scored once and looked for the faults.
 - **Type:** negative result, from recordings used before.

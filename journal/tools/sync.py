@@ -31,7 +31,7 @@ BRANCHES = {                                                                # me
     "claude/forecast-table": (2331, "claude/who-leads"),
     "claude/lander-moved": (2968, None),
     "claude/gulf-water": (3410, None),
-    "claude/nearer-together": (0, None),
+    "claude/nearer-together": (3591, None),
     "claude/two-landers": (3512, None),
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
