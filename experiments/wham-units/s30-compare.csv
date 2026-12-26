@@ -1,0 +1,6 @@
+metric,before,after,gains,losses,net,useful
+order,15,10,0,5,-5,0
+constant,0,0,0,0,0,0
+isolated,0,0,0,0,0,0
+possible,20,19,0,1,-1,0
+quiet,0,0,0,0,0,0
