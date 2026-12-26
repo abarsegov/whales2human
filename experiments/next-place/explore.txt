@@ -1,0 +1,13 @@
+another whale, 0.3 to 1.5 hours later                 4776 rows, 14 stretches worth  4.2 | stays +0.41 | goes on +0.26 (+0.08 to +0.38), widened -0.05 to +0.47
+  without days of other animals                       3370 rows,  9 stretches worth  2.7 | stays +0.42 | goes on +0.25 (+0.00 to +0.36), widened -0.31 to +0.50
+any later whale                                       8145 rows, 14 stretches worth  4.2 | stays +0.52 | goes on +0.42 (+0.29 to +0.51), widened +0.19 to +0.58
+velocities of other days: goes on -0.15, 97.5% below -0.09
+  another whale, 0.3 to 0.75 hours later              2651 rows, 14 stretches worth  4.1 | stays +0.51 | goes on +0.25 (-0.10 to +0.43), widened -0.37 to +0.57
+  another whale, 0.75 to 1.5 hours later              2125 rows, 13 stretches worth  4.2 | stays +0.28 | goes on +0.25 (+0.10 to +0.36), widened -0.02 to +0.44
+  another whale, 1.5 to 3 hours later                 2645 rows, 11 stretches worth  4.8 | stays -0.05 | goes on +0.11 (+0.03 to +0.21), widened -0.04 to +0.29
+  another whale, 3 to 6 hours later                   2143 rows, 10 stretches worth  2.7 | stays +0.05 | goes on +0.02 (-0.02 to +0.02), widened -0.08 to +0.03
+made-up later whales in these recordings
+  only the earlier whale itself goes on              goes on -0.00 (-0.06 to +0.05), found in 0.0%, by random signs in 0.0%
+  only it goes on, the others stay near the earlier  goes on +0.03 (-0.02 to +0.10), found in 0.0%, by random signs in 1.0%
+  the earlier whale itself goes on and wanders       goes on -0.01 (-0.07 to +0.05), found in 0.0%, by random signs in 0.0%
+  it wanders, the others stay near the earlier       goes on +0.02 (-0.03 to +0.09), found in 0.5%, by random signs in 2.0%

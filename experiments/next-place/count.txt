@@ -1,0 +1,2 @@
+all: 664 pairs of recordings, 203 later recordings, 27 stretches worth 6.9, heaviest 29%, 13%, 12%, 11% | {'ble501': 71, 'ble508': 184, 'ble705': 375, 'sav509': 28, 'sav679': 5, 'wil504': 1}
+without days of other animals: 643 pairs of recordings, 193 later recordings, 24 stretches worth 6.7, heaviest 29%, 13%, 12%, 11% | {'ble501': 65, 'ble508': 184, 'ble705': 360, 'sav509': 28, 'sav679': 5, 'wil504': 1}

@@ -1,0 +1,10 @@
+  only the earlier whale itself goes on              goes on -0.05 (-0.09 to +0.01), found in 0.0%, by random signs in 0.0%
+  only it goes on, the others stay near the earlier  goes on -0.03 (-0.08 to +0.01), found in 0.0%, by random signs in 0.0%
+  the earlier whale itself goes on and wanders       goes on -0.05 (-0.10 to +0.01), found in 0.0%, by random signs in 0.0%
+  it wanders, the others stay near the earlier       goes on -0.04 (-0.10 to +0.01), found in 0.0%, by random signs in 0.0%
+  each goes on its own way                           goes on -0.06 (-0.11 to -0.01), found in 0.0%, by random signs in 0.0%
+  nobody goes on                                     goes on -0.08 (-0.14 to -0.02), found in 0.0%, by random signs in 0.0%
+  the company goes on a quarter                      goes on -0.00 (-0.06 to +0.05), found in 0.0%, by random signs in 0.5%
+  the company goes on a half                         goes on +0.07 (+0.01 to +0.12), found in 15.5%, by random signs in 36.5%
+  the company goes on in full                        goes on +0.22 (+0.16 to +0.28), found in 100.0%, by random signs in 100.0%
+  in full on average, unlike from stretch to stretch goes on +0.20 (+0.06 to +0.33), found in 50.5%, by random signs in 71.5%
