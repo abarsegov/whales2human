@@ -1,0 +1,60 @@
+verified pool, pair rows, side lists, donor edges 3080 472 944 85672
+prefix/instrument  pool_tracks  target_pairs
+aeon2-ecs/AMAR507 572 43
+aeon2/AMAR507 405 37
+aeon3-geb/AMAR501 15 0
+aeon3-geb/AMAR679 54 1
+aeon3/AMAR495 3 0
+aeon3/AMAR509 54 0
+aeon4-job/AMAR929 528 153
+aeon4/AMAR504 701 175
+aeon4/AMAR509 87 13
+aeon4/AMAR679 150 22
+aeon5-wib/AMAR504 198 4
+aeon5-wib/AMAR696 310 24
+aeon5/AMAR378 3 0
+target, pairs, usable, exposed, retained, original sides, sides with cross donor, strict sides, cross edges, expected cross draws, rate
+aeon2-ecs/AMAR507 43 42 0 42 81 0 81 0 0.0000000000 0.0000000000
+aeon2/AMAR507 37 37 0 37 74 0 74 0 0.0000000000 0.0000000000
+aeon3-geb/AMAR679 1 1 0 1 2 0 2 0 0.0000000000 0.0000000000
+aeon4-job/AMAR929 153 153 0 153 306 0 306 0 0.0000000000 0.0000000000
+aeon4/AMAR504 175 175 175 175 350 350 350 10908 51.3851100707 0.2936292004
+aeon4/AMAR509 13 13 13 13 26 26 26 1957 10.8875801274 0.8375061636
+aeon4/AMAR679 22 22 22 22 44 44 43 3838 19.0671015118 0.8666864324
+aeon5-wib/AMAR504 4 4 0 4 8 0 8 0 0.0000000000 0.0000000000
+aeon5-wib/AMAR696 24 24 22 24 48 32 48 389 1.6200863585 0.0675035983
+total 472 471 232 471 939 452 938 17092 82.9598780685 0.1761356222
+target <- donor, expected count
+aeon4/AMAR504 <- aeon4/AMAR509 17.4216047863
+aeon4/AMAR504 <- aeon4/AMAR679 33.9635052844
+aeon4/AMAR509 <- aeon4/AMAR504 9.3497494910
+aeon4/AMAR509 <- aeon4/AMAR679 1.5378306364
+aeon4/AMAR679 <- aeon4/AMAR504 17.2539637342
+aeon4/AMAR679 <- aeon4/AMAR509 1.8131377776
+aeon5-wib/AMAR696 <- aeon5-wib/AMAR504 1.6200863585
+missing sides before and after 5 6
+missing pairs before and after 1 1
+mean TV on surviving pairs 0.1761356222
+exceeds 1 percent True
+observed reference all, usable, restricted 0.2947934894 0.2946888661 0.2946888661
+
+Independent enumeration
+lost_pairs: 0
+mixed_sides: 452
+new_donor_side_support: 68580
+new_empty_sides: 6
+new_usable_pairs: 471
+old_donor_side_support: 85672
+old_empty_sides: 5
+old_usable_pairs: 471
+pairs: 472
+expected_cross_instrument: 82.9598780685
+cross_instrument_probability: 0.1761356222
+mean_tv_surviving_pairs: 0.1761356222
+route aeon4/AMAR504 <- aeon4/AMAR509: 17.4216047863
+route aeon4/AMAR504 <- aeon4/AMAR679: 33.9635052844
+route aeon4/AMAR509 <- aeon4/AMAR504: 9.3497494910
+route aeon4/AMAR509 <- aeon4/AMAR679: 1.5378306364
+route aeon4/AMAR679 <- aeon4/AMAR504: 17.2539637342
+route aeon4/AMAR679 <- aeon4/AMAR509: 1.8131377776
+route aeon5-wib/AMAR696 <- aeon5-wib/AMAR504: 1.6200863585
