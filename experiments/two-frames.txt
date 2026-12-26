@@ -1,0 +1,35 @@
+TF-01 windows tracks pairs days, weight 824 235 98 12 235.0
+before Nov 5 / later days 8 4
+groups spanning dates 0
+groups spanning dates 0
+orientation, loss, baseline m, S 1 170.236213 280.681694 0.984010
+synthetic geometry, arbitrary pair clock shifts, reported estimates PASS
+groups 12 m then S, raw 275.350513 291.398091 0.890343 1.031519
+groups 98 m then S, raw 276.741982 284.800809 0.909330 1.044275
+TF-02 wider 0 days 1 pairs 0 0 stretched m then S 273.218041 295.684650 0.852876 1.050523
+within 2 m and 0.015 True
+day tracks windows MAE in degrees at .75, 1, 1.30, rival minus 1
+20191028 14 57 1.28903 1.06359 1.04077 +0.22544 -0.02281
+20191029 1 2 0.96727 0.19846 0.41974 +0.76880 +0.22127
+20191030 36 118 1.27077 1.23387 1.35091 +0.03690 +0.11704
+20191031 40 146 1.52969 1.24508 1.27766 +0.28461 +0.03258
+20191101 18 52 1.40580 1.24175 1.26219 +0.16405 +0.02044
+20191102 70 260 1.94156 1.64843 1.63916 +0.29313 -0.00927
+20191103 2 5 0.81898 0.78264 0.76266 +0.03634 -0.01998
+20191104 7 14 2.79841 1.00826 1.65754 +1.79015 +0.64928
+20191105 20 79 1.69544 1.43736 1.46870 +0.25808 +0.03134
+20191106 20 77 1.15705 1.02616 1.03818 +0.13089 +0.01202
+20191110 3 4 0.65602 0.53593 0.59099 +0.12009 +0.05507
+20191111 4 10 1.55004 1.82863 2.10179 -0.27859 +0.27316
+overall days, track cells, windows 12 235 824 MAE 1.42334 1.10418 1.21753 differences +0.31916 +0.11335 wins 11 9
+TF-03 directional rule True
+TF-04 delete any day, min and max difference for each rival +0.18543 +0.37350 +0.06462 +0.12572
+early days, track cells, windows 8 188 654 MAE 1.50269 1.05276 1.17633 differences +0.44993 +0.12357 wins 8 5
+late days, track cells, windows 4 47 170 MAE 1.26464 1.20702 1.29992 differences +0.05762 +0.09290 wins 3 4
+near 20191103 missing
+near 20191106 missing
+near 20191110 missing
+near days, track cells, windows 9 120 410 MAE 1.58325 1.18338 1.37040 differences +0.39987 +0.18702 wins 8 7
+far 20191029 missing
+far 20191104 missing
+far days, track cells, windows 10 134 414 MAE 1.26244 1.17583 1.18792 differences +0.08661 +0.01209 wins 7 5
