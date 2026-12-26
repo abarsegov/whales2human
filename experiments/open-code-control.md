@@ -1,0 +1,5 @@
+# Did the controls test the program that was used?
+
+OC-06 · 26 December 2026 · Post hoc after [controls](oc03.txt), [real scores](oc04.txt) and [filters](oc05.txt). Selection chose south in all synthetic holds and north in all real holds. Thus the sensitivity of the adaptive procedure need not be the sensitivity of north. No change to the main result.
+
+Use the same recorded byte counts. For each program fixed in advance of this recount, repeat the split minus joint comparisons on all series, on both channels only and then on both without cross-channel ties. Show the real result and control range and median for both, even on cells where sensitivity fails. Keep the OC-03 criterion, median planted above largest null and at least eight of ten planted above it. Also show B minus joint in bytes before charges and the part of B minus joint remaining in B minus split (using equal container overhead for joint and split). This separates the advantage of the timing representation from any additional advantage of processing both channels together for this program. No new observations, program selection or claims about unseen populations.

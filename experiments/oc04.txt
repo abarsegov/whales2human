@@ -1,0 +1,24 @@
+net bpe, total net bits, positive blocks, south choices, split-joint bpe, min deletion bpe, excluded recurring wearers bpe
+null min median max +0.7635531 +0.8372284 +0.9026453
+planted min median max +1.1074528 +1.2097777 +1.2900611
+planted above max null 10 sensitive True
+block n B-bytes north-bytes south-bytes selected net-bpe
+2014-04-16 387 617 577 608 north -0.724175
+2014-04-24 252 427 417 436 north -1.244663
+2014-04-29 479 817 736 777 north -0.194260
+2015-03-02 7094 10971 9640 9692 north -0.030518
+2015-03-19 1060 1672 1540 1556 north -0.541698
+2015-03-26 2408 3845 3548 3621 north -0.546988
+2015-03-31 2510 4057 3717 3841 north -0.449899
+2015-04-07 234 365 323 345 north -0.128667
+2015-04-10 973 1499 1351 1373 north -0.321744
+2016-04-12 659 1139 1063 1141 north -0.619906
+2016-04-24 231 360 319 318 north -0.145096
+2016-05-12 266 452 424 428 north -0.718347
+2016-05-13 269 421 397 410 north -0.846362
+charged source bytes 3218 selector bytes 13
+drop each 2014-04-16=-0.518382 2014-04-24=-0.462246 2014-04-29=-0.571359 2015-03-02=-1.656155 2015-03-19=-0.600470 2015-03-26=-0.752776 2015-03-31=-0.773595 2015-04-07=-0.553560 2015-04-10=-0.609834 2016-04-12=-0.553431 2016-04-24=-0.551910 2016-05-12=-0.507419 2016-05-13=-0.497033
+('single',) series points split-joint B-joint bytes, blocks, split bpe 65 2397 47 311 12 +0.206751
+('both', 'tied') series points split-joint B-joint bytes, blocks, split bpe 82 14425 -25 2279 13 +0.015212
+real -0.5009479 -5128 0 0 +0.0578604 -1.6561551 -0.8597465
+compact False exceeds null False cross-stream lead False
