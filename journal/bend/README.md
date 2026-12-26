@@ -6,4 +6,4 @@ The quick check named in our answers to @lemonleks in [#3158](https://github.com
 - **August and October:** 3 to 19% too little in the middle at Jordan Basin, 3 to 24% at the place 85 km inside, and for single pairs of arrivals much less than that.
 - **85 km inside in January:** right within 1%.
 
-The water that a buoy measured in Jordan Basin bends sound more than this model does, as @lemonleks found.
+@lemonleks traced the same paths through water that a buoy measured in Jordan Basin and [finds](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8097323641) 8 to 70% too much in March and April for arrivals steeper than 10 degrees, and right within 4% in July and September.
