@@ -1,0 +1,55 @@
+prefixes, margins, no new wearer yet, >=3 references 1611 1609 1378 617
+case digest 9d81923fbc12f963c3237599fdc1669d4413db54ffeb2cb23a7524a861b4e5b6
+locked gain 0.0009421030, negatives 575
+verified tags 14 frequencies [10.0, 12.5]
+one-mark gain -0.0008875964
+unique REC and time, label1 vs Focal differences 1552 0
+S01 covered tags and negative issues 13 553
+issues any S01, S01 only >1ms, label1, label1 only >1ms 45 4 0 0
+critical issue sw106b same tag hits any, extra, label1 False False False
+critical nearest S01 onset outside or inside window, s 0.217035
+critical peer, additional padding, side of deployment sw106a 0 after
+distance s to attachment, attached mark, any mark, off-tag mark 9294.578635 23504.081435 8495.538435 8495.538435
+target, other, possible issues, intersecting attachment, listed start
+sw078a sw078b 17 15 1
+sw078a sw078c 17 15 5
+sw078c sw078a 2 2 1
+sw078c sw078b 2 2 0
+sw100a sw100b 1 1 0
+sw100b sw100a 50 19 0
+sw106a sw106b 4 0 0
+sw106b sw106a 2 0 0
+sw114b sw114a 3 3 0
+extra s, strict, exposed windows, with start, critical present 0 False 40 6 False
+critical peer, additional padding, side of deployment sw106a 60 after
+distance s to attachment, attached mark, any mark, off-tag mark 9234.578635 23444.081435 8435.538435 8435.538435
+extra s, strict, exposed windows, with start, critical present 60 False 40 10 False
+extra s, strict, exposed windows, with start, critical present 0 True 40 6 False
+additional padding, strict, S01 scope, both, either, low, high, sign change possible, +.005 possible
+0 False extra 0 10 0.0008077514 0.0012743796 False False
+0 False any 1 50 0.0006842570 0.0015683833 False False
+60 False extra 0 14 0.0007003383 0.0014847361 False False
+60 False any 3 52 0.0006600494 0.0017209889 False False
+0 True extra 0 10 0.0008077514 0.0012743796 False False
+0 True any 1 50 0.0006842570 0.0015683833 False False
+
+Independent enumeration
+prefixes, margins, no new wearer yet, >=3 references 1611 1609 1378 617
+case digest 9d81923fbc12f963c3237599fdc1669d4413db54ffeb2cb23a7524a861b4e5b6
+locked gain 0.0009421030, negatives 575
+verified tags 14 frequencies [10.0, 12.5]
+unique reversing two-metre pattern, windows 1
+same tag S01 any, S01 not within 1ms of S19A 45 4
+base possible attachment, actual on-tag onset, novel-or-cross, any-or-cross 40 6 10 50
+base novel union count, relaxed gain low/high 10 0.0008077514 0.0012743796
+base any union count, relaxed gain low/high 50 0.0006842570 0.0015683833
+base overlap novel/cross, any/cross 0 1
+plus60 possible attachment, actual on-tag onset, novel-or-cross, any-or-cross 40 10 14 52
+plus60 novel union count, relaxed gain low/high 14 0.0007003383 0.0014847361
+plus60 any union count, relaxed gain low/high 52 0.0006600494 0.0017209889
+plus60 overlap novel/cross, any/cross 0 3
+strict possible attachment, actual on-tag onset, novel-or-cross, any-or-cross 40 6 10 50
+strict novel union count, relaxed gain low/high 10 0.0008077514 0.0012743796
+strict any union count, relaxed gain low/high 50 0.0006842570 0.0015683833
+strict overlap novel/cross, any/cross 0 1
+witness minimum distance seconds: attachment, on-tag start, off-tag start 9294.578635 23504.081435 8495.538435
