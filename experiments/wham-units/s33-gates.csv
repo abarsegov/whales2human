@@ -1,0 +1,11 @@
+arm,rule,grouping,control_check
+H-G,Fair,0,
+H-G,Conditional,0,0
+HR-G,Fair,0,
+HR-G,Conditional,0,0
+D-G,Fair,0,
+D-G,Conditional,0,0
+P,Fair,0,
+P,Conditional,0,0
+Oracle,Fair,0,
+Oracle,Conditional,0,0
