@@ -1,0 +1,25 @@
+two whales by their spacing, 0.2 to 1.5 hours apart: +0.24 (+0.02 to +0.44), 634 pairs on 47 dates in 33 stretches worth 16.1
+  strangers -0.04, as high as the real pairs in 0.00%, 2 pairs without one
+  BY THE RULE: THE WAY LASTS BEYOND ONE WHALE
+no vote:
+  one whale by its spacing: +0.56 (+0.40 to +0.73), 305 pairs on 45 dates in 32 stretches worth 21.9
+  two whales, 0.2 to 0.5 hours: +0.34 (+0.07 to +0.59), 191 pairs on 35 dates in 25 stretches worth 14.3
+  one whale, 0.2 to 0.5 hours: +0.70 (+0.40 to +0.98), 34 pairs on 18 dates in 16 stretches worth 14.2
+  two whales, 0.5 to 1 hours: +0.23 (-0.06 to +0.51), 244 pairs on 36 dates in 28 stretches worth 14.9
+  one whale, 0.5 to 1 hours: +0.69 (+0.48 to +0.85), 131 pairs on 37 dates in 27 stretches worth 20.2
+  two whales, 1 to 1.5 hours: +0.20 (-0.03 to +0.49), 199 pairs on 32 dates in 22 stretches worth 13.0
+  one whale, 1 to 1.5 hours: +0.29 (+0.02 to +0.56), 140 pairs on 37 dates in 27 stretches worth 17.3
+  two whales, 85 km inside: +0.29 (-0.15 to +0.59), 80 pairs on 20 dates in 16 stretches worth 10.6
+  two whales, Jordan Basin: +0.23 (-0.03 to +0.49), 554 pairs on 27 dates in 18 stretches worth 10.5
+  two whales, 60 degrees apart or more: +0.21 (-0.20 to +0.61), 234 pairs on 24 dates in 18 stretches worth 8.4
+  two whales, more than 90 degrees apart: +0.24 (-0.29 to +0.71), 177 pairs on 17 dates in 14 stretches worth 7.1
+  two whales by spacing and by place: +0.28 (-0.12 to +0.65), 161 pairs on 30 dates in 22 stretches worth 14.1
+  two whales by spacing, place does not tell: +0.22 (+0.00 to +0.43), 457 pairs on 41 dates in 28 stretches worth 14.4
+  without the heaviest stretch +0.23 (-0.02 to +0.46)
+  calendar weeks, start 1: +0.26 (+0.06 to +0.46), 634 pairs on 47 dates in 31 stretches worth 17.0
+  calendar weeks, start 2: +0.25 (+0.05 to +0.46), 634 pairs on 47 dates in 31 stretches worth 16.2
+  calendar weeks, start 3: +0.24 (+0.02 to +0.44), 634 pairs on 47 dates in 27 stretches worth 14.3
+  calendar weeks, start 4: +0.22 (+0.01 to +0.40), 634 pairs on 47 dates in 26 stretches worth 13.4
+  calendar weeks, start 5: +0.22 (+0.01 to +0.41), 634 pairs on 47 dates in 28 stretches worth 14.7
+  calendar weeks, start 6: +0.27 (+0.07 to +0.47), 634 pairs on 47 dates in 30 stretches worth 15.4
+  calendar weeks, start 7: +0.26 (+0.05 to +0.47), 634 pairs on 47 dates in 29 stretches worth 15.3
