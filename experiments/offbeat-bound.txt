@@ -1,0 +1,16 @@
+issued / status 119 [('flagged', 6), ('missing', 17), ('scored', 96)]
+scored group sizes / at least five [2, 2, 3, 3, 4, 6, 6, 18, 52] 4
+with missing group sizes / at least five [2, 2, 3, 5, 5, 6, 7, 22, 61] 6
+with both group sizes / at least five [2, 2, 3, 5, 5, 6, 8, 23, 65] 6
+own / follow / mirror s 1.0724163 1.2715674 1.4543943
+k limits / best gain s / k / grid gain s 0 1 +0.02840667 +0.09477509 +0.02840274
+k limits / best gain s / k / grid gain s -1 0 +0.00000000 +0.00000000 +0.00000000
+separate early and late, lower k / ceiling s 0 +0.03076715
+separate early and late, lower k / ceiling s -1 +0.03264536
+follow reoptimized omitting each group, range s +0.01613819 +0.04028704
+recoverable 17
+half best subset / with support / all recovered, upper gains s -0.11934015 -0.11934015 -0.11934015
+follow best subset / with support / all recovered, upper gains s +0.03928117 +0.03928117 +0.03875858
+recoverable 23
+half best subset / with support / all recovered, upper gains s -0.11404775 -0.11404775 -0.11404775
+follow best subset / with support / all recovered, upper gains s +0.03952091 +0.03952091 +0.03832490
