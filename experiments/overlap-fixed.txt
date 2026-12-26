@@ -1,0 +1,16 @@
+OO-08 offset cells, one role per unit, original onset order and selected identities
+dev screen 1 n, order only, X, Y, either, maximum 1020 199 83 76 119 108
+  changed units, active units, cells tried, accepted, changed 36 69 14799 3688 1149
+  G outer bounds +0.531982 +0.920735
+later screen 1 n, order only, X, Y, either, maximum 207 84 15 20 27 26
+  changed units, active units, cells tried, accepted, changed 11 30 5656 582 154
+  G outer bounds +0.642120 +0.962725
+may screen 1 n, order only, X, Y, either, maximum 147 33 19 15 25 19
+  changed units, active units, cells tried, accepted, changed 8 13 2132 696 300
+  G outer bounds +0.395275 +1.008604
+dev screen 0 n, order only, X, Y, either, maximum 1137 212 106 100 160 142
+  changed units, active units, cells tried, accepted, changed 47 73 943 606 282
+later screen 0 n, order only, X, Y, either, maximum 247 102 48 49 65 61
+  changed units, active units, cells tried, accepted, changed 19 33 461 218 125
+may screen 0 n, order only, X, Y, either, maximum 147 33 19 15 25 19
+  changed units, active units, cells tried, accepted, changed 8 13 178 88 50
