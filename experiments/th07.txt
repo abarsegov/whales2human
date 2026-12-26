@@ -1,0 +1,6 @@
+bottom distinct ordered pairs 716 max deviations in costs, gains, choices 5.116e-13 5.116e-13 6.253e-13
+main D G H -0.17268845 -0.45630147 -1.95870902
+strict D G H 0.13365144 -0.43113576 -1.80232432
+buoy distinct ordered pairs 170 max deviations in costs, gains, choices 2.274e-12 1.251e-12 1.478e-12
+main D G H -0.16945828 -0.91239586 -2.87549969
+strict D G H 0.27167722 -0.84734417 -2.77011891

@@ -31,7 +31,7 @@ def features(x, y, j, lag):
     return p, ((p.bit_length(),(last>p)-(last<p)),(n.bit_length(),pace(both,8,0).bit_length()),context)
 
 
-def score(x,y,lag=0,check=False):
+def score(x,y,lag=0,check=False,totals=None):
     # Learn all three nested predictions together. X and Y are integer ms.
     base = {}
     tables = [{} for _ in 'ABC']
@@ -78,6 +78,8 @@ def score(x,y,lag=0,check=False):
             assert actual == trace[level] and decode(packet,y,mode,lag)==x
         trunc = score([v for v in x if v<30000],[v for v in y if v<30000],lag)
         assert trunc[0]==early[1]-early[2]
+    if totals is not None:
+        totals.extend(zip(early,late))
     return (early[1]-early[2],late[1]-late[2],late[0]-late[2])
 
 
