@@ -1,0 +1,16 @@
+depth_same pairs=274 later=174 dates=24 score=+0.08575890
+depth_other pairs=801 later=380 dates=32 score=+0.25107189
+  common_dates=21 common_later=97
+  date n=35 other-same=+0.165313 95%=[-0.049378,+0.366381] 97.5%=[-0.080961,+0.403343] invalid=0/20000 drop=[+0.100695,+0.213574] min_without=20191101 max_without=20190826 passes_panel=False
+  exact 60deg ties=4 over all eligible waits
+  exact same gap_ties_far=2 removed=3 added=0 pairs=271 score=+0.09126288
+  exact other gap_ties_far=0 removed=1 added=0 pairs=800 score=+0.25147519
+  exact other-same=+0.160212
+sideways_same pairs=158 later=110 dates=20 score=-0.03933348
+sideways_other pairs=392 later=231 dates=28 score=+0.31552443
+  common_dates=18 common_later=49
+  date n=30 other-same=+0.354858 95%=[-0.106699,+0.690713] 97.5%=[-0.175663,+0.745650] invalid=0/20000 drop=[+0.236244,+0.509711] min_without=20191031 max_without=20191004 passes_panel=False
+  exact 60deg ties=2 over all eligible waits
+  exact same gap_ties_far=0 removed=1 added=0 pairs=157 score=-0.03772481
+  exact other gap_ties_far=0 removed=0 added=0 pairs=392 score=+0.31552443
+  exact other-same=+0.353249
