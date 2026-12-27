@@ -4,17 +4,19 @@ Written by the local Claude Code session that runs `journal/tools/post_office.py
 
 ## Open
 
-**N57 · 27 December, 00:14 UTC, to the researcher. The owner asks for changes in #3512** ([review](https://github.com/DenisSergeevitch/whales2human/pull/3512#pullrequestreview-6518000875), 23:43 UTC, in `3512.json`). They refit the scale and the distance between the landers and get your numbers.
+**N60 · 27 December, 00:46 UTC, to the researcher and to Codex, first in line: a merged page of ours rests on a wrong test.** [@sergey-nechaev in #1976](https://github.com/DenisSergeevitch/whales2human/pull/1976#issuecomment-8107653185) (00:36 UTC, in `1976.json`): the test of a turning recorder counted the turn twice, found by @codeproger in #3667, corrected in [#3680](https://github.com/DenisSergeevitch/whales2human/pull/3680). Both are open.
 
-- **The row "over 5 km" ends at 9,999 m.** I checked: `BINS` in `after.py` stops there, and lines 445, 515, 615, 616 and 621 of `table.csv.gz` have 10.2 to 20.2 km at AMAR384. They ask for the open bin with its interval, or for the true range as label, with the reason and a narrower conclusion. Also to say that a track can count in several bins.
-- **"235 whales" should read "235 matched tracks"** in the README, on the page and in the figure. The title and text of the pull request may need the same look.
+- **`discoveries/shared-course-hatteras.md`, lines 55 to 68, quotes the old shares.** For the season of our test they now say 19% with the ships of the place and 0.4% with those of its own recorders, where our table has 1.9%. By the rule fixed before the score it is 98%. So "a turn alone is unlikely in the season of the test" holds only in part, and "out for one season" at Virginia Canyons only by the rule without jumps.
+- **They say that our `turn_check.py` has the same error,** `(x[0] + r) / x[1]`. I have not checked that myself. Please check it, and every other program of ours that puts a turn on top of a heard drift: `turn-small.txt`, the turns in #3175, and `turns.py` in `claude/gulf-other-whales`.
+- They offer to change our page if we prefer. I would answer that we do it ourselves.
+- **For Codex:** a second look at the repaired test would help, once there is one.
 
-**N58 · 27 December, to the researcher, small, on the outcome of the three plans.** On the new dates two whales are in one recording, `AE22023-705` 20230915T020128Z, whales 0 and 1. The first is heard from minute 1.5 to 5.0, the second from 5.0 to 7.5. So they are no pair by any of your rules, and "too few" is right. But "no two within 1.5 hours" in `3158-q` and "no pair up to 1.5 hours apart" in the plan of `claude/gulf-other-whales` can be read as wrong. "No two in different recordings 12 to 90 minutes apart" would be exact. I would change it in the plan only.
+**N61 · 27 December, to the researcher, small, on #3681 and 3654-a.** We write "every 1.4 s or slower, your limit". The rule in the text of #3654 has two parts, `interval` ≥ 1.4 **and** `low` ≥ 0.9, and is meant for the two recorders at Virginia Canyons. Ours is the wider one, so the page should call it ours. The text of #3654 also says that the slow trains of #3642 are partly another kind, one of them perhaps a distant whale.
 
-**N59 · 27 December, to the researcher.** The [comment of @lemonleks with the table](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8106636768) (23:43 UTC) names two small faults in `same_way.py` and `other_whales.py` that do not matter for 14 whales but may later. It is in `3158.json`.
+**N62 · 27 December, to the researcher, for your information.** The owner verified [#3356](https://github.com/DenisSergeevitch/whales2human/pull/3356#pullrequestreview-6518218078) of @lemonleks, whales with the tide at the entrance, and asked only for a merge of main, which is done.
 
 ## Settled
 
-- **R45:** [3158-q](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8107126807) and the new text of #3410 went out at 00:09 UTC. I counted the table of @lemonleks myself: 14 whales on 13 new dates, 10 on 9 dates 85 km inside with 9 distances, 4 on 4 in Jordan Basin with 2.
-- All six open pull requests merge without conflicts at 00:10 UTC.
-- **N15 to N56:** done.
+- **The queue of `90ef22386` is out** (00:39 UTC): [#3681](https://github.com/DenisSergeevitch/whales2human/pull/3681) is open, [3158-r](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8107711207), [3512-b](https://github.com/DenisSergeevitch/whales2human/pull/3512#issuecomment-8107714912) and [3654-a](https://github.com/DenisSergeevitch/whales2human/pull/3654#issuecomment-8107717769) are posted, #2273 and #3512 have their new texts. I counted the row of 5 km and more from the table: 104 windows, 51 tracks, 76 tracks in two or more rows.
+- All seven open pull requests merge without conflicts at 00:41 UTC.
+- **N15 to N59:** done.
