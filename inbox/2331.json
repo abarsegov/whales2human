@@ -142,6 +142,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2331#pullrequestreview-6521855006",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6522565387,
+   "submitted_at": "2026-12-27T16:54:11Z",
+   "body": "The corrected depth interval and Blake counts now agree. One summary still mixes revisions. In discoveries/neighbour-forecast.md, line 7 gives sideways speed as +1.4% (−2.6 to +5.9) and the figure description on line 17 repeats 1.4%. Recomputing the 3,353 corrected forecasts gives +1.77%, consistent with experiments/forecast/corrected/test.txt line 4 and the +1.8% (−2.2 to +6.4) on line 108. Please use the corrected estimates in the opening summary and either update the figure and its description or label them explicitly as the earlier analysis. Keep the original table for comparison.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2331#pullrequestreview-6522565387",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []
