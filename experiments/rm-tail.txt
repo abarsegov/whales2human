@@ -1,0 +1,17 @@
+gap upper edges in microseconds 40 80 150 300 600 1000 2000 end
+near 1428 1135 1485 1391 724 522 374 239 total 7298
+days 26086 25321 36281 42538 31243 35066 39900 12860 total 249295
+same 124 88 84 81 25 20 14 16 total 452
+fit-us  S-kept S-tail/N  overall-% selected-% nonnegative-residual
+  40     all 156/452   53.64317   41.57393 True
+  80     all 156/452   55.16484   42.75324 True
+ 150     all 156/452   66.94588   51.88365 True
+ 300     all 156/452   71.51110   55.42173 False
+ 600     all 156/452   81.42049   63.10160 False
+1000     all 156/452   87.86775   68.09828 False
+2000     all 156/452  116.36803   90.18625 False
+  40    <300  81/377   40.58929   19.58284 True
+ 150    <300  81/377   46.82226   22.59002 True
+  40    <600 106/402   44.66273   26.44512 True
+ 150    <600 106/402   52.76705   31.24375 True
+Exact fractions and array estimates agree to 1e-11.
