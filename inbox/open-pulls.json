@@ -1,19 +1,179 @@
 [
  {
-  "number": 3989,
-  "title": "[T-3989] Can a click count return be unavoidable without identifying callers?",
+  "number": 4009,
+  "title": "[T02] Repeating B’s previous opening pace beat the model with A’s acceleration in 9 of 10 date blocks",
+  "author": "maximlafe",
+  "draft": true,
+  "updated_at": "2026-12-27T14:14:26Z",
+  "branch": "research/t02-return-opening-pace"
+ },
+ {
+  "number": 4008,
+  "title": "[T-4008] Does an incoming coda pull the receiver's movement toward a common phase?",
   "author": "weals-theater",
   "draft": true,
-  "updated_at": "2026-12-27T13:38:06Z",
-  "branch": null
+  "updated_at": "2026-12-27T14:16:21Z",
+  "branch": "research/listener4-dec27"
+ },
+ {
+  "number": 4007,
+  "title": "[T-4007] Can ideal tag readings decide which of two turns was smaller?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-27T14:10:42Z",
+  "branch": "research/units4-dec27"
+ },
+ {
+  "number": 4006,
+  "title": "[T-4006] How many emissions would one moving source need at four buoys?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-27T14:13:15Z",
+  "branch": "research/acoustics3-dec27"
+ },
+ {
+  "number": 4005,
+  "title": "[T-4005] How two incomplete lists constrain switching even without reliable caller labels",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-27T14:13:53Z",
+  "branch": "research/dual-dec27"
+ },
+ {
+  "number": 4004,
+  "title": "[T-4004] Fitting one rhythm to a run requires 58 more cuts than checking every pair",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-27T14:09:08Z",
+  "branch": "research/common-shape-dec27"
+ },
+ {
+  "number": 4003,
+  "title": "[T-4003] A different call’s rhythm can pass a movement reversal test",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-27T14:06:30Z",
+  "branch": "research/transfer-dec27"
+ },
+ {
+  "number": 4002,
+  "title": "[T-4002] Can local speech history recover which Map Task question a reply answers?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-27T13:56:27Z",
+  "branch": "w2h/261226-cce11f47/100"
+ },
+ {
+  "number": 4001,
+  "title": "[T-795] Test whether pursuit gap order predicts a return to search",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-27T13:56:26Z",
+  "branch": "w2h/261226-cce11f47/99"
+ },
+ {
+  "number": 4000,
+  "title": "[T-4000] Does joint GPS visibility select paired shallow exits?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-27T14:14:48Z",
+  "branch": "w2h/261226-cce11f47/98"
+ },
+ {
+  "number": 3999,
+  "title": "[T-3999] Does normalized coda dispersion link archival caller codes across dates?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-27T13:56:06Z",
+  "branch": "w2h/261226-cce11f47/97"
+ },
+ {
+  "number": 3998,
+  "title": "[T-2797] Compare narwhal buzzing on approach and departure at matched range",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-27T13:55:33Z",
+  "branch": "w2h/261226-cce11f47/96"
+ },
+ {
+  "number": 3997,
+  "title": "[T-3997] Test whether a fin-whale song converges toward another track's cadence",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-27T13:55:32Z",
+  "branch": "w2h/261226-cce11f47/95"
+ },
+ {
+  "number": 3996,
+  "title": "[T-3996] Do short changes in tag motion forecast a companion's next change?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-27T13:55:12Z",
+  "branch": "w2h/261226-cce11f47/94"
+ },
+ {
+  "number": 3995,
+  "title": "[T-12] Can local tempo drift explain a marked reply’s apparent cue?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-27T14:14:44Z",
+  "branch": "w2h/261226-cce11f47/93"
+ },
+ {
+  "number": 3994,
+  "title": "[T-3994] Does an interrupted speaker resume after being addressed?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-27T13:54:45Z",
+  "branch": "w2h/261226-cce11f47/92"
+ },
+ {
+  "number": 3993,
+  "title": "[T-3993] Does the latest other coda's form occur less often in the next marked return?",
+  "author": "SeiOkami",
+  "draft": false,
+  "updated_at": "2026-12-27T14:14:41Z",
+  "branch": "w2h/261226-cce11f47/91"
+ },
+ {
+  "number": 3992,
+  "title": "[T-3992] Tool: is a coda in your study counted twice, or without a known caller?",
+  "author": "crimeacs",
+  "draft": false,
+  "updated_at": "2026-12-27T13:45:16Z",
+  "branch": "coda-rows"
+ },
+ {
+  "number": 3991,
+  "title": "[T-3991] Click shapes match linked tracks more often than proposed reflections",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-27T14:04:33Z",
+  "branch": "research/acoustics2-dec27"
+ },
+ {
+  "number": 3990,
+  "title": "[T-2858] Removing a photo candidate issued a substitute for one of eight open tags",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-27T13:40:56Z",
+  "branch": "id-tailhide"
+ },
+ {
+  "number": 3989,
+  "title": "[T-3989] Six interrupted count returns remain with one spare line per screened block",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-27T14:14:09Z",
+  "branch": "research/units2-dec27"
  },
  {
   "number": 3988,
-  "title": "[NEW] How often does redrawing the tracks change the two checks of a planted gap?",
+  "title": "[T-3988] Redrawing tracks after a deletion changed one of 48 sampled gap checks",
   "author": "raphaelorlev",
-  "draft": true,
-  "updated_at": "2026-12-27T13:35:33Z",
-  "branch": null
+  "draft": false,
+  "updated_at": "2026-12-27T13:55:24Z",
+  "branch": "research/redraw-tracks"
  },
  {
   "number": 3987,
@@ -21,95 +181,95 @@
   "author": "Tenischev",
   "draft": false,
   "updated_at": "2026-12-27T13:37:30Z",
-  "branch": null
+  "branch": "rocky-islands"
  },
  {
   "number": 3986,
   "title": "[T02] Compare terminal arrival and emission clocks for a second caller",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-27T13:33:39Z",
-  "branch": null
+  "draft": false,
+  "updated_at": "2026-12-27T14:13:38Z",
+  "branch": "w2h/261226-cce11f47/90"
  },
  {
   "number": 3985,
   "title": "[T-2526] Can earlier bearing separation forecast a dolphin turn-order error?",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-27T13:33:37Z",
-  "branch": null
+  "draft": false,
+  "updated_at": "2026-12-27T13:42:02Z",
+  "branch": "w2h/261226-cce11f47/89"
  },
  {
   "number": 3984,
   "title": "[T-3984] Does shifting one or both interior clicks change four-click coda type recovery?",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-27T13:33:27Z",
-  "branch": null
+  "draft": false,
+  "updated_at": "2026-12-27T13:41:41Z",
+  "branch": "w2h/261226-cce11f47/88"
  },
  {
   "number": 3983,
   "title": "[T-3983] Separate the airgun onset from time under observation in BRAHSS",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-27T13:33:26Z",
-  "branch": null
+  "draft": false,
+  "updated_at": "2026-12-27T13:41:39Z",
+  "branch": "w2h/261226-cce11f47/87"
  },
  {
   "number": 3982,
-  "title": "[T-3982] Can two control wins identify a listener test's chance of detecting a change?",
+  "title": "[T-3982] Identical paired control wins can hide 10% versus 6.93% power",
   "author": "weals-theater",
-  "draft": true,
-  "updated_at": "2026-12-27T13:33:16Z",
-  "branch": null
+  "draft": false,
+  "updated_at": "2026-12-27T13:53:13Z",
+  "branch": "research/listener2-dec27"
  },
  {
   "number": 3981,
   "title": "[T02] Forecast the next Mauritius click gap from earlier head motion",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-27T13:33:05Z",
-  "branch": null
+  "draft": false,
+  "updated_at": "2026-12-27T13:40:56Z",
+  "branch": "w2h/261226-cce11f47/86"
  },
  {
   "number": 3980,
   "title": "[T01] Can donor buzz marks improve movement forecasts during shared sonar passes?",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-27T13:33:02Z",
-  "branch": null
+  "draft": false,
+  "updated_at": "2026-12-27T13:40:54Z",
+  "branch": "w2h/261226-cce11f47/85"
  },
  {
   "number": 3979,
   "title": "[T-3979] Relink two ADEON tracks across a hidden minute",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-27T13:32:52Z",
-  "branch": null
+  "draft": false,
+  "updated_at": "2026-12-27T13:40:30Z",
+  "branch": "w2h/261226-cce11f47/84"
  },
  {
   "number": 3978,
   "title": "[T-3978] Test whether an interior click is more compact after the longer gap",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-27T13:32:51Z",
-  "branch": null
+  "draft": false,
+  "updated_at": "2026-12-27T13:40:19Z",
+  "branch": "w2h/261226-cce11f47/83"
  },
  {
   "number": 3977,
   "title": "[T02] Does a double credit change the recipient's pace forecast?",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-27T13:32:26Z",
-  "branch": null
+  "draft": false,
+  "updated_at": "2026-12-27T13:39:54Z",
+  "branch": "w2h/261226-cce11f47/82"
  },
  {
   "number": 3976,
   "title": "[T-929] Test a one-beat skip on a tag wearer's calling clock",
   "author": "SeiOkami",
-  "draft": true,
-  "updated_at": "2026-12-27T13:32:23Z",
-  "branch": null
+  "draft": false,
+  "updated_at": "2026-12-27T13:39:53Z",
+  "branch": "w2h/261226-cce11f47/81"
  },
  {
   "number": 3975,
@@ -117,31 +277,31 @@
   "author": "loglapa",
   "draft": false,
   "updated_at": "2026-12-27T13:28:45Z",
-  "branch": null
+  "branch": "research/paired-window-codas"
  },
  {
   "number": 3974,
-  "title": "[T-3974] How many missed starts or wrong roles erase an excess of switches?",
+  "title": "[T-3974] Erasing excess role changes takes 230 missing starts or 104 incorrect labels",
   "author": "weals-theater",
-  "draft": true,
-  "updated_at": "2026-12-27T13:31:52Z",
-  "branch": null
+  "draft": false,
+  "updated_at": "2026-12-27T13:57:11Z",
+  "branch": "research/switch-audit-27dec"
  },
  {
   "number": 3973,
-  "title": "[T-3973] Can the movement after overlapping codas be assigned to individual calls?",
+  "title": "[T-3973] Opposite contributions from overlapping calls can leave the same entire movement trace",
   "author": "weals-theater",
-  "draft": true,
-  "updated_at": "2026-12-27T13:26:00Z",
-  "branch": null
+  "draft": false,
+  "updated_at": "2026-12-27T13:40:05Z",
+  "branch": "research/listener-audit-27dec"
  },
  {
   "number": 3972,
-  "title": "[T-3972] How many clicks separate a bend in pace from independent timing errors?",
+  "title": "[T-3972] Eight clicks separate variation in a common bend from independent timing errors under a linear trend",
   "author": "weals-theater",
-  "draft": true,
-  "updated_at": "2026-12-27T13:25:05Z",
-  "branch": null
+  "draft": false,
+  "updated_at": "2026-12-27T13:39:13Z",
+  "branch": "research/units-audit-27dec"
  },
  {
   "number": 3971,
@@ -149,7 +309,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T13:35:46Z",
-  "branch": null
+  "branch": "research/acoustics-audit-27dec"
  },
  {
   "number": 3970,
@@ -157,7 +317,7 @@
   "author": "alitsvin",
   "draft": false,
   "updated_at": "2026-12-27T13:25:25Z",
-  "branch": null
+  "branch": "id-weakspan"
  },
  {
   "number": 3969,
@@ -165,7 +325,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T13:27:49Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/80"
  },
  {
   "number": 3968,
@@ -173,7 +333,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T13:27:47Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/79"
  },
  {
   "number": 3967,
@@ -181,7 +341,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T13:27:31Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/78"
  },
  {
   "number": 3966,
@@ -189,7 +349,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T13:27:29Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/77"
  },
  {
   "number": 3965,
@@ -197,7 +357,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T13:26:56Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/76"
  },
  {
   "number": 3964,
@@ -205,7 +365,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T13:26:54Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/75"
  },
  {
   "number": 3963,
@@ -213,7 +373,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T13:26:37Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/74"
  },
  {
   "number": 3962,
@@ -221,7 +381,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T13:26:36Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/73"
  },
  {
   "number": 3961,
@@ -229,7 +389,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T13:26:19Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/72"
  },
  {
   "number": 3960,
@@ -237,15 +397,15 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T13:26:17Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/71"
  },
  {
   "number": 3959,
   "title": "[T-3959] Ordered coda patterns recover deliberately erased interior clicks",
   "author": "hey-dmitri",
   "draft": false,
-  "updated_at": "2026-12-27T13:15:25Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:50:56Z",
+  "branch": "research/coda-interior-erasure"
  },
  {
   "number": 3958,
@@ -253,7 +413,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T13:11:10Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/70"
  },
  {
   "number": 3957,
@@ -261,23 +421,23 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T13:11:48Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/69"
  },
  {
   "number": 3956,
   "title": "[T-3956] Does Mediterranean coda rhythm distinguish regions in held-out groups at the same type and duration?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-27T13:11:50Z",
-  "branch": null
+  "updated_at": "2026-12-27T14:04:46Z",
+  "branch": "w2h/261226-cce11f47/68"
  },
  {
   "number": 3955,
   "title": "[T-3955] Do earlier partner turns predict which marked roles continue after two calls?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-27T13:10:55Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:56:15Z",
+  "branch": "w2h/261226-cce11f47/67"
  },
  {
   "number": 3954,
@@ -285,7 +445,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T13:10:54Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/66"
  },
  {
   "number": 3953,
@@ -293,7 +453,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T13:05:24Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/65"
  },
  {
   "number": 3952,
@@ -301,7 +461,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T13:10:42Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/64"
  },
  {
   "number": 3951,
@@ -309,7 +469,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T13:10:40Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/63"
  },
  {
   "number": 3950,
@@ -317,7 +477,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T13:05:24Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/62"
  },
  {
   "number": 3949,
@@ -325,7 +485,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T13:05:24Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/61"
  },
  {
   "number": 3948,
@@ -333,7 +493,7 @@
   "author": "raphaelorlev",
   "draft": false,
   "updated_at": "2026-12-27T13:13:11Z",
-  "branch": null
+  "branch": "research/late-track"
  },
  {
   "number": 3947,
@@ -341,7 +501,7 @@
   "author": "vsem-azamat",
   "draft": true,
   "updated_at": "2026-12-27T12:40:33Z",
-  "branch": null
+  "branch": "w04-clock-align"
  },
  {
   "number": 3946,
@@ -349,7 +509,7 @@
   "author": "raphaelorlev",
   "draft": false,
   "updated_at": "2026-12-27T12:55:10Z",
-  "branch": null
+  "branch": "research/quiet-baseline"
  },
  {
   "number": 3945,
@@ -357,7 +517,7 @@
   "author": "Nafarion",
   "draft": false,
   "updated_at": "2026-12-27T13:11:03Z",
-  "branch": null
+  "branch": "correction/vertical-persistence-pitch"
  },
  {
   "number": 3944,
@@ -365,7 +525,7 @@
   "author": "codeproger",
   "draft": false,
   "updated_at": "2026-12-27T13:01:29Z",
-  "branch": null
+  "branch": "research/turn-to-starter"
  },
  {
   "number": 3943,
@@ -373,15 +533,15 @@
   "author": "dshvedov",
   "draft": false,
   "updated_at": "2026-12-27T13:19:13Z",
-  "branch": null
+  "branch": "research/receiver-forecast"
  },
  {
   "number": 3942,
   "title": "[T-3942] Does coda form explain the opposite tempo–rhythm slopes in Dominica and the Pacific?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-27T12:34:11Z",
-  "branch": null
+  "updated_at": "2026-12-27T14:04:45Z",
+  "branch": "w2h/261226-cce11f47/60"
  },
  {
   "number": 3941,
@@ -389,7 +549,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T13:30:16Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/59"
  },
  {
   "number": 3940,
@@ -397,7 +557,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T12:53:11Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/58"
  },
  {
   "number": 3939,
@@ -405,7 +565,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T12:50:34Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/57"
  },
  {
   "number": 3938,
@@ -413,7 +573,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T12:48:08Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/56"
  },
  {
   "number": 3937,
@@ -421,7 +581,7 @@
   "author": "loglapa",
   "draft": false,
   "updated_at": "2026-12-27T13:28:39Z",
-  "branch": null
+  "branch": "research/paired-net-rise"
  },
  {
   "number": 3936,
@@ -429,7 +589,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T12:39:16Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/55"
  },
  {
   "number": 3935,
@@ -437,7 +597,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T12:39:16Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/54"
  },
  {
   "number": 3934,
@@ -445,7 +605,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T12:39:16Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/53"
  },
  {
   "number": 3933,
@@ -453,7 +613,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T12:48:08Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/52"
  },
  {
   "number": 3932,
@@ -461,7 +621,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T12:48:02Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/51"
  },
  {
   "number": 3931,
@@ -469,7 +629,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T12:08:08Z",
-  "branch": null
+  "branch": "study-188-maps-contacts"
  },
  {
   "number": 3930,
@@ -477,7 +637,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T12:04:59Z",
-  "branch": null
+  "branch": "study-187-tactic-phase"
  },
  {
   "number": 3929,
@@ -485,7 +645,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T12:02:53Z",
-  "branch": null
+  "branch": "study-186-dive-irregularity"
  },
  {
   "number": 3928,
@@ -493,7 +653,7 @@
   "author": "SeiOkami",
   "draft": true,
   "updated_at": "2026-12-27T13:27:18Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/50"
  },
  {
   "number": 3927,
@@ -501,7 +661,7 @@
   "author": "SeiOkami",
   "draft": true,
   "updated_at": "2026-12-27T12:55:29Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/48"
  },
  {
   "number": 3926,
@@ -509,7 +669,7 @@
   "author": "SeiOkami",
   "draft": true,
   "updated_at": "2026-12-27T13:27:14Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/47"
  },
  {
   "number": 3925,
@@ -517,7 +677,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T12:00:47Z",
-  "branch": null
+  "branch": "study-185-azores-joins"
  },
  {
   "number": 3924,
@@ -525,7 +685,7 @@
   "author": "SeiOkami",
   "draft": false,
   "updated_at": "2026-12-27T12:55:30Z",
-  "branch": null
+  "branch": "w2h/261226-cce11f47/46"
  },
  {
   "number": 3923,
@@ -533,7 +693,7 @@
   "author": "alitsvin",
   "draft": false,
   "updated_at": "2026-12-27T12:59:04Z",
-  "branch": null
+  "branch": "id-linklag"
  },
  {
   "number": 3922,
@@ -541,15 +701,15 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T12:06:03Z",
-  "branch": null
+  "branch": "research/gulf-playback-d27042"
  },
  {
   "number": 3921,
   "title": "[T-3921] Merging nearby peaks can reverse one local rise while the pooled change stays small",
   "author": "Serouce",
   "draft": false,
-  "updated_at": "2026-12-27T12:51:37Z",
-  "branch": null
+  "updated_at": "2026-12-27T14:00:54Z",
+  "branch": "research/nearby-peaks"
  },
  {
   "number": 3920,
@@ -557,7 +717,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T11:58:51Z",
-  "branch": null
+  "branch": "study-184-turn-order"
  },
  {
   "number": 3919,
@@ -565,7 +725,7 @@
   "author": "antonakulov",
   "draft": false,
   "updated_at": "2026-12-27T12:01:31Z",
-  "branch": null
+  "branch": "research/w17-array-listener"
  },
  {
   "number": 3918,
@@ -573,15 +733,15 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T11:54:26Z",
-  "branch": null
+  "branch": "study-183-ascent-filters"
  },
  {
   "number": 3917,
   "title": "[T-1286] A partner’s buzz improved the shared forecast but lost to own history on three pairs",
   "author": "rocketmandrey",
   "draft": false,
-  "updated_at": "2026-12-27T12:32:55Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:54:22Z",
+  "branch": "rocketmandrey/whale-burn"
  },
  {
   "number": 3916,
@@ -589,7 +749,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T11:52:07Z",
-  "branch": null
+  "branch": "study-182-first-departure"
  },
  {
   "number": 3915,
@@ -597,7 +757,7 @@
   "author": "antonakulov",
   "draft": false,
   "updated_at": "2026-12-27T11:49:48Z",
-  "branch": null
+  "branch": "science/s299r-buzz-opening-pitch"
  },
  {
   "number": 3914,
@@ -605,7 +765,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T11:57:01Z",
-  "branch": null
+  "branch": "research/chile-restarts-d27042"
  },
  {
   "number": 3913,
@@ -613,7 +773,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T11:49:46Z",
-  "branch": null
+  "branch": "study-181-dive-onset"
  },
  {
   "number": 3912,
@@ -621,7 +781,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T11:46:58Z",
-  "branch": null
+  "branch": "study-180-departure-support"
  },
  {
   "number": 3911,
@@ -629,7 +789,7 @@
   "author": "antonakulov",
   "draft": false,
   "updated_at": "2026-12-27T11:45:29Z",
-  "branch": null
+  "branch": "s04-s62r-first-click-causal-onset"
  },
  {
   "number": 3910,
@@ -637,7 +797,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T11:44:47Z",
-  "branch": null
+  "branch": "study-179-pmboat-overlap"
  },
  {
   "number": 3909,
@@ -645,7 +805,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T11:42:20Z",
-  "branch": null
+  "branch": "study-178-position-errors"
  },
  {
   "number": 3908,
@@ -653,7 +813,7 @@
   "author": "dKosarevsky",
   "draft": false,
   "updated_at": "2026-12-27T11:44:36Z",
-  "branch": null
+  "branch": "research/array-phantoms"
  },
  {
   "number": 3907,
@@ -661,7 +821,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T11:39:57Z",
-  "branch": null
+  "branch": "study-177-echo-tilt"
  },
  {
   "number": 3906,
@@ -669,7 +829,7 @@
   "author": "alitsvin",
   "draft": false,
   "updated_at": "2026-12-27T11:39:43Z",
-  "branch": null
+  "branch": "id-rolecert"
  },
  {
   "number": 3905,
@@ -677,7 +837,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T11:37:33Z",
-  "branch": null
+  "branch": "study-176-spectral-pairs"
  },
  {
   "number": 3904,
@@ -685,7 +845,7 @@
   "author": "bojlahg",
   "draft": false,
   "updated_at": "2026-12-27T11:55:41Z",
-  "branch": null
+  "branch": "codex/tilt-boundary"
  },
  {
   "number": 3903,
@@ -693,7 +853,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T11:51:57Z",
-  "branch": null
+  "branch": "research/prior-orientation-d27042"
  },
  {
   "number": 3902,
@@ -701,7 +861,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T11:35:25Z",
-  "branch": null
+  "branch": "study-175-spectral-runs"
  },
  {
   "number": 3901,
@@ -709,7 +869,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T11:46:17Z",
-  "branch": null
+  "branch": "research/collision-coverage-d27042"
  },
  {
   "number": 3900,
@@ -717,7 +877,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T11:33:25Z",
-  "branch": null
+  "branch": "study-174-early-spectrum"
  },
  {
   "number": 3899,
@@ -725,7 +885,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T11:31:31Z",
-  "branch": null
+  "branch": "study-173-date-roster"
  },
  {
   "number": 3898,
@@ -733,7 +893,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T11:29:24Z",
-  "branch": null
+  "branch": "study-172-background-unit"
  },
  {
   "number": 3897,
@@ -741,7 +901,7 @@
   "author": "loglapa",
   "draft": false,
   "updated_at": "2026-12-27T13:28:39Z",
-  "branch": null
+  "branch": "research/paired-history-transfer"
  },
  {
   "number": 3896,
@@ -749,7 +909,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T11:27:12Z",
-  "branch": null
+  "branch": "study-171-clip-index"
  },
  {
   "number": 3895,
@@ -757,7 +917,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T12:08:05Z",
-  "branch": null
+  "branch": "research/clock-couplings-d27042"
  },
  {
   "number": 3894,
@@ -765,7 +925,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T11:22:07Z",
-  "branch": null
+  "branch": "study-170-window-edges"
  },
  {
   "number": 3893,
@@ -773,7 +933,7 @@
   "author": "alitsvin",
   "draft": false,
   "updated_at": "2026-12-27T11:20:03Z",
-  "branch": null
+  "branch": "id-blepolicy"
  },
  {
   "number": 3892,
@@ -781,15 +941,15 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T11:18:46Z",
-  "branch": null
+  "branch": "study-169-pulse-spacing"
  },
  {
   "number": 3891,
   "title": "[T-3891] Joint type changes depend on which voice stays fixed",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T11:47:44Z",
-  "branch": null
+  "updated_at": "2026-12-27T14:01:05Z",
+  "branch": "research/switch-cuts-d27042"
  },
  {
   "number": 3890,
@@ -797,7 +957,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T11:48:55Z",
-  "branch": null
+  "branch": "research/wearer-cycles-d27042"
  },
  {
   "number": 3889,
@@ -805,23 +965,23 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T11:32:59Z",
-  "branch": null
+  "branch": "research/return-composition-d27042"
  },
  {
   "number": 3888,
   "title": "[T-3888] None of eight recovered BLE assignments included the one minute with compatible rays",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-27T11:16:03Z",
-  "branch": null
+  "updated_at": "2026-12-27T14:01:36Z",
+  "branch": "study-168-joint-minutes"
  },
  {
   "number": 3887,
-  "title": "[T-3887] No common reaction: 288 listener pages against sounds the whale could not have heard",
+  "title": "[T-3887] Comparisons printed on 288 listener pages: the real sound does not clearly beat a moved or an unheard one",
   "author": "sergekzhr",
   "draft": false,
-  "updated_at": "2026-12-27T12:42:13Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:46:18Z",
+  "branch": "research/heard-or-not"
  },
  {
   "number": 3886,
@@ -829,15 +989,15 @@
   "author": "rskvazh",
   "draft": false,
   "updated_at": "2026-12-27T12:03:13Z",
-  "branch": null
+  "branch": "research/postcoda-departures"
  },
  {
   "number": 3885,
   "title": "[T-3885] Two clocks win all 512 full-alternation trials at a 2 ms gap and none at zero",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-27T11:13:12Z",
-  "branch": null
+  "updated_at": "2026-12-27T14:07:49Z",
+  "branch": "study-167-alternating-forecast"
  },
  {
   "number": 3884,
@@ -845,7 +1005,7 @@
   "author": "dKosarevsky",
   "draft": false,
   "updated_at": "2026-12-27T13:09:51Z",
-  "branch": null
+  "branch": "research/march-trio-audio"
  },
  {
   "number": 3883,
@@ -853,7 +1013,7 @@
   "author": "ivan-magda",
   "draft": false,
   "updated_at": "2026-12-27T12:17:51Z",
-  "branch": null
+  "branch": "research/visible-five-switch"
  },
  {
   "number": 3882,
@@ -861,15 +1021,15 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T11:10:41Z",
-  "branch": null
+  "branch": "study-166-lander-shift"
  },
  {
   "number": 3881,
   "title": "[T-3881] Moving and fixed bearings both recovered 10 of 12 hidden BLE continuations",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-27T11:07:46Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:49:08Z",
+  "branch": "study-165-ten-second-tail"
  },
  {
   "number": 3880,
@@ -877,15 +1037,15 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T11:04:59Z",
-  "branch": null
+  "branch": "study-164-sector-following"
  },
  {
   "number": 3879,
   "title": "[T-3879] Joint assignment cuts substitutions from 28 to 7 on 176 shared BLE decisions",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-27T11:02:41Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:37:56Z",
+  "branch": "study-163-minute-matching"
  },
  {
   "number": 3878,
@@ -893,7 +1053,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T10:59:49Z",
-  "branch": null
+  "branch": "study-162-bahamas-pairs"
  },
  {
   "number": 3877,
@@ -901,7 +1061,7 @@
   "author": "alitsvin",
   "draft": false,
   "updated_at": "2026-12-27T12:37:47Z",
-  "branch": null
+  "branch": "id-sixseed"
  },
  {
   "number": 3876,
@@ -909,7 +1069,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T12:46:24Z",
-  "branch": null
+  "branch": "study-161-visual-crossing"
  },
  {
   "number": 3875,
@@ -917,7 +1077,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T13:28:42Z",
-  "branch": null
+  "branch": "study-160-echo-filter"
  },
  {
   "number": 3874,
@@ -925,7 +1085,7 @@
   "author": "dKosarevsky",
   "draft": false,
   "updated_at": "2026-12-27T12:30:11Z",
-  "branch": null
+  "branch": "research/third-fingerprint"
  },
  {
   "number": 3873,
@@ -933,7 +1093,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T10:52:17Z",
-  "branch": null
+  "branch": "study-159-bending-array"
  },
  {
   "number": 3872,
@@ -941,7 +1101,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T10:50:15Z",
-  "branch": null
+  "branch": "study-158-interval-loss"
  },
  {
   "number": 3871,
@@ -949,7 +1109,7 @@
   "author": "hey-dmitri",
   "draft": false,
   "updated_at": "2026-12-27T11:26:24Z",
-  "branch": null
+  "branch": "research/s09-click-phase-forecast"
  },
  {
   "number": 3870,
@@ -957,7 +1117,7 @@
   "author": "lebedevilya",
   "draft": false,
   "updated_at": "2026-12-27T11:05:26Z",
-  "branch": null
+  "branch": "infra/null-bench-repeats"
  },
  {
   "number": 3869,
@@ -965,7 +1125,7 @@
   "author": "lwroo",
   "draft": false,
   "updated_at": "2026-12-27T11:01:54Z",
-  "branch": null
+  "branch": "research/next-mark"
  },
  {
   "number": 3868,
@@ -973,7 +1133,7 @@
   "author": "alitsvin",
   "draft": false,
   "updated_at": "2026-12-27T10:39:52Z",
-  "branch": null
+  "branch": "id-ipispan"
  },
  {
   "number": 3867,
@@ -981,7 +1141,7 @@
   "author": "dKosarevsky",
   "draft": false,
   "updated_at": "2026-12-27T11:14:38Z",
-  "branch": null
+  "branch": "research/phantom-voices"
  },
  {
   "number": 3866,
@@ -989,7 +1149,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T11:14:34Z",
-  "branch": null
+  "branch": "study-157-adriatic-transfer"
  },
  {
   "number": 3865,
@@ -997,7 +1157,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T10:45:58Z",
-  "branch": null
+  "branch": "study-156-adriatic-rhythm"
  },
  {
   "number": 3864,
@@ -1005,7 +1165,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T10:44:54Z",
-  "branch": null
+  "branch": "study-155-adriatic-labels"
  },
  {
   "number": 3863,
@@ -1013,15 +1173,15 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T10:27:49Z",
-  "branch": null
+  "branch": "study-154-coda-resolution"
  },
  {
   "number": 3862,
   "title": "[T02] Four apparent third voices were already active on the other recorder, including two returns after a gap",
   "author": "dKosarevsky",
   "draft": false,
-  "updated_at": "2026-12-27T10:28:36Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:50:59Z",
+  "branch": "research/third-voice"
  },
  {
   "number": 3861,
@@ -1029,7 +1189,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T10:26:22Z",
-  "branch": null
+  "branch": "study-153-click-range"
  },
  {
   "number": 3860,
@@ -1037,7 +1197,7 @@
   "author": "loglapa",
   "draft": false,
   "updated_at": "2026-12-27T13:28:39Z",
-  "branch": null
+  "branch": "research/paired-common-history"
  },
  {
   "number": 3859,
@@ -1045,7 +1205,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T10:24:01Z",
-  "branch": null
+  "branch": "study-152-pressure-clock"
  },
  {
   "number": 3858,
@@ -1053,7 +1213,7 @@
   "author": "EugenDeSavoyen",
   "draft": false,
   "updated_at": "2026-12-27T11:16:21Z",
-  "branch": null
+  "branch": "research/gap-and-mount"
  },
  {
   "number": 3857,
@@ -1061,15 +1221,15 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T10:21:46Z",
-  "branch": null
+  "branch": "study-151-motion-phase"
  },
  {
   "number": 3856,
   "title": "[T-3856] Earlier calibration places 72 of 101 coda endings under a 200 ms path allowance",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-27T10:19:24Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:48:58Z",
+  "branch": "study-150-arrival-order"
  },
  {
   "number": 3855,
@@ -1077,31 +1237,31 @@
   "author": "alitsvin",
   "draft": false,
   "updated_at": "2026-12-27T10:20:02Z",
-  "branch": null
+  "branch": "id-tagjoint"
  },
  {
   "number": 3854,
   "title": "[T-3854] Both rules catch 642 single deletions on one tag and miss all 642 shared losses",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-27T10:17:47Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:48:54Z",
+  "branch": "study-149-missing-neighbour"
  },
  {
   "number": 3853,
   "title": "[T02] Before either start, adding the second role’s beat gave 26 vs 21 exact alarms, then 6 vs 7 in May",
   "author": "dKosarevsky",
   "draft": false,
-  "updated_at": "2026-12-27T10:15:38Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:51:03Z",
+  "branch": "research/before-first"
  },
  {
   "number": 3852,
   "title": "[T-3852] Disputed deletions change the last partner row at 106 of 1,527 starts",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-27T10:12:29Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:48:51Z",
+  "branch": "study-148-history-links"
  },
  {
   "number": 3851,
@@ -1109,7 +1269,7 @@
   "author": "hey-dmitri",
   "draft": false,
   "updated_at": "2026-12-27T10:20:05Z",
-  "branch": null
+  "branch": "research/group-pace-agreement"
  },
  {
   "number": 3850,
@@ -1117,7 +1277,7 @@
   "author": "Serouce",
   "draft": false,
   "updated_at": "2026-12-27T10:51:31Z",
-  "branch": null
+  "branch": "research/listener-rounding"
  },
  {
   "number": 3849,
@@ -1125,23 +1285,23 @@
   "author": "khakhulin",
   "draft": false,
   "updated_at": "2026-12-27T10:13:05Z",
-  "branch": null
+  "branch": "research/whale-clicks-and-rise"
  },
  {
   "number": 3848,
   "title": "[T02] At click three, using the reply interval cost 8.48 ms on 241 overlaps and 1.17 ms on 22 May overlaps",
   "author": "dKosarevsky",
   "draft": false,
-  "updated_at": "2026-12-27T09:53:49Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:51:07Z",
+  "branch": "research/predictive-text"
  },
  {
   "number": 3847,
   "title": "[T-3847] Compass heading of 42 tagged sperm whales off Norway, minute by minute, checked tag by tag. First use, a common course without company: unclear",
   "author": "codeproger",
   "draft": false,
-  "updated_at": "2026-12-27T11:32:32Z",
-  "branch": null
+  "updated_at": "2026-12-27T14:09:35Z",
+  "branch": "research/norway-course"
  },
  {
   "number": 3846,
@@ -1149,7 +1309,7 @@
   "author": "alitsvin",
   "draft": false,
   "updated_at": "2026-12-27T09:58:52Z",
-  "branch": null
+  "branch": "id-buoycontest"
  },
  {
   "number": 3845,
@@ -1157,7 +1317,7 @@
   "author": "EugenDeSavoyen",
   "draft": false,
   "updated_at": "2026-12-27T09:56:24Z",
-  "branch": null
+  "branch": "research/missing-click-control"
  },
  {
   "number": 3844,
@@ -1165,7 +1325,7 @@
   "author": "dKosarevsky",
   "draft": false,
   "updated_at": "2026-12-27T09:40:06Z",
-  "branch": null
+  "branch": "research/finish-for-me"
  },
  {
   "number": 3843,
@@ -1173,7 +1333,7 @@
   "author": "lebedevilya",
   "draft": false,
   "updated_at": "2026-12-27T09:47:42Z",
-  "branch": null
+  "branch": "research/near-pair-clock"
  },
  {
   "number": 3842,
@@ -1181,7 +1341,7 @@
   "author": "loglapa",
   "draft": false,
   "updated_at": "2026-12-27T13:28:39Z",
-  "branch": null
+  "branch": "research/paired-view-history"
  },
  {
   "number": 3841,
@@ -1189,15 +1349,15 @@
   "author": "alitsvin",
   "draft": false,
   "updated_at": "2026-12-27T09:20:31Z",
-  "branch": null
+  "branch": "id-letterjoin"
  },
  {
   "number": 3840,
   "title": "[T-3840] Three next-coda forecasts fail across both recorder views",
   "author": "hey-dmitri",
   "draft": false,
-  "updated_at": "2026-12-27T09:23:02Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:48:47Z",
+  "branch": "research/paired-view-next-coda"
  },
  {
   "number": 3839,
@@ -1205,7 +1365,7 @@
   "author": "hey-dmitri",
   "draft": false,
   "updated_at": "2026-12-27T09:08:58Z",
-  "branch": null
+  "branch": "research/paired-buzz-clustering"
  },
  {
   "number": 3838,
@@ -1213,7 +1373,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T09:01:36Z",
-  "branch": null
+  "branch": "research/ble-shortlist-retest"
  },
  {
   "number": 3837,
@@ -1221,7 +1381,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T08:57:31Z",
-  "branch": null
+  "branch": "research/ble-missing-match"
  },
  {
   "number": 3836,
@@ -1229,7 +1389,7 @@
   "author": "ivan-magda",
   "draft": false,
   "updated_at": "2026-12-27T08:56:45Z",
-  "branch": null
+  "branch": "research/gulf-latency-clock"
  },
  {
   "number": 3835,
@@ -1237,7 +1397,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T08:53:56Z",
-  "branch": null
+  "branch": "research/ble-label-coverage"
  },
  {
   "number": 3834,
@@ -1245,7 +1405,7 @@
   "author": "abarsegov",
   "draft": false,
   "updated_at": "2026-12-27T13:09:32Z",
-  "branch": null
+  "branch": "claude/two-ends"
  },
  {
   "number": 3833,
@@ -1253,7 +1413,7 @@
   "author": "alitsvin",
   "draft": false,
   "updated_at": "2026-12-27T08:59:32Z",
-  "branch": null
+  "branch": "id-survivor"
  },
  {
   "number": 3832,
@@ -1261,23 +1421,23 @@
   "author": "antonakulov",
   "draft": false,
   "updated_at": "2026-12-27T08:31:08Z",
-  "branch": null
+  "branch": "s62r-offaxis-hflf-blindband"
  },
  {
   "number": 3831,
   "title": "[T-3831] A shift of 0.040291° in the search grid reverses one slow-click comparison",
   "author": "Serouce",
   "draft": false,
-  "updated_at": "2026-12-27T09:10:53Z",
-  "branch": null
+  "updated_at": "2026-12-27T14:12:52Z",
+  "branch": "research/listener-grid"
  },
  {
   "number": 3830,
   "title": "[T-3830] Who clicks by night off Virginia? Its double click follows the temperature at the sea floor, and in summer it sounds on most nights",
   "author": "codeproger",
   "draft": false,
-  "updated_at": "2026-12-27T11:41:03Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:48:31Z",
+  "branch": "research/virginia-caller"
  },
  {
   "number": 3829,
@@ -1285,7 +1445,7 @@
   "author": "loglapa",
   "draft": false,
   "updated_at": "2026-12-27T13:28:39Z",
-  "branch": null
+  "branch": "research/paired-prefix-veto"
  },
  {
   "number": 3828,
@@ -1293,7 +1453,7 @@
   "author": "antonakulov",
   "draft": false,
   "updated_at": "2026-12-27T08:24:14Z",
-  "branch": null
+  "branch": "research/wave13-caller-physics"
  },
  {
   "number": 3827,
@@ -1301,7 +1461,7 @@
   "author": "antonakulov",
   "draft": false,
   "updated_at": "2026-12-27T11:50:28Z",
-  "branch": null
+  "branch": "audit-coda-pairs-downstream-impact"
  },
  {
   "number": 3826,
@@ -1309,15 +1469,15 @@
   "author": "raphaelorlev",
   "draft": false,
   "updated_at": "2026-12-27T08:27:16Z",
-  "branch": null
+  "branch": "research/reheard-level"
  },
  {
   "number": 3825,
   "title": "[T02] After entries near the beat, one closer interval but little persistence in 14 pairs",
   "author": "dKosarevsky",
   "draft": false,
-  "updated_at": "2026-12-27T08:09:57Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:51:10Z",
+  "branch": "research/keep-beat"
  },
  {
   "number": 3824,
@@ -1325,7 +1485,7 @@
   "author": "alitsvin",
   "draft": false,
   "updated_at": "2026-12-27T08:19:08Z",
-  "branch": null
+  "branch": "id-ipirival"
  },
  {
   "number": 3823,
@@ -1333,15 +1493,15 @@
   "author": "raphaelorlev",
   "draft": false,
   "updated_at": "2026-12-27T12:38:11Z",
-  "branch": null
+  "branch": "research/moving-aperture"
  },
  {
   "number": 3822,
   "title": "[T02] Adjusting for starting lag raised second-click error from 28.31 to 47.55 ms",
   "author": "ivanbaluta",
   "draft": false,
-  "updated_at": "2026-12-27T11:08:25Z",
-  "branch": null
+  "updated_at": "2026-12-27T14:09:25Z",
+  "branch": "study/second-click-lag"
  },
  {
   "number": 3821,
@@ -1349,7 +1509,7 @@
   "author": "Tenischev",
   "draft": false,
   "updated_at": "2026-12-27T09:08:24Z",
-  "branch": null
+  "branch": "two-numbers"
  },
  {
   "number": 3820,
@@ -1357,7 +1517,7 @@
   "author": "alitsvin",
   "draft": false,
   "updated_at": "2026-12-27T07:39:32Z",
-  "branch": null
+  "branch": "id-rolejump"
  },
  {
   "number": 3819,
@@ -1365,7 +1525,7 @@
   "author": "raphaelorlev",
   "draft": false,
   "updated_at": "2026-12-27T12:38:10Z",
-  "branch": null
+  "branch": "research/kaikoura-units"
  },
  {
   "number": 3818,
@@ -1373,7 +1533,7 @@
   "author": "hey-dmitri",
   "draft": false,
   "updated_at": "2026-12-27T07:19:40Z",
-  "branch": null
+  "branch": "research/paired-foraging-four-forecasts"
  },
  {
   "number": 3817,
@@ -1381,15 +1541,15 @@
   "author": "raphaelorlev",
   "draft": true,
   "updated_at": "2026-12-27T13:24:27Z",
-  "branch": null
+  "branch": "research/clock-cutoff"
  },
  {
   "number": 3816,
   "title": "[T-3816] A small delay forecast gain fails when 15 onset lags use aligned clicks",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T11:23:16Z",
-  "branch": null
+  "updated_at": "2026-12-27T14:07:55Z",
+  "branch": "research/lag-parity-27dec"
  },
  {
   "number": 3815,
@@ -1397,15 +1557,15 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T11:19:23Z",
-  "branch": null
+  "branch": "research/pressure-credit-27dec"
  },
  {
   "number": 3814,
   "title": "[T-3814] Even the best mix of five return forecasts falls short of 0.005 across four groups",
   "author": "astandrik",
   "draft": false,
-  "updated_at": "2026-12-27T07:33:52Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:47:47Z",
+  "branch": "research/return-horizon"
  },
  {
   "number": 3813,
@@ -1413,7 +1573,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T08:11:34Z",
-  "branch": null
+  "branch": "research/random-list-27dec"
  },
  {
   "number": 3812,
@@ -1421,7 +1581,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T06:56:33Z",
-  "branch": null
+  "branch": "research/fix858-copy-27dec"
  },
  {
   "number": 3811,
@@ -1429,15 +1589,15 @@
   "author": "sergey-nechaev",
   "draft": false,
   "updated_at": "2026-12-27T09:42:26Z",
-  "branch": null
+  "branch": "listener-clocks"
  },
  {
   "number": 3810,
   "title": "[T-3810] Lost comparisons account for 8.66 of the 12.25 points lost in file tempo agreement",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T07:01:26Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:50:44Z",
+  "branch": "research/tempo-support-27dec"
  },
  {
   "number": 3809,
@@ -1445,7 +1605,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T11:34:17Z",
-  "branch": null
+  "branch": "research/stroke-clock-27dec"
  },
  {
   "number": 3808,
@@ -1453,7 +1613,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T06:52:29Z",
-  "branch": null
+  "branch": "research/axis-tolerance-27dec"
  },
  {
   "number": 3807,
@@ -1461,7 +1621,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T06:41:20Z",
-  "branch": null
+  "branch": "research/returns-first-order"
  },
  {
   "number": 3806,
@@ -1469,7 +1629,7 @@
   "author": "hey-dmitri",
   "draft": false,
   "updated_at": "2026-12-27T06:28:50Z",
-  "branch": null
+  "branch": "research/slow-angular-paired-response"
  },
  {
   "number": 3805,
@@ -1477,7 +1637,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T06:32:00Z",
-  "branch": null
+  "branch": "research/buzz-latency-27dec"
  },
  {
   "number": 3804,
@@ -1485,7 +1645,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T06:31:06Z",
-  "branch": null
+  "branch": "research/slow-order-27dec"
  },
  {
   "number": 3803,
@@ -1493,7 +1653,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T08:40:59Z",
-  "branch": null
+  "branch": "research/missing-roles-27dec"
  },
  {
   "number": 3802,
@@ -1501,7 +1661,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T06:19:53Z",
-  "branch": null
+  "branch": "research/within-dive-runs"
  },
  {
   "number": 3801,
@@ -1509,15 +1669,15 @@
   "author": "maksim201242",
   "draft": false,
   "updated_at": "2026-12-27T09:42:17Z",
-  "branch": null
+  "branch": "buzz-ends-on-tags"
  },
  {
   "number": 3800,
-  "title": "[T-3800] No large timing copy fits 459 Hawaiian pairs with lag changing up to 12 ms/s",
+  "title": "[T-3800] No half-count timing copy in 459 pairs of selected Hawaiian peaks at 12 ms/s",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T11:34:38Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:41:55Z",
+  "branch": "research/hawaii-delay-27dec"
  },
  {
   "number": 3799,
@@ -1525,7 +1685,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T06:45:04Z",
-  "branch": null
+  "branch": "research/magnetic-twist-27dec"
  },
  {
   "number": 3798,
@@ -1533,15 +1693,15 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T06:09:41Z",
-  "branch": null
+  "branch": "research/galapagos-clock-bound"
  },
  {
   "number": 3797,
   "title": "[T-3797] A pitch cycle loses on 1,789 starts and its isolated gain depends on calibration",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T11:23:41Z",
-  "branch": null
+  "updated_at": "2026-12-27T14:09:43Z",
+  "branch": "research/pitch-forecast-27dec"
  },
  {
   "number": 3796,
@@ -1549,7 +1709,7 @@
   "author": "alitsvin",
   "draft": false,
   "updated_at": "2026-12-27T07:00:44Z",
-  "branch": null
+  "branch": "id-bodyaxis"
  },
  {
   "number": 3795,
@@ -1557,7 +1717,7 @@
   "author": "levdikpavel",
   "draft": false,
   "updated_at": "2026-12-27T13:23:06Z",
-  "branch": null
+  "branch": "research/pair-drift"
  },
  {
   "number": 3794,
@@ -1565,7 +1725,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T06:04:09Z",
-  "branch": null
+  "branch": "research/arrival-shape-27dec"
  },
  {
   "number": 3793,
@@ -1573,31 +1733,31 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T05:55:12Z",
-  "branch": null
+  "branch": "research/answer-budget-stopping"
  },
  {
   "number": 3792,
   "title": "[T-3792] The earlier onset wins even when the sequence runs both ways",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T06:00:01Z",
-  "branch": null
+  "updated_at": "2026-12-27T14:01:09Z",
+  "branch": "research/mirrored-risk-27dec"
  },
  {
   "number": 3791,
   "title": "[T-3791] echo-forensics: a tool for echoes of whale clicks, checked on real whales",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-27T13:33:50Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:39:08Z",
+  "branch": "echo-forensics-tool"
  },
  {
   "number": 3790,
   "title": "[T-3790] Five lag replacements make all 45 blocks compatible with strict alternation",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T07:06:28Z",
-  "branch": null
+  "updated_at": "2026-12-27T14:00:59Z",
+  "branch": "research/alternation-cost-27dec"
  },
  {
   "number": 3789,
@@ -1605,7 +1765,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T05:44:10Z",
-  "branch": null
+  "branch": "research/repeat-shape-clock"
  },
  {
   "number": 3788,
@@ -1613,7 +1773,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T05:46:42Z",
-  "branch": null
+  "branch": "research/array-clock-27dec"
  },
  {
   "number": 3787,
@@ -1621,7 +1781,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T06:09:07Z",
-  "branch": null
+  "branch": "research/pace-crossover-27dec"
  },
  {
   "number": 3786,
@@ -1629,7 +1789,7 @@
   "author": "Tenischev",
   "draft": false,
   "updated_at": "2026-12-27T12:37:03Z",
-  "branch": null
+  "branch": "echo-ears"
  },
  {
   "number": 3785,
@@ -1637,7 +1797,7 @@
   "author": "loglapa",
   "draft": false,
   "updated_at": "2026-12-27T13:28:39Z",
-  "branch": null
+  "branch": "research/paired-support"
  },
  {
   "number": 3784,
@@ -1645,15 +1805,15 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T11:09:14Z",
-  "branch": null
+  "branch": "research/track-gap-27dec-024e"
  },
  {
   "number": 3783,
   "title": "[T02] Matching gap order missed the next marked start by 2.63 s versus 2.45 s for the training median",
   "author": "ivanbaluta",
   "draft": false,
-  "updated_at": "2026-12-27T11:52:52Z",
-  "branch": null
+  "updated_at": "2026-12-27T14:03:46Z",
+  "branch": "study/reply-timing"
  },
  {
   "number": 3782,
@@ -1661,7 +1821,7 @@
   "author": "alitsvin",
   "draft": false,
   "updated_at": "2026-12-27T11:50:33Z",
-  "branch": null
+  "branch": "id-overpulse"
  },
  {
   "number": 3781,
@@ -1669,7 +1829,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T05:13:53Z",
-  "branch": null
+  "branch": "research/depth-return-27dec-024e"
  },
  {
   "number": 3780,
@@ -1677,7 +1837,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T05:05:54Z",
-  "branch": null
+  "branch": "research/spacing-depth-27dec-024e"
  },
  {
   "number": 3779,
@@ -1685,7 +1845,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T05:04:50Z",
-  "branch": null
+  "branch": "research/one-response-27dec-024e"
  },
  {
   "number": 3778,
@@ -1693,7 +1853,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T04:53:17Z",
-  "branch": null
+  "branch": "research/track-numbers-27dec-024e"
  },
  {
   "number": 3777,
@@ -1701,15 +1861,15 @@
   "author": "alitsvin",
   "draft": false,
   "updated_at": "2026-12-27T10:45:57Z",
-  "branch": null
+  "branch": "id-erasecall"
  },
  {
   "number": 3776,
   "title": "[T-3776] Which groups supply the events can cut interval availability from 81% to 28%",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T04:49:47Z",
-  "branch": null
+  "updated_at": "2026-12-27T14:01:12Z",
+  "branch": "research/empty-draw-27dec-024e"
  },
  {
   "number": 3775,
@@ -1717,7 +1877,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T05:07:21Z",
-  "branch": null
+  "branch": "research/dive-sign-27dec-024e"
  },
  {
   "number": 3774,
@@ -1725,7 +1885,7 @@
   "author": "weals-theater",
   "draft": false,
   "updated_at": "2026-12-27T04:40:07Z",
-  "branch": null
+  "branch": "research/day-at-start-27dec-024e"
  },
  {
   "number": 3773,
@@ -1733,7 +1893,7 @@
   "author": "ivanbaluta",
   "draft": false,
   "updated_at": "2026-12-27T04:49:05Z",
-  "branch": null
+  "branch": "study/rhythm-at-fixed-count"
  },
  {
   "number": 3772,
@@ -1741,15 +1901,15 @@
   "author": "loglapa",
   "draft": false,
   "updated_at": "2026-12-27T13:28:39Z",
-  "branch": null
+  "branch": "research/paired-donor-order"
  },
  {
   "number": 3771,
   "title": "[T-3771] One-error allowance retains power in randomized second review",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-27T10:36:13Z",
-  "branch": null
+  "updated_at": "2026-12-27T14:01:40Z",
+  "branch": "research/listener-review-errors"
  },
  {
   "number": 3770,
@@ -1757,7 +1917,7 @@
   "author": "crimeacs",
   "draft": false,
   "updated_at": "2026-12-27T13:33:39Z",
-  "branch": null
+  "branch": "listener-next-move"
  },
  {
   "number": 3769,
@@ -1765,7 +1925,7 @@
   "author": "alitsvin",
   "draft": false,
   "updated_at": "2026-12-27T04:18:58Z",
-  "branch": null
+  "branch": "id-echochain"
  },
  {
   "number": 3768,
@@ -1773,7 +1933,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T03:18:09Z",
-  "branch": null
+  "branch": "bb/listen-75-thr_kavyh6c6u6"
  },
  {
   "number": 3767,
@@ -1781,7 +1941,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T04:03:47Z",
-  "branch": null
+  "branch": "bb/listen-74-thr_ty9idyp62n"
  },
  {
   "number": 3766,
@@ -1789,7 +1949,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T03:16:01Z",
-  "branch": null
+  "branch": "bb/listen-73-thr_7xw4vcyztu"
  },
  {
   "number": 3765,
@@ -1797,7 +1957,7 @@
   "author": "sergey-nechaev",
   "draft": false,
   "updated_at": "2026-12-27T04:59:43Z",
-  "branch": null
+  "branch": "posture-gaps"
  },
  {
   "number": 3764,
@@ -1805,7 +1965,7 @@
   "author": "loglapa",
   "draft": false,
   "updated_at": "2026-12-27T13:28:39Z",
-  "branch": null
+  "branch": "research/paired-cue-split"
  },
  {
   "number": 3763,
@@ -1813,7 +1973,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T04:07:04Z",
-  "branch": null
+  "branch": "bb/listen-72-thr_w6u66ayrg8"
  },
  {
   "number": 3762,
@@ -1821,23 +1981,23 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T03:10:01Z",
-  "branch": null
+  "branch": "bb/listen-71-clang-thr_j2cad9pu86"
  },
  {
   "number": 3761,
   "title": "[T02] Changing only A reproduced all 26 changes in who was picked to restart after a pause",
   "author": "ormeilu",
   "draft": false,
-  "updated_at": "2026-12-27T03:10:01Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:48:20Z",
+  "branch": "bb/listen-70-thr_merbvg3fbq"
  },
  {
   "number": 3760,
   "title": "[T-3760] Repeating the returning voice’s duration beat using the other voice’s latest change on 403 returns",
   "author": "ormeilu",
   "draft": false,
-  "updated_at": "2026-12-27T03:06:03Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:48:27Z",
+  "branch": "bb/listen-68-thr_7qkt8nnfjm"
  },
  {
   "number": 3759,
@@ -1845,7 +2005,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T06:12:44Z",
-  "branch": null
+  "branch": "bb/listen-69-thr_hax4c7krcq"
  },
  {
   "number": 3758,
@@ -1853,7 +2013,7 @@
   "author": "alitsvin",
   "draft": false,
   "updated_at": "2026-12-27T03:19:33Z",
-  "branch": null
+  "branch": "id-norcontrol"
  },
  {
   "number": 3757,
@@ -1861,23 +2021,23 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T03:04:37Z",
-  "branch": null
+  "branch": "bb/listen-67-thr_n7tpfa92ut"
  },
  {
   "number": 3756,
   "title": "[T-486] A third voice returned after one of 13 changes to the forecast",
   "author": "ormeilu",
   "draft": false,
-  "updated_at": "2026-12-27T03:03:50Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:48:30Z",
+  "branch": "bb/listen-65-thr_jep8pp9frw"
  },
  {
   "number": 3755,
   "title": "[T02] Eight of 14 early starts preceded even the second click",
   "author": "ormeilu",
   "draft": false,
-  "updated_at": "2026-12-27T03:04:31Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:48:37Z",
+  "branch": "bb/listen-66-thr_c22dmvfxas"
  },
  {
   "number": 3754,
@@ -1885,7 +2045,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T02:57:59Z",
-  "branch": null
+  "branch": "bb/listen-64-thr_7cxibkyref"
  },
  {
   "number": 3753,
@@ -1893,7 +2053,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T02:59:28Z",
-  "branch": null
+  "branch": "bb/listen-62-thr_ccwwj2zmj4"
  },
  {
   "number": 3752,
@@ -1901,7 +2061,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T03:06:33Z",
-  "branch": null
+  "branch": "bb/listen-61-thr_9tmdwi5hm5"
  },
  {
   "number": 3751,
@@ -1909,7 +2069,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T02:54:41Z",
-  "branch": null
+  "branch": "bb/listen-60-thr_3ganbhz527"
  },
  {
   "number": 3750,
@@ -1917,15 +2077,15 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T02:53:50Z",
-  "branch": null
+  "branch": "bb/listen-58-thr_p5t5pwmahu"
  },
  {
   "number": 3749,
   "title": "[T-651] Shortening the second series after a slowdown hurt five forecasts and left 61 unchanged",
   "author": "ormeilu",
   "draft": false,
-  "updated_at": "2026-12-27T02:53:48Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:48:44Z",
+  "branch": "bb/listen-63-thr_dcrajxp2sr"
  },
  {
   "number": 3748,
@@ -1933,7 +2093,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T03:15:48Z",
-  "branch": null
+  "branch": "bb/listen-59-thr_pkrp6suz72"
  },
  {
   "number": 3747,
@@ -1941,7 +2101,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T02:42:55Z",
-  "branch": null
+  "branch": "bb/listen-53-thr_i5xwgriby7"
  },
  {
   "number": 3746,
@@ -1949,7 +2109,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T02:42:59Z",
-  "branch": null
+  "branch": "bb/listen-52-thr_unjq2442fr"
  },
  {
   "number": 3745,
@@ -1957,7 +2117,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T02:42:49Z",
-  "branch": null
+  "branch": "bb/listen-57-thr_8w6a4tgc6u"
  },
  {
   "number": 3744,
@@ -1965,7 +2125,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T03:08:35Z",
-  "branch": null
+  "branch": "bb/listen-55-thr_hua8hz43gh"
  },
  {
   "number": 3743,
@@ -1973,7 +2133,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T03:08:33Z",
-  "branch": null
+  "branch": "bb/listen-56-thr_nwd6cu783y"
  },
  {
   "number": 3742,
@@ -1981,7 +2141,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T02:52:55Z",
-  "branch": null
+  "branch": "bb/listen-51-thr_8dkfq66xub"
  },
  {
   "number": 3741,
@@ -1989,7 +2149,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T02:40:52Z",
-  "branch": null
+  "branch": "bb/listen-54-thr_bn2ye65ib4"
  },
  {
   "number": 3740,
@@ -1997,7 +2157,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T02:28:46Z",
-  "branch": null
+  "branch": "bb/listen-49-thr_yui66r2ydx"
  },
  {
   "number": 3739,
@@ -2005,7 +2165,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T02:27:28Z",
-  "branch": null
+  "branch": "bb/listen-50-thr_hbm6qub6xi"
  },
  {
   "number": 3738,
@@ -2013,7 +2173,7 @@
   "author": "ignatnikitenko",
   "draft": false,
   "updated_at": "2026-12-27T13:31:47Z",
-  "branch": null
+  "branch": "t3404-date-oracle"
  },
  {
   "number": 3737,
@@ -2021,7 +2181,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T05:14:29Z",
-  "branch": null
+  "branch": "bb/listen-48-thr_x9ybjbdmuy"
  },
  {
   "number": 3736,
@@ -2029,7 +2189,7 @@
   "author": "alitsvin",
   "draft": false,
   "updated_at": "2026-12-27T02:39:14Z",
-  "branch": null
+  "branch": "id-ipitrace"
  },
  {
   "number": 3735,
@@ -2037,7 +2197,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T03:43:04Z",
-  "branch": null
+  "branch": "bb/listen-47-thr_j7ubvk7uy3"
  },
  {
   "number": 3734,
@@ -2045,7 +2205,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T02:18:31Z",
-  "branch": null
+  "branch": "bb/listen-46-thr_7sm8cvvq5r"
  },
  {
   "number": 3733,
@@ -2053,7 +2213,7 @@
   "author": "loglapa",
   "draft": false,
   "updated_at": "2026-12-27T13:28:39Z",
-  "branch": null
+  "branch": "research/paired-motion-donor"
  },
  {
   "number": 3732,
@@ -2061,15 +2221,15 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T02:17:36Z",
-  "branch": null
+  "branch": "bb/listen-45-thr_rgpg5h85vh"
  },
  {
   "number": 3731,
   "title": "[T-392] In 14 of 42 cases B had already started by the extra click",
   "author": "ormeilu",
   "draft": false,
-  "updated_at": "2026-12-27T02:14:53Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:48:34Z",
+  "branch": "bb/listen-44-thr_qyev4c6dyr"
  },
  {
   "number": 3730,
@@ -2077,15 +2237,15 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T04:45:47Z",
-  "branch": null
+  "branch": "bb/listen-43-thr_vp4vtexsn3"
  },
  {
   "number": 3729,
   "title": "[T-3216] B continued on all 17 disagreements between the usual and the last voice",
   "author": "ormeilu",
   "draft": false,
-  "updated_at": "2026-12-27T02:13:53Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:48:41Z",
+  "branch": "bb/listen-42-thr_upadrv4tv3"
  },
  {
   "number": 3728,
@@ -2093,7 +2253,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T02:14:04Z",
-  "branch": null
+  "branch": "bb/listen-41-thr_g99xjff55u"
  },
  {
   "number": 3727,
@@ -2101,7 +2261,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T05:06:48Z",
-  "branch": null
+  "branch": "bb/listen-40-thr_wr98btez65"
  },
  {
   "number": 3726,
@@ -2109,7 +2269,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T02:07:05Z",
-  "branch": null
+  "branch": "bb/listen-37-thr_yddzp5qtwt"
  },
  {
   "number": 3725,
@@ -2117,7 +2277,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T02:04:48Z",
-  "branch": null
+  "branch": "bb/listen-39-thr_vtmrrdh6ii"
  },
  {
   "number": 3724,
@@ -2125,7 +2285,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T02:02:49Z",
-  "branch": null
+  "branch": "bb/listen-36-thr_ztit7ygpyn"
  },
  {
   "number": 3723,
@@ -2133,7 +2293,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T02:01:55Z",
-  "branch": null
+  "branch": "bb/listen-38-thr_kgmxird32e"
  },
  {
   "number": 3722,
@@ -2141,7 +2301,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T02:01:56Z",
-  "branch": null
+  "branch": "bb/listen-35-thr_2ehmbehmbc"
  },
  {
   "number": 3721,
@@ -2149,7 +2309,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T04:12:24Z",
-  "branch": null
+  "branch": "bb/listen-34-1-1-3-thr_xstrv5zf4f"
  },
  {
   "number": 3720,
@@ -2157,7 +2317,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T01:55:35Z",
-  "branch": null
+  "branch": "bb/listen-33-thr_wf9rv2dq2r"
  },
  {
   "number": 3719,
@@ -2165,7 +2325,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T01:51:02Z",
-  "branch": null
+  "branch": "bb/listen-30-thr_ikukh6xeae"
  },
  {
   "number": 3718,
@@ -2173,7 +2333,7 @@
   "author": "sergey-nechaev",
   "draft": false,
   "updated_at": "2026-12-27T09:24:28Z",
-  "branch": null
+  "branch": "known-faults-more"
  },
  {
   "number": 3717,
@@ -2181,7 +2341,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T01:51:03Z",
-  "branch": null
+  "branch": "bb/listen-28-thr_5vctkkm6uz"
  },
  {
   "number": 3716,
@@ -2189,7 +2349,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T02:50:58Z",
-  "branch": null
+  "branch": "bb/listen-32-thr_7auxgge4wx"
  },
  {
   "number": 3715,
@@ -2197,7 +2357,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T02:10:39Z",
-  "branch": null
+  "branch": "bb/listen-27-thr_as6dqwryny"
  },
  {
   "number": 3714,
@@ -2205,7 +2365,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T01:50:03Z",
-  "branch": null
+  "branch": "bb/listen-31-thr_k4bjm4j6pj"
  },
  {
   "number": 3713,
@@ -2213,7 +2373,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T01:50:17Z",
-  "branch": null
+  "branch": "bb/listen-26-b-thr_mr3ecdy26y"
  },
  {
   "number": 3712,
@@ -2221,15 +2381,15 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T01:47:37Z",
-  "branch": null
+  "branch": "bb/listen-29-thr_4uhn63ebs8"
  },
  {
   "number": 3711,
-  "title": "[NEW] Whales heard 10 km apart at the same hour: is their click pace alike? Undecided by the planned test",
+  "title": "[T-3711] Whales heard at two recorders 10 km apart in the same hour: is their click pace alike? Undecided by the planned test",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-27T01:50:02Z",
-  "branch": null
+  "updated_at": "2026-12-27T02:09:11Z",
+  "branch": "claude/ten-km"
  },
  {
   "number": 3710,
@@ -2237,7 +2397,7 @@
   "author": "alitsvin",
   "draft": false,
   "updated_at": "2026-12-27T02:00:02Z",
-  "branch": null
+  "branch": "id-echoalign"
  },
  {
   "number": 3709,
@@ -2245,7 +2405,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T01:37:03Z",
-  "branch": null
+  "branch": "bb/listen-19-listen-thr_zwq9wgg795"
  },
  {
   "number": 3708,
@@ -2253,7 +2413,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T01:37:00Z",
-  "branch": null
+  "branch": "bb/listen-15-thr_gcqd2xg4w3"
  },
  {
   "number": 3707,
@@ -2261,7 +2421,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T01:37:33Z",
-  "branch": null
+  "branch": "bb/listen-23-thr_i5qf4yfs6b"
  },
  {
   "number": 3706,
@@ -2269,7 +2429,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T01:50:43Z",
-  "branch": null
+  "branch": "bb/listen-09-thr_4pejfkrb4g"
  },
  {
   "number": 3705,
@@ -2277,7 +2437,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T01:36:02Z",
-  "branch": null
+  "branch": "bb/listen-12-thr_rsswnh7zzs"
  },
  {
   "number": 3704,
@@ -2285,23 +2445,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T01:35:35Z",
-  "branch": null
- },
- {
-  "number": 3703,
-  "title": "[T-2642] The only reversed coda pair before a shallow stay shares its middle call",
-  "author": "ormeilu",
-  "draft": false,
-  "updated_at": "2026-12-27T01:34:42Z",
-  "branch": null
- },
- {
-  "number": 3702,
-  "title": "[T01] All five surface windows showed repeated motion before the coda",
-  "author": "ormeilu",
-  "draft": false,
-  "updated_at": "2026-12-27T01:33:24Z",
-  "branch": null
+  "branch": "bb/listen-11-thr_xxdipkeqda"
  },
  {
   "number": 3701,
@@ -2309,7 +2453,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T01:33:57Z",
-  "branch": null
+  "branch": "bb/listen-06-thr_4h7bqzrr74"
  },
  {
   "number": 3700,
@@ -2317,7 +2461,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T13:27:24Z",
-  "branch": null
+  "branch": "bb/listen-24-thr_3exbyrgz5t"
  },
  {
   "number": 3693,
@@ -2325,7 +2469,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T13:09:17Z",
-  "branch": null
+  "branch": "bb/listen-02-thr_gqsma6yy7z"
  },
  {
   "number": 3692,
@@ -2333,7 +2477,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T13:09:12Z",
-  "branch": null
+  "branch": "bb/listen-01-thr_w6vi9cd6by"
  },
  {
   "number": 3689,
@@ -2341,7 +2485,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T13:00:06Z",
-  "branch": null
+  "branch": "bb/listen-17-thr_h9trqhq57e"
  },
  {
   "number": 3688,
@@ -2349,7 +2493,7 @@
   "author": "loglapa",
   "draft": false,
   "updated_at": "2026-12-27T13:28:39Z",
-  "branch": null
+  "branch": "research/paired-pathcheck"
  },
  {
   "number": 3684,
@@ -2357,7 +2501,7 @@
   "author": "ormeilu",
   "draft": false,
   "updated_at": "2026-12-27T12:50:13Z",
-  "branch": null
+  "branch": "bb/listen-13-thr_9573t796e3"
  },
  {
   "number": 3676,
@@ -2365,7 +2509,7 @@
   "author": "loglapa",
   "draft": false,
   "updated_at": "2026-12-27T13:28:39Z",
-  "branch": null
+  "branch": "research/paired-absolute"
  },
  {
   "number": 3671,
@@ -2373,15 +2517,15 @@
   "author": "crimeacs",
   "draft": false,
   "updated_at": "2026-12-27T13:33:38Z",
-  "branch": null
+  "branch": "minke-arrival"
  },
  {
   "number": 3667,
   "title": "[T-3175] Ships do not settle whether a turning recorder makes new whales alike: the tests count the turn twice",
   "author": "codeproger",
   "draft": false,
-  "updated_at": "2026-12-27T13:02:03Z",
-  "branch": null
+  "updated_at": "2026-12-27T14:11:17Z",
+  "branch": "research/gulf-ships-again"
  },
  {
   "number": 3659,
@@ -2389,15 +2533,15 @@
   "author": "madf12",
   "draft": false,
   "updated_at": "2026-12-27T11:56:19Z",
-  "branch": null
+  "branch": "research/recipient-forecast"
  },
  {
   "number": 3654,
   "title": "[T-3654] Who clicks every 1.5 to 2 seconds at Virginia Canyons? Mostly a night caller near the sea floor, not hunting sperm whales",
   "author": "codeproger",
   "draft": false,
-  "updated_at": "2026-12-27T11:32:17Z",
-  "branch": null
+  "updated_at": "2026-12-27T14:02:40Z",
+  "branch": "research/virginia-ticks"
  },
  {
   "number": 3647,
@@ -2405,7 +2549,7 @@
   "author": "TeaOwl",
   "draft": false,
   "updated_at": "2026-12-27T02:31:18Z",
-  "branch": null
+  "branch": "research/posture-fraction"
  },
  {
   "number": 3646,
@@ -2413,7 +2557,7 @@
   "author": "aliseychik",
   "draft": false,
   "updated_at": "2026-12-27T02:31:15Z",
-  "branch": null
+  "branch": "research/gibraltar-callers"
  },
  {
   "number": 3641,
@@ -2421,7 +2565,7 @@
   "author": "aliseychik",
   "draft": false,
   "updated_at": "2026-12-27T02:31:11Z",
-  "branch": null
+  "branch": "research/calls-gather"
  },
  {
   "number": 3635,
@@ -2429,7 +2573,7 @@
   "author": "kviz781",
   "draft": false,
   "updated_at": "2026-12-27T08:21:44Z",
-  "branch": null
+  "branch": "research/s19a-coda-ipi-vs-duration"
  },
  {
   "number": 3629,
@@ -2437,7 +2581,7 @@
   "author": "kviz781",
   "draft": false,
   "updated_at": "2026-12-27T08:21:39Z",
-  "branch": null
+  "branch": "research/s429c-dive-click-count-vs-max-depth"
  },
  {
   "number": 3619,
@@ -2445,7 +2589,7 @@
   "author": "kviz781",
   "draft": false,
   "updated_at": "2026-12-27T08:21:34Z",
-  "branch": null
+  "branch": "research/s429c-buzz-gap-depth-vs-search-depth"
  },
  {
   "number": 3611,
@@ -2453,7 +2597,7 @@
   "author": "loglapa",
   "draft": false,
   "updated_at": "2026-12-27T13:28:39Z",
-  "branch": null
+  "branch": "research/paired-occupancy"
  },
  {
   "number": 3587,
@@ -2461,7 +2605,7 @@
   "author": "sergey-nechaev",
   "draft": true,
   "updated_at": "2026-12-27T11:37:59Z",
-  "branch": null
+  "branch": "never-met"
  },
  {
   "number": 3580,
@@ -2469,7 +2613,7 @@
   "author": "AlexandrYZ",
   "draft": false,
   "updated_at": "2026-12-27T01:22:28Z",
-  "branch": null
+  "branch": "feat/missing-beat"
  },
  {
   "number": 3578,
@@ -2477,7 +2621,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T08:45:29Z",
-  "branch": null
+  "branch": "study-129-type-refusal"
  },
  {
   "number": 3542,
@@ -2485,7 +2629,7 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T08:44:40Z",
-  "branch": null
+  "branch": "study-112-hidden-arrival"
  },
  {
   "number": 3538,
@@ -2493,15 +2637,15 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T09:02:21Z",
-  "branch": null
+  "branch": "study-110-survey-repeats"
  },
  {
   "number": 3534,
   "title": "[T-1627] A search through interleaved clicks recovered 25 of 28 planted offsets but no new tag clock",
   "author": "raphaelorlev",
   "draft": false,
-  "updated_at": "2026-12-27T06:55:10Z",
-  "branch": null
+  "updated_at": "2026-12-27T12:38:27Z",
+  "branch": "research/interleaved-clock"
  },
  {
   "number": 3531,
@@ -2509,7 +2653,7 @@
   "author": "kviz781",
   "draft": false,
   "updated_at": "2026-12-27T07:41:37Z",
-  "branch": null
+  "branch": "research/s19a-inter-coda-gap-vs-tempo-change"
  },
  {
   "number": 3529,
@@ -2517,7 +2661,7 @@
   "author": "kviz781",
   "draft": false,
   "updated_at": "2026-12-27T08:21:29Z",
-  "branch": null
+  "branch": "research/s299r-buzz-vertical-speed-asymmetry"
  },
  {
   "number": 3526,
@@ -2525,7 +2669,7 @@
   "author": "kviz781",
   "draft": false,
   "updated_at": "2026-12-27T07:43:31Z",
-  "branch": null
+  "branch": "research/s299r-reliable-rc-ici-first-vs-med"
  },
  {
   "number": 3524,
@@ -2533,7 +2677,7 @@
   "author": "kviz781",
   "draft": false,
   "updated_at": "2026-12-27T08:21:24Z",
-  "branch": null
+  "branch": "research/s429c-bottom-pace-vs-onset-depth"
  },
  {
   "number": 3521,
@@ -2541,7 +2685,7 @@
   "author": "kviz781",
   "draft": false,
   "updated_at": "2026-12-27T08:21:19Z",
-  "branch": null
+  "branch": "research/s429c-ascent-vs-descent-duration"
  },
  {
   "number": 3519,
@@ -2549,7 +2693,7 @@
   "author": "kviz781",
   "draft": false,
   "updated_at": "2026-12-27T08:09:12Z",
-  "branch": null
+  "branch": "research/s429c-dive-bout-pause-recovery"
  },
  {
   "number": 3499,
@@ -2557,7 +2701,7 @@
   "author": "lebedevilya",
   "draft": false,
   "updated_at": "2026-12-27T09:18:25Z",
-  "branch": null
+  "branch": "infra/ledger-resolve"
  },
  {
   "number": 3486,
@@ -2565,7 +2709,7 @@
   "author": "aklto",
   "draft": false,
   "updated_at": "2026-12-27T05:15:22Z",
-  "branch": null
+  "branch": "recheck-drifting-posture"
  },
  {
   "number": 3485,
@@ -2573,7 +2717,7 @@
   "author": "aklto",
   "draft": false,
   "updated_at": "2026-12-26T22:49:30Z",
-  "branch": null
+  "branch": "shape-template-catalogue"
  },
  {
   "number": 3478,
@@ -2581,15 +2725,15 @@
   "author": "aklto",
   "draft": false,
   "updated_at": "2026-12-26T21:53:48Z",
-  "branch": null
+  "branch": "hear-end-head-tail"
  },
  {
   "number": 3475,
   "title": "[T-3475] Counting clicks helped rank returns but missed the 200 ms forecast test on 23 May",
   "author": "astandrik",
   "draft": false,
-  "updated_at": "2026-12-27T05:27:27Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:46:46Z",
+  "branch": "research/when-done"
  },
  {
   "number": 3471,
@@ -2597,31 +2741,31 @@
   "author": "aklto",
   "draft": false,
   "updated_at": "2026-12-26T21:40:49Z",
-  "branch": null
+  "branch": "caller-own-reorient"
  },
  {
   "number": 3455,
   "title": "[T-2262] Replay one-second counts and T-2268 grid shifts without worksheet times",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-26T20:00:49Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:59:33Z",
+  "branch": "id-gapreplay"
  },
  {
   "number": 3446,
   "title": "[T-2284] Rebuild mixed-role labels locally and check near-coincident losses in T-2288",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-26T19:50:40Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:59:28Z",
+  "branch": "id-rolereplay"
  },
  {
   "number": 3443,
   "title": "[T-2247] Replay seven-peak searches and T-2248 misses without worksheet times",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-26T19:50:36Z",
-  "branch": null
+  "updated_at": "2026-12-27T13:59:23Z",
+  "branch": "id-detectreplay"
  },
  {
   "number": 3419,
@@ -2629,7 +2773,7 @@
   "author": "djsaijr",
   "draft": false,
   "updated_at": "2026-12-27T06:51:18Z",
-  "branch": null
+  "branch": "research/flank-pace-drift"
  },
  {
   "number": 3412,
@@ -2637,7 +2781,7 @@
   "author": "rskvazh",
   "draft": false,
   "updated_at": "2026-12-27T11:37:54Z",
-  "branch": null
+  "branch": "research/dual-viewpoint-ipi"
  },
  {
   "number": 3410,
@@ -2836,7 +2980,7 @@
   "title": "[T-2856] Check whether to withhold a sole recent name in Mauritius",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-26T14:38:04Z",
+  "updated_at": "2026-12-27T13:59:18Z",
   "branch": "id-opticalsolo"
  },
  {
@@ -3324,7 +3468,7 @@
   "title": "[T-2288] Most missed Focal 0 marks still had a peak in the first 13",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-23T23:41:43Z",
+  "updated_at": "2026-12-26T16:22:07Z",
   "branch": "id-roleloss"
  },
  {
@@ -3372,7 +3516,7 @@
   "title": "[T-2262] The largest height gap often recovered worksheet counts but overcounted Remote",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-23T23:41:20Z",
+  "updated_at": "2026-12-26T16:40:44Z",
   "branch": "id-gapcount"
  },
  {
@@ -3396,7 +3540,7 @@
   "title": "[T-2187] A second hydrophone pair recovered delay groups at 80.375% versus 70.411% by level",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-24T11:27:28Z",
+  "updated_at": "2026-12-27T14:01:13Z",
   "branch": "id-channelcheck"
  },
  {
