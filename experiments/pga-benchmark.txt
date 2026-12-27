@@ -1,0 +1,23 @@
+switch
+truth Q (994, 643, 635, 395) 15675 visible Q (919, 108, 100, 314) -277766
+next wearer given outside, given wearer, difference 0.39279169 0.38349515 0.00929655
+gaps groups naive_bias corrected_bias 1441 181 8010/7 0
+variance_Q SD_Q signal_to_SD 1948677817 44143.83102 0.355089
+E_variances independent quartet paired reduction_pct 594 120 858/7 79.36508
+setup full mean max max_pct 0 7813.79120 1953.44780 2046.67070 26.19306
+setup full mean max max_pct 2 10695.79120 2673.94780 2768.67070 25.88561
+seed n corrected_ok naive_ok ties zero_var E_coverage 381301 50000 31308 31734 0 0 46672
+accuracy Wilson_lo Wilson_hi coverage 0.626160 0.621910 0.630391 0.933440
+passes budget precision signs both_sign_gates E_coverage True False False False True
+repeat
+truth Q (994, 643, 635, 395) 15675 visible Q (82, 643, 635, 57) 403631
+next wearer given outside, given wearer, difference 0.39279169 0.38349515 0.00929655
+gaps groups naive_bias corrected_bias 1417 178 30378/7 0
+variance_Q SD_Q signal_to_SD 90178372418/49 42899.59146 0.365388
+E_variances independent quartet paired reduction_pct 41982 5418 56454/7 80.78973
+setup full mean max max_pct 0 7813.79120 1953.44780 2097.85170 26.84806
+setup full mean max max_pct 2 10647.79120 2661.94780 2809.85170 26.38906
+seed n corrected_ok naive_ok ties zero_var E_coverage 381302 50000 32674 34676 0 0 43906
+accuracy Wilson_lo Wilson_hi coverage 0.653480 0.649297 0.657639 0.878120
+passes budget precision signs both_sign_gates E_coverage True False False False False
+PASS independent exact calculations, table identities and draw checks
