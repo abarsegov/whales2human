@@ -1,0 +1,27 @@
+23 input hashes and independent schedule checks
+original tag n few span gap kept
+sw15_061b 250 28 19 45 158
+sw15_078a 25 9 2 3 11
+sw15_085a 61 17 5 13 26
+sw15_090a 50 20 2 5 23
+sw15_091a 13 5 0 3 5
+sw15_097a 8 3 0 1 4
+sw15_100b 40 5 3 4 28
+sw16_103a 19 4 0 4 11
+sw16_133a 5 1 0 3 1
+sw16_134a 4 2 0 2 0
+total 475 267 adequate True
+groups [(61, 158), (78, 60), (91, 9), (100, 29), (103, 11)]
+past far near quartiles (s) [[17.05, 7.0], [20.9, 8.0], [24.55, 9.1]]
+future far near quartiles (s) [[18.1, 7.2], [21.7, 8.2], [26.1, 9.3]]
+equal far near both 1 11 0
+extra tag n few span gap kept
+sw15_078c 6 3 0 3 0
+sw15_090b 66 23 6 6 31
+sw15_091b 21 8 0 5 8
+sw15_100a 5 5 0 0 0
+total 98 39 adequate False
+groups [(78, 31), (91, 8)]
+past far near quartiles (s) [[18.75, 7.85], [22.7, 8.6], [27.65, 9.6]]
+future far near quartiles (s) [[18.25, 7.95], [23.0, 8.9], [26.7, 9.7]]
+equal far near both 1 2 0
