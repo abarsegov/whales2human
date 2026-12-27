@@ -205,7 +205,7 @@ def paths(p):
     return times, flags
 
 
-def schedule(p, floor):
+def schedule(p, floor, backed=False):
     # Any two marks separated by <=1998 us in back-projected time must
     # share an emission at the tested floors. Wider spans cannot share.
     times, flags = paths(p)
@@ -216,13 +216,20 @@ def schedule(p, floor):
         values = np.take_along_axis(x, order, axis=1)
         gaps = np.diff(values, axis=1)
         seen = (gaps > 1998) & (gaps < floor_us - 1998)
-        for k in np.flatnonzero(~seen.any(1)):
+        possible = ~seen.any(1)
+        if backed:
+            # Reject isolated times. The station check below sees each group.
+            split = gaps > 1998
+            possible &= ~(split[:, 0] | split[:, -1] | (split[:, :-1] & split[:, 1:]).any(1))
+        for k in np.flatnonzero(possible):
             labels = np.cumsum(np.r_[0, gaps[k] > 1998])
             out = np.zeros(8, dtype=np.int64)
             prev = -10**15
             for label in range(labels[-1]+1):
                 subset = order[k, labels == label]
                 rays = {(i % 4, flags[k, i]) for i in subset}
+                if backed and len({i % 4 for i in subset}) < 2:
+                    break
                 if len(rays) != len(subset):
                     break
                 a = max(prev + floor_us, math.ceil(max(x[k, subset])-999))
@@ -248,20 +255,24 @@ def validate(p, floor, ix, k, t):
                for b, pos, e, mark in zip(flags, p.xyz*2, t, p.arrivals))
 
 
-def witness(selected):
+def witness(selected, backed=False):
     records = []
-    for floor in (25, 50, 100):
+    for floor in ((25, 50) if backed else (25, 50, 100)):
         n, challenged, errors = Counter(), Counter(), []
         for p in selected:
             # Do not search candidates that already fail the necessary
             # snapshot condition. This does not affect grid coverage.
             if any(a > 0 and b < floor for a, b in p.limits()):
                 continue
-            example = schedule(p, floor)
+            example = schedule(p, floor, backed)
             if example is None:
                 continue
             ix, k, t = example
             errors.append(validate(p, floor, ix, k, t))
+            if backed:
+                import bry_supported as alt
+                assert 1 <= alt.possible(p.limits(), floor) <= len(set(t))
+                assert all(len({j % 4 for j, v in enumerate(t) if v == z}) >= 2 for z in set(t))
             count = len(set(t))
             n[count] += 1
             if p.conflict():
@@ -277,6 +288,94 @@ def witness(selected):
         print(*row)
 
 
+def assignments(k):
+    for matrix in itertools.product(itertools.combinations_with_replacement(range(k), 2), repeat=4):
+        if all(sum(j in ab for ab in matrix) >= 2 for j in range(k)):
+            yield matrix
+
+
+def min_supported(segments, floor, options):
+    unit = math.lcm(*(q.denominator for pair in segments for q in pair))
+    intervals = [(int(lo*unit), int(hi*unit)) for lo, hi in segments]
+    step = floor * unit
+    for k, choices in enumerate(options, 1):
+        for mat in choices:
+            if any((a == b and low > 0) or (b-a)*step > high
+                   for (a, b), (low, high) in zip(mat, intervals)):
+                continue
+            # d[i][j] is an upper bound for time[j] minus time[i].
+            d = [[math.inf if i != j else 0 for j in range(k)] for i in range(k)]
+            for i in range(1, k):
+                d[i][i-1] = -step
+            for (i, j), (lo, hi) in zip(mat, intervals):
+                d[i][j] = min(d[i][j], hi)
+                d[j][i] = min(d[j][i], -lo)
+            for h in range(k):
+                for i in range(k):
+                    if d[i][h] < math.inf:
+                        for j in range(k):
+                            if d[h][j] < math.inf:
+                                d[i][j] = min(d[i][j], d[i][h]+d[h][j])
+            if all(d[i][i] >= 0 for i in range(k)):
+                return k
+    return 0
+
+
+def support(selected):
+    import bry_supported as alt
+    options = [list(assignments(k)) for k in range(1, 5)]
+    print("matrices", *map(len, options))
+    for distances, expected in [((20, 20, 40, 40), 3), ((30, 50, 70, 150), 4),
+                                ((30, 50, 70, 160), 0), ((25, 25, 25, 25), 2)]:
+        bounds = [(F(v), F(v)) for v in distances]
+        assert min_supported(bounds, 20, options) == alt.possible(bounds, 20) == expected
+    print("r_m T_ms roster n rate_reject support_reject extra survivors_by_minimum_1_to_4")
+    for r in (0, 2):
+        for floor in (25, 50, 100):
+            votes, sub, veto = [], [], []
+            for p in selected:
+                seg = p.limits(r)
+                k = min_supported(seg, floor, options)
+                assert k == alt.possible(seg, floor), (p.ids, k)
+                votes.append(k)
+                sub.append(p.conflict())
+                veto.append(any(a > 0 and b < floor for a, b in seg))
+                assert not veto[-1] or not k
+            for key, which in [("all", [True]*len(votes)), ("original20", sub)]:
+                c = np.bincount(np.array(votes)[which], minlength=5)
+                prior = sum(np.array(veto)[which])
+                print(r, floor, key, sum(c), prior, c[0], c[0]-prior, *c[1:])
+    print("Independent enumeration agrees on all 648 minima including failures.")
+
+
+def check_records(selected):
+    import bry_supported as alt
+    table = {p.ids: p for p in selected}
+    assert len(table) == len(selected)
+    for mode in ("witness", "backed"):
+        rows = (BASE / ("bry-" + mode + ".txt")).read_text(encoding="utf8").splitlines()
+        divider = next(i for i, s in enumerate(rows) if s.startswith("T_ms "))
+        expected = {int(x.split()[1]): int(x.split()[3]) for x in rows[:divider]}
+        used = set()
+        for line in rows[divider+1:]:
+            fld = line.split()
+            assert len(fld) == 15
+            prefix = "" if fld[1] == "ordinary" else fld[1]
+            p = table[prefix, int(fld[2]), int(fld[3])]
+            floor, ix, k, hard = map(int, [fld[0], *fld[4:7]])
+            assert hard == int(p.conflict()) and (floor, p.ids) not in used
+            used.add((floor, p.ids))
+            times = [int(y)+p.arrivals[0] for y in fld[7:]]
+            validate(p, floor, ix, k, times)
+            if mode == "backed":
+                assert 1 <= alt.possible(p.limits(), floor) <= len(set(times))
+                for z in set(times):
+                    assert len({i % 4 for i, y in enumerate(times) if y == z}) >= 2
+        for floor, count in expected.items():
+            assert count == sum(k == floor for k, _ in used)
+        print(mode, len(used), "serialized schedules verified")
+
+
 if __name__ == "__main__":
     mode, = sys.argv[1:]
     roster, stats = read()
@@ -287,5 +386,11 @@ if __name__ == "__main__":
         rates(chosen)
     elif mode == "witness":
         witness(chosen)
+    elif mode == "support":
+        support(chosen)
+    elif mode == "backed":
+        witness(chosen, True)
+    elif mode == "check":
+        check_records(chosen)
     else:
-        raise SystemExit("expected anchor, rates or witness")
+        raise SystemExit("unknown mode")

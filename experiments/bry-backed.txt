@@ -1,0 +1,6 @@
+floor_ms 25 fits 3 of_20 1 pulses [(4, 3)] conflict_pulses [(4, 1)] max_us 998.8390
+floor_ms 50 fits 0 of_20 0 pulses [] conflict_pulses [] max_us 0.0000
+T_ms table line1 line2 grid flags original_conflict emission_us_relative_to_first_A
+25 ordinary 3109 2383 160 5 1 -827541 -857593 -827541 -857593 -458328 -458328 -799212 -799212
+25 zero- 1661 2632 82 51 0 -527041 -527041 -289841 -289841 -497041 -497041 -263362 -263362
+25 zero- 2411 1511 74 208 0 -449903 -449903 -270900 -270900 -416355 -416355 -245481 -245481
