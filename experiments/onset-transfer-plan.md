@@ -1,0 +1,27 @@
+# Does the earlier timing rule travel to the other recorder?
+
+OTV-01 to 03 · 27 December 2026 UTC · @abarsegov with OpenAI Codex · Exploratory transfer on reused recordings
+
+[OME](https://github.com/abarsegov/whales2human/blob/cb0d2c9ffb2c2406a907086d494cba90ab94e537/experiments/onset-memory.md) found a 6.70% reduction in acceleration error for three recent windows plus two earlier onset samples versus the same model at typical delays. Its longer primary model failed the absolute comparisons. We have seen OME and earlier pressure, source and movement work. Test the shorter result on the remaining views of those dates. These are distinct deployments with possible double recordings of the same calls. They do not supply independent encounters or blind validation.
+
+## OTV-01 · Coverage and overlap before scoring
+
+Verify 22 S06 files plus S19A against T-429, the OME input hashes, the deployment limits, tools/s06.py and [#3074](../tools/coda-pairs.md). Take only 106b, 114a, 119b, 078b, 078c, 090b, 091b and 100a, the complement of the 14 input deployments. Use unrotated A and M triads. Take the tighter T-1632 and S06 attachment interval. End 078c before 16,346 s because the clock skips there. Apply the same OOR and OME schedule and complete-history rules as before. Never use candidate-test outcomes to choose a threshold. Count all views. Only dates with a frozen OME model can be scored, so the 2014 views supply coverage only. Verify eligibility by independent implementation. Require ≥50 held issues with ≥5 in each of at least three linked groups, otherwise report descriptive scores and stop after the checks below without relaxing thresholds.
+
+Attribute a tick to a linked row if any nonwearer mark merged at that tick links to any row on the original OME deployment by the #3074 list. Count links at the new onset, either endpoint, and any of all five starts including both interior ones. Report links to an actual original OME issue tick separately. Absence from that list proves no independence. Pair information is for audit only. Forecast windows must not depend on the catalog.
+
+## OTV-02 · Apply the original coefficients
+
+Reconstruct the OME training set from the original sensors only. On each date keep those original rows from strictly earlier dates outside its entire linked group. Use the same complex ridge penalty .03, shared coefficients and training weights. Check the parent held scores against OME. No fitting, recalibration or selection on the other deployment, including its earlier openings. Predict its own normalized three-axis cycle on [0.5,5.5) s after a marked nonwearer start. Evaluate each linked group equally, then each date equally and each forecast equally within date.
+
+Compare zero, recent three, recent plus typical delays from the original training data, recent plus the two actual endpoints (primary), full minute, minute plus actual and minute plus projected as in OME. One new diagnostic projects from just the nearest of the three recent windows at each true lag using OME's five-second phase correction, then adds those two vectors to the recent model. It too is trained on the same original rows and never on the additional views. It tests how much timing helps without reading an extra sensor sample. Do not select a winner for deployment.
+
+Primary prediction: ≥1% acceleration squared-error reduction of short actual versus short typical, also beating recent alone, zero and the short phase control. Require positive gains against typical times in all represented groups, after every group omission, with equal row weighting and on magnetic data. Report every day and deployment count. Check the fits against a separate solver. Include all eligible cases even on sparse dates.
+
+## OTV-03 · Challenge the comparison
+
+* Keep fits fixed. Omit all cases linked at any of the five starts to the original deployment, then separately omit only those with a linked issue mark. Reweight on remaining support. Require at least two groups with five forecasts each and positive acceleration gain over typical delays on the stricter subset. Exclusion can select a very different population. Report the actual support.
+* For 199 draws, use NumPy PCG64 seed 738027. Rotate the two endpoint lags together by a uniformly sampled nonzero row shift within each test deployment in sorted tag order. Leave singletons. Compute the two artificial templates on that issue's own prior movement. Do not move the outcome or change any model weights. Require actual gain over typical times to exceed the 190th smallest control gain. Compare the short phase rule to its own shifts as a diagnostic only. Future lag metadata makes the shifts offline checks.
+* Verify a fixed orthogonal sensor rotation leaves errors invariant. For a software check fit only on the original training files with targets replaced by the mean of the two actual templates. Use the same replacement on the other tags. Require ≥10% improvement over typical lags. Keep gate failures, no follow-up tuning.
+
+This is conditional prediction at known annotated starts. There is no unmarked control, confirmed arrival, voice separation or measurement of a specific action. Sensor artifacts, changing attachment, repeated animals, hindsight role decisions and output overlap across tags remain open. S19A from DSWP retagged by Assayag, Gero, Paradise and Diamant. [S06](https://doi.org/10.17632/msvscjgtfp.2) by Jacobs et al., v2 CC BY 4.0. No source rows or private input paths published.
