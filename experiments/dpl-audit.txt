@@ -1,0 +1,3 @@
+all before exactly_on later unreadable 576 0 311 1
+test before exactly_on later unreadable 540 0 279 0
+PASS direct decimal admission, all 21 features from clipped pressure and starts, both timers
