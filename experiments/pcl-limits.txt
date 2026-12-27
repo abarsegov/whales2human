@@ -1,0 +1,25 @@
+disjoint relative_mean_d other repeat
+0.25 0.219217 0.399313
+0.5 0.217286 0.341365
+1.0 0.214680 0.307856
+2.0 0.211203 0.286940
+4.0 0.205948 0.273504
+all return_rate uniform_removal_ratio 0.201284 0.229043
+min ratio removed_d sign_numerator_scaled -0.147186 0.430313 -0.085149
+max ratio removed_d sign_numerator_scaled 0.583643 0.368525 0.394707
+A return_rate uniform_removal_ratio 0.108009 0.225860
+min ratio removed_d sign_numerator_scaled -0.085497 0.360603 -0.054989
+max ratio removed_d sign_numerator_scaled 0.531904 0.314959 0.381572
+overlap relative_mean_d other repeat
+0.25 0.217562 0.400947
+0.5 0.214191 0.346322
+1.0 0.209148 0.313872
+2.0 0.202275 0.291832
+4.0 0.192466 0.276447
+all return_rate uniform_removal_ratio 0.232564 0.229672
+min ratio removed_d sign_numerator_scaled -0.239080 0.500507 -0.123610
+max ratio removed_d sign_numerator_scaled 0.663567 0.437889 0.413550
+A return_rate uniform_removal_ratio 0.157316 0.226204
+min ratio removed_d sign_numerator_scaled -0.186794 0.447675 -0.105284
+max ratio removed_d sign_numerator_scaled 0.622230 0.398138 0.405716
+Second solver agrees on all eight extremes.

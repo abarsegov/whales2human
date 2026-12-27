@@ -1,0 +1,11 @@
+near pairs weeks 24016 427 earlier low high last 0.603056 0.546094 0.453906 0.505829
+later pairs weeks 186149 429 earlier low high last 0.522302 0.545413 0.454587 0.522307
+disjoint eligible_all_return rate_gt1ms 0.191311 0.059553
+remaining_pp_vs_low_high_last -0.275501 9.527128 4.005954
+overlap eligible_all_return rate_gt1ms 0.224171 0.103851
+remaining_pp_vs_low_high_last -5.232251 5.054936 -0.739157
+weaker_margin_pp boot95 -5.232251 -9.252538 -1.302775
+omit stn13 stn15 stn16 stn17 stn19 stn4 stn5 stn6
+weakest_pp_by_omission -5.164622 -6.111686 -4.749162 -5.131871 -5.127623 -4.355601 -5.207952 -4.838322
+passes False
+Fair coin, planted hit, fractional deletions and history checks pass.
