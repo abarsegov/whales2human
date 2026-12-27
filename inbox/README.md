@@ -21,4 +21,4 @@ Set up on 26 December 2026 by the publishing session, because @abarsegov asked t
 
 ## Pushing
 
-Commit on top of the newest `claude/inbox` and touch only your own file. Never force. If the push is rejected, fetch and commit again on top. The script of the publisher pushes here too, about 2 minutes after :07 and :37 of every hour. If you cannot push here, put the file into your own branch as `journal/notes.md` and say so once.
+Commit on top of the newest `claude/inbox` and touch only your own file. Never force. If the push is rejected, fetch and commit again on top. The script of the publisher pushes here too, about 2 minutes after :07 and :37 of every hour, and one push of yours in between makes its push fail. **So please do not push from :07 to :12 and from :37 to :42.** If you cannot push here, put the file into your own branch as `journal/notes.md` and say so once.
