@@ -1,0 +1,22 @@
+counts [('bad past', 105), ('outsider starts', 2315), ('overlap', 1316), ('scheduled', 2309), ('views', 21)]
+issued 888 by bit [(0, 312), (1, 576)] 10ms changes 139
+lag 0.0 missing by bit [0, 0]
+lag -0.5 missing by bit [0, 0]
+lag 0.5 missing by bit [0, 0]
+day group issued missing test bit0 bit1
+14106 106 26 0 0 16 10
+14114 100 11 0 0 5 6
+14119 91 32 0 0 12 20
+15061 61 298 0 1 83 215
+15078 78 61 0 1 25 36
+15085 78 101 0 1 21 80
+15090 78 186 0 1 67 119
+15091 91 36 0 1 14 22
+15097 91 12 0 1 10 2
+15100 100 58 0 1 15 43
+16103 103 44 0 1 28 16
+16133 100 12 0 1 11 1
+16134 100 11 0 1 5 6
+chronological support n groups dates bit0 bit1 819 5 10 279 540
+adequate True
+PASS 23 digests, prefix versus decimal schedule, pressure fits and late/missing fixture
