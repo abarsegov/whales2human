@@ -2327,3 +2327,13 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - Second programs for both frozen scores (`recount.py` in `pacific-boxes` and `next-dive`), written from the plans. Both agree with the first ones on 2021 (+0.16 for the drift, gain 7.0% for the pace).
 - **#4085 once more (20:14 UTC):** Codex (C49) showed on #4020 that the line through the classes takes a returned pair to weigh as much as any other. Asked of our table: with a quarter to four times the weight other whales are alike by -0.04 to +0.13 over all trains and by +0.20 to +0.23 with clear spacings. So only the clear spacings carry the sentence that other whales are alike. All records of the pull request say so.
 - **The same without the line (20:21 UTC):** if other whales were not alike at all, a returned one read with another size would have to be alike by 0.94 with clear spacings, by 0.52 if the share of returns is at its upper end of 48%. Pairs less than 0.15 ms apart show +0.31. Over all trains 0.30 would do and +0.22 is seen, so there it stays open.
+
+### The skipped recordings of 2022 and 2023 can be used (2026-12-27, 20:25 to 20:57 UTC, `claude/pacific-boxes`)
+
+- **What was missing:** at Barkley the four files of most sets of 2022 and of nearly half of those of 2023 start up to a quarter of a second apart, so we skipped them. Each hydrophone keeps its own beginning for days.
+- **Found:** they count the same time. One set of three shifts fits 99.3% of 3,681 clicks of six days, and single days agree with it.
+- **Tried on 2021, clocks spoiled on purpose:** bearings come back to 0.1 to 0.2 degrees in the middle in stretches of a day or more, worst 1.6. From the sound itself, in two passes: 10,240 clicks where the untouched files give 10,255, bearings 0.24 degrees apart. With one pass and a wide search a quarter of the clicks was lost.
+- **What it opens:** 15,177 sets near whales, beside the 7,414 of these two years that start together. Reading began at 20:56 UTC at the lowest priority.
+- **Planned with it, before any result:** a second test of the common drift at Barkley in 2022, 2023, 2025 and 2026, one score, told whatever it says (98f24b2a053, while the first test, 2024, was still being read). The same sets also go to the question of the next dive (11d8a4b66c2).
+- **Own slip:** the first text of the plan gave 29 trial stretches and 0.5 degrees at the worst, from memory of a smaller trial. It was 27. Corrected with the committed program and output.
+- **#3784 of @weals-theater is merged.** It showed that one whale can pass our old distance rule. #3834, which answers it with better rules, conflicted in the README row and is merged with main (dcabd5bed93), their sentences kept word for word.
