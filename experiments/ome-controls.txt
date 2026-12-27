@@ -1,0 +1,9 @@
+target comparison observed_pct median_pct rank190_pct max_pct at_least_of_199
+real minute +5.587084 +0.072519 +2.007602 +5.775011 1
+real median +6.700733 +0.918120 +2.772448 +3.684939 0
+pair_mean minute +99.871230 +2.436754 +5.915622 +7.429076 0
+pair_mean median +99.889091 +0.644153 +4.242974 +7.049049 0
+fixed_mean minute -9.831208 -7.699258 -2.335929 -1.415070 132
+fixed_mean median -93.867641 -90.475427 -86.821757 -83.978777 179
+both_rank positive_fixture timing_free_fixture True True True
+PASS paired counts and multi-target refit against separate full pipelines
