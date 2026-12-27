@@ -1,0 +1,7 @@
+train 4541 listed train 0. Original test 3482 dates 14
+links 448 part links 0 endpoints 887 canonical exclusions 445
+links by number of eligible endpoints {0: 10, 1: 19, 2: 419}
+eligible touched 848 eligible removed 423
+all 3482 dates 14 sizes {4: 291, 5: 2907, 6: 48, 7: 74, 8: 88, 9: 51, 10: 23}
+canonical 3059 dates 14 sizes {4: 289, 5: 2517, 6: 47, 7: 63, 8: 78, 9: 45, 10: 20}
+untouched 2634 dates 14 sizes {4: 288, 5: 2124, 6: 47, 7: 52, 8: 68, 9: 37, 10: 18}

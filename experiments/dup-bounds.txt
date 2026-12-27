@@ -1,0 +1,12 @@
+erase1
+S01 equal dates +0.0322944 +0.0790678
+S01 own pooled +0.0400426 +0.0696287
+S02 at variable S01 weights -0.0212223 -0.0154010
+S01 at S02 weights +0.0182039 +0.0396100
+S02 own fixed -0.0363707
+erase2
+S01 equal dates -0.1333785 -0.0634391
+S01 own pooled -0.1357593 -0.0934127
+S02 at variable S01 weights -0.1746948 -0.1648858
+S01 at S02 weights -0.1499512 -0.1203894
+S02 own fixed -0.1668356
