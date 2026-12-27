@@ -1,0 +1,6 @@
+direct-preceded n E D U 2962 216 1280 1466
+panel real(n E D U) moved(n E D U) both known_pp low_pp high_pp tip
+next 113 61 8 44 53 5 25 23 4 +71.739 +2.922 +81.716 None
+real known precision 61 of 69 assigned recall 61 of 216
+moved known precision 5 of 30 assigned recall 5 of 216
+shared E D U 1 1 2

@@ -1,0 +1,14 @@
+groups 2502 receivers 5
+arm n echo direct unknown
+candidates 7407 283 2921 4203
+real 205 71 16 118
+shift_pool 125 8 53 64
+shift_union 113 7 49 57
+moved_30 35 1 12 22
+moved_45 23 1 11 11
+moved_m30 32 3 15 14
+moved_m45 35 3 15 17
+precision limits 71/205 189/205
+unknown echoes needed for >50%, >=80% 32 93 of 118
+collections calls flagged shifted_mean
+24 11792 432 257.5

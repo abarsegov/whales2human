@@ -1,0 +1,15 @@
+panel real(n E D U) moved(n E D U) both known_pp low_pp high_pp tip
+omit_0 104 57 8 39 41 4 20 17 4 +71.026 +5.511 +80.629 None
+omit_1 79 39 6 34 47 4 20 23 2 +70.000 -5.548 +81.363 20
+omit_2 72 36 4 32 42 4 18 20 4 +71.818 -4.365 +82.143 17
+omit_3 90 52 7 31 34 4 17 13 2 +69.088 +7.778 +80.458 None
+omit_4 107 60 7 40 48 4 25 19 4 +75.759 +10.027 +83.255 None
+moved_30 113 61 8 44 18 1 7 10 3 +75.906 -6.244 +86.480 9
+moved_45 113 61 8 44 10 0 5 5 0 +88.406 +3.982 +92.920 None
+moved_m30 113 61 8 44 14 2 9 3 0 +70.224 +18.268 +78.635 None
+moved_m45 113 61 8 44 16 3 6 7 1 +55.072 -7.633 +73.285 6
+all_positions 205 71 16 118 113 7 49 57 7 +69.109 -19.564 +83.561 33
+common receiver x position strata 13 of 15 real 101 moved 52
+standardized bounds pp +9.241 +77.723
+unflagged E D U 155 1272 1422
+worst minimum pp -5.548 robust False practical False
