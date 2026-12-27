@@ -1,0 +1,67 @@
+trains {'input': 2930, 'RC': 2182, 'BUZZ': 694, 'empty': 43, 'duplicates': 11}
+original 21 13 12 switches 42681 46702 61572 62261
+frames II IE EI EE (B position first, then heading), zero means no side
+182 shift 0 issued graded comparable switches unique_sources 9 4 3 2 2
+switch heading_recovers_E position_keeps_I both 2 2 2 RC_different 0 0 0 0
+switch buzz_zero 0 0 0 0 RC_zero 0 0 0 0
+stable heading_recovers_E position_keeps_I both 1 1 1 RC_different 0 0 0 0
+stable buzz_zero 0 0 0 0 RC_zero 0 0 0 0
+mean_saving_deg 3.33333 -10.00000 3.33333 -10.00000
+switch 42681 heading_change_deg 178.68 early_age_s 35.71 max_offset_m 89.05 margin_I_E_m 14387.46 14648.75
+switch 46702 heading_change_deg 107.80 early_age_s 135.48 max_offset_m 329.19 margin_I_E_m 3596.99 1569.99
+186 shift 0 issued graded comparable switches unique_sources 12 9 9 2 2
+switch heading_recovers_E position_keeps_I both 2 2 2 RC_different 0 0 0 0
+switch buzz_zero 0 0 0 0 RC_zero 0 0 0 0
+stable heading_recovers_E position_keeps_I both 7 7 7 RC_different 0 0 0 0
+stable buzz_zero 0 0 0 0 RC_zero 0 0 0 0
+mean_saving_deg 3.33333 -1.11111 3.33333 -1.11111
+switch 61572 heading_change_deg 124.00 early_age_s 31.98 max_offset_m 145.33 margin_I_E_m 56342.79 7162.31
+switch 62261 heading_change_deg 96.56 early_age_s 17.50 max_offset_m 150.28 margin_I_E_m 42837.86 47048.73
+182 shift -2 issued graded comparable switches unique_sources 9 4 3 2 2
+switch heading_recovers_E position_keeps_I both 2 2 2 RC_different 0 0 0 0
+switch buzz_zero 0 0 0 0 RC_zero 0 0 0 0
+stable heading_recovers_E position_keeps_I both 1 1 1 RC_different 0 0 0 0
+stable buzz_zero 0 0 0 0 RC_zero 0 0 0 0
+mean_saving_deg 3.33333 -10.00000 3.33333 -10.00000
+186 shift -2 issued graded comparable switches unique_sources 12 9 9 2 2
+switch heading_recovers_E position_keeps_I both 2 2 2 RC_different 0 0 0 0
+switch buzz_zero 0 0 0 0 RC_zero 0 0 0 0
+stable heading_recovers_E position_keeps_I both 7 7 7 RC_different 0 0 0 0
+stable buzz_zero 0 0 0 0 RC_zero 0 0 0 0
+mean_saving_deg 3.33333 -1.11111 3.33333 -1.11111
+182 shift -1 issued graded comparable switches unique_sources 9 4 3 2 2
+switch heading_recovers_E position_keeps_I both 2 2 2 RC_different 0 0 0 0
+switch buzz_zero 0 0 0 0 RC_zero 0 0 0 0
+stable heading_recovers_E position_keeps_I both 1 1 1 RC_different 0 0 0 0
+stable buzz_zero 0 0 0 0 RC_zero 0 0 0 0
+mean_saving_deg 3.33333 -10.00000 3.33333 -10.00000
+186 shift -1 issued graded comparable switches unique_sources 12 9 9 2 2
+switch heading_recovers_E position_keeps_I both 2 2 2 RC_different 0 0 0 0
+switch buzz_zero 0 0 0 0 RC_zero 0 0 0 0
+stable heading_recovers_E position_keeps_I both 7 7 7 RC_different 0 0 0 0
+stable buzz_zero 0 0 0 0 RC_zero 0 0 0 0
+mean_saving_deg 3.33333 -1.11111 3.33333 -1.11111
+182 shift 1 issued graded comparable switches unique_sources 9 4 3 2 2
+switch heading_recovers_E position_keeps_I both 2 2 2 RC_different 0 0 0 0
+switch buzz_zero 0 0 0 0 RC_zero 0 0 0 0
+stable heading_recovers_E position_keeps_I both 1 1 1 RC_different 0 0 0 0
+stable buzz_zero 0 0 0 0 RC_zero 0 0 0 0
+mean_saving_deg 3.33333 -10.00000 3.33333 -10.00000
+186 shift 1 issued graded comparable switches unique_sources 12 9 9 2 2
+switch heading_recovers_E position_keeps_I both 2 2 2 RC_different 0 0 0 0
+switch buzz_zero 0 0 0 0 RC_zero 0 0 0 0
+stable heading_recovers_E position_keeps_I both 7 7 7 RC_different 0 0 0 0
+stable buzz_zero 0 0 0 0 RC_zero 0 0 0 0
+mean_saving_deg 3.33333 -1.11111 3.33333 -1.11111
+182 shift 2 issued graded comparable switches unique_sources 9 4 3 2 2
+switch heading_recovers_E position_keeps_I both 2 2 2 RC_different 0 0 0 0
+switch buzz_zero 0 0 0 0 RC_zero 0 0 0 0
+stable heading_recovers_E position_keeps_I both 1 1 1 RC_different 0 0 0 0
+stable buzz_zero 0 0 0 0 RC_zero 0 0 0 0
+mean_saving_deg 3.33333 -10.00000 3.33333 -10.00000
+186 shift 2 issued graded comparable switches unique_sources 13 10 10 2 2
+switch heading_recovers_E position_keeps_I both 2 2 2 RC_different 0 0 0 0
+switch buzz_zero 0 0 0 0 RC_zero 0 0 0 0
+stable heading_recovers_E position_keeps_I both 8 8 8 RC_different 0 0 0 0
+stable buzz_zero 0 0 0 0 RC_zero 0 0 0 0
+mean_saving_deg 2.00000 -2.00000 2.00000 -2.00000
