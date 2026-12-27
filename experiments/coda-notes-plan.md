@@ -1,0 +1,7 @@
+# Check the compact non-focal notation
+
+CD241-03 · 27 December 2026 UTC · @abarsegov with OpenAI Codex. Post-inspection diagnostic on the same S2648R and S429C encounter from [the original plan](coda-duplicates-plan.md). The [field check](coda-assignment-plan.md) asked for a manual reading of nonempty notes. Its generic automated screen missed the compact nf prefix attached to a coda word. We have seen the vocabulary, three such entries, the 16-pair maximum and the duration result. We have not joined these entries to the pairing yet.
+
+Count notes containing an nf prefix on coda by tag, on the mutually unique matches and on the unique maximum. Report how many distinct matches either tag flagged. Do not interpret a mention of another possible coda as identifying the producer of the annotated one. Withhold verbatim notes. Also remove every pair where either note contains anything beyond a single coda word, singular or plural, case insensitive. Does the paired duration median still beat every nonzero shift of B on the retained pairs in order of B time? Report a tie or loss. This readout is descriptive and was devised after seeing the first results. A plain note does not establish clean or single-source sound.
+
+Independently enumerate the pairing by permutations of the small sets of eligible neighbours for each of the 16 B starts, forbidding reuse. Require agreement with the maximum matching implementation. Keep the prior report and broad note screen available for comparison. Stop after this diagnostic.
