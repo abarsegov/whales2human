@@ -1,0 +1,518 @@
+{
+  "margins": {
+    "Rank_H_One": {
+      "complete": 24,
+      "positive_minimum": 22,
+      "median_minimum": 0.04139651124389322,
+      "registered": 0
+    },
+    "Rank_H_Half": {
+      "complete": 23,
+      "positive_minimum": 23,
+      "median_minimum": 0.060987794837832884,
+      "registered": 2
+    },
+    "Rank_J_One": {
+      "complete": 24,
+      "positive_minimum": 19,
+      "median_minimum": 0.03116446428002037,
+      "registered": 0
+    },
+    "Rank_J_Half": {
+      "complete": 24,
+      "positive_minimum": 24,
+      "median_minimum": 0.043452917298754945,
+      "registered": 0
+    },
+    "Rank_D_One": {
+      "complete": 24,
+      "positive_minimum": 15,
+      "median_minimum": 0.0219794096965454,
+      "registered": 0
+    },
+    "Rank_D_Half": {
+      "complete": 23,
+      "positive_minimum": 22,
+      "median_minimum": 0.03705808775230074,
+      "registered": 0
+    },
+    "Rank_K_One": {
+      "complete": 24,
+      "positive_minimum": 12,
+      "median_minimum": -0.00012744511837637035,
+      "registered": 0
+    },
+    "Rank_K_Half": {
+      "complete": 24,
+      "positive_minimum": 19,
+      "median_minimum": 0.02073265767322764,
+      "registered": 0
+    },
+    "Rank_B_One": {
+      "complete": 24,
+      "positive_minimum": 24,
+      "median_minimum": 0.9785301962336616,
+      "registered": 24
+    },
+    "Rank_B_Half": {
+      "complete": 24,
+      "positive_minimum": 24,
+      "median_minimum": 0.9785301962336616,
+      "registered": 24
+    },
+    "Rank_T_One": {
+      "complete": 24,
+      "positive_minimum": 0,
+      "median_minimum": -0.02442557906834706,
+      "registered": 0
+    },
+    "Rank_T_Half": {
+      "complete": 23,
+      "positive_minimum": 0,
+      "median_minimum": -0.01747271423091672,
+      "registered": 0
+    },
+    "Rank_Z_Exact": {
+      "complete": 24,
+      "positive_minimum": 24,
+      "median_minimum": 0.9811080994897956,
+      "registered": 24
+    },
+    "Sat_H_One": {
+      "complete": 23,
+      "positive_minimum": 17,
+      "median_minimum": 0.040126684516978046,
+      "registered": 0
+    },
+    "Sat_H_Half": {
+      "complete": 23,
+      "positive_minimum": 20,
+      "median_minimum": 0.03610848461446479,
+      "registered": 1
+    },
+    "Sat_J_One": {
+      "complete": 24,
+      "positive_minimum": 16,
+      "median_minimum": 0.03386374311614676,
+      "registered": 1
+    },
+    "Sat_J_Half": {
+      "complete": 24,
+      "positive_minimum": 19,
+      "median_minimum": 0.04279759646542977,
+      "registered": 2
+    },
+    "Sat_D_One": {
+      "complete": 23,
+      "positive_minimum": 10,
+      "median_minimum": -0.01697016295901072,
+      "registered": 0
+    },
+    "Sat_D_Half": {
+      "complete": 23,
+      "positive_minimum": 12,
+      "median_minimum": 0.005535647281635504,
+      "registered": 0
+    },
+    "Sat_K_One": {
+      "complete": 24,
+      "positive_minimum": 8,
+      "median_minimum": -0.02565804429329352,
+      "registered": 0
+    },
+    "Sat_K_Half": {
+      "complete": 24,
+      "positive_minimum": 12,
+      "median_minimum": -0.0007670267604837529,
+      "registered": 0
+    },
+    "Sat_B_One": {
+      "complete": 24,
+      "positive_minimum": 24,
+      "median_minimum": 0.9808826290246535,
+      "registered": 24
+    },
+    "Sat_B_Half": {
+      "complete": 24,
+      "positive_minimum": 24,
+      "median_minimum": 0.9808826290246535,
+      "registered": 24
+    },
+    "Sat_T_One": {
+      "complete": 23,
+      "positive_minimum": 0,
+      "median_minimum": -0.04476294301159037,
+      "registered": 0
+    },
+    "Sat_T_Half": {
+      "complete": 23,
+      "positive_minimum": 0,
+      "median_minimum": -0.03753140544813984,
+      "registered": 0
+    },
+    "Sat_Z_Exact": {
+      "complete": 24,
+      "positive_minimum": 24,
+      "median_minimum": 0.9836415016681411,
+      "registered": 24
+    }
+  },
+  "strict_bound": 5,
+  "sat_bound": 7,
+  "false_sat": 17,
+  "incompatible_sat": 1,
+  "draws": [
+    {
+      "draw": 0,
+      "sat_witnesses": [
+        {
+          "negative": 1083,
+          "positive": 633
+        },
+        {
+          "negative": 1075,
+          "positive": 185
+        }
+      ],
+      "other_witnesses": [],
+      "original_recovery": 1,
+      "retained_false_sat": 1,
+      "incompatible_sat": 0
+    },
+    {
+      "draw": 1,
+      "sat_witnesses": [],
+      "other_witnesses": [],
+      "original_recovery": 1,
+      "retained_false_sat": 0,
+      "incompatible_sat": 0
+    },
+    {
+      "draw": 2,
+      "sat_witnesses": [],
+      "other_witnesses": [],
+      "original_recovery": 1,
+      "retained_false_sat": 0,
+      "incompatible_sat": 0
+    },
+    {
+      "draw": 3,
+      "sat_witnesses": [],
+      "other_witnesses": [
+        {
+          "incompatible": 19
+        }
+      ],
+      "original_recovery": 0,
+      "retained_false_sat": 0,
+      "incompatible_sat": 0
+    },
+    {
+      "draw": 4,
+      "sat_witnesses": [
+        {
+          "negative": 1539,
+          "positive": 633
+        },
+        {
+          "negative": 560,
+          "positive": 633
+        }
+      ],
+      "other_witnesses": [],
+      "original_recovery": 1,
+      "retained_false_sat": 1,
+      "incompatible_sat": 0
+    },
+    {
+      "draw": 5,
+      "sat_witnesses": [
+        {
+          "negative": 1374,
+          "positive": 633
+        }
+      ],
+      "other_witnesses": [],
+      "original_recovery": 1,
+      "retained_false_sat": 1,
+      "incompatible_sat": 0
+    },
+    {
+      "draw": 6,
+      "sat_witnesses": [],
+      "other_witnesses": [],
+      "original_recovery": 0,
+      "retained_false_sat": 0,
+      "incompatible_sat": 0
+    },
+    {
+      "draw": 7,
+      "sat_witnesses": [
+        {
+          "negative": 1185,
+          "positive": 633
+        }
+      ],
+      "other_witnesses": [],
+      "original_recovery": 0,
+      "retained_false_sat": 1,
+      "incompatible_sat": 0
+    },
+    {
+      "draw": 8,
+      "sat_witnesses": [
+        {
+          "negative": 286,
+          "positive": 633
+        },
+        {
+          "negative": 1167,
+          "positive": 633
+        }
+      ],
+      "other_witnesses": [],
+      "original_recovery": 1,
+      "retained_false_sat": 1,
+      "incompatible_sat": 0
+    },
+    {
+      "draw": 9,
+      "sat_witnesses": [
+        {
+          "negative": 1620,
+          "positive": 633
+        }
+      ],
+      "other_witnesses": [],
+      "original_recovery": 1,
+      "retained_false_sat": 1,
+      "incompatible_sat": 0
+    },
+    {
+      "draw": 10,
+      "sat_witnesses": [
+        {
+          "negative": 742,
+          "positive": 185
+        }
+      ],
+      "other_witnesses": [],
+      "original_recovery": 1,
+      "retained_false_sat": 1,
+      "incompatible_sat": 0
+    },
+    {
+      "draw": 11,
+      "sat_witnesses": [
+        {
+          "incompatible": 608
+        },
+        {
+          "negative": 631,
+          "positive": 149
+        }
+      ],
+      "other_witnesses": [
+        {
+          "incompatible": 112
+        }
+      ],
+      "original_recovery": 1,
+      "retained_false_sat": 1,
+      "incompatible_sat": 1
+    },
+    {
+      "draw": 12,
+      "sat_witnesses": [
+        {
+          "negative": 960,
+          "positive": 633
+        }
+      ],
+      "other_witnesses": [
+        {
+          "incompatible": 931
+        }
+      ],
+      "original_recovery": 1,
+      "retained_false_sat": 1,
+      "incompatible_sat": 0
+    },
+    {
+      "draw": 13,
+      "sat_witnesses": [
+        {
+          "negative": 85,
+          "positive": 633
+        },
+        {
+          "negative": 880,
+          "positive": 633
+        },
+        {
+          "negative": 1602,
+          "positive": 185
+        }
+      ],
+      "other_witnesses": [],
+      "original_recovery": 1,
+      "retained_false_sat": 1,
+      "incompatible_sat": 0
+    },
+    {
+      "draw": 14,
+      "sat_witnesses": [
+        {
+          "negative": 1542,
+          "positive": 633
+        },
+        {
+          "negative": 660,
+          "positive": 633
+        }
+      ],
+      "other_witnesses": [
+        {
+          "incompatible": 716
+        }
+      ],
+      "original_recovery": 1,
+      "retained_false_sat": 1,
+      "incompatible_sat": 0
+    },
+    {
+      "draw": 15,
+      "sat_witnesses": [],
+      "other_witnesses": [],
+      "original_recovery": 1,
+      "retained_false_sat": 0,
+      "incompatible_sat": 0
+    },
+    {
+      "draw": 16,
+      "sat_witnesses": [],
+      "other_witnesses": [],
+      "original_recovery": 1,
+      "retained_false_sat": 0,
+      "incompatible_sat": 0
+    },
+    {
+      "draw": 17,
+      "sat_witnesses": [
+        {
+          "negative": 1217,
+          "positive": 633
+        },
+        {
+          "negative": 826,
+          "positive": 633
+        }
+      ],
+      "other_witnesses": [],
+      "original_recovery": 1,
+      "retained_false_sat": 1,
+      "incompatible_sat": 0
+    },
+    {
+      "draw": 18,
+      "sat_witnesses": [
+        {
+          "negative": 183,
+          "positive": 633
+        },
+        {
+          "negative": 512,
+          "positive": 633
+        }
+      ],
+      "other_witnesses": [],
+      "original_recovery": 1,
+      "retained_false_sat": 1,
+      "incompatible_sat": 0
+    },
+    {
+      "draw": 19,
+      "sat_witnesses": [
+        {
+          "negative": 1645,
+          "positive": 633
+        },
+        {
+          "negative": 344,
+          "positive": 633
+        }
+      ],
+      "other_witnesses": [],
+      "original_recovery": 1,
+      "retained_false_sat": 1,
+      "incompatible_sat": 0
+    },
+    {
+      "draw": 20,
+      "sat_witnesses": [
+        {
+          "negative": 707,
+          "positive": 633
+        },
+        {
+          "negative": 1007,
+          "positive": 633
+        },
+        {
+          "negative": 721,
+          "positive": 633
+        }
+      ],
+      "other_witnesses": [],
+      "original_recovery": 1,
+      "retained_false_sat": 1,
+      "incompatible_sat": 0
+    },
+    {
+      "draw": 21,
+      "sat_witnesses": [
+        {
+          "negative": 1395,
+          "positive": 204
+        },
+        {
+          "negative": 1424,
+          "positive": 633
+        }
+      ],
+      "other_witnesses": [],
+      "original_recovery": 0,
+      "retained_false_sat": 1,
+      "incompatible_sat": 0
+    },
+    {
+      "draw": 22,
+      "sat_witnesses": [
+        {
+          "negative": 1319,
+          "positive": 633
+        },
+        {
+          "negative": 1343,
+          "positive": 633
+        }
+      ],
+      "other_witnesses": [
+        {
+          "incompatible": 910
+        }
+      ],
+      "original_recovery": 1,
+      "retained_false_sat": 1,
+      "incompatible_sat": 0
+    },
+    {
+      "draw": 23,
+      "sat_witnesses": [],
+      "other_witnesses": [],
+      "original_recovery": 1,
+      "retained_false_sat": 0,
+      "incompatible_sat": 0
+    }
+  ]
+}
