@@ -1,0 +1,7 @@
+pairs 456 missing 2 longest_two_gaps_s 1.22515910
+lag_s cue_before at after min_lead_s control_screen_before at after
+1.5 454 0 0 +0.20674090 0 0 456
+2.0 454 0 0 +0.70674090 0 0 456
+2.5 454 0 0 +1.20674090 456 0 0
+earlier later control_ends_before_cue 124 332 124
+PASS paired sample, support and annotated control clearance
