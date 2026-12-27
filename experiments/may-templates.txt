@@ -1,0 +1,28 @@
+27 launch, 3 screen only. Missing roles, unplaced, retained sheets, flagged wearers 8 0 19 9
+issued and named histories [('sw140', 13, 2), ('sw143', 1, 0)]
+primary date, scored, disjoint, W/V hits, W/V named hits, H W V split, gain vs V
+sw140 8 6 0 1 0 1 1.028089 1.027520 0.988694 1.003107 -0.038826
+sw143 1 1 0 0 0 0 0.310800 0.401348 0.356348 0.373848 -0.045000
+equal-date gain vs H, V, split -0.044989 -0.041913 -0.025956
+undefined sheet omissions 1
+range -0.055402 -0.024076
+range -0.052562 -0.034011
+range -0.031281 -0.022005
+planned descriptive criteria met False
+original date, scored, disjoint, W/V hits, W/V named hits, H W V split, gain vs V
+sw140 5 4 0 1 0 1 1.059084 1.055958 1.004508 1.025233 -0.051450
+sw143 1 1 0 0 0 0 0.310800 0.401348 0.356348 0.373848 -0.045000
+equal-date gain vs H, V, split -0.043711 -0.048225 -0.029113
+undefined sheet omissions 1
+range -0.051289 -0.019796
+range -0.077000 -0.033031
+range -0.043500 -0.021516
+added date, scored, disjoint, W/V hits, W/V named hits, H W V split, gain vs V
+sw140 3 2 0 0 0 0 0.976431 0.980124 0.962338 0.966231 -0.017786
+sw143 0 0 0 0 0 0 NA
+no two-date score
+named date, scored, disjoint, W/V hits, W/V named hits, H W V split, gain vs V
+sw140 1 1 0 1 0 1 1.111389 1.073225 0.900225 0.981725 -0.173000
+sw143 0 0 0 0 0 0 NA
+no two-date score
+Type assignments, original-six bounds and rational scores agree.
