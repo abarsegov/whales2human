@@ -1,0 +1,18 @@
+any_low 31 of 1440
+all_high 8 of 1913
+Order, membership, UTC, earlier minima and three source/owner flags agree.
+Parent new_row retained. Distinct fork owners 169
+reference eligible 2054 of 3353 additions 17 of 39 groups 204 owners 60 owners_with_additions 2
+ low 11 / 805 high 6 / 1249 pairs 19591 low_only 21 high_only 9 adjusted_low_minus_high_pp +0.332577
+without_shared_account eligible 2020 of 3296 additions 1 of 13 groups 198 owners 59 owners_with_additions 1
+ low 0 / 785 high 1 / 1235 pairs 19530 low_only 0 high_only 1 adjusted_low_minus_high_pp -0.086965
+only_low_vs_high eligible 1331 of 2504 additions 14 of 24 groups 112 owners 47 owners_with_additions 1
+ low 10 / 390 high 4 / 941 pairs 12407 low_only 20 high_only 6 adjusted_low_minus_high_pp +0.854672
+mixed_vs_high eligible 1091 of 2762 additions 3 of 23 groups 122 owners 46 owners_with_additions 2
+ low 1 / 415 high 2 / 676 pairs 7184 low_only 1 high_only 3 adjusted_low_minus_high_pp -0.268527
+owner omissions 60 undefined 0 positive 59 zero 0 negative 1
+smallest_omission eligible 2020 of 3296 additions 1 of 13 groups 198 owners 59 owners_with_additions 1
+ low 0 / 785 high 1 / 1235 pairs 19530 low_only 0 high_only 1 adjusted_low_minus_high_pp -0.086965
+largest_omission eligible 1539 of 2764 additions 17 of 39 groups 191 owners 59 owners_with_additions 2
+ low 11 / 618 high 6 / 921 pairs 6720 low_only 21 high_only 9 adjusted_low_minus_high_pp +0.454055
+Explicit pair checks passed

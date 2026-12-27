@@ -1,0 +1,4 @@
+any_low 31 of 1440
+all_high 8 of 1913
+Order, membership, UTC, earlier minima and three source/owner flags agree.
+Parent new_row retained. Distinct fork owners 169

@@ -1,0 +1,14 @@
+any_low 31 of 1440
+all_high 8 of 1913
+Order, membership, UTC, earlier minima and three source/owner flags agree.
+Parent new_row retained. Distinct fork owners 169
+exact eligible 2054 of 3353 additions 17 of 39 groups 204 owners 60 owners_with_additions 2
+ low 11 / 805 high 6 / 1249 pairs 19591 low_only 21 high_only 9 adjusted_low_minus_high_pp +0.332577
+at_least_20 False positive True
+owner eligible 3175 of 3353 additions 39 of 39 groups 89 owners 89 owners_with_additions 10
+ low 31 / 1382 high 8 / 1793 pairs 140266 low_only 418 high_only 119 adjusted_low_minus_high_pp +1.020834
+owner_day eligible 2834 of 3353 additions 33 of 39 groups 168 owners 84 owners_with_additions 7
+ low 25 / 1214 high 8 / 1620 pairs 70475 low_only 64 high_only 24 adjusted_low_minus_high_pp +0.575571
+owner_count eligible 2721 of 3353 additions 30 of 39 groups 177 owners 71 owners_with_additions 4
+ low 23 / 1134 high 7 / 1587 pairs 40183 low_only 123 high_only 42 adjusted_low_minus_high_pp +0.736001
+Explicit pair checks passed
