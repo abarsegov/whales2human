@@ -1,0 +1,45 @@
+{
+  "ideal": 0.9890738003669028,
+  "examples": [
+    {
+      "amplitude": 0.0,
+      "energy_ratio": 0.0,
+      "full": 0.0,
+      "first": 0.0,
+      "residual": 0.0,
+      "cosine": null,
+      "original": 1,
+      "kept": 1
+    },
+    {
+      "amplitude": 0.01,
+      "energy_ratio": 4.999999999999999e-05,
+      "full": 0.9890738003669035,
+      "first": 3.794188255364565e-30,
+      "residual": 0.9890738003669035,
+      "cosine": 1.0,
+      "original": 1,
+      "kept": 0
+    },
+    {
+      "amplitude": 0.001,
+      "energy_ratio": 4.999999999999998e-07,
+      "full": 0.9890738003669031,
+      "first": 5.450875303727892e-27,
+      "residual": 0.9890738003669031,
+      "cosine": 1.0,
+      "original": 1,
+      "kept": 0
+    },
+    {
+      "amplitude": 0.0001,
+      "energy_ratio": 4.999999999999998e-09,
+      "full": 0.9890738003669031,
+      "first": -2.009298008064985e-26,
+      "residual": 0.9890738003669031,
+      "cosine": 0.9999999999999999,
+      "original": 1,
+      "kept": 0
+    }
+  ]
+}

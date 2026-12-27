@@ -1,0 +1,350 @@
+{
+  "scenes": {
+    "H": {
+      "X": {
+        "crop": 7,
+        "receiver": 8,
+        "mixed": 8,
+        "incomplete": 0,
+        "called": 24
+      },
+      "Bits": {
+        "crop": 6,
+        "receiver": 6,
+        "mixed": 6,
+        "incomplete": 0,
+        "called": 24
+      },
+      "Rank": {
+        "crop": 0,
+        "receiver": 0,
+        "mixed": 0,
+        "incomplete": 1,
+        "called": 0
+      },
+      "Swap": {
+        "crop": 0,
+        "receiver": 0,
+        "mixed": 0,
+        "incomplete": 1,
+        "called": 0
+      },
+      "Sat": {
+        "crop": 11,
+        "receiver": 10,
+        "mixed": 11,
+        "incomplete": 0,
+        "called": 11
+      },
+      "Move": {
+        "crop": 6,
+        "receiver": 7,
+        "mixed": 8,
+        "incomplete": 0,
+        "called": 8
+      },
+      "Flat": {
+        "crop": 1,
+        "receiver": 1,
+        "mixed": 1,
+        "incomplete": 0,
+        "called": 1
+      },
+      "Noise": {
+        "crop": 0,
+        "receiver": 0,
+        "mixed": 0,
+        "incomplete": 1,
+        "called": 0
+      },
+      "any": {
+        "crop": 20,
+        "receiver": 20,
+        "mixed": 20,
+        "incomplete": 3,
+        "called": 24
+      },
+      "negative": {
+        "crop": 14,
+        "receiver": 14,
+        "mixed": 15,
+        "incomplete": 3,
+        "called": 15
+      },
+      "positive": {
+        "crop": 8,
+        "receiver": 9,
+        "mixed": 9,
+        "incomplete": 0,
+        "called": 24
+      }
+    },
+    "D": {
+      "X": {
+        "crop": 19,
+        "receiver": 16,
+        "mixed": 20,
+        "incomplete": 0,
+        "called": 21
+      },
+      "Bits": {
+        "crop": 13,
+        "receiver": 16,
+        "mixed": 17,
+        "incomplete": 0,
+        "called": 18
+      },
+      "Rank": {
+        "crop": 0,
+        "receiver": 0,
+        "mixed": 0,
+        "incomplete": 1,
+        "called": 0
+      },
+      "Swap": {
+        "crop": 0,
+        "receiver": 0,
+        "mixed": 0,
+        "incomplete": 1,
+        "called": 0
+      },
+      "Sat": {
+        "crop": 3,
+        "receiver": 3,
+        "mixed": 3,
+        "incomplete": 0,
+        "called": 3
+      },
+      "Move": {
+        "crop": 7,
+        "receiver": 7,
+        "mixed": 7,
+        "incomplete": 0,
+        "called": 7
+      },
+      "Flat": {
+        "crop": 0,
+        "receiver": 0,
+        "mixed": 0,
+        "incomplete": 0,
+        "called": 0
+      },
+      "Noise": {
+        "crop": 0,
+        "receiver": 0,
+        "mixed": 0,
+        "incomplete": 1,
+        "called": 0
+      },
+      "any": {
+        "crop": 23,
+        "receiver": 23,
+        "mixed": 24,
+        "incomplete": 3,
+        "called": 24
+      },
+      "negative": {
+        "crop": 9,
+        "receiver": 9,
+        "mixed": 9,
+        "incomplete": 3,
+        "called": 9
+      },
+      "positive": {
+        "crop": 21,
+        "receiver": 21,
+        "mixed": 22,
+        "incomplete": 0,
+        "called": 23
+      }
+    },
+    "B": {
+      "X": {
+        "crop": 0,
+        "receiver": 0,
+        "mixed": 0,
+        "incomplete": 0,
+        "called": 24
+      },
+      "Bits": {
+        "crop": 0,
+        "receiver": 0,
+        "mixed": 0,
+        "incomplete": 0,
+        "called": 24
+      },
+      "Rank": {
+        "crop": 0,
+        "receiver": 0,
+        "mixed": 0,
+        "incomplete": 0,
+        "called": 0
+      },
+      "Swap": {
+        "crop": 0,
+        "receiver": 0,
+        "mixed": 0,
+        "incomplete": 0,
+        "called": 0
+      },
+      "Sat": {
+        "crop": 0,
+        "receiver": 0,
+        "mixed": 0,
+        "incomplete": 0,
+        "called": 24
+      },
+      "Move": {
+        "crop": 0,
+        "receiver": 0,
+        "mixed": 0,
+        "incomplete": 0,
+        "called": 24
+      },
+      "Flat": {
+        "crop": 0,
+        "receiver": 0,
+        "mixed": 0,
+        "incomplete": 0,
+        "called": 0
+      },
+      "Noise": {
+        "crop": 0,
+        "receiver": 0,
+        "mixed": 0,
+        "incomplete": 0,
+        "called": 0
+      },
+      "any": {
+        "crop": 0,
+        "receiver": 0,
+        "mixed": 0,
+        "incomplete": 0,
+        "called": 24
+      },
+      "negative": {
+        "crop": 0,
+        "receiver": 0,
+        "mixed": 0,
+        "incomplete": 0,
+        "called": 24
+      },
+      "positive": {
+        "crop": 0,
+        "receiver": 0,
+        "mixed": 0,
+        "incomplete": 0,
+        "called": 24
+      }
+    },
+    "T": {
+      "X": {
+        "crop": 2,
+        "receiver": 2,
+        "mixed": 2,
+        "incomplete": 0,
+        "called": 2
+      },
+      "Bits": {
+        "crop": 0,
+        "receiver": 0,
+        "mixed": 0,
+        "incomplete": 0,
+        "called": 0
+      },
+      "Rank": {
+        "crop": 1,
+        "receiver": 1,
+        "mixed": 1,
+        "incomplete": 1,
+        "called": 1
+      },
+      "Swap": {
+        "crop": 0,
+        "receiver": 0,
+        "mixed": 0,
+        "incomplete": 1,
+        "called": 1
+      },
+      "Sat": {
+        "crop": 0,
+        "receiver": 0,
+        "mixed": 0,
+        "incomplete": 0,
+        "called": 0
+      },
+      "Move": {
+        "crop": 3,
+        "receiver": 3,
+        "mixed": 3,
+        "incomplete": 0,
+        "called": 3
+      },
+      "Flat": {
+        "crop": 0,
+        "receiver": 0,
+        "mixed": 0,
+        "incomplete": 0,
+        "called": 0
+      },
+      "Noise": {
+        "crop": 0,
+        "receiver": 0,
+        "mixed": 0,
+        "incomplete": 1,
+        "called": 0
+      },
+      "any": {
+        "crop": 4,
+        "receiver": 4,
+        "mixed": 4,
+        "incomplete": 3,
+        "called": 4
+      },
+      "negative": {
+        "crop": 3,
+        "receiver": 3,
+        "mixed": 3,
+        "incomplete": 3,
+        "called": 3
+      },
+      "positive": {
+        "crop": 2,
+        "receiver": 2,
+        "mixed": 2,
+        "incomplete": 0,
+        "called": 2
+      }
+    }
+  },
+  "positive_failures": {
+    "H": {
+      "uncalled_tracks": 19,
+      "track_support": 1,
+      "track_gap": 19,
+      "track_spread": 1,
+      "missing_call": 9,
+      "recovered": 15
+    },
+    "D": {
+      "uncalled_tracks": 117,
+      "track_gap": 117,
+      "missing_call": 23,
+      "track_support": 8,
+      "track_spread": 14,
+      "recovered": 1
+    },
+    "B": {
+      "recovered": 24
+    },
+    "T": {
+      "uncalled_tracks": 190,
+      "track_support": 77,
+      "track_gap": 189,
+      "track_spread": 132,
+      "missing_call": 24
+    }
+  },
+  "overlap_samples": 153000,
+  "grid_delta_ticks": 3000000
+}

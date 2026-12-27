@@ -1,0 +1,466 @@
+{
+  "ceiling": {
+    "H": {
+      "recovered": 15,
+      "strict": 4,
+      "kept": 4,
+      "lost": 0,
+      "ceiling": 4,
+      "unanimity_only": 4,
+      "missed_positive": 9,
+      "mixed_calls": 11,
+      "alignment": 0,
+      "available_but_missed": 0
+    },
+    "D": {
+      "recovered": 1,
+      "strict": 0,
+      "kept": 0,
+      "lost": 0,
+      "ceiling": 0,
+      "unanimity_only": 0,
+      "missed_positive": 23,
+      "mixed_calls": 1,
+      "alignment": 0,
+      "available_but_missed": 0
+    },
+    "B": {
+      "recovered": 24,
+      "strict": 0,
+      "kept": 24,
+      "lost": 0,
+      "ceiling": 24,
+      "unanimity_only": 24,
+      "missed_positive": 0,
+      "mixed_calls": 0,
+      "alignment": 0,
+      "available_but_missed": 0
+    },
+    "T": {
+      "recovered": 0,
+      "strict": 0,
+      "kept": 0,
+      "lost": 0,
+      "ceiling": 0,
+      "unanimity_only": 0,
+      "missed_positive": 24,
+      "mixed_calls": 0,
+      "alignment": 0,
+      "available_but_missed": 0
+    }
+  },
+  "controls": {
+    "H": {
+      "rank": {
+        "any": 0,
+        "partial": 0,
+        "unaligned": 0,
+        "eligible": 0,
+        "removed": 0
+      },
+      "swap": {
+        "any": 0,
+        "partial": 0,
+        "unaligned": 0,
+        "eligible": 0,
+        "removed": 0
+      },
+      "sat": {
+        "any": 11,
+        "partial": 11,
+        "unaligned": 0,
+        "eligible": 0,
+        "removed": 0
+      },
+      "move": {
+        "any": 8,
+        "partial": 8,
+        "unaligned": 0,
+        "eligible": 0,
+        "removed": 0
+      },
+      "flat": {
+        "any": 1,
+        "partial": 1,
+        "unaligned": 0,
+        "eligible": 0,
+        "removed": 0
+      },
+      "noise": {
+        "any": 0,
+        "partial": 0,
+        "unaligned": 0,
+        "eligible": 0,
+        "removed": 0
+      }
+    },
+    "D": {
+      "rank": {
+        "any": 0,
+        "partial": 0,
+        "unaligned": 0,
+        "eligible": 0,
+        "removed": 0
+      },
+      "swap": {
+        "any": 0,
+        "partial": 0,
+        "unaligned": 0,
+        "eligible": 0,
+        "removed": 0
+      },
+      "sat": {
+        "any": 3,
+        "partial": 3,
+        "unaligned": 0,
+        "eligible": 0,
+        "removed": 0
+      },
+      "move": {
+        "any": 7,
+        "partial": 7,
+        "unaligned": 0,
+        "eligible": 0,
+        "removed": 0
+      },
+      "flat": {
+        "any": 0,
+        "partial": 0,
+        "unaligned": 0,
+        "eligible": 0,
+        "removed": 0
+      },
+      "noise": {
+        "any": 0,
+        "partial": 0,
+        "unaligned": 0,
+        "eligible": 0,
+        "removed": 0
+      }
+    },
+    "B": {
+      "rank": {
+        "any": 0,
+        "partial": 0,
+        "unaligned": 0,
+        "eligible": 0,
+        "removed": 0
+      },
+      "swap": {
+        "any": 0,
+        "partial": 0,
+        "unaligned": 0,
+        "eligible": 0,
+        "removed": 0
+      },
+      "sat": {
+        "any": 24,
+        "partial": 0,
+        "unaligned": 0,
+        "eligible": 24,
+        "removed": 24
+      },
+      "move": {
+        "any": 24,
+        "partial": 0,
+        "unaligned": 0,
+        "eligible": 24,
+        "removed": 24
+      },
+      "flat": {
+        "any": 0,
+        "partial": 0,
+        "unaligned": 0,
+        "eligible": 0,
+        "removed": 0
+      },
+      "noise": {
+        "any": 0,
+        "partial": 0,
+        "unaligned": 0,
+        "eligible": 0,
+        "removed": 0
+      }
+    },
+    "T": {
+      "rank": {
+        "any": 1,
+        "partial": 1,
+        "unaligned": 0,
+        "eligible": 0,
+        "removed": 0
+      },
+      "swap": {
+        "any": 1,
+        "partial": 0,
+        "unaligned": 0,
+        "eligible": 1,
+        "removed": 1
+      },
+      "sat": {
+        "any": 0,
+        "partial": 0,
+        "unaligned": 0,
+        "eligible": 0,
+        "removed": 0
+      },
+      "move": {
+        "any": 3,
+        "partial": 3,
+        "unaligned": 0,
+        "eligible": 0,
+        "removed": 0
+      },
+      "flat": {
+        "any": 0,
+        "partial": 0,
+        "unaligned": 0,
+        "eligible": 0,
+        "removed": 0
+      },
+      "noise": {
+        "any": 0,
+        "partial": 0,
+        "unaligned": 0,
+        "eligible": 0,
+        "removed": 0
+      }
+    }
+  },
+  "geometry": {
+    "Rank": {
+      "H": {
+        "complete": 22,
+        "full": {
+          "above_zero": 19,
+          "passed": 1,
+          "worst_median": 0.028752324108654317,
+          "mean": 0.11436309190345638
+        },
+        "first": {
+          "above_zero": 3,
+          "passed": 0,
+          "worst_median": -0.022373108980786857,
+          "mean": 0.052669640049981314
+        },
+        "residual": {
+          "above_zero": 5,
+          "passed": 0,
+          "worst_median": -0.03948278332382543,
+          "mean": 0.06169345185347506
+        },
+        "full_only": 1,
+        "first_only": 0
+      },
+      "D": {
+        "complete": 22,
+        "full": {
+          "above_zero": 10,
+          "passed": 0,
+          "worst_median": -0.013028983534098579,
+          "mean": 0.09127167048052631
+        },
+        "first": {
+          "above_zero": 1,
+          "passed": 0,
+          "worst_median": -0.03497300168383842,
+          "mean": 0.03369760582581095
+        },
+        "residual": {
+          "above_zero": 5,
+          "passed": 0,
+          "worst_median": -0.03446888879747592,
+          "mean": 0.05757406465471531
+        },
+        "full_only": 0,
+        "first_only": 0
+      },
+      "B": {
+        "complete": 24,
+        "full": {
+          "above_zero": 24,
+          "passed": 24,
+          "worst_median": 0.9814329522085818,
+          "mean": 0.9602954186670503
+        },
+        "first": {
+          "above_zero": 24,
+          "passed": 24,
+          "worst_median": 0.9814329522085821,
+          "mean": 0.9602954186670503
+        },
+        "residual": {
+          "above_zero": 0,
+          "passed": 0,
+          "worst_median": -4.440892098500626e-16,
+          "mean": 5.3198186596622086e-17
+        },
+        "full_only": 0,
+        "first_only": 0
+      },
+      "T": {
+        "complete": 22,
+        "full": {
+          "above_zero": 0,
+          "passed": 0,
+          "worst_median": -0.03239424630926975,
+          "mean": 8.808073758493116e-05
+        },
+        "first": {
+          "above_zero": 0,
+          "passed": 0,
+          "worst_median": -0.03239424630926992,
+          "mean": 8.808073758486985e-05
+        },
+        "residual": {
+          "above_zero": 0,
+          "passed": 0,
+          "worst_median": -6.451002926288751e-16,
+          "mean": 6.244026575477403e-17
+        },
+        "full_only": 0,
+        "first_only": 0
+      },
+      "Z": {
+        "complete": 24,
+        "full": {
+          "above_zero": 24,
+          "passed": 24,
+          "worst_median": 0.9832382015306123,
+          "mean": 0.961115938562925
+        },
+        "first": {
+          "above_zero": 24,
+          "passed": 24,
+          "worst_median": 0.9832382015306123,
+          "mean": 0.9611159385629251
+        },
+        "residual": {
+          "above_zero": 3,
+          "passed": 0,
+          "worst_median": -2.220446049250313e-16,
+          "mean": -9.483155002006545e-17
+        },
+        "full_only": 0,
+        "first_only": 0
+      }
+    },
+    "Sat": {
+      "H": {
+        "complete": 24,
+        "full": {
+          "above_zero": 18,
+          "passed": 0,
+          "worst_median": 0.010326881535786356,
+          "mean": 0.1014770656980921
+        },
+        "first": {
+          "above_zero": 23,
+          "passed": 0,
+          "worst_median": 0.02308900316115957,
+          "mean": 0.07797355021067556
+        },
+        "residual": {
+          "above_zero": 2,
+          "passed": 0,
+          "worst_median": -0.037087203470961796,
+          "mean": 0.023503515487416544
+        },
+        "full_only": 0,
+        "first_only": 0
+      },
+      "D": {
+        "complete": 24,
+        "full": {
+          "above_zero": 4,
+          "passed": 0,
+          "worst_median": -0.025933014686613277,
+          "mean": 0.05654139117623825
+        },
+        "first": {
+          "above_zero": 12,
+          "passed": 0,
+          "worst_median": 0.002338579153489149,
+          "mean": 0.048846164952025345
+        },
+        "residual": {
+          "above_zero": 0,
+          "passed": 0,
+          "worst_median": -0.055128792801520235,
+          "mean": 0.0076952262242129124
+        },
+        "full_only": 0,
+        "first_only": 0
+      },
+      "B": {
+        "complete": 24,
+        "full": {
+          "above_zero": 24,
+          "passed": 24,
+          "worst_median": 0.9608252781703938,
+          "mean": 0.9564954395741688
+        },
+        "first": {
+          "above_zero": 24,
+          "passed": 24,
+          "worst_median": 0.9608252781703932,
+          "mean": 0.9564954395741686
+        },
+        "residual": {
+          "above_zero": 0,
+          "passed": 0,
+          "worst_median": -5.551115123125783e-16,
+          "mean": 1.850371707708594e-17
+        },
+        "full_only": 0,
+        "first_only": 0
+      },
+      "T": {
+        "complete": 24,
+        "full": {
+          "above_zero": 0,
+          "passed": 0,
+          "worst_median": -0.036458801372622515,
+          "mean": -0.0003486160140703386
+        },
+        "first": {
+          "above_zero": 0,
+          "passed": 0,
+          "worst_median": -0.03645880137262217,
+          "mean": -0.00034861601407030275
+        },
+        "residual": {
+          "above_zero": 0,
+          "passed": 0,
+          "worst_median": -6.349087922075114e-16,
+          "mean": -3.72573088736119e-17
+        },
+        "full_only": 0,
+        "first_only": 0
+      },
+      "Z": {
+        "complete": 24,
+        "full": {
+          "above_zero": 24,
+          "passed": 24,
+          "worst_median": 0.9642363566155252,
+          "mean": 0.9581727971924123
+        },
+        "first": {
+          "above_zero": 24,
+          "passed": 24,
+          "worst_median": 0.9642363566155253,
+          "mean": 0.9581727971924123
+        },
+        "residual": {
+          "above_zero": 5,
+          "passed": 0,
+          "worst_median": -2.220446049250313e-16,
+          "mean": 5.088522196198634e-17
+        },
+        "full_only": 0,
+        "first_only": 0
+      }
+    }
+  }
+}
