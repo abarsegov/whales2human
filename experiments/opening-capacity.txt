@@ -1,0 +1,18 @@
+common pairs 41 units 12 nested True
+Marginal diagnostic by source: pairs, units, observed, outside, difference
+BLOCK 60 0 components 28 max pairs 38 maximizers 30 half-panel False
+all 41 12 0.586910 0.418402 -0.168508
+S04 11 2 0.883356 0.530045 -0.353311
+S62R 30 10 0.295133 0.313206 +0.018074
+omit range -0.224490 +0.001818 reversals ['sw140b']
+BLOCK 60 30 components 24 max pairs 39 maximizers 6 half-panel False
+all 41 12 0.586910 0.431131 -0.155779
+S04 11 2 0.883356 0.322467 -0.560889
+S62R 30 10 0.295133 0.322867 +0.027734
+omit range -0.304281 +0.006669 reversals ['sw140b']
+BLOCK 15 0 components 32 max pairs 34 maximizers 96 half-panel False
+all 41 12 0.586910 0.638213 +0.051304
+S04 11 2 0.883356 0.776568 -0.106788
+S62R 30 10 0.295133 0.505817 +0.210684
+omit range -0.079014 +0.180370 reversals ['CETI23-225']
+Independent endpoint counts and assignment witnesses agree.
