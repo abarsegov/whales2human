@@ -1,0 +1,7 @@
+078 knots 2 frozen 72.1599 73.9675 refit 71.0153 74.9075
+090 knots 2 frozen -0.1584 -0.0456 refit -0.2276 -0.0391
+091 knots 2 frozen -7.4747 -6.9391 refit -7.6613 -6.9358
+all frozen 21.5089 22.3276 refit 21.0422 22.6442
+last_two frozen -3.8166 -3.4924 refit -3.9444 -3.4875
+SW-05 exact comparisons passed on computed inputs with 0.0001 mm decision cushion
+SW-06 788960b1d newer sensor loader, paired features and target, baseline, reference predictions and slopes identical
