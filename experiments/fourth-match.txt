@@ -1,0 +1,15 @@
+078c windows before, across, after 3 0 0
+091a windows before, across, after 0 0 24
+Passed planted and held outcome checks
+grid sizes min median max, frozen, ineligible gaps 1 16.0 185 3 0
+unchanged, median absolute shift ms, within 0.5 ms 16 1.5 36
+third 078 target ms -19.390222 chosen, allowed min max count -4 -4 100 105
+matched ties vs actual 49 focus min selected max absolute error mm +5.602055 +5.602055 +133.914090 focus prediction span mm 139.516146
+matched-refit ties vs actual 47 focus min selected max absolute error mm +1.167852 +5.917298 +183.815790 focus prediction span mm 189.733088
+errors actual mm by date +87.823083 +93.632028 +0.000000
+gains mm by date, equal, third 078 score excluded, individual third 078, omit each date, flag-preserving dates and mean
+speed +56.507453 +4.217176 +0.000000 +20.241543 +2.200385 +164.754398 +2.108588 +28.253726 +30.362314 +56.507453 +4.217176 +0.000000 +20.241543
+matched -22.648092 +2.537039 +0.000000 -6.703684 -3.475773 -42.015561 +1.268520 -11.324046 -10.055526 -22.648092 +2.537039 +0.000000 -6.703684
+matched-refit -22.421419 +2.065275 +0.000000 -6.785381 -3.572231 -41.700319 +1.032638 -11.210709 -10.178072 -22.421419 +2.065275 +0.000000 -6.785381
+support and gain criteria False
+Both grids, full signatures, nearest choices and 136 scalar forecasts agree.
