@@ -2309,3 +2309,12 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - The four files of a set start together in 6,093 of about 96,000 sets of 2022 and in 3 of 11 sampled months of 2023. In 2021, 2024, 2025 and 2026 they nearly always do.
 - Within a stretch of days each hydrophone keeps its own start (for example .233, .070, .241 and .121 s), so they may still count the same time. **Idea for later:** the unknown shifts of a stretch can be found from the clicks themselves, because the shape of the array is known. To be tried on stretches of 2021 that do start together, with the shifts hidden. It would open about a year and a half more. Not needed for E204 unless 2025 and 2026 are too few.
 - E204 goes on by its plan: 2022, 2023, 2025, 2026.
+
+### Two pages corrected after others counted again (2026-12-27, 20:00 UTC)
+
+- **#4085, how many pairs are one whale heard again:** "52%" hung on the sample that stands for one whale. @siriusfreak, @cheack and Codex showed it with own programs. New program `returns_range.py`: **17 to 52%** over the samples and limits, 9 to 27% with clear spacings, 0 to 55% with nothing assumed on other whales. Other whales alike by +0.12 to +0.14 whatever sample is taken, above zero with three of four. ac0fe800c3e.
+- **#2331, exactly 20 minutes:** hours with decimals lost part of the recordings that began exactly 20 minutes earlier (found by Codex). In whole seconds, with all other random draws kept, only the rows on earlier whales change. An earlier whale alone is no longer shown to foretell the pace. 172ee88bf1e.
+- **A sentence of mine was wrong for ten minutes:** I had written that the first interval above 0 for the pace was luck of the draw. Forty draws with the old window say no: 30 of 40 were above 0, with the right window 2 of 40. The clock made it. Checked before it was published.
+- **Our +0.67 on #4020** was one whale with itself within one recording. Hours later @cheack finds +0.31, and that is the fitting number. Said so in `4020-b`.
+- #3410 and #3711 are merged.
+- **Lesson:** a comparison of times with a limit in hours goes through whole seconds. A row that rests on one random draw is given with many draws.
