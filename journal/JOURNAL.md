@@ -2294,3 +2294,11 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 ### Reading of 2024 stopped and went on (17:26 to 17:33 UTC)
 
 - A file of less than two seconds stopped `seek.py`. It is now skipped and written down as `TooShort`. Counts after 8 of 52 weeks: 8 runs of dates with pairs, 47 whales, 55 of 75 pairs in one run. **Lesson:** a watcher that only tells when a program ends must be read at once: six minutes were lost.
+
+### E201 again: a second question on the years read for E204, **no plan published** (2026-12-27, 17:50 UTC)
+
+- **Idea:** the years read for E204 would also hold enough pairs for whales that start and end their clicking in step. Program and power on 2021 are written: starts within 3 minutes 5 against 3.7 by chance, ends within 5 minutes 6 against 11.3.
+- **Not published.** The draft said that no sound of the test years had been opened, and I had not checked that when I wrote it. Checked at 17:50 UTC it was still true, the reader was listing file names. The draft also promised two checks that the program does not make. It was stopped before anything went out.
+- **So E201 stays exploratory.** If it is asked of these years later, its plan has to say what had been read by then.
+- **Lesson:** a sentence about what has not been opened needs a look at the reader's files in the same minute, and a plan may only promise what its program does.
+- The first plan, E204, was public at 17:41:20 UTC and its reader started at 17:41:42.
