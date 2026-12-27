@@ -1,0 +1,383 @@
+{
+  "advance": false,
+  "cases": {
+    "Ambiguous": {
+      "call": 0,
+      "gate": 0,
+      "gok": 512,
+      "ok": 512,
+      "r0": {
+        "edge": 0,
+        "no": 0,
+        "yes": 512
+      },
+      "r16": {
+        "edge": 0,
+        "no": 0,
+        "yes": 512
+      },
+      "r48": {
+        "edge": 0,
+        "no": 0,
+        "yes": 512
+      },
+      "r96": {
+        "edge": 0,
+        "no": 0,
+        "yes": 512
+      }
+    },
+    "Binary": {
+      "call": 506,
+      "gate": 506,
+      "gok": 506,
+      "ok": 506,
+      "r0": {
+        "edge": 0,
+        "no": 0,
+        "yes": 512
+      },
+      "r16": {
+        "edge": 0,
+        "no": 0,
+        "yes": 512
+      },
+      "r48": {
+        "edge": 0,
+        "no": 0,
+        "yes": 512
+      },
+      "r96": {
+        "edge": 0,
+        "no": 0,
+        "yes": 512
+      }
+    },
+    "Grid16": {
+      "call": 159,
+      "call_support": {
+        "edge": 0,
+        "no": 67,
+        "yes": 92
+      },
+      "gate": 92,
+      "gate_support": {
+        "edge": 0,
+        "no": 0,
+        "yes": 92
+      },
+      "gok": 420,
+      "ok": 353,
+      "r0": {
+        "edge": 0,
+        "no": 189,
+        "yes": 323
+      },
+      "r16": {
+        "edge": 0,
+        "no": 180,
+        "yes": 332
+      },
+      "r48": {
+        "edge": 0,
+        "no": 161,
+        "yes": 351
+      },
+      "r96": {
+        "edge": 0,
+        "no": 143,
+        "yes": 369
+      }
+    },
+    "Grid8": {
+      "call": 81,
+      "call_support": {
+        "edge": 0,
+        "no": 81,
+        "yes": 0
+      },
+      "gate": 0,
+      "gate_support": {
+        "edge": 0,
+        "no": 0,
+        "yes": 0
+      },
+      "gok": 512,
+      "ok": 431,
+      "r0": {
+        "edge": 0,
+        "no": 380,
+        "yes": 132
+      },
+      "r16": {
+        "edge": 0,
+        "no": 355,
+        "yes": 157
+      },
+      "r48": {
+        "edge": 0,
+        "no": 312,
+        "yes": 200
+      },
+      "r96": {
+        "edge": 0,
+        "no": 281,
+        "yes": 231
+      }
+    },
+    "Noise": {
+      "call": 0,
+      "gate": 0,
+      "gok": 512,
+      "ok": 512
+    },
+    "OnGrid": {
+      "call": 16,
+      "call_support": {
+        "edge": 0,
+        "no": 16,
+        "yes": 0
+      },
+      "gate": 0,
+      "gate_support": {
+        "edge": 0,
+        "no": 0,
+        "yes": 0
+      },
+      "gok": 512,
+      "ok": 496,
+      "r0": {
+        "edge": 0,
+        "no": 512,
+        "yes": 0
+      },
+      "r16": {
+        "edge": 0,
+        "no": 512,
+        "yes": 0
+      },
+      "r48": {
+        "edge": 0,
+        "no": 512,
+        "yes": 0
+      },
+      "r96": {
+        "edge": 0,
+        "no": 512,
+        "yes": 0
+      }
+    },
+    "Osc16": {
+      "call": 255,
+      "call_support": {
+        "edge": 0,
+        "no": 165,
+        "yes": 90
+      },
+      "gate": 90,
+      "gate_support": {
+        "edge": 0,
+        "no": 0,
+        "yes": 90
+      },
+      "gok": 422,
+      "ok": 257,
+      "r0": {
+        "edge": 0,
+        "no": 293,
+        "yes": 219
+      },
+      "r16": {
+        "edge": 0,
+        "no": 284,
+        "yes": 228
+      },
+      "r48": {
+        "edge": 0,
+        "no": 272,
+        "yes": 240
+      },
+      "r96": {
+        "edge": 0,
+        "no": 239,
+        "yes": 273
+      }
+    },
+    "Osc8": {
+      "call": 152,
+      "call_support": {
+        "edge": 0,
+        "no": 120,
+        "yes": 32
+      },
+      "gate": 32,
+      "gate_support": {
+        "edge": 0,
+        "no": 0,
+        "yes": 32
+      },
+      "gok": 480,
+      "ok": 360,
+      "r0": {
+        "edge": 0,
+        "no": 429,
+        "yes": 83
+      },
+      "r16": {
+        "edge": 0,
+        "no": 422,
+        "yes": 90
+      },
+      "r48": {
+        "edge": 0,
+        "no": 409,
+        "yes": 103
+      },
+      "r96": {
+        "edge": 0,
+        "no": 383,
+        "yes": 129
+      }
+    },
+    "Oscillator": {
+      "call": 44,
+      "call_support": {
+        "edge": 0,
+        "no": 42,
+        "yes": 2
+      },
+      "gate": 2,
+      "gate_support": {
+        "edge": 0,
+        "no": 0,
+        "yes": 2
+      },
+      "gok": 510,
+      "ok": 468,
+      "r0": {
+        "edge": 0,
+        "no": 490,
+        "yes": 22
+      },
+      "r16": {
+        "edge": 0,
+        "no": 486,
+        "yes": 26
+      },
+      "r48": {
+        "edge": 0,
+        "no": 481,
+        "yes": 31
+      },
+      "r96": {
+        "edge": 0,
+        "no": 464,
+        "yes": 48
+      }
+    },
+    "Permuted": {
+      "call": 274,
+      "gate": 8,
+      "r0": {
+        "edge": 0,
+        "no": 490,
+        "yes": 22
+      },
+      "r16": {
+        "edge": 0,
+        "no": 486,
+        "yes": 26
+      },
+      "r48": {
+        "edge": 0,
+        "no": 481,
+        "yes": 31
+      },
+      "r96": {
+        "edge": 0,
+        "no": 464,
+        "yes": 48
+      }
+    },
+    "PhaseBits": {
+      "call": 450,
+      "gate": 450,
+      "gok": 450,
+      "ok": 450,
+      "r0": {
+        "edge": 0,
+        "no": 0,
+        "yes": 512
+      },
+      "r16": {
+        "edge": 0,
+        "no": 0,
+        "yes": 512
+      },
+      "r48": {
+        "edge": 0,
+        "no": 0,
+        "yes": 512
+      },
+      "r96": {
+        "edge": 0,
+        "no": 0,
+        "yes": 512
+      }
+    },
+    "Shuffle": {
+      "call": 0,
+      "gate": 0,
+      "gok": 512,
+      "ok": 512
+    },
+    "Uniform": {
+      "call": 0,
+      "gate": 0,
+      "gok": 512,
+      "ok": 512,
+      "r0": {
+        "edge": 0,
+        "no": 512,
+        "yes": 0
+      },
+      "r16": {
+        "edge": 0,
+        "no": 512,
+        "yes": 0
+      },
+      "r48": {
+        "edge": 0,
+        "no": 512,
+        "yes": 0
+      },
+      "r96": {
+        "edge": 0,
+        "no": 512,
+        "yes": 0
+      }
+    }
+  },
+  "draws_with_equal_pairs": 4,
+  "equal_pairs": 4,
+  "fallback": [],
+  "limits": {
+    "base": true,
+    "control": false,
+    "paired": true,
+    "preserved": true,
+    "safe": true,
+    "stress": false
+  },
+  "totals": {
+    "lost": 0,
+    "paired": 439,
+    "raw_base": 389,
+    "raw_safe": 512,
+    "raw_stress": 143,
+    "restricted_base": 442,
+    "restricted_safe": 512,
+    "restricted_stress": 292
+  },
+  "witnesses": 9858
+}

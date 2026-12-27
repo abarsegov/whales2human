@@ -1,0 +1,14 @@
+case,call,gate,ok,gok,r0_yes,r0_edge,r0_no,r16_yes,r16_edge,r16_no,r48_yes,r48_edge,r48_no,r96_yes,r96_edge,r96_no,call_support_yes,call_support_edge,call_support_no,gate_support_yes,gate_support_edge,gate_support_no
+Binary,506,506,506,506,512,0,0,512,0,0,512,0,0,512,0,0,na,na,na,na,na,na
+PhaseBits,450,450,450,450,512,0,0,512,0,0,512,0,0,512,0,0,na,na,na,na,na,na
+Uniform,0,0,512,512,0,0,512,0,0,512,0,0,512,0,0,512,na,na,na,na,na,na
+Oscillator,44,2,468,510,22,0,490,26,0,486,31,0,481,48,0,464,2,0,42,2,0,0
+Permuted,274,8,na,na,22,0,490,26,0,486,31,0,481,48,0,464,na,na,na,na,na,na
+OnGrid,16,0,496,512,0,0,512,0,0,512,0,0,512,0,0,512,0,0,16,0,0,0
+Ambiguous,0,0,512,512,512,0,0,512,0,0,512,0,0,512,0,0,na,na,na,na,na,na
+Shuffle,0,0,512,512,na,na,na,na,na,na,na,na,na,na,na,na,na,na,na,na,na,na
+Noise,0,0,512,512,na,na,na,na,na,na,na,na,na,na,na,na,na,na,na,na,na,na
+Osc8,152,32,360,480,83,0,429,90,0,422,103,0,409,129,0,383,32,0,120,32,0,0
+Grid8,81,0,431,512,132,0,380,157,0,355,200,0,312,231,0,281,0,0,81,0,0,0
+Osc16,255,90,257,422,219,0,293,228,0,284,240,0,272,273,0,239,90,0,165,90,0,0
+Grid16,159,92,353,420,323,0,189,332,0,180,351,0,161,369,0,143,92,0,67,92,0,0
