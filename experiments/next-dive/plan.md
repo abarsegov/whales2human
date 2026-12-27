@@ -77,3 +77,11 @@ Known by now: 2022 gave 1 case in 1 run of dates. 2023 is being read. Nothing in
 - **What would that make by itself?** In made-up runs in which the others tell nothing, but 4 or 8% of the next dives are another whale's, the test is passed in 1 to 6%, with a gain of 0 to 2%. With 15% it is passed in 20 to 36%, with 25% in 57 to 88% ([program](mixup_gain.py), [output](mixup-gain.txt)). The share fitted then is as large as the part of wrong dives.
 - So a pass with a fitted share near 0.13, as in 2021, could be made by one wrong dive in seven. That is about twice what the false pauses show. **If the test holds, the text says so,** and the rows "15 degrees or more" and "heard in both dives" decide how strongly.
 - [`recount.py`](recount.py) is a second program for the score. On 2021 it gives the same gain. The exact chance there, over all 8,192 ways to turn 13 runs, is 0.34%. The two programs draw 0.21 and 0.39%.
+
+## Added 20:47 UTC on 27 December, before any case of a test year is opened
+
+Known by now: counts of 2022 only, 1 case in 1 run of dates. 2023 is being read. The rule stays.
+
+- **More of 2022 and 2023 can be read.** The plan takes sets of four files that start together. In these two years most do not: 480 sets near a whale do in 2022 and 11,447 do not, in 2023 it is 6,934 and 3,730. Their clocks can be set right from the clicks ([how, and how well](https://github.com/abarsegov/whales2human/blob/claude/pacific-boxes/experiments/pacific-boxes/plan.md)): bearings come back to half a degree or better, and an error stays the same for days.
+- They are read by the same programs into folders of their own (`2022a`, `2023a`) and count like the other years. The reading stops as before, after the first year with 32 runs of dates or more in all. That depends on counts only.
+- Without a vote: the score with and without these sets.
