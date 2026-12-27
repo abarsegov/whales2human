@@ -1,0 +1,19 @@
+tick derived, crossing offset (s) 2 recent ends 25 all non-focal
+archive check 10.13 m, worst medians -22.2 -11.7 deg
+phase_s  relative_crossing_s   linear_m  nearest_m   whole_m   earlier_deg later_deg upper_deg
+    0.0                 0.00   10.10082   10.10408   10.12916     -22.167   -11.725   -11.725
+    0.1                 0.10   10.12824   10.11683   10.11406     -22.229   -12.119   -12.119
+    0.2                 0.20   10.18196   10.18509   10.16854     -22.294   -12.593   -12.593
+    0.3                -0.70   10.16501   10.17384   10.19887     -22.187   -12.147   -12.147
+    0.4                -0.60   10.16172   10.15307   10.23413     -22.139   -11.941   -11.941
+    0.5                -0.50   10.22742   10.22224   10.25884     -22.137   -11.807   -11.807
+    0.6                -0.40   10.26791   10.26553   10.25748     -22.137   -11.725   -11.725
+    0.7                -0.30   10.31959   10.31983   10.28651     -22.167   -11.725   -11.725
+    0.8                -0.20   10.32929   10.33392   10.34052     -22.167   -11.725   -11.725
+    0.9                -0.10   10.32837   10.33380   10.35614     -22.167   -11.725   -11.725
+ native                -0.70   10.12546   10.13213   10.13170     -22.187   -12.147   -12.147
+linear eligible pressure_pass tilt_certified both 10 10 10 10
+nearest eligible pressure_pass tilt_certified both 10 10 10 10
+whole eligible pressure_pass tilt_certified both 10 10 10 10
+first native threshold A minus B (s) 2.080
+Scalar recount agrees, angular grid checked.
