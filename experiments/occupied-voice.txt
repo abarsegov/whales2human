@@ -1,0 +1,18 @@
+duration check within_1ms=2876 over_1ms=0 unverified=12
+tag blocks edges switches max_block peak pairs 00 01 10 11 nonadjacent nonadjacent11 affected_blocks affected_marks affected_edges forced_wearers
+all 221 2667 1278 116 4 749 177 284 288 0 32 0 0 0 0 0
+106a 9 96 35 36 2 20 7 5 8 0 0 0 0 0 0 0
+114a 1 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0
+119a 8 87 18 25 2 6 0 5 1 0 0 0 0 0 0 0
+061b 71 1195 561 116 3 370 108 145 117 0 26 0 0 0 0 0
+078a 14 168 91 56 4 56 12 21 23 0 6 0 0 0 0 0
+085a 30 397 226 79 2 126 23 37 66 0 0 0 0 0 0 0
+090a 29 300 130 45 2 73 18 25 30 0 0 0 0 0 0 0
+091a 13 106 68 23 2 24 0 18 6 0 0 0 0 0 0 0
+097a 3 41 23 23 2 6 0 4 2 0 0 0 0 0 0 0
+100a 6 41 28 19 2 13 2 3 8 0 0 0 0 0 0 0
+103a 21 113 46 35 2 28 3 10 15 0 0 0 0 0 0 0
+115b 2 43 14 24 2 5 3 1 1 0 0 0 0 0 0 0
+133a 9 43 18 24 2 13 0 6 7 0 0 0 0 0 0 0
+134a 5 37 20 17 2 9 1 4 4 0 0 0 0 0 0 0
+PASS duration support and all pairs counted within fixed blocks
