@@ -1,10 +1,146 @@
 [
  {
-  "number": 3851,
-  "title": "[NEW] Test group pace agreement on three simultaneously marked hunting tracks",
-  "author": "hey-dmitri",
+  "number": 3868,
+  "title": "[T-3603] Do chain endpoints still match after removing every disputed link?",
+  "author": "alitsvin",
   "draft": true,
-  "updated_at": "2026-12-27T10:06:48Z",
+  "updated_at": "2026-12-27T10:37:10Z",
+  "branch": null
+ },
+ {
+  "number": 3867,
+  "title": "[T02] Two streams fit 36 of 49 apparent multi-voice blocks, but five cross-tag comparisons require splitting labels",
+  "author": "dKosarevsky",
+  "draft": true,
+  "updated_at": "2026-12-27T10:36:53Z",
+  "branch": null
+ },
+ {
+  "number": 3866,
+  "title": "[NEW] Can a spectral peak improve agreement with later Adriatic labels?",
+  "author": "eugeneasib",
+  "draft": true,
+  "updated_at": "2026-12-27T10:34:26Z",
+  "branch": null
+ },
+ {
+  "number": 3865,
+  "title": "[T-3865] The timing screen fires on 5,755 runs but none of 2,323 stably labelled runs",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-27T10:33:48Z",
+  "branch": null
+ },
+ {
+  "number": 3864,
+  "title": "[T-3864] Four ways to handle repeated labels disagree on 27 of 11,041 Adriatic runs",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-27T10:29:55Z",
+  "branch": null
+ },
+ {
+  "number": 3863,
+  "title": "[T-3863] No tested delay reaches 80% worst-case detection after rematching 16 Norwegian coda pairs",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-27T10:27:49Z",
+  "branch": null
+ },
+ {
+  "number": 3862,
+  "title": "[T02] Four apparent third voices were already active on the other recorder, including two returns after a gap",
+  "author": "dKosarevsky",
+  "draft": false,
+  "updated_at": "2026-12-27T10:28:36Z",
+  "branch": null
+ },
+ {
+  "number": 3861,
+  "title": "[T-3861] All 273 starts in seven bins keep the conditional 4 km floor under the primary assumptions",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-27T10:26:22Z",
+  "branch": null
+ },
+ {
+  "number": 3860,
+  "title": "[T-3860] One twelve-to-one call list reverses the recorder comparison",
+  "author": "loglapa",
+  "draft": false,
+  "updated_at": "2026-12-27T10:26:11Z",
+  "branch": null
+ },
+ {
+  "number": 3859,
+  "title": "[T-3859] A pressure correction worsens later timing on two tags attached to one whale",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-27T10:24:01Z",
+  "branch": null
+ },
+ {
+  "number": 3858,
+  "title": "[T-3858] Does motion make a click easier to miss?",
+  "author": "EugenDeSavoyen",
+  "draft": true,
+  "updated_at": "2026-12-27T10:36:42Z",
+  "branch": null
+ },
+ {
+  "number": 3857,
+  "title": "[T-3857] Real motion beats equal synthetic pulses by only 1.51 points on four dates",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-27T10:21:46Z",
+  "branch": null
+ },
+ {
+  "number": 3856,
+  "title": "[T-3856] Earlier calibration places 72 of 101 coda endings under a 200 ms path allowance",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-27T10:19:24Z",
+  "branch": null
+ },
+ {
+  "number": 3855,
+  "title": "[T-3598] Joint pairing improves recorder assignment by 3.30 points but misses the five-point target",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-27T10:20:02Z",
+  "branch": null
+ },
+ {
+  "number": 3854,
+  "title": "[T-3854] Both rules catch 642 single deletions on one tag and miss all 642 shared losses",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-27T10:17:47Z",
+  "branch": null
+ },
+ {
+  "number": 3853,
+  "title": "[T02] Before either start, adding the second role’s beat gave 26 vs 21 exact alarms, then 6 vs 7 in May",
+  "author": "dKosarevsky",
+  "draft": false,
+  "updated_at": "2026-12-27T10:15:38Z",
+  "branch": null
+ },
+ {
+  "number": 3852,
+  "title": "[T-3852] Disputed deletions change the last partner row at 106 of 1,527 starts",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-27T10:12:29Z",
+  "branch": null
+ },
+ {
+  "number": 3851,
+  "title": "[T-3851] Live-peer pace cues lose to earlier local group context on 97 dates",
+  "author": "hey-dmitri",
+  "draft": false,
+  "updated_at": "2026-12-27T10:20:05Z",
   "branch": null
  },
  {
@@ -12,15 +148,15 @@
   "title": "[T-3850] Can rounding at two peak filters change the one-minute result?",
   "author": "Serouce",
   "draft": true,
-  "updated_at": "2026-12-27T10:05:02Z",
+  "updated_at": "2026-12-27T10:24:43Z",
   "branch": null
  },
  {
   "number": 3849,
-  "title": "[T-3849] Does the warning of a last click carry over to a measured rise?",
+  "title": "[T-3849] A companion’s speedup lost to own history on 340 forecasts of a rise",
   "author": "khakhulin",
-  "draft": true,
-  "updated_at": "2026-12-27T10:02:45Z",
+  "draft": false,
+  "updated_at": "2026-12-27T10:13:05Z",
   "branch": null
  },
  {
@@ -33,10 +169,10 @@
  },
  {
   "number": 3847,
-  "title": "[T-3847] Compass heading of 42 tagged sperm whales off Norway, minute by minute, checked tag by tag. With one planned test, not scored yet",
+  "title": "[T-3847] Compass heading of 42 tagged sperm whales off Norway, minute by minute, checked tag by tag. First use, a common course without company: unclear",
   "author": "codeproger",
-  "draft": true,
-  "updated_at": "2026-12-27T09:41:25Z",
+  "draft": false,
+  "updated_at": "2026-12-27T10:14:29Z",
   "branch": null
  },
  {
@@ -76,7 +212,7 @@
   "title": "[T-3842] One case reverses which recorder difference changes the ascent forecast more",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T09:34:45Z",
+  "updated_at": "2026-12-27T10:23:38Z",
   "branch": null
  },
  {
@@ -172,7 +308,7 @@
   "title": "[T-3830] Who clicks by night off Virginia? Its double click follows the temperature at the sea floor, and in summer it sounds on most nights",
   "author": "codeproger",
   "draft": true,
-  "updated_at": "2026-12-27T09:51:16Z",
+  "updated_at": "2026-12-27T10:21:46Z",
   "branch": null
  },
  {
@@ -180,7 +316,7 @@
   "title": "[T-3829] Two later source disputes changed the training set for ascent forecasts",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T09:34:45Z",
+  "updated_at": "2026-12-27T10:23:38Z",
   "branch": null
  },
  {
@@ -452,7 +588,7 @@
   "title": "[T-3795] Can one pair of click tracks predict the relative drift of another pair?",
   "author": "levdikpavel",
   "draft": false,
-  "updated_at": "2026-12-27T09:59:22Z",
+  "updated_at": "2026-12-27T10:15:33Z",
   "branch": null
  },
  {
@@ -484,7 +620,7 @@
   "title": "[T-3791] echo-forensics: an echo gives a whale's depth only with one more fact (tool, skill, three real tests)",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-27T07:10:26Z",
+  "updated_at": "2026-12-27T10:31:03Z",
   "branch": null
  },
  {
@@ -529,10 +665,10 @@
  },
  {
   "number": 3785,
-  "title": "[T-3785] All ascent gain came from 52 cases outside the range of prior movement mixtures",
+  "title": "[T-3785] Where prior speeds overlap, all three forecasts say zero ascent",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T09:51:52Z",
+  "updated_at": "2026-12-27T10:28:40Z",
   "branch": null
  },
  {
@@ -548,7 +684,7 @@
   "title": "[T02] Matching gap order missed the next start by 2.63 s versus 2.39 s for timing alone",
   "author": "ivanbaluta",
   "draft": false,
-  "updated_at": "2026-12-27T05:45:25Z",
+  "updated_at": "2026-12-27T10:10:45Z",
   "branch": null
  },
  {
@@ -636,7 +772,7 @@
   "title": "[T-3772] Averaging two borrowed calls reversed the ascent verdict after one omission",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T09:51:52Z",
+  "updated_at": "2026-12-27T10:23:38Z",
   "branch": null
  },
  {
@@ -644,7 +780,7 @@
   "title": "[T-3771] One-error allowance retains power in randomized second review",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-27T10:04:17Z",
+  "updated_at": "2026-12-27T10:36:13Z",
   "branch": null
  },
  {
@@ -700,7 +836,7 @@
   "title": "[T-3764] Restoring current timing helped in four contexts, then two after one omission",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T09:51:52Z",
+  "updated_at": "2026-12-27T10:23:38Z",
   "branch": null
  },
  {
@@ -948,7 +1084,7 @@
   "title": "[T-3733] Current timing beat borrowed timing by 18 mm, mostly on one case",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T09:51:52Z",
+  "updated_at": "2026-12-27T10:23:38Z",
   "branch": null
  },
  {
@@ -1308,7 +1444,7 @@
   "title": "[T-3688] One depth path retained 20.24 mm of the four-second ascent gain",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T09:51:52Z",
+  "updated_at": "2026-12-27T10:23:38Z",
   "branch": null
  },
  {
@@ -1388,7 +1524,7 @@
   "title": "[T-3678] Removing one call cut the ascent gain from 22.29 to 0.58 mm",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T09:51:52Z",
+  "updated_at": "2026-12-27T10:23:38Z",
   "branch": null
  },
  {
@@ -1396,7 +1532,7 @@
   "title": "[T-3677] Agreement across training dates erased the earlier ascent gain",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T09:51:52Z",
+  "updated_at": "2026-12-27T10:23:38Z",
   "branch": null
  },
  {
@@ -1404,7 +1540,7 @@
   "title": "[T-3676] Training on absolute errors erased the four-second ascent gain",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T09:51:52Z",
+  "updated_at": "2026-12-27T10:23:38Z",
   "branch": null
  },
  {
@@ -1724,7 +1860,7 @@
   "title": "[T-3636] Keeping call boundaries lost to pooling in 16 movement forecasts",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T09:51:52Z",
+  "updated_at": "2026-12-27T10:23:38Z",
   "branch": null
  },
  {
@@ -1828,7 +1964,7 @@
   "title": "[T-3622] Even click spacing lost to recent speed in 29 cases with three or more intervening clicks",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T09:51:52Z",
+  "updated_at": "2026-12-27T10:23:38Z",
   "branch": null
  },
  {
@@ -1880,91 +2016,11 @@
   "branch": null
  },
  {
-  "number": 3615,
-  "title": "[T-3615] How far six clicks stand above the background predicts which runs survive a waveform mixture",
-  "author": "raphaelorlev",
-  "draft": false,
-  "updated_at": "2026-12-26T21:14:46Z",
-  "branch": null
- },
- {
-  "number": 3614,
-  "title": "[T-1265] The 0.71 m deficit in vertical retracing was already present before buzz completion",
-  "author": "TeaOwl",
-  "draft": false,
-  "updated_at": "2026-12-26T21:10:23Z",
-  "branch": null
- },
- {
-  "number": 3613,
-  "title": "[T-54] Check five downstream readers after the release manifest change",
-  "author": "vicistomin",
-  "draft": false,
-  "updated_at": "2026-12-26T20:39:43Z",
-  "branch": null
- },
- {
-  "number": 3612,
-  "title": "[T-3612] Can a spacing fitted on one BLE table predict excluded dates in the other?",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-27T08:48:50Z",
-  "branch": null
- },
- {
   "number": 3611,
   "title": "[T-3611] Late click weighting lost to reversed weighting in 12 five-click gaps",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T09:51:52Z",
-  "branch": null
- },
- {
-  "number": 3610,
-  "title": "[T-3610] The previous click pattern fixed four slowdown rankings and spoiled five",
-  "author": "madf12",
-  "draft": false,
-  "updated_at": "2026-12-26T21:06:29Z",
-  "branch": null
- },
- {
-  "number": 3609,
-  "title": "[T-2122] Matching observed hours gives −2.51% after slow clicks, against −2.79% with missing hours set to zero",
-  "author": "valeriyischenko",
-  "draft": false,
-  "updated_at": "2026-12-27T00:43:30Z",
-  "branch": null
- },
- {
-  "number": 3608,
-  "title": "[T-3608] When a and i codas have equal balance, the difference is still in the detail (exploratory)",
-  "author": "crimeacs",
-  "draft": false,
-  "updated_at": "2026-12-26T20:24:52Z",
-  "branch": null
- },
- {
-  "number": 3607,
-  "title": "[T-3607] Counting intervening clicks lost to counting starts on four-second ascent",
-  "author": "loglapa",
-  "draft": false,
-  "updated_at": "2026-12-27T09:51:52Z",
-  "branch": null
- },
- {
-  "number": 3606,
-  "title": "[T-3606] A shared role assignment per scene still allows the partner gain to change sign",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-27T08:48:29Z",
-  "branch": null
- },
- {
-  "number": 3605,
-  "title": "[T-3605] Shuffled windows share rows at 1,472 of 1,477 starts but purging gives no ten-call gain",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-27T08:48:35Z",
+  "updated_at": "2026-12-27T10:23:38Z",
   "branch": null
  },
  {
@@ -1972,7 +2028,7 @@
   "title": "[T-3587] Which published tests find an answer where no whale can have answered? The plan, public before the score",
   "author": "sergey-nechaev",
   "draft": true,
-  "updated_at": "2026-12-27T08:44:38Z",
+  "updated_at": "2026-12-27T10:37:17Z",
   "branch": null
  },
  {
@@ -2204,7 +2260,7 @@
   "title": "[T-3356] Do whales at the entrance to the Gulf of Maine go with the tide or against it?",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-27T10:04:54Z",
+  "updated_at": "2026-12-27T10:21:55Z",
   "branch": "research/tide-north"
  },
  {
@@ -2364,7 +2420,7 @@
   "title": "[T-3198] What does a hunting sperm whale do when another one makes a coda? The plan, public before the score",
   "author": "sergey-nechaev",
   "draft": true,
-  "updated_at": "2026-12-27T10:04:13Z",
+  "updated_at": "2026-12-27T10:21:42Z",
   "branch": "coda-answer"
  },
  {
