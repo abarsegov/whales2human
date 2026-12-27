@@ -1,0 +1,8 @@
+issued 205 scored 204 recent 116 event uses 248 distinct 215 hold loss 0.327759924
+group issue dates UTC, recent/older scored, recent/older eligible for step
+182 2017-07-01 24/20 17/16
+186 2017-07-06 10/10 8/6
+199 2005-07-18,2005-07-19 16/10 13/7
+244 2019-09-02 23/20 19/11
+255 2019-09-12 6/3 5/2
+259 2019-09-16 37/25 30/17

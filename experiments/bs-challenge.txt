@@ -1,0 +1,13 @@
+hold recent older either relative gain recent
+one_end n 40 groups 6 0.24649001 0.26893471 0.25289599 0.27534069 -9.105722%
+no_B_overlap n 161 groups 6 0.28178915 0.29137097 0.28028958 0.28987140 -3.400351%
+A_ms=-15000 issued=205 n 205 groups 6 0.31933899 0.32992907 0.31981231 0.33040238 -3.316249%
+A_ms=+15000 issued=209 n 208 groups 6 0.36386533 0.36644548 0.35961640 0.36219655 -0.709095%
+signed sine of B turn along proposed step, prior vs subsequent
+182 17 groups 1 prior=+0.0689567 subsequent=-0.1762383 difference=-0.2451950
+186 8 groups 1 prior=-0.0101015 subsequent=-0.0632251 difference=-0.0531237
+199 13 groups 1 prior=-0.0886262 subsequent=-0.1196515 difference=-0.0310252
+244 19 groups 1 prior=-0.2464835 subsequent=-0.0247396 difference=+0.2217439
+255 5 groups 1 prior=-0.4310320 subsequent=-0.1312171 difference=+0.2998149
+259 30 groups 1 prior=-0.2216297 subsequent=+0.1494430 difference=+0.3710727
+all 92 groups 6 prior=-0.1548194 subsequent=-0.0609381 difference=+0.0938813
