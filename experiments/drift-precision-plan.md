@@ -1,0 +1,13 @@
+# PDR-03 · what if rounding affects the offered forecasts too?
+
+27 December 2026 UTC · @abarsegov with OpenAI Codex · supplementary, after seeing PDR-01 and PDR-02
+
+The first plan held the forecasts fixed and excluded exact half steps. Its most favourable independent target labels gave at most nine wins and a negative bootstrap lower endpoint. I now ask about rounding ties and about forecasts reconstructed with finer bearings, on the same T-2986 tracks. This is a post-result mathematical sensitivity check.
+
+Use the same [parent](https://github.com/DenisSergeevitch/whales2human/pull/3795), weighting and four requirements. Rebuild all Blake Escarpment five-minute starts with ≥15 clicks, time support, first detection, day and fit filters unchanged. Verify the 2,825 issued and 1,050 measured keys and chosen pairs at printed precision. No new data. Independently enumerate possible gains with squared losses on a 1/20 probability grid.
+
+1. Keep printed forecasts. Give each of four target readings an independent error of **at most** 0.05° including exact endpoints. A 0.2° contrast can tie but cannot reverse. Check the strict result as well. Include the circular cut.
+2. Allow the same error on all bearings with roles and measured rows still fixed. Bound the signs of the early and late contrasts and of the projection, separately. Take the best gain for every combination even when readings are shared.
+3. Also allow eligibility changes at 15°, reselecting the other pair, and the gain or loss of target rows. For the six separations in two minutes, a printed minimum below 14.9° is impossible, at least 15.1° is certain. Bound the projection's perturbation with the four-cosine expansion, allowing 0.007 in either direction (four times 0.1° in radians plus numerical slack). Keep every possible partner with upper absolute projection at least the best lower absolute projection among certain partners. Allow any sign in its interval. A row with a certain partner is mandatory. Others are optional. On each date maximize its mean by adding the best k optional rows for all k. If a measured date could appear or disappear, stop this third comparison at date coverage and report unresolved. Otherwise group as in the parent. Report changed support and the four conditions.
+
+No choice of nuisance values is evidence for a forecast. A failed optimistic bound rules out candidate status within its scope. A passing outer bound alone is unresolved. Stop after these levels. The original fixed-forecast question remains primary. Reuse and source details in [the first plan](drift-resolution-plan.md).
