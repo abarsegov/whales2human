@@ -1,0 +1,17 @@
+day group marks issues missing eligible
+14106 106 55 5 0 5
+14114 100 22 5 0 5
+14119 91 36 15 0 15
+15061 61 863 250 0 250
+15078 78 112 25 0 25
+15085 78 228 61 0 61
+15090 78 191 50 0 50
+15091 91 63 13 0 13
+15097 91 29 8 0 8
+15100 100 118 40 0 40
+16103 103 87 19 0 19
+16133 100 21 5 0 5
+16134 100 25 6 0 6
+training only 25 held dates 15061 15078 15085 15090 15091 15097 15100 16103 16133 16134
+held n dates groups 477 10 5 adequate True
+PASS 15 inputs, attachment limits, direct prefixes, clipped history, two harmonic fits
