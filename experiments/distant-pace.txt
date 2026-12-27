@@ -1,0 +1,31 @@
+DP-01 test moments tracks start_dates 527 149 19
+canyon2018 243 past centers with end after T (cases) 0
+rest2018 518 past centers with end after T (cases) 0
+canyon2019 5 past centers with end after T (cases) 0
+slope2019 4 past centers with end after T (cases) 0
+DP-02/03/04 cases tracks start_dates unique_UTC_seconds cutoff_dates runs files max_date_cases max_file_cases gate
+corrected_all 30 30 8 25 8 3 19 10 4 stop
+corrected_canyon2018 10 10 6 9 6 3 8 3 3 stop
+corrected_rest2018 20 20 5 16 5 3 11 8 4 stop
+corrected_exclude_all 27 27 8 22 8 3 16 10 4 stop
+corrected_exclude_canyon2018 10 10 6 9 6 3 8 3 3 stop
+corrected_exclude_rest2018 17 17 5 13 5 3 8 8 4 stop
+nominal_all 36 35 8 29 8 3 19 14 5 stop
+nominal_parent_test 23 22 5 17 5 3 10 10 5 stop
+nominal_canyon2018 13 13 6 12 6 3 9 4 3 stop
+nominal_rest2018 23 22 5 17 5 3 10 10 5 stop
+nominal_canyon2019 0 0 0 0 0 0 0 0 0 stop
+nominal_slope2019 0 0 0 0 0 0 0 0 0 stop
+partial_all 173 81 15 145 15 6 32 64 21 pass
+partial_parent_test 124 57 12 99 12 7 22 48 21 stop
+partial_canyon2018 49 24 7 46 7 4 10 16 12 stop
+partial_rest2018 122 56 11 97 11 6 21 48 21 stop
+partial_canyon2019 2 1 1 2 1 1 1 2 2 stop
+partial_slope2019 0 0 0 0 0 0 0 0 0 stop
+hour_all 766 217 21 661 21 9 107 220 130 pass
+hour_parent_test 523 147 18 449 18 8 79 154 106 pass
+hour_canyon2018 243 70 11 212 11 7 36 66 57 stop
+hour_rest2018 518 144 16 444 16 6 75 154 106 pass
+hour_canyon2019 5 3 2 5 2 2 4 4 4 stop
+hour_slope2019 0 0 0 0 0 0 0 0 0 stop
+Half-open center windows, strict guard and inclusive overlap boundaries checked. Endpoint recount agrees.
