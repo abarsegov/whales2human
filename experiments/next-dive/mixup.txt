@@ -1,0 +1,9 @@
+570 whales followed, 26 stretches of 25 minutes or more without a hole
+pause 6 min, others heard: 72 cuts, itself 100.0%, lost 0.0%, another whale taken for it 0.0%
+pause 6 min, alone       : 32 cuts, itself 100.0%, lost 0.0%, another whale taken for it 0.0%
+pause 10 min, others heard: 74 cuts, itself 95.9%, lost 0.0%, another whale taken for it 4.1%
+pause 10 min, alone       : 29 cuts, itself 96.6%, lost 3.4%, another whale taken for it 0.0%
+pause 15 min, others heard: 78 cuts, itself 93.6%, lost 0.0%, another whale taken for it 6.4%
+pause 15 min, alone       : 22 cuts, itself 90.9%, lost 9.1%, another whale taken for it 0.0%
+pause 20 min, others heard: 49 cuts, itself 89.8%, lost 2.0%, another whale taken for it 8.2%
+pause 20 min, alone       : 11 cuts, itself 63.6%, lost 36.4%, another whale taken for it 0.0%

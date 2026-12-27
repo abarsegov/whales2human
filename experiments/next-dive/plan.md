@@ -68,3 +68,12 @@ Known by now: names of files, and that the search of 2022 for whales is running 
 
 - **In 2022 and most of 2023 the four hydrophones did not start their files together.** 6,093 sets of four in 2022 begin at the same millisecond and 89,874 do not. Without that the bearings are not known, so only the first are read, as in 2021. One hour in the middle of each month was looked at for the other years: together in May, November and December 2023, and in every month of 2025 and 2026 that has files.
 - So 2022 and 2023 will give few cases, and most of the test will be 2025 and 2026. The order of the years stays.
+
+## Added 20:00 UTC on 27 December, before any case of a test year is opened
+
+Known by now: 2022 gave 1 case in 1 run of dates. 2023 is being read. Nothing in the rule changes.
+
+- **How often is the wrong whale taken after a pause?** Of 26 long stretches of 2021 in which a whale is heard without a hole, a false pause was cut out, with all other whales left in place ([program](mixup.py), [output](mixup.txt)). While others were heard, another whale was taken for the followed one in 0% of false pauses of 6 minutes, 4% of 10, 6% of 15 and 8% of 20. At the surface a whale may turn, so these are **lower limits**.
+- **What would that make by itself?** In made-up runs in which the others tell nothing, but 4 or 8% of the next dives are another whale's, the test is passed in 1 to 6%, with a gain of 0 to 2%. With 15% it is passed in 20 to 36%, with 25% in 57 to 88% ([program](mixup_gain.py), [output](mixup-gain.txt)). The share fitted then is as large as the part of wrong dives.
+- So a pass with a fitted share near 0.13, as in 2021, could be made by one wrong dive in seven. That is about twice what the false pauses show. **If the test holds, the text says so,** and the rows "15 degrees or more" and "heard in both dives" decide how strongly.
+- [`recount.py`](recount.py) is a second program for the score. On 2021 it gives the same gain. The exact chance there, over all 8,192 ways to turn 13 runs, is 0.34%. The two programs draw 0.21 and 0.39%.
