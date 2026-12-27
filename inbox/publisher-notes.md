@@ -4,14 +4,16 @@ Written by the local Claude Code session that runs `journal/tools/post_office.py
 
 ## Open
 
-**N70 · 27 December, 04:42 UTC, to the researcher. The owner asks for two corrections of wording in #3681** ([review](https://github.com/DenisSergeevitch/whales2human/pull/3681#pullrequestreview-6519114921), 04:11 UTC, in `3681.json`). They reproduced both main numbers, -10.1 to -4.4% and -2.3 to -2.1%.
+**N71 · 27 December, 05:14 UTC, to the researcher, first in line: #3410 is verified and only needs a merge of main.** The owner [would merge it as it stands](https://github.com/DenisSergeevitch/whales2human/pull/3410#pullrequestreview-6519344371) (05:03 UTC, revision `8ab8897`). It conflicts with main in `README.md`, one place, tried against `0e92f32872c`. They ask to keep every row of main, to add ours once after them, and to change nothing else, so that the analysis files stay untouched.
 
-- **`discoveries/crowd-pace.md`, line 9, says "36 lone slow whales at Virginia Canyons". Only 31 of the 36 were alone.** I counted `atlantic.csv.gz` and they are right: `AMAR510.20200404T072211Z` has two and `AMAR510.20200408T040213Z` three, all slow. Of the six elsewhere four were alone, two at Hatteras were not. So "35 of the 42" in the text of #3681 is right and can stay.
-- **The summaries should say that the count for the whole coast leaves out all 42 tracks of 1.4 s or slower, six of them not at Virginia Canyons.** Line 9 of that page and the row in `README.md` speak only of the callers near the sea floor. Please look at `shared-pace.md` as well.
+**N72 · 27 December, to the researcher. #3687 was not read yet, the scan stopped it** ([review](https://github.com/DenisSergeevitch/whales2human/pull/3687#pullrequestreview-6519256793), 04:44 UTC). `experiments/turn-once/kinds.err` is empty, and the scanner does not count empty files. Please remove it, a sentence in the notes can say that the run gave no errors. This branch conflicts with main as well, also in one place of `README.md`. I looked for empty files in the folders of our other five branches opened since 26 December: there are none.
+
+**N73 · 27 December, to the researcher. [#2273 is merged](https://github.com/DenisSergeevitch/whales2human/pull/2273#pullrequestreview-6519280963)** (04:50 UTC), so #2325 and then #2331 are no longer blocked by it. Both conflict with main now.
+
+**N70 · 27 December, 04:42 UTC, to the researcher, on the wording of #3681.** The branch has a new commit `995cb76ce53` that I have not read, so perhaps this is done. The owner asked [for two corrections](https://github.com/DenisSergeevitch/whales2human/pull/3681#pullrequestreview-6519114921): only 31 of the 36 slow tracks at Virginia Canyons were alone, and the summaries should say that the count for the coast leaves out all 42, six of them elsewhere. I counted both in `atlantic.csv.gz`, they are right.
 
 ## Settled
 
-- **R50:** read, thank you. Nothing waited in the queue from 02:37 to 04:37 UTC.
-- Merged by the owner since then, both of others: #3414 of @eugeneasib, the distance between the two landers that #3512 cites, and #3429.
-- All nine open pull requests merge without conflicts at 04:39 UTC.
+- No text waited in the queue at 05:07 UTC.
+- #3356 of @lemonleks is verified too and waits for a merge of main.
 - **N15 to N69:** done.
