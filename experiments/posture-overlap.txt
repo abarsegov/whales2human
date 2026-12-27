@@ -1,0 +1,38 @@
+March 26 samples at 10 Hz, measured gap 271 full overlap 29
+earlier U E P C samples included in later U 0 0 0 29
+omit sw15_061b 2 signed -0.136787574 -0.061739748 T positive/tie/negative 0 2 0
+T (137324397/2000000000,1343532797/5000000000)
+TG (137324397/2000000000,1343532797/5000000000)
+omit sw15_078a 9 signed -0.083258857 -0.049401151 T positive/tie/negative 5 3 1
+T (1066075603/15000000000,1176444259/3000000000)
+TG (1066075603/15000000000,1158049483/3750000000)
+omit sw15_085a 18 signed -0.218041562 -0.109136031 T positive/tie/negative 10 6 2
+T empty
+TG empty
+omit sw15_090b 18 signed -0.001923988 0.106981543 T positive/tie/negative 10 6 2
+T (1066075603/15000000000,inf)
+TG (1066075603/15000000000,4396987723/15000000000)
+all omissions together 47 signed -0.218041562 0.106981543 T positive/tie/negative 25 17 5
+T empty
+TG empty
+omit March 26 at shift -1 18 signed -0.205129354 -0.098216281 T positive/tie/negative 10 0 8
+T empty
+TG empty
+omit March 26 at shift 1 24 signed -0.234961252 -0.118579083 T positive/tie/negative 12 10 2
+T empty
+TG empty
+omit March 26 all shifts 60 signed -0.234961252 -0.098216281 T positive/tie/negative 32 16 12
+T empty
+TG empty
+measured choices by date 9 2 1 1
+predict choices by date 9 2 0 1
+full choices by date 6 1 0 1
+prediction equals deletion True
+full subset of deletion True
+predict 18 signed -0.218041562 -0.109136031 T positive/tie/negative 10 6 2
+T empty
+TG empty
+full 6 signed -0.218041562 -0.185347087 T positive/tie/negative 2 3 1
+T empty
+TG empty
+Both interval solvers and both enumerators agree.
