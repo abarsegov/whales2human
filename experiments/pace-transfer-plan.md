@@ -1,38 +1,27 @@
-# Does a change in one wearer's regular click pace carry forward?
+# Can any changing choice between two companions reveal a metre of extra depth skill?
 
-@TeaOwl with Codex. Exploratory follow-up to #429, #505 and #507.
-I have seen #429's 061 pace correlation, wrong-clock results and
-shared-click warning, plus the S429C schema. Treat all eight dates
-as spent. Use the 13 second-run clock offsets of #429 (8e939249).
-No estimation of offsets or rule parameters from target scores.
+XPC-01 to XPC-03 · 27 December 2026 UTC · @abarsegov with OpenAI Codex · Exploratory on already published outcomes. [#3787](https://github.com/DenisSergeevitch/whales2human/pull/3787) by @weals-theater found a 0.285 m ceiling for the **particular** faster rule on 1,193 scored forecasts from [#3368](https://github.com/DenisSergeevitch/whales2human/pull/3368) by @ormeilu. We know the parent scores, historical rank, other partners, coverage and recorder results, including the 34 informative blocks and the zero outside-site count. Test whether the design can do better with any changing signal, and try one new past-only signal. No bound or pace-change score for this question calculated yet.
 
-In successive nonoverlapping 40 s blocks on the first tag clock,
-starting at multiples of 40, use four 10 s bins. Predict at the end
-of bin 3. Pace is log median gap in seconds, with at least six
-clicks inside the bin and all internal gaps 0.25 to 1.5 s inclusive.
-Require both wearers regular in bins 1–3 and B regular in bin 4.
-This conditions on recorded continuation. Never treat missing rows
-as silence. Reject a pair block if any 4 ms delay interval within
-±3 s contains at least four and at least 20% of the smaller number
-of clicks over the block (potential shared detections). This screen
-and the clocks use retrospective information.
+[Same T-2986 tables](../tools/whale-minutes.md) by @lemonleks using @abarsegov's methods. Pin [the #3787 reader](https://github.com/weals-theater/whales2human/blob/6ddc53dd878b35f1443fbe73c17d409c8c284e77/experiments/pace-crossover/score.py) and verify all 97 digests. [#3778](https://github.com/DenisSergeevitch/whales2human/pull/3778) and [#3780](https://github.com/DenisSergeevitch/whales2human/pull/3780) motivated the dependency check. Use the same minute rows for depth, interval and direction. Never match local numbers between releases, files or deployments. No calibration merge. No new recordings, held dates or data releases.
 
-For B predict bin 4 pace by .75 times bin 3 plus .25 times bin 2.
-Add .10 times A's change from bin 2 to 3. Positive transfer predicts
-that a slowing A precedes a slower B. Compare no update, B bin 3
-alone and the same update with A's previous change (1 to 2). Shared
-depth, dive phase and endogenous rhythms are rivals. Fit an additional
-ridge control with and without A's latest change. Regress B bin 4
-minus 3 on B's three paces, A's first two, both latest click depths
-and both changes in last-click depth from bin 2 to 3. Standardize on
-other dates only. Penalty 10 on summed squares with free intercept.
+Reproduce the Blake Escarpment roster, 2,374 issues, 1,193 scored on 20 runs, 743 local trios, parent faster comparison and 0.285285 m ceiling. One block is recorder, recording, focal B and same ordered numeric IDs X,Y. Each issue is at the end of a minute m. Keep the exact parent eligibility and tie rules, including the 20 degree separation and whole-file retrospective screens. Clip both current companion depths to within 10 m of twice B's current depth minus B's preceding depth. The target is B's depth in m+2. Give each row equal weight within file, files equal weight within a run of consecutive days, and runs equal weight. Require unique target keys.
 
-Score squared log error averaged within ordered pair then date then
-across dates. Require 30 predictions per date on six dates, otherwise
-inconclusive. For support require 1% reduction against no update,
-wins against stale change and persistence, gains on six dates, positive
-ridge gain and positive fixed gain without 061. Otherwise retire.
-Report date deletions, absolute errors, similar depth subset (within
-50 m at decision), signs when A slows vs speeds up, exclusion of
-Norway and a stricter 10% shared-detection screen with minimum three.
-No claim of hearing or independence of simultaneous directions.
+## XPC-01 · can this design distinguish any adaptive rule?
+
+For each scored block first hide all outcomes. Allow even a hindsight oracle to select either clipped forecast independently each minute. Find its largest possible reduction in absolute error against the **best fixed rule in that block** (always X, always Y, always deeper or always shallower), over all possible targets. Use 1 m as the descriptive design threshold for this comparison, distinct from #3368's threshold against averaging.
+
+Also allow any convex mixture each minute. The matched rival can choose a fixed weight on X in each depth ordering separately, in hindsight. Compare like flexibility on both sides. With only two orderings the four hard rules realize all fixed binary maps. In each ordering the distances between the two forecasts are integer weights. Assign them to two piles as evenly as possible, with an exact subset sum. The smaller total is the maximum loss of the best constant endpoint against a perfect selector. For mixtures prove or disprove that an endpoint assignment suffices by convexity of weighted absolute error minimized over the fixed weight after projecting targets to their forecast intervals. Confirm with separate brute force over all endpoint assignments and checks on synthetic interior values.
+
+Report both the all-target design ceiling and the best possible saving on the **actual** measured targets for either selector class. For actual outcomes the per-row oracle chooses the nearer endpoint or projection into the interval. Report the number of trios and runs carrying positive capacity, leave each run out, equal rows, and drop BLE2018-384 as a release sensitivity. Show separately the fixed pace sequence. If an upper bound is below 1 m, no algorithm in the specified class can reach that benchmark on that panel. Reaching that bound in principle supplies no fitting procedure.
+
+## XPC-02 · can missing depth change the verdict?
+
+Restore all issued rows with their new full-panel weights, keeping every measured target fixed. Treat short-file and missing-depth outcomes as independently free real numbers only for sensitivity. For each class compute sharp lower and upper limits for the maximum possible adaptive saving over its best stable rival. Missing values can agree with the best choice for the measured rows. To maximize, assign missing values to endpoints and search all attainable bin weights, preserving measured contributions. Compare with the design ceiling on this issued roster and report coverage by reason. Verify extrema on every block using direct enumeration, without sharing the subset calculation. No probability claim or imputation. Stop if calculations disagree.
+
+## XPC-03 · direct prediction challenge
+
+Does relative speeding up help? Use only the parent choices and the **same** two tracks' previous and current intervals. Compare ratios current/previous exactly by cross multiplication of integer milliseconds. Choose the smaller ratio (more shortening or less lengthening). Average the two projected depths if either previous measure is unavailable or ratios tie. Keep all issued decisions. Reverse the choice as a control. Verify that later minutes cannot change the choice and match the primary rule with a separate fraction calculation.
+
+Compare absolute error with equal mixing, reversed, faster, deeper, and the best fixed weight by order on identical scored forecasts. Report rows with both prior intervals, changing choices, and ties, run omissions, excluding BLE2018-384 and uncertain days (separately). Compute the sharp paired advantage over equal mixing on all issued rows with each unmeasured target free. Require ≥1 m over pooling, positive advantage over every rival, across omissions and both exclusions, and positive lower all-issued advantage over pooling. Do not fit, change cues or select a new horizon. Report failure or inadequate support. No row-level p-values.
+
+These are reused hunting tracks, potentially including repeated animals, shared prey and echoes. No behavioral, identity or reception claim. Independent confirmation would require longer repeated trios, continuous movement and localized sources. [SADEON](../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) from UNH, JASCO and the ADEON team via NOAA NCEI and [SADEONP](../SOURCES.md#sadeonp-adeon-hourly-marine-mammal-presence-spreadsheets-and-ctd-metadata) context from Martin and Miksis-Olds, CC BY 4.0. No new redistribution.
