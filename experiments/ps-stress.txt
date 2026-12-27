@@ -1,0 +1,14 @@
+no injection in 182 injected 42 mean >= 1 [29.0229210, 40.0000000] joint none
+levels verified with direct parent and separate least squares 10
+no injection in 186 injected 36 mean >= 1 [23.8796436, 40.0000000] joint [23.8796436, 40.0000000]
+levels verified with direct parent and separate least squares 10
+no injection in 241 injected 18 mean >= 1 none joint none
+levels verified with direct parent and separate least squares 6
+no injection in 244-245 injected 39 mean >= 1 [28.9830132, 40.0000000] joint [28.9830132, 40.0000000]
+levels verified with direct parent and separate least squares 10
+shift -1 changed injection flags 46 out of 224
+rotate -1 injected 45 mean >= 1 none joint none
+levels verified with direct parent and separate least squares 6
+shift 1 changed injection flags 46 out of 224
+rotate +1 injected 45 mean >= 1 none joint none
+levels verified with direct parent and separate least squares 6
