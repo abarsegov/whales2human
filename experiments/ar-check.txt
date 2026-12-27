@@ -1,0 +1,6 @@
+241 windows 503 H D +0.5837029 +0.5715561
+245 windows 181 H D +0.5112752 +0.5135785
+255 windows 259 H D +0.4085618 +0.4063873
+259 windows 178 H D +0.5787995 +0.5714011
+729 historical windows, 1121 repaired windows, 2242 own predictions verified
+equal pair H D H-D +0.5205849 +0.5157307 +0.0048541

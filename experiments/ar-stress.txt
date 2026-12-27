@@ -1,0 +1,17 @@
+events +0 ms precision 0.25
+windows 1121 H-D A-P O-P H-P H-A +0.0048541 +0.0014101 +0.0020388 -0.0163313 -0.0177415 A-P wins pairs/tags 3 5 joint False
+events +0 ms precision 4.0
+windows 1121 H-D A-P O-P H-P H-A +0.0048541 +0.0028874 +0.0018963 +0.0118795 +0.0089920 A-P wins pairs/tags 3 5 joint False
+right -15 s precision 1.0
+windows 1121 H-D A-P O-P H-P H-A +0.0048554 +0.0017719 +0.0019216 +0.0028769 +0.0011050 A-P wins pairs/tags 3 5 joint False
+right +15 s precision 1.0
+windows 1128 H-D A-P O-P H-P H-A +0.0028125 -0.0003840 -0.0005344 -0.0003591 +0.0000249 A-P wins pairs/tags 1 5 joint False
+events -1000 ms precision 1.0
+windows 1121 H-D A-P O-P H-P H-A +0.0043862 +0.0013666 +0.0016457 +0.0013769 +0.0000103 A-P wins pairs/tags 3 5 joint False
+events +1000 ms precision 1.0
+windows 1121 H-D A-P O-P H-P H-A +0.0040920 +0.0010825 +0.0012441 +0.0014194 +0.0003369 A-P wins pairs/tags 2 5 joint False
+original precision 1.0
+windows 1121 H-D A-P O-P H-P H-A +0.0035598 +0.0014629 +0.0018471 +0.0206577 +0.0191948 A-P wins pairs/tags 3 5 joint False
+dropped precision 1.0
+windows 948 H-D A-P O-P H-P H-A +0.0048072 +0.0016844 +0.0014156 +0.0020853 +0.0004009 A-P wins pairs/tags 3 5 joint False
+signs survive all challenges False
