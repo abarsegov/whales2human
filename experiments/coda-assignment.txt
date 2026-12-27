@@ -1,0 +1,20 @@
+GMT A B any_B absent_B ambiguous_B mutual 37 17 16 1 2 14
+relative A B any_B absent_B ambiguous_B mutual 37 17 16 1 2 14
+A 37 codes [('coda', 37)] notes [('other_text', 37)]
+A number positive and distinct 0 0
+A many positive and distinct 0 0
+B 17 codes [('coda', 17)] notes [('other_text', 17)]
+B number positive and distinct 0 0
+B many positive and distinct 0 0
+paired_A 14 codes [('coda', 14)] notes [('other_text', 14)]
+paired_A number positive and distinct 0 0
+paired_A many positive and distinct 0 0
+paired_B 14 codes [('coda', 14)] notes [('other_text', 14)]
+paired_B number positive and distinct 0 0
+paired_B many positive and distinct 0 0
+number paired positive and equal 0 0
+many paired positive and equal 0 0
+edges maximum_size solutions forced 17 16 1 16
+positive sizes [16] median range 0.10500 0.10500 ranks [(1, 1)]
+sw19_241a any ticks in candidate union 0 of 16
+sw19_241b any ticks in candidate union 0 of 16
