@@ -286,7 +286,7 @@ def forecast(t):
     print("Fair coin, planted hit, fractional deletions and history checks pass.")
 
 
-def partition(t, files, ij, cls, benefit, quota, trial):
+def partition(t, files, ij, cls, benefit, quota, trial, goal='sign'):
     # All affected edges are counted on each union, including induced ties.
     orders = [(0, 1, 4, 2, 3), (4, 0, 1, 2, 3), (0, 4, 1, 3, 2), (0, 1, 2, 4, 3)]
     precedence = np.argsort(orders[trial % 4])
@@ -295,16 +295,34 @@ def partition(t, files, ij, cls, benefit, quota, trial):
     priority = [0, 1, -1][(trial//4) % 3] * (degree[i]+degree[j])
     ties = np.random.default_rng(40204 + trial).random(len(i))
     order = np.lexsort((ties, priority, -benefit, precedence[cls]))
+    if goal == "blind":
+        order = np.lexsort((ties, priority, precedence[cls]))
+    elif goal == "pace":
+        # Switch between shared and class-specific product order.
+        size = np.sqrt(degree[i]*degree[j])
+        score = benefit * size**[0., -.5, .5][(trial//4) % 3]
+        if trial % 4 == 0:
+            order = np.lexsort((ties, -score))
+        elif trial % 4 == 1:
+            order = np.lexsort((ties, -score, cls >= 2))
+        elif trial % 4 == 2:
+            order = np.lexsort((ties, -score, precedence[cls]))
+        else:
+            order = np.lexsort((ties, -score, np.where(cls < 2, cls + 1, 0)))
+    check = goal == "pace" and trial < 12
     edges = defaultdict(dict)
+    products = defaultdict(dict)
     for a, b, k, g in zip(i.tolist(), j.tolist(), cls.tolist(), benefit.tolist()):
-        edges[a][b] = edges[b][a] = k if g >= 0 else -1
+        edges[a][b] = edges[b][a] = k if goal != "sign" or g >= 0 else -1
+        if check:
+            products[a][b] = products[b][a] = g
     remaining = quota.tolist()
     root = list(range(len(t.h)))
     members = [[k] for k in root]
     sources = [{file} for file in files]
     hours = t.h.tolist()
     for e in order.tolist():
-        if remaining[cls[e]] == 0 or benefit[e] < 0:
+        if remaining[cls[e]] == 0 or (goal == "sign" and benefit[e] < 0):
             continue
         a, b = root[i[e]], root[j[e]]
         if a == b or not sources[a].isdisjoint(sources[b]):
@@ -314,6 +332,8 @@ def partition(t, files, ij, cls, benefit, quota, trial):
             continue
         cross = [edges[v][w] for v in members[a] for w in members[b] if w in edges[v]]
         if -1 in cross:
+            continue
+        if check and sum(products[v].get(w, 0.) for v in members[a] for w in members[b]) < 0:
             continue
         after = [r-cross.count(k) for k, r in enumerate(remaining)]
         if min(after) < 0:
@@ -396,6 +416,80 @@ def graph(t, path):
         print("labels", len(set(labels)), "largest_group", np.bincount(labels).max(), "sha256", digest)
 
 
+def check_A(t, files, labels, quota):
+    # Enumerate A by walking each recorder in time and recompute all degrees.
+    groups = defaultdict(list)
+    for i, label in enumerate(labels):
+        groups[label].append(i)
+    for block in groups.values():
+        assert len(set(files[k] for k in block)) == len(block)
+        assert len(set(t.rec[k] for k in block)) == 1
+        assert np.ptp(t.h[block]) < 120
+    counts = np.zeros(5, int)
+    degree = np.zeros(len(labels), int)
+    residual = []
+    for order in t.rosters:
+        for ix, i in enumerate(order):
+            for j in order[ix+1:]:
+                if t.h[j] >= t.h[i] + 3.1:
+                    break
+                if t.h[j] < t.h[i] + .5:
+                    continue
+                gap = abs(t.sp[i]-t.sp[j])
+                if labels[i] == labels[j]:
+                    counts[sum(gap > e for e in EDGES)] += 1
+                if gap >= .15:
+                    degree[i] += 1
+                    degree[j] += 1
+                    if labels[i] != labels[j]:
+                        residual.append((i, j))
+    assert np.array_equal(counts, quota) and degree.sum() == 2*44857
+    first, second = np.array(residual).T
+    value = t.z[first]*t.z[second]
+    scale = (t.z[first]**2 + t.z[second]**2)/2
+    inv = 1/np.sqrt(degree[first]*degree[second])
+    return (value @ inv)/(scale @ inv)
+
+
+def continuous(t, path):
+    with gzip.open(path, "rt", encoding="utf8") as stream:
+        files = [r["file"] for r in csv.DictReader(stream)]
+    cls = t.cls(t.near)
+    near = np.bincount(cls)
+    far = t.hist(t.window(120, 720)).sum(0)
+    use = t.gap(t.near) >= .15
+    signal = np.zeros(len(cls))
+    a = t.A()
+    u, d = t.terms(a)
+    signal[use] = u
+    for name, proxy in zip(REFS, t.refs):
+        _, q = fractions(near, far, t.hist(proxy).sum(0))
+        quota = np.floor(near*q).astype(int)
+        print(name, "quota", *quota)
+        for goal, runs in [("blind", 8), ("pace", 24)]:
+            best = None
+            for trial in range(runs):
+                lab, missing = partition(t, files, t.near, cls, signal, quota, trial, goal)
+                same = lab[t.near[0]] == lab[t.near[1]]
+                assert np.array_equal(np.bincount(cls[same], minlength=5), quota-missing)
+                keep = ~same[use]
+                score = u[keep].sum()/d[keep].sum()
+                key = (missing.sum(), score)
+                if best is None or key < best[0]:
+                    best = key, trial, lab, missing, keep
+                if not missing.any() and (goal == "blind" or score <= 0):
+                    break
+            (_, score), trial, lab, missing, keep = best
+            verified = check_A(t, files, lab, quota-missing)
+            assert abs(score-verified) < 1e-11
+            num, den = t.terms(subset(a, keep))
+            print(goal, "trial", trial, "missing", *missing, "left", keep.sum())
+            print("fixed new_degrees removed_mass", f([score, num.sum()/den.sum(),
+                                                        d[~keep].sum()/d.sum()]))
+            digest = hashlib.sha256(lab.astype("<i8").tobytes()).hexdigest()
+            print("labels", len(set(lab)), "largest_group", np.bincount(lab).max(), "sha256", digest)
+
+
 if __name__ == "__main__":
     mode, path = sys.argv[1:]
     t = Trains(Path(path))
@@ -407,5 +501,7 @@ if __name__ == "__main__":
         forecast(t)
     elif mode == "graph":
         graph(t, Path(path))
+    elif mode == "continuous":
+        continuous(t, Path(path))
     else:
-        raise SystemExit("expected anchor, limits, forecast or graph")
+        raise SystemExit("expected anchor, limits, forecast, graph or continuous")

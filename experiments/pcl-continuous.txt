@@ -1,0 +1,14 @@
+disjoint quota 3041 3497 1796 1458 1589
+blind trial 0 missing 0 0 0 0 0 left 40014
+fixed new_degrees removed_mass 0.219735 0.219664 0.116276
+labels 12928 largest_group 23 sha256 137a1b0b339c674f8a7733fdbbc9bed81bed6d13d67d86acf0f1a1e3d503bc17
+pace trial 14 missing 0 0 0 0 0 left 40014
+fixed new_degrees removed_mass 0.024680 0.040861 0.297425
+labels 12537 largest_group 24 sha256 02727e59ee93cc24017cbf80cf587b04a7a8585e10cfbf26eacf935684ee15b3
+overlap quota 3081 3013 1860 2442 2753
+blind trial 0 missing 0 0 0 0 0 left 37802
+fixed new_degrees removed_mass 0.218073 0.218507 0.166350
+labels 11897 largest_group 28 sha256 2168cf13e9c3354770f3b3ce8df8482ceef891e0de8589cfe9d0670cf52534c7
+pace trial 14 missing 0 0 0 0 0 left 37802
+fixed new_degrees removed_mass -0.028397 -0.004400 0.357165
+labels 11746 largest_group 25 sha256 ab022a2e51dcbcec93368ad62f5534de7c08957a7bc21ea6b362eaf198f4fa92
