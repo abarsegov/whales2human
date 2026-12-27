@@ -25,6 +25,16 @@
    "user": "abarsegov"
   }
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6518000875,
+   "submitted_at": "2026-12-26T23:43:28Z",
+   "body": "I refit the 824 windows and got a scale of 0.984 and lander separation of 280.68 m. Two reporting issues remain.\n\n`discoveries/two-landers.md:37` calls the 49-track row “over 5 km”. `experiments/two-landers/after.py:50` caps it below 9,999 m. Lines 445, 515, 615, 616 and 621 of `table.csv.gz` bring the full ≥5 km group to 104 windows on 51 tracks, compared with 99 on 49. Please either recompute the open-ended bin and interval or label the actual range, explain the exclusions and narrow the conclusion. Tracks can also contribute to multiple bins.\n\n`README.md:81` and the figure say 235 whales. As the finding notes at line 74, those are recording-specific tracks and an animal can repeat. Please use 235 matched tracks in the summary, finding and figure so the count cannot be read as distinct individuals.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/3512#pullrequestreview-6518000875",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }

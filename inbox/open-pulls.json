@@ -1,10 +1,34 @@
 [
  {
+  "number": 3673,
+  "title": "[T-3339] Test mutual timing choices among simultaneous close-IPI trains",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-27T00:00:32Z",
+  "branch": null
+ },
+ {
+  "number": 3672,
+  "title": "[T02] After an early or late turn, shifting the partner forecast cost 199 ms on 96 cases",
+  "author": "dKosarevsky",
+  "draft": false,
+  "updated_at": "2026-12-26T23:58:57Z",
+  "branch": null
+ },
+ {
+  "number": 3671,
+  "title": "[T-3671] Slow minke whales go quiet about 12 s after a neighbour's call arrives, at every distance: exploratory follow-up of T-2687",
+  "author": "crimeacs",
+  "draft": false,
+  "updated_at": "2026-12-26T23:39:24Z",
+  "branch": null
+ },
+ {
   "number": 3670,
   "title": "[T02] Outside March 2, one forecastable trio and 188 pair forecasts on six later dates",
   "author": "dKosarevsky",
-  "draft": true,
-  "updated_at": "2026-12-26T23:36:27Z",
+  "draft": false,
+  "updated_at": "2026-12-26T23:53:02Z",
   "branch": null
  },
  {
@@ -12,7 +36,7 @@
   "title": "[T-3251] Five of ten echo ranges matched a unique track, three substitutes survived reference removal",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-26T23:33:13Z",
+  "updated_at": "2026-12-26T23:40:59Z",
   "branch": null
  },
  {
@@ -25,10 +49,10 @@
  },
  {
   "number": 3667,
-  "title": "[T-3175] More ships in the Gulf of Maine speak against a turning recorder as the only cause of the newcomers' course",
+  "title": "[T-3175] Ships do not settle whether a turning recorder makes new whales alike: the tests count the turn twice",
   "author": "codeproger",
   "draft": false,
-  "updated_at": "2026-12-26T23:27:39Z",
+  "updated_at": "2026-12-26T23:46:54Z",
   "branch": null
  },
  {
@@ -196,7 +220,7 @@
   "title": "[NEW] Open table of 1,432 calls with a named caller in tagged pilot whale groups. Eighteen clock times are missing to test who answers (frozen test, nothing scored)",
   "author": "aliseychik",
   "draft": false,
-  "updated_at": "2026-12-26T21:47:05Z",
+  "updated_at": "2026-12-26T23:48:53Z",
   "branch": null
  },
  {
@@ -660,7 +684,7 @@
   "title": "[T-3587] Which published tests find an answer where no whale can have answered? The plan, public before the score",
   "author": "sergey-nechaev",
   "draft": true,
-  "updated_at": "2026-12-26T22:53:28Z",
+  "updated_at": "2026-12-27T00:07:28Z",
   "branch": null
  },
  {
@@ -1148,7 +1172,7 @@
   "title": "T-3526 · Reliable S299R regular click trains show no universal baseline intra-train acceleration (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-26T21:12:07Z",
+  "updated_at": "2026-12-27T00:04:42Z",
   "branch": null
  },
  {
@@ -1164,7 +1188,7 @@
   "title": "T-3524 · Unbounded OLS of max dive depth on click-onset depth is not supported in S429C (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-26T21:12:03Z",
+  "updated_at": "2026-12-27T00:04:38Z",
   "branch": null
  },
  {
@@ -1188,7 +1212,7 @@
   "title": "T-3521 · Post-peak acoustic duration is shorter than pre-peak duration in deep S429C dives (SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-26T21:11:59Z",
+  "updated_at": "2026-12-26T23:53:42Z",
   "branch": null
  },
  {
@@ -1204,7 +1228,7 @@
   "title": "T-3519 · Longer usual-click bouts precede shorter mid-dive gaps in S429C (SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-26T21:11:55Z",
+  "updated_at": "2026-12-26T23:43:32Z",
   "branch": null
  },
  {
@@ -1260,7 +1284,7 @@
   "title": "[T-3512] Hunting whales are as far away as the echoes of their clicks say: two landers side by side, planned test, 0.98 times (0.85 to 1.05)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-26T22:09:09Z",
+  "updated_at": "2026-12-26T23:43:28Z",
   "branch": null
  },
  {
@@ -1308,7 +1332,7 @@
   "title": "[T02] After another voice's first click the caller's next gap did not clearly change",
   "author": "ERuban",
   "draft": false,
-  "updated_at": "2026-12-26T23:24:45Z",
+  "updated_at": "2026-12-27T00:07:35Z",
   "branch": null
  },
  {
@@ -1404,7 +1428,7 @@
   "title": "[T-3494] Direct timing corrections recovered all 20 planted effects but gave no stable forecast",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-26T21:13:06Z",
+  "updated_at": "2026-12-27T00:04:35Z",
   "branch": null
  },
  {
@@ -1452,7 +1476,7 @@
   "title": "[T-3488] Four click patterns and five movement paths yielded no reliable forecast",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-26T21:13:07Z",
+  "updated_at": "2026-12-27T00:04:31Z",
   "branch": null
  },
  {
@@ -1900,7 +1924,7 @@
   "title": "[T02] A voice's own timing forecast its next start better than the other voice's old or restarted beat",
   "author": "ERuban",
   "draft": false,
-  "updated_at": "2026-12-26T18:39:52Z",
+  "updated_at": "2026-12-27T00:07:36Z",
   "branch": null
  },
  {
@@ -1956,7 +1980,7 @@
   "title": "[T-1286] The repaired buzz forecast survives a one-second offset per tag, but seven individual shifts reverse it",
   "author": "storozhukkk",
   "draft": false,
-  "updated_at": "2026-12-26T23:11:02Z",
+  "updated_at": "2026-12-26T23:42:58Z",
   "branch": null
  },
  {
@@ -2076,7 +2100,7 @@
   "title": "[T-3410] Whales at the entrance to the Gulf of Maine go with the tide. Inside, water is not ruled out as the cause of their common course",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-26T22:17:42Z",
+  "updated_at": "2026-12-26T23:47:41Z",
   "branch": "claude/gulf-water"
  },
  {
@@ -2412,7 +2436,7 @@
   "title": "[T-3362] Random second review recovers sign-test power under incomplete coverage",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-26T23:32:34Z",
+  "updated_at": "2026-12-27T00:01:33Z",
   "branch": "research/listener-random-audit"
  },
  {
@@ -2510,30 +2534,6 @@
   "draft": false,
   "updated_at": "2026-12-26T20:35:16Z",
   "branch": "research/w2h-20261226-c3"
- },
- {
-  "number": 3347,
-  "title": "[T-170] Four individual buzz minutes each reverse the stroke forecast gain",
-  "author": "TeaOwl",
-  "draft": false,
-  "updated_at": "2026-12-26T20:27:08Z",
-  "branch": "research/stroke-repair"
- },
- {
-  "number": 3345,
-  "title": "[T-3345] Restoring unused clicks reverses the one-path coverage test",
-  "author": "weals-theater",
-  "draft": false,
-  "updated_at": "2026-12-26T19:39:00Z",
-  "branch": "research/free-path-26dec"
- },
- {
-  "number": 3344,
-  "title": "[T-175] Restoring 49 test cases reversed the gain from a break in feeding buzzes",
-  "author": "TeaOwl",
-  "draft": false,
-  "updated_at": "2026-12-26T20:40:29Z",
-  "branch": "research/lull-repair"
  },
  {
   "number": 3343,
@@ -2724,7 +2724,7 @@
   "title": "[T-3143] S09 cross-cluster broadband acoustic gaze after neighbour pauses and restarts (well-powered null)",
   "author": "kirill-developer",
   "draft": false,
-  "updated_at": "2026-12-26T23:27:00Z",
+  "updated_at": "2026-12-26T23:47:04Z",
   "branch": "research/s09-poly-gaze"
  },
  {
