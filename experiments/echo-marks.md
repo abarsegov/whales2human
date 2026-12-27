@@ -36,15 +36,16 @@ Recorded positions may duplicate the same physical event across receivers. The p
 
 ## Reproduce
 
-From this fork checkout, obtain the two derived CSVs from the pinned source commit in another checkout. No private audio or raw times are needed. Python 3.10+ standard library.
+From this fork checkout, obtain the two derived CSVs from the pinned source commit in a fresh directory. No private audio or raw times are needed. Python 3.10+ standard library.
 
 ```sh
-git clone --no-checkout https://github.com/crimeacs/whales2human.git echo-source
-git -C echo-source restore --source=9f4e97af7bda0bc955c764501a6263ffe5ed0035 --worktree -- experiments/echo-clicks/bahamas.csv experiments/echo-clicks/collections.csv
+mkdir echo-inputs
+curl -fL https://raw.githubusercontent.com/crimeacs/whales2human/9f4e97af7bda0bc955c764501a6263ffe5ed0035/experiments/echo-clicks/bahamas.csv -o echo-inputs/bahamas.csv
+curl -fL https://raw.githubusercontent.com/crimeacs/whales2human/9f4e97af7bda0bc955c764501a6263ffe5ed0035/experiments/echo-clicks/collections.csv -o echo-inputs/collections.csv
 python -I experiments/ecm_verify.py
-python -I experiments/echo_marks.py recount echo-source/experiments/echo-clicks
-python -I experiments/echo_marks.py next echo-source/experiments/echo-clicks
-python -I experiments/echo_marks.py stress echo-source/experiments/echo-clicks
+python -I experiments/echo_marks.py recount echo-inputs
+python -I experiments/echo_marks.py next echo-inputs
+python -I experiments/echo_marks.py stress echo-inputs
 ```
 
 The program checks both SHA-256 digests after line-ending normalization. In the output E, D and U stand for echo, direct and unknown. The tip column counts the fewest unknown positions that must be echoes to remove the advantage starting with none. None means impossible. The independent checker exhausts binary assignments on fixtures of up to four rows. All three outputs reproduced exactly from a clean export of [bd9eb0722](https://github.com/abarsegov/whales2human/commit/bd9eb072259a163e090bd850f6d0ca3e7c207775).
