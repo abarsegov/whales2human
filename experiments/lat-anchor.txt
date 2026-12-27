@@ -1,0 +1,9 @@
+rows 3933 groups 269 adjacencies 3664
+excluded [('off', 10), ('order', 623), ('role', 2872), ('tied', 21)]
+nominated 138 unique lines 276 dates 13 tags 17
+restriction [('incomplete_or_short', 1), ('linked', 23), ('overlap', 17), ('pass', 97)]
+primary retained 136 dates 13 tags 17
+  b=.30 forced 0 common cap 25031/64550 0.38777692 attained True
+restricted retained 97 dates 12 tags 15
+  b=.30 forced 0 common cap 25031/64550 0.38777692 attained True
+Pins, line disjointness, independent common limits and published benchmark passed.

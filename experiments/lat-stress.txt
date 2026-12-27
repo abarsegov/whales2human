@@ -1,0 +1,16 @@
+Grouped forced counts in order all/date/tag/pair. Cap is for one latency per tag.
+primary
+ margin 0 e 0 T 50 n 138 forced 5/2/1/0 tag cap 0.36653703 attained False dates 1 deletion 0..1 covers [2]
+ margin 2 e 1 T 50 n 135 forced 3/1/1/0 tag cap 0.38777692 attained True dates 1 deletion 0..1 covers [2]
+ margin 2 e 2 T 50 n 135 forced 1/1/1/0 tag cap 0.40961448 attained True dates 1 deletion 0..1 covers [2]
+ margin 5 e 1 T 50 n 132 forced 3/1/1/0 tag cap 0.38777692 attained True dates 1 deletion 0..1 covers [2]
+ margin 5 e 5 T 50 n 132 forced 1/1/1/0 tag cap 0.49727911 attained False dates 1 deletion 0..1 covers [3]
+ margin 1 e 1 T 100 n 136 forced 3/1/1/0 tag cap 0.45149243 attained False dates 1 deletion 0..1 covers [3]
+restricted
+ margin 0 e 0 T 50 n 97 forced 2/1/1/0 tag cap 0.36660564 attained True dates 1 deletion 0..1 covers [2]
+ margin 2 e 1 T 50 n 97 forced 1/1/1/0 tag cap 0.38777692 attained True dates 1 deletion 0..1 covers [2]
+ margin 2 e 2 T 50 n 97 forced 1/0/0/0 tag cap 0.55082049 attained True dates 0 deletion 0..0 covers []
+ margin 5 e 1 T 50 n 97 forced 1/1/1/0 tag cap 0.38777692 attained True dates 1 deletion 0..1 covers [2]
+ margin 5 e 5 T 50 n 97 forced 1/0/0/0 tag cap 0.59340595 attained True dates 0 deletion 0..0 covers []
+ margin 1 e 1 T 100 n 97 forced 1/0/0/0 tag cap 0.53263505 attained False dates 0 deletion 0..0 covers []
+Every group independently verified including endpoint equality.

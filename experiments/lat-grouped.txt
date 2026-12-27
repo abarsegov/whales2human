@@ -1,0 +1,13 @@
+primary n 136 e=1 ms, T=50 ms, b=1/2
+  all forced 3 incompatible 1/1 cap 25031/64550 0.38777692 attained True
+  date forced 1 incompatible 1/13 cap 25031/64550 0.38777692 attained True
+  tag forced 1 incompatible 1/17 cap 25031/64550 0.38777692 attained True
+    failing dates 1 leave-one-date 0..1 minimum covers [2]
+  pair forced 0 incompatible 0/136 cap 152074/283125 0.53712671 attained True
+restricted n 97 e=1 ms, T=50 ms, b=1/2
+  all forced 1 incompatible 1/1 cap 25031/64550 0.38777692 attained True
+  date forced 1 incompatible 1/12 cap 25031/64550 0.38777692 attained True
+  tag forced 1 incompatible 1/15 cap 25031/64550 0.38777692 attained True
+    failing dates 1 leave-one-date 0..1 minimum covers [2]
+  pair forced 0 incompatible 0/97 cap 152074/283125 0.53712671 attained True
+Independent endpoint counts, sharp caps and nested-group checks passed.
