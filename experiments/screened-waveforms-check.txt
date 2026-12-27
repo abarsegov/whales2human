@@ -1,0 +1,4 @@
+PU-04 replay verified on 10 lines
+exact copy closest off-diagonal, margin, passes 0.970695 0.011722 False
+noisy failures: rank margin median four-of-five polarity 0 100 0 0 0
+noisy margin range 0.000929 0.018669
