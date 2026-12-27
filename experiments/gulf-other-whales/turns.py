@@ -38,15 +38,17 @@ visit = np.cumsum(np.r_[True, (ear[1:] != ear[:-1]) | (np.diff(h) > 6)]) - 1
 real = [(W[a], W[b]) for a, b in two]
 x = both([p for p, g in zip(real, gap) if g < 90], [p for p, g in zip(real, gap) if g > 90])
 print(f"real whales: {len(two)} pairs, the two parts added {x[0]:+.2f} ({x[1]:+.2f} to {x[2]:+.2f})")
+print(f"middle size of a drift {np.median(abs(turn)):.2f}, root mean square {np.sqrt(np.mean(turn ** 2)):.2f} degrees a minute")
 for size in (0, 0.2, 0.4, 0.6, 0.9, 1.3):
     rng, got = np.random.default_rng(6), []
+    own = np.sqrt(max(1 - size ** 2 / np.mean(turn ** 2), 0))                # what was heard has the turn in it already (../turn-once)
     for i in range(200):
-        t = np.array([turn[rng.choice(p)] for p in pool]) + (rng.normal(size=visit.max() + 1) * size)[visit]
+        t = own * np.array([turn[rng.choice(p)] for p in pool]) + (rng.normal(size=visit.max() + 1) * size)[visit]
         U = [w | {"turn": v} for w, v in zip(W, t)]
         P = [(U[a], U[b]) for a, b in two]
         s = S.answer(*S.parts(P, S.stretches(P)), 10)[0]
         y = both([p for p, g in zip(P, gap) if g < 90], [p for p, g in zip(P, gap) if g > 90], 400, i)
         got.append((s, y[0], y[1] > 0, y[0] >= x[0]))
     g = np.array(got, float)
-    print(f"each visit turns by {size} degrees a minute: likeness {g[:, 0].mean():+.2f}, added {g[:, 1].mean():+.2f}, above 0 in {g[:, 2].mean():.1%}, as high as the real pairs in {g[:, 3].mean():.1%}; "
+    print(f"each visit turns by {size} degrees a minute, own part x{own:.2f}: likeness {g[:, 0].mean():+.2f}, added {g[:, 1].mean():+.2f}, above 0 in {g[:, 2].mean():.1%}, as high as the real pairs in {g[:, 3].mean():.1%}; "
           f"likeness and the sum both as high in {np.mean((g[:, 0] >= 0.23) & (g[:, 3] == 1)):.1%}", flush=True)
