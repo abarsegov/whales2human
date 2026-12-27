@@ -1,0 +1,24 @@
+issued 2825
+minute 0 n 2825 held by role [0, 0, 0, 0] unequal 0 max spread seconds 0
+minute 1 n 2825 held by role [0, 0, 0, 0] unequal 0 max spread seconds 0
+minute 3 n 1050 held by role [0, 0] unequal 0 max spread seconds 0
+minute 4 n 1050 held by role [0, 0] unequal 0 max spread seconds 0
+rate, changed inputs/own sign/vote/full/failed separation, gain on same measured rows
++0.0 0 0 0 0 0 gain=-0.00685988 wins=8/15 omit=[-0.00893266,-0.00288558]
+-0.2 0 0 0 0 0 gain=-0.00685988 wins=8/15 omit=[-0.00893266,-0.00288558]
++0.2 0 0 0 0 0 gain=-0.00685988 wins=8/15 omit=[-0.00893266,-0.00288558]
+-1.0 0 0 0 0 0 gain=-0.00685988 wins=8/15 omit=[-0.00893266,-0.00288558]
++1.0 0 0 0 0 0 gain=-0.00685988 wins=8/15 omit=[-0.00893266,-0.00288558]
+measured 1050
+minute 0 n 1050 held by role [0, 0, 0, 0] unequal 0 max spread seconds 0
+minute 1 n 1050 held by role [0, 0, 0, 0] unequal 0 max spread seconds 0
+minute 3 n 1050 held by role [0, 0] unequal 0 max spread seconds 0
+minute 4 n 1050 held by role [0, 0] unequal 0 max spread seconds 0
+rate, changed inputs/own sign/vote/full/failed separation, gain on same measured rows
++0.0 0 0 0 0 0 gain=-0.00685988 wins=8/15 omit=[-0.00893266,-0.00288558]
+-0.2 0 0 0 0 0 gain=-0.00685988 wins=8/15 omit=[-0.00893266,-0.00288558]
++0.2 0 0 0 0 0 gain=-0.00685988 wins=8/15 omit=[-0.00893266,-0.00288558]
+-1.0 0 0 0 0 0 gain=-0.00685988 wins=8/15 omit=[-0.00893266,-0.00288558]
++1.0 0 0 0 0 0 gain=-0.00685988 wins=8/15 omit=[-0.00893266,-0.00288558]
+all centers supported 1050 gain=-0.00685988 wins=8/15 omit=[-0.00893266,-0.00288558]
+PASS 98 digests, parent scores, common printed shifts, synthetic interpolation, unchanged targets
