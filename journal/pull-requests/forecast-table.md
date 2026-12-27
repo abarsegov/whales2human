@@ -1,5 +1,5 @@
 <!-- Title: [T-2331] What one hunting whale's clicks tell about another's next minutes: how deep, and hardly anything else (one rule for four behaviours) -->
-Builds on #2325 and contains its commits. Please review that first. #2272 and #2273 are merged. New here: `discoveries/neighbour-forecast.md` and `experiments/forecast/`.
+It builds on #2272, #2273 and #2325, which are merged. New here: `discoveries/neighbour-forecast.md` and `experiments/forecast/`.
 
 ## One claim
 
@@ -30,7 +30,7 @@ It adds one row to the README table and qualifies the pages on shared course and
 - **A trap:** whales heard 20 to 90 minutes earlier do help with the pace, +2.5% (1.2 to 3.8). It is the whale itself, heard before: +3.9% from the same bearing, -0.3% from the other side.
 - **Tried to break it:** the +1.4% for the depth is the whale's own movement. With its own speed up or down in the forecast 0.1% is left. With the usual depth at each distance taken out, one whale still tells +16.1% (2.7 to 28.4) of the depth. Without the heaviest day +22%, every forecast alike +21%, every day alike +35%.
 - **Counterexample:** the season 2019-2020 alone gives +19% (-7 to 41) for the depth.
-- **Weakest point:** 3,445 of the 3,447 depth forecasts come from Blake Escarpment. Only the last minutes were used, so a reaction within seconds or a rare one would not show.
+- **Weakest point:** 3,437 of the 3,439 depth forecasts come from Blake Escarpment. Only the last minutes were used, so a reaction within seconds or a rare one would not show.
 - **What would refute it:** a forecast fixed in advance that takes away more than a twentieth of the error with another whale's clicks, beside the whale's own last two minutes with its speed.
 - **Sources:** SADEON and S-AEON in SOURCES.md, no new audio.
 - **The hygiene check names three tables, and that is a false alarm.** `experiments/forecast/2017-2018.csv.gz`, `2018-2019.csv.gz` and `2019-2020.csv.gz` were made in this pull request. T-2576, merged since, took them from here and lists them as its external inputs, so the check sees a match.
