@@ -1,0 +1,30 @@
+{
+  "projected": {
+    "ref": "1d482c00fa5568b9cfb5f1be741b24d0df9d2324bbb978fae32d36a19f741042",
+    "seal": "b0d32b662c837aab1852f70c82b43eb394d7092c996cf22630dac478229cd496",
+    "lock": "475457f5d52c8c9406bc2ffd344d907920030b92dc109b191174fff3658384b1",
+    "proposed": "383b72bac0ea96d4a0d52b92853bb223881ca9c8753de5f4ea71b199563afa2e",
+    "forecast-lock": "bc034da27426f27e87cb22b2c72655d2d1562840e3a36a745b1244a4eae647d9",
+    "unique": 864,
+    "aliases": {
+      "Flip": 96
+    },
+    "seconds": 501.23499999998603,
+    "cpu": 62.28125,
+    "error": 1.5987211554602254e-14
+  },
+  "intact": {
+    "ref": "ebed24f0759873c9f09f7fa9318c71da4b4d751b508cfaab38df751d0663dc87",
+    "seal": "ff1d08be0054c0980321d1efdc3d33c058ae85e8e52f23c833878ddadd26384e",
+    "lock": "e4351239fd7e245b4262ecc3550ecf948628a9f4072a186f35b9d5573298410a",
+    "proposed": "18df1681c7d61b370c9d11ed300e7e6c5dd803c77021aac7d0becbdf3c743dd4",
+    "forecast-lock": "de750cab6276008ac9f20dbc5eeffbfbb56009088cd03c5ecc770ad03b541c48",
+    "unique": 864,
+    "aliases": {
+      "Flip": 96
+    },
+    "seconds": 501.64100000000326,
+    "cpu": 62.125,
+    "error": 1.509903313490213e-14
+  }
+}

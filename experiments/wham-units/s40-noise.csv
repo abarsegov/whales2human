@@ -1,0 +1,9 @@
+policy,arm,peaks,nonempty_views,prefix_draws,transfer_draws
+projected,H-G,2,2,0,0
+projected,HR-G,2,2,0,0
+projected,D-G,1831,96,0,0
+projected,P,0,0,0,0
+intact,H-G,3,3,0,0
+intact,HR-G,3,3,0,0
+intact,D-G,1860,96,0,0
+intact,P,0,0,0,0

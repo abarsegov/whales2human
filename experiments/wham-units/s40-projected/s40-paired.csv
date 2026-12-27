@@ -1,0 +1,41 @@
+arm,case,criterion,original,guarded,both,lost,gained,neither,net,lost_draws,gained_draws
+H-G,Binary,all_detected,20,24,20,0,4,0,4,,2 8 10 14
+H-G,M0,all_detected,13,16,13,0,3,8,3,,2 8 10
+H-G,M2,all_detected,9,13,9,0,4,11,4,,2 8 10 14
+H-G,Uniform,all_detected,2,3,2,0,1,21,1,,10
+H-G,Random,any_transfer,0,0,0,0,0,24,0,,
+H-G,Drift,any_transfer,0,0,0,0,0,24,0,,
+H-G,Wave,any_transfer,0,0,0,0,0,24,0,,
+H-G,Spin,any_transfer,0,0,0,0,0,24,0,,
+H-G,Noise,any_transfer,0,0,0,0,0,24,0,,
+H-G,Flip,any_transfer,0,0,0,0,0,24,0,,
+HR-G,Binary,all_detected,0,0,0,0,0,24,0,,
+HR-G,M0,all_detected,0,0,0,0,0,24,0,,
+HR-G,M2,all_detected,0,0,0,0,0,24,0,,
+HR-G,Uniform,all_detected,0,0,0,0,0,24,0,,
+HR-G,Random,any_transfer,0,0,0,0,0,24,0,,
+HR-G,Drift,any_transfer,0,0,0,0,0,24,0,,
+HR-G,Wave,any_transfer,0,0,0,0,0,24,0,,
+HR-G,Spin,any_transfer,0,0,0,0,0,24,0,,
+HR-G,Noise,any_transfer,0,0,0,0,0,24,0,,
+HR-G,Flip,any_transfer,2,2,1,1,1,21,0,14,8
+D-G,Binary,all_detected,2,2,2,0,0,22,0,,
+D-G,M0,all_detected,1,1,1,0,0,23,0,,
+D-G,M2,all_detected,0,0,0,0,0,24,0,,
+D-G,Uniform,all_detected,0,0,0,0,0,24,0,,
+D-G,Random,any_transfer,0,0,0,0,0,24,0,,
+D-G,Drift,any_transfer,0,0,0,0,0,24,0,,
+D-G,Wave,any_transfer,0,0,0,0,0,24,0,,
+D-G,Spin,any_transfer,0,0,0,0,0,24,0,,
+D-G,Noise,any_transfer,0,0,0,0,0,24,0,,
+D-G,Flip,any_transfer,0,0,0,0,0,24,0,,
+P,Binary,all_detected,20,24,20,0,4,0,4,,2 8 10 14
+P,M0,all_detected,20,24,20,0,4,0,4,,2 8 10 14
+P,M2,all_detected,20,24,20,0,4,0,4,,2 8 10 14
+P,Uniform,all_detected,20,24,20,0,4,0,4,,2 8 10 14
+P,Random,any_transfer,0,0,0,0,0,24,0,,
+P,Drift,any_transfer,0,0,0,0,0,24,0,,
+P,Wave,any_transfer,0,0,0,0,0,24,0,,
+P,Spin,any_transfer,0,0,0,0,0,24,0,,
+P,Noise,any_transfer,0,0,0,0,0,24,0,,
+P,Flip,any_transfer,0,0,0,0,0,24,0,,
