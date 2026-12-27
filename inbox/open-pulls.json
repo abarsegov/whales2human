@@ -1,26 +1,138 @@
 [
  {
-  "number": 3868,
-  "title": "[T-3603] Do chain endpoints still match after removing every disputed link?",
-  "author": "alitsvin",
+  "number": 3882,
+  "title": "[NEW] Can a bearing change mimic movement of a stationary BLE recorder?",
+  "author": "eugeneasib",
   "draft": true,
-  "updated_at": "2026-12-27T10:37:10Z",
+  "updated_at": "2026-12-27T11:07:52Z",
+  "branch": null
+ },
+ {
+  "number": 3881,
+  "title": "[T-3881] Moving and fixed bearings both recovered 10 of 12 hidden BLE continuations",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-27T11:07:46Z",
+  "branch": null
+ },
+ {
+  "number": 3880,
+  "title": "[T-3880] Following the peaks hid all 512 planted pauses during simulated crossings",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-27T11:04:59Z",
+  "branch": null
+ },
+ {
+  "number": 3879,
+  "title": "[T-3879] Joint assignment cuts substitutions from 28 to 7 on 176 shared BLE decisions",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-27T11:02:41Z",
+  "branch": null
+ },
+ {
+  "number": 3878,
+  "title": "[T-3878] A hidden Bahamas hydrophone gave a unique peak pair on one of 177 queries",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-27T10:59:49Z",
+  "branch": null
+ },
+ {
+  "number": 3877,
+  "title": "[T-3615] A backup six-mark history rescues two mixtures but both sides survive in only seven of nine",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-27T10:59:25Z",
+  "branch": null
+ },
+ {
+  "number": 3876,
+  "title": "[T-3876] The two names kept their sides across all 979 masked gaps in Mauritius",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-27T10:57:04Z",
+  "branch": null
+ },
+ {
+  "number": 3875,
+  "title": "[T-3875] A short filter recognizes 210 of 348 distorted echoes given the true pulse times",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-27T10:54:21Z",
+  "branch": null
+ },
+ {
+  "number": 3874,
+  "title": "[T02] Three pulse profiles also appear in two-event controls",
+  "author": "dKosarevsky",
+  "draft": false,
+  "updated_at": "2026-12-27T10:58:15Z",
+  "branch": null
+ },
+ {
+  "number": 3873,
+  "title": "[T-3873] Updating the delay map loses to a simple offset without minute 017",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-27T10:52:17Z",
+  "branch": null
+ },
+ {
+  "number": 3872,
+  "title": "[T-3872] A peak missed tolerance in 280 of 281 failed planted triples",
+  "author": "eugeneasib",
+  "draft": false,
+  "updated_at": "2026-12-27T10:50:15Z",
+  "branch": null
+ },
+ {
+  "number": 3871,
+  "title": "[T-3871] S09 next-click phase forecast — under-supported, no gain",
+  "author": "hey-dmitri",
+  "draft": false,
+  "updated_at": "2026-12-27T10:52:35Z",
+  "branch": null
+ },
+ {
+  "number": 3870,
+  "title": "[T-3870] Null bench: cutting repeats and then shuffling freely finds order in 34% of random studies",
+  "author": "lebedevilya",
+  "draft": false,
+  "updated_at": "2026-12-27T11:05:26Z",
+  "branch": null
+ },
+ {
+  "number": 3869,
+  "title": "[T-3869] A half-period wait beats the old rhythm after five hidden seconds plus a fractional period",
+  "author": "lwroo",
+  "draft": false,
+  "updated_at": "2026-12-27T11:01:54Z",
+  "branch": null
+ },
+ {
+  "number": 3868,
+  "title": "[T-3603] Three chains exceed the pairwise spacing cutoff after every disputed link is removed",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-27T10:39:52Z",
   "branch": null
  },
  {
   "number": 3867,
   "title": "[T02] Two streams fit 36 of 49 apparent multi-voice blocks, but five cross-tag comparisons require splitting labels",
   "author": "dKosarevsky",
-  "draft": true,
-  "updated_at": "2026-12-27T10:36:53Z",
+  "draft": false,
+  "updated_at": "2026-12-27T10:44:22Z",
   "branch": null
  },
  {
   "number": 3866,
-  "title": "[NEW] Can a spectral peak improve agreement with later Adriatic labels?",
+  "title": "[T-3866] One group of days supplies 50 of the 52.5 points gained by adding spectrum",
   "author": "eugeneasib",
-  "draft": true,
-  "updated_at": "2026-12-27T10:34:26Z",
+  "draft": false,
+  "updated_at": "2026-12-27T10:48:16Z",
   "branch": null
  },
  {
@@ -28,7 +140,7 @@
   "title": "[T-3865] The timing screen fires on 5,755 runs but none of 2,323 stably labelled runs",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-27T10:33:48Z",
+  "updated_at": "2026-12-27T10:45:58Z",
   "branch": null
  },
  {
@@ -36,7 +148,7 @@
   "title": "[T-3864] Four ways to handle repeated labels disagree on 27 of 11,041 Adriatic runs",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-27T10:29:55Z",
+  "updated_at": "2026-12-27T10:44:54Z",
   "branch": null
  },
  {
@@ -81,10 +193,10 @@
  },
  {
   "number": 3858,
-  "title": "[T-3858] Does motion make a click easier to miss?",
+  "title": "[T-3858] Vertical speed did not reliably flag two-beat gaps in click lists",
   "author": "EugenDeSavoyen",
-  "draft": true,
-  "updated_at": "2026-12-27T10:36:42Z",
+  "draft": false,
+  "updated_at": "2026-12-27T11:07:24Z",
   "branch": null
  },
  {
@@ -147,8 +259,8 @@
   "number": 3850,
   "title": "[T-3850] Can rounding at two peak filters change the one-minute result?",
   "author": "Serouce",
-  "draft": true,
-  "updated_at": "2026-12-27T10:24:43Z",
+  "draft": false,
+  "updated_at": "2026-12-27T10:51:31Z",
   "branch": null
  },
  {
@@ -276,7 +388,7 @@
   "title": "[T-3834] Two different whales minutes apart hunt at a like depth. A like course is likely, a like click pace is not shown (exploratory, reused recordings)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-27T09:19:26Z",
+  "updated_at": "2026-12-27T11:03:52Z",
   "branch": null
  },
  {
@@ -308,7 +420,7 @@
   "title": "[T-3830] Who clicks by night off Virginia? Its double click follows the temperature at the sea floor, and in summer it sounds on most nights",
   "author": "codeproger",
   "draft": true,
-  "updated_at": "2026-12-27T10:21:46Z",
+  "updated_at": "2026-12-27T11:06:45Z",
   "branch": null
  },
  {
@@ -681,10 +793,10 @@
  },
  {
   "number": 3783,
-  "title": "[T02] Matching gap order missed the next start by 2.63 s versus 2.39 s for timing alone",
+  "title": "[T02] Matching gap order missed the next marked start by 2.63 s versus 2.45 s for the training median",
   "author": "ivanbaluta",
   "draft": false,
-  "updated_at": "2026-12-27T10:10:45Z",
+  "updated_at": "2026-12-27T11:03:01Z",
   "branch": null
  },
  {
@@ -732,7 +844,7 @@
   "title": "[T-3465] One unjudgeable coda can leave three turn scores ambiguous",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-27T04:39:36Z",
+  "updated_at": "2026-12-27T10:45:57Z",
   "branch": null
  },
  {
@@ -1452,7 +1564,7 @@
   "title": "[T-1976] Correction: a recorder that turns must be counted once. At Cape Hatteras ships no longer make a turn unlikely",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-27T07:09:38Z",
+  "updated_at": "2026-12-27T10:45:23Z",
   "branch": null
  },
  {
@@ -1896,22 +2008,6 @@
   "branch": null
  },
  {
-  "number": 3631,
-  "title": "[T-38] Four uncertain pairs change how often simulated sixth-click forecasts succeed",
-  "author": "vicistomin",
-  "draft": false,
-  "updated_at": "2026-12-26T21:09:50Z",
-  "branch": null
- },
- {
-  "number": 3630,
-  "title": "T-3630: S429C consecutive deep-dive clicking duration shows a weak positive link hidden by short-series bias; frozen zero-centered test did not pass (NOT_SUPPORTED)",
-  "author": "kviz781",
-  "draft": false,
-  "updated_at": "2026-12-26T21:17:28Z",
-  "branch": null
- },
- {
   "number": 3629,
   "title": "T-3629 · Within-whale maximum dive depth does not predict dive click count in S429C (NOT_SUPPORTED)",
   "author": "kviz781",
@@ -1920,99 +2016,11 @@
   "branch": null
  },
  {
-  "number": 3627,
-  "title": "T-3627 · Cross-ocean coda click count vs relative duration variability trends positive but misses 0.01 gate (NOT_SUPPORTED)",
-  "author": "kviz781",
-  "draft": false,
-  "updated_at": "2026-12-27T08:17:25Z",
-  "branch": null
- },
- {
-  "number": 3626,
-  "title": "[T-3626] Starting simulated drift at the slow click cuts positive intervals from 253 to 108 in 300 trials",
-  "author": "Serouce",
-  "draft": false,
-  "updated_at": "2026-12-27T07:57:20Z",
-  "branch": null
- },
- {
-  "number": 3625,
-  "title": "[T-2251] Earlier codas alone leave no isolated roll comparison on six dates",
-  "author": "TeaOwl",
-  "draft": false,
-  "updated_at": "2026-12-26T21:56:32Z",
-  "branch": null
- },
- {
-  "number": 3624,
-  "title": "T-3624 · Fluke-stroke rate does not predict click pace in deep reliable S299R trains (NOT_SUPPORTED)",
-  "author": "kviz781",
-  "draft": false,
-  "updated_at": "2026-12-27T07:44:46Z",
-  "branch": null
- },
- {
-  "number": 3623,
-  "title": "T-3623 · Within-buzz duration vs body acceleration in S299R collapses in deep buzzes (NOT_SUPPORTED)",
-  "author": "kviz781",
-  "draft": false,
-  "updated_at": "2026-12-27T07:45:22Z",
-  "branch": null
- },
- {
-  "number": 3622,
-  "title": "[T-3622] Even click spacing lost to recent speed in 29 cases with three or more intervening clicks",
-  "author": "loglapa",
-  "draft": false,
-  "updated_at": "2026-12-27T10:23:38Z",
-  "branch": null
- },
- {
-  "number": 3621,
-  "title": "T-3621 · Acoustic dive duration does not predict subsequent inter-dive recovery gap in S429C (NOT_SUPPORTED)",
-  "author": "kviz781",
-  "draft": false,
-  "updated_at": "2026-12-26T21:12:26Z",
-  "branch": null
- },
- {
-  "number": 3620,
-  "title": "[T-3620] Which BLE decisions change under the two November spacing estimates?",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-27T08:49:16Z",
-  "branch": null
- },
- {
   "number": 3619,
   "title": "T-3619 · Mid-dive 5-20s click-list gaps in S429C fail recording-day clustering for deeper-than-mean depth (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
   "updated_at": "2026-12-27T08:21:34Z",
-  "branch": null
- },
- {
-  "number": 3618,
-  "title": "[T-3618] Elevation predicted the delay gap, but all 53 joint passes included echo flags",
-  "author": "alitsvin",
-  "draft": false,
-  "updated_at": "2026-12-26T20:41:35Z",
-  "branch": null
- },
- {
-  "number": 3617,
-  "title": "[T-3617] Does the November shift survive changing the calibration model?",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-27T08:49:02Z",
-  "branch": null
- },
- {
-  "number": 3616,
-  "title": "[T-3616] Marking error on top of a fixed percentage can reach our 4-click score, but puts the scatter in the wrong gaps",
-  "author": "lebedevilya",
-  "draft": false,
-  "updated_at": "2026-12-27T08:02:38Z",
   "branch": null
  },
  {
@@ -2028,7 +2036,7 @@
   "title": "[T-3587] Which published tests find an answer where no whale can have answered? The plan, public before the score",
   "author": "sergey-nechaev",
   "draft": true,
-  "updated_at": "2026-12-27T10:37:17Z",
+  "updated_at": "2026-12-27T11:01:20Z",
   "branch": null
  },
  {
@@ -2204,7 +2212,7 @@
   "title": "[T-3412] Sperm whale pulse spacing agrees across direct and surface-reflected paths in two oceans (129/154 Atlantic, 43/50 Pacific)",
   "author": "rskvazh",
   "draft": false,
-  "updated_at": "2026-12-26T21:16:35Z",
+  "updated_at": "2026-12-27T11:02:51Z",
   "branch": null
  },
  {
@@ -2260,7 +2268,7 @@
   "title": "[T-3356] Do whales at the entrance to the Gulf of Maine go with the tide or against it?",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-27T10:21:55Z",
+  "updated_at": "2026-12-27T10:54:41Z",
   "branch": "research/tide-north"
  },
  {
