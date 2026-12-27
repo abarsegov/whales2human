@@ -29,7 +29,7 @@ Water carries all whales alike. That is the oldest objection to every "whales sw
 | 2023 | 2,123 | 278° | ± 28 | 327° | **49°** |
 | 2024 | 1,436 | 211° | ± 50 | 233° | 21° |
 
-Mean cosine +0.85. The limit was +0.80, which three norths at random reach in 2.5%. **The verdict hangs on the tide one takes:** the same model read at the recorder itself gives +0.76, below the limit, and a second model +0.92 and +0.96. None is near "against".
+Mean cosine +0.85. The limit was +0.80, which three norths at random reach in 2.5%. **The verdict hangs on the tide one takes:** the same model read at the recorder itself gives +0.76, below the limit, and a second model +0.92 and +0.96. None is near "against". **With the tide that buoy N01 measured in that channel it is +0.97 by our program, and +0.94 by that of @sergey-nechaev, who [brought it](https://github.com/DenisSergeevitch/whales2human/pull/3410#issuecomment-8108385398).** No vote, after the score.
 
 **@lemonleks asked the same at the same time** in [#3356](https://github.com/DenisSergeevitch/whales2human/pull/3356), with an older plan (11:04 UTC), other tracks, another rule and the same answer. They had used our table of the tide. With true axes their answer stays "with the tide", 24 degrees off on average, and as with us 2023 fits worst. The ships are the same, so for north the two are one measurement. Two of the three norths stood in their public branch 16 minutes before our plan. We had not seen it, and only our word stands for this.
 

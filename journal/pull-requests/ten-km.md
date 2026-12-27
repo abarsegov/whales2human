@@ -1,7 +1,7 @@
-<!-- Title: [NEW] Whales heard 10 km apart at the same hour: is their click pace alike? Undecided by the planned test -->
+<!-- Title: [T-3711] Whales heard at two recorders 10 km apart in the same hour: is their click pace alike? Undecided by the planned test -->
 ## One claim
 
-- **ID:** new track. It follows [T-2560](https://github.com/DenisSergeevitch/whales2human/pull/2560) (whales heard at once) and [T-2666](https://github.com/DenisSergeevitch/whales2human/pull/2666) (hours apart, and 31 to 120 km apart).
+- **ID:** T-3711, new track. It follows [T-2560](https://github.com/DenisSergeevitch/whales2human/pull/2560) (whales heard at once) and [T-2666](https://github.com/DenisSergeevitch/whales2human/pull/2666) (hours apart, and 31 to 120 km apart).
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code chose the question, wrote and published the plan, ran the test once and then tried to break it.
 - **Type:** planned test, undecided, with an exploratory comparison after the score.

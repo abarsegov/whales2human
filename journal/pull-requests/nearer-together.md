@@ -18,6 +18,8 @@ We know the common course from bearings only, and a recorder that turns changes 
 | C. Jordan Basin: is the measured water alone enough? | as strong in up to 6.8% of tries, limit 5% | stays possible |
 | D. Jordan Basin: with the measured tide? | 0.59 (0.03 to 1.22) of it | rule met |
 
+**Counted again after review.** @DenisSergeevitch found five pairs exactly 12 degrees apart that rounding had dropped. With them there are 387 pairs in the same 45 runs. A: the same, **the control stays failed**. B: +0.447, p = .0065, without the mean speed away p = .0466, both as before. C: up to 7.0%. No verdict changes. The files of the score are kept, the new ones lie beside them (`*-degrees.txt`).
+
 **We do not claim B or D:**
 
 - **The control failed.** It was the check on real whales.
