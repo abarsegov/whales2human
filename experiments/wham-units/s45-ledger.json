@@ -1,0 +1,11 @@
+{
+  "seal": "cb62cd3aa7bf7f6d52ab3d928b02c23b1e3a0854e7352702073816b7062aead3",
+  "files": {
+    "s45-pairs.csv": "abb5c00e39dfd6edc1fd2871e60f861d7af46d319aae2563e8e496cd4e1ba81c",
+    "s45-effects.csv": "c6dc6de58343164e16b3d4f38f6137c0ae84700b8b3e6beba817689d39fc6f1f",
+    "s45-regression.csv": "6d08f2f6070e082e04ec39141b0dbaabef37f550dfdb2b496874b941a3fd01e0",
+    "s45-predictions.csv": "abec57f317b3c8d970befd7e424d53d8a81aff9e6f3c6043f345c1c2a2d831b6",
+    "s45-decisions.json": "febb5fa45402c7dcb2c36fc0597c675ec7343b2de4ab80e1a05c2c294fe5c201"
+  },
+  "cpu": 1.78125
+}
