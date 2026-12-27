@@ -1,0 +1,4 @@
+verified_navigation_arrays 2 snapshot_matches 139
+ordinary 3109 2383 max_shift_m 0.8420 max_error_us 1570.2845 unchanged False retimed False
+zero- 1661 2632 max_shift_m 1.1728 max_error_us 1230.2770 unchanged False retimed True
+zero- 2411 1511 max_shift_m 0.1137 max_error_us 1011.0356 unchanged False retimed True
