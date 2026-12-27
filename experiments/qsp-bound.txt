@@ -1,0 +1,8 @@
+calls 497, double 102, wear 73, cover 14, shallow 103, gap 193
+retained 12 (31 March 1, 1 April 11), listener phase zero matches 0
+listener samples by successive gates, summed over cues (not independent)
+date cues depth_gap speed away quiet largest_quiet largest_packing
+2015-03-31 1 185 135 0 0 0 0
+eight ruled out True
+2015-04-01 11 8257 3440 0 0 0 0
+eight ruled out True

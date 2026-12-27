@@ -1,0 +1,7 @@
+calls 497, double 102, wear 73, cover 14, shallow 103, gap 193
+retained 12 (31 March 1, 1 April 11), listener phase zero matches 0
+across all cues by phase 0..9 0 0 0 0 0 0 0 0 0 0
+2015-03-31 best per cue 0 number of cues 1
+2015-04-01 best per cue 0 number of cues 11
+any hit False any eight False
+all integer static sets independently verified
