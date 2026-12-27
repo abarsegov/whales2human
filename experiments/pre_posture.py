@@ -220,7 +220,7 @@ def main(ref, data, more):
     good = True
     for lag, panel in panels.items():
         print("clock", lag)
-        results = evaluate(reader, panel, lag == 0)
+        results = evaluate(reader, panel)
         full = results.get("full", {})
         n = len({"repeated" if k in reader["FORK"] else k for k in full})
         good &= combine("full", full) and n >= 2
