@@ -28,7 +28,7 @@ def identity(r):
     if text.lower() in ("", "na", "nan", "none"):
         return None
     n = float(text)
-    return n if np.isfinite(n) and n != 9999 else None
+    return n if np.isfinite(n) and n not in (0, 9999) else None
 
 
 def pairs(calls_file, links_file, t):
@@ -67,6 +67,7 @@ def pairs(calls_file, links_file, t):
             strict.append((a, b))
         else:
             count["different_ID"] += 1
+    print("IDN zero is unavailable. No caller check for those rows.")
     print("B records", len(window), "A credited", len(found), "matching known ID", len(strict))
     print("breakdown", sorted(count.items()))
     return found, strict

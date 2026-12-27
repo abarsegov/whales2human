@@ -1,6 +1,7 @@
 tick derived, crossing offset (s) 2 recent ends 25 all non-focal
+IDN zero is unavailable. No caller check for those rows.
 B records 25 A credited 7 matching known ID 0
-breakdown [('different_ID', 7), ('excluded_link', 2), ('no_A_credit', 15), ('unlinked', 1)]
+breakdown [('excluded_link', 2), ('missing_ID', 7), ('no_A_credit', 15), ('unlinked', 1)]
 A then B: + meets guard, - below guard, ? unresolved
 credited first first last +- ++ joint [('++', 2), ('+-', 3), ('?+', 2)]
 credited early first last +- ++ joint [('++', 2), ('+-', 3), ('?+', 1), ('?-', 1)]
