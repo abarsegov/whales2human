@@ -1,0 +1,7 @@
+partition edges observed expected excess under original block margins
+by_cutoff 479 367 205.221466 161.778534
+eligible 2075 865 767.964068 97.035932
+unknown_date 113 46 42.667666 3.332334
+total 2667 1278 1015.853200 262.146800
+eligible edges plus scored block ends 2075 200 2275
+PASS assignment to the original catalogue and forecast denominators
