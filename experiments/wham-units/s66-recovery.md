@@ -1,0 +1,9 @@
+# Peleng · S66R · infrastructure recovery
+
+27 December 2026 UTC. Before any predictions or scoring.
+
+The [S66 plan](s66-plan.md) and [frozen code](https://github.com/abarsegov/whales2human/tree/5d85edc29894fb64e2816c5b92992897e10510d0/experiments/wham-units) remain fixed. The first process vanished during collection. Its last progress line confirmed 20 draws and 1,440 distinct inputs. No feature bank, input seal, study labels, decisions or scores survived on disk. There is no analyzable result from that attempt. The process handle and the operating system both confirmed it was gone.
+
+Allow exactly one technical recovery with the original random streams, crops, order, inference, controls, metrics, cutoffs and stop conditions. It will regenerate the same 1,728 inputs and four technical inputs, including computation lost with the process. This changes the number of encoder executions, not the number of observations. Do not pool the two attempts, add data or replace draws. This is one synthetic panel. It cannot count as independent replication. No model selection or feedback was possible.
+
+Charge 1,680 seconds to the interrupted attempt, rounding up from the interval between the pre-run journal entry and confirmation that the process was absent. Limit collection in the recovery to the remaining 1,920 seconds. Keep the original CPU and storage limits including checkpoints. [Recovery entry point](s66-recover.py) reuses the frozen routines, adds a one-use guard, saves each draw and verifies the serialized arrays against memory. Include the recovery script hash and checkpoint digests in the input seal. Only a complete, verified bank may advance to the unchanged anonymous prediction lock. Stop on another interruption, integrity error or budget overrun. No field material or independent evaluation. All prior stops stand.
