@@ -347,3 +347,79 @@ def scores():
 
 if __name__ == "__main__" and sys.argv[1] == "scores":
     scores()
+
+
+def fixtures():
+    toy = np.full((4, 30), np.nan)
+    toy[0, :2] = (179, -179)
+    toy[1, 3:5] = (159, 161)
+    toy[2] = -170
+    toy[3, :2] = (0, 180)
+    bp, bn, mid, _ = directions(toy, C, 0)
+    assert R.check(toy, bp, bn, mid)
+    assert abs(F.turn(mid[0] - 180)) < 1e-10
+    assert np.isclose(bp[1, 5], 160) and np.isclose(bn[1, 2], 160)
+    assert np.isclose(bp[3, 2], 0)
+    assert np.isclose(abs(F.turn(mid[0] - mid[1])), 20)
+    assert apart(mid[0] - mid[1], True) and not apart(mid[0] - mid[2], True)
+    assert np.isclose(np.cos(np.radians(bp[0, 2] - bn[1, 2])), 0.9396926207859084)
+    ordinary = directions(toy, A, 0)
+    assert np.isclose(np.cos(np.radians(ordinary[0][0, 2] - bn[1, 2])), -0.9396926207859084)
+    assert mid[2] == -170 and np.all(bp[2, 1:] == -170) and np.all(bn[2, :-1] == -170)
+    print("seam, finite pair, repeated direction, antipodes, projection and threshold passed")
+
+
+def common(x, y):
+    pair = []
+    for z, idx in zip((x, y), overlap(x, y)):
+        d = subset(z, idx)
+        group = defaultdict(list)
+        for k, target in enumerate(zip(d["name"], d["whale"], d["minute"])):
+            group[target].append(k)
+        for rows in group.values():
+            d["share"][rows] = 1 / len(rows)
+            d["group"][rows] = d["another"][rows].mean()
+        pair.append(d)
+    for col in ("name", "rec", "whale", "minute", "j", "share", "y", "own"):
+        np.testing.assert_array_equal(pair[0][col], pair[1][col])
+    return pair
+
+
+def compare(x, y, col):
+    (a, left), (b, right) = [value(*u, col) for u in (x, y)]
+    d, ci, leave = paired(left, right)
+    print(LABELS[col], a[2], b[2], triple(a), triple(b),
+          f"change {d:+.5f} [{ci[0]:+.5f}, {ci[1]:+.5f}]",
+          f"omit_day {leave.min():+.5f} {leave.max():+.5f}")
+
+
+def checks():
+    fixtures()
+    for kind in KINDS:
+        print(kind)
+        for shared in (False, True):
+            tr, te = ([cases(kind, split, m, shared=shared) for m in (A, C)] for split in (DEV, TEST))
+            if not shared:
+                comp = [(t, predict(r, t)) for r, t in zip(tr, te)]
+                print("native main and added")
+                for col in (0, 6):
+                    compare(*comp, col)
+                same_train, same_test = common(*tr), common(*te)
+                print("common links development", len(same_train[0]["y"]), "held", len(same_test[0]["y"]))
+                comp = [(t, predict(r, t)) for r, t in zip(same_train, same_test)]
+                for col in (0, 6):
+                    compare(*comp, col)
+            comp = [(t, predict(r, t)) for r, t in zip(tr, te)]
+            print("controls", "keyed" if shared else "native", "different sources on common links")
+            for d1, d2 in (tr, te):
+                i, j = overlap(d1, d2)
+                print(len(i), "hour", (d1["h"][i] != d2["h"][j]).sum(),
+                      "far", (d1["f"][i] != d2["f"][j]).sum())
+                if shared:
+                    assert np.array_equal(d1["f"][i], d2["f"][j])
+            for col in (4, 5):
+                compare(*comp, col)
+
+
+if __name__ == "__main__" and sys.argv[1] == "checks":
+    checks()
