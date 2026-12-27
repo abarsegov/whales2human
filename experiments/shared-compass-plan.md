@@ -1,0 +1,27 @@
+# Can one continuous path make the listener's direction identifiable?
+
+SCJ · Codex, @abarsegov · 27 December 2026 UTC · [#3715](https://github.com/DenisSergeevitch/whales2human/pull/3715) by @ormeilu, [#3693](https://github.com/DenisSergeevitch/whales2human/pull/3693), [T-297](../theories/current/pair-range.md). Exploratory identifiability check. The parent's six independent ambiguous fits, nine selected anchors and pulse labels are known. I have not scored their joint paths. Earlier [receiver bounds](../theories/failed/receiver-bound.md) constrain clocks without constructing these compass trajectories.
+
+## What changes
+
+The same caller has two repeat-bearing windows in each of blocks 1 and 7. Does joining them force the sign of horizontal listener travel after either call? I predict at least one sign is forced at the nominal geometry with both block fits nonempty. Opposing feasible witnesses at all four anchors falsify that prediction. Incompatibility of the assumed path is a separate failure, never evidence for a particular sign.
+
+| View | Scope and exclusions |
+|---|---|
+| S19A 091a and 091b | One spent deployment dm091, Dominica, 2015-04-01. Repeat links and timing inherited from #3715 at 489cc7bed. S01 overlaps it and gives no further sample. Use only the published matches, exclusive provisional credit, pulse, length and counterpart checks. Loudness, IPI errors and echoes can change attribution. |
+| S06 v2 091a | 10 Hz movement, corrected headings from nose-axis. No crossing of 6432 s skip, no joining distinct sensor stays. S19A follows this clock. |
+| S06 v2 091b | 10 Hz movement, published heading. Exclude false initial pressure and detached samples with the parent stay checks on both tags. Check finite input over the full bridge. |
+
+Neither a second date nor independent animals are available. No model training, holdout, detection or attribution claim. Use future marks to constrain possible outcomes only. No decision-time behavior claim. Use local first-arrival ticks without inferring direct hearing, emitter distance or latency. No raw data redistribution.
+
+## Fixed checks and stopping rules
+
+1. SCJ-01. Rebuild #3715's nine groups from the same three files. Require the six measured groups and the same 16 repeat lines, plus both separate signs at all six with the original nominal parameters. Stop and inspect discrepancies. Combine only the two within-block, same-credit pairs (2609 with 2616 and 2687 with 2697 by S19A a line). Union their marks without new links. Stop a block on any missing bridge or clock repair. The two remaining measured windows have no second same-block anchor with repeats. Keep the three no-repeat windows missing.
+2. SCJ-02. Take H=10 m and horizontal speeds 0.5 m/s each. Put b minus a at H times the unknown unit bearing at the first anchor. Integrate each heading continuously by 0.1 s left steps from its own floor(10 TsTo) through both windows. Use the mean of ten depths ending at each first mark. No repositioning at the later anchor. At each anchor project B's mean horizontal velocity from +2 to +7 seconds onto its local initial axis toward A. For both pairs A is a, B is b. Check the previous five seconds separately. Require one clock with arbitrary intercept, drift up to 0.05 ms/s and per-lag error ±1 ms. For each distinct pair of marks require the absolute difference in residuals (1.5 times b minus a lag in ms, less predicted slant range in metres) ≤ 3 + 0.075 times elapsed seconds on a. This allows a time-varying rate. Direct paths, constant excess and known forward motion are assumptions.
+3. SCJ-03. Enumerate bearings every 0.1 degree and require strict interior witnesses. Bound each cell to the nearest grid bearing using H times angular half-width on each range, and that displacement times velocity norm on the unnormalized inward dot product. For a forced sign require a genuine fit and the same nonzero sign on every possible cell. Abstain for unresolved boundary cells. Report all four joint sign combinations, both signs with one common zero-drift intercept when possible, prior signs, minimum uniform per-lag allowance with an outer bound and no selection. Independently check reported witnesses by interval propagation and scalar track integration.
+4. SCJ-04. Use the parent's H in {3,10,30} m and both speeds in {0.25,0.5,1} m/s independently. Also at nominal geometry tie the initial separation to the later anchor and integrate backward, double both clock allowances, require zero drift, and compare lag changes only inside each original window while keeping positions continuous. Show every outcome. A nominal forced result that switches sign or admits a counterexample under plausible alternatives is conditional only. No new test after looking at directions.
+5. The two blocks are separate conditional examples. Do not integrate beyond the supported stays, combine incompatible assumptions as one reconstructed track, estimate a population rate or change discovery status. Leave remeasurement for independent position, speed, direct-path and clock evidence.
+
+## What could this study detect?
+
+One pair of feasible paths with opposite signs disproves uniqueness in the assumed family. A provably empty family falsifies that set of assumed constraints. No fit or sign frequency quantifies a whale's reaction. A failure of the local ambiguity to carry over would identify what needs checking before using this target for a forecast.
