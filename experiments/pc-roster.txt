@@ -1,0 +1,6 @@
+S02 rows 24237 exclusions {'count': 4774, 'gap': 54, 'no_date': 36} coarse days 21 dated nonnumeric IDs 3077
+all n 19373 dates 243 locations 23 years 25 nonnumeric 2441 duplicate gap lists within date 100
+all sizes {4: 3442, 5: 7004, 6: 3142, 7: 2359, 8: 2047, 9: 926, 10: 453}
+primary n 17954 dates 222 locations 17 years 24 nonnumeric 2441 duplicate gap lists within date 6
+primary sizes {4: 3013, 5: 6571, 6: 2830, 7: 2194, 8: 1993, 9: 913, 10: 440}
+S01 training 4541 dates 83
