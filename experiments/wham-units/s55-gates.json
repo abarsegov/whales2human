@@ -1,0 +1,131 @@
+{
+  "valid": true,
+  "ceiling": 24,
+  "totals": {
+    "H": {
+      "Gap": {
+        "binary": 24,
+        "phasebits": 24,
+        "uniform": 24,
+        "oscillator": 6,
+        "offgrid": 13,
+        "shuffle": 24,
+        "noise": 24,
+        "strict": 3,
+        "paired": 23
+      },
+      "Signs": {
+        "binary": 23,
+        "phasebits": 0,
+        "uniform": 24,
+        "oscillator": 24,
+        "offgrid": 17,
+        "shuffle": 24,
+        "noise": 24,
+        "strict": 0,
+        "paired": 23
+      },
+      "Order": {
+        "binary": 24,
+        "phasebits": 24,
+        "uniform": 24,
+        "oscillator": 24,
+        "offgrid": 13,
+        "shuffle": 24,
+        "noise": 24,
+        "strict": 13,
+        "paired": 23
+      }
+    },
+    "A": {
+      "Gap": {
+        "binary": 24,
+        "phasebits": 24,
+        "uniform": 24,
+        "oscillator": 6,
+        "offgrid": 8,
+        "shuffle": 24,
+        "noise": 24,
+        "strict": 2,
+        "paired": 20
+      },
+      "Signs": {
+        "binary": 23,
+        "phasebits": 0,
+        "uniform": 24,
+        "oscillator": 24,
+        "offgrid": 12,
+        "shuffle": 24,
+        "noise": 24,
+        "strict": 0,
+        "paired": 20
+      },
+      "Order": {
+        "binary": 23,
+        "phasebits": 21,
+        "uniform": 24,
+        "oscillator": 19,
+        "offgrid": 8,
+        "shuffle": 24,
+        "noise": 24,
+        "strict": 6,
+        "paired": 20
+      }
+    },
+    "Exact": {
+      "Gap": {
+        "binary": 24,
+        "phasebits": 24,
+        "uniform": 24,
+        "oscillator": 6,
+        "offgrid": 11,
+        "shuffle": 23,
+        "noise": 24,
+        "strict": 3,
+        "paired": 23
+      },
+      "Signs": {
+        "binary": 23,
+        "phasebits": 0,
+        "uniform": 24,
+        "oscillator": 24,
+        "offgrid": 15,
+        "shuffle": 23,
+        "noise": 24,
+        "strict": 0,
+        "paired": 23
+      },
+      "Order": {
+        "binary": 23,
+        "phasebits": 23,
+        "uniform": 24,
+        "oscillator": 24,
+        "offgrid": 11,
+        "shuffle": 23,
+        "noise": 24,
+        "strict": 10,
+        "paired": 23
+      }
+    }
+  },
+  "decisions": {
+    "H": {
+      "strict": false,
+      "order": true,
+      "gained": 10,
+      "lost": 0
+    },
+    "A": {
+      "strict": false,
+      "order": true,
+      "gained": 5,
+      "lost": 1
+    },
+    "Exact": {
+      "strict": false,
+      "order": true,
+      "gained": 7,
+      "lost": 0
+    }
+  }
+}
