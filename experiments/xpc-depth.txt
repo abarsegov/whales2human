@@ -1,0 +1,16 @@
+rows files runs blocks differing 1193 175 20 743 455
+status [('scored', 1193)]
+design positive blocks rows runs 84 248 15
+hard_lo positive blocks rows runs 44 133 11
+hard_hi positive blocks rows runs 44 133 11
+mix_lo positive blocks rows runs 54 156 13
+mix_hi positive blocks rows runs 54 156 13
+fast_cap positive blocks rows runs 34 98 11
+fast_lo positive blocks rows runs 9 24 4
+fast_hi positive blocks rows runs 9 24 4
+panel design=0.961806 hard_lo=0.349474 hard_hi=0.349474 mix_lo=0.436024 mix_hi=0.436024 fast_cap=0.285285 fast_lo=-1.993276 fast_hi=-1.993276
+flat design=1.505448 hard_lo=0.635373 hard_hi=0.635373 mix_lo=0.735289 mix_hi=0.735289 fast_cap=0.507963 fast_lo=-1.877619 fast_hi=-1.877619
+drop BLE2018-384 design=1.182438 hard_lo=0.408579 hard_hi=0.408579 mix_lo=0.508444 mix_hi=0.508444 fast_cap=0.301077 fast_lo=-2.167131 fast_hi=-2.167131
+omit min design=0.836988 hard_lo=0.262604 hard_hi=0.262604 mix_lo=0.340551 mix_hi=0.340551 fast_cap=0.222327 fast_lo=-2.098185 fast_hi=-2.098185
+omit max design=1.012427 hard_lo=0.367867 hard_hi=0.367867 mix_lo=0.458972 mix_hi=0.458972 fast_cap=0.300300 fast_lo=-1.747308 fast_hi=-1.747308
+PASS parent roster and scores, synthetic interiors, exhaustive endpoint checks
