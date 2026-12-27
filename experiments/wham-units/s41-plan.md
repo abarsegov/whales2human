@@ -1,0 +1,31 @@
+# Peleng · S41 · Full-spectrum calibration on the same examples as WhAM
+
+**27 December 2026 UTC · Before fitting the new baseline or generating study inputs · Synthetic only**
+
+[S40](https://github.com/abarsegov/whales2human/blob/b3a39979362c8f709b427e29224f52320f42c71d/experiments/wham-units/s40-status.md) found that restoring full receiver noise left an advantage for direct power P. P had an explicit frequency partition. Test whether this advantage requires supplying that partition at inference. No new fit of WhAM and no layer search.
+
+## Calibration and information available
+
+Use the same 24 S28 training inputs (receiver A, draws 0–23), 230 frame centers each, and the exact same two stored continuous targets as the frozen S28 H-G probe. These targets are normalized total power and signed power difference from a known split. Therefore this is a **supervised calibration** test. The training targets encode the spectral distinction. No test-time frequency partition is provided to the new model. Event and group boundaries do not enter training or inference. The waveform generator and the separate P benchmark still know the bands.
+
+A-G uses every unscaled power bin of a real 512-point Fourier transform (257 columns, including DC and Nyquist) from the original unwindowed samples [center−256,center+256), centered by nearest-even rounding on the same clock. Use the S28 recipe. Subtract each training record's mean vector, stack all 5,520 frames, use the grand mean of both targets as bias and ridge .1 × trace(XᵀX)/257. Solve once for both responses. Store the mean uncentered training projections as the two offsets. No input bin selection, band summaries, filtering, scale search or trial-dependent updates. Freeze and verify the calibration before study generation. Compare a full complex FFT and singular-value solution independently, including every projected training frame, to absolute tolerance 1e−8.
+
+## New panel and common future
+
+Use the [S40 Intact](s40-plan.md) law with new PCG64 namespace 26122741, 24 draws and separate engineering draw 24. No projection of the filtered noise. Check exact duplicates through both S40 panels. Keep all four views, ten cases, the intentional Binary/Flip prefix equivalence and fixed clocks. H-G (WhAM block 10) is primary. HR-G uses shifted training targets. The new A-G occupies the comparison slot formerly used by D-G. Keep P as the known-band reference, plus the true-time and true-sign Oracle. Both H-G and A-G use S39's block-centered first projection for peak power and global training offset for sign. Use the same peak selector with threshold 2 and 50 ms exclusion. No changes to H-G.
+
+Use the [S39](s39-plan.md) full conditional prefix search on detected peaks in [2,10) s. The candidate set covers widths 2, 3, 4, all offsets and both product signs. Lock two diagnostic crosses at the exact selected frame, HA (H-G peaks and A-G sign) and AH (A-G peaks and H-G sign). Do not forecast using a cross. The WhAM input ends by 11 s. No test boundary is supplied.
+
+Evaluate each locked prefix under **two shared continuation detectors**. Use the same 512-sample windows on the S39 256-sample hop clock and the earliest maximizer in a centered seven-frame neighborhood. Keep the two-step guard at the 10 s handoff in both paths. On [10,12) s update history and position without earning a score.
+
+- Primary A receiver uses only the frozen A-G projection on full spectra. Subtract the two *global* training offsets, add the stored biases, accept predicted power ≥2, and take the sign from the second output at zero. This detector never estimates statistics from the future sequence.
+- Reference P receiver uses the unchanged S39 known bands and power threshold. It tests sensitivity to using the acoustic model itself to read the common continuation. Keep both paths even when they disagree. The Oracle has one true sequence, duplicated for verification.
+
+Freeze both sets of forecasts before generating truth tables for evaluation. On [12,20) s predict the sign conditional on the next detection. Use all 21 S39 predictors including shifted offsets and the 192-bin noisy circular phase alternative. Require ≥48 scored marks and log likelihood at least log(100) above every competitor. For each positive require transfer, correct orientation, width three and group F1 ≥ .90 in both intervals in **all four views**. Count a transfer in **any** view against the method for each control. Keep the thresholds of ≥20/24 in each of Binary, M0, M2 and Uniform and ≤3/24 in each of Random, Drift, Wave, Spin, Noise and Flip. Flip tests persistence of the original rule. The unit is the draw. Cases, views and future receivers on a draw are paired.
+
+## Decisions and stopping
+
+1. Report H-G under the primary A receiver, including all controls. Its verdict stands alone. Report every comparator under both receivers, all-view prefix correctness, handoff matches and future event and sign errors.
+2. The learned acoustic advantage persists only if A-G passes every gate and strictly exceeds H-G on M0, M2 and Uniform under **both** receivers. Report paired H-G versus A-G successes and losses, P versus A-G, and within-method changes when switching receivers. No equality or general superiority claim.
+3. The sign diagnosis persists only if HA strictly exceeds AH in every varying positive case by correct all-view prefix draws. Compare HH, HA, AH, AA identically to S39, including mismatched and missed peaks and sign errors below and above absolute contrast .30. Report any Noise peaks and calls separately. No method, layer or threshold replacement after study exposure.
+4. Check independent calibration, all clocks, waveform and projection replay, both detector lists, exact prefix counts, matrix phase scores (absolute tolerance 1e−8), matching, summaries and paired comparisons. Stop on integrity failure or overrun. Each failed performance claim stops at its criterion. At most four engineering encodes and 960 study entries, one GPU hour, 55 CPU minutes of analysis and verification and 512 MiB of new files including the verification copy. No use of field data, external assessment materials or inference about natural structures. W2 and previous stops stand.
