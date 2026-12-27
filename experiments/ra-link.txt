@@ -1,0 +1,16 @@
+same tag: all clicks
+S19A rows matched / ambiguous / no candidate 3678 0 255
+linked rows with different REC 940
+primary anchor rows both mapped / also issued in S01 7 7
+primary resolved windows, all four mapped / same label pattern / identical S01 issued and resolved sequence 4 4 4
+primary windows mapped across REC change / identical window across change 4 4
+numeric entries with allowance 18 linked four-row windows 8 conditional ceiling 10
+unique entries with allowance 85 linked four-row windows 38 conditional ceiling 47
+same tag: onset only
+S19A rows matched / ambiguous / no candidate 3729 18 186
+linked rows with different REC 949
+primary anchor rows both mapped / also issued in S01 7 7
+primary resolved windows, all four mapped / same label pattern / identical S01 issued and resolved sequence 4 4 4
+primary windows mapped across REC change / identical window across change 4 4
+numeric entries with allowance 18 linked four-row windows 8 conditional ceiling 10
+unique entries with allowance 85 linked four-row windows 38 conditional ceiling 47

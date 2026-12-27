@@ -1,0 +1,8 @@
+strict matched_rows=3678 changed_rec_rows=940 primary_issued=7 reissued=7
+  primary_resolved=4 matched_anchors=4 all_four=4 equal_role_partitions=4 identical_s01_windows=4 changed_rec_four_row_windows=4
+  numeric_s01=9 numeric_s19=8 duplicate_windows=8
+  unique_s01=45 unique_s19=39 duplicate_windows=38
+onset matched_rows=3729 changed_rec_rows=949 primary_issued=7 reissued=7
+  primary_resolved=4 matched_anchors=4 all_four=4 equal_role_partitions=4 identical_s01_windows=4 changed_rec_four_row_windows=4
+  numeric_s01=9 numeric_s19=8 duplicate_windows=8
+  unique_s01=45 unique_s19=39 duplicate_windows=38

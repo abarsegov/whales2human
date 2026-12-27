@@ -136,10 +136,6 @@ def primary(s01, s19):
     return rows
 
 
-if __name__ == '__main__' and sys.argv[3] == 'primary':
-    primary(Path(sys.argv[1]), Path(sys.argv[2]))
-
-
 def previous_data(s01, s19):
     _, _, old = previous['original'](s01, s19)
     recs, _, bad, missing = previous['full'](s01)
@@ -209,10 +205,6 @@ def crosswalk(s01, s19):
         compare(issued, pair, formerly, roles(recs), roles(old))
 
 
-if __name__ == '__main__' and sys.argv[3] == 'crosswalk':
-    crosswalk(Path(sys.argv[1]), Path(sys.argv[2]))
-
-
 def included(small, large):
     for key, v in small.items():
         assert key in large and large[key][3][:v[0]] == v[3]
@@ -255,5 +247,56 @@ def limits(s01, s19):
     print('all primary keys retained, second reader matches pooled keys and resolutions')
 
 
-if __name__ == '__main__' and sys.argv[3] == 'limits':
-    limits(Path(sys.argv[1]), Path(sys.argv[2]))
+def group_by_tag(records):
+    result = defaultdict(list)
+    for name, marks in records.items():
+        result[name[:6]].extend(marks)
+    return result
+
+
+def complete_links(current, old, links):
+    first = {k+v[3] for k, v in current.items() if v[0] == 2}
+    second = {k+v[3] for k, v in old.items() if v[0] == 2}
+    matched = {seq: tuple(links[i] for i in seq)
+               for seq in first if all(i in links for i in seq)}
+    assert len(matched) == len(set(matched.values()))
+    repeated = {seq for seq, dst in matched.items() if dst in second}
+    # Cross-check from the other release, reversing the fixed row map.
+    back = {v: k for k, v in links.items()}
+    other = {tuple(back[i] for i in seq) for seq in second if all(i in back for i in seq)}
+    assert first.intersection(other) == repeated
+    return matched, repeated
+
+
+def link(s01, s19):
+    old, formerly = previous_data(s01, s19)
+    recs, info, tags = read(s19)
+    rows, _ = enumerate_rec(recs, info, tags)
+    older = {m.line: rec for rec, ms in old.items() for m in ms}
+    roles = lambda rec: {m.line: m.role for marks in rec.values() for m in marks}
+    pooled = {False: (enumerate_rec(recs)[0], formerly),
+              True: (enumerate_rec(recs, unique=True)[0], enumerate_rec(old, unique=True)[0])}
+    truncated, = [i for i, v in info.items() if v[4]]
+    for strict in (True, False):
+        print('same tag:', 'all clicks' if strict else 'onset only')
+        pair = matches(group_by_tag(recs), group_by_tag(old), info, strict)
+        print('linked rows with different REC', sum(info[i][0] != older[j] for i,j in pair.items()))
+        compare(rows, pair, formerly, roles(recs), roles(old))
+        mapped, duplicate = complete_links(rows, formerly, pair)
+        def different(seq):
+            return any(info[i][0] != older[pair[i]] for i in seq)
+        print('primary windows mapped across REC change / identical window across change',
+              sum(map(different, mapped)), sum(map(different, duplicate)))
+        for unique, (now, before) in pooled.items():
+            mapped, duplicate = complete_links(now, before, pair)
+            spare = int(not any(j == truncated and v[0] == 2 for (i,j), v in now.items()))
+            raw = count(now)[2] + count(before)[2] + spare
+            print('unique' if unique else 'numeric', 'entries with allowance', raw,
+                  'linked four-row windows', len(duplicate), 'conditional ceiling', raw-len(duplicate))
+
+
+if __name__ == '__main__':
+    modes = {'primary': primary, 'crosswalk': crosswalk, 'limits': limits, 'link': link}
+    if len(sys.argv) != 4 or sys.argv[3] not in modes:
+        sys.exit('usage: retag_coverage.py S01.csv S19A.csv primary|crosswalk|limits|link')
+    modes[sys.argv[3]](Path(sys.argv[1]), Path(sys.argv[2]))
