@@ -1,0 +1,10 @@
+scenario cue_n/total by S19A May20 May23 and Brier gains in same order, positive_all
+original 422/1546 37/123 14/43 -0.000190242 0.000235212 -0.000619617 False
+withhold_100ms 272/1546 25/123 11/43 0.000062761 -0.000280987 0.000061910 False
+censor_shared 418/1546 37/123 14/43 -0.000191660 0.000230890 -0.000599301 False
+omit_061b 287/754 37/123 14/43 -0.000357684 0.000175949 -0.000680709 False
+omit_140b 422/1546 12/47 14/43 -0.000190242 -0.000368123 -0.000619617 False
+constant max absolute gain < 1e-10
+plant S19A 0.246994543 passes True
+wins at_least_as_good minimum median maximum passes 84 115 -0.001769951 -0.000142143 0.001106759 False
+PASS cutoff and outcome boundaries, constant control and solver checks
