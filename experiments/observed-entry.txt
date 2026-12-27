@@ -1,0 +1,12 @@
+OE-01 original 78 links 461
+B-only A-only neither both 0 0 69 9
+distinct same-recorder events 9 routes 9
+OE-02 2 ms, edge >=20 ms
+full=9 equal-B=9 flanks=8 three-B=8 both-patterns=7 inside=7 position=7 parent=7
+position events 7 ordered-pairs 7 part-components 0 dates 2 2014-04-29=1 2015-03-31=6
+parent events 7 ordered-pairs 7 part-components 0 dates 2 2014-04-29=1 2015-03-31=6
+OE-03 5 ms, strictly inside, parent column still uses original guards
+full=9 equal-B=9 flanks=9 three-B=9 both-patterns=9 inside=9 position=9 parent=9
+relaxed events 9 ordered-pairs 9 part-components 0 dates 3 2014-04-29=1 2015-03-31=7 2015-04-01=1
+ceiling events 9 ordered-pairs 9 part-components 0 dates 3 2014-04-29=1 2015-03-31=7 2015-04-01=1
+synthetic cutoffs pass
