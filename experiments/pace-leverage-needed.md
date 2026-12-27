@@ -1,0 +1,7 @@
+# How similar would repeats have to be?
+
+PCL-06 · 27 December 2026. After PCL-05, which produced one reversal at the larger of the two return quotas. Direct stress test of that explanation. No further identity searches. A = 0.226505 and the five-class fits near +0.31 for repeats are already known.
+
+Keep A's original pair weights. For each same-file proxy take exactly the five integer quotas in PCL-05. Confirm the A threshold coincides with the last three spacing classes in this table. Give the largest possible denominator fraction H of repeat pairs by taking the largest d in each class, relaxing all graph constraints. Check H using a separate full sort. A is the weighted average H_actual times the repeat likeness plus (1−H_actual) times the remaining likeness. A nonpositive remaining score therefore requires repeat likeness at least A/H. This necessary condition need not be sufficient because the largest d may not carry positive products.
+
+Compute the conservative lower bound on the remaining score for aggregate A-repeat likeness at most 0.38 (the larger printed upper endpoint of the two fitted repeat intervals), and separately 0.67 (earlier sensitivity assumption in the thread). Neither cap is measured or guaranteed. Compare the required repeat likeness to the implied repeat scores of the already reported PCL-05 assignments. Confirm by recomputing the selected sums from labels and their recorded digests. No claims about prevalence or significance. Retain any failure and the existing scores.
