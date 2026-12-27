@@ -1,0 +1,14 @@
+future sensor intervention passed 10.0 12.5
+original linked groups 61 78 91 100 103 loss difference -0.00257107 -0.01044640 -0.06088947 +0.03048804 +0.02982452
+all reversals identity first -0.00271888 -0.01464869 -0.01491409 -0.02684390 +0.02163691 +0.00970710 +0.00944170 -0.00248811 +0.00145968 -0.01047012 -0.01073553 -0.02266534 +0.02581547 +0.01388566 +0.01362026 +0.00169045 -0.00169045 -0.01362026 -0.01388566 -0.02581547 +0.02266534 +0.01073553 +0.01047012 -0.00145968 +0.00248811 -0.00944170 -0.00970710 -0.02163691 +0.02684390 +0.01491409 +0.01464869 +0.00271888
+as large incl identity 20 of 32
+plant earlier true mirror matching_advantage 0.0006169 0.7554765 +99.91835 pass True
+plant later true mirror matching_advantage 0.7552094 0.0006145 +99.91863 pass True
+extra linked groups 78 91 loss difference -0.03208487 -0.02313873
+all reversals identity first -0.02761180 -0.00447307 +0.00447307 +0.02761180
+as large incl identity 4 of 4
+unlinked 7 [(78, 4), (91, 3)] enough False
+unlinked true mirror gain 0.7907538 0.9375300 +15.65562
+plant earlier true mirror matching_advantage 0.0006350 0.8079805 +99.92141 pass True
+plant later true mirror matching_advantage 0.8008209 0.0005406 +99.93249 pass True
+identical lag checks passed on all unmatched issues

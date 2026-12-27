@@ -256,3 +256,42 @@ def report():
 
 if __name__ == "__main__" and sys.argv[1] == "score":
     report()
+
+
+def challenges():
+    for name, master, d, k, alt, links in panels(audit=True):
+        actual, y = forecast(master, d, alt, 0)
+        err = loss(actual, y)
+        # Rows outside the matched roster used identical lags by construction.
+        assert (~k).any()
+        np.testing.assert_array_equal(actual[~k, 3], actual[~k, 4])
+        blocks = np.unique(d.group[k])
+        delta = []
+        for g in blocks:
+            row = average(d, err, k & (d.group == g))
+            delta.append(row[4]-row[3])
+        signs = np.array(list(product([1., -1.], repeat=len(delta))))
+        diff = signs @ np.asarray(delta) / len(delta)
+        print(name, "linked groups", *blocks, "loss difference", *(f"{x:+.8f}" for x in delta))
+        print("all reversals identity first", *(f"{x:+.8f}" for x in diff))
+        print("as large incl identity", (diff >= diff[0]).sum(), "of", len(diff))
+        if links is not None:
+            keep = k & ~links[:, 2]
+            counts = Counter(int(g) for g in d.group[keep])
+            print("unlinked", int(keep.sum()), sorted(counts.items()),
+                  "enough", sum(n >= 5 for n in counts.values()) >= 2)
+            if keep.any():
+                x = average(d, err, keep)
+                print("unlinked true mirror gain", f"{x[3]:.7f} {x[4]:.7f} {gain(x):+.5f}")
+        p, a = forecast(master, d, alt, 0, plant=True)
+        b = ome.templates(d, alt, 0).mean(axis=1)
+        for label, goal, index in (("earlier", a, 3), ("later", b, 4)):
+            row = average(d, loss(p, goal), k)
+            v = 100*(1-row[index]/row[7-index])
+            print("plant", label, "true mirror matching_advantage",
+                  f"{row[3]:.7f} {row[4]:.7f} {v:+.5f}", "pass", v >= 10)
+    print("identical lag checks passed on all unmatched issues")
+
+
+if __name__ == "__main__" and sys.argv[1] == "checks":
+    challenges()
