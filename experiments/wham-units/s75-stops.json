@@ -1,0 +1,180 @@
+{
+  "scope": "After scoring. Descriptive group counts, no selection.",
+  "stops": {
+    "H-X-K4": {
+      "counts": {
+        "share": 48
+      },
+      "median_share": 0.3449478,
+      "median_gap": 0.1553961
+    },
+    "H-X-V4": {
+      "counts": {
+        "gap": 41,
+        "share": 5,
+        "call": 2
+      },
+      "median_share": 0.5748003,
+      "median_gap": 0.2540293
+    },
+    "H-Rank-K4": {
+      "counts": {
+        "share": 47,
+        "missing": 1
+      },
+      "median_share": 0.401113,
+      "median_gap": 0.1278312
+    },
+    "H-Rank-V4": {
+      "counts": {
+        "share": 47,
+        "missing": 1
+      },
+      "median_share": 0.2713867,
+      "median_gap": 0.1576077
+    },
+    "H-Flat-K4": {
+      "counts": {
+        "share": 48
+      },
+      "median_share": 0.3742116,
+      "median_gap": 0.165585
+    },
+    "H-Flat-V4": {
+      "counts": {
+        "share": 48
+      },
+      "median_share": 0.2094638,
+      "median_gap": 0.1336143
+    },
+    "D-X-K4": {
+      "counts": {
+        "share": 48
+      },
+      "median_share": 0.2877686,
+      "median_gap": 0.1501342
+    },
+    "D-X-V4": {
+      "counts": {
+        "share": 36,
+        "gap": 11,
+        "call": 1
+      },
+      "median_share": 0.4649431,
+      "median_gap": 0.2093645
+    },
+    "D-Rank-K4": {
+      "counts": {
+        "share": 47,
+        "missing": 1
+      },
+      "median_share": 0.3496307,
+      "median_gap": 0.1198405
+    },
+    "D-Rank-V4": {
+      "counts": {
+        "share": 47,
+        "missing": 1
+      },
+      "median_share": 0.2481113,
+      "median_gap": 0.1517382
+    },
+    "D-Flat-K4": {
+      "counts": {
+        "share": 48
+      },
+      "median_share": 0.2930242,
+      "median_gap": 0.1632828
+    },
+    "D-Flat-V4": {
+      "counts": {
+        "share": 48
+      },
+      "median_share": 0.2214883,
+      "median_gap": 0.1406303
+    },
+    "U-X-K4": {
+      "counts": {
+        "call": 48
+      },
+      "median_share": 1.0,
+      "median_gap": 0.9841417
+    },
+    "U-X-V4": {
+      "counts": {
+        "call": 48
+      },
+      "median_share": 1.0,
+      "median_gap": 0.9841417
+    },
+    "U-Rank-K4": {
+      "counts": {
+        "gap": 48
+      },
+      "median_share": 1.0,
+      "median_gap": 0.0412491
+    },
+    "U-Rank-V4": {
+      "counts": {
+        "gap": 48
+      },
+      "median_share": 1.0,
+      "median_gap": 0.0412491
+    },
+    "U-Flat-K4": {
+      "counts": {
+        "gap": 41,
+        "share": 7
+      },
+      "median_share": 0.5853049,
+      "median_gap": 0.1787094
+    },
+    "U-Flat-V4": {
+      "counts": {
+        "gap": 41,
+        "share": 7
+      },
+      "median_share": 0.5853049,
+      "median_gap": 0.1787094
+    }
+  },
+  "H_missing": [
+    [
+      23,
+      0,
+      "Rank",
+      [
+        [
+          30,
+          30,
+          30,
+          29
+        ],
+        [
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30
+        ]
+      ]
+    ]
+  ],
+  "H_X_V4_calls": [
+    [
+      19,
+      0,
+      30
+    ],
+    [
+      21,
+      1,
+      30
+    ]
+  ]
+}
