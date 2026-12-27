@@ -1,0 +1,15 @@
+CG-01 | synthetic only | 161 clicks each | distances in m | angles in degrees
+case       scale   course  crosscheck   pre    post   apart  height    range0     dRange  projected
+primary      720  1.300000    1.300000  0.833   0.833  21.988  14.052   785.684      9.493     -8.754
+primary     1520  1.300000    1.300000  0.833   0.833  21.988  14.052   785.684    -54.695     56.340
+primary PASS
+mirror       720 -1.300000   -1.300000  0.758   0.758  22.013  14.020   785.684     -7.999      8.754
+mirror      1520 -1.300000   -1.300000  0.758   0.758  22.013  14.020   785.684     57.766    -56.340
+mirror PASS
+smooth       720  1.256931    1.256931  0.699   1.034  21.988  14.052   785.684      7.717     -6.921
+smooth      1520  1.256931    1.256931  0.699   1.034  21.988  14.052   785.684    -58.687     60.210
+smooth PASS
+direct       720  0.700000    0.700000  5.450   4.880  22.002  14.034   785.684    -78.568     78.568
+direct      1520  0.700000    0.700000  2.382   2.510  22.000  14.037   785.684    -78.568     78.568
+direct PASS
+All frozen requirements passed. Positive dRange means opening, positive projected means towards.
