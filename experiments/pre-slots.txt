@@ -1,0 +1,21 @@
+wearer annotations 4 across 6 dates
+date max slots, choices, empty, min and max retained, unique nonempty, shared with early-first maxima
+sw14_106a 1 3 1 0 1 2 2
+retained G L T -0.024000000 -0.024000000 -0.024000000 -0.024000000 +0.000000000 +0.000000000
+sw15_061b 7 768 0 2 4 16 6
+retained G L T -0.008000000 +0.008000000 -0.008000000 +0.008000000 -0.004819017 +0.000000000
+sw15_078a 1 5 5 0 0 0 0
+sw15_085a 1 2 2 0 0 0 0
+sw15_090b 1 1 1 0 0 0 0
+sw15_100b 0 1 1 0 0 0 0
+possible (wearers, dates) support [(1, 1), (2, 2)]
+eligible G L T -0.016000000 -0.008000000 -0.016000000 -0.008000000 -0.002409508 +0.000000000
+every choice has two wearers and negative G False
+date, filter: max pairs, choices, G limits if scored
+sw14_106a late 0 0 early 1 2 -0.02400000 -0.02400000 both 0 0 short 1 2
+sw15_061b late 2 3 -0.02400000 -0.02400000 early 4 18 -0.01200000 +0.00000000 both 1 2 -0.02400000 -0.02400000 short 4 36
+sw15_078a late 1 1 +0.02400000 +0.02400000 early 0 0 both 0 0 short 0 0
+sw15_085a late 0 0 early 0 0 both 0 0 short 0 0
+sw15_090b late 1 1 +0.02400000 +0.02400000 early 0 0 both 0 0 short 0 0
+sw15_100b late 0 0 early 0 0 both 0 0 short 0 0
+Both slot counts agree.
