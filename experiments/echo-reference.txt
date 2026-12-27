@@ -1,0 +1,26 @@
+Grid, union, maximum distance discrepancy 44 41 0.109580
+Method, placed, median, all-grid lower and upper median (metres)
+search 31 1262.106636 1174.801918 1495.554103
+told 39 1400.037503 1390.630911 1412.945022
+echo 40 53.929537 51.804470 55.270368
+corrected 41 20.934660 20.157172 21.367128
+Echo coverage 40 44 True
+absolute safe, fail, east, north, left and right errors, boxes, independent boxes 45.948391 46.148391 36.474609 -28.271484 100.018928 100.000000 340 453
+absolute zero shift, left, right, worst rounding margin 53.929537 100.000000 45.270463
+absolute within 50, rounding-proof failure: east, north, excess 36.523438 -29.492188 0.017833
+search factor two safe radius after rounding, remaining gap at 50 383.949187 1001.847561
+told factor two safe radius after rounding, remaining gap at 50 429.926143 1139.778428
+placed counts echo and corrected 40 41
+placed two-thirds safe, fail, east, north, left and right errors, boxes, independent boxes 16.170899 16.370899 -16.259766 -1.904297 29.279607 29.267718 199 165
+placed two-thirds zero shift, left, right, worst rounding margin 20.934660 35.953025 13.685031
+placed two-thirds within 50, rounding-proof failure: east, north, excess -17.382812 -2.929688 0.028509
+placed better safe, fail, east, north, left and right errors, boxes, independent boxes 26.203783 26.403783 -25.048828 8.349609 30.768236 30.753275 229 233
+placed better zero shift, left, right, worst rounding margin 20.934660 53.929537 31.394877
+placed better within 50, rounding-proof failure: east, north, excess -25.976562 8.789062 0.024230
+paired counts echo and corrected 40 40
+paired two-thirds safe, fail, east, north, left and right errors, boxes, independent boxes 16.497934 16.697934 -16.552734 -2.197266 29.358423 29.305760 250 205
+paired two-thirds zero shift, left, right, worst rounding margin 20.643896 35.953025 13.975795
+paired two-thirds within 50, rounding-proof failure: east, north, excess -17.578125 -3.515625 0.043998
+paired better safe, fail, east, north, left and right errors, boxes, independent boxes 26.391655 26.591655 -25.341797 8.056641 30.842071 30.820187 262 269
+paired better zero shift, left, right, worst rounding margin 20.643896 53.929537 31.685641
+paired better within 50, rounding-proof failure: east, north, excess -26.367188 8.007812 0.012207
