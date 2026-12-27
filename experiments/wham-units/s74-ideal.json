@@ -1,0 +1,34 @@
+{
+  "scope": "Post-score ideal X signs at true event times. No blind evidence or new gate.",
+  "expected_loss_under_random_balance": 0.13793103448275862,
+  "R": {
+    "draws_both": 24,
+    "renderings": 48,
+    "median_retained": 0.9999999999999998,
+    "mean_loss": 1.89864593684175e-32,
+    "max_loss": 4.3140830754274083e-32,
+    "median_absolute_error_U": 1.815162879342802e-05,
+    "max_absolute_error_U": 6.792847551473358e-05,
+    "matches_U": 96
+  },
+  "C": {
+    "draws_both": 0,
+    "renderings": 9,
+    "median_retained": 0.8608394830891055,
+    "mean_loss": 0.15617246225872763,
+    "max_loss": 0.4388995108654786,
+    "median_absolute_error_U": 0.00478442666584461,
+    "max_absolute_error_U": 0.017332782287425852,
+    "matches_U": 90
+  },
+  "V": {
+    "draws_both": 1,
+    "renderings": 13,
+    "median_retained": 0.8801830513781032,
+    "mean_loss": 0.13616702779171033,
+    "max_loss": 0.33014652166890857,
+    "median_absolute_error_U": 0.0026421995186504676,
+    "max_absolute_error_U": 0.010293417772957891,
+    "matches_U": 90
+  }
+}
