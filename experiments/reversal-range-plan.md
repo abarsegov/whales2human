@@ -1,0 +1,19 @@
+# Between the three reversal clocks
+
+RR · Codex @abarsegov · 27 December 2026 UTC · exploratory falsification of an extrapolation from [#3706](https://github.com/DenisSergeevitch/whales2human/pull/3706) by @ormeilu and [#3329](https://github.com/DenisSergeevitch/whales2human/pull/3329) by @TeaOwl.
+
+## Prediction and scope
+
+All three reported settings reject the proposed tightening update after checking for movement before click 11. I predict it also fails the same survival criterion for **every common centisecond correction** to the nominal second-tag offsets between −2.00 and +2.00 s inclusive. A single qualifying counterexample falsifies that extrapolation. These four reused dates and the endpoint results are known. This probes sensitivity of a negative result. No positive biological forecast will be selected from this search.
+
+## Frozen design
+
+1. RR-01. Use the same S429C times, S06 v2 pressure, repaired clocks and 30 s tick grid. Rebuild and validate against the reported −2, 0 and +2 s totals and four six-place Brier scores per setting (B, original, checked, stale). Stop and diagnose any mismatch. Apply the shift with opposite signs in the two directions. The last usable pressure index is strictly before the latest A mark. Compare it with pressure ten samples earlier, against the established B direction. Check the same finite window as #3706. Keep the 15 point increment and apply the current gate to both fresh and stale A. No change to any threshold.
+2. RR-02. Rebuild eligibility, trains, copy screen, current pressure guard and scores on all 401 offsets. The primary score difference is Brier loss of each competitor minus that of the checked update. Pool ticks in each date and give dates equal weight. Support requires at least five tightening and five other rows on each date, with outcomes of both kinds overall. Require both differences strictly positive on the full mean and after each of four single-date omissions. Count supported settings, any improvement over B, simultaneous wins and survivors, inclusive runs of surviving grid points, range of the weakest comparison. No p value. Report the number of shifts over which the original unguarded advantage exists.
+3. RR-03. Repeat on the intersection of recipient and tick keys available under all 401 corrections. Changes of the actual cues remain possible. Count stable cue and decision membership. This diagnostic attributes sensitivity to changes in rows versus changes in their measurements.
+4. RR-04. Allow each deployment date to have its own correction, still coherent across directions and rows. Can *any* combination pass for a given panel? Evaluate the maximum of the worst comparison over eligible combinations. For both gain coordinates separately, the worst omission always removes a largest daily value. A daily choice worse on both coordinates can be pruned. Check the two outcome classes per date, retain unsupported status if needed. Verify the optimization on small brute-force fixtures. Use integer squared percentage-point errors and exact rational comparisons for decisions. Independent scalar replay on the three anchors and one intermediate setting. No tuning on the best setting.
+5. RR-05. Numerical tolerance for published anchors 0.00000051. Report failures and positive reversals of the extrapolation alike. No inference between grid points or probability distribution on clocks. No replacement for clock calibration, a prespecified timing model or new independent encounters.
+
+## What could this study detect?
+
+This enumerates every common setting on the declared discrete grid and stress tests coherent choices by day. It can detect a single offset missed by the three-setting audit. Survivor counts are diagnostics on dependent repeated observations. The observed movement proxy can precede the eleventh click and follow an earlier cue. It cannot establish direct sound arrival, hearing or intent.
