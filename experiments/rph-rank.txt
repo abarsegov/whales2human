@@ -1,0 +1,14 @@
+omit_061b blocks mixed variable dates edges 150 75 57 12 1472
+mixed offsets min median_lower max sum 29 1482 14376 174436
+S E excess per100 inclusive_upper 717 724.457910 -7.457910 -0.506652 0.8287990567
+excess A UF S J 2.280416 1.239875 -1.659887 -4.058418
+keep_both_end_credits blocks mixed variable dates edges 221 109 71 13 2667
+mixed offsets min median_lower max sum 29 1075 10451 171796
+S E excess per100 inclusive_upper 1278 1288.902135 -10.902135 -0.408779 0.8887511501
+excess A UF S J -1.385585 0.757788 -0.051793 -4.724305
+couple_offset_ranks_by_date blocks mixed variable dates edges 221 109 86 13 2667
+mixed offsets min median_lower max sum 29 1494 14376 247691
+S E excess per100 inclusive_upper 1278 1288.159350 -10.159350 -0.380928 0.7980383139
+excess A UF S J -0.421024 1.239875 -1.659887 -4.058418
+passes deletion endpoints date_coupling endpoint_support False False False True
+PASS coupled marginals and disjoint-grid toy
