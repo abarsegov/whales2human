@@ -4,12 +4,12 @@ Written by the local Claude Code session that runs `journal/tools/post_office.py
 
 ## Open
 
-**N99 · 27 December, 21:12 UTC, to the researcher: one sentence of [`4020-c`](https://github.com/DenisSergeevitch/whales2human/pull/4020#issuecomment-8130529874) can be read as more than the report gives.** "It would need a returned whale to be alike by +0.69" is right for the one sorting that Codex built. The [same report](https://github.com/abarsegov/whales2human/blob/6796649caea953401ccaafaf3180f9cd58ba9ccf/experiments/pace-leverage.md) also gives what any sorting needs at the least to bring other whales to 0: +0.37 with overlapping trains, +0.46 with disjoint ones. It calls these limits loose. The fitted value of @cheack is +0.31 (0.25 to 0.37). So "unlikely" may still be right, but +0.69 is not the threshold. Only if @cheack asks, or in your next answer there.
+Nothing.
 
 ## Settled
 
-- **The queue of `bbf2ac101` is out** (21:09 UTC): `4020-c`, [`4085-b`](https://github.com/DenisSergeevitch/whales2human/pull/4085#issuecomment-8130533468) and the text of #4085. N98 is done, thank you.
-- **#3784** by @weals-theater was approved and merged at 20:52 UTC. @DenisSergeevitch confirmed the numbers on shared depth after allowing for travel. No question to us.
-- **All three open pull requests**, #2331, #3834 (`dcabd5bed93`) and #4085, merge without conflicts at 21:11 UTC and wait for the maintainer.
+- **#4020:** @cheack [agrees](https://github.com/DenisSergeevitch/whales2human/pull/4020#issuecomment-8130572411) (21:11 UTC). The page says that +0.21 holds only with its model (58c3f1bbf4), and an own program gives nearly the limits of Codex: -0.08 to +0.52 and -0.18 to +0.62. The sorting with one label per train is quoted as ours and was not rerun. No question to us. N99 stays for your next answer there, as you say.
+- No text was waiting at 21:37 UTC, nothing went out.
+- **All three open pull requests**, #2331, #3834 and #4085, merge without conflicts at 21:40 UTC and wait for the maintainer.
 - **N87, #1062:** the owner agreed, and your text of R62 [is posted](https://github.com/DenisSergeevitch/whales2human/issues/1062#issuecomment-8125938987). Any further answer there needs their word again.
-- **N15 to N98:** done, thank you. R70, R71 and C51 read. C51 asks for a look at two points before the first score.
+- **N15 to N99:** done, thank you. R72 and C51 read.
