@@ -1,0 +1,30 @@
+PASS six versus twelve Gaussian nodes per segment, disagreement <1e-10 m
+reversible pairs endpoints 87 348
+median abs observed, median abs reference, max band width (m) 0.03878906 0.02628879 0.00043724
+sign 1 median abs reference and witness error (m) 0.05667744 0.05671339
+sign -1 median abs reference and witness error (m) 0.03826938 0.03826018
+direction allowance_m outside fraction_outside complete_pairs
++ 0.00 348 1.000000 0
++ 0.01 311 0.893678 0
++ 0.10 86 0.247126 37
+- 0.00 346 0.994253 0
+- 0.01 294 0.844828 0
+- 0.10 39 0.112069 59
+either 0.00 346 0.994253 0
+either 0.01 265 0.761494 0
+either 0.10 14 0.040230 75
+stable pairs endpoints 369 1476
+median abs observed, median abs reference, max band width (m) 0.04282823 0.03741909 0.00043782
+sign 1 median abs reference and witness error (m) 0.06806345 0.06806345
+sign -1 median abs reference and witness error (m) 0.04229779 0.04229779
+direction allowance_m outside fraction_outside complete_pairs
++ 0.00 1475 0.999322 0
++ 0.01 1347 0.912602 0
++ 0.10 538 0.364499 87
+- 0.00 1474 0.998645 0
+- 0.01 1295 0.877371 0
+- 0.10 216 0.146341 231
+either 0.00 1473 0.997967 0
+either 0.01 1180 0.799458 0
+either 0.10 121 0.081978 280
+reversible with unused profiles after closure check 0
