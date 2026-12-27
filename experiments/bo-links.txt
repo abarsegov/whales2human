@@ -1,0 +1,30 @@
+seam, opposite, singleton, and rotation fixtures passed
+kind season potential arith circle lost added reversed exact-v-float undefined
+depth 2018-2019 2085 1421 1416 5 0 8 0 0
+  lost AMAR384.20190406T202618Z 1 2 minute 2 first -176.68 -179.1 second 179.48 nan angles 179.5 -0.5
+  reversed AMAR384.20191031T110618Z 0 3 minute 3 first 130.89 175.6 second 131.94 -174.21 angles -130.72 49.28
+depth 2017-2018 2294 1731 1728 3 0 11 0 0
+  lost AMAR508.20180910T150934Z 1 6 minute 2 first -179.18 -178.82 second -179.71 179.31 angles 179.69 -0.31
+  reversed AMAR508.20180910T150934Z 0 6 minute 2 first 93.54 -178.82 second 93.71 179.31 angles -93.38 86.62
+depth 2019-2020 1924 1389 1384 5 0 14 0 0
+  lost AMAR705.20200626T093958Z 0 1 minute 5 first -179.22 -167.32 second 179.45 -168.08 angles -167.815 12.185
+  reversed AMAR705.20200609T031958Z 0 1 minute 2 first -134.93 -178.98 second -132.17 177.41 angles 132.765 -47.235
+side 2018-2019 2266 1548 1543 5 0 9 0 0
+  lost AMAR384.20190406T202618Z 1 2 minute 2 first -176.68 -179.1 second 179.48 nan angles 179.5 -0.5
+  reversed AMAR384.20190406T202618Z 1 3 minute 2 first -176.68 nan second 179.48 122.67 angles 121.27 -58.73
+side 2017-2018 2405 1821 1819 2 0 12 0 0
+  lost AMAR508.20180910T150934Z 1 6 minute 2 first -179.18 -178.82 second -179.71 179.31 angles 179.69 -0.31
+  reversed AMAR508.20180910T150934Z 0 6 minute 2 first 93.54 -178.82 second 93.71 179.31 angles -93.38 86.62
+side 2019-2020 1956 1397 1392 5 0 15 0 0
+  lost AMAR705.20200626T093958Z 0 1 minute 5 first -179.22 -167.32 second 179.45 -168.08 angles -167.815 12.185
+  reversed AMAR705.20200609T031958Z 0 1 minute 2 first -134.93 -178.98 second -132.17 177.41 angles 132.765 -47.235
+rate 2018-2019 2116 1440 1435 5 0 8 0 0
+  lost AMAR384.20190406T202618Z 1 2 minute 2 first -176.68 -179.1 second 179.48 nan angles 179.5 -0.5
+  reversed AMAR384.20191031T110618Z 0 3 minute 3 first 130.89 175.6 second 131.94 -174.21 angles -130.72 49.28
+rate 2017-2018 2307 1741 1738 3 0 15 0 0
+  lost AMAR508.20180910T150934Z 1 6 minute 2 first -179.18 -178.82 second -179.71 179.31 angles 179.69 -0.31
+  reversed AMAR508.20180910T150934Z 0 6 minute 2 first 93.54 -178.82 second 93.71 179.31 angles -93.38 86.62
+rate 2019-2020 1942 1391 1386 5 0 14 0 0
+  lost AMAR705.20200626T093958Z 0 1 minute 5 first -179.22 -167.32 second 179.45 -168.08 angles -167.815 12.185
+  reversed AMAR705.20200609T031958Z 0 1 minute 2 first -134.93 -178.98 second -132.17 177.41 angles 132.765 -47.235
+nine independent counts agree
