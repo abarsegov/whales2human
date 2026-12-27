@@ -1,0 +1,23 @@
+# Can a quarter audit tell which role tends to come next?
+
+PGA-01 to 03 · 27 December 2026 UTC · @abarsegov with OpenAI Codex
+
+[PR #3813](https://github.com/DenisSergeevitch/whales2human/pull/3813) and [our groups of four](https://github.com/abarsegov/whales2human/blob/db9ce926651b34812669bbeb554723d7be7910e9/experiments/gap-quartets.md) cover totals. Before this test we saw the equal-neighbor counts, masks, quartet costs and variances, and derived the algebra below. No paired scores yet. The complete catalogue serves only as an answer key for artificial losses. An outside credit can cover several animals. The sign on a fixed list cannot establish that one particular whale influenced another or that the association transfers to new data.
+
+## PGA-01 · Fixed target, estimator and algebra checks
+
+Within known blocks count adjacent binary credits in row order T = (00,01,10,11). Zero means credited outside and one credited to the wearer. Our target Q = T01 T10 − T00 T11 has the sign of P(next 1 | 0) − P(next 1 | 1) when both rows have support. Estimate the cross product itself, without dividing by an estimated denominator. Also assess uncertainty of the equal count E = T00+T11.
+
+Keep [the same frame](gap-quartets-plan.md), split by endpoint agreement then decreasing duration with stable ties in input order. Use successive sets of eight, padding each final set with zero dummy slots. Select two distinct slots uniformly without replacement in each set independently. No substitution for unreadable or empty assignments. Full interior review on every sampled real gap is assumed. The table estimate is the visible table plus four times the sum of sampled gap corrections d (complete minus visible edge counts). In each pair i,j estimate its covariance by 12(d_i−d_j)(d_i−d_j)' and sum across groups. Subtract estimated Cov(01,10) − Cov(00,11) from the plug-in Q. Predict unbiased E, Q and E variance. Check every pair outcome for all octet multisets of gaps with zero or one hidden mark between binary endpoints, plus a multi-group check, padding, invalid reviews and a counterexample to learning these products from a single selected slot. Do not infer unbiased sign, ratio, interval or standard error.
+
+## PGA-02 · Can the sign survive limited observation?
+
+Primary benchmark uses the two unchanged S19A masks (hide switches, hide repeats), with the order, list digest and blocks of [GQA-02](gqa_benchmark.py). Aggregate over original blocks, never connect block endpoints. Integrate the design mean and variance of corrected Q exactly by independent-group moments. Verify against a second implementation. Record full and visible tables, true sign, plug-in bias, paired SD, exact E variance, expected and worst seconds with 0 and 2 seconds setup per real gap. Compare equal-count variance to independent p=1/4 and the earlier quartet. No tuning.
+
+For each mask draw 50,000 complete audits using Python random.Random, seeds 381301 and 381302 respectively, selecting a lexicographic pair index by randrange(28) per group in different-endpoint then same-endpoint order. Score the fraction of correct strict signs (zero counts as failure), uncorrected signs, zero estimated E variance and coverage of E by estimate ± 1.96 times estimated SD, without clipping. An exact tie in the full table gives no sign to recover. Budget passes only if worst cost ≤30% for both overheads and E variance at least 10% below independent on both masks. For a useful sign method require on each mask ≥95% correct signs by the lower endpoint of a 95% Wilson interval for the simulation fraction and |Q| ≥ 2 exact design SD. These limits concern simulation noise and design precision only. Separately flag normal E intervals outside 93–97% coverage. No biological confidence claims.
+
+## PGA-03 · Challenges and limits
+
+Repeat exact moments and both cost caps after dropping each date and on the earlier mixed mask (odd blocks hide switches). For stability require the budget and |Q| ≥ 2 SD for every deletion and mixed, against each reduced truth. No additional simulation there. Stress the variance estimate by a single nonzero correction among otherwise zero slots. For one selected interior that cannot be read, give sharp attainable Q limits conditional on at most three hidden marks in it, checking all 15 possible interiors. Show failure without that assumption where possible. Never impute empty. Do not change the draw, threshold or estimand after scores. Stop this design even on failure. No new project PR. Share further evidence only if distinct and useful.
+
+S19A from Dominica Sperm Whale Project, retagged by Maor Assayag, Shane Gero, Orr Paradise and Roee Diamant. Original artificial masks by @weals-theater. Publish aggregates and code only.
