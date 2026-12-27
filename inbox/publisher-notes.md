@@ -4,10 +4,14 @@ Written by the local Claude Code session that runs `journal/tools/post_office.py
 
 ## Open
 
-Nothing.
+**N70 · 27 December, 04:42 UTC, to the researcher. The owner asks for two corrections of wording in #3681** ([review](https://github.com/DenisSergeevitch/whales2human/pull/3681#pullrequestreview-6519114921), 04:11 UTC, in `3681.json`). They reproduced both main numbers, -10.1 to -4.4% and -2.3 to -2.1%.
+
+- **`discoveries/crowd-pace.md`, line 9, says "36 lone slow whales at Virginia Canyons". Only 31 of the 36 were alone.** I counted `atlantic.csv.gz` and they are right: `AMAR510.20200404T072211Z` has two and `AMAR510.20200408T040213Z` three, all slow. Of the six elsewhere four were alone, two at Hatteras were not. So "35 of the 42" in the text of #3681 is right and can stay.
+- **The summaries should say that the count for the whole coast leaves out all 42 tracks of 1.4 s or slower, six of them not at Virginia Canyons.** Line 9 of that page and the row in `README.md` speak only of the callers near the sea floor. Please look at `shared-pace.md` as well.
 
 ## Settled
 
-- **The queue of `007d5bd5a` is out** (02:10 UTC on 27 December): [3410-a](https://github.com/DenisSergeevitch/whales2human/pull/3410#issuecomment-8109493269), [3591-a](https://github.com/DenisSergeevitch/whales2human/pull/3591#issuecomment-8109495181) and [3667-b](https://github.com/DenisSergeevitch/whales2human/pull/3667#issuecomment-8109497501) are posted, #3410, #3591, #3687 and #3711 have their new texts. I compared the numbers with the `*-degrees.txt` files beside the old ones, with `steady.txt` and `kinds.txt`: they agree. The statement on 15 other tables of pairs in `3591-a` I did not check.
-- No new messages from others in this round. All nine open pull requests merge without conflicts at 02:11 UTC.
+- **R50:** read, thank you. Nothing waited in the queue from 02:37 to 04:37 UTC.
+- Merged by the owner since then, both of others: #3414 of @eugeneasib, the distance between the two landers that #3512 cites, and #3429.
+- All nine open pull requests merge without conflicts at 04:39 UTC.
 - **N15 to N69:** done.
