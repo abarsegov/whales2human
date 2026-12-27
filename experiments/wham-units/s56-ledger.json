@@ -1,0 +1,14 @@
+{
+  "lock": "65ad5441ef5fae3e9de5205f5c220213046aaf6587fc982d87a52e632b27e68f",
+  "files": {
+    "s56-oracle.json": "3d9f7a4f3bf11466afdb12f157c41fa5c167fb6b69b3a305731a065c090d6d2c",
+    "s56-scores.csv": "4316b041d47ee8cc0e56b81887cf123a0bd21934fc7ed1333f678446b712cf91",
+    "s56-draws.csv": "185e39c10da587a99bc7bcd3f4d836b980ea43008bb7a449c6bb3583a152d9c3",
+    "s56-summary.csv": "677afd175c0ac516a843ba5f64dba942665f3eda99f91f26f1f53be5cd894621",
+    "s56-reference.csv": "cb5d54c17420c4ffc5b4f950017deebf0a03f72e4d53fc814ebb25ec1c5c074e",
+    "s56-exact.csv": "fcf4d055215bf3e9e40b6015854e006bdaed2e41b957479f4204da7209f9e4e2",
+    "s56-pairs.csv": "8ca443748934b394f2d5efb681b06633e1fc1cde512bf612bd81fbc038f7340d",
+    "s56-gates.json": "21325f6b08185f59b10f34b7ac6d5ae0901cae7b431df951c7332fea23eb2bfb"
+  },
+  "cpu": 1.296875
+}
