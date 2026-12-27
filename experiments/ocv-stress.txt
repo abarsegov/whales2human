@@ -1,0 +1,39 @@
+short weighted checks against explicit voice assignments 186
+independent periodic phase pairs, wearer-law tail <= .025, min, max 1600 1600 7.39602301E-7 0.00048828125
+K per block, number of blocks [(2, 210), (3, 10), (4, 1)]
+conflict_pairs blocks_with_conflict forced_wearers one_switch_count_blocks 0 0 0 112
+finite blocks obs old new residual fraction_absorbed 221 1278 1015.853200 1181.782121 96.217879 0.632962
+upper_tail 1.30492990E-7 old_critical 1058 old_rule_probability 1.00000000 old_rule_miss 3.43190926E-11
+residual A UF S J 45.40992 32.03530 18.18215 5.34270
+band obs old new residual
+early 387 215.058247 340.159454 46.840546
+later 891 800.794953 841.622667 49.377333
+conflict_pairs blocks_with_conflict forced_wearers one_switch_count_blocks 0 0 0 112
+rest_500ms blocks obs old new residual fraction_absorbed 221 1278 1015.853200 1182.287923 95.712077 0.634891
+upper_tail 1.38248844E-7 old_critical 1058 old_rule_probability 1.00000000 old_rule_miss 2.30092737E-11
+residual A UF S J 44.52104 35.71231 14.94021 4.64664
+band obs old new residual
+early 387 215.058247 325.402340 61.597660
+later 891 800.794953 856.885582 34.114418
+conflict_pairs blocks_with_conflict forced_wearers one_switch_count_blocks 0 0 0 112
+erode_20ms blocks obs old new residual fraction_absorbed 221 1278 1015.853200 1145.553249 132.446751 0.494761
+upper_tail 2.60703748E-12 old_critical 1058 old_rule_probability 0.999996516 old_rule_miss 0.00000348441345
+residual A UF S J 63.34667 45.67229 20.47420 6.83839
+band obs old new residual
+early 387 215.058247 313.475069 73.524931
+later 891 800.794953 832.078179 58.921821
+conflict_pairs blocks_with_conflict forced_wearers one_switch_count_blocks 0 0 0 121
+fixed_ends blocks obs old new residual fraction_absorbed 221 1278 1015.853200 1153.879545 124.120455 0.526523
+upper_tail 2.74504813E-11 old_critical 1058 old_rule_probability 0.999999751 old_rule_miss 2.48693330E-7
+residual A UF S J 61.80494 39.88739 20.75410 4.82407
+band obs old new residual
+early 387 215.058247 318.955047 68.044953
+later 891 800.794953 834.924498 56.075502
+conflict_pairs blocks_with_conflict forced_wearers one_switch_count_blocks 0 0 0 75
+omit_061b blocks obs old new residual fraction_absorbed 150 717 572.704640 648.547404 68.452596 0.525608
+upper_tail 0.00000123945693 old_critical 605 old_rule_probability 0.998634045 old_rule_miss 0.00136595507
+residual A UF S J -0.64749 45.67229 20.47420 6.83839
+band obs old new residual
+early 220 118.592795 176.895642 43.104358
+later 497 454.111845 471.651762 25.348238
+residual challenges [True, True, True, True, True] pass all True
