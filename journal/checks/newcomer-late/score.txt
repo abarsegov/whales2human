@@ -1,0 +1,16 @@
+all newcomers: as published                          +0.94 (+0.76 to +1.28), widened +0.67 to +1.44, p 0.0001, 120 newcomers, 31 times, 24 days worth 7.9, heaviest 25%
+all newcomers: later clicks cut before smoothing     +0.95 (+0.76 to +1.28), widened +0.67 to +1.44, p 0.0001, 119 newcomers, 31 times, 24 days worth 8.2, heaviest 25%
+all newcomers: tracks built from earlier clicks only +0.93 (+0.72 to +1.28), widened +0.62 to +1.46, p 0.0001, 117 newcomers, 31 times, 24 days worth 8.1, heaviest 25%
+hunters 200 m deeper: as published                   +0.85 (+0.73 to +1.12), widened +0.64 to +1.30, p 0.0001, 79 newcomers, 19 times, 14 days worth 4.7, heaviest 37%
+hunters 200 m deeper: later clicks cut before smoothing +0.85 (+0.72 to +1.14), widened +0.64 to +1.33, p 0.0001, 78 newcomers, 19 times, 14 days worth 4.8, heaviest 37%
+hunters 200 m deeper: tracks built from earlier clicks only +0.86 (+0.73 to +1.16), widened +0.63 to +1.35, p 0.0001, 77 newcomers, 19 times, 14 days worth 4.8, heaviest 37%
+middle of the hunters: as published            towards the hunters -0.06 m/s (-0.23 to +0.08), widened -0.30 to +0.14, common way +0.95; 120 newcomers, 24 days worth 10.1
+middle of the hunters: later clicks cut before smoothing towards the hunters -0.08 m/s (-0.27 to +0.07), widened -0.35 to +0.13, common way +0.96; 119 newcomers, 24 days worth 10.0
+middle of the hunters: tracks built from earlier clicks only towards the hunters -0.06 m/s (-0.24 to +0.09), widened -0.32 to +0.16, common way +0.94; 117 newcomers, 24 days worth 9.6
+nearest hunter: as published                   towards the hunters -0.07 m/s (-0.25 to +0.08), widened -0.33 to +0.15, common way +0.96; 120 newcomers, 24 days worth 9.7
+nearest hunter: later clicks cut before smoothing towards the hunters -0.08 m/s (-0.27 to +0.07), widened -0.36 to +0.14, common way +0.97; 119 newcomers, 24 days worth 9.6
+nearest hunter: tracks built from earlier clicks only towards the hunters -0.06 m/s (-0.26 to +0.10), widened -0.34 to +0.17, common way +0.94; 117 newcomers, 24 days worth 9.2
+
+as published                             120 of 120 newcomers have hunters. Squared error saved with the slope of 2018-2019 (0.63), all 120: 14.5%. Forecast moved by 0.000 m/s in the middle, 0.000 in one of ten, 0.00 at most
+later clicks cut before smoothing        119 of 120 newcomers have hunters. Squared error saved with the slope of 2018-2019 (0.63), all 120: 14.5%. Forecast moved by 0.017 m/s in the middle, 0.090 in one of ten, 0.43 at most
+tracks built from earlier clicks only    117 of 120 newcomers have hunters. Squared error saved with the slope of 2018-2019 (0.63), all 120: 13.9%. Forecast moved by 0.027 m/s in the middle, 0.117 in one of ten, 0.43 at most
