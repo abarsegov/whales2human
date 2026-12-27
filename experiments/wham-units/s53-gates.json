@@ -1,0 +1,622 @@
+{
+  "valid": true,
+  "old_max": 8.881784197001252e-16,
+  "counts": {
+    "EarlyGap": {
+      "Original": {
+        "alignedFull": 24,
+        "alignedTail": 21,
+        "aligned": 21,
+        "shapeFull": 24,
+        "shapeTail": 21,
+        "shape": 21,
+        "explainedFull": 0,
+        "explainedTail": 0,
+        "explained": 0
+      },
+      "Gain": {
+        "alignedFull": 24,
+        "alignedTail": 22,
+        "aligned": 22,
+        "shapeFull": 24,
+        "shapeTail": 8,
+        "shape": 8,
+        "explainedFull": 0,
+        "explainedTail": 21,
+        "explained": 0
+      },
+      "FIR": {
+        "alignedFull": 24,
+        "alignedTail": 16,
+        "aligned": 16,
+        "shapeFull": 24,
+        "shapeTail": 2,
+        "shape": 2,
+        "explainedFull": 0,
+        "explainedTail": 22,
+        "explained": 0
+      },
+      "Drift": {
+        "alignedFull": 24,
+        "alignedTail": 21,
+        "aligned": 21,
+        "shapeFull": 24,
+        "shapeTail": 0,
+        "shape": 0,
+        "explainedFull": 0,
+        "explainedTail": 21,
+        "explained": 0
+      }
+    },
+    "LateGap": {
+      "Original": {
+        "alignedFull": 24,
+        "alignedTail": 20,
+        "aligned": 20,
+        "shapeFull": 24,
+        "shapeTail": 20,
+        "shape": 20,
+        "explainedFull": 0,
+        "explainedTail": 0,
+        "explained": 0
+      },
+      "Gain": {
+        "alignedFull": 24,
+        "alignedTail": 23,
+        "aligned": 23,
+        "shapeFull": 24,
+        "shapeTail": 13,
+        "shape": 13,
+        "explainedFull": 0,
+        "explainedTail": 19,
+        "explained": 0
+      },
+      "FIR": {
+        "alignedFull": 24,
+        "alignedTail": 21,
+        "aligned": 21,
+        "shapeFull": 24,
+        "shapeTail": 6,
+        "shape": 6,
+        "explainedFull": 0,
+        "explainedTail": 19,
+        "explained": 0
+      },
+      "Drift": {
+        "alignedFull": 24,
+        "alignedTail": 22,
+        "aligned": 22,
+        "shapeFull": 24,
+        "shapeTail": 1,
+        "shape": 1,
+        "explainedFull": 0,
+        "explainedTail": 17,
+        "explained": 0
+      }
+    },
+    "CoreOut": {
+      "Original": {
+        "alignedFull": 24,
+        "alignedTail": 22,
+        "aligned": 22,
+        "shapeFull": 24,
+        "shapeTail": 22,
+        "shape": 22,
+        "explainedFull": 0,
+        "explainedTail": 0,
+        "explained": 0
+      },
+      "Gain": {
+        "alignedFull": 24,
+        "alignedTail": 19,
+        "aligned": 19,
+        "shapeFull": 24,
+        "shapeTail": 5,
+        "shape": 5,
+        "explainedFull": 1,
+        "explainedTail": 20,
+        "explained": 1
+      },
+      "FIR": {
+        "alignedFull": 24,
+        "alignedTail": 13,
+        "aligned": 13,
+        "shapeFull": 24,
+        "shapeTail": 0,
+        "shape": 0,
+        "explainedFull": 1,
+        "explainedTail": 19,
+        "explained": 1
+      },
+      "Drift": {
+        "alignedFull": 24,
+        "alignedTail": 19,
+        "aligned": 19,
+        "shapeFull": 24,
+        "shapeTail": 0,
+        "shape": 0,
+        "explainedFull": 1,
+        "explainedTail": 18,
+        "explained": 1
+      }
+    },
+    "CoreWithIn": {
+      "Original": {
+        "alignedFull": 24,
+        "alignedTail": 21,
+        "aligned": 21,
+        "shapeFull": 24,
+        "shapeTail": 21,
+        "shape": 21,
+        "explainedFull": 0,
+        "explainedTail": 0,
+        "explained": 0
+      },
+      "Gain": {
+        "alignedFull": 24,
+        "alignedTail": 15,
+        "aligned": 15,
+        "shapeFull": 24,
+        "shapeTail": 5,
+        "shape": 5,
+        "explainedFull": 0,
+        "explainedTail": 16,
+        "explained": 0
+      },
+      "FIR": {
+        "alignedFull": 24,
+        "alignedTail": 11,
+        "aligned": 11,
+        "shapeFull": 24,
+        "shapeTail": 0,
+        "shape": 0,
+        "explainedFull": 0,
+        "explainedTail": 18,
+        "explained": 0
+      },
+      "Drift": {
+        "alignedFull": 24,
+        "alignedTail": 16,
+        "aligned": 16,
+        "shapeFull": 24,
+        "shapeTail": 0,
+        "shape": 0,
+        "explainedFull": 0,
+        "explainedTail": 17,
+        "explained": 0
+      }
+    },
+    "WideOut": {
+      "Original": {
+        "alignedFull": 24,
+        "alignedTail": 23,
+        "aligned": 23,
+        "shapeFull": 24,
+        "shapeTail": 23,
+        "shape": 23,
+        "explainedFull": 0,
+        "explainedTail": 0,
+        "explained": 0
+      },
+      "Gain": {
+        "alignedFull": 24,
+        "alignedTail": 23,
+        "aligned": 23,
+        "shapeFull": 24,
+        "shapeTail": 4,
+        "shape": 4,
+        "explainedFull": 3,
+        "explainedTail": 23,
+        "explained": 3
+      },
+      "FIR": {
+        "alignedFull": 24,
+        "alignedTail": 21,
+        "aligned": 21,
+        "shapeFull": 24,
+        "shapeTail": 1,
+        "shape": 1,
+        "explainedFull": 4,
+        "explainedTail": 23,
+        "explained": 4
+      },
+      "Drift": {
+        "alignedFull": 24,
+        "alignedTail": 24,
+        "aligned": 24,
+        "shapeFull": 24,
+        "shapeTail": 0,
+        "shape": 0,
+        "explainedFull": 4,
+        "explainedTail": 22,
+        "explained": 4
+      }
+    },
+    "WideWithIn": {
+      "Original": {
+        "alignedFull": 24,
+        "alignedTail": 23,
+        "aligned": 23,
+        "shapeFull": 24,
+        "shapeTail": 23,
+        "shape": 23,
+        "explainedFull": 0,
+        "explainedTail": 0,
+        "explained": 0
+      },
+      "Gain": {
+        "alignedFull": 24,
+        "alignedTail": 20,
+        "aligned": 20,
+        "shapeFull": 24,
+        "shapeTail": 9,
+        "shape": 9,
+        "explainedFull": 0,
+        "explainedTail": 18,
+        "explained": 0
+      },
+      "FIR": {
+        "alignedFull": 24,
+        "alignedTail": 19,
+        "aligned": 19,
+        "shapeFull": 24,
+        "shapeTail": 5,
+        "shape": 5,
+        "explainedFull": 0,
+        "explainedTail": 20,
+        "explained": 0
+      },
+      "Drift": {
+        "alignedFull": 24,
+        "alignedTail": 24,
+        "aligned": 24,
+        "shapeFull": 24,
+        "shapeTail": 1,
+        "shape": 1,
+        "explainedFull": 0,
+        "explainedTail": 18,
+        "explained": 0
+      }
+    },
+    "Gain": {
+      "Original": {
+        "alignedFull": 24,
+        "alignedTail": 24,
+        "aligned": 24,
+        "shapeFull": 24,
+        "shapeTail": 24,
+        "shape": 24,
+        "explainedFull": 0,
+        "explainedTail": 0,
+        "explained": 0
+      },
+      "Gain": {
+        "alignedFull": 0,
+        "alignedTail": 0,
+        "aligned": 0,
+        "shapeFull": 0,
+        "shapeTail": 0,
+        "shape": 0,
+        "explainedFull": 24,
+        "explainedTail": 24,
+        "explained": 24
+      },
+      "FIR": {
+        "alignedFull": 0,
+        "alignedTail": 0,
+        "aligned": 0,
+        "shapeFull": 0,
+        "shapeTail": 0,
+        "shape": 0,
+        "explainedFull": 24,
+        "explainedTail": 24,
+        "explained": 24
+      },
+      "Drift": {
+        "alignedFull": 0,
+        "alignedTail": 0,
+        "aligned": 0,
+        "shapeFull": 0,
+        "shapeTail": 0,
+        "shape": 0,
+        "explainedFull": 24,
+        "explainedTail": 24,
+        "explained": 24
+      }
+    },
+    "Delay": {
+      "Original": {
+        "alignedFull": 24,
+        "alignedTail": 24,
+        "aligned": 24,
+        "shapeFull": 24,
+        "shapeTail": 24,
+        "shape": 24,
+        "explainedFull": 0,
+        "explainedTail": 0,
+        "explained": 0
+      },
+      "Gain": {
+        "alignedFull": 24,
+        "alignedTail": 24,
+        "aligned": 24,
+        "shapeFull": 24,
+        "shapeTail": 24,
+        "shape": 24,
+        "explainedFull": 0,
+        "explainedTail": 0,
+        "explained": 0
+      },
+      "FIR": {
+        "alignedFull": 0,
+        "alignedTail": 0,
+        "aligned": 0,
+        "shapeFull": 0,
+        "shapeTail": 0,
+        "shape": 0,
+        "explainedFull": 24,
+        "explainedTail": 24,
+        "explained": 24
+      },
+      "Drift": {
+        "alignedFull": 0,
+        "alignedTail": 0,
+        "aligned": 0,
+        "shapeFull": 0,
+        "shapeTail": 0,
+        "shape": 0,
+        "explainedFull": 24,
+        "explainedTail": 24,
+        "explained": 24
+      }
+    },
+    "Drift": {
+      "Original": {
+        "alignedFull": 24,
+        "alignedTail": 24,
+        "aligned": 24,
+        "shapeFull": 24,
+        "shapeTail": 24,
+        "shape": 24,
+        "explainedFull": 0,
+        "explainedTail": 0,
+        "explained": 0
+      },
+      "Gain": {
+        "alignedFull": 24,
+        "alignedTail": 23,
+        "aligned": 23,
+        "shapeFull": 0,
+        "shapeTail": 0,
+        "shape": 0,
+        "explainedFull": 24,
+        "explainedTail": 24,
+        "explained": 24
+      },
+      "FIR": {
+        "alignedFull": 24,
+        "alignedTail": 23,
+        "aligned": 23,
+        "shapeFull": 0,
+        "shapeTail": 0,
+        "shape": 0,
+        "explainedFull": 24,
+        "explainedTail": 24,
+        "explained": 24
+      },
+      "Drift": {
+        "alignedFull": 0,
+        "alignedTail": 0,
+        "aligned": 0,
+        "shapeFull": 0,
+        "shapeTail": 0,
+        "shape": 0,
+        "explainedFull": 24,
+        "explainedTail": 24,
+        "explained": 24
+      }
+    },
+    "Smooth": {
+      "Original": {
+        "alignedFull": 24,
+        "alignedTail": 24,
+        "aligned": 24,
+        "shapeFull": 24,
+        "shapeTail": 24,
+        "shape": 24,
+        "explainedFull": 0,
+        "explainedTail": 0,
+        "explained": 0
+      },
+      "Gain": {
+        "alignedFull": 24,
+        "alignedTail": 24,
+        "aligned": 24,
+        "shapeFull": 24,
+        "shapeTail": 24,
+        "shape": 24,
+        "explainedFull": 0,
+        "explainedTail": 0,
+        "explained": 0
+      },
+      "FIR": {
+        "alignedFull": 24,
+        "alignedTail": 24,
+        "aligned": 24,
+        "shapeFull": 24,
+        "shapeTail": 24,
+        "shape": 24,
+        "explainedFull": 0,
+        "explainedTail": 0,
+        "explained": 0
+      },
+      "Drift": {
+        "alignedFull": 24,
+        "alignedTail": 24,
+        "aligned": 24,
+        "shapeFull": 24,
+        "shapeTail": 24,
+        "shape": 24,
+        "explainedFull": 0,
+        "explainedTail": 0,
+        "explained": 0
+      }
+    },
+    "Noise": {
+      "Original": {
+        "alignedFull": 0,
+        "alignedTail": 0,
+        "aligned": 0,
+        "shapeFull": 0,
+        "shapeTail": 0,
+        "shape": 0,
+        "explainedFull": 0,
+        "explainedTail": 0,
+        "explained": 0
+      },
+      "Gain": {
+        "alignedFull": 0,
+        "alignedTail": 0,
+        "aligned": 0,
+        "shapeFull": 0,
+        "shapeTail": 0,
+        "shape": 0,
+        "explainedFull": 0,
+        "explainedTail": 0,
+        "explained": 0
+      },
+      "FIR": {
+        "alignedFull": 0,
+        "alignedTail": 0,
+        "aligned": 0,
+        "shapeFull": 0,
+        "shapeTail": 0,
+        "shape": 0,
+        "explainedFull": 0,
+        "explainedTail": 0,
+        "explained": 0
+      },
+      "Drift": {
+        "alignedFull": 0,
+        "alignedTail": 0,
+        "aligned": 0,
+        "shapeFull": 0,
+        "shapeTail": 0,
+        "shape": 0,
+        "explainedFull": 0,
+        "explainedTail": 0,
+        "explained": 0
+      }
+    },
+    "Remote": {
+      "Original": {
+        "alignedFull": 24,
+        "alignedTail": 19,
+        "aligned": 19,
+        "shapeFull": 24,
+        "shapeTail": 19,
+        "shape": 19,
+        "explainedFull": 0,
+        "explainedTail": 0,
+        "explained": 0
+      },
+      "Gain": {
+        "alignedFull": 24,
+        "alignedTail": 21,
+        "aligned": 21,
+        "shapeFull": 24,
+        "shapeTail": 8,
+        "shape": 8,
+        "explainedFull": 0,
+        "explainedTail": 19,
+        "explained": 0
+      },
+      "FIR": {
+        "alignedFull": 24,
+        "alignedTail": 15,
+        "aligned": 15,
+        "shapeFull": 24,
+        "shapeTail": 2,
+        "shape": 2,
+        "explainedFull": 0,
+        "explainedTail": 19,
+        "explained": 0
+      },
+      "Drift": {
+        "alignedFull": 24,
+        "alignedTail": 20,
+        "aligned": 20,
+        "shapeFull": 24,
+        "shapeTail": 0,
+        "shape": 0,
+        "explainedFull": 0,
+        "explainedTail": 16,
+        "explained": 0
+      }
+    },
+    "Exterior": {
+      "Original": {
+        "alignedFull": 24,
+        "alignedTail": 21,
+        "aligned": 21,
+        "shapeFull": 24,
+        "shapeTail": 21,
+        "shape": 21,
+        "explainedFull": 0,
+        "explainedTail": 0,
+        "explained": 0
+      },
+      "Gain": {
+        "alignedFull": 24,
+        "alignedTail": 14,
+        "aligned": 14,
+        "shapeFull": 24,
+        "shapeTail": 3,
+        "shape": 3,
+        "explainedFull": 0,
+        "explainedTail": 16,
+        "explained": 0
+      },
+      "FIR": {
+        "alignedFull": 24,
+        "alignedTail": 8,
+        "aligned": 8,
+        "shapeFull": 24,
+        "shapeTail": 0,
+        "shape": 0,
+        "explainedFull": 0,
+        "explainedTail": 18,
+        "explained": 0
+      },
+      "Drift": {
+        "alignedFull": 24,
+        "alignedTail": 16,
+        "aligned": 16,
+        "shapeFull": 24,
+        "shapeTail": 0,
+        "shape": 0,
+        "explainedFull": 0,
+        "explainedTail": 16,
+        "explained": 0
+      }
+    }
+  },
+  "decisions": {
+    "Remote": {
+      "residual": false,
+      "transfers": {
+        "Gain": false,
+        "FIR": false,
+        "Drift": false
+      }
+    },
+    "Exterior": {
+      "residual": false,
+      "transfers": {
+        "Gain": false,
+        "FIR": false,
+        "Drift": false
+      }
+    }
+  }
+}

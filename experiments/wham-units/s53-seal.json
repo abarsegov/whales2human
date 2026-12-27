@@ -1,0 +1,22 @@
+{
+  "source": {
+    "s52-tracks.npz": "dcdf69cc3da075a04aebb14703135837e11b03d95a7c427e09a5eb4bbf149d9f",
+    "s52-seal.json": "5a623ea06c5d13cfb93ca54b2940693f05f43acaa4ea22a138e4aff1f592633c",
+    "s52-ledger.json": "69aae4a4748598462c9e7520ae0a07bc41aa0ec4ca6ae2c2646c69e06849d0ff"
+  },
+  "scripts": {
+    "fit": "5d3d922fe53323d96c3762783ce62a023e7f170f7f6af248b0e62e0882801ed5",
+    "score": "30737da60c949e0ab8404691fdc9df2f49dff156f90aac996503bfe595df2c14",
+    "geometry": "c60b573707a7e71bb0895608d1fff47ebf9452e1c56d75da2fe4b52a0cb1c8b7",
+    "metrics": "e62ae5bfeccf43cbe262d9c6c3d6c544bf2aed39384231504cf49c48474ae933",
+    "audit": "3569232ce217bf4b88e92775d4cc8764081e65996143617225f3f29a70263587"
+  },
+  "fits": "cd87607efef4a1e731c7c3da5a5ede7e6e56b82cfabb99e9d8ad85aeec0b5378",
+  "minimum_ratio": 0.020231530666892816,
+  "maxima": {
+    "Gain": 3.885780586188048e-16,
+    "FIR": 3.8191672047105385e-14,
+    "Drift": 4.244868345715247e-15
+  },
+  "cpu": 4.21875
+}
