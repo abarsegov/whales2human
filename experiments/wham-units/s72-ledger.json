@@ -1,0 +1,9 @@
+{
+  "lock": "f098ac512a38fe8ac5b5404e21a5f5661e73b5f0419c6ecff77289d683404fcc",
+  "files": {
+    "s72-records.csv": "fb490ea29d47075e47b35400c26e4be5dee892f7bed9f08d23c77e41893582e7",
+    "s72-scenes.csv": "dad1e86ac1fa5cee72d5b915c5df3a67aee815282af1743cc9a47b3c2b3d5b31",
+    "s72-frames.csv": "513fc324126bbf6e48d55d5b8c1e22ef4e8c4f001a725203b3f735ff327ca959",
+    "s72-results.json": "54f0aa6ad129f6dca71ee66845e4fa6d8fab4159ac9a18f6b63765cb1a4e5f0d"
+  }
+}
