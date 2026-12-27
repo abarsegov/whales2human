@@ -1,0 +1,31 @@
+full IDN by Focal [(('0.0', 'zero'), 2353), (('1.0', 'nonzero'), 1423), (('blank', 'zero'), 157)]
+A+B IDN by Focal [(('0.0', 'zero'), 446), (('1.0', 'nonzero'), 182)]
+A nonzero vs B zero is uninformative. No IDN check of caller possible.
+First-pair strings: pressure tilt union, each in order s-2 through s
+credited n 7
+A pressure one [('+', 2), ('-', 5)] three [('+', 1), ('-', 6)]
+A tilt one [('+', 5), ('?', 2)] three [('+', 3), ('?', 4)]
+A union one [('+', 5), ('?', 2)] three [('+', 4), ('?', 3)]
+A first 0 --- +++ +++ sustained +
+A first -1 --- +++ +++ sustained +
+A first 1 --- +++ +++ sustained +
+B pressure one [('+', 4), ('-', 3)] three [('+', 3), ('-', 4)]
+B tilt one [('+', 3), ('-', 3), ('?', 1)] three [('+', 3), ('-', 4)]
+B union one [('+', 4), ('-', 3)] three [('+', 3), ('-', 4)]
+B first 0 --- --- --- sustained -
+B first -1 --- --- --- sustained -
+B first 1 --- --- --- sustained -
+usual_rule n 6
+A pressure one [('+', 2), ('-', 4)] three [('+', 1), ('-', 5)]
+A tilt one [('+', 5), ('?', 1)] three [('+', 3), ('?', 3)]
+A union one [('+', 5), ('?', 1)] three [('+', 4), ('?', 2)]
+A first 0 --- +++ +++ sustained +
+A first -1 --- +++ +++ sustained +
+A first 1 --- +++ +++ sustained +
+B pressure one [('+', 3), ('-', 3)] three [('+', 2), ('-', 4)]
+B tilt one [('+', 2), ('-', 3), ('?', 1)] three [('+', 2), ('-', 4)]
+B union one [('+', 3), ('-', 3)] three [('+', 2), ('-', 4)]
+B first 0 --- --- --- sustained -
+B first -1 --- --- --- sustained -
+B first 1 --- --- --- sustained -
+Grid vs analytic union agrees for 46 tag-seconds
