@@ -1,0 +1,10 @@
+{
+  "lock": "f91766caea5c90b877f17302b4b21a918d05e942e44bc5e566b72d3e732669f2",
+  "files": {
+    "s70-panels.npy": "e72af2866262820a34c119d275156f4aaaed79ac805a02647de269749c738ce3",
+    "s70-records.csv": "1a23d2e32016c031da5bb470b9ed8cd013bf88ee34a34295951734a468877f27",
+    "s70-clock.csv": "d28028fac0f7b82aba1fef0c56d4b5d340243cab311f29cc986df88cc1d51f80",
+    "s70-scenes.csv": "b5352645bbefd260ba6b9de24251bdeb0261f3a86dd79c52a7ffcb7bd55660b9",
+    "s70-results.json": "39ff43ab1006081d35e8304e5326b964bc664a6047e1d76dfeb5c9ccb54c4f1d"
+  }
+}

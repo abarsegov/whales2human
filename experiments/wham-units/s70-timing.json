@@ -1,0 +1,228 @@
+{
+  "ledger": "edf9d6499a776f0aaae69e7424975a72dd0e40dba1d8435ff28582f30c500285",
+  "scheduled_hits": [
+    3
+  ],
+  "detected_hits": [
+    3,
+    4
+  ],
+  "draws": [
+    {
+      "draw": 0,
+      "raw_excess": -0.03363033989129503,
+      "raw_reach": 178,
+      "raw_hit": 0,
+      "detected_excess": -0.03377584054979009,
+      "detected_reach": 175,
+      "detected_hit": 0
+    },
+    {
+      "draw": 1,
+      "raw_excess": -0.01620070317368489,
+      "raw_reach": 103,
+      "raw_hit": 0,
+      "detected_excess": -0.014991235063116736,
+      "detected_reach": 99,
+      "detected_hit": 0
+    },
+    {
+      "draw": 2,
+      "raw_excess": -0.009291340970813706,
+      "raw_reach": 82,
+      "raw_hit": 0,
+      "detected_excess": -0.012532609473463366,
+      "detected_reach": 91,
+      "detected_hit": 0
+    },
+    {
+      "draw": 3,
+      "raw_excess": 0.27838817266839455,
+      "raw_reach": 0,
+      "raw_hit": 1,
+      "detected_excess": 0.29694415102255395,
+      "detected_reach": 0,
+      "detected_hit": 1
+    },
+    {
+      "draw": 4,
+      "raw_excess": 0.10425500497402895,
+      "raw_reach": 12,
+      "raw_hit": 0,
+      "detected_excess": 0.10736537535516354,
+      "detected_reach": 9,
+      "detected_hit": 1
+    },
+    {
+      "draw": 5,
+      "raw_excess": -0.03928412442796571,
+      "raw_reach": 187,
+      "raw_hit": 0,
+      "detected_excess": -0.03756881140115535,
+      "detected_reach": 178,
+      "detected_hit": 0
+    },
+    {
+      "draw": 6,
+      "raw_excess": -0.03166179158042573,
+      "raw_reach": 170,
+      "raw_hit": 0,
+      "detected_excess": -0.031516588189290005,
+      "detected_reach": 169,
+      "detected_hit": 0
+    },
+    {
+      "draw": 7,
+      "raw_excess": 0.037476448372633385,
+      "raw_reach": 35,
+      "raw_hit": 0,
+      "detected_excess": 0.0454745527517465,
+      "detected_reach": 30,
+      "detected_hit": 0
+    },
+    {
+      "draw": 8,
+      "raw_excess": 0.08211318139898681,
+      "raw_reach": 18,
+      "raw_hit": 0,
+      "detected_excess": 0.08267175474692531,
+      "detected_reach": 15,
+      "detected_hit": 0
+    },
+    {
+      "draw": 9,
+      "raw_excess": 0.05184281250461734,
+      "raw_reach": 27,
+      "raw_hit": 0,
+      "detected_excess": 0.06008604027670178,
+      "detected_reach": 26,
+      "detected_hit": 0
+    },
+    {
+      "draw": 10,
+      "raw_excess": 0.06472504889197818,
+      "raw_reach": 23,
+      "raw_hit": 0,
+      "detected_excess": 0.05842375344788445,
+      "detected_reach": 24,
+      "detected_hit": 0
+    },
+    {
+      "draw": 11,
+      "raw_excess": -0.04062554569110666,
+      "raw_reach": 192,
+      "raw_hit": 0,
+      "detected_excess": -0.03862128700571904,
+      "detected_reach": 189,
+      "detected_hit": 0
+    },
+    {
+      "draw": 12,
+      "raw_excess": 0.016738142552650687,
+      "raw_reach": 45,
+      "raw_hit": 0,
+      "detected_excess": 0.01189001739623794,
+      "detected_reach": 53,
+      "detected_hit": 0
+    },
+    {
+      "draw": 13,
+      "raw_excess": 0.02872619647380463,
+      "raw_reach": 33,
+      "raw_hit": 0,
+      "detected_excess": 0.0274043455120721,
+      "detected_reach": 31,
+      "detected_hit": 0
+    },
+    {
+      "draw": 14,
+      "raw_excess": -0.02717311871983448,
+      "raw_reach": 117,
+      "raw_hit": 0,
+      "detected_excess": -0.02584141796718587,
+      "detected_reach": 120,
+      "detected_hit": 0
+    },
+    {
+      "draw": 15,
+      "raw_excess": -0.03586941439863865,
+      "raw_reach": 176,
+      "raw_hit": 0,
+      "detected_excess": -0.034786458697619295,
+      "detected_reach": 171,
+      "detected_hit": 0
+    },
+    {
+      "draw": 16,
+      "raw_excess": -0.047401838901165165,
+      "raw_reach": 198,
+      "raw_hit": 0,
+      "detected_excess": -0.047947958551862374,
+      "detected_reach": 198,
+      "detected_hit": 0
+    },
+    {
+      "draw": 17,
+      "raw_excess": -0.05380710474255905,
+      "raw_reach": 198,
+      "raw_hit": 0,
+      "detected_excess": -0.0534205631892377,
+      "detected_reach": 199,
+      "detected_hit": 0
+    },
+    {
+      "draw": 18,
+      "raw_excess": 0.027790506934285236,
+      "raw_reach": 38,
+      "raw_hit": 0,
+      "detected_excess": 0.02150770311156968,
+      "detected_reach": 44,
+      "detected_hit": 0
+    },
+    {
+      "draw": 19,
+      "raw_excess": -0.0033628874888375097,
+      "raw_reach": 72,
+      "raw_hit": 0,
+      "detected_excess": -0.0016738961371082386,
+      "detected_reach": 68,
+      "detected_hit": 0
+    },
+    {
+      "draw": 20,
+      "raw_excess": -0.015211220790931467,
+      "raw_reach": 94,
+      "raw_hit": 0,
+      "detected_excess": -0.01779628594057651,
+      "detected_reach": 100,
+      "detected_hit": 0
+    },
+    {
+      "draw": 21,
+      "raw_excess": 0.12193214922486156,
+      "raw_reach": 10,
+      "raw_hit": 0,
+      "detected_excess": 0.11553843562642688,
+      "detected_reach": 11,
+      "detected_hit": 0
+    },
+    {
+      "draw": 22,
+      "raw_excess": -0.02010475045347452,
+      "raw_reach": 100,
+      "raw_hit": 0,
+      "detected_excess": -0.022044106543539804,
+      "detected_reach": 103,
+      "detected_hit": 0
+    },
+    {
+      "draw": 23,
+      "raw_excess": -0.03950168279139552,
+      "raw_reach": 165,
+      "raw_hit": 0,
+      "detected_excess": -0.039215592017719875,
+      "detected_reach": 162,
+      "detected_hit": 0
+    }
+  ]
+}

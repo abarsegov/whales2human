@@ -1,0 +1,1078 @@
+{
+  "totals": {
+    "H": {
+      "Ref": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 24,
+        "paired": 24,
+        "gain": 21,
+        "loss": 0,
+        "near": 0.9261306016140701,
+        "sides": 0.8101248182297476,
+        "delta": 0.11602866792507768,
+        "base": {
+          "valid": 24,
+          "hit": 24,
+          "grade": 2,
+          "full": 0.7297565712578353,
+          "score": 0.5703976009625074,
+          "excess": 0.5665883414511347,
+          "extra": -0.0036899874707581604
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 24,
+          "grade": 1,
+          "full": 0.7922736620250034,
+          "score": 0.6384818917790741,
+          "excess": 0.6395010530664822,
+          "extra": -0.004819698789919835
+        }
+      },
+      "X": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 24,
+        "paired": 24,
+        "gain": 4,
+        "loss": 1,
+        "near": 0.8729364842575378,
+        "sides": 0.6888219918079225,
+        "delta": 0.18256390853538304,
+        "base": {
+          "valid": 24,
+          "hit": 5,
+          "grade": 5,
+          "full": 0.5036606198363787,
+          "score": 0.02626271493273197,
+          "excess": 0.02473365192889471,
+          "extra": -7.546138725191866e-05
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 5,
+          "grade": 2,
+          "full": 0.5824673976331299,
+          "score": 0.0515823409111573,
+          "excess": 0.04862328568094863,
+          "extra": 0.014466977057052697
+        }
+      },
+      "Rank": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 24,
+        "paired": 24,
+        "gain": 5,
+        "loss": 1,
+        "near": 0.9071629720034284,
+        "sides": 0.6702420259174429,
+        "delta": 0.24046664365275397,
+        "base": {
+          "valid": 24,
+          "hit": 2,
+          "grade": 2,
+          "full": 0.4433541284313095,
+          "score": 0.003455118151465696,
+          "excess": 0.006225922538288395,
+          "extra": -0.0002553539362423981
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 4,
+          "grade": 4,
+          "full": 0.49481372218412684,
+          "score": 0.004544850961569225,
+          "excess": 0.0027497781691181427,
+          "extra": 0.0006589730341131303
+        }
+      },
+      "Flat": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 24,
+        "paired": 24,
+        "gain": 1,
+        "loss": 2,
+        "near": 0.8868679953079912,
+        "sides": 0.6945100282894462,
+        "delta": 0.19178590539145066,
+        "base": {
+          "valid": 24,
+          "hit": 3,
+          "grade": 3,
+          "full": 0.4639089703825156,
+          "score": -0.00603681779242257,
+          "excess": -0.0045712612368914085,
+          "extra": -0.0033638466740044076
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 1,
+          "grade": 1,
+          "full": 0.536703674220713,
+          "score": -0.00920127621507033,
+          "excess": -0.0069696579109911104,
+          "extra": -0.006546661321623977
+        }
+      },
+      "Noise": {
+        "quiet": 20,
+        "present": 0,
+        "available": 0,
+        "clock": 0,
+        "paired": 0,
+        "gain": 0,
+        "loss": 0,
+        "near": null,
+        "sides": null,
+        "delta": null,
+        "base": {
+          "valid": 0,
+          "hit": 0,
+          "grade": 0,
+          "full": null,
+          "score": null,
+          "excess": null,
+          "extra": null
+        },
+        "pool": {
+          "valid": 0,
+          "hit": 0,
+          "grade": 0,
+          "full": null,
+          "score": null,
+          "excess": null,
+          "extra": null
+        }
+      }
+    },
+    "J": {
+      "Ref": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 24,
+        "paired": 24,
+        "gain": 18,
+        "loss": 0,
+        "near": 0.9270919264034941,
+        "sides": 0.8069839885038224,
+        "delta": 0.12034096097970484,
+        "base": {
+          "valid": 24,
+          "hit": 24,
+          "grade": 2,
+          "full": 0.7176814928348365,
+          "score": 0.5405029986300658,
+          "excess": 0.5409307072822256,
+          "extra": -0.0037291530947836105
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 24,
+          "grade": 1,
+          "full": 0.7823020999318304,
+          "score": 0.6126742486328582,
+          "excess": 0.6119100104265379,
+          "extra": -0.005442792158352916
+        }
+      },
+      "X": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 24,
+        "paired": 24,
+        "gain": 3,
+        "loss": 1,
+        "near": 0.8731770327980529,
+        "sides": 0.6656124473391392,
+        "delta": 0.19913364811737938,
+        "base": {
+          "valid": 24,
+          "hit": 4,
+          "grade": 3,
+          "full": 0.5234985657985909,
+          "score": 0.016969728097248907,
+          "excess": 0.017224303396655545,
+          "extra": -0.010504622905359268
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 4,
+          "grade": 2,
+          "full": 0.5969421335545636,
+          "score": 0.0382415430536321,
+          "excess": 0.03544172082250606,
+          "extra": 0.0031445139638061146
+        }
+      },
+      "Rank": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 24,
+        "paired": 24,
+        "gain": 4,
+        "loss": 2,
+        "near": 0.9079726050051258,
+        "sides": 0.6625949414185797,
+        "delta": 0.24274976466219703,
+        "base": {
+          "valid": 24,
+          "hit": 3,
+          "grade": 3,
+          "full": 0.4477220630958368,
+          "score": -0.004638382509163661,
+          "excess": -0.006392605250823708,
+          "extra": -0.008207110452161596
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 4,
+          "grade": 4,
+          "full": 0.49929105555104747,
+          "score": 0.002549773272147544,
+          "excess": 0.0031228064419856925,
+          "extra": 0.001590131672546274
+        }
+      },
+      "Flat": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 24,
+        "paired": 24,
+        "gain": 1,
+        "loss": 1,
+        "near": 0.8789901284646041,
+        "sides": 0.6745183987932026,
+        "delta": 0.20464225074666148,
+        "base": {
+          "valid": 24,
+          "hit": 2,
+          "grade": 2,
+          "full": 0.4944407121554036,
+          "score": -0.010284800575210886,
+          "excess": -0.010296780248538496,
+          "extra": -0.009851711762861624
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 1,
+          "grade": 1,
+          "full": 0.5685207893115389,
+          "score": -0.0006315455429915743,
+          "excess": 0.00039312525900983596,
+          "extra": 0.0003243924110931831
+        }
+      },
+      "Noise": {
+        "quiet": 24,
+        "present": 0,
+        "available": 0,
+        "clock": 0,
+        "paired": 0,
+        "gain": 0,
+        "loss": 0,
+        "near": null,
+        "sides": null,
+        "delta": null,
+        "base": {
+          "valid": 0,
+          "hit": 0,
+          "grade": 0,
+          "full": null,
+          "score": null,
+          "excess": null,
+          "extra": null
+        },
+        "pool": {
+          "valid": 0,
+          "hit": 0,
+          "grade": 0,
+          "full": null,
+          "score": null,
+          "excess": null,
+          "extra": null
+        }
+      }
+    },
+    "D": {
+      "Ref": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 24,
+        "paired": 24,
+        "gain": 24,
+        "loss": 0,
+        "near": 0.8644027297757788,
+        "sides": 0.6530625358501219,
+        "delta": 0.2038734660684128,
+        "base": {
+          "valid": 24,
+          "hit": 24,
+          "grade": 1,
+          "full": 0.6587817223712347,
+          "score": 0.4446091268962051,
+          "excess": 0.44484536990085266,
+          "extra": -0.0010397453885492292
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 24,
+          "grade": 1,
+          "full": 0.768943359598076,
+          "score": 0.5714299525302741,
+          "excess": 0.573539691978947,
+          "extra": -0.0015217790497316086
+        }
+      },
+      "X": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 24,
+        "paired": 24,
+        "gain": 4,
+        "loss": 1,
+        "near": 0.786486901563662,
+        "sides": 0.47787429691735983,
+        "delta": 0.31534796332757387,
+        "base": {
+          "valid": 24,
+          "hit": 4,
+          "grade": 4,
+          "full": 0.4741442628135527,
+          "score": 0.015608474215517844,
+          "excess": 0.013189803028234042,
+          "extra": -0.013439744808067233
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 3,
+          "grade": 1,
+          "full": 0.6044580239927102,
+          "score": 0.034587152981359184,
+          "excess": 0.034794033746187225,
+          "extra": 0.007727858702877774
+        }
+      },
+      "Rank": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 24,
+        "paired": 24,
+        "gain": 5,
+        "loss": 2,
+        "near": 0.8475633840585726,
+        "sides": 0.4268156006987683,
+        "delta": 0.4237601985305951,
+        "base": {
+          "valid": 24,
+          "hit": 3,
+          "grade": 3,
+          "full": 0.42181270412961336,
+          "score": -0.0007921325269083105,
+          "excess": 0.0002741252986639323,
+          "extra": -0.003190349642396102
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 4,
+          "grade": 4,
+          "full": 0.536559347450685,
+          "score": 0.011414136225802049,
+          "excess": 0.012222179923967524,
+          "extra": 0.0061832846469551134
+        }
+      },
+      "Flat": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 24,
+        "paired": 24,
+        "gain": 2,
+        "loss": 3,
+        "near": 0.795312302610012,
+        "sides": 0.4600628538813382,
+        "delta": 0.3272579995848858,
+        "base": {
+          "valid": 24,
+          "hit": 3,
+          "grade": 3,
+          "full": 0.45857182560901455,
+          "score": -0.000298843510082864,
+          "excess": -0.0015620487181148034,
+          "extra": 0.0017615754340209733
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 0,
+          "grade": 0,
+          "full": 0.5661938495950805,
+          "score": -0.013015740222802167,
+          "excess": -0.011585878754606326,
+          "extra": -0.010169702500043912
+        }
+      },
+      "Noise": {
+        "quiet": 20,
+        "present": 0,
+        "available": 0,
+        "clock": 0,
+        "paired": 0,
+        "gain": 0,
+        "loss": 0,
+        "near": null,
+        "sides": null,
+        "delta": null,
+        "base": {
+          "valid": 0,
+          "hit": 0,
+          "grade": 0,
+          "full": null,
+          "score": null,
+          "excess": null,
+          "extra": null
+        },
+        "pool": {
+          "valid": 0,
+          "hit": 0,
+          "grade": 0,
+          "full": null,
+          "score": null,
+          "excess": null,
+          "extra": null
+        }
+      }
+    },
+    "K": {
+      "Ref": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 24,
+        "paired": 24,
+        "gain": 24,
+        "loss": 0,
+        "near": 0.8522392542250828,
+        "sides": 0.6303428611004513,
+        "delta": 0.21779512117076988,
+        "base": {
+          "valid": 24,
+          "hit": 24,
+          "grade": 2,
+          "full": 0.6444743831090649,
+          "score": 0.3991433368984133,
+          "excess": 0.3988441960463802,
+          "extra": -0.005378550906844082
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 24,
+          "grade": 2,
+          "full": 0.7591082318391331,
+          "score": 0.5235466866479065,
+          "excess": 0.5206533692078499,
+          "extra": -0.003984663818068224
+        }
+      },
+      "X": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 24,
+        "paired": 24,
+        "gain": 5,
+        "loss": 1,
+        "near": 0.7800374797663472,
+        "sides": 0.44246852864226704,
+        "delta": 0.3380524430511759,
+        "base": {
+          "valid": 24,
+          "hit": 2,
+          "grade": 2,
+          "full": 0.49255277232759814,
+          "score": 0.006597736971644398,
+          "excess": 0.006163503739818584,
+          "extra": -0.012021076413167343
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 5,
+          "grade": 3,
+          "full": 0.6225492496695939,
+          "score": 0.037482221235519336,
+          "excess": 0.03159975609614697,
+          "extra": 0.004342413104081205
+        }
+      },
+      "Rank": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 24,
+        "paired": 24,
+        "gain": 6,
+        "loss": 2,
+        "near": 0.8553040782954751,
+        "sides": 0.44344062555552577,
+        "delta": 0.40956941956344367,
+        "base": {
+          "valid": 24,
+          "hit": 2,
+          "grade": 2,
+          "full": 0.4159889126850186,
+          "score": -0.006503199593446199,
+          "excess": -0.007105150151000506,
+          "extra": -0.0064314925661583585
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 4,
+          "grade": 4,
+          "full": 0.529085517021047,
+          "score": 0.011872130996289296,
+          "excess": 0.010062306888023792,
+          "extra": 0.012933053525460727
+        }
+      },
+      "Flat": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 24,
+        "paired": 24,
+        "gain": 3,
+        "loss": 2,
+        "near": 0.77528847282116,
+        "sides": 0.4273911414979699,
+        "delta": 0.349902917772673,
+        "base": {
+          "valid": 24,
+          "hit": 2,
+          "grade": 2,
+          "full": 0.487784046801286,
+          "score": 0.0029195599918983156,
+          "excess": 0.005125349749467153,
+          "extra": 0.007395260217643212
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 1,
+          "grade": 1,
+          "full": 0.6055689875489123,
+          "score": -0.005645574514927843,
+          "excess": -0.009482855624651721,
+          "extra": -0.004066454485838382
+        }
+      },
+      "Noise": {
+        "quiet": 24,
+        "present": 0,
+        "available": 0,
+        "clock": 0,
+        "paired": 0,
+        "gain": 0,
+        "loss": 0,
+        "near": null,
+        "sides": null,
+        "delta": null,
+        "base": {
+          "valid": 0,
+          "hit": 0,
+          "grade": 0,
+          "full": null,
+          "score": null,
+          "excess": null,
+          "extra": null
+        },
+        "pool": {
+          "valid": 0,
+          "hit": 0,
+          "grade": 0,
+          "full": null,
+          "score": null,
+          "excess": null,
+          "extra": null
+        }
+      }
+    },
+    "B": {
+      "Ref": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 0,
+        "paired": 24,
+        "gain": 0,
+        "loss": 0,
+        "near": 1.0,
+        "sides": 1.0,
+        "delta": 0.0,
+        "base": {
+          "valid": 24,
+          "hit": 24,
+          "grade": 0,
+          "full": 0.9999522162865904,
+          "score": 0.9999540466990751,
+          "excess": 0.9985338247528316,
+          "extra": -4.958617180750302e-07
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 24,
+          "grade": 0,
+          "full": 0.9999522162865904,
+          "score": 0.9999540466990751,
+          "excess": 0.9985338247528316,
+          "extra": -4.958617180750302e-07
+        }
+      },
+      "X": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 0,
+        "paired": 24,
+        "gain": 0,
+        "loss": 0,
+        "near": 1.0,
+        "sides": 1.0,
+        "delta": 0.0,
+        "base": {
+          "valid": 24,
+          "hit": 1,
+          "grade": 1,
+          "full": 0.018605387363213568,
+          "score": -0.017050663534471537,
+          "excess": -0.019274746008162265,
+          "extra": -0.014209875052276635
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 1,
+          "grade": 1,
+          "full": 0.018605387363213564,
+          "score": -0.017050663534471544,
+          "excess": -0.019274746008162265,
+          "extra": -0.014209875052276631
+        }
+      },
+      "Rank": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 0,
+        "paired": 24,
+        "gain": 0,
+        "loss": 0,
+        "near": 1.0,
+        "sides": 1.0,
+        "delta": 0.0,
+        "base": {
+          "valid": 24,
+          "hit": 0,
+          "grade": 0,
+          "full": 0.020003779477136455,
+          "score": -0.015645440269917668,
+          "excess": -0.015741483889079286,
+          "extra": -0.015426651488350367
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 0,
+          "grade": 0,
+          "full": 0.020003779477136455,
+          "score": -0.01564544026991767,
+          "excess": -0.01574148388907929,
+          "extra": -0.015426651488350372
+        }
+      },
+      "Flat": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 0,
+        "paired": 24,
+        "gain": 0,
+        "loss": 0,
+        "near": 1.0,
+        "sides": 1.0,
+        "delta": 0.0,
+        "base": {
+          "valid": 24,
+          "hit": 0,
+          "grade": 0,
+          "full": 0.00933723309543557,
+          "score": -0.01886588631281575,
+          "excess": -0.017451019736164836,
+          "extra": -0.01911155455733496
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 0,
+          "grade": 0,
+          "full": 0.009337233095435566,
+          "score": -0.018865886312815754,
+          "excess": -0.017451019736164836,
+          "extra": -0.01911155455733496
+        }
+      },
+      "Noise": {
+        "quiet": 24,
+        "present": 0,
+        "available": 0,
+        "clock": 0,
+        "paired": 0,
+        "gain": 0,
+        "loss": 0,
+        "near": null,
+        "sides": null,
+        "delta": null,
+        "base": {
+          "valid": 0,
+          "hit": 0,
+          "grade": 0,
+          "full": null,
+          "score": null,
+          "excess": null,
+          "extra": null
+        },
+        "pool": {
+          "valid": 0,
+          "hit": 0,
+          "grade": 0,
+          "full": null,
+          "score": null,
+          "excess": null,
+          "extra": null
+        }
+      }
+    },
+    "U": {
+      "Ref": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 0,
+        "paired": 24,
+        "gain": 0,
+        "loss": 0,
+        "near": 1.0,
+        "sides": 1.0,
+        "delta": 0.0,
+        "base": {
+          "valid": 24,
+          "hit": 24,
+          "grade": 0,
+          "full": 0.9999536334640862,
+          "score": 0.9999554064181038,
+          "excess": 0.9985393252734707,
+          "extra": -5.820069952644502e-07
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 24,
+          "grade": 0,
+          "full": 0.999953633464086,
+          "score": 0.9999554064181038,
+          "excess": 0.9985393252734707,
+          "extra": -5.820069952089391e-07
+        }
+      },
+      "X": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 0,
+        "paired": 24,
+        "gain": 0,
+        "loss": 0,
+        "near": 1.0,
+        "sides": 1.0,
+        "delta": 0.0,
+        "base": {
+          "valid": 24,
+          "hit": 24,
+          "grade": 0,
+          "full": 0.9999588194477734,
+          "score": 0.9999603839895322,
+          "excess": 0.9986124982957896,
+          "extra": -1.9459031039836816e-06
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 24,
+          "grade": 0,
+          "full": 0.9999588194477734,
+          "score": 0.9999603839895322,
+          "excess": 0.9986124982957896,
+          "extra": -1.9459031039836816e-06
+        }
+      },
+      "Rank": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 0,
+        "paired": 24,
+        "gain": 0,
+        "loss": 0,
+        "near": 1.0,
+        "sides": 1.0,
+        "delta": 0.0,
+        "base": {
+          "valid": 24,
+          "hit": 24,
+          "grade": 24,
+          "full": 0.9998868325885555,
+          "score": 0.9998879803431193,
+          "excess": 0.999525586659638,
+          "extra": 0.43088090563350234
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 24,
+          "grade": 24,
+          "full": 0.9998868325885555,
+          "score": 0.9998879803431194,
+          "excess": 0.999525586659638,
+          "extra": 0.4308809056335024
+        }
+      },
+      "Flat": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 0,
+        "paired": 24,
+        "gain": 0,
+        "loss": 0,
+        "near": 1.0,
+        "sides": 1.0,
+        "delta": 0.0,
+        "base": {
+          "valid": 24,
+          "hit": 1,
+          "grade": 1,
+          "full": 0.08217449065014351,
+          "score": -0.012390246349905324,
+          "excess": -0.010147465402474265,
+          "extra": -0.00838664854136929
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 1,
+          "grade": 1,
+          "full": 0.08217449065014348,
+          "score": -0.012390246349905317,
+          "excess": -0.010147465402474257,
+          "extra": -0.008386648541369283
+        }
+      },
+      "Noise": {
+        "quiet": 24,
+        "present": 0,
+        "available": 0,
+        "clock": 0,
+        "paired": 0,
+        "gain": 0,
+        "loss": 0,
+        "near": null,
+        "sides": null,
+        "delta": null,
+        "base": {
+          "valid": 0,
+          "hit": 0,
+          "grade": 0,
+          "full": null,
+          "score": null,
+          "excess": null,
+          "extra": null
+        },
+        "pool": {
+          "valid": 0,
+          "hit": 0,
+          "grade": 0,
+          "full": null,
+          "score": null,
+          "excess": null,
+          "extra": null
+        }
+      }
+    },
+    "T": {
+      "Ref": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 0,
+        "paired": 24,
+        "gain": 0,
+        "loss": 0,
+        "near": 0.9988543315300087,
+        "sides": 0.9942421392373273,
+        "delta": 0.004244788465647048,
+        "base": {
+          "valid": 24,
+          "hit": 1,
+          "grade": 1,
+          "full": 0.027001177975623552,
+          "score": -0.007195138980872621,
+          "excess": -0.005704841156731368,
+          "extra": -0.009286423701217631
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 2,
+          "grade": 2,
+          "full": 0.026946133724716787,
+          "score": -0.01139574250095117,
+          "excess": -0.007899509023931538,
+          "extra": -0.009858192448088016
+        }
+      },
+      "X": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 0,
+        "paired": 24,
+        "gain": 0,
+        "loss": 0,
+        "near": 0.9987602851770274,
+        "sides": 0.9935504557605674,
+        "delta": 0.005062686330778915,
+        "base": {
+          "valid": 24,
+          "hit": 1,
+          "grade": 1,
+          "full": 0.029285675178147723,
+          "score": -0.012421550690341277,
+          "excess": -0.010389718497054145,
+          "extra": -0.016719190029136292
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 2,
+          "grade": 2,
+          "full": 0.025347173233969386,
+          "score": -0.016200094637488782,
+          "excess": -0.013761922268290051,
+          "extra": -0.017092431298749978
+        }
+      },
+      "Rank": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 0,
+        "paired": 24,
+        "gain": 0,
+        "loss": 0,
+        "near": 0.998901876545762,
+        "sides": 0.9883386075943107,
+        "delta": 0.010423497772561297,
+        "base": {
+          "valid": 24,
+          "hit": 1,
+          "grade": 1,
+          "full": 0.026808194820185816,
+          "score": -0.011576101372493968,
+          "excess": -0.008656297529119646,
+          "extra": -0.013996879708292331
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 2,
+          "grade": 2,
+          "full": 0.02471922868931469,
+          "score": -0.01645285503521606,
+          "excess": -0.013941241584418375,
+          "extra": -0.017587205169646285
+        }
+      },
+      "Flat": {
+        "quiet": 0,
+        "present": 24,
+        "available": 24,
+        "clock": 0,
+        "paired": 24,
+        "gain": 0,
+        "loss": 0,
+        "near": 0.9985978486187284,
+        "sides": 0.9948047189174424,
+        "delta": 0.0038050452220371456,
+        "base": {
+          "valid": 24,
+          "hit": 1,
+          "grade": 1,
+          "full": 0.025020230572619005,
+          "score": -0.009568435398420649,
+          "excess": -0.00922058063172881,
+          "extra": -0.015435557112018295
+        },
+        "pool": {
+          "valid": 24,
+          "hit": 1,
+          "grade": 1,
+          "full": 0.02442781180668587,
+          "score": -0.01540971456358159,
+          "excess": -0.013017615050085016,
+          "extra": -0.017959444064965503
+        }
+      },
+      "Noise": {
+        "quiet": 20,
+        "present": 0,
+        "available": 0,
+        "clock": 0,
+        "paired": 0,
+        "gain": 0,
+        "loss": 0,
+        "near": null,
+        "sides": null,
+        "delta": null,
+        "base": {
+          "valid": 0,
+          "hit": 0,
+          "grade": 0,
+          "full": null,
+          "score": null,
+          "excess": null,
+          "extra": null
+        },
+        "pool": {
+          "valid": 0,
+          "hit": 0,
+          "grade": 0,
+          "full": null,
+          "score": null,
+          "excess": null,
+          "extra": null
+        }
+      }
+    }
+  },
+  "gates": {
+    "clock": true,
+    "clock_shared": true,
+    "controls": false,
+    "transfer": false,
+    "transfer_shared": false,
+    "grade": false,
+    "grade_shared": false,
+    "pooling": false
+  }
+}
