@@ -88,3 +88,5 @@ We expect both to hold, test 1 with less than +0.32.
 ## Outcome, 23:44 UTC on 26 December 2026: TOO FEW, not scored
 
 With [the new whales of @lemonleks](https://github.com/lemonleks/whales2human/blob/79931bd84a9/experiments/whale-distances/new/README.md), `distances-new.csv` with SHA-256 `d13dade8d0d6`. 10 whales on 9 new dates 85 km inside, 4 on 4 in Jordan Basin, and not one pair, neither at the same moment nor hours apart ([count](new-count.txt), [score](new-score.txt)). Needed were stretches worth 12 and 14. Which way they swam was not looked at. **This says nothing about the common course or the water.**
+
+**Changed on 27 December 2026, after this and before any other new whale:** the program called test 1 "too few" whenever there was no pair of whales hours apart, also with enough whales heard together. Now each test counts its own pairs. @lemonleks [found it](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8106636768). The rules and the scores of the known whales are the same.

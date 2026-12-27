@@ -333,9 +333,7 @@ def main(what, *a):
         for place in NAME:
             w, f = ([x for x in X if x["place"] == place] for X in (new, fresh))
             print(f"{NAME[place]}: {len(w)} whales, {len(f)} on {len({x['date'] for x in f})} new dates, {sum(p[0]['place'] == place for p in P)} pairs at the same moment, {sum(p[0]['place'] == place for p in Q)} hours apart")
-    worth = [0, 0]
-    if len(P) > 1 and len(Q) > 1:
-        worth = [answer(*parts(P, stretches(P)), 10)[3], water(P, Q, n=10)[1]]
+    worth = [answer(*parts(P, stretches(P)), 10)[3] if len(P) > 1 else 0, water(P, Q, n=10)[1] if len(P) > 1 and len(Q) > 1 else 0]
     enough = [w >= e for w, e in zip(worth, ENOUGH)]
     print(f"stretches worth {worth[0]:.1f} for test 1 and {worth[1]:.1f} for test 2, needed {ENOUGH[0]} and {ENOUGH[1]}")
     if what == "known":

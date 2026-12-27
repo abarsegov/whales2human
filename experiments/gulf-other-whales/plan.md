@@ -64,3 +64,9 @@ So a way that lasts would be seen. That it does *not* last would be shown only e
 Shown without a vote: `after`, all of it named in the program: speeds of 1.5, 2.5 and 3 m/s, the distance itself in place of the least one, sure distances only, places, recorders, bearings 60 degrees apart and more, hours in five parts, the tide taken off, weeks from each weekday, without the heaviest stretch.
 
 **New whales:** when @lemonleks publishes more, the same program runs once on their dates that nobody had looked at (`score NEW OLD known-dates.csv`). That will be the confirmation, whatever comes out here.
+
+## Outcome on new whales, 23:44 UTC on 26 December 2026: TOO FEW, not scored
+
+With [the new whales of @lemonleks](https://github.com/lemonleks/whales2human/blob/79931bd84a9/experiments/whale-distances/new/README.md), `distances-new.csv` with SHA-256 `d13dade8d0d6`. 14 whales on 13 new dates, and no two in different recordings 12 to 90 minutes apart ([count](new-count.txt), [score](new-score.txt)). Needed were stretches worth 12. Which way they swam was not looked at.
+
+**Changed on 27 December 2026, after this and before any other new whale:** if whales heard together are too few, stretches worth less than 12, the program says nothing about "less than half". Before, it would have compared with zero. In `same_way.py` test 1 no longer waits for whales hours apart. @lemonleks [found both](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8106636768). The scores of the known whales are the same.
