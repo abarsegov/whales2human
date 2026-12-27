@@ -1,0 +1,17 @@
+marks.csv 917958a3abb405f23b1df9bd96ca31a0e399636f89ddbced0296a758a053c9f9
+even/beginnings.csv.gz e4ee98faa587e1ffc6f11d88af45a5b5a0e7023b7efadf7bc7c59665f09cdfc5
+even/rhythm.csv.gz 6076f55786d8dfa0689ca550c43eef8baa69f54563be39c958c93fff9ce6752c
+even/near.csv.gz 7e1238322b2de16eae97b21084bd926a0dd588bfff426d50e2876db43bf9b126
+even weeks 23 starts 841 hits 468 paired rhythm 362 cut 662 sides hit/all 359 2565 starts without sides 30
+all R=41.802444% D=48.430289% q=75.119349% f=55.648038% x=0.314917 s=-0.161790 l=0.472810 b=0.139961
+tracked starts, hits, readable, cut, sides, joint, no sides 306 134 103 223 839 89 14
+none starts, hits, readable, cut, sides, joint, no sides 535 334 259 439 1726 226 16
+unique keys and all label checks passed
+odd/beginnings.csv.gz 47a2bf742553403a0b6b2454bd403d6d6d8f65bb7116a3936b6adae165d30645
+odd/rhythm.csv.gz 2117ffcfedaff4e0a9d2ac7905c2049ef5bc12528f6138d65655095420d31621
+odd/near.csv.gz 76118528086bc1aca139fb974a8b5f5e03df8b172e39b92b6a497e6f2e609e28
+odd weeks 20 starts 431 hits 240 paired rhythm 198 cut 359 sides hit/all 207 1394 starts without sides 15
+all R=45.291323% D=47.956302% q=81.335667% f=55.684455% x=0.252525 s=-0.176500 l=0.350975 b=0.148494
+tracked starts, hits, readable, cut, sides, joint, no sides 107 48 43 81 284 36 8
+none starts, hits, readable, cut, sides, joint, no sides 324 192 155 278 1110 138 7
+unique keys and all label checks passed
