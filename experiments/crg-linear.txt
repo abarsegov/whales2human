@@ -1,0 +1,14 @@
+crg_verify: synthetic fixtures passed
+numpy 2.5.5 sklearn 1.10.0
+side 7 source rows verified, unchanged contemporary predictions. Held ordered rows 3353
+  hour_mate changed_values 1926 pp +2.65025 +2.99917 +0.32696 +5.83205 n_before_after 3219 3284 flag False
+  stranger changed_values 1417 pp -0.00265 -2.16365 -4.54982 +0.59317 n_before_after 3353 3353 flag True
+depth 7 source rows verified, unchanged contemporary predictions. Held ordered rows 3439
+  hour_mate changed_values 1951 pp +9.06909 +12.47869 +2.61346 +21.31219 n_before_after 3296 3368 flag True
+  stranger changed_values 1478 pp +0.04261 -1.28191 -2.86214 +0.37625 n_before_after 3439 3439 flag True
+rate 7 source rows verified, unchanged contemporary predictions. Held ordered rows 3451
+  hour_mate changed_values 1970 pp +1.41390 +2.72828 -3.96723 +8.79172 n_before_after 3315 3387 flag True
+  stranger changed_values 1481 pp -1.02923 -2.83685 -7.47196 +0.61412 n_before_after 3451 3451 flag True
+pace 7 source rows verified, unchanged contemporary predictions. Held ordered rows 20739
+  hour_mate changed_values 15706 pp +3.99470 +3.00834 -1.58587 +7.50008 n_before_after 19194 19438 flag True
+  stranger changed_values 19272 pp +0.01376 -0.07224 -0.20307 +0.06775 n_before_after 20739 20739 flag False

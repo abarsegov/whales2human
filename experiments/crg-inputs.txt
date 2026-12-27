@@ -1,0 +1,14 @@
+crg_verify: synthetic fixtures passed
+numpy 2.5.5 sklearn 1.10.0
+side development native 510 exact 531 kept 346 lost 164 added 185 changed other_day 342 earlier 242
+side held native 880 exact 851 kept 701 lost 179 added 150 changed other_day 375 earlier 274
+direct feature checks, draws and fixed stranger panel agree
+depth development native 445 exact 464 kept 290 lost 155 added 174 changed other_day 286 earlier 213
+depth held native 808 exact 784 kept 616 lost 192 added 168 changed other_day 329 earlier 269
+direct feature checks, draws and fixed stranger panel agree
+rate development native 477 exact 496 kept 321 lost 156 added 175 changed other_day 317 earlier 234
+rate held native 854 exact 824 kept 667 lost 187 added 157 changed other_day 365 earlier 281
+direct feature checks, draws and fixed stranger panel agree
+pace development native 10886 exact 10747 kept 9494 lost 1392 added 1253 changed other_day 9102 earlier 6250
+pace held native 7852 exact 8031 kept 5943 lost 1909 added 2088 changed other_day 5226 earlier 3433
+direct feature checks, draws and fixed stranger panel agree
