@@ -1,0 +1,28 @@
+input {'rows': 2930, 'RC': 2182, 'BUZZ': 694, 'empty': 43, 'duplicate': 11}
+182a {'buzz': 141, 'donor': 14, 'graded': 35, 'weak': 29, 'coverage': 63}
+182b {'buzz': 87, 'donor': 27, 'graded': 24, 'weak': 36}
+186a {'buzz': 187, 'coverage': 30, 'donor': 68, 'graded': 53, 'weak': 33, 'buzz_next': 3}
+186b {'buzz': 279, 'weak': 71, 'donor': 63, 'graded': 115, 'buzz_next': 1, 'coverage': 29}
+RS-01 182 (124, 59, 65, 0) own/context/adjusted 23.6979912 22.2853128 22.039456
+RS-01 186 (276, 168, 104, 4) own/context/adjusted 17.0018879 16.6721745 17.394066
+RS-02 n, immediate, capped, savings vs context, vs own
+182 strong (59, 20, 4, 0.2458569, 1.6585353) weak (65, 63, 0, -1.4310256, 19.1550066) all (124, 83, 4, -0.6331541, 10.8300727)
+186 strong (168, 63, 6, -0.7218915, -0.3921781) weak (104, 92, 0, -0.3935897, -5.441066) all (272, 155, 6, -0.5963644, -2.3226353)
+distinct sets 83 positive on both vs context 0 best worse date -0.5139027
+positive vs both baselines on both dates 0
+182 context min -0.6331541 max 0.3505128 positive 28
+182 own min 1.5794556 max 10.8300727 positive 83
+186 context min -0.7692506 max -0.5139027 positive 0
+186 own min -2.6795988 max -0.3921781 positive 0
+RS-03 best mean (n), best totals under monotone, arbitrary, arbitrary + buzz
+182 1.7046296 (84) 30.7500000 143.3055556 143.3055556
+186 0.4726809 (218) -84.2888889 103.0444444 120.8555556
+RS-04 direct comparison agrees on all sets and savings. Exhaustive fixtures passed.
+flow bound 182 30.75
+182 a strong (35, 15, 1, 0.0750794, 1.8672734) all (64, 43, 1, -0.7029514, 6.1181752)
+182 b strong (24, 5, 3, 0.4949074, 1.3541255) all (60, 40, 3, -0.5587037, 15.8560967)
+182 positive wait strong (39, 0, 4, 0.9445869, -4.2534378) all (41, 0, 4, 0.9779133, -3.8831677)
+flow bound 186 -84.2888889
+186 a strong (53, 29, 3, -0.1671908, 0.0302655) all (86, 54, 3, -0.1463824, -0.3985587)
+186 b strong (115, 34, 3, -0.9775362, -0.5868696) all (186, 101, 3, -0.8044205, -3.212262)
+186 positive wait strong (105, 0, 6, -0.5332804, 1.3608383) all (117, 0, 6, -0.3132479, 1.1034906)
