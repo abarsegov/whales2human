@@ -1,0 +1,16 @@
+tags blocks marks edges equal 14 221 2888 2667 1389
+switch gaps groups visible_equal hidden expected_restored 1441 361 1233 1226 613/2
+variance independent quartet reduction_pct 594 120 79.79798
+sd independent quartet 24.372115 10.954451
+setup full_s expected_s min_s max_s max_pct
+0 7813.791200 1953.447800 1912.896500 2003.093600 25.635361
+2 10695.791200 2673.947800 2632.896500 2725.093600 25.478186
+practical gate True
+repeat gaps groups visible_equal hidden expected_restored 1417 355 139 1250 625/2
+variance independent quartet reduction_pct 41982 5418 87.09447
+sd independent quartet 204.895095 73.607065
+setup full_s expected_s min_s max_s max_pct
+0 7813.791200 1953.447800 1893.463700 2027.038900 25.941810
+2 10647.791200 2661.947800 2599.463700 2737.038900 25.705227
+practical gate True
+PASS reference outcomes, two known masks and all cost identities
