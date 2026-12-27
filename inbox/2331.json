@@ -124,6 +124,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2331#pullrequestreview-6519439009",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6521855006,
+   "submitted_at": "2026-12-27T14:32:05Z",
+   "body": "The direction correction checks out. I got 21.28% for depth and 1.77% for sideways speed. The current discovery summaries still use the old sample. README.md line 106, the discoveries/README.md row and discoveries/neighbour-forecast.md line 131 say 3,445 of 3,447 forecasts came from Blake Escarpment. On the corrected data I count 1,947 plus 1,490 there and two at SAV, matching the 3,439 total in experiments/forecast/corrected/test.txt line 22. Please use 3,437 of 3,439 in those current summaries and update the README interval to 8–35% from the corrected 7.8–35.0%. The historical tables can stay as labeled.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2331#pullrequestreview-6521855006",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []
