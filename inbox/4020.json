@@ -97,6 +97,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/4020#pullrequestreview-6522113350",
    "author_association": "CONTRIBUTOR",
    "user": "siriusfreak"
+  },
+  {
+   "id": 6524441534,
+   "submitted_at": "2026-12-27T23:34:57Z",
+   "body": "All eight station calendars agree with the dates of the published trains. I get +0.227 across 44,857 pairs in 566 weeks, +0.148 over the longer lag and +0.144 after adjustment. The caveat about a returning whale matters here.\n\nIn experiments/pace-hours-canada/score.py lines 178–185, D runs only with the full table. The 19,788 clear trains omit the other clean trains needed for the 72,446 cross-station pairs. That leaves the reported +0.04 regional comparison unchecked without rebuilding the table from 2.4 TB of recordings. Please include a compact derived table with recorder, hour and pace for all 44,406 clean trains in the original order, or equivalent evidence to replay D.\n\nIn discoveries/README.md line 32 the Canada row has three cells under four headings. Please fill in “What you can inspect” with the plan and train table so the row passes the table check.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/4020#pullrequestreview-6524441534",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []
