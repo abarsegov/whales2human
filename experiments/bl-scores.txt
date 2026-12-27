@@ -1,0 +1,44 @@
+numpy 2.5.5 sklearn 1.10.0
+verified side 8 native printed rows
+verified depth 8 native printed rows
+verified rate 8 native printed rows
+Scores in points, estimate then 95 and 99 bounds, change and paired 95 bounds
+side corrected
+  own past, straight line                   +9.9% (+2.0 to +16.6, 99%: -0.7 to +18.6), 880 forecasts, 34 days
+  own past, learner                         +4.8% (-5.9 to +14.6, 99%: -9.6 to +17.2), 880 forecasts, 34 days
+  COMPANIONS AGAINST STRANGERS              -0.8% (-7.9 to +4.6, 99%: -11.0 to +6.3), 880 forecasts, 34 days
+  companions against nobody                 +2.3% (-5.0 to +9.6, 99%: -7.6 to +12.1), 880 forecasts, 34 days
+  whales of the hour against strangers      +1.8% (-3.7 to +7.0, 99%: -5.3 to +8.6), 668 forecasts, 27 days
+  companions against whales of the hour     -0.3% (-5.7 to +5.6, 99%: -7.2 to +7.6), 668 forecasts, 27 days
+  companions against strangers, 2017-2018     +1.4% (-5.1 to +5.0, 99%: -9.7 to +6.2), 333 forecasts, 15 days
+  companions against strangers, 2019-2020     -2.9% (-14.6 to +7.2, 99%: -18.2 to +9.4), 547 forecasts, 19 days
+native side held A -0.11731 -7.21017 +5.55794 -10.15521 +7.15579 C -0.77850 -7.94842 +4.63116 -11.03321 +6.30436 delta -0.66119 -2.81897 +1.51131 omit1 -1.19682 -0.04462
+flags side 1pp False 99-low crosses False 95-high crosses published plant False
+native side 2017-2018 A +2.37388 -5.77925 +7.53294 -12.32776 +9.77927 C +1.42982 -5.12250 +4.95082 -9.67352 +6.17209 delta -0.94406 -5.07457 +2.95129 omit1 -2.35220 +0.50151
+native side 2019-2020 A -2.37749 -13.20354 +7.04313 -17.33510 +8.98265 C -2.89637 -14.55885 +7.17183 -18.24021 +9.42435 delta -0.51888 -3.31491 +2.17098 omit1 -1.26207 +0.20602
+depth corrected
+  own past, straight line                  +95.6% (+94.2 to +96.6, 99%: +93.7 to +96.9), 808 forecasts, 27 days
+  own past, learner                        +95.9% (+94.5 to +96.8, 99%: +93.9 to +97.0), 808 forecasts, 27 days
+  COMPANIONS AGAINST STRANGERS              -0.1% (-0.3 to +0.1, 99%: -0.4 to +0.2), 808 forecasts, 27 days
+  companions against nobody                 +0.0% (-0.2 to +0.2, 99%: -0.2 to +0.3), 808 forecasts, 27 days
+  whales of the hour against strangers      -0.0% (-0.2 to +0.2, 99%: -0.3 to +0.3), 638 forecasts, 23 days
+  companions against whales of the hour     -0.1% (-0.4 to +0.1, 99%: -0.5 to +0.2), 638 forecasts, 23 days
+  companions against strangers, 2017-2018     -0.1% (-0.3 to +0.2, 99%: -0.3 to +0.3), 294 forecasts, 12 days
+  companions against strangers, 2019-2020     -0.1% (-0.7 to +0.2, 99%: -1.1 to +0.3), 514 forecasts, 15 days
+native depth held A -0.07161 -0.25242 +0.12030 -0.30960 +0.18927 C -0.06924 -0.31233 +0.12055 -0.41454 +0.18255 delta +0.00237 -0.26643 +0.21552 omit1 -0.03640 +0.03911
+flags depth 1pp False 99-low crosses False 95-high crosses published plant False
+native depth 2017-2018 A +0.04587 -0.17630 +0.43827 -0.22647 +0.62058 C -0.05393 -0.26677 +0.20729 -0.33236 +0.30911 delta -0.09980 -0.53495 +0.14797 omit1 -0.21314 -0.03522
+native depth 2019-2020 A -0.22490 -0.65315 -0.01482 -0.86740 +0.03979 C -0.08745 -0.68262 +0.20054 -1.08788 +0.28668 delta +0.13745 -0.26334 +0.51289 omit1 +0.05525 +0.20082
+rate corrected
+  own past, straight line                  +30.8% (+14.3 to +47.3, 99%: +9.0 to +52.1), 854 forecasts, 28 days
+  own past, learner                        +31.5% (+13.6 to +48.3, 99%: +7.0 to +53.1), 854 forecasts, 28 days
+  COMPANIONS AGAINST STRANGERS              -1.3% (-5.3 to +2.6, 99%: -6.9 to +3.7), 854 forecasts, 28 days
+  companions against nobody                 -1.0% (-3.9 to +2.0, 99%: -4.9 to +2.8), 854 forecasts, 28 days
+  whales of the hour against strangers      -1.8% (-6.6 to +3.4, 99%: -8.3 to +5.8), 680 forecasts, 23 days
+  companions against whales of the hour     +0.8% (-6.6 to +6.8, 99%: -9.3 to +9.1), 680 forecasts, 23 days
+  companions against strangers, 2017-2018     +4.1% (-0.6 to +9.0, 99%: -2.5 to +11.8), 312 forecasts, 13 days
+  companions against strangers, 2019-2020     -6.1% (-10.7 to -1.7, 99%: -12.5 to -0.3), 542 forecasts, 15 days
+native rate held A -0.87030 -7.51476 +5.35926 -10.14104 +7.61200 C -1.26539 -5.31078 +2.63982 -6.89638 +3.74658 delta -0.39510 -5.41159 +4.19026 omit1 -1.83744 +0.91139
+flags rate 1pp False 99-low crosses False 95-high crosses published plant True
+native rate 2017-2018 A +6.97369 +2.02045 +17.89300 +1.04502 +23.73196 C +4.14410 -0.59574 +9.04230 -2.50475 +11.84465 delta -2.82959 -14.37517 +3.50321 omit1 -4.96451 -0.15797
+native rate 2019-2020 A -7.67462 -16.53438 -0.00679 -19.00059 +1.78613 C -6.09403 -10.66418 -1.70575 -12.45650 -0.26118 delta +1.58058 -3.36010 +7.26249 omit1 -0.99602 +2.77850

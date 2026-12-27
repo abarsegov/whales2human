@@ -147,3 +147,74 @@ if __name__ == "__main__":
     verify()
     if sys.argv[1] == "inputs":
         inputs()
+
+
+def contrast(z, pred, mask):
+    d = B.subset(z, mask)
+    a, b = pred["true"][mask], pred["strange"][mask]
+    y = d["y"]
+    w = F.weights(d)
+    dates, j = np.unique(d["day"], return_inverse=True)
+    parts = np.stack([np.bincount(j, w * x) for x in ((y-b)**2 - (y-a)**2, y**2)], 1)
+    draw = np.random.default_rng(0).integers(len(dates), size=(4000, len(dates)))
+    num, den = parts[draw].sum(1).T
+    pct = np.percentile(100*num/den, [2.5, 97.5, .5, 99.5])
+    return 100*parts[:, 0].sum()/parts[:, 1].sum(), pct, dict(zip(dates, parts))
+
+
+def display(z, g):
+    buf = io.StringIO()
+    k = np.isin(z["name"], TEST)
+    with contextlib.redirect_stdout(buf):
+        L.report(B.subset(z, k), B.subset(g, k))
+        for name in TEST:
+            q = z["name"] == name
+            print(f"  companions against strangers, {name:12s}", L.more(z, g["true"], g["strange"], q))
+    return buf.getvalue().splitlines()
+
+
+def verify_report(kind, rows):
+    source = (F.HERE / "learn-test.txt").read_text(encoding="utf-8").splitlines()
+    start = next(i for i, s in enumerate(source) if s.startswith(kind.upper() + ":"))
+    native = source[start+1:start+9]
+    diff = [(a, b) for a, b in zip(native, rows) if a.split() != b.split()]
+    if diff or len(rows) != 8:
+        raise ValueError((kind, diff[:2]))
+    print("verified", kind, len(rows), "native printed rows")
+
+
+def paired(tag, kind, models):
+    for name in ("held",) + TEST:
+        (old, p, l), (new, q, r) = [
+            contrast(z, g, np.isin(z["name"], TEST) if name == "held" else z["name"] == name)
+            for z, g in models]
+        delta, limits, leave = B.paired(l, r)
+        assert np.isclose(delta, new-old, atol=1e-9)
+        fmt = lambda xs: " ".join(f"{v:+.5f}" for v in xs)
+        print(tag, kind, name, "A", fmt([old, *p]), "C", fmt([new, *q]), "delta",
+              fmt([delta, *limits]), "omit1", fmt([leave.min(), leave.max()]))
+        if name == "held":
+            cut = {"depth": 2.5, "side": 12., "rate": 4.1}[kind]
+            print("flags", kind, "1pp", bool(abs(delta) >= 1),
+                  "99-low crosses", bool((p[2] > 0) != (q[2] > 0)),
+                  "95-high crosses published plant", bool((p[1] < cut) != (q[1] < cut)))
+
+
+def test_scores():
+    baseline = {}
+    for kind in KIND:
+        z = cases(kind, False)
+        g = L.seasons(z, TEST)
+        verify_report(kind, display(z, g))
+        baseline[kind] = z, g
+    print("Scores in points, estimate then 95 and 99 bounds, change and paired 95 bounds")
+    for kind in KIND:
+        z = cases(kind, True)
+        g = L.seasons(z, TEST)
+        print(kind, "corrected")
+        print(*display(z, g), sep="\n")
+        paired("native", kind, [baseline[kind], (z, g)])
+
+
+if __name__ == "__main__" and sys.argv[1] == "scores":
+    test_scores()
