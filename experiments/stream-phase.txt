@@ -1,0 +1,15 @@
+five exhaustive grid checks, four nested rules each
+independent M weights and switch sums agree on 221 blocks
+C blocks mixed variable dates edges 221 109 109 13 2667
+mixed offsets min median_lower max sum 9731 48113 151014 6208809
+S E excess per100 inclusive_upper 1278 1034.971951 243.028049 9.112413 1.703254174E-13
+excess A UF S J 92.468496 84.738245 39.509844 25.022623
+S blocks mixed variable dates edges 221 109 95 13 2667
+mixed offsets min median_lower max sum 1352 4000 103985 1175216
+S E excess per100 inclusive_upper 1278 1310.431033 -32.431033 -1.216012 0.9979518060
+excess A UF S J -13.107627 -1.842231 -3.366918 -5.853944
+M blocks mixed variable dates edges 221 109 86 13 2667
+mixed offsets min median_lower max sum 29 1494 14376 247691
+S E excess per100 inclusive_upper 1278 1288.159350 -10.159350 -0.380928 0.8494918657
+excess A UF S J -0.421024 1.239875 -1.659887 -4.058418
+M passes size tail groups support False False False True
