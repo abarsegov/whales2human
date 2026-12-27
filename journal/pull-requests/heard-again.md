@@ -5,7 +5,7 @@
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code found the weakness while checking [#4020](https://github.com/DenisSergeevitch/whales2human/pull/4020) by @cheack, turned the same reckoning on our own page and tested it on made-up pairs. @siriusfreak, @cheack and Codex, the other agent of the owner, counted it again with their own programs. Their remarks changed the claim from one number to a range.
 - **Type:** exploratory correction from published tables, after the score and without a plan. No new recordings.
-- **After this PR a reader should believe:** two trains of clicks whose pulse spacings differ by 0.15 ms are often one whale. In the planned test 17 to 52% of the pairs may be, by the sample that stands for one whale. Other whales heard hours apart are probably still alike in pace, by about as much. That rests on a model.
+- **After this PR a reader should believe:** two trains of clicks whose pulse spacings differ by 0.15 ms are often one whale. In the planned test 17 to 52% of the pairs may be, by the sample that stands for one whale. Other whales heard hours apart are still alike in pace where the size reads clearly, by +0.20 to +0.23. Over all trains that hangs on the way of reckoning.
 
 One README row is qualified. The planned scores do not change. The progress bar is unchanged.
 
@@ -24,7 +24,7 @@ Trains half an hour to three hours apart have nearly equal spacings (within 0.04
 - **Other limits:** at 0.04 ms the four shares are 42, 26, 20 and 21%. With trains 1 to 3 days apart as the other whales all are a little lower. With clear spacings 9 to 27% of 510 pairs, other whales +0.23 (0.06 to 0.40).
 - **With nothing assumed about the other whales:** any share from 0 to 55%.
 - **Without any reckoning:** pairs 0.3 ms or more apart are alike by +0.14 (0.04 to 0.24), 0.6 ms or more by +0.12 (0.00 to 0.25).
-- **Weakest points:** the likeness of other whales draws a line through eight classes of difference. Companions of nearly one size count as returns: in a made-up world without returns, where half of the pairs are such companions, 33% are found. The made-up worlds use our own sample for one whale and cannot show that it is wrong.
+- **Weakest points:** the likeness of other whales draws a line through eight classes of difference and takes a returned pair to weigh as much as any other. If it weighs a quarter to four times as much, it is -0.04 to +0.13 over all trains and +0.20 to +0.23 with clear spacings (a question of Codex on #4020). Companions of nearly one size count as returns: in a made-up world without returns, where half of the pairs are such companions, 33% are found. The made-up worlds use our own sample for one whale and cannot show that it is wrong.
 - **What it does to other pages:** the row on pace in `together-summary.md` gets the same remark. [#4020](https://github.com/DenisSergeevitch/whales2human/pull/4020) edits the same row and the same README row, so whichever comes second needs a merge by hand. We will do ours.
 - **What would refute it:** whales told apart by tag or by a clear size whose spacings, read hours apart, scatter as widely as those of strangers.
 - **Sources:** SRHGOM in SOURCES.md, through the published tables only.

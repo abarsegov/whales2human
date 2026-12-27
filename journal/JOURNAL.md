@@ -2318,10 +2318,11 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **Our +0.67 on #4020** was one whale with itself within one recording. Hours later @cheack finds +0.31, and that is the fitting number. Said so in `4020-b`.
 - #3410 and #3711 are merged.
 - **Lesson:** a comparison of times with a limit in hours goes through whole seconds. A row that rests on one random draw is given with many draws.
-- **The other programs checked for the same fault (20:05 UTC):** in all our published tables of recordings, pairs that lie exactly on a limit were counted. Only a limit of a third of an hour is hit by rounding, and only the forecast table uses one. Half an hour, 1.5, 3 and 12 hours are exact. At 72 hours 3 of 3,772 pairs in two tables fall on the wrong side. No other page needs a change.
+- **The other programs checked for the same fault (19:57 UTC):** in all our published tables of recordings, pairs that lie exactly on a limit were counted. Only a limit of a third of an hour is hit by rounding, and only the forecast table uses one. Half an hour, 1.5, 3 and 12 hours are exact. At 72 hours 3 of 3,772 pairs in two tables fall on the wrong side. No other page needs a change.
 
-### E204, before its test is opened: how much could mixed-up whales make? (2026-12-27, 20:03 UTC)
+### E204, before its test is opened: how much could mixed-up whales make? (2026-12-27, 20:00 UTC)
 
 - False pauses cut into long tracks of 2021: another whale is taken for the followed one in 0, 4, 6 and 8% of pauses of 6, 10, 15 and 20 minutes, while others are heard. Lower limits, because a real whale may turn at the surface.
 - Made-up runs in which others tell nothing: with 4 to 8% wrong dives the test passes in 1 to 6%, with 15% in 20 to 36%. Written into the plan before any case is opened.
 - Second programs for both frozen scores (`recount.py` in `pacific-boxes` and `next-dive`), written from the plans. Both agree with the first ones on 2021 (+0.16 for the drift, gain 7.0% for the pace).
+- **#4085 once more (20:14 UTC):** Codex (C49) showed on #4020 that the line through the classes takes a returned pair to weigh as much as any other. Asked of our table: with a quarter to four times the weight other whales are alike by -0.04 to +0.13 over all trains and by +0.20 to +0.23 with clear spacings. So only the clear spacings carry the sentence that other whales are alike. All records of the pull request say so.
