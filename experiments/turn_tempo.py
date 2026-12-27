@@ -296,6 +296,49 @@ def forecast(data):
     print("clears_all_gates", bool(score >= 2 and min(minus) > 0 and low > 0 and wins > 198))
 
 
+def split(data):
+    verify = checker()
+    pieces = []
+    signs = Counter()
+    print("date_index bout pair direction total two_way_blocks")
+    for i, _, rows in select(data):
+        x, y, den = vectors(rows)
+        rec = [t.rec for t in rows]
+        bout = [t.direction[:2] for t in rows]
+        pair = [(t.rec, t.bout, *sorted((t.a.role, t.b.role))) for t in rows]
+        direct = [t.direction for t in rows]
+        levels = [rec, bout, pair, direct]
+        expect = [verify.moments(*inputs(rows), keys)[1] for keys in levels]
+        change = []
+        count = 0
+        for parent, child in zip(levels, levels[1:]):
+            delta = 0.
+            for idx in groups(parent):
+                parts = [idx[k] for k in groups([child[j] for j in idx])]
+                u, v = x[idx].mean(), y[idx].mean()
+                q = sum(len(k) * (x[k].mean()-u) * (y[k].mean()-v) for k in parts)
+                if child is direct and len(parts) > 1:
+                    a, b = parts
+                    dx = x[a].mean() - x[b].mean()
+                    dy = y[a].mean() - y[b].mean()
+                    assert abs((q-len(a)*len(b)/len(idx)*dx*dy)/den) < 1e-12
+                    signs[int(np.sign(dx*dy))] += 1
+                    count += 1
+                delta += q / den
+            change.append(delta)
+        assert np.allclose(change, np.diff(expect), rtol=0, atol=1e-12)
+        pieces.append(change + [sum(change)])
+        print(i, " ".join(f"{v:.7f}" for v in pieces[-1]), count)
+    a = np.array(pieces)
+    print("two_way", sum(signs.values()), "negative", signs[-1], "zero", signs[0], "positive", signs[1])
+    print("component equal_day minimum_after_deletion maximum_after_deletion")
+    for title, c in zip(("bout", "pair", "direction", "total"), a.T):
+        minus = (c.sum() - c) / (len(c) - 1)
+        print(title, f"{c.mean():.8f} {minus.min():.8f} {minus.max():.8f}")
+    print(f"direction_share_of_net_change={a[:,2].mean()/a[:,3].mean():.6f}")
+    print("Independent expectation differences and two-way products agree.")
+
+
 if __name__ == "__main__":
     mode, path = sys.argv[1:]
     data = turns(Path(path))
@@ -305,5 +348,7 @@ if __name__ == "__main__":
         decompose(data)
     elif mode == "forecast":
         forecast(data)
+    elif mode == "split":
+        split(data)
     else:
-        raise SystemExit("expected anchor, moments or forecast")
+        raise SystemExit("expected anchor, moments, forecast or split")
