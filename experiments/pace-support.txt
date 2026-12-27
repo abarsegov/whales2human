@@ -1,0 +1,12 @@
+seconds 3600 runs missing each comparison [[], [], [1, 7, 8]] undefined from no pairs 19683
+run common_days between S6 array
+1 0 0 0 0
+2 20 1496 239 7193
+3 8 444 98 1048
+4 1 2 3 3
+5 1 2 1 2
+6 1 6 9 3
+7 0 0 0 0
+8 0 0 0 0
+9 8 652 88 3954
+seconds 30 runs missing each comparison [[], [1, 4, 6]] undefined from no pairs 2187
