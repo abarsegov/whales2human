@@ -1,0 +1,78 @@
+SCJ-01 original nine anchors, 16 repeats, six both, three missing
+block 1 a lines 2609 2610 2611 2612 2616 2621 anchor separation 20.893s span 33.728s
+nominal minimum per-lag allowance ms bounded by 1.7782289 1.7840467
+SCJ-02/03 joint nominal 0 empty/empty empty/empty -
+SCJ-04 settings: n_fit early_after/prior late_after/prior joint_after_patterns
+reset_clock_only 0 empty/empty empty/empty -
+tie_H_to_later 216 in/in out/out IO
+double_allowance 1323 both/in out/both OO,IO
+constant_clock 0 empty/empty empty/empty -
+grid 3 0.25 0.25 0 empty/empty empty/empty -
+grid 3 0.25 0.5 0 empty/empty empty/empty -
+grid 3 0.25 1 0 empty/empty empty/empty -
+grid 3 0.5 0.25 0 empty/empty empty/empty -
+grid 3 0.5 0.5 0 empty/empty empty/empty -
+grid 3 0.5 1 0 empty/empty empty/empty -
+grid 3 1 0.25 0 empty/empty empty/empty -
+grid 3 1 0.5 0 empty/empty empty/empty -
+grid 3 1 1 0 empty/empty empty/empty -
+grid 10 0.25 0.25 1362 both/both both/both OO,IO,II
+grid 10 0.25 0.5 202 in/in out/out IO
+grid 10 0.25 1 0 empty/empty empty/empty -
+grid 10 0.5 0.25 409 both/both out/out OO,IO
+grid 10 0.5 0.5 0 empty/empty empty/empty -
+grid 10 0.5 1 0 empty/empty empty/empty -
+grid 10 1 0.25 0 empty/empty empty/empty -
+grid 10 1 0.5 0 empty/empty empty/empty -
+grid 10 1 1 0 empty/empty empty/empty -
+grid 30 0.25 0.25 1325 both/both both/both OO,IO,II
+grid 30 0.25 0.5 741 both/both both/both OO,IO,II
+grid 30 0.25 1 36 in/in out/out IO
+grid 30 0.5 0.25 713 both/both both/both OO,II
+grid 30 0.5 0.5 515 both/both both/both OO,II
+grid 30 0.5 1 22 in/in out/out IO
+grid 30 1 0.25 220 out/out out/out OO
+grid 30 1 0.5 183 out/both out/out OO
+grid 30 1 1 0 empty/empty empty/empty -
+block 7 a lines 2687 2689 2691 2693 2695 2697 2699 anchor separation 22.423s span 27.131s
+early after in extremes deg m/s 55.6 +0.347831 99.9 +0.485881
+opposite with same constant clock none found
+early prior in extremes deg m/s 55.6 +0.289648 108.7 +0.482830
+late after in extremes deg m/s 55.6 +0.332218 106.1 +0.409908
+opposite with same constant clock none found
+late prior in extremes deg m/s 55.6 +0.191153 106.1 +0.293801
+II grid witnesses 562 example deg 55.6
+nominal minimum per-lag allowance ms bounded by 0.0014915 0.0073093
+SCJ-02/03 joint nominal 562 in/in in/in II
+SCJ-04 settings: n_fit early_after/prior late_after/prior joint_after_patterns
+reset_clock_only 1057 both/both both/both OO,II
+tie_H_to_later 454 in/in in/in II
+double_allowance 2163 both/both both/both OO,IO,II
+constant_clock 336 in/in in/in II
+grid 3 0.25 0.25 2446 both/both both/both OO,OI,IO,II
+grid 3 0.25 0.5 0 empty/empty empty/empty -
+grid 3 0.25 1 0 empty/empty empty/empty -
+grid 3 0.5 0.25 0 empty/empty empty/empty -
+grid 3 0.5 0.5 0 empty/empty empty/empty -
+grid 3 0.5 1 0 empty/empty empty/empty -
+grid 3 1 0.25 0 empty/empty empty/empty -
+grid 3 1 0.5 0 empty/empty empty/empty -
+grid 3 1 1 0 empty/empty empty/empty -
+grid 10 0.25 0.25 1892 both/both both/both OO,OI,IO,II
+grid 10 0.25 0.5 820 in/both both/both IO,II
+grid 10 0.25 1 0 empty/empty empty/empty -
+grid 10 0.5 0.25 768 both/both both/both OO,II
+grid 10 0.5 0.5 562 in/in in/in II
+grid 10 0.5 1 0 empty/empty empty/empty -
+grid 10 1 0.25 0 empty/empty empty/empty -
+grid 10 1 0.5 0 empty/empty empty/empty -
+grid 10 1 1 0 empty/empty empty/empty -
+grid 30 0.25 0.25 1751 both/both both/both OO,OI,IO,II
+grid 30 0.25 0.5 861 both/both both/both OO,OI,IO,II
+grid 30 0.25 1 264 in/both in/both II
+grid 30 0.5 0.25 760 both/both both/both OO,II
+grid 30 0.5 0.5 568 both/both both/both OO,II
+grid 30 0.5 1 260 in/in in/in II
+grid 30 1 0.25 211 in/in in/in II
+grid 30 1 0.5 218 in/in in/in II
+grid 30 1 1 223 in/in in/in II
