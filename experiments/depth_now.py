@@ -157,3 +157,140 @@ if __name__ == "__main__" and sys.argv[1] == "support":
     for name in SETS:
         build(name, audit=True, verbose=True)
     print("Four input hashes and two independent readers agree, including unmatched outcomes.")
+
+
+OWN = ("own", "rate", "slope", "prior")
+H = OWN + ("earlier",)
+N = H + ("current",)
+
+
+def select(z, k):
+    return {key: x[k] for key, x in z.items()}
+
+
+def forward(z, columns):
+    return np.column_stack([z[key]-z["own"] if key in ("earlier", "current", "later")
+                            else z[key] for key in columns])
+
+
+def panels():
+    raw = [build(name) for name in SETS]
+    assert set(raw[0]["rec"]).isdisjoint(raw[1]["rec"])
+    return [select(z, z["q"] > 0) for z in raw]
+
+
+def block(z, by_file=False):
+    dates, day = np.unique(z["date"], return_inverse=True)
+    rec, f = np.unique(z["rec"], return_inverse=True)
+    inv = 1. / np.bincount(f)[f]
+    if by_file:
+        return rec, f, inv / len(rec)
+    w = inv / np.bincount(day, inv)[day] / len(dates)
+    assert np.allclose(np.bincount(day, w), 1 / len(dates))
+    return dates, day, w
+
+
+def fit(x, y, test, w, check):
+    assert np.isclose(w.sum(), 1.) and np.isfinite(x).all() and np.isfinite(test).all()
+    mu = w @ x
+    sd = np.sqrt(w @ (x-mu)**2)
+    sd = np.where(sd < 1.e-10, 1., sd)
+    z = (x - mu) / sd
+    centred = (test - mu) / sd
+    b = w @ y
+    slopes = np.linalg.solve((z.T*w) @ z + 0.01*np.eye(z.shape[1]), (z.T*w) @ (y-b))
+    pred = b + centred @ slopes
+    if check:
+        q = np.column_stack([np.ones(len(z)), z])
+        penalty = np.diag([0.] + [.1]*z.shape[1])
+        coef = np.linalg.lstsq(np.vstack((q*np.sqrt(w[:, None]), penalty)),
+                               np.r_[y*np.sqrt(w), np.zeros(q.shape[1])], rcond=None)[0]
+        np.testing.assert_allclose(pred, coef[0]+centred @ coef[1:], atol=1.e-8, rtol=1.e-10)
+    return pred
+
+
+def problem(a, b, base=H, control=N, mode="real", files=False):
+    def response(z):
+        y = z["future"] - z["own"]
+        if mode == "current":
+            return y + .20*(z["current"]-z["own"])
+        if mode == "earlier":
+            return z["earlier"]-z["own"]
+        return y
+
+    y, actual = response(a), response(b)
+    designs = [[forward(z, cols) for z in (a, b)] for cols in (base, control)]
+    u, i, w = block(a, files)
+    v, j, t = block(b, files)
+
+    def solve(tr=None, te=None, check=False):
+        left = w if tr is None else w * tr[i]
+        right = t if te is None else t * te[j]
+        left = left / left.sum()
+        right = right / right.sum()
+        loss = np.array([(actual - fit(x, y, new, left, check))**2 for x, new in designs])
+        return loss @ right, loss
+    return u, v, solve
+
+
+def gain(loss):
+    return 100 * (1. - loss[1] / loss[0])
+
+
+def compare(a, b, label, base=H, control=N, mode="real", files=False):
+    u, v, solve = problem(a, b, base, control, mode, files)
+    mse, _ = solve(check=True)
+    print(label, "train test groups", len(a["k"]), len(b["k"]), len(u), len(v),
+          "MSE", *(round(float(x), 5) for x in mse), f"gain {gain(mse):+.5f}")
+    return gain(mse)
+
+
+def score():
+    a, b = panels()
+    u, v, solve = problem(a, b)
+    mse, per = solve(check=True)
+    dates, groups, w = block(b)
+    idx = block(a)[2]
+    y = a["future"] - a["own"]
+    target = b["future"] - b["own"]
+    print("model MSE_m2 RMSE_m")
+    for cols, label in [((), "zero"), (OWN, "own"), (H, "H"), (OWN+("current",), "own+current"), (N, "N")]:
+        pred = fit(forward(a, cols), y, forward(b, cols), idx, True) if cols else 0.
+        r = w @ (target - pred)**2
+        print(label, f"{r:.6f} {r**.5:.6f}")
+        if cols in (H, N):
+            assert np.isclose(r, mse[int(cols == N)])
+    print("date cases files H_mse N_mse saving_pct")
+    wins = 0
+    for n, d in enumerate(dates):
+        keep = groups == n
+        loss = per[:, keep] @ (w[keep] / w[keep].sum())
+        wins += int(loss[1] < loss[0])
+        print(d, keep.sum(), len(set(b["rec"][keep])),
+              f"{loss[0]:.4f} {loss[1]:.4f} {gain(loss):+.5f}")
+    print("primary saving percent", f"{gain(mse):+.6f}", "dates won", wins, "/", len(dates))
+    equal = compare(a, b, "equal_files", files=True)
+    drops = []
+    for side, names in enumerate((u, v)):
+        for j, d in enumerate(names):
+            args = [None, None]
+            args[side] = np.arange(len(names)) != j
+            row = gain(solve(*args, check=True)[0])
+            print(("omit_train", "omit_test")[side], d, f"{row:+.6f}")
+            drops.append(row)
+    rng = np.random.default_rng(23312097)
+    draws = np.empty(4000)
+    for r in range(len(draws)):
+        left, right = [np.bincount(rng.integers(len(keys), size=len(keys)), minlength=len(keys))
+                       for keys in (u, v)]
+        draws[r] = gain(solve(left, right)[0])
+    ci = np.percentile(draws, [2.5, 97.5])
+    print("4000 refits seed 23312097 interval", *(f"{s:+.6f}" for s in ci))
+    print("main gates support effect lower date_wins omissions equal_file",
+          enough(a) and enough(b), bool(gain(mse) >= 5.), bool(ci[0] > 0.),
+          wins > len(dates)/2, bool(min(drops) > 0), bool(equal > 0))
+    print("augmented least squares agrees")
+
+
+if __name__ == "__main__" and sys.argv[1] == "score":
+    score()
