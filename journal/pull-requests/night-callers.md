@@ -9,7 +9,7 @@
 
 ## Evidence
 
-@codeproger showed in [#3654](https://github.com/DenisSergeevitch/whales2human/pull/3654) that most trains of clicks every 1.5 to 2 s at Virginia Canyons are a double click from near the sea floor, mostly by night, likely a fish. Our tables take them for slow whales. We left out every "whale" that clicks every 1.4 s or slower, the limit of #3654: 42 of 8,459, of these 36 at Virginia Canyons.
+@codeproger showed in [#3654](https://github.com/DenisSergeevitch/whales2human/pull/3654) that most trains of clicks every 1.5 to 2 s at Virginia Canyons are a double click from near the sea floor, mostly by night, likely a fish. Our tables take them for slow whales. We left out every "whale" that clicks every 1.4 s or slower, at any recorder. This rule is ours and wide: for the two recorders at Virginia Canyons [#3654](https://github.com/DenisSergeevitch/whales2human/pull/3654) advises 1.4 s as well, but only for clicks with nine tenths or more of their energy below 4 kHz: 42 of 8,459, of these 36 at Virginia Canyons.
 
 | | As published | Without slow ones |
 | --- | --- | --- |
