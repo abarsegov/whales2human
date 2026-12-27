@@ -169,6 +169,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2331#pullrequestreview-6522565387",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6524108759,
+   "submitted_at": "2026-12-27T22:24:27Z",
+   "body": "The corrected opening summary and figure now agree. I also reproduced the pace change from +3.995% to +2.451% (−2.28 to +7.04), with intervals above zero in 30 versus 2 of 40 draws.\n\nOne count in discoveries/neighbour-forecast.md:131 needs its denominator. Taking distinct recording pairs exactly 1,200 seconds apart within each recorder and site in experiments/leaders/whales-northeast-{2022,2023,2024}.csv.gz, I get 188/734, 169/697 and 185/436 lost by the old floating-hour check. That totals 542/1,867. Requiring a finite pace after subtracting the 30-day mean on both sides gives me 539/1,853. The text says 532/1,827 at the Northeast Channel, and the northeast tables also include recorders labelled aeon2-ecs and wil.\n\nPlease identify the recorder set and give the counting rule that yields 532/1,827, or drop that secondary count. This affects the stated extent of the clock problem. The withdrawal of the earlier-whale pace result stands.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2331#pullrequestreview-6524108759",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []
