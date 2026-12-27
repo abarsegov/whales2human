@@ -1,0 +1,22 @@
+Local omission table SHA256 02f7acf15c9dc66335f51dcc69548ef575f07745c88f255ef35394dba0312615
+all lines
+wide pairs 22 files 3 pairwise 0 same-index 0
+  fixed minimum 0 forced dates 0 delete-one-date 0..0
+  one change minimum 0 forced dates 0 delete-one-date 0..0
+wide direction only pairs 21 files 2 pairwise 0 same-index 0
+  fixed minimum 0 forced dates 0 delete-one-date 0..0
+  one change minimum 0 forced dates 0 delete-one-date 0..0
+direct pairs 47 files 4 pairwise 4 same-index 13
+  fixed minimum 7 forced dates 2 delete-one-date 1..7
+  one change minimum 7 forced dates 2 delete-one-date 1..7
+greedy distinct lines
+wide pairs 20 files 3 pairwise 0 same-index 0
+  fixed minimum 0 forced dates 0 delete-one-date 0..0
+  one change minimum 0 forced dates 0 delete-one-date 0..0
+wide direction only pairs 19 files 2 pairwise 0 same-index 0
+  fixed minimum 0 forced dates 0 delete-one-date 0..0
+  one change minimum 0 forced dates 0 delete-one-date 0..0
+direct pairs 45 files 4 pairwise 4 same-index 13
+  fixed minimum 7 forced dates 2 delete-one-date 1..7
+  one change minimum 7 forced dates 2 delete-one-date 1..7
+All switch paths agree with explicit split-point and channel enumeration.

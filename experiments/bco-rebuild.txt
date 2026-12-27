@@ -1,0 +1,6 @@
+Input, incomplete, missing geometry, candidates 15301 1786 13 336
+Navigation files and matched snapshots 7 273
+Missing navigation 0
+fits 267 strict fits 158 direct 47 wide 22 both sets 13 wide inconsistency 1
+Survive every omission: direct 4 wide 0. Greedy non-reused panel 316, direct 45.
+Local omission table SHA256 02f7acf15c9dc66335f51dcc69548ef575f07745c88f255ef35394dba0312615
