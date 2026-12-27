@@ -1,0 +1,64 @@
+depth all, consecutive UTC runs
+  run_start_day_since_epoch n=25 other-same=+0.165313 95%=[-0.130375,+0.356142] 97.5%=[-0.162246,+0.380110] invalid=0/20000 drop=[+0.016457,+0.213574] min_without=18199 max_without=18134 passes_panel=False
+depth_same pairs=274 later=174 dates=24 score=+0.08575890
+depth_other pairs=801 later=380 dates=32 score=+0.25107189
+  shared_later=97 shared_dates=21 support=True
+  date n=35 other-same=+0.165313 95%=[-0.049378,+0.366381] 97.5%=[-0.080961,+0.403343] invalid=0/20000 drop=[+0.100695,+0.213574] min_without=20191101 max_without=20190826 passes_panel=False
+    20191101 earlier max_abs_change=0.036511 without=+0.128802 pairs_on_date_by_arm=[1, 0]
+      original contribution num=-5.4909 den=5.4910 weight=1.0000
+      original contribution num=+0.0000 den=0.0000 weight=0.0000
+    20191101 later max_abs_change=0.049858 without=+0.115455 pairs_on_date_by_arm=[1, 1]
+      original contribution num=-5.4909 den=5.4910 weight=1.0000
+      original contribution num=+6.4431 den=6.5293 weight=1.0000
+depth_same_days pairs=271 later=171 dates=21 score=+0.08563604
+depth_other_days pairs=721 later=324 dates=21 score=+0.24491518
+  shared_later=97 shared_dates=21 support=True
+  date n=21 other-same=+0.159279 95%=[-0.043393,+0.365523] 97.5%=[-0.074849,+0.399720] invalid=0/20000 drop=[+0.090404,+0.208885] min_without=20191101 max_without=20190826 passes_panel=False
+    20191101 earlier max_abs_change=0.036934 without=+0.122345 pairs_on_date_by_arm=[1, 0]
+      original contribution num=-5.4909 den=5.4910 weight=1.0000
+      original contribution num=+0.0000 den=0.0000 weight=0.0000
+    20191101 later max_abs_change=0.053692 without=+0.105587 pairs_on_date_by_arm=[1, 1]
+      original contribution num=-5.4909 den=5.4910 weight=1.0000
+      original contribution num=+6.4431 den=6.5293 weight=1.0000
+depth_same_common pairs=159 later=97 dates=17 score=+0.11620539
+depth_other_common pairs=203 later=97 dates=17 score=+0.30770577
+  shared_later=97 shared_dates=17 support=True
+  date n=17 other-same=+0.191500 95%=[-0.056191,+0.506399] 97.5%=[-0.085139,+0.564451] invalid=0/20000 drop=[+0.069251,+0.244728] min_without=20191101 max_without=20190826 passes_panel=False
+    20191101 earlier max_abs_change=0.063066 without=+0.128435 pairs_on_date_by_arm=[1, 0]
+      original contribution num=-5.4909 den=5.4910 weight=1.0000
+      original contribution num=+0.0000 den=0.0000 weight=0.0000
+    20191101 later max_abs_change=0.117892 without=+0.073608 pairs_on_date_by_arm=[1, 1]
+      original contribution num=-5.4909 den=5.4910 weight=1.0000
+      original contribution num=+6.4431 den=6.5293 weight=1.0000
+sideways all, consecutive UTC runs
+  run_start_day_since_epoch n=21 other-same=+0.354858 95%=[-0.123902,+0.729541] 97.5%=[-0.199737,+0.820859] invalid=0/20000 drop=[+0.281258,+0.508391] min_without=18199 max_without=18172 passes_panel=False
+sideways_same pairs=158 later=110 dates=20 score=-0.03933348
+sideways_other pairs=392 later=231 dates=28 score=+0.31552443
+  shared_later=49 shared_dates=18 support=True
+  date n=30 other-same=+0.354858 95%=[-0.106699,+0.690713] 97.5%=[-0.175663,+0.745650] invalid=0/20000 drop=[+0.236244,+0.509711] min_without=20191031 max_without=20191004 passes_panel=False
+    20191031 earlier max_abs_change=0.107066 without=+0.247792 pairs_on_date_by_arm=[2, 2]
+      original contribution num=-5.1352 den=6.1373 weight=2.0000
+      original contribution num=-1.2194 den=2.7896 weight=0.8333
+    20191031 later max_abs_change=0.084967 without=+0.269891 pairs_on_date_by_arm=[1, 0]
+      original contribution num=-3.3068 den=4.0446 weight=1.0000
+      original contribution num=+0.0000 den=0.0000 weight=0.0000
+sideways_same_days pairs=156 later=108 dates=18 score=-0.04349153
+sideways_other_days pairs=330 later=187 dates=18 score=+0.29352711
+  shared_later=49 shared_dates=18 support=True
+  date n=18 other-same=+0.337019 95%=[-0.123381,+0.673270] 97.5%=[-0.198663,+0.725144] invalid=0/20000 drop=[+0.229769,+0.503701] min_without=20191031 max_without=20191004 passes_panel=False
+    20191031 earlier max_abs_change=0.099296 without=+0.237723 pairs_on_date_by_arm=[2, 2]
+      original contribution num=-5.1352 den=6.1373 weight=2.0000
+      original contribution num=-1.2194 den=2.7896 weight=0.8333
+    20191031 later max_abs_change=0.084823 without=+0.252196 pairs_on_date_by_arm=[1, 0]
+      original contribution num=-3.3068 den=4.0446 weight=1.0000
+      original contribution num=+0.0000 den=0.0000 weight=0.0000
+sideways_same_common pairs=68 later=49 dates=14 score=+0.05251749
+sideways_other_common pairs=77 later=49 dates=14 score=+0.27526701
+  shared_later=49 shared_dates=14 support=True
+  date n=14 other-same=+0.222750 95%=[-0.011091,+0.621410] 97.5%=[-0.055855,+0.706305] invalid=0/20000 drop=[+0.152275,+0.326377] min_without=20191004 max_without=20191031 passes_panel=False
+    20191004 earlier max_abs_change=0.112124 without=+0.110625 pairs_on_date_by_arm=[0, 1]
+      original contribution num=+0.0000 den=0.0000 weight=0.0000
+      original contribution num=+1.7766 den=1.6094 weight=1.0000
+    20191004 later max_abs_change=0.070474 without=+0.152275 pairs_on_date_by_arm=[2, 1]
+      original contribution num=+0.6356 den=0.5696 weight=1.0000
+      original contribution num=+1.7766 den=1.6094 weight=1.0000
