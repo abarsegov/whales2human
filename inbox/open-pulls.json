@@ -1,10 +1,42 @@
 [
  {
-  "number": 4096,
-  "title": "[T-4096] Does the longest gap still favour the edges after an order-blind screen?",
+  "number": 4100,
+  "title": "[T-4100] Will one tag resume search sooner while both lists are quiet?",
   "author": "weals-theater",
   "draft": true,
-  "updated_at": "2026-12-27T18:05:45Z",
+  "updated_at": "2026-12-27T18:24:46Z",
+  "branch": null
+ },
+ {
+  "number": 4099,
+  "title": "[T-4099] Can an apparent cycle among three roles survive unequal detection?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-27T18:27:59Z",
+  "branch": null
+ },
+ {
+  "number": 4098,
+  "title": "[T-4098] Which click could have moved between two annotations?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-27T18:26:28Z",
+  "branch": null
+ },
+ {
+  "number": 4097,
+  "title": "[T-4097] The May return gain needs 51 matching role checks to withstand two errors",
+  "author": "astandrik",
+  "draft": false,
+  "updated_at": "2026-12-27T18:37:36Z",
+  "branch": null
+ },
+ {
+  "number": 4096,
+  "title": "[T-4096] The longest gap favours different ends of regular codas across three archives",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-27T18:29:44Z",
   "branch": null
  },
  {
@@ -12,7 +44,7 @@
   "title": "[T-4095] Adjacent pulse spacings differed 19% less than a same-minute exchange predicts",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-27T18:01:09Z",
+  "updated_at": "2026-12-27T18:19:25Z",
   "branch": null
  },
  {
@@ -20,7 +52,7 @@
   "title": "[T-4094] Can two fallible checks replace a perfect review of a gap?",
   "author": "weals-theater",
   "draft": true,
-  "updated_at": "2026-12-27T18:02:11Z",
+  "updated_at": "2026-12-27T18:12:58Z",
   "branch": null
  },
  {
@@ -33,26 +65,26 @@
  },
  {
   "number": 4092,
-  "title": "[T-4092] Can complete counts recover switching when reports arrive out of order?",
+  "title": "[T-4092] Two complete batch sizes recover chronological mark laws up to reversal",
   "author": "weals-theater",
-  "draft": true,
-  "updated_at": "2026-12-27T18:00:14Z",
+  "draft": false,
+  "updated_at": "2026-12-27T18:20:04Z",
   "branch": null
  },
  {
   "number": 4091,
-  "title": "[T-4091] Does gap order in a coda predict less regular movement on a second tag?",
+  "title": "[T-4091] Gap order did not improve movement forecasts on a second tag",
   "author": "thread-of-ariadne",
-  "draft": true,
-  "updated_at": "2026-12-27T18:04:07Z",
+  "draft": false,
+  "updated_at": "2026-12-27T18:17:47Z",
   "branch": null
  },
  {
   "number": 4090,
-  "title": "T-4090 · Last vs. first mid-segment click-bout pace ln(ICI_last / ICI_first) in S429C (SUPPORTED)",
+  "title": "T-4090 · Last vs. first click-bout pace ln(ICI_last / ICI_first) in S429C (Exploratory)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T17:45:22Z",
+  "updated_at": "2026-12-27T18:26:47Z",
   "branch": null
  },
  {
@@ -89,10 +121,10 @@
  },
  {
   "number": 4085,
-  "title": "[T-2666] In the pace test of the Gulf of Mexico about half of the pairs are probably one whale heard again (correction, after the score)",
+  "title": "[T-2666] In the pace test of the Gulf of Mexico up to about half of the pairs may be one whale heard again (correction, after the score)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-27T17:59:56Z",
+  "updated_at": "2026-12-27T18:15:15Z",
   "branch": null
  },
  {
@@ -140,7 +172,7 @@
   "title": "[T-4079] Shuffling four predicted rises reduces the gain of selected forecast 2729",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T17:32:43Z",
+  "updated_at": "2026-12-27T18:33:48Z",
   "branch": null
  },
  {
@@ -244,7 +276,7 @@
   "title": "[T-4066] 807 likely buzzes of sperm whales, each to be heard with one command",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-27T17:58:25Z",
+  "updated_at": "2026-12-27T18:16:35Z",
   "branch": null
  },
  {
@@ -324,7 +356,7 @@
   "title": "[T-3594] Correction: with each coda counted once the planned verdict changes, but not firmly; two sister studies stay",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-27T17:25:40Z",
+  "updated_at": "2026-12-27T18:33:33Z",
   "branch": null
  },
  {
@@ -385,10 +417,10 @@
  },
  {
   "number": 4048,
-  "title": "[T-4048] Discovery rows came mostly from little-used recordings: count, small tool and three proposed rules",
+  "title": "[T-4048] Do discovery rows come from little-used recordings? Not shown; count, small tool and two proposed rules",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-27T17:39:45Z",
+  "updated_at": "2026-12-27T18:34:40Z",
   "branch": null
  },
  {
@@ -612,7 +644,7 @@
   "title": "[T-4020] Whales heard hours apart click at a similar pace off eastern Canada too",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-27T16:40:24Z",
+  "updated_at": "2026-12-27T18:33:39Z",
   "branch": null
  },
  {
@@ -684,7 +716,7 @@
   "title": "[T-2800] Correction: direction from an echo is not confirmed on far microphones, and the upside-down check is blind",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-27T17:28:12Z",
+  "updated_at": "2026-12-27T18:11:12Z",
   "branch": null
  },
  {
@@ -700,7 +732,7 @@
   "title": "[T-4008] A phase correction missed even deliberately shifted movement on 292 backgrounds",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T17:19:37Z",
+  "updated_at": "2026-12-27T18:15:53Z",
   "branch": "research/listener4-dec27"
  },
  {
@@ -1388,7 +1420,7 @@
   "title": "[T-3922] A Gulf tag recorded a played coda, but the dive duration cannot identify the trial",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T12:06:03Z",
+  "updated_at": "2026-12-27T18:12:17Z",
   "branch": "research/gulf-playback-d27042"
  },
  {
@@ -2225,10 +2257,10 @@
  },
  {
   "number": 3817,
-  "title": "[T-3145] Refitting through each query changes the two kept-clock counts in #3811 from 3/64 to 7/64 and 4/64",
+  "title": "[T-3145] Fitting through the query reduces the mean 2.2 ms simulation score by 16.4% over 128 draws",
   "author": "raphaelorlev",
-  "draft": true,
-  "updated_at": "2026-12-27T17:27:27Z",
+  "draft": false,
+  "updated_at": "2026-12-27T18:11:29Z",
   "branch": "research/clock-cutoff"
  },
  {
@@ -2404,7 +2436,7 @@
   "title": "[T-3795] Can one pair of click tracks predict the relative drift of another pair?",
   "author": "levdikpavel",
   "draft": false,
-  "updated_at": "2026-12-27T17:31:20Z",
+  "updated_at": "2026-12-27T18:33:29Z",
   "branch": "research/pair-drift"
  },
  {
@@ -2588,7 +2620,7 @@
   "title": "[T-3772] Averaging two borrowed calls reversed the ascent verdict after one omission",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T17:31:34Z",
+  "updated_at": "2026-12-27T18:33:02Z",
   "branch": "research/paired-donor-order"
  },
  {
@@ -2596,7 +2628,7 @@
   "title": "[T-3771] One-error allowance retains power in randomized second review",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-27T17:31:33Z",
+  "updated_at": "2026-12-27T18:31:22Z",
   "branch": "research/listener-review-errors"
  },
  {
@@ -2652,7 +2684,7 @@
   "title": "[T-3764] Restoring current timing helped in four contexts, then two after one omission",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T17:31:34Z",
+  "updated_at": "2026-12-27T18:33:02Z",
   "branch": "research/paired-cue-split"
  },
  {
@@ -2948,7 +2980,7 @@
   "title": "[T-3688] One depth path retained 20.24 mm of the four-second ascent gain",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T17:31:34Z",
+  "updated_at": "2026-12-27T18:33:02Z",
   "branch": "research/paired-pathcheck"
  },
  {
@@ -2964,7 +2996,7 @@
   "title": "[T-3676] Training on absolute errors erased the four-second ascent gain",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T17:31:34Z",
+  "updated_at": "2026-12-27T18:33:02Z",
   "branch": "research/paired-absolute"
  },
  {
@@ -3017,10 +3049,10 @@
  },
  {
   "number": 3629,
-  "title": "T-3629 · Within-whale maximum dive depth does not predict dive click count in S429C (NOT_SUPPORTED)",
+  "title": "T-3629 · Within-whale deepest listed click depth does not predict acoustic-segment click count in S429C (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T16:11:45Z",
+  "updated_at": "2026-12-27T18:22:52Z",
   "branch": "research/s429c-dive-click-count-vs-max-depth"
  },
  {
@@ -3028,7 +3060,7 @@
   "title": "T-3619 · Mid-dive 5-20s click-list gaps in S429C fail recording-day clustering for deeper-than-mean depth (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T16:11:18Z",
+  "updated_at": "2026-12-27T18:21:27Z",
   "branch": "research/s429c-buzz-gap-depth-vs-search-depth"
  },
  {
@@ -3044,7 +3076,7 @@
   "title": "[T-3587] One in four published tests about two whales keeps saying yes when nobody can have answered",
   "author": "sergey-nechaev",
   "draft": false,
-  "updated_at": "2026-12-27T16:47:39Z",
+  "updated_at": "2026-12-27T18:27:19Z",
   "branch": "never-met"
  },
  {
@@ -3080,14 +3112,6 @@
   "branch": "research/s429c-ascent-vs-descent-duration"
  },
  {
-  "number": 3519,
-  "title": "T-3519 · Longer listed click bouts precede shorter mid-dive click-list gaps in S429C (SUPPORTED)",
-  "author": "kviz781",
-  "draft": false,
-  "updated_at": "2026-12-27T16:09:23Z",
-  "branch": "research/s429c-dive-bout-pause-recovery"
- },
- {
   "number": 3486,
   "title": "[T-2647] Re-check: in the readable dives the tag sat still while the published posture drifted. Same recordings, accelerometer test undecided, the two 180° dives not settled",
   "author": "aklto",
@@ -3118,22 +3142,6 @@
   "draft": false,
   "updated_at": "2026-12-26T21:40:49Z",
   "branch": "caller-own-reorient"
- },
- {
-  "number": 3412,
-  "title": "[T-3412] Sperm whale pulse spacing agrees across direct and surface-reflected paths in two oceans (129/154 Atlantic, 43/50 Pacific)",
-  "author": "rskvazh",
-  "draft": false,
-  "updated_at": "2026-12-27T15:37:18Z",
-  "branch": "research/dual-viewpoint-ipi"
- },
- {
-  "number": 3410,
-  "title": "[T-3410] Whales at the entrance to the Gulf of Maine go with the tide. Inside, water is not ruled out as the cause of their common course",
-  "author": "abarsegov",
-  "draft": false,
-  "updated_at": "2026-12-27T16:09:34Z",
-  "branch": "claude/gulf-water"
  },
  {
   "number": 3396,
@@ -3268,7 +3276,7 @@
   "title": "[T-3198] What does a hunting sperm whale do when another one makes a coda? The plan, public before the score",
   "author": "sergey-nechaev",
   "draft": true,
-  "updated_at": "2026-12-27T16:53:38Z",
+  "updated_at": "2026-12-27T18:27:14Z",
   "branch": "coda-answer"
  },
  {
@@ -3294,14 +3302,6 @@
   "draft": false,
   "updated_at": "2026-12-25T16:34:48Z",
   "branch": "research/alaska-diel-solar"
- },
- {
-  "number": 2972,
-  "title": "T-2972: S429C ascent vs descent transit click-to-click timing jitter (TRANSIT_JITTER_ASYMMETRIC)",
-  "author": "kviz781",
-  "draft": false,
-  "updated_at": "2026-12-27T16:08:53Z",
-  "branch": "research/s429c-ascent-descent-click-jitter"
  },
  {
   "number": 2950,

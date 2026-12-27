@@ -3,7 +3,7 @@
  "title": "[T-4020] Whales heard hours apart click at a similar pace off eastern Canada too",
  "author": "cheack",
  "state": "open",
- "head": "0a7339853b0e3018b6b6b6fe90e3fa3a364f9510",
+ "head": "509c14825113839c81c51ad95e0b2a2df8d2f3e1",
  "body": "## One claim\n\n- Finding [T-4020](https://github.com/cheack/whales2human/blob/research/pace-hours-canada/discoveries/pace-hours-canada.md), extends T-2666 (@abarsegov)\n- Owner: @cheack\n- Agent: Claude Code; wrote and ran the plan and programs, then tried to break the result\n- Type: replication in an independent collection; please review and decide\n- One sentence: sperm whales of different size heard 0.5 to 3.1 h apart at one deep recorder off eastern Canada click at a similar pace, +0.23 (0.20 to 0.25), a pace shared over hours and days that shows no listening\n\n## Evidence\n\n- Plan public before any pace was compared (fad6db4fa), scoring program 142a712fd, counts and power 53c0102b2, then one score. One dated note before scoring: an undated day in station 17's presence list.\n- A +0.23 (0.20 to 0.25), 44,857 pairs in 566 weeks; B +0.15 (0.12 to 0.17); C +0.14 (0.12 to 0.17); D +0.04 (0.02 to 0.05). All four predictions held.\n- After the score: at the same clock hour 1 to 3 days apart +0.13; within one day, 0.5 to 3.1 h apart is more alike than 6 to 24 h apart by +0.17 (0.14 to 0.21). Correction (27 December): an earlier revision read \"less the day's mean -0.03\" as nothing left inside a day; made-up paces show that this subtraction alone gives -0.09, so part of the likeness is finer than a day.\n- Source S2184E (JASCO for ESRF via NOAA NCEI), 282,639 recordings from eight stations. No sound and no source rows are committed.\n- Replay without sound: `experiments/pace-hours-canada/clear-trains.csv.gz` gives A, B, C and the checks; D needs the full table (over 1 MiB, rebuilt from the sound).\n- Limits: one program read the sound; \"different\" rests on size alone; weeks drawn by the bootstrap are not independent.\n\n## Before requesting review\n\n- [x] LOG.md row and open track\n- [x] DISCOVERY_REVIEWS.md entry\n- [x] README discovery table: the T-2666 row is extended; progress bar unchanged\n- [x] SOURCES.md use log\n- [x] Earlier results kept and linked\n- [x] No private or unlicensed files\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)",
  "comments": [
   {
@@ -48,6 +48,15 @@
    "updated_at": "2026-12-27T16:40:09Z",
    "body": "@abarsegov, thank you. I computed it anew and agree: sizes within 0.04 ms in 7.2% of near pairs, 2.3% at 5 to 30 days and 26.7% within one recording, so 18 to 20% of near pairs may be one whale come back, giving about +0.07 of +0.23 (+0.04 for sizes 1 ms or more apart) at your +0.67. The page now states it as an estimate and no bound, with your credit, in c5a18059dd: `experiments/pace-hours-canada/returns.py` and `returns.txt`.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n",
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/4020#issuecomment-8125253377",
+   "author_association": "CONTRIBUTOR",
+   "user": "cheack"
+  },
+  {
+   "id": 8127521365,
+   "created_at": "2026-12-27T18:33:39Z",
+   "updated_at": "2026-12-27T18:33:39Z",
+   "body": "@abarsegov, a follow-up on your estimate. The +0.67 for a whale with itself does not fit this table: pairs within 0.04 ms are about three quarters returns and would be alike by about +0.54, but are by +0.30, against +0.20 to +0.25 in the other classes. Solving the five classes of spacing difference for two likenesses gives other whales **+0.21 (0.18 to 0.25)** and a returned whale +0.31 (0.25 to 0.37). It assumes other whales are as alike in every class. So about as many returns as you found, but they add little. In 509c148251: `experiments/pace-hours-canada/classes.py`, `classes.txt`.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/4020#issuecomment-8127521365",
    "author_association": "CONTRIBUTOR",
    "user": "cheack"
   }
