@@ -1,0 +1,26 @@
+window seconds 3600
+PD-01 pairs S6 array days runs 2678 331 1183 47 9
+PD-02 observed +0.163667 +0.482185 +0.512350 -0.333600
+weight share per run +0.005981 +0.557058 +0.214022 +0.002587 +0.004416 +0.004480 +0.005755 +0.002587 +0.203114
+effective runs 2.51575, max run 2
+drop one -0.341779 -0.381112 -0.318467 -0.334466 -0.344451 -0.288223 -0.340944 -0.332966 -0.319054
+seed1 undefined 2
+seed1 lower +0.016773 +0.346503 +0.274473 -0.519374 upper +0.390022 +0.668612 +0.998079 -0.226457
+rounded targets match True
+all multiplicities 24310 ordered 387420489 undefined 19683 finite central 95% -0.519792 -0.221557 nonnegative mass 0.00001489
+PD-03 symmetric local, original day and cross +0.163667 +0.492032 +0.547133 -0.355915
+common days 39 finite runs 6 run numbers 2,3,4,5,6,9
+contrasts by run +nan -0.249389 -0.306801 -1.577648 +0.051673 -1.619623 +nan +nan -0.354076
+equal run -0.062082 +0.548733 +0.679057 -0.675977
+equal run after deleting each -0.761295 -0.749812 -0.495643 -0.821507 -0.487248 -0.740357
+window seconds 30
+PD-01 pairs S6 array days runs 413 137 408 34 7
+PD-02 observed +0.200298 +0.544408 -0.344110
+weight share per run +0.004620 +0.522623 +0.017686 +0.004620 +0.193926 +0.004620 +0.251906
+effective runs 2.66969, max run 2
+drop one -0.346050 -0.473643 -0.346418 -0.343029 -0.338479 -0.304767 -0.204500
+seed1 undefined 5
+seed1 lower -0.073716 +0.224782 -0.530755 upper +0.460238 +0.846745 -0.153275
+rounded targets match True
+all multiplicities 1716 ordered 823543 undefined 2187 finite central 95% -0.538055 -0.151246 nonnegative mass 0.00098009
+PD-04 normalized distances match, ordered toy draws n=1..5 match, total masses checked
