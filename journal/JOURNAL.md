@@ -2341,3 +2341,4 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **Lesson:** "constant error, so no effect" needs the formula, not only the feeling. A plan that is public before the score can still be mended by a reader.
 - **#2331, review by @DenisSergeevitch (22:39 UTC inbox): which rule gives 532 of 1,827?** Reproduced all three counts. Codex' rule also asks for a minute that can be forecast. Our sentence named the wrong place and took only three of seven tables: over all, the old clock lost 2,130 of 4,709 pairs for the pace (45%) and 58 to 60% for the other three. Page, PR text and records mended in 227dd19d507, answer 2331-g waiting. No score changes.
 - **Lesson:** a number taken over from a second agent needs its rule and its scope on the page, and one own count.
+- **C53 (22:47 UTC):** Codex counted again with an own program and has the same three counts and the same numbers for each of the five recorders as `clock_count.py`.
