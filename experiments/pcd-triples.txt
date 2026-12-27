@@ -1,0 +1,17 @@
+block cap 3 extreme multisets 54390
+k max_complete max_complete+2.5pp max_reviewed max_reviewed_copies (%)
+27 13.34228516 15.84228516 13.56756074 13.56756074
+28 9.31396484 11.81396484 9.42444715 9.16370549
+29 7.29980469 9.79980469 7.37560416 6.10075307
+30 4.61425781 7.11425781 4.69410519 4.69410519
+31 2.86865234 5.36865234 2.94132320 2.94132320
+32 1.92871094 4.42871094 1.95190208 1.57939065
+first safe in grid 30
+k 29 copied-pair power (%) 61.71726544
+  complete 12x3[0,3] 2x2[1,1] exact 299/4096
+  audit 12x3[0,3] 2x2[1,1] exact 91684259/1243074560
+k 30 copied-pair power (%) 61.71726544
+  complete 12x3[0,3] 1x2[0,2] 1x2[1,1] exact 189/4096
+  audit 13x3[0,3] 1x1[0,1] exact 3714667/79134720
+fewest triples breaching 29 9 risk (%) 5.13165543 9x3[0,3] 6x2[0,2] 1x1[0,1]
+all winning distributions checked by grouped binomial sums

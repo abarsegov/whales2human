@@ -1,0 +1,13 @@
+k independent copied-pairs copied-pair-power complete (%)
+27 1.92386541 5.76591492 78.57819476
+28 0.82945017 5.76591492 78.57819476
+29 0.32132880 2.06947327 61.71726544
+independent k27 allowance 0 worst (%) 6.14176555
+independent k27 allowance 1 worst (%) 2.16796460
+k 27 maximum conditional below k (%) 2.44985866
+k 28 maximum conditional below k (%) 2.44985866
+k 29 maximum conditional below k (%) 2.44985866
+k 30 maximum conditional below k (%) 2.44985866
+k 31 maximum conditional below k (%) 2.44985866
+k 32 maximum conditional below k (%) 2.44985866
+all conditional entries agree with direct tail enumeration
