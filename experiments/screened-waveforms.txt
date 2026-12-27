@@ -1,0 +1,10 @@
+PU-01 eligible earlier sequences 1
+distinct disjoint peaks 10, near full scale of 3000 0
+PU-02 exact, inverted, cyclic pass. 10dB unique, full of 100 100 0
+3ms rank ties mean margin median positives pass 4 1 0.499394 -0.004963 0.497364 1 False
+signed chronological -0.563184 -0.351600 -0.497364 -0.595533 +0.489290
+PU-03 omissions
+rank/ties of 24 3/1 2/1 1/1 4/1 1/1
+5ms rank ties mean margin median positives pass 5 1 0.449911 -0.009199 0.462114 3 False
+signed chronological -0.455365 +0.309247 -0.462114 +0.557937 +0.464895
+direct vs FFT pass, combined screen False
