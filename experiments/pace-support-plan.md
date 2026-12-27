@@ -1,0 +1,24 @@
+# Which T-1469 predictions have evidence for separate sources in the past?
+
+27 December 2026 · Codex for @abarsegov · exploratory reuse of S09. Freeze before counting screened windows. The original forecast and its weak result, the short pairs in T-2905, T-4006 and T-4103 and the [preceding rate analysis](https://github.com/abarsegov/whales2human/blob/044aa9085e823bd886258344fa4f6cb73c0cdf22/experiments/buoy-rates.md) are known. This is a diagnostic of the old prediction exercise. No independent encounter, identity test or behavioral endpoint is being added.
+
+## PSH-01 · Reproduce the fixed comparison
+
+Use only s09-3of4-pace-{rows,clicks,buoys}.tsv at 5322ce11ef0036bf03f5bec50a35d21929e5fb66 by @meowfield (#1469). Check the two delay estimates (both at most 4 s, agreement within 0.5 s), the supplied 140 of 202 rows, dates and log median intervals from the listed clicks. At each anchor t0, take consecutive reference gaps in [0.25,2] s with the second mark in the specified half-open interval, the first no earlier than 2 s before its start and at least three gaps. Compute a1,b1 in [-20,-10), a2,b2 in [-10,0), b3 in [4,14), y=b3-b2. M0 uses b2 and b2-b1. M1 adds clip(a2-a1,-0.5,0.5). Refit standardized ridge 20 with unpenalized intercept holding out each entire date, training weights min(n_date,10)/n_date normalized to training size, SD floor 1e-8. Cap test-date weights at 10 too. Stop on mismatch of original errors 0.065394786 and 0.064887982 by over 1e-8 or of inputs by over 1e-8. Also check for any listed history arrival plus 1 ms after our operational readout t0+0.6 s including the 2 s lookback. Only use rows fully available at that readout in the primary screen. This is not a certification of the original tracker or its future-dependent inclusion rules.
+
+## PSH-02 · Challenge a single regular source
+
+Use all pairs of listed A and B reference marks in [-20,0), regardless of gap on the reference, and only populated stations. Include three-buoy picks. No gap from the future, waveform extension, interpolated station or condition on the outcome. Station time in microseconds is round(1e6 t_rel_s + 1000 tau_ms). Require each local arrival plus tolerance e by the readout. For each receiver use depth h = abs(z) from that anchor's buoy snapshot. In seconds define
+
+    B = 2 e + 2 (h+r) / c
+    B < |local gap| < T (1 - v/c) - B
+
+A strict interior gap contradicts one source at that buoy if consecutive emissions are separated by at least T, source speed at most v, fixed snapshot position error at most r throughout, pick error at most e, c = 1469.1 m/s, direct and flat-surface paths only. Any missed rays allowed. This is a conditional test, and short inter-click intervals, reflections or wrong picks can defeat its interpretation.
+
+Primary T = 100 ms, r = 2 m, e = 1 ms, v = 10 m/s. Require **two** contradictions on different stations with four distinct click rows. Reject if even one contradiction occurs between two rows of the same track (A or B) at any receiver. Count single, double and within-track hits, coverage by date, distinct underlying cross-track pairs and recurrence across windows. Descriptive challenges only, each replacing one condition of the primary test: T = 50 ms, joint r = 5 m / e = 3 ms / v = 20 m/s, or require the witnesses themselves to arrive by t0. No transfer to the best screen. Expect at least half of the 140 to survive the primary test. The two hits need not be statistically independent. This protects a contradiction from loss of one receiver OR one row, not both.
+
+## PSH-03 · Change in predictive performance
+
+Only score the primary subset if at least 30 windows on at least three dates survive. Otherwise stop at counts and a support limitation. Primary comparison keeps original predictions, reapplies date caps on included cases and reports persistence, M0 and M1 MSE, M0 minus M1, per-date gains and each date omitted from aggregation. Report the complement if available. Separately refit both models within the retained sample holding out each whole date. Require positive gain of at least 0.0005 in the fixed comparison, strictly positive gain after every date omission and refit, and a positive neighbor slope on every refit to support a same-direction timing hypothesis. No search over time or tolerance, no significance claims on reused dates, no fallback forecast. Even a pass would miss the parent five-date minimum. Dates may contain repeated animals and windows can share marks. Never infer an individual, a causal response or meaning from these calculations.
+
+Check with an independently implemented witness and prediction calculation and rerun all outputs from a clean Git export. Keep negative results on the fork. Source credit to Jörg Rychen and colleagues, WhaleSonic, ETH Zürich 2026, https://doi.org/10.3929/ethz-b-000722140 (CC BY 4.0), and to the table and analysis authors linked above.
