@@ -1,0 +1,9 @@
+noise,state,compared,exact,direct_exact,max_abs,max_rel,fp32_hashes
+Matched,Local,96,96,96,0.0,0.0,96
+Matched,Early,96,96,96,0.0,0.0,96
+Matched,Late,96,96,96,0.0,0.0,96
+Matched,Solo,96,96,96,0.0,0.0,96
+Raw,Local,96,96,96,0.0,0.0,96
+Raw,Early,96,96,96,0.0,0.0,96
+Raw,Late,96,96,96,0.0,0.0,96
+Raw,Solo,96,96,96,0.0,0.0,96

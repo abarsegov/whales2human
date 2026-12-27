@@ -1,0 +1,7 @@
+state,region,mean,median,low,high,perfect
+Local,Fifth,0.8107278963414634,0.8125,0.746875,0.875,0
+Local,Tail,1.0,1.0,1.0,1.0,24
+Early,Fifth,1.0,1.0,1.0,1.0,24
+Early,Tail,1.0,1.0,1.0,1.0,24
+Late,Fifth,1.0,1.0,1.0,1.0,24
+Late,Tail,1.0,1.0,1.0,1.0,24

@@ -1,0 +1,292 @@
+{
+  "transfer": {
+    "Matched": {
+      "Local": {
+        "matched": 0.8373402217713577,
+        "rotated": -0.005236719280871758,
+        "gap": 0.8357343674383988,
+        "wins": 24,
+        "passed": true
+      },
+      "Early": {
+        "matched": 0.8404095539301781,
+        "rotated": 0.003652490900651551,
+        "gap": 0.8411677731357241,
+        "wins": 24,
+        "passed": true
+      },
+      "Late": {
+        "matched": 0.8265798262457115,
+        "rotated": -0.009877150133427293,
+        "gap": 0.8320963802905965,
+        "wins": 24,
+        "passed": true
+      },
+      "Solo": {
+        "matched": 0.6990708426170928,
+        "rotated": -0.005544360290797686,
+        "gap": 0.6979313788988202,
+        "wins": 24,
+        "passed": true
+      }
+    },
+    "Raw": {
+      "Local": {
+        "matched": 0.8368461569634514,
+        "rotated": -0.003609888916358653,
+        "gap": 0.8346769053485094,
+        "wins": 24,
+        "passed": true
+      },
+      "Early": {
+        "matched": 0.8406556433619816,
+        "rotated": 0.003888507300326126,
+        "gap": 0.8410378294553892,
+        "wins": 24,
+        "passed": true
+      },
+      "Late": {
+        "matched": 0.8249165431640082,
+        "rotated": -0.009453989202172424,
+        "gap": 0.8315634180683744,
+        "wins": 24,
+        "passed": true
+      },
+      "Solo": {
+        "matched": 0.7005519114152148,
+        "rotated": -0.0030759147566074138,
+        "gap": 0.6980971483988117,
+        "wins": 24,
+        "passed": true
+      }
+    }
+  },
+  "local": 24,
+  "valid": true,
+  "counts": {
+    "Local": {
+      "Full": 24,
+      "Tail": 23,
+      "Both": 23
+    },
+    "Early": {
+      "Full": 24,
+      "Tail": 23,
+      "Both": 23
+    },
+    "Late": {
+      "Full": 24,
+      "Tail": 23,
+      "Both": 23
+    },
+    "Solo": {
+      "Full": 24,
+      "Tail": 23,
+      "Both": 23
+    },
+    "LocalGap": {
+      "Full": 0,
+      "Tail": 12,
+      "Both": 0
+    },
+    "EarlyGap": {
+      "Full": 0,
+      "Tail": 0,
+      "Both": 0
+    },
+    "LateGap": {
+      "Full": 0,
+      "Tail": 0,
+      "Both": 0
+    },
+    "LEarly": {
+      "Full": 0,
+      "Tail": 0,
+      "Both": 0
+    },
+    "LLate": {
+      "Full": 0,
+      "Tail": 0,
+      "Both": 0
+    },
+    "Remote": {
+      "Full": 0,
+      "Tail": 0,
+      "Both": 0
+    },
+    "Persistence": {
+      "Full": 24,
+      "Tail": 23,
+      "Both": 23
+    },
+    "Proximity": {
+      "Full": 0,
+      "Tail": 0,
+      "Both": 0
+    },
+    "Omission": {
+      "Full": 0,
+      "Tail": 0,
+      "Both": 0
+    },
+    "C_Solo_Local": {
+      "Full": 24,
+      "Tail": 24,
+      "Both": 24
+    },
+    "R_Solo_Local": {
+      "Full": 18,
+      "Tail": 18,
+      "Both": 15
+    },
+    "O_Solo_Local": {
+      "Full": 0,
+      "Tail": 0,
+      "Both": 0
+    },
+    "Joint_Solo_Local": {
+      "Full": 0,
+      "Tail": 0,
+      "Both": 0
+    },
+    "C_Solo_Early": {
+      "Full": 24,
+      "Tail": 24,
+      "Both": 24
+    },
+    "R_Solo_Early": {
+      "Full": 20,
+      "Tail": 22,
+      "Both": 19
+    },
+    "O_Solo_Early": {
+      "Full": 0,
+      "Tail": 0,
+      "Both": 0
+    },
+    "Joint_Solo_Early": {
+      "Full": 0,
+      "Tail": 0,
+      "Both": 0
+    },
+    "C_Solo_Late": {
+      "Full": 24,
+      "Tail": 24,
+      "Both": 24
+    },
+    "R_Solo_Late": {
+      "Full": 22,
+      "Tail": 22,
+      "Both": 20
+    },
+    "O_Solo_Late": {
+      "Full": 0,
+      "Tail": 0,
+      "Both": 0
+    },
+    "Joint_Solo_Late": {
+      "Full": 0,
+      "Tail": 0,
+      "Both": 0
+    },
+    "C_Early_Local": {
+      "Full": 24,
+      "Tail": 24,
+      "Both": 24
+    },
+    "R_Early_Local": {
+      "Full": 23,
+      "Tail": 23,
+      "Both": 22
+    },
+    "O_Early_Local": {
+      "Full": 23,
+      "Tail": 23,
+      "Both": 22
+    },
+    "Joint_Early_Local": {
+      "Full": 23,
+      "Tail": 23,
+      "Both": 22
+    },
+    "C_Late_Local": {
+      "Full": 24,
+      "Tail": 24,
+      "Both": 24
+    },
+    "R_Late_Local": {
+      "Full": 23,
+      "Tail": 23,
+      "Both": 22
+    },
+    "O_Late_Local": {
+      "Full": 23,
+      "Tail": 23,
+      "Both": 22
+    },
+    "Joint_Late_Local": {
+      "Full": 23,
+      "Tail": 23,
+      "Both": 22
+    },
+    "C_Early_Late": {
+      "Full": 24,
+      "Tail": 24,
+      "Both": 24
+    },
+    "R_Early_Late": {
+      "Full": 24,
+      "Tail": 23,
+      "Both": 23
+    },
+    "O_Early_Late": {
+      "Full": 24,
+      "Tail": 23,
+      "Both": 23
+    },
+    "Joint_Early_Late": {
+      "Full": 24,
+      "Tail": 23,
+      "Both": 23
+    }
+  },
+  "passes": {
+    "Local": true,
+    "Early": true,
+    "Late": true,
+    "Solo": true,
+    "LocalGap": false,
+    "EarlyGap": false,
+    "LateGap": false,
+    "LEarly": false,
+    "LLate": false,
+    "Remote": false,
+    "Persistence": true,
+    "Proximity": false,
+    "Omission": false,
+    "C_Solo_Local": true,
+    "R_Solo_Local": false,
+    "O_Solo_Local": false,
+    "Joint_Solo_Local": false,
+    "C_Solo_Early": true,
+    "R_Solo_Early": false,
+    "O_Solo_Early": false,
+    "Joint_Solo_Early": false,
+    "C_Solo_Late": true,
+    "R_Solo_Late": true,
+    "O_Solo_Late": false,
+    "Joint_Solo_Late": false,
+    "C_Early_Local": true,
+    "R_Early_Local": true,
+    "O_Early_Local": true,
+    "Joint_Early_Local": true,
+    "C_Late_Local": true,
+    "R_Late_Local": true,
+    "O_Late_Local": true,
+    "Joint_Late_Local": true,
+    "C_Early_Late": true,
+    "R_Early_Late": true,
+    "O_Early_Late": true,
+    "Joint_Early_Late": true
+  }
+}
