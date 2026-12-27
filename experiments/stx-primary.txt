@@ -1,0 +1,8 @@
+panel model linked L R B N | 50% common tag | 30% common tag
+screened original 97 - - - - 1 1 0 0
+screened fixed 19 10 1 1 7 1 1 0 0
+primary contradiction remains True
+screened refined 19 12 1 1 5 1 1 0 0
+wider original 136 - - - - 3 1 0 0
+wider fixed 19 10 1 1 7 3 1 0 0
+wider refined 19 12 1 1 5 3 1 0 0

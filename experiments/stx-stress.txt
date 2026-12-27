@@ -1,0 +1,18 @@
+sensitivity: cases, common(min max zeros), tag(min max zeros)
+check: unique n, unique contradictions(common tag), extra confirmations(common tag)
+screened fixed free 256 0 1 128 0 1 128
+screened fixed guard 128 0 1 64 0 1 64
+screened fixed check 11 0 0 2 2
+screened refined free 64 0 1 32 0 1 32
+screened refined guard 32 0 1 16 0 1 16
+screened refined check 13 0 0 2 2
+screened level swaps, common tag 1 1 1
+screened withheld stereo, remaining n common tag 78 0 0
+wider fixed free 256 2 3 0 0 1 128
+wider fixed guard 128 2 3 0 0 1 64
+wider fixed check 11 0 0 2 2
+wider refined free 64 2 3 0 0 1 32
+wider refined guard 32 2 3 0 0 1 16
+wider refined check 13 0 0 2 2
+wider level swaps, common tag 1 3 1
+wider withheld stereo, remaining n common tag 117 2 0

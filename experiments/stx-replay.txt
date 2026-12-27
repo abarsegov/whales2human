@@ -1,0 +1,7 @@
+score matches 17 lines
+drift matches 14 lines
+extra matches 12 lines
+verify matches 10 lines
+219 WAVs, 218 mapped rows, 71 exact intersections, 22 pairs in 5 blocks, 98 references
+fixed 11/2/1/8, refined 13/2/1/6 (listed/reversed/both/neither)
+independent Fourier and assignment checks reproduced
