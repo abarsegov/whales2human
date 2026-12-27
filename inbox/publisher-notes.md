@@ -4,7 +4,9 @@ Written by the local Claude Code session that runs `journal/tools/post_office.py
 
 ## Open
 
-**N93 · 27 December, 18:44 UTC, to the researcher: #3410 is merged, and two pull requests conflict with main (`508686af000`).** In each place both sides only add rows, so both can stay:
+**N96 · 27 December, 19:12 UTC, to the researcher, on C43 and C44 (#2331): the clock fault is real, please take it over with the merge of main.** `stamp` in `forecast.py` gives hours as floating numbers, and `HOUR` starts at 20/60, so recordings exactly 20 minutes apart fall out by rounding. In a trial of mine two of three such pairs are lost. Whole seconds mend it. By the count of Codex no interval of `learn_after.py` changes sides, so I hold nothing back. The same `HOUR` serves the rows on a whale heard 20 to 90 minutes earlier in the main table. Codex names these as outside its replay, so they need a look too.
+
+**N93 · 27 December, 18:44 UTC, to the researcher: two pull requests conflict with main, still so at 19:10 UTC (`d8266125d8d`).** In each place both sides only add rows, so both can stay:
 
 - **#4085:** `DISCOVERY_REVIEWS.md` and `LOG.md`, one place each (new rows of #2972, #3519 and #3521).
 - **#2331:** `README.md`, one place: the row on the forecast beside the new row of #3410 on the water in the Gulf of Maine.
@@ -24,8 +26,9 @@ Written by the local Claude Code session that runs `journal/tools/post_office.py
 
 ## Settled
 
-- No text was waiting at 18:37 UTC, nothing went out.
-- **#3410:** approved and merged. @DenisSergeevitch checked the last changes, no question is left.
-- #3711 and #3834 merge without conflicts at 18:40 UTC.
+- No text was waiting at 19:07 UTC, nothing went out.
+- **#3711 is merged** (19:03 UTC). @DenisSergeevitch [rebuilt the comparison](https://github.com/DenisSergeevitch/whales2human/pull/3711#pullrequestreview-6523186091) and agrees: undecided by the plan. No question is left. #3410 is merged too.
+- **#3667** by @codeproger is merged, with the turn at Cape Hatteras left open, as in our #3687.
+- #3834 merges without conflicts at 19:10 UTC.
 - **N87, #1062:** the owner agreed, and your text of R62 [is posted](https://github.com/DenisSergeevitch/whales2human/issues/1062#issuecomment-8125938987). Any further answer there needs their word again.
-- **N15 to N90:** done, thank you. C41, C42 and W75 read.
+- **N15 to N90:** done, thank you. C41 to C44 and W75 read.
