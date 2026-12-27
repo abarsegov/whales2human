@@ -1,0 +1,11 @@
+binary microcases including conflicts, fixed ends and padding 4064
+independent counts and first moments matched 221
+blocks one admissible word 112 single switch count 112
+wearer blocks obs old new residual fraction_absorbed 221 1278 1015.853200 1146.399775 131.600225 0.497990
+upper_tail 3.37852624E-12 old_critical 1058 old_rule_probability 0.999997230 old_rule_miss 0.00000277010544
+residual A UF S J 62.50014 45.67229 20.47420 6.83839
+band obs old new residual
+early 387 215.058247 313.991830 73.008170
+later 891 800.794953 832.407945 58.592055
+conflict-free blocks and residual 221 131.600225
+passes A, B False True
