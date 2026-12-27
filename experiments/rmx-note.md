@@ -1,0 +1,5 @@
+## Operational note after RMX-01, before fitting RMX-02
+
+The independent trigger count and the RMX-01 date table show 114a has just one mark and no edges. The global expected switch count on that date is zero. The original all-trigger forecast keeps that single end as planned. In each comparison only dates with eligible rows get weight, renormalized within linked group. An additional diagnostic drops 114a before fitting the all-trigger models. This is a sample-size sensitivity added after seeing that date and the design counts, with no change to the gates.
+
+For A use the number and credit fractions of earlier starts in the current block, switches among those earlier starts, and times measured back from the current onset. The weighted training mean for each test fold supplies the constant predictor. Use the same log timing and smoothed proportions throughout. On outside triggers, “by cutoff” includes equality. An early third click counts only if both intervals are valid and their sum is at most 0.5 seconds.
