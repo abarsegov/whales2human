@@ -1,0 +1,35 @@
+input {'rows': 2930, 'RC': 2182, 'BUZZ': 694, 'empty': 43, 'duplicate': 11}
+NL-01 tag raw other empty duplicate S299R S2648R common only_S299R only_S2648R offset_s spread_us
+182a 1120 472 5 2 633 641 633 0 8 0.040630 10.490
+other labels [('CODA', 1), ('DW', 42), ('DW?', 1), ('EOA', 1), ('SC', 149), ('SOA', 1), ('SON', 233), ('SURF', 44)]
+182b 1329 889 8 1 421 431 421 0 10 0.040631 10.252
+other labels [('CODA', 8), ('DW', 305), ('EOA', 1), ('SC', 137), ('SOA', 1), ('SON', 174), ('SURF', 263)]
+186a 1472 433 16 5 941 1018 941 0 77 0.040634 10.014
+other labels [('DW', 291), ('EOA', 1), ('SC', 5), ('SOA', 1), ('SON', 94), ('SURF', 41)]
+186b 1339 439 16 3 881 881 881 0 0 0.040628 10.490
+other labels [('CODA', 2), ('DW', 110), ('EOA', 1), ('SC', 35), ('SOA', 1), ('SOC', 5), ('SON', 251), ('SURF', 34)]
+182a {'buzz': 141, 'donor': 14, 'graded': 35, 'weak': 29, 'coverage': 63}
+182b {'buzz': 87, 'donor': 27, 'graded': 24, 'weak': 36}
+186a {'buzz': 187, 'coverage': 30, 'donor': 68, 'graded': 53, 'weak': 33, 'buzz_next': 3}
+186b {'buzz': 279, 'weak': 71, 'donor': 63, 'graded': 115, 'buzz_next': 1, 'coverage': 29}
+NL-02 exact changes []
+graded current_zero=83 gap_changed=0 identified=227 label_changed=0 n=227 old_zero=83 raw_diff_gt_1us=0 raw_zero_RC_retained=83 same_zero_RC=83
+other labels in 9 issues [('DW', 5), ('SON', 16), ('SURF', 9)]
+weak current_zero=155 gap_changed=0 identified=169 label_changed=0 n=169 old_zero=155 raw_diff_gt_1us=0 raw_zero_RC_retained=155 same_zero_RC=155
+other labels in 3 issues [('DW', 4)]
+buzz current_zero=0 gap_changed=0 identified=4 label_changed=0 n=4 old_zero=0 raw_diff_gt_1us=0 raw_zero_RC_retained=0 same_zero_RC=0
+other labels in 0 issues []
+NL-03 nearby changes []
+graded current_zero=83 gap_changed=0 identified=227 label_changed=0 n=227 old_zero=83 raw_diff_gt_1us=0 raw_zero_RC_retained=83 same_zero_RC=83
+weak current_zero=155 gap_changed=0 identified=169 label_changed=0 n=169 old_zero=155 raw_diff_gt_1us=0 raw_zero_RC_retained=155 same_zero_RC=155
+buzz current_zero=0 gap_changed=0 identified=4 label_changed=0 n=4 old_zero=0 raw_diff_gt_1us=0 raw_zero_RC_retained=0 same_zero_RC=0
+independent decode 5260 raw next matches 400
+pursuit exact 182 119 {'triggers': 119, 'RC_found': 476, 'all_five': 119, 'survival_lost': 0, 'duration_changed': 0, 'target_changed': 0}
+pursuit exact 186 266 {'triggers': 266, 'RC_found': 1064, 'all_five': 266, 'survival_lost': 0, 'duration_changed': 0, 'target_changed': 0}
+pursuit nearby 182 119 {'triggers': 119, 'RC_found': 476, 'all_five': 119, 'survival_lost': 0, 'duration_changed': 0, 'target_changed': 0}
+pursuit nearby 186 266 {'triggers': 266, 'RC_found': 1064, 'all_five': 266, 'survival_lost': 0, 'duration_changed': 0, 'target_changed': 0}
+NL-04 additional intervals. Counts are unique extra keys, never new subjects.
+182a 8 [('BUZZ', 1), ('RC', 7), ('before', 8)]
+182b 10 [('BUZZ', 1), ('RC', 9), ('before', 10), ('joint', 10), ('lead_385', 0), ('lead_400', 0)]
+186a 77 [('BUZZ', 5), ('RC', 72), ('before', 77)]
+186b 0 []
