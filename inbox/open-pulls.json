@@ -1,10 +1,50 @@
 [
  {
+  "number": 3822,
+  "title": "[T02] Adjusting for starting lag raised second-click error from 28.31 to 47.55 ms",
+  "author": "ivanbaluta",
+  "draft": false,
+  "updated_at": "2026-12-27T07:31:45Z",
+  "branch": null
+ },
+ {
+  "number": 3821,
+  "title": "[T-3821] At one mooring the sea floor sends back about as much of a whale's click on other days, and about as late (planned test in the Gulf, two of eight places carry it)",
+  "author": "Tenischev",
+  "draft": false,
+  "updated_at": "2026-12-27T07:29:09Z",
+  "branch": null
+ },
+ {
+  "number": 3820,
+  "title": "[T-3540] Rhythm helped detect role changes in 8 of 12 units but hurt the average pair",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-27T07:20:45Z",
+  "branch": null
+ },
+ {
+  "number": 3819,
+  "title": "[T-2803] Kaikōura counted events per dive and neighbours per follow. One encounter has two printed years",
+  "author": "raphaelorlev",
+  "draft": false,
+  "updated_at": "2026-12-27T07:21:33Z",
+  "branch": null
+ },
+ {
+  "number": 3818,
+  "title": "[T-3818] Four partner foraging forecasts fail cross-date transport",
+  "author": "hey-dmitri",
+  "draft": false,
+  "updated_at": "2026-12-27T07:19:40Z",
+  "branch": null
+ },
+ {
   "number": 3817,
-  "title": "[T-3145] Does fitting the beat only through the listening time change the calibration?",
+  "title": "[T-3145] A later mark can change an earlier fitted phase in #3811. Does this affect calibration?",
   "author": "raphaelorlev",
   "draft": true,
-  "updated_at": "2026-12-27T07:03:53Z",
+  "updated_at": "2026-12-27T07:33:52Z",
   "branch": null
  },
  {
@@ -27,8 +67,8 @@
   "number": 3814,
   "title": "[T-3814] Even the best mix of five return forecasts falls short of 0.005 across four groups",
   "author": "astandrik",
-  "draft": true,
-  "updated_at": "2026-12-27T06:58:54Z",
+  "draft": false,
+  "updated_at": "2026-12-27T07:33:52Z",
   "branch": null
  },
  {
@@ -68,7 +108,7 @@
   "title": "[T-3809] Both sets of coda starts fit changes on one tag better than reversed gaps",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T06:56:32Z",
+  "updated_at": "2026-12-27T07:29:01Z",
   "branch": null
  },
  {
@@ -164,7 +204,7 @@
   "title": "[T-3797] A pitch cycle helps on isolated openings but loses across 1,789 starts",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T06:17:54Z",
+  "updated_at": "2026-12-27T07:22:10Z",
   "branch": null
  },
  {
@@ -212,7 +252,7 @@
   "title": "[T-3791] echo-forensics: an echo gives a whale's depth only with one more fact (tool, skill, three real tests)",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-27T05:52:26Z",
+  "updated_at": "2026-12-27T07:10:26Z",
   "branch": null
  },
  {
@@ -260,7 +300,7 @@
   "title": "[T-3785] All ascent gain came from 52 cases outside the range of prior movement mixtures",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T06:15:23Z",
+  "updated_at": "2026-12-27T07:18:40Z",
   "branch": null
  },
  {
@@ -364,7 +404,7 @@
   "title": "[T-3772] Averaging two borrowed calls reversed the ascent verdict after one omission",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T06:15:23Z",
+  "updated_at": "2026-12-27T07:18:40Z",
   "branch": null
  },
  {
@@ -372,7 +412,7 @@
   "title": "[T-3771] One-error allowance retains power in randomized second review",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-27T07:03:05Z",
+  "updated_at": "2026-12-27T07:34:33Z",
   "branch": null
  },
  {
@@ -428,7 +468,7 @@
   "title": "[T-3764] Restoring current timing helped in four contexts, then two after one omission",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T06:15:23Z",
+  "updated_at": "2026-12-27T07:18:39Z",
   "branch": null
  },
  {
@@ -676,7 +716,7 @@
   "title": "[T-3733] Current timing beat borrowed timing by 18 mm, mostly on one case",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T06:15:23Z",
+  "updated_at": "2026-12-27T07:18:39Z",
   "branch": null
  },
  {
@@ -1036,7 +1076,7 @@
   "title": "[T-3688] One depth path retained 20.24 mm of the four-second ascent gain",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T06:15:23Z",
+  "updated_at": "2026-12-27T07:18:40Z",
   "branch": null
  },
  {
@@ -1044,7 +1084,7 @@
   "title": "[T-1976] Correction: a recorder that turns must be counted once. At Cape Hatteras ships no longer make a turn unlikely",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-27T06:36:55Z",
+  "updated_at": "2026-12-27T07:09:38Z",
   "branch": null
  },
  {
@@ -1092,7 +1132,7 @@
   "title": "[T-1978] Slow callers near the sea floor were counted as whales on two of our pages: without them no verdict changes, four numbers get smaller",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-27T06:36:28Z",
+  "updated_at": "2026-12-27T07:09:30Z",
   "branch": null
  },
  {
@@ -1116,7 +1156,7 @@
   "title": "[T-3678] Removing one call cut the ascent gain from 22.29 to 0.58 mm",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T06:15:23Z",
+  "updated_at": "2026-12-27T07:18:40Z",
   "branch": null
  },
  {
@@ -1124,7 +1164,7 @@
   "title": "[T-3677] Agreement across training dates erased the earlier ascent gain",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T06:15:23Z",
+  "updated_at": "2026-12-27T07:18:39Z",
   "branch": null
  },
  {
@@ -1132,7 +1172,7 @@
   "title": "[T-3676] Training on absolute errors erased the four-second ascent gain",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T06:15:24Z",
+  "updated_at": "2026-12-27T07:18:39Z",
   "branch": null
  },
  {
@@ -1252,7 +1292,7 @@
   "title": "[T02] Widening the search to 28 ms still yields no July Hawaii forecasts",
   "author": "TeaOwl",
   "draft": false,
-  "updated_at": "2026-12-26T22:40:05Z",
+  "updated_at": "2026-12-27T07:09:08Z",
   "branch": null
  },
  {
@@ -1452,7 +1492,7 @@
   "title": "[T-3636] Keeping call boundaries lost to pooling in 16 movement forecasts",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T06:15:23Z",
+  "updated_at": "2026-12-27T07:18:39Z",
   "branch": null
  },
  {
@@ -1556,7 +1596,7 @@
   "title": "[T-3622] Even click spacing lost to recent speed in 29 cases with three or more intervening clicks",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T06:15:23Z",
+  "updated_at": "2026-12-27T07:18:39Z",
   "branch": null
  },
  {
@@ -1580,7 +1620,7 @@
   "title": "T-3619 · Mid-dive 5-20s silent gaps in S429C fail recording-day clustering for deeper-than-mean depth (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T02:07:46Z",
+  "updated_at": "2026-12-27T07:36:12Z",
   "branch": null
  },
  {
@@ -1604,7 +1644,7 @@
   "title": "[T-3616] Marking error on top of a fixed percentage can reach our 4-click score, but puts the scatter in the wrong gaps",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T22:55:03Z",
+  "updated_at": "2026-12-27T07:27:36Z",
   "branch": null
  },
  {
@@ -1644,7 +1684,7 @@
   "title": "[T-3611] Late click weighting lost to reversed weighting in 12 five-click gaps",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T06:15:24Z",
+  "updated_at": "2026-12-27T07:18:39Z",
   "branch": null
  },
  {
@@ -1676,7 +1716,7 @@
   "title": "[T-3607] Counting intervening clicks lost to counting starts on four-second ascent",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T06:15:24Z",
+  "updated_at": "2026-12-27T07:18:39Z",
   "branch": null
  },
  {
@@ -1756,7 +1796,7 @@
   "title": "[T-3597] Counting intervening calls failed to improve movement forecasts reliably",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T06:15:23Z",
+  "updated_at": "2026-12-27T07:18:40Z",
   "branch": null
  },
  {
@@ -1780,7 +1820,7 @@
   "title": "[T-3594] Two tempos inside one coda type: not detected by this test, which often misses them",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T22:54:41Z",
+  "updated_at": "2026-12-27T07:28:01Z",
   "branch": null
  },
  {
@@ -1788,7 +1828,7 @@
   "title": "[T-3593] Not shown that a coda's length is tied more to the gap before it than after it",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T22:54:23Z",
+  "updated_at": "2026-12-27T07:28:25Z",
   "branch": null
  },
  {
@@ -1796,7 +1836,7 @@
   "title": "[T-3592] No direction detected in coda order; wrong labels may explain why neighbouring types go together",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T22:54:02Z",
+  "updated_at": "2026-12-27T07:28:49Z",
   "branch": null
  },
  {
@@ -1836,7 +1876,7 @@
   "title": "[T-3587] Which published tests find an answer where no whale can have answered? The plan, public before the score",
   "author": "sergey-nechaev",
   "draft": true,
-  "updated_at": "2026-12-27T06:59:24Z",
+  "updated_at": "2026-12-27T07:34:51Z",
   "branch": null
  },
  {
@@ -1916,7 +1956,7 @@
   "title": "[T-3577] Dominica codas are slightly shorter in longer bouts, shown only in one coda type; no support from the Mediterranean",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T22:53:39Z",
+  "updated_at": "2026-12-27T07:29:12Z",
   "branch": null
  },
  {
@@ -1924,7 +1964,7 @@
   "title": "[T-3576] Save a quick table to spot changes in the null bench",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T22:53:20Z",
+  "updated_at": "2026-12-27T07:29:39Z",
   "branch": null
  },
  {
@@ -1932,7 +1972,7 @@
   "title": "[T-3575] Add offline tests for the skill source checker",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T22:53:01Z",
+  "updated_at": "2026-12-27T07:30:05Z",
   "branch": null
  },
  {
@@ -1956,7 +1996,7 @@
   "title": "[T-3572] Giving older calls less weight failed to improve movement forecasts reliably",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T06:15:23Z",
+  "updated_at": "2026-12-27T07:18:39Z",
   "branch": null
  },
  {
@@ -2012,7 +2052,7 @@
   "title": "[T-3565] Proportional timing changes failed to predict movement reliably across dates",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T06:15:23Z",
+  "updated_at": "2026-12-27T07:18:39Z",
   "branch": null
  },
  {
@@ -2060,7 +2100,7 @@
   "title": "[T-3559] Newly introduced click timing failed to predict movement reliably across dates",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T06:15:23Z",
+  "updated_at": "2026-12-27T07:18:39Z",
   "branch": null
  },
  {
@@ -2124,7 +2164,7 @@
   "title": "[T-3551] Coda evenness and click count: no shared rule shown, and the measure falls by itself",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T22:52:39Z",
+  "updated_at": "2026-12-27T07:35:45Z",
   "branch": null
  },
  {
@@ -2132,63 +2172,7 @@
   "title": "[T-3550] Coda types used more often are not shown to be timed more tightly in three seas",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-26T22:52:14Z",
-  "branch": null
- },
- {
-  "number": 3549,
-  "title": "[T-3549] Timing shared by two calls failed to outperform simpler movement forecasts reliably",
-  "author": "loglapa",
-  "draft": false,
-  "updated_at": "2026-12-27T06:15:23Z",
-  "branch": null
- },
- {
-  "number": 3548,
-  "title": "[T-3548] Vowel changes inside Galápagos codas are not shown to fall at long gaps or at the edges",
-  "author": "lebedevilya",
-  "draft": false,
-  "updated_at": "2026-12-26T22:51:55Z",
-  "branch": null
- },
- {
-  "number": 3547,
-  "title": "[T-3547] Same-end curvature can change the two-train contrast by at most one path maximum",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-26T20:18:21Z",
-  "branch": null
- },
- {
-  "number": 3546,
-  "title": "[T-3546] Pulse intervals inside a coda: a very small, mostly downward shift, cause open",
-  "author": "lebedevilya",
-  "draft": false,
-  "updated_at": "2026-12-26T22:51:28Z",
-  "branch": null
- },
- {
-  "number": 3545,
-  "title": "[T-3545] Clans recorded at the same Pacific place, mostly Galápagos, are not shown to sound more different or more alike",
-  "author": "lebedevilya",
-  "draft": false,
-  "updated_at": "2026-12-26T22:51:08Z",
-  "branch": null
- },
- {
-  "number": 3544,
-  "title": "[T-3544] Neighbouring coda gaps are often equal; four other simple ratios together are not shown",
-  "author": "lebedevilya",
-  "draft": false,
-  "updated_at": "2026-12-26T22:50:49Z",
-  "branch": null
- },
- {
-  "number": 3543,
-  "title": "[T-3543] Changing lag representatives alone leaves at least 27.91 m unexplained",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-26T20:18:09Z",
+  "updated_at": "2026-12-27T07:26:32Z",
   "branch": null
  },
  {
@@ -2197,22 +2181,6 @@
   "author": "eugeneasib",
   "draft": false,
   "updated_at": "2026-12-27T00:37:44Z",
-  "branch": null
- },
- {
-  "number": 3541,
-  "title": "[T-3541] Two sight lines cannot guarantee a baseline choice with a free clock",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-26T20:17:46Z",
-  "branch": null
- },
- {
-  "number": 3540,
-  "title": "[T-3540] Two ordered streams allow both signs of persistence, but ±5 s receiver times preserve a positive mean",
-  "author": "weals-theater",
-  "draft": false,
-  "updated_at": "2026-12-27T05:52:05Z",
   "branch": null
  },
  {
@@ -2284,7 +2252,7 @@
   "title": "[T-3499] Combine ledger rows that both sides added, with ledger_pilot resolve",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-27T03:05:11Z",
+  "updated_at": "2026-12-27T07:30:50Z",
   "branch": null
  },
  {
@@ -2420,7 +2388,7 @@
   "title": "[T-3356] Do whales at the entrance to the Gulf of Maine go with the tide or against it?",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-27T07:04:46Z",
+  "updated_at": "2026-12-27T07:17:16Z",
   "branch": "research/tide-north"
  },
  {
