@@ -1,0 +1,3 @@
+rts_verify: synthetic tests passed
+PASS planted minima, tied clips, later well, zero signal, gates
+PASS independent scalar check on planted cases and 128 random curves
