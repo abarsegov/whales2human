@@ -1,0 +1,4 @@
+octet multisets, outcomes 75582 2116296
+two padded groups 784 bad reviews rejected 6
+single-slot rectangular contrasts Q, variance(E) -1 -2
+PASS corrected cross product, table and equal-count variance
