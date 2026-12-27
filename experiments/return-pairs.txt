@@ -1,0 +1,11 @@
+selfcheck passed
+development pairs, targets, coefficient 3000 1228 0.4108559262
+test pairs, duration pass 3081 1206
+common targets, dates, original, duration 362 35 12.37169909 1.72644826
+allowed, adverse, targets with adverse link 1212 622 236
+minimum, solver lower, fractional lower, reuse earlier 5.58921130 5.58921130 5.58792282 3.77597112
+pairs, later dates in one optimum 158 14
+half minimum pairs, score, prior budget minimum, prior fractional lower 74 6.17577805 6.19422359 6.19422359
+duration unreachable
+zero unreachable
+Verified disjoint assignments, prediction rebuilds and solver bounds.
