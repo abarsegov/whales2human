@@ -1,0 +1,24 @@
+27 launch, 3 screen only. Missing roles, unplaced, retained sheets, flagged wearers 8 0 19 9
+day, two-history contexts, switches, disjoint-count switches, optimistic ceiling
+sw140 90 33 12 11
+sw143 37 9 7 7
+first exclusions among switches: invalid, timing, overlap, conflict, issued
+sw140 3 14 6 0 10
+sw143 3 2 2 0 2
+primary issued, covered miss, short miss, invalid X, scored, unique X, disjoint, W hits, V hits, loss H W V split
+sw140 7 2 0 0 5 5 4 0 1 0.832823 0.854736 0.799536 0.822136
+sw143 1 0 0 0 1 1 1 0 0 0.311600 0.401996 0.356996 0.374496
+two-date gain vs H, V, split -0.056155 -0.050100 -0.030050
+sheet omissions undefined 1
+range -0.066863 -0.016665
+range -0.074750 -0.036500
+range -0.042375 -0.023250
+all issued, covered miss, short miss, invalid X, scored, unique X, disjoint, W hits, V hits, loss H W V split
+sw140 10 2 1 0 7 7 6 1 2 0.875369 0.857528 0.841156 0.844342
+sw143 2 0 0 0 2 2 2 0 1 0.187050 0.258810 0.203811 0.226310
+two-date gain vs H, V, split -0.026960 -0.035686 -0.022843
+sheet omissions undefined 0
+range -0.044630 +0.007693
+range -0.062050 -0.008700
+range -0.036025 -0.009350
+Prefix, synthetic, independent roster, ceiling and score checks passed.
