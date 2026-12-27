@@ -1,0 +1,21 @@
+RS-01 5 pinned project files, 12 inputs, 270 reference rhythms
+clip listed score-pass judged accepted
+sw140b_Coda_11 34 1 0 0
+sw140b_Coda_12 28 2 2 0
+sw140b_Coda_25 75 5 4 3
+sw143a_Coda_5 15 1 0 0
+sw143a_Coda_7 50 0 0 0
+RS-02 clip row through-target-exclusive-or-timeout-inclusive: accepted judged score-pass accepted-full-10s
+sw140b_Coda_11 27 0 0 0 0
+sw140b_Coda_12 10 0 0 0 0
+sw140b_Coda_12 11 0 0 0 0
+sw140b_Coda_25 8 0 0 0 0
+sw143a_Coda_5 8 0 0 1 0
+sw143a_Coda_7 38 0 0 0 0
+RS-03 synthetic pass. clip row accepted-expanded contracted yes-only saved reverse-in-window reverse-screen-pass-in-file
+sw140b_Coda_11 27 0 0 0 0 0 0
+sw140b_Coda_12 10 0 0 0 0 0 3
+sw140b_Coda_12 11 0 0 0 0 0 3
+sw140b_Coda_25 8 0 0 0 0 0 4
+sw143a_Coda_5 8 0 0 0 0 0 0
+sw143a_Coda_7 38 0 0 0 0 0 0
