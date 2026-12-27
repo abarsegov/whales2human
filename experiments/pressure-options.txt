@@ -1,0 +1,14 @@
+PRM-01 090 eligible, first, pairs, hidden, new ascent (206, 5, 3, 510, 346)
+PRM-01 091 eligible, first, pairs, hidden, new ascent (39, 2, 2, 931, 774)
+PRM-04 090 candidates 3 published cost 2.00708022
+all by control positives: count, minimum cost 0:306180,2.00708022 1:43470,2.69564528
+PRM-04 091 candidates 2 published cost 0.03470713
+all by control positives: count, minimum cost 0:102487,0.03470713
+PRM-05 090 one per ascent by control positives: count, minimum cost 0:2,2.00708022
+090 depth double weight, control positives 0
+090 age double weight, control positives 0
+PRM-05 091 one per ascent by control positives: count, minimum cost 0:7,0.03470713
+091 depth double weight, control positives 0
+091 age double weight, control positives 0
+PRM-06 090 all assignment counts and minima agree
+PRM-06 091 all assignment counts and minima agree
