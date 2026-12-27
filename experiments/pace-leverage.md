@@ -23,6 +23,17 @@ If only the five repeat counts hold and pair memberships can be fractional, the 
 
 All five counts match in each construction. In the second row 15.7% of A pairs carry 35.7% of its denominator in the targeted partition. Here the **sign** can change even when the same train cannot be assigned two different labels. For the first reference, reaching zero under these constraints is unresolved. A second traversal enumerated near pairs from file times and recomputed degrees and scores. The greedy search uses local labels with no population-size constraint. There is no validation by bearings, feasible swimming tracks, acoustic identity or a model of pulse-spacing error. The construction drops the assumption of fixed component scores. It does not rebut the estimate conditional on that assumption.
 
+### How extreme is that explanation?
+
+[Post hoc necessary condition](https://github.com/abarsegov/whales2human/blob/6310bb8da5e2597222b6d43ecef70ec68e332258/experiments/pace-leverage-needed.md) · [calculation](pcl_need.py) · [results](pcl-need.txt). Write A = hS + (1−h)O for repeat and remaining scores S and O using the original A weights. With fixed class counts, h is at most H, the fraction of d carried by the largest terms in each class up to quota. Even ignoring transitivity, a nonpositive O needs S ≥ A/H.
+
+| Reference | Maximum H | Necessary repeat likeness for O ≤ 0 | Repeat likeness in targeted partition | Lower limit on O if S ≤ 0.38 |
+| --- | ---: | ---: | ---: | ---: |
+| Disjoint | 0.4946 | 0.4580 | 0.7033 | +0.0763 |
+| Overlapping | 0.6056 | 0.3740 | 0.6853 | −0.0092 |
+
+The explicit reversal places very similar paces among the repeats. Its +0.685 is much higher than the fitted +0.31. The 0.38 cap is a sensitivity example borrowed from the larger printed upper endpoint in the thread. Those model intervals from all near pairs do not constrain S on A by themselves. These lower limits may be loose because pairs with large d need not have large positive products. Measuring how similar repeat appearances really are matters as much as counting them.
+
 ## A prediction where each pair gets one vote
 
 [Forecast](pcl-forecast.txt). At the earlier file use the recorder's median interval from at least 100 clear trains strictly more than 24 hours before it. Predict that the later interval falls on the same side as the earlier one. This evaluation conditions on a later clear train differing by more than 1 ms in pulse spacing, information unavailable at forecast time. It predicts neither occurrence nor identity.
@@ -42,6 +53,8 @@ With Python 3.12, NumPy 2.5.5 and assertions enabled, from the fork tree run
 ```sh
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 python -I -B experiments/pcl_verify.py
+python -I -B experiments/pcl_need.py clear-trains.csv.gz > check-need.txt
+diff -u experiments/pcl-need.txt check-need.txt
 for mode in anchor limits forecast graph continuous
 do
     python -I -B experiments/pace_leverage.py "$mode" clear-trains.csv.gz > "check-$mode.txt"
@@ -49,4 +62,4 @@ do
 done
 ```
 
-All five outputs matched from a clean export. The independent solver by a separate Codex agent saw the plan without the field data. Bisection and repeated fractional selection agree within 1e−10 for all eight limits. Tiny exhaustive allocations, a fair-coin example, planted agreement, cutoff checks and direct label recounts passed.
+All six outputs matched from a clean export. The independent solver by a separate Codex agent saw the plan without the field data. Bisection and repeated fractional selection agree within 1e−10 for all eight limits. Tiny exhaustive allocations, a fair-coin example, planted agreement, cutoff checks and direct label recounts passed.

@@ -1,0 +1,12 @@
+A 0.226505127 pairs 44857
+disjoint repeats 4843 maximum_d_share necessary_repeat 0.494575800 0.457978590
+if_at_most 0.38 remaining_at_least 0.076304861
+if_at_most 0.67 remaining_at_least -0.207470593
+blind d_share repeat remaining 0.116275569 0.277957290 0.219735337
+pace d_share repeat remaining 0.297425368 0.703253357 0.024680280
+overlap repeats 7055 maximum_d_share necessary_repeat 0.605644567 0.373990191
+if_at_most 0.38 remaining_at_least -0.009229766
+if_at_most 0.67 remaining_at_least -0.454606981
+blind d_share repeat remaining 0.166350181 0.268762961 0.218072812
+pace d_share repeat remaining 0.357164987 0.685285289 -0.028397308
+Sorted and heap totals, four partition digests and ratio identities agree.
