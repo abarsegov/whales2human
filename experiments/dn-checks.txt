@@ -1,0 +1,13 @@
+complete train test groups 336 287 3 8 MSE 9628.59421 8296.67481 gain +13.83296
+first train test groups 180 208 9 12 MSE 2753.88102 2667.23821 gain +3.14621
+late train test groups 576 585 8 9 MSE 2274.46987 2013.31971 gain +11.48180
+fixed-key predictor perturbation passed
+complete first late passed False True True
+added_20pct_current_gap train test groups 652 633 9 12 MSE 4859.07599 2955.04404 gain +39.18506
+earlier_gap_only train test groups 652 633 9 12 MSE 8.73516 8.07028 gain +7.61155
+plants current and earlier only True False
+absolute gap training pre-outcome median metres 132.25000
+2017-2018 low observed missing 330 212 60.8856% observed
+2017-2018 high observed missing 322 220 59.4096% observed
+2019-2020 low observed missing 369 273 57.4766% observed
+2019-2020 high observed missing 264 182 59.1928% observed

@@ -294,3 +294,46 @@ def score():
 
 if __name__ == "__main__" and sys.argv[1] == "score":
     score()
+
+
+def challenge():
+    raw = [build(s) for s in SETS]
+    a, b = panels()
+    limits = []
+    for label in ("complete", "first", "late"):
+        both = []
+        for z in (a, b):
+            if label == "complete":
+                k = (z["prior"] == 1) & (z["q"] == 2)
+            elif label == "late":
+                k = z["l"] > 0
+            else:
+                keys = list(zip(z["rec"], z["track"]))
+                k = np.array([i for i in range(len(keys)) if i == keys.index(keys[i])])
+                assert len(k) == len(set(keys))
+            both.append(select(z, k))
+        base = H + (("later",) if label == "late" else ())
+        ok = all(len(set(x["date"])) >= 5 for x in both)
+        value = compare(*both, label, base, base+("current",)) if all(len(x["k"]) for x in both) else np.nan
+        limits.append(bool(ok and value > 0))
+    for z in (a, b):
+        alt = dict(z, future=np.full_like(z["future"], np.nan), later=np.full_like(z["later"], np.nan))
+        for cols in (OWN, H, N, OWN+("current",)):
+            np.testing.assert_array_equal(forward(z, cols), forward(alt, cols))
+    print("fixed-key predictor perturbation passed")
+    print("complete first late passed", *limits)
+    current = compare(a, b, "added_20pct_current_gap", mode="current")
+    older = compare(a, b, "earlier_gap_only", mode="earlier")
+    print("plants current and earlier only", bool(current >= 5), bool(older < 5))
+    cut = np.median(np.abs(raw[0]["current"] - raw[0]["own"]))
+    print("absolute gap training pre-outcome median metres", f"{cut:.5f}")
+    for label, z in zip(SETS, raw):
+        low = np.abs(z["current"] - z["own"]) <= cut
+        for tag, k in (("low", low), ("high", ~low)):
+            ok = (z["q"][k] > 0)
+            print(label, tag, "observed missing", int(ok.sum()), int((~ok).sum()),
+                  f"{100*ok.mean():.4f}% observed")
+
+
+if __name__ == "__main__" and sys.argv[1] == "checks":
+    challenge()
