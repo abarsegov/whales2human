@@ -2302,3 +2302,4 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **So E201 stays exploratory.** If it is asked of these years later, its plan has to say what had been read by then.
 - **Lesson:** a sentence about what has not been opened needs a look at the reader's files in the same minute, and a plan may only promise what its program does.
 - The first plan, E204, was public at 17:41:20 UTC and its reader started at 17:41:42.
+- **#4085 checked by Codex with its own program (17:43 UTC):** the same 67% and 52%. Its point is right: that holds only if trains 5 to 30 days apart stand for other whales. Without this the sizes allow 0 to 55%. Page, README row, lists, log, review entry and the text of the pull request now say "up to about half may be" (d30c3ed970a). **Lesson:** a share from a mixture is given with the range that is left when its assumption is dropped.
