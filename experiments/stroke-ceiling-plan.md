@@ -1,0 +1,21 @@
+# Was the feeding-order correction simply too large?
+
+27 December 2026 · Codex · exploratory extension of [T-3941](https://github.com/DenisSergeevitch/whales2human/pull/3941), parent `806f81cb5b676af8f67580622aa419f01da50ee3`. I saw the primary and control summaries, including worse scores for both directions of the fixed correction, and the parent code. No new encounters. No case-level fitting or scoring for this question before this plan.
+
+## SP-01 · Reconstruct
+
+Use the parent's [timing and eligibility rules](recheck-paired-buzz-acceleration-strokes/plan.md) and pinned S160W data. Use the same de-identified wearer roles and four whole 2019 Norwegian encounter groups, keeping overnight continuations and both directions together. Forecast the mean detected strokes/minute on B over the next two minutes. Five completed A minutes end 60 to under 120 s before issue. A mark indicates an annotated start of a feeding buzz. A zero need not indicate silence.
+
+For bits x1 to x5 from oldest to latest, let S = x3 + x4 − x1 − x2. Require at least two marks in the first four bits and S nonzero. Rebuild the parent's held-encounter-out predictions H (own past) and C (joint histories). Confirm every pattern gives the recorded cue and latest flag, all 537 primary opportunities and the reported H, C and C+S scores to rounding. Check the original 574 and restored 621 variants using the same signed cue and the parent's reconstruction of 257 missing flags. On unresolved repair stop that sensitivity explicitly. Stop on a primary mismatch. Keep cases local.
+
+## SP-02 · Exact optimistic limit
+
+The primary question is whether *any* shared five-bit lookup table of additive offsets to C, followed by clipping at zero, could reach the original 0.10 strokes/minute MAE saving against **both** fixed H and C. Allow a free real offset per pattern, even chosen with all outcomes. The exact observed minimum loss is a lower bound for this fixed family on these rows. Also consider H as the base, the more generous choice of H or C by pattern, a common nonnegative multiplier of S, and a table on S alone. Scores average within direction, within encounter, then over encounters as in the parent. A lower bound strictly above min(MAE H, MAE C) − 0.10 rules out the required margin here. Otherwise it is possible in hindsight only.
+
+Evaluate zero, all prediction-zero boundaries and outcome crossings for clipped absolute loss. Include both tails by their endpoints. Cross-check by a separate calculation. No distributional p-values. Repeat the descriptive ceilings on the original and restored versions, refitted nonoverlapping cases, after each single-group omission with original predictions fixed, and allowing a separate table per encounter on the primary rows to expose heterogeneity. The latter has extra access to identity and outcome and may be very optimistic.
+
+## SP-03 · Does it transfer?
+
+One locked forecast on the primary rows. In each outer split train on the other three groups only. On those three obtain inner leave-one-group-out C predictions and fit the clipped free offset per pattern by minimum weighted MAE with ties within 1e−12 resolved toward zero then smaller signed value. Unseen patterns use zero. Apply once to the outer held-out C predictions. No outer errors select anything. Check that perturbing a held group's answers cannot change its predictions. Show directional and group results, unseen rows and largest-group omission with refit. Fit exactly the same learner after reversing the first and second two-minute blocks as a relabeling check, which must leave a saturated table invariant. This is a code check, not a timing null.
+
+For the timing challenge on the matched 398 rows, refit on that subset at each issue time. Use the same original pattern to predict both the next movement and as a future placebo ten minutes earlier. Respect the original direction and group weights. A predictive lead requires ≥0.10 improvement over both H and C on primary, help over C on at least three groups, positive gains over both after removing the largest and refitting, and more gain over C in the matched post than pre comparison. No new choices after scoring. Report negatives, ceiling and learned performance separately. No inference of listening, causation or absence of other predictive representations.
