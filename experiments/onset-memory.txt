@@ -1,0 +1,18 @@
+OOR A 1.01809911 0.95944566
+OOR M 1.00381707 0.96112795
+day original kept
+14106 5 5
+14114 5 5
+14119 15 15
+15061 250 250
+15078 25 25
+15085 61 61
+15090 50 50
+15091 13 13
+15097 8 8
+15100 40 40
+16103 19 19
+16133 5 5
+16134 6 4
+held 475 of 477 retention True
+PASS native clocks, independent bank and original templates, steady phase, future perturbation
