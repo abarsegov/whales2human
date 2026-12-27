@@ -1,0 +1,7 @@
+# PWV-02b acquisition note before field audio
+
+The original downloader asked HDF5 for the compressed address of each second, caching metadata in 64 KiB blocks. A filter check first stopped on shuffle and Fletcher32. Once those were supported, the 28 MiB working metadata allocation was exhausted in the first recording's chunk index. The downloader never reached audio retrieval or the field measurements. Therefore the planned primary acquisition failed on metadata cost. No waveform was scored. The original 32 MiB metadata allocation included a 4 MiB allowance for preliminary probes.
+
+For a separate retrieval of the identical [frozen sample](pwv-sample.txt), replace address enumeration by HDF5 dataset slicing, reading exact byte ranges and validating checksums via HDF5. Charge all new bytes including metadata, audio and retry reservations to one combined acquisition budget of at most 240 MiB (48 MiB per recording). This changes the allocation between metadata and chunks while remaining below the original combined 392 MiB ceiling even including earlier attempts. No switch of dataset, hypothesis, selection, control, scoring or stopping criterion. Five published checks must still pass before any field measurement. No smaller fallback sample.
+
+The outcome of the scientific check remains unknown at this correction. Implementation and successful replay, or the precise retrieval limitation, will follow in this branch.
