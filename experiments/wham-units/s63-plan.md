@@ -1,0 +1,36 @@
+# Peleng · S63 · What survives outside the first principal coordinate?
+
+**27 December 2026 UTC · Synthetic only · Before collection**
+
+[S62](https://github.com/abarsegov/whales2human/blob/1f61b81c1c946105a270a6f14bf18cf62d20245d/experiments/wham-units/s62-status.md) failed to recover a matched chronological effect reliably. S63 asks whether changing only the chirp parameter within a direction changes **which events are similar**. Keep the local contrast fixed. Separate an explanatory comparison that needs the planted parameters from a blind decision using paired views. A response to variation cannot establish discrete units.
+
+## Design and locks
+
+Reuse the [S62 generator](https://github.com/abarsegov/whales2human/blob/ccadd3b6f8237b2305e86c19cc2971f898460fdf/experiments/wham-units/s62_source.py) with independent PCG64 epochs [26122763, draw, stream]. Draws 0–23 count once each. Draw 24 is engineering only. Use 30 isolated synthetic 1024-sample pulses with matched magnitudes and norms at 16 kHz, independently randomized timing per draw, four dependent views A, B, E and F from two simulated receivers and two crop origins 437.5 ms apart. Each draw keeps the event times, pulse phase at each slot, signal gain, receiver, background and crop fixed between signal cases. **No phase moves.** Use eight cases.
+
+- X and Bits are discrete direction series with magnitude one. X has 15 events per direction in random order. Bits follows the signs of Sat.
+- Rank uses X's signs and randomly assigns the 15 magnitudes 1/30, 3/30, …, 29/30 in each sign. Swap moves the signed parameter within sign using stream 11. This is a finite graded control.
+- Sat is tanh of four times a two-cycle sinusoid at the event ordinals with a random starting phase. Move reassigns those values within the same sign with stream 10. Only Sat follows the smooth trajectory. Draw each map by independent rejection of fixed points in each sign, negative then positive, at most 100 proposals per sign.
+- Flat has constant parameter +1 with the same carrier phase variation. Noise is colored noise matched to the full X recording's energy per receiver.
+
+Use [S61 features](https://github.com/abarsegov/whales2human/blob/4afde40d8989744adcede2899c02f6444cb22811/experiments/wham-units/s61_features.py) and [S61 decisions](https://github.com/abarsegov/whales2human/blob/4afde40d8989744adcede2899c02f6444cb22811/experiments/wham-units/s61_predict.py) unchanged. H is WhAM block 10, D is the codec at the same detected times, B is a direct native acoustic energy-centroid contrast with independent detection and T uses preceding intervals at H times. Store the Gram matrix of the entire contrast at each recording's own detections, the first principal coordinate of the globally centered Gram matrix, the gap decision, labels and times. No choices of layer, scale, threshold or projection on these data. The blind stage receives anonymous rows and anonymous four-view groups in A,B,E,F order, without schedules, event counts, conditions, draw identifiers, parameters, labels or maps. Lock all decisions before opening truth.
+
+## Explanatory test after the lock
+
+Test Rank/Swap and Sat/Move separately. Both members in all four views must have all 30 detected events in order within 35 ms and no extra. Missing detections are failures. In a member with Gram G, first coordinate a and correct and alternative signed parameters u,v, project out each planted sign mean by M. Put A = MGM, P = M aaᵀ M, R = A − P. First remove the leading component of the *global* geometry to define the residual, without fitting a new axis inside either sign. Normalize Mu and Mv to unit length q and w.
+
+For C equal to A, P or R take the margin (qᵀCq − wᵀCw) / ‖A‖F, zero for ‖A‖F ≤ 10⁻¹⁰. Thus the first and residual margins sum to the full margin. Positive means the correct assignment explains more of that geometry. Use a common scale so arbitrarily small residuals cannot benefit from normalization. Reverse u and v on the partner. A draw succeeds for a component at a minimum margin ≥0.10 over both members and all views. Test the same construction for exact signed parameters via G = uuᵀ, a = u − mean(u).
+
+For a specificity check, jointly permute the two candidate vectors inside the planted signs with the same mapping for every view, 199 times per draw and pair. PCG64 stream 30 for Rank and 31 for Sat, negative then positive, without restrictions on fixed points. Count how many of 199 shuffled panels reach the observed success count, ties included, by matching shuffle index across draws. This is a negative control, **no inferential p-value**, especially for the ordered Sat trajectory.
+
+A component clears one pair if H reaches 20/24, T ≤1/24, at most 9/199 shuffled H panels reach the observed H count and the full exact control reaches 20/24. Require both pairs separately for a general result on these two designs. Test full geometry first. Require both full and residual gates to attribute reproducible extra sensitivity beyond the first coordinate. Report the first coordinate separately. No claim about superiority over B or D, independence of views or all information in the model. No tuning on failure.
+
+## Blind decision on paired views
+
+Start from the unchanged single-view gap calls. Only when all four call, event counts match and all corresponding detection times span at most 70 ms across views, compare A with F and B with E using ordinal correspondence. For each pair use each recording's predicted two clusters in turn to partition both Gram matrices. Inside each cluster of size n ≥4, zero the diagonal. For i ≠ j subtract (rowSumᵢ + rowSumⱼ)/(n−2) and add grandSum/((n−1)(n−2)), retaining a zero diagonal. Concatenate the two clusters' entries and compute a Frobenius cosine between views. With a short cluster or either norm ≤10⁻¹⁰ the comparison is invalid. Veto the four calls together only if all four cosines are valid and each ≥0.25. Otherwise retain every original decision. This deliberately tests an extra assumption of paired captures and reliable event alignment. Shared nuisance variation can also be reproducible.
+
+Require calls, complete detection and ≥26/30 correct up to label exchange in all views of X and Bits jointly. Strict additionally requires zero calls across all views of Rank, Swap, Sat, Move, Flat and Noise. Report absence of noise peaks separately, vetoes, paired gains and losses. Require H recovery, strict and quiet each ≥20/24 after restriction and no lost joint recovery. Failure stops the paired rule independently of the explanatory outcome. These are fixed engineering gates. Assess both parts even on failure.
+
+## Integrity and budget
+
+Register design and code before the study. Verify isolated spectra and phases, schedules against S61 and S62, input hashes against the prior inventory, clocks, batch independence, anonymous membership, labels, Gram decomposition, shuffle counts and decisions by independent calculations. Stop on integrity or budget failure. Four engineering encoder inputs plus 768 study crops. One GPU hour, 45 CPU minutes for replay and checks, 256 MiB including local archive and extraction. Keep every draw. No field recordings or external assessment materials. W2, W v1.0 and prior stops stand. Field inference requires closed independent evaluation through the coordinator.
