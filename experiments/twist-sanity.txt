@@ -1,0 +1,2 @@
+known depth contrast -0.794338650, model high 0.794338650, band width 0.000436886
+PASS constant acceleration, speed and offset cancellation, sign, opposite profiles, band width
