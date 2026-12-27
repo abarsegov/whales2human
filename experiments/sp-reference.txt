@@ -1,0 +1,9 @@
+{
+  "H": 1.4803465268010412,
+  "C": 1.5672635825290209,
+  "C_plus_nonnegative_cue_multiplier": 1.5671987061621262,
+  "C_offset_per_cue": 1.5464036758633612,
+  "H_offset_per_bits": 1.4265768043748117,
+  "C_offset_per_bits": 1.49321218522324,
+  "H_or_C_offset_per_bits": 1.4240934414316524
+}
