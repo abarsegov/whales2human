@@ -1,0 +1,22 @@
+SRO-04. T-2986 arm lengths to T-2038 matrix and vertical, dual projection checks.
+2022 files with marks=251/251 ambiguous=0
+  unique on timing and count before bearing 233 median absolute angle error (deg) 0.0247
+  series matched=229/271
+    earlier/equal/later 10 176 43 also loudness/low 227
+    t2 minus estimate (s) median=+0.2090 median_abs=0.3375 max_abs=12.7498
+    t2 later than nominal start 19 five present by nominal/reconstructed start 0 0
+  listeners matched=493/591
+    earlier/equal/later 19 381 93 also loudness/low 489
+    t2 minus estimate (s) median=+0.1927 median_abs=0.3270 max_abs=12.7498
+    t2 later than nominal start 39 five present by nominal/reconstructed start 0 0
+2024 files with marks=166/166 ambiguous=0
+  unique on timing and count before bearing 165 median absolute angle error (deg) 0.0225
+  series matched=164/178
+    earlier/equal/later 4 132 28 also loudness/low 163
+    t2 minus estimate (s) median=+0.2011 median_abs=0.3266 max_abs=13.3563
+    t2 later than nominal start 13 five present by nominal/reconstructed start 0 0
+  listeners matched=424/456
+    earlier/equal/later 10 342 72 also loudness/low 420
+    t2 minus estimate (s) median=+0.1935 median_abs=0.3081 max_abs=13.3563
+    t2 later than nominal start 32 five present by nominal/reconstructed start 0 0
+Both files verified. Two detectors agree on all recovered sequences and bins.

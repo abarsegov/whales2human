@@ -223,7 +223,7 @@ def reconstruct(t, az, loud, low):
     return [v for v in result if v[4] < .12 and 4.3 < v[3] < 8]
 
 
-def streams(cache, year, names):
+def streams(cache, year, names, calibrated=False):
     import duckdb
     path = cache / f"{year}.parquet"
     if sha256(path.read_bytes()).hexdigest() != PARQUET[year]:
@@ -240,9 +240,14 @@ def streams(cache, year, names):
         """, [str(path)]).fetchnumpy()
     rec = q["recording"]
     xyz = np.column_stack([q[k] for k in ("x", "y", "up")]).astype(float)
-    ok = abs(np.linalg.norm(xyz, axis=1)-1) < .12
-    local = xyz @ AXES[year].T
-    angles = np.degrees(np.arctan2(local[:, 1], local[:, 0]))
+    if calibrated:
+        import sro_frame
+        norm, angles = sro_frame.project(year, xyz)
+    else:
+        norm = np.linalg.norm(xyz, axis=1)
+        local = xyz @ AXES[year].T
+        angles = np.degrees(np.arctan2(local[:, 1], local[:, 0]))
+    ok = abs(norm-1) < .12
     lookup = {name.split(".")[1]: name for name in names}
     assert len(lookup) == len(names)
     cut = np.r_[0, np.flatnonzero(rec[1:] != rec[:-1])+1, len(rec)]
@@ -259,7 +264,7 @@ def timing_fields(v, row):
             and v[2] == int(row["clicks"]))
 
 
-def recovered(cache, rows, year, show=False):
+def recovered(cache, rows, year, show=False, calibrated=False):
     import sro_verify
     names = sorted({c.name for c in rows})
     series = {c.key: c for c in rows}
@@ -270,7 +275,7 @@ def recovered(cache, rows, year, show=False):
     ambiguous = 0
     before_bearing = []
     n_records = 0
-    for name, args in streams(cache, year, names):
+    for name, args in streams(cache, year, names, calibrated):
         measured, independent = reconstruct(*args), sro_verify.bouts(*args)
         assert len(measured) == len(independent)
         for v, u in zip(measured, independent):
@@ -319,19 +324,19 @@ def recovered(cache, rows, year, show=False):
     return found
 
 
-def timing(cache):
+def timing(cache, calibrated=False):
     for yr in YEARS:
-        recovered(cache, list(cases(yr)), yr, True)
+        recovered(cache, list(cases(yr)), yr, True, calibrated)
     print("Both files verified. Two detectors agree on all recovered sequences and bins.")
 
 
-def paired(cache):
+def paired(cache, calibrated=False):
     from collections import Counter
     w = train()
     arr, effects, counts = [], [], []
     for year in YEARS:
         panel = list(cases(year))
-        found = recovered(cache, panel, year)
+        found = recovered(cache, panel, year, calibrated=calibrated)
         reasons = Counter()
         weekly = defaultdict(list)
         unique = set()
@@ -403,7 +408,11 @@ def paired(cache):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=("anchor", "timing", "paired"))
+    parser.add_argument("mode", choices=("anchor", "timing", "paired", "frame-timing", "frame-paired"))
     parser.add_argument("--cache", type=Path, default=Path("clicks"))
     args = parser.parse_args()
-    globals()[args.mode](args.cache)
+    if args.mode.startswith("frame-"):
+        print("SRO-04. T-2986 arm lengths to T-2038 matrix and vertical, dual projection checks.")
+        globals()[args.mode[6:]](args.cache, calibrated=True)
+    else:
+        globals()[args.mode](args.cache)

@@ -1,0 +1,20 @@
+SRO-04. T-2986 arm lengths to T-2038 matrix and vertical, dual projection checks.
+2022 old_none=33 old_unpaired=49 unmatched=93 new_none=0 new_unpaired=5 paired=411
+  paired series=183 weeks=30 earlier=17 later=69 changed_y=38 loud_low=407
+2024 old_none=15 old_unpaired=44 unmatched=21 new_none=0 new_unpaired=1 paired=375
+  paired series=141 weeks=23 earlier=10 later=61 changed_y=35 loud_low=371
+Paired coverage 786/906, 53 weeks.
+2022 observed, joint expected, recent expected
+  estimated 3240 3474.111645 3462.590825 percent -6.738748 -6.428447
+  second 3235 3467.438540 3455.390655 percent -6.703465 -6.378169
+  change (pp) joint +0.035283 recent +0.050278
+2024 observed, joint expected, recent expected
+  estimated 3520 3568.625896 3590.122537 percent -1.362594 -1.953207
+  second 3535 3550.418772 3570.344536 percent -0.434280 -0.989947
+  change (pp) joint +0.928314 recent +0.963260
+pooled observed, joint expected, recent expected
+  estimated 6760 7042.737541 7052.713362 percent -4.014597 -4.150365
+  second 6770 7017.857312 7025.735191 percent -3.531809 -3.639978
+  change (pp) joint +0.482788 recent +0.510388
+paired week interval [-1.86332936 -1.838083  ] [2.97748638 3.00651432] deletions [0.03959109 0.06791704] [1.15427789 1.18017227]
+joint small
