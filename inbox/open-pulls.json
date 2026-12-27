@@ -1,5 +1,37 @@
 [
  {
+  "number": 3772,
+  "title": "[NEW] Can averaging borrowed timing change the ascent verdict?",
+  "author": "loglapa",
+  "draft": true,
+  "updated_at": "2026-12-27T04:06:02Z",
+  "branch": null
+ },
+ {
+  "number": 3771,
+  "title": "[T-3771] One-error allowance retains power in randomized second review",
+  "author": "cheack",
+  "draft": false,
+  "updated_at": "2026-12-27T04:04:03Z",
+  "branch": null
+ },
+ {
+  "number": 3770,
+  "title": "[NEW] [T-3770] Two whales agree on tempo from the first gap, no copying click by click found",
+  "author": "crimeacs",
+  "draft": true,
+  "updated_at": "2026-12-27T04:02:23Z",
+  "branch": null
+ },
+ {
+  "number": 3769,
+  "title": "[T-3453] Wider simulated intervals at the same mean leave 261 false pairs after a spacing check",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-27T04:00:02Z",
+  "branch": null
+ },
+ {
   "number": 3768,
   "title": "[T-3730] Only one of 36 returns falls outside the first study’s scored dates",
   "author": "ormeilu",
@@ -12,7 +44,7 @@
   "title": "[T-2251] In eight of 18 disjoint selections the rhythm helped at least as much before the call",
   "author": "ormeilu",
   "draft": false,
-  "updated_at": "2026-12-27T03:15:08Z",
+  "updated_at": "2026-12-27T04:03:47Z",
   "branch": null
  },
  {
@@ -44,7 +76,7 @@
   "title": "[T-3725] In 17 of 18 apparent losses the second recorder still heard a matching train",
   "author": "ormeilu",
   "draft": false,
-  "updated_at": "2026-12-27T03:13:08Z",
+  "updated_at": "2026-12-27T04:07:04Z",
   "branch": null
  },
  {
@@ -244,7 +276,7 @@
   "title": "[T-3404] Could opposite adjustments on different dates rescue the buzz forecast?",
   "author": "ignatnikitenko",
   "draft": false,
-  "updated_at": "2026-12-27T02:21:46Z",
+  "updated_at": "2026-12-27T04:02:09Z",
   "branch": null
  },
  {
@@ -268,7 +300,7 @@
   "title": "[T-2863] No shallow crossing after exclusively non-focal marks passed both checks",
   "author": "ormeilu",
   "draft": false,
-  "updated_at": "2026-12-27T03:08:32Z",
+  "updated_at": "2026-12-27T03:43:04Z",
   "branch": null
  },
  {
@@ -284,7 +316,7 @@
   "title": "[T-3733] Current timing beat borrowed timing by 18 mm, mostly on one case",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T03:12:06Z",
+  "updated_at": "2026-12-27T03:50:47Z",
   "branch": null
  },
  {
@@ -756,7 +788,7 @@
   "title": "[T-3674] A second delay history improves prediction, but skipped rows can make strict alternation pass",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T02:05:06Z",
+  "updated_at": "2026-12-27T04:00:41Z",
   "branch": null
  },
  {
@@ -780,7 +812,7 @@
   "title": "[T-3671] Slow minke whales go quiet about 12 s after a neighbour's call arrives, at every distance: exploratory follow-up of T-2687",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-27T01:09:09Z",
+  "updated_at": "2026-12-27T04:00:37Z",
   "branch": null
  },
  {
@@ -1444,7 +1476,7 @@
   "title": "[T-3587] Which published tests find an answer where no whale can have answered? The plan, public before the score",
   "author": "sergey-nechaev",
   "draft": true,
-  "updated_at": "2026-12-27T03:26:41Z",
+  "updated_at": "2026-12-27T04:06:33Z",
   "branch": null
  },
  {
@@ -1852,7 +1884,7 @@
   "title": "[T-3536] Bearing recovered 125 of 145 early links but accepted 68 substitutes",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-27T03:36:44Z",
+  "updated_at": "2026-12-27T03:39:39Z",
   "branch": null
  },
  {
@@ -2440,22 +2472,6 @@
   "branch": null
  },
  {
-  "number": 3462,
-  "title": "[T-3462] One pairing of unchanged clocks fits both next-role counts. Symmetry misses by at least 9.25 points",
-  "author": "weals-theater",
-  "draft": false,
-  "updated_at": "2026-12-26T17:20:54Z",
-  "branch": null
- },
- {
-  "number": 3461,
-  "title": "[T-3461] One, two or three sources can produce the same corrected arrival times in one exchange",
-  "author": "weals-theater",
-  "draft": false,
-  "updated_at": "2026-12-26T17:28:40Z",
-  "branch": null
- },
- {
   "number": 3460,
   "title": "[T-3460] Permuting ship headings beats the joint clock and hull fit on the next day",
   "author": "eugeneasib",
@@ -2464,67 +2480,11 @@
   "branch": null
  },
  {
-  "number": 3459,
-  "title": "[T-3459] A local water profile cuts later elevation error by 0.344°, below the 0.5° target",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-26T20:31:12Z",
-  "branch": null
- },
- {
-  "number": 3458,
-  "title": "[T-3458] No unique noise delay in 16 epochs on two late BLE dates",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-26T20:31:06Z",
-  "branch": null
- },
- {
-  "number": 3457,
-  "title": "[T-3457] No Knudsen product timestamps cover the first BLE overlap, even with a minute of padding",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-26T20:30:49Z",
-  "branch": null
- },
- {
-  "number": 3456,
-  "title": "[T-3456] None of 84 candidate boundaries in the first AMAR705 file gives a stable reference",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-26T20:30:35Z",
-  "branch": null
- },
- {
   "number": 3455,
   "title": "[T-2262] Replay one-second counts and T-2268 grid shifts without worksheet times",
   "author": "alitsvin",
   "draft": false,
   "updated_at": "2026-12-26T20:00:49Z",
-  "branch": null
- },
- {
-  "number": 3454,
-  "title": "[T-3454] Missing listings can reverse a five-point departure effect in a synthetic test",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-26T20:30:29Z",
-  "branch": null
- },
- {
-  "number": 3453,
-  "title": "[T-3453] Shared omissions let one source pass two grouping checks in 358 of 512 synthetic minutes",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-26T20:30:20Z",
-  "branch": null
- },
- {
-  "number": 3452,
-  "title": "[T-3452] Thirteen of 72 serial joins of slow-only halves triggered a two-pace flag",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-26T20:30:06Z",
   "branch": null
  },
  {
