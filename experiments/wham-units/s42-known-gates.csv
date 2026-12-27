@@ -1,0 +1,6 @@
+arm,Binary,M0,M2,Uniform,Random,Drift,Wave,Spin,Noise,Flip,positive,negative,overall
+H-U,0,0,0,0,0,0,0,0,0,7,0,0,0
+H-X,23,18,15,6,0,0,0,0,0,0,0,1,0
+A-U,24,24,24,24,0,0,0,0,0,0,1,1,1
+P,24,24,24,24,0,0,0,0,0,0,1,1,1
+Oracle,24,24,24,24,0,0,0,0,0,0,1,1,1

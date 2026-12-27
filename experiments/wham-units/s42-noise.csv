@@ -1,0 +1,9 @@
+receiver,arm,peaks,nonempty_views,prefix_draws,transfer_draws
+A,H-U,2,2,0,0
+A,H-X,0,0,0,0
+A,A-U,0,0,0,0
+A,P,0,0,0,0
+P,H-U,2,2,0,0
+P,H-X,0,0,0,0
+P,A-U,0,0,0,0
+P,P,0,0,0,0

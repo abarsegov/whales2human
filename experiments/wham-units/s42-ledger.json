@@ -1,0 +1,18 @@
+{
+  "outputs": {
+    "s42-truth.csv": "396d1ac86de8d13627332e8927ecd0322d388c8c15c7f82f2ee0afd7ab38fb92",
+    "s42-quality.csv": "c8dcc04ec559c3421ce9cf1aaa432f4d73d922717fea3b9f28c6a2e2e419b938",
+    "s42-known-quality.csv": "2272f12bc6d685b212352b56268e0a3f6c74aa69a53c5ba86c1a216c4fd55b61",
+    "s42-results.csv": "ffa8dab2c259500567b9b8219dcef013d192c80a95206b3d7f25f416dc446eb9",
+    "s42-summary.csv": "7d493cfb4ffd07e97a62a31a93efa751ead11f93a5a843d5730ea2fcce891998",
+    "s42-gates.csv": "f4106edefb08049f38724a854eabb3bba4c16b88b40fd0d6c696a1fec326c203",
+    "s42-known-results.csv": "5d86b65dd23e52cc00584d54a7170a23663db062d540b390643944398283a931",
+    "s42-known-summary.csv": "c31404355baaa7595a5b4d2f5892e1149fcd8c16baf23246c5964710c6ee731b",
+    "s42-known-gates.csv": "cc6192c4836155097337fc6e0ee30b1a393585c23caec7c8b82e31d539cf0c6b"
+  },
+  "forecast_lock": "8b10fae3a452ef4d6ee7c8faa48d23a7d4a5eb9a3c2abdfb9aaa65ae15974d06",
+  "code": "25cb0e82ddf21170217a9ed307fd08711035aa01525cf18335faf6a76df83937",
+  "cpu": 89.8125,
+  "bytes": 133170372,
+  "aliases": 96
+}
