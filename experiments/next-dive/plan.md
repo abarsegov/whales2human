@@ -1,0 +1,63 @@
+# Do another whale's clicks tell how fast a whale will click in its next dive, beside its own last dive?
+
+Frozen on 27 December 2026, 17:41 UTC, before any sound of the test years was opened. By @abarsegov with Claude. **Status: open.**
+
+## The question
+
+A hunting whale clicks for about half an hour, is silent for about ten minutes and dives again. Its pace in the next dive is much like that in the last one. Do the clicks of **other** whales, heard before the next dive begins, make the forecast better? That is the question of this project for one behaviour: another whale's sound, beside the whale's own past.
+
+- **What is foretold:** the median interval between clicks in the next dive of a followed whale.
+- **When:** at the first click of that dive. Every click of another whale that is used came before it.
+- **Caller:** all other whales heard since the start of the last dive, 5 degrees or more away from the followed whale in both of its dives, with at least 100 clicks and a steady beat. Their mean pace counts.
+- **Strongest rival:** a shared hour. Food, depth or the mix of whales set the pace of all. **This test cannot tell that from listening.** If it holds, it says that the forecast gets better and not why.
+
+## Recordings
+
+Four hydrophones on one frame at the Barkley node off Vancouver Island, 641 m, [Ocean Networks Canada](https://doi.org/10.34943/fcce9ecb-e0e2-47f9-ae0b-426302b06d67), read as in [pacific-boxes](../pacific-boxes/README.md).
+
+- **Development, seen:** April to November 2021. 83 cases of 61 whales on 25 dates in 13 runs of dates. Everything here was chosen on it, after looks at pace, drift and length of the dive. Only the pace looked promising.
+- **Test, not opened:** whole years at the same place in this order: 2022, 2023, 2025, January to November 2026. After each year cases and runs of dates are counted, nothing else ([`years.sh`](years.sh)). Reading stops after the first year that brings them to **32 runs of dates**, or after the last. 2024 is left out because it is being read in part for another question.
+- The first question of [pacific-boxes](../pacific-boxes/plan.md), whether whales drift one way, keeps these years closed. No likeness of drifts is worked out here.
+
+## The rule
+
+Program: [`next_dive.py`](next_dive.py). A whale is followed over a pause of up to 40 minutes by its bearing alone. A dive is a row of 100 clicks or more over 6 minutes or more without a hole of 4 minutes. Both dives must have a steady beat (spread below 0.25).
+
+1. **Two formulas are frozen** in [`formulas.json`](formulas.json), for the logarithm of the pace: from the own last dive alone, -0.0073 + 0.9802 own, and with the others, 0.0016 + 0.9473 own + 0.0674 others. The second goes half of the way from the first to the one fitted on 2021. That finds a weak effect more surely ([`power.txt`](power.txt)).
+2. **Score:** by how much the second formula lowers the squared error. A run of dates counts with the root of its number of cases.
+3. **Chance:** the gain of every run of dates is turned round or not at random, 10,000 times.
+4. **Held** if the gain is above 0 and chance does as well in less than 2.5%. **Failed** otherwise. With fewer than 24 runs of dates after the last year: **undecided**, and the score is not opened.
+
+## What the test can see
+
+From the runs of 2021 drawn again, with a known share of the others in the next pace:
+
+| Share | 24 runs | 36 runs |
+| ---: | ---: | ---: |
+| 0 | 0% | 0% |
+| 0.07 | 16% | 18% |
+| 0.14, as in 2021 | 90% | 99% |
+| 0.20 | 100% | 100% |
+
+So a failure speaks against a share as large as in 2021 and not against half of it.
+
+## What 2021 shows
+
+Gain 7.0% (2.8 to 13.0%), 11 of 13 runs better ([output](development.txt)). It is the material the formulas come from, so it proves nothing. **A first look gave 15%, because clicks of the others after the start of the dive were used.** Cut at the raw clicks it is what stands here.
+
+## Given with the score, without a vote
+
+- **A mix-up of whales.** If the followed whale is in truth the other one, its next dive looks like the other's. Others 15 degrees or more away, and others heard on their own bearing in both dives, so that two whales are certain. **In 2021 the last group shows no share (-0.01, 38 cases, 6 runs).** If its gain is 0 or less in the test, the text says in its first lines that a mix-up is not excluded.
+- **Not listening:** whales first heard after the dive began. They cannot have been heard before it. If they tell as much, the shared hour is enough.
+- Whales of other dates in place of the others. Two others or more. Without the largest run of dates.
+- **A longer own past:** the share of the others beside the last dive and the mean of all dives before it. In 2021 +0.13 (-0.13 to +0.30), 26 cases. If the interval holds 0, the text says "beside its last dive" and not "beside its past".
+
+## Steps
+
+```sh
+python3 next_dive.py cases WORK/bac21 cases-BACNH-2021.csv
+python3 next_dive.py learn cases-BACNH-2021.csv > formulas.json
+python3 power.py cases-BACNH-2021.csv > power.txt
+bash years.sh WORK/next-dive 10                                 # reads the test years, needs a free key of the archive in ONC_TOKEN
+python3 next_dive.py score formulas.json WORK/next-dive/*/cases.csv     # once
+```

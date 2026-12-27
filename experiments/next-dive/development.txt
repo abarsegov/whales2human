@@ -1,0 +1,9 @@
+frozen formulas: 83 cases, 13 runs. Error 0.0524, gain +7.0% (+2.8% to +13.0%), chance 0.21%, better in 11 runs. Fitted here: own +0.91, others +0.13
+others 15 degrees away or more: 35 cases, 10 runs. Error 0.0418, gain +14.3% (+3.6% to +25.5%), chance 2.37%, better in 8 runs. Fitted here: own +0.91, others +0.22
+others heard in both dives: 38 cases, 6 runs. Error 0.0546, gain +5.1% (-4.9% to +17.5%), chance 20.08%, better in 4 runs. Fitted here: own +0.66, others -0.01
+others first heard after the dive began: 68 cases, 20 runs. Error 0.0539, gain +10.0% (-2.0% to +23.8%), chance 8.80%, better in 12 runs. Fitted here: own +0.84, others +0.14
+two others or more: 58 cases, 12 runs. Error 0.0556, gain +9.1% (+2.7% to +17.3%), chance 1.56%, better in 9 runs. Fitted here: own +0.83, others +0.26
+without the largest run: 52 cases, 12 runs. Error 0.0513, gain +8.3% (+3.0% to +14.9%), chance 0.75%, better in 10 runs. Fitted here: own +0.92, others +0.13
+others of other dates in their place: gain -4.6%, as good as the real ones in 0.15%
+share of the others beside the own last dive: +0.13 (+0.04 to +0.27), 83 cases, 13 runs
+share of the others beside the own last dive and mean of all before it: +0.13 (-0.13 to +0.28), 26 cases, 8 runs

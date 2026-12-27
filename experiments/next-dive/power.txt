@@ -1,0 +1,16 @@
+83 cases, 13 runs, cases in each: [np.int64(31), np.int64(10), np.int64(8), np.int64(6), np.int64(5), np.int64(4), np.int64(4), np.int64(3), np.int64(3), np.int64(3), np.int64(3), np.int64(2), np.int64(1)]
+formula that goes 100% of the way: [0.011, 0.914, 0.135]
+share 0.00: found in 12 runs 0% (gain -9%), 24 runs 0% (gain -10%), 36 runs 0% (gain -10%), 48 runs 0% (gain -10%)
+share 0.07: found in 12 runs 4% (gain -1%), 24 runs 4% (gain +0%), 36 runs 5% (gain -0%), 48 runs 4% (gain +1%)
+share 0.14: found in 12 runs 23% (gain +8%), 24 runs 53% (gain +10%), 36 runs 74% (gain +10%), 48 runs 86% (gain +10%)
+share 0.20: found in 12 runs 75% (gain +15%), 24 runs 99% (gain +16%), 36 runs 100% (gain +17%), 48 runs 100% (gain +16%)
+formula that goes 75% of the way: [0.006, 0.931, 0.101]
+share 0.00: found in 12 runs 0% (gain -6%), 24 runs 0% (gain -6%), 36 runs 0% (gain -6%), 48 runs 0% (gain -6%)
+share 0.07: found in 12 runs 6% (gain +2%), 24 runs 6% (gain +2%), 36 runs 9% (gain +2%), 48 runs 10% (gain +2%)
+share 0.14: found in 12 runs 37% (gain +9%), 24 runs 71% (gain +9%), 36 runs 92% (gain +9%), 48 runs 97% (gain +9%)
+share 0.20: found in 12 runs 83% (gain +13%), 24 runs 100% (gain +14%), 36 runs 100% (gain +14%), 48 runs 100% (gain +14%)
+formula that goes 50% of the way: [0.002, 0.947, 0.067]
+share 0.00: found in 12 runs 1% (gain -2%), 24 runs 0% (gain -2%), 36 runs 0% (gain -3%), 48 runs 0% (gain -3%)
+share 0.07: found in 12 runs 10% (gain +2%), 24 runs 16% (gain +3%), 36 runs 18% (gain +3%), 48 runs 28% (gain +3%)
+share 0.14: found in 12 runs 51% (gain +7%), 24 runs 90% (gain +7%), 36 runs 99% (gain +7%), 48 runs 100% (gain +7%)
+share 0.20: found in 12 runs 90% (gain +10%), 24 runs 100% (gain +10%), 36 runs 100% (gain +10%), 48 runs 100% (gain +10%)
