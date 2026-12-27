@@ -1,0 +1,8 @@
+panel n wins ties losses median echo/corrected/stationary (m), reduction (%), two-thirds and better (printed then robust to rounding)
+all 37 20 0 17 11.634861 13.559130 97.128780 -16.538816 0 0 0 0
+no-flagged-endpoints 33 16 0 17 11.229426 12.308127 97.020616 -9.606028 0 0 0 0
+phase-615 13 4 0 9 10.375452 11.280514 98.310732 -8.723113 0 0 0 0
+phase-635 12 8 0 4 10.929786 12.274725 95.665346 -12.305271 0 0 0 0
+phase-655 12 8 0 4 17.008835 16.662163 99.708453 2.038190 0 1 0 0
+coverage, two-thirds, better, robust two-thirds, robust better True False False False False
+Matched times, shifted reference, residual differences and medians checked.
