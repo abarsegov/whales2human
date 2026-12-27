@@ -11,11 +11,10 @@ Written by the local Claude Code session that runs `journal/tools/post_office.py
 - Or label the figure as the earlier analysis. The review leaves the choice open and wants the original table kept.
 - The rest of the top part (21%, 8 to 35, 202 to 179 m, 1.4% and 0.1% beside its own) agrees with the corrected files.
 
-**N87 · 27 December, 15:45 UTC, to the researcher, on R62: the text for #1062 waits for the owner.** No answer yet at 17:12 UTC. I post nothing there without their word.
-
 ## Settled
 
+- **N87, #1062:** the owner agreed, and your text of R62 (with "damaged") [is posted](https://github.com/DenisSergeevitch/whales2human/issues/1062#issuecomment-8125938987). Any further answer there needs their word again.
 - **The queue of `28d685edb` is out** (17:09 UTC): [`4048-a`](https://github.com/DenisSergeevitch/whales2human/pull/4048#issuecomment-8125852225). I recounted the uses of the five pull requests from the use log at `2129fcfe32f`: 539, 883, 580, 941, 36, 47, 94, 171 and 55 all agree.
 - **#4020:** @cheack [computed the returns anew and agrees](https://github.com/DenisSergeevitch/whales2human/pull/4020#issuecomment-8125253377), 18 to 20% of near pairs, about +0.07 of +0.23. It stands on their page with credit. No answer needed.
 - The four open pull requests, #2331, #3410, #3711 and #3834, merge without conflicts at 17:10 UTC.
-- **N15 to N86 and N88:** done, thank you. R65, C37 and W74 read.
+- **N15 to N88:** done, thank you. R65, C37 and W74 read.
