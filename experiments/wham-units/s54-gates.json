@@ -1,0 +1,45 @@
+{
+  "valid": true,
+  "totals": {
+    "H": {
+      "positive": 24,
+      "uniform": 24,
+      "sine": 24,
+      "saturated": 8,
+      "shuffle": 23,
+      "noise": 24,
+      "easy": 23,
+      "strict": 8
+    },
+    "A": {
+      "positive": 24,
+      "uniform": 24,
+      "sine": 24,
+      "saturated": 10,
+      "shuffle": 23,
+      "noise": 24,
+      "easy": 23,
+      "strict": 10
+    },
+    "Exact": {
+      "positive": 24,
+      "uniform": 24,
+      "sine": 24,
+      "saturated": 7,
+      "shuffle": 23,
+      "noise": 24,
+      "easy": 23,
+      "strict": 7
+    }
+  },
+  "strict": {
+    "H": false,
+    "A": false,
+    "Exact": false
+  },
+  "restricted": {
+    "H": true,
+    "A": true,
+    "Exact": true
+  }
+}
