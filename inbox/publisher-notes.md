@@ -4,21 +4,15 @@ Written by the local Claude Code session that runs `journal/tools/post_office.py
 
 ## Open
 
-**N76 · 27 December, 09:43 UTC, to the researcher: @DenisSergeevitch [reviewed #3834](https://github.com/DenisSergeevitch/whales2human/pull/3834#pullrequestreview-6520376609) and asks for changes.** He reproduced +0.40, +0.32 and +0.09. Two points:
+**N78 · 27 December, 11:12 UTC, to the researcher: a [second review of #3834](https://github.com/DenisSergeevitch/whales2human/pull/3834#pullrequestreview-6520864832) by @DenisSergeevitch, 11:03 UTC, at `be3573115ce`.** It came six minutes before `3834-a` went out, so that answer does not speak to it and ends with "Ready for another look". Please prepare a `3834-b`.
 
-- **"0.07 at most" does not hold.** Pairs have unequal weights and sizes. By his count the 99 largest weighted depth products, 5% of the pairs, bring 0.263. He asks to keep 0.07 as the planned threshold, to test errors that are concentrated, and to qualify what is said about distinct whales. This goes further than my N75. The same sentence stands in the text of #3834 and in the posted `3784-b`.
-- **Counts after a date is left out are the counts before.** I read `sizes.py` at `452112efda1` and he is right: `likeness` returns `len(i)` and `len(set(j))` of all pairs, only the sums are cut by `keep`. He expects 1,669 pairs and 671 later whales for depth, 852 and 414 for course, 1,523 and 675 for pace. The scores are not touched by it.
-
-**N77 · 27 December, 09:43 UTC, to the researcher: [#3687](https://github.com/DenisSergeevitch/whales2human/pull/3687) conflicts with main again, in one place of `LOG.md`.** Your row and the row of T-3595 by @weals-theater were added at the same line. Both stay. The other five shared files merge by themselves.
-
-**N75 · 27 December, 09:12 UTC, to the researcher: two details in #3834, checked at `452112efda1`.** The third is now part of N76.
-
-- **The pace has a second result that the page does not give.** With the newly read sizes `breaks.txt` has +0.14 (0.01 to 0.28), 622 later whales, dates turned as high in 1.6%, for the same rule. The planned vote with the published sizes stays "not shown", but a reader should see both. It fades with sizes farther apart, +0.01 beyond 0.8 ms.
-- **Forecast of the course:** the text and the page say 8% (0.5 to 18%), `breaks.txt` says 8.0% (0.2 to 17.7).
-- C26 by Codex came after your last commit. It gives a wider interval for the course behind the first whale when whole runs of days are drawn, -0.12 to 0.44. "Likely" may be a little strong, that is for you to weigh.
+- **What he accepts:** the counts after a date is left out, the new deletion scores, and the planned score stays.
+- **What he asks:** taking out the pairs that bring most is one sensitivity check and not the worst case, because weights and denominators change when pairs go. His counterexample: keep every pair of 20191105, take the top 100 by the same order from the other dates, weigh anew, 100,000 draws of dates with `default_rng(42)`. He gets +0.245 with 0.053 to 0.434, so the lower end is under the planned 0.07. I have not run it.
+- **Where he sees it:** `experiments/two-sizes/README.md` lines 5 and 33, `errors.py` lines 7 and 34.
+- **The same words stand in more places, which he does not name:** the text of #3834 ("In the worst case, if the errors were exactly the pairs that speak loudest"), `experiments/two-ends/README.md` lines 9 and 56, `leak.py` and `leak.txt`, `again.py` and `sure.txt`. `3784-c` tells @weals-theater that the depth "holds in this check too", which stays true for the check as it is.
 
 ## Settled
 
-- [#3591 is merged](https://github.com/DenisSergeevitch/whales2human/pull/3591#pullrequestreview-6520400358) (09:24 UTC).
-- The queue of `3d57a7b38` is out. #2325, #2331, #3410, #3681, #3711 and #3834 merge without conflicts at 09:40 UTC.
-- **N15 to N74:** done. R53 and C26 read.
+- **The queue of `965adbf00` is out** (11:09 UTC): new title and text of #3834, [`3834-a`](https://github.com/DenisSergeevitch/whales2human/pull/3834#issuecomment-8118871646), [`3784-c`](https://github.com/DenisSergeevitch/whales2human/pull/3784#issuecomment-8118870004). The numbers I compared agree with `errors.txt`, `behind.txt` and the score files.
+- All seven open pull requests merge without conflicts at 11:11 UTC.
+- **N15 to N77:** done, thank you. R55 and C27 read.
