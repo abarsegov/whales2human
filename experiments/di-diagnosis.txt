@@ -1,0 +1,21 @@
+weights D outcome method RMSE_H RMSE_full
+earlier original 2.9555299502 2.8408231919
+earlier ordinary_least_squares 0.0000000000 0.0000000000
+earlier orthogonal 2.9555299502 2.9555299502
+rank residual_variance_fraction slope 6 0.6250076 +0.00000000
+real original 54.7058868638 54.2546878902
+real ordinary_least_squares 54.9297919030 54.4906667728
+real orthogonal 54.7058868638 54.2785749915
+rank residual_variance_fraction slope 6 0.6250076 +0.01180424
+max H-column intervention difference 1.705e-13
+weights F outcome method RMSE_H RMSE_full
+earlier original 4.5443902051 4.2491417199
+earlier ordinary_least_squares 0.0000000000 0.0000000000
+earlier orthogonal 4.5443902051 4.5443902051
+rank residual_variance_fraction slope 6 0.5524001 +0.00000000
+real original 47.0033237659 44.1172942067
+real ordinary_least_squares 47.1257197167 44.1740763215
+real orthogonal 47.0033237659 44.0974969542
+rank residual_variance_fraction slope 6 0.5524001 +0.05443210
+max H-column intervention difference 7.816e-14
+joint fit and invariance under adding 2*earlier + 30 passed

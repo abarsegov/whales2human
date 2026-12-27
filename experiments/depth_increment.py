@@ -70,3 +70,77 @@ def weights():
 
 if __name__ == "__main__" and sys.argv[1] == "weights":
     weights()
+
+
+def matrix(z):
+    return D.forward(z, D.H), z["current"]-z["own"]
+
+
+def update(train, test, y, w, check=False):
+    x, c = train
+    v, other = test
+    mu = w @ x
+    scale = np.sqrt(w @ (x-mu)**2)
+    scale[scale < 1.e-10] = 1.
+    x0, v0 = (x-mu)/scale, (v-mu)/scale
+    t = np.column_stack((np.ones(len(x)), x0))
+    p = np.column_stack((np.ones(len(v)), v0))
+    root = np.sqrt(w)
+    coef, _, rank, _ = np.linalg.lstsq(t*root[:, None], c*root, rcond=None)
+    new = c - t @ coef
+    fresh = other - p @ coef
+    proj = np.max(abs(t.T @ (w * new)))
+    assert proj < 1.e-7
+    sd = np.sqrt(w @ new**2)
+    cvar = w @ (c-w@c)**2
+    fraction = sd**2/cvar if cvar > 1.e-20 else np.nan
+    h = D.fit(x, y, v, w, check)
+    slope = 0. if sd < 1.e-10 else ((w*new) @ (y-w@y))/(1.01*sd**2)
+    pred = h + fresh*slope
+    if check and sd >= 1.e-10:
+        joint = D.fit(np.column_stack((x, new)), y, np.column_stack((v, fresh)), w, True)
+        np.testing.assert_allclose(joint, pred, rtol=0, atol=1.e-7)
+    return np.stack((h, pred)), int(rank), fraction, slope
+
+
+def unpenalized(x, y, test, w):
+    design = np.c_[np.ones(len(x)), x]
+    beta = np.linalg.lstsq(design*np.sqrt(w[:, None]), y*np.sqrt(w), rcond=None)[0]
+    return np.c_[np.ones(len(test)), test] @ beta
+
+
+def diagnostics():
+    a, b = panels()
+    (x, c), (v, g) = matrix(a), matrix(b)
+    for style in "DF":
+        w, q = [D.block(z, style == "F")[2] for z in (a, b)]
+        print("weights", style, "outcome method RMSE_H RMSE_full")
+        for mode in ("earlier", "real"):
+            y, target = [response(z, mode) for z in (a, b)]
+            pred, rank, fraction, slope = update((x, c), (v, g), y, w, True)
+            shifted = update((x, c+2*x[:, -1]+30), (v, g+2*v[:, -1]+30), y, w, True)[0]
+            np.testing.assert_allclose(shifted, pred, atol=1.e-7, rtol=0)
+            for method in ("original", "ordinary_least_squares", "orthogonal"):
+                if method == "orthogonal":
+                    guesses = pred
+                else:
+                    rule = unpenalized if method == "ordinary_least_squares" else (
+                        lambda u, f, z, w: D.fit(u, f, z, w, True))
+                    guesses = np.array([rule(t, y, z, w) for t, z in
+                                        ((x, v), (np.c_[x, c], np.c_[v, g]))])
+                rms = np.sqrt(((guesses-target)**2) @ q)
+                print(mode, method, *(f"{r:.10f}" for r in rms))
+                if mode == "earlier" and method == "ordinary_least_squares":
+                    assert max(rms) < 1.e-7
+            print("rank residual_variance_fraction slope", rank, f"{fraction:.7f} {slope:+.8f}")
+        differences = []
+        for col in x.T:
+            old, new = update((x, c), (v, g), col, w, True)[0]
+            differences.append(np.max(abs(old-new)))
+        assert max(differences) < 1.e-7
+        print("max H-column intervention difference", f"{max(differences):.3e}")
+    print("joint fit and invariance under adding 2*earlier + 30 passed")
+
+
+if __name__ == "__main__" and sys.argv[1] == "diagnosis":
+    diagnostics()
