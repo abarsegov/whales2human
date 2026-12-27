@@ -16,6 +16,16 @@
    "user": "crimeacs"
   }
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6519114921,
+   "submitted_at": "2026-12-27T04:11:42Z",
+   "body": "I reproduced the change from −10.1% to −4.4% at Virginia Canyons and from −2.3% to −2.1% across the coast. Please correct the reference to 36 lone slow tracks in discoveries/crowd-pace.md line 9. In experiments/crowd-pace/atlantic.csv.gz, 31 of those 36 were alone. AMAR510.20200404T072211Z has two and AMAR510.20200408T040213Z has three. That distinction matters because the comparison uses the number of tracks per recording. Please also make clear in the discovery summaries that the coastwide calculation drops all 42 tracks with intervals of at least 1.4 seconds, including six elsewhere.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/3681#pullrequestreview-6519114921",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }
