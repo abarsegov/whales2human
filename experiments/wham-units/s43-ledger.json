@@ -1,0 +1,18 @@
+{
+  "outputs": {
+    "s43-truth.csv": "ac24e365437bee8b019a66bb03bfef309bf4a9f761a3eac29a10fff5afa371bf",
+    "s43-quality.csv": "38482e25d43009c6beffdfc5764778d420160e782c9130af68f18c976b577408",
+    "s43-known-quality.csv": "ac0aea5928569b518c9e9befa2d29aa9e35ab16484c1eb6506867d05901f933f",
+    "s43-results.csv": "c0a5c71acc930160f28f59d41a01d90641d294e848397c4e8876f0093842d7ca",
+    "s43-summary.csv": "feb932cc07ec6d885afe31c1fbc854f220a0083bf9922fdac4ca826d3b55f263",
+    "s43-gates.csv": "7362d29b368355521216fd90874afe241ce136e9df2455254ccec9dca2b0c945",
+    "s43-known-results.csv": "ac8dbb25fb06ce16b0865c5bb1695c2997498ae9a95e0eef25b6eebbc09ff0f8",
+    "s43-known-summary.csv": "0d65cd0135f26013630af8b73412f161ab978b62246b79873ed3f3227e7405ac",
+    "s43-known-gates.csv": "2801e29888de3ee66d376b07c345966a00f5c364a5cd49c4acc74397098aa397"
+  },
+  "forecast_lock": "fd31dff19f6d85a398c12333c14d04d839e9d90c4d9ddb4853e6c15b3effd574",
+  "code": "36745bc49affc4688767d3ce6ae46225fb760e883ec714607ff8f4cd7b05e272",
+  "cpu": 85.71875,
+  "bytes": 145104738,
+  "aliases": 96
+}
