@@ -1,0 +1,40 @@
+bry_verify: synthetic tests passed
+synthetic known one-source selections 910 false exclusions 0
+row-disjoint 107 outside two large groups 58
+radius_m error_ms speed 2 1 10 strict_majority_above_ms 42.991856 293.366676
+floor_ms histogram_0_to_4 any_vote two_votes
+25 108 0 0 0 0 0 0
+50 39 30 39 0 0 69 39
+100 23 40 39 6 0 85 45
+ date 2023-12-24 73 59 38 omit 35 26 7
+ date 2024-01-02 28 22 7 omit 80 63 38
+ date 2024-01-04 6 4 0 omit 102 81 45
+ date 2024-01-11 1 0 0 omit 107 85 45
+ disjoint 84 44 outside 41 13 equal_group_two=0.184096 majority_gate False
+200 17 41 42 8 0 91 50
+300 16 35 46 11 0 92 57
+radius_m error_ms speed 0 1 10 strict_majority_above_ms 34.202693 43.883757
+floor_ms histogram_0_to_4 any_vote two_votes
+25 108 0 0 0 0 0 0
+50 29 20 59 0 0 79 59
+100 14 29 57 8 0 94 65
+ date 2023-12-24 73 65 54 omit 35 29 11
+ date 2024-01-02 28 23 10 omit 80 71 55
+ date 2024-01-04 6 6 1 omit 102 88 64
+ date 2024-01-11 1 0 0 omit 107 94 65
+ disjoint 93 64 outside 44 17 equal_group_two=0.284901 majority_gate False
+200 9 29 60 10 0 99 70
+300 8 24 63 13 0 100 76
+radius_m error_ms speed 5 3 20 strict_majority_above_ms inf inf
+floor_ms histogram_0_to_4 any_vote two_votes
+25 108 0 0 0 0 0 0
+50 108 0 0 0 0 0 0
+100 75 24 8 1 0 33 9
+ date 2023-12-24 73 17 4 omit 35 16 5
+ date 2024-01-02 28 12 5 omit 80 21 4
+ date 2024-01-04 6 4 0 omit 102 29 9
+ date 2024-01-11 1 0 0 omit 107 33 9
+ disjoint 32 8 outside 26 6 equal_group_two=0.079522 majority_gate False
+200 69 24 12 3 0 39 15
+300 68 21 14 5 0 40 19
+Independent exact comparison of all 6480 station votes passed.
