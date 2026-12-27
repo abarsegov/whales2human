@@ -1,0 +1,84 @@
+{
+  "scope": "Input-only diagnosis. No study decisions.",
+  "draw": 19,
+  "receiver": 1,
+  "case": "Rank",
+  "layouts_to_first_failure": 4,
+  "raw_max_delta": 0.0,
+  "positions": [
+    {
+      "k": 0,
+      "mean": 4.248410852751957e-09,
+      "rms": 0.009735553195870042,
+      "peak": 1.3068329081960977,
+      "mean_change": 0.0,
+      "different": 0,
+      "worst": 0.0,
+      "over_absolute": 0,
+      "over_steps": 0,
+      "examples": [],
+      "sha256": "df30008fbda7af8f040f0bf831b451f9453c7dfe0d9d0722dd9d0317d5ce5677"
+    },
+    {
+      "k": 64,
+      "mean": 4.248410852746335e-09,
+      "rms": 0.00973555319587004,
+      "peak": 1.3068329081960979,
+      "mean_change": -5.621519442910376e-21,
+      "different": 1,
+      "worst": 2.710505431213761e-20,
+      "over_absolute": 0,
+      "over_steps": 1,
+      "examples": [
+        {
+          "index": 294720,
+          "pre": 4.248360939513899e-09,
+          "reference": -1.9419599121047598e-13,
+          "moved": -1.9419596410542167e-13,
+          "steps": 2,
+          "absolute": 2.710505431213761e-20
+        }
+      ],
+      "sha256": "bd28ed2aee5a136e7040e72269c0a5764443e663b9f0777ee03a422d124a20c6"
+    },
+    {
+      "k": 128,
+      "mean": 4.248410852752102e-09,
+      "rms": 0.00973555319587004,
+      "peak": 1.3068329081960979,
+      "mean_change": 1.4558378780933287e-22,
+      "different": 0,
+      "worst": 0.0,
+      "over_absolute": 0,
+      "over_steps": 0,
+      "examples": [],
+      "sha256": "0609540c0b5cd8da9fffab9b0f99b720eaf2a01ca6bbfc013d894af53e249c02"
+    },
+    {
+      "k": 192,
+      "mean": 4.248410852746312e-09,
+      "rms": 0.009735553195870038,
+      "peak": 1.306832908196098,
+      "mean_change": -5.644680500061861e-21,
+      "different": 1,
+      "worst": 2.710505431213761e-20,
+      "over_absolute": 0,
+      "over_steps": 1,
+      "examples": [
+        {
+          "index": 294720,
+          "pre": 4.248360939513899e-09,
+          "reference": -1.9419599121047598e-13,
+          "moved": -1.9419596410542167e-13,
+          "steps": 2,
+          "absolute": 2.710505431213761e-20
+        }
+      ],
+      "sha256": "141826ddd10c239a9b9fb21d4e08308bd69e5c6bf10332bf0daba67097a2d510"
+    }
+  ],
+  "diagnostic_fsum": {
+    "different": 0,
+    "worst": 0.0
+  }
+}

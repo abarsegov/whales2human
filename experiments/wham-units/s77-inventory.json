@@ -1,0 +1,41 @@
+{
+  "complete_draws": 19,
+  "complete_inputs": 3192,
+  "partial_inputs_inferred": 48,
+  "exclusions": 3240,
+  "reserved_schedules": 48,
+  "exclusion_sha256": "e85f13b60f840175b2a2882191a6f9a48965ec87a79fa606ad5bc82fbc0975dc",
+  "opaque_checkpoint_sha256": [
+    "87e16788c9ea8aa837d682ca267e262960171df706478325da5cd3b1d0731e76",
+    "13b2181826e2e3cdbe9e8f4589868b957dac5657c1561737310ec8d8f4b153e6",
+    "7d792dd56742bbbdd1604e6ed26f2d3e70b6dfa69fbca55c9d674a2a90bc8bee",
+    "8925bbd8b6bdda2b980078195b7f7ce7f15ea1d87bd0dee8337906f17cf08a98",
+    "482f228baa5d343bf6473fedbca8749f5756fe8b05424110f61c7b893f093cd5",
+    "d97dd5f6f82bc3cea3512bf12f521597aff0b823ecc21bc911b900764fadf07c",
+    "60010e87d53819d580b25a0baab1b26db7eeb5067b8f038cd22aa4db328ca813",
+    "1e501d7c992ce718675d0abd28e2d576b7dc7f227682a116b50fcd33723d0383",
+    "d5248f8f6c961c8f684eefa5112ae5d522588367886728d40e4d5ae75567b7f2",
+    "6c62cb0a5e97b48e794e71416b84df3c9417e74b9bbfd0a505a27fc43a55bbc1",
+    "16a009398e50f1786c2e30a757e3e7fd7dce9da44c88e8b2df03cef3753ada1a",
+    "9ef1054365a644c466a40f7586b08a660fc65b5eeceb7abc2d6155ef76b8b4d6",
+    "ac0e7d871b7a246a58941bf09e1d159c1a9b72dc174829ecc3870fdc8687694c",
+    "8dc0256ebc701a88746ebed874050c9affe3357c49f9507328d63df2efe67269",
+    "6f2fb4641960cd46f0bdb9cc9b15e9dd39163e450f17702167166b9e8b5ca732",
+    "7cf121e835a4b72fc6a6a857a1d03565fda1f7ae7602c076f99ad5cc20a97595",
+    "bbee3a7cfa26e528203d237a5073263667275112b08507d3e5f544d010f3cb39",
+    "0ab6edcdfe877b703a0e4e5f5a579c8da69485d1bd81fe345b2656fbb6594178",
+    "b5f4baaa35cc3e4fd4ba2c62a1ed999955117a071e09fc913696df0aa115f87a"
+  ],
+  "absent": [
+    "bank.npz",
+    "truth.json",
+    "seal.json",
+    "predictions.npz",
+    "locked.json",
+    "ledger.json",
+    "results.json",
+    "records.csv",
+    "scenes.csv",
+    "pairs.csv"
+  ]
+}

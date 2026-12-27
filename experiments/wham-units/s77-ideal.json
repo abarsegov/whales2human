@@ -1,0 +1,155 @@
+{
+  "scope": "Mathematical examples only. No model scores.",
+  "rows": [
+    {
+      "n": 30,
+      "curve": "binary",
+      "R": 0.0,
+      "L": 1.0,
+      "gap": 1.0,
+      "distinct": 2,
+      "sizes": [
+        15,
+        15
+      ],
+      "call": true,
+      "old_call": true
+    },
+    {
+      "n": 30,
+      "curve": "linear",
+      "R": 0.7973303671,
+      "L": 1.0,
+      "gap": 0.0344827586,
+      "distinct": 30,
+      "sizes": [],
+      "call": false,
+      "old_call": false
+    },
+    {
+      "n": 30,
+      "curve": "smooth",
+      "R": 0.2393900059,
+      "L": 1.0,
+      "gap": 0.1048202283,
+      "distinct": 30,
+      "sizes": [
+        15,
+        15
+      ],
+      "call": true,
+      "old_call": false
+    },
+    {
+      "n": 30,
+      "curve": "circle",
+      "R": 0.0,
+      "L": 0.4821428571,
+      "gap": null,
+      "distinct": 30,
+      "sizes": [],
+      "call": false,
+      "old_call": false
+    },
+    {
+      "n": 60,
+      "curve": "binary",
+      "R": 0.0,
+      "L": 1.0,
+      "gap": 1.0,
+      "distinct": 2,
+      "sizes": [
+        30,
+        30
+      ],
+      "call": true,
+      "old_call": null
+    },
+    {
+      "n": 60,
+      "curve": "linear",
+      "R": 0.7993331481,
+      "L": 1.0,
+      "gap": 0.0169491525,
+      "distinct": 60,
+      "sizes": [],
+      "call": false,
+      "old_call": null
+    },
+    {
+      "n": 60,
+      "curve": "smooth",
+      "R": 0.2393940419,
+      "L": 1.0,
+      "gap": 0.052529481,
+      "distinct": 60,
+      "sizes": [
+        30,
+        30
+      ],
+      "call": true,
+      "old_call": null
+    },
+    {
+      "n": 60,
+      "curve": "circle",
+      "R": 0.0,
+      "L": 0.4913793103,
+      "gap": null,
+      "distinct": 60,
+      "sizes": [],
+      "call": false,
+      "old_call": null
+    },
+    {
+      "n": 120,
+      "curve": "binary",
+      "R": 0.0,
+      "L": 1.0,
+      "gap": 1.0,
+      "distinct": 2,
+      "sizes": [
+        60,
+        60
+      ],
+      "call": true,
+      "old_call": null
+    },
+    {
+      "n": 120,
+      "curve": "linear",
+      "R": 0.7998333218,
+      "L": 1.0,
+      "gap": 0.0084033613,
+      "distinct": 120,
+      "sizes": [],
+      "call": false,
+      "old_call": null
+    },
+    {
+      "n": 120,
+      "curve": "smooth",
+      "R": 0.2393950548,
+      "L": 1.0,
+      "gap": 0.026277174,
+      "distinct": 120,
+      "sizes": [
+        60,
+        60
+      ],
+      "call": true,
+      "old_call": null
+    },
+    {
+      "n": 120,
+      "curve": "circle",
+      "R": 0.0,
+      "L": 0.4957627119,
+      "gap": null,
+      "distinct": 120,
+      "sizes": [],
+      "call": false,
+      "old_call": null
+    }
+  ]
+}

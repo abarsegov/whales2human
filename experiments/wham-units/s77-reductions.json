@@ -1,0 +1,60 @@
+{
+  "scope": "Post-stop numerical diagnostic. The registered adapter remains unchanged.",
+  "canonical_sample": 294720,
+  "original_sample": 7629,
+  "time_seconds": 0.17299319727891158,
+  "earliest_interior_seconds": 0.3,
+  "raw_value": 4.248360939513899e-09,
+  "counts_different": {
+    "original": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "fsum_mean_only": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "fsum_energy_only": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "fsum_both": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "counts_over_one_step": {
+    "original": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "fsum_mean_only": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "fsum_energy_only": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "fsum_both": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}
