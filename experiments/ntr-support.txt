@@ -1,0 +1,10 @@
+Passed planted and held outcome checks
+Outside paired speed ranges 66
+2729 L gain_mm 31.5653807
+2729 omit_L gain_mm 5.1775886
+2729 motion gain_mm 19.3676033
+2729 borrowed gain_mm 23.5702928
+2729 omit_motion gain_mm 23.5823238
+2729 omit_borrowed gain_mm 15.8840208
+dates 078/090/091, rows 3/41/24, support yes
+Support and parent losses verified.

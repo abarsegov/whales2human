@@ -1,0 +1,29 @@
+Passed planted and held outcome checks
+Outside paired speed ranges 66
+2729 L gain_mm 31.5653807
+2729 omit_L gain_mm 5.1775886
+2729 motion gain_mm 19.3676033
+2729 borrowed gain_mm 23.5702928
+2729 omit_motion gain_mm 23.5823238
+2729 omit_borrowed gain_mm 15.8840208
+dates 078/090/091, rows 3/41/24, support yes
+Gain grid: 0, 10, 25, 50, 100 mm. Drop field excludes a date from scores only.
+single all motion gains_mm 19.367603 17.145381 13.812048 8.256492 -2.854619 first_failure_mm 87.1542146
+single all borrowed gains_mm 23.570293 21.348071 18.014737 12.459182 1.348071 first_failure_mm 106.0663171
+single all omit_motion gains_mm 23.582324 20.248990 15.248990 6.915657 -9.751010 first_failure_mm 70.7469710
+single all omit_borrowed gains_mm 15.884021 14.217354 11.717354 7.550687 -0.782646 first_failure_mm 95.3041243
+all four survive 10 mm: True
+first omit_motion by date: weighted gain before/after mm, moved count, min/max shift mm
+078 22.162903 -1.419421 1 0.000000 70.746971
+090 1.419421 1.419421 0 0.000000 0.000000
+091 0.000000 0.000000 0 0.000000 0.000000
+common all motion gains_mm 19.367603 14.923159 8.242797 -2.683438 -24.720308 first_failure_mm 43.7329823
+common all borrowed gains_mm 23.570293 20.480862 15.845453 8.164394 -7.340486 first_failure_mm 76.8492362
+common all omit_motion gains_mm 23.582324 20.248990 15.235295 7.086838 -9.394477 first_failure_mm 71.7478876
+common all omit_borrowed gains_mm 15.884021 14.461257 12.325847 8.811456 1.639909 first_failure_mm 109.9735174
+all four survive 10 mm: True
+first motion by date: weighted gain before/after mm, moved count, min/max shift mm
+078 17.948182 -1.488699 3 43.732982 43.732982
+090 1.419421 1.488699 41 43.732982 43.732982
+091 0.000000 0.000000 24 43.732982 43.732982
+Independent scalar envelope and bracket checks passed.

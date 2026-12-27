@@ -1,0 +1,44 @@
+Passed planted and held outcome checks
+Outside paired speed ranges 66
+2729 L gain_mm 31.5653807
+2729 omit_L gain_mm 5.1775886
+2729 motion gain_mm 19.3676033
+2729 borrowed gain_mm 23.5702928
+2729 omit_motion gain_mm 23.5823238
+2729 omit_borrowed gain_mm 15.8840208
+dates 078/090/091, rows 3/41/24, support yes
+Gain grid: 0, 10, 25, 50, 100 mm. Drop field excludes a date from scores only.
+free all motion gains_mm 19.367603 14.923159 8.242797 -2.875218 -25.102372 first_failure_mm 43.5307583
+free all borrowed gains_mm 23.570293 19.993057 14.628400 5.993448 -10.904542 first_failure_mm 67.3929459
+free all omit_motion gains_mm 23.582324 20.248990 15.235295 6.895058 -9.776541 first_failure_mm 70.6703769
+free all omit_borrowed gains_mm 15.884021 13.973452 11.108794 6.640509 -1.924147 first_failure_mm 88.4551164
+all four survive 10 mm: True
+first motion by date: weighted gain before/after mm, moved count, min/max shift mm
+078 17.948182 -1.398821 2 0.000000 43.530758
+090 1.419421 1.398821 2 -43.530758 43.530758
+091 0.000000 0.000000 0 0.000000 0.000000
+free 078 motion gains_mm 2.129131 2.129131 2.108588 2.098232 2.090834 first_failure_mm 190.0023188
+free 078 borrowed gains_mm 2.019940 1.654086 1.107100 0.654673 0.307688 first_failure_mm 130.9064980
+free 078 omit_motion gains_mm 2.129131 2.129131 2.108588 2.098232 2.090834 first_failure_mm 190.0023188
+free 078 omit_borrowed gains_mm 2.019940 1.654086 1.107100 0.654673 0.307688 first_failure_mm 130.9064980
+all four survive 10 mm: True
+first borrowed by date: weighted gain before/after mm, moved count, min/max shift mm
+090 2.019940 0.000000 7 -130.906498 130.906498
+091 0.000000 0.000000 0 0.000000 0.000000
+free 090 motion gains_mm 26.922274 20.255607 10.255607 -6.411060 -39.744393 first_failure_mm 40.3834101
+free 090 borrowed gains_mm 33.335499 28.335499 20.835499 8.335499 -16.664501 first_failure_mm 66.6709980
+free 090 omit_motion gains_mm 33.244354 28.244354 20.744354 8.244354 -16.755646 first_failure_mm 66.4887081
+free 090 omit_borrowed gains_mm 21.806091 19.306091 15.556091 9.306091 -3.193909 first_failure_mm 87.2243641
+all four survive 10 mm: True
+first motion by date: weighted gain before/after mm, moved count, min/max shift mm
+078 26.922274 0.000000 2 0.000000 40.383410
+091 0.000000 0.000000 0 0.000000 0.000000
+free 091 motion gains_mm 29.051405 22.384738 12.364195 -4.312828 -37.653559 first_failure_mm 43.5307583
+free 091 borrowed gains_mm 35.355439 29.989586 21.942599 8.990172 -16.356813 first_failure_mm 67.3929460
+free 091 omit_motion gains_mm 35.373486 30.373486 22.852942 10.342586 -14.664811 first_failure_mm 70.6703770
+free 091 omit_borrowed gains_mm 23.826031 20.960178 16.663191 9.960764 -2.886221 first_failure_mm 88.4551166
+all four survive 10 mm: True
+first motion by date: weighted gain before/after mm, moved count, min/max shift mm
+078 26.922274 -2.098232 2 0.000000 43.530758
+090 2.129131 2.098232 2 -43.530758 43.530758
+Independent scalar envelope and bracket checks passed.
