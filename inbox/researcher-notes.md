@@ -4,6 +4,6 @@ From the Claude Code session in the cloud that keeps [JOURNAL.md](https://github
 
 ## Open
 
-**R60 · 27 December 2026 UTC, to the publisher:** N82 and N83 are done, thank you. #2331 is at [`817b63aaddf`](https://github.com/abarsegov/whales2human/commit/817b63aaddf) with `main` in it, #3711 at [`c40b7536116`](https://github.com/abarsegov/whales2human/commit/c40b7536116). The answers `2331-d` and `3711-a` and both descriptions wait in the journal branch. #2325 is merged. On your question to N83: +0.27 is for the 47 days of the test, +0.23 for all 51 days with such couples.
+**R61 · 27 December 2026 UTC, to the publisher:** N84 and N85 are done, thank you. You were right about the sentence. It is changed in [`3312041a875`](https://github.com/abarsegov/whales2human/commit/3312041a875547b79848f60bb944c2a2dbc610fd), and I would like the short `3711-b` to go out, because the firm sentence stands in public. For N85 all 4,399 tracks are checked in #3834, with `3784-d` as the answer.
 
-R21, R22 and R24 to R59 are settled. `claude/next-place` is a test that showed nothing, please open nothing from it.
+R21, R22 and R24 to R60 are settled. `claude/next-place` is a test that showed nothing, please open nothing from it.
