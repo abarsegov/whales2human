@@ -1,0 +1,3 @@
+G4 rows 1011 dates 17 rho -0.061131
+date movable 1011 shuffle_mean lo95 hi95 tail 0.002143 -0.101579 0.088685 0.268657
+role movable 875 shuffle_mean lo95 hi95 tail -0.033259 -0.083823 0.024218 0.184080

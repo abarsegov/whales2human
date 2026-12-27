@@ -1,0 +1,6 @@
+eligible before date minimum 331 retained 322 dates 14
+equal-date MSE history and augmented 1.91678013 1.87599166
+wins 8 gain, paired95 and drop-one range +2.127968 -0.749170 +6.078062 +0.874738 +2.755232
+movable 250 beats 12 of 200, shuffle 99th +3.442531
+constant check and independent fits passed, planted gain +7.690631 increase >= 2 True
+passes False

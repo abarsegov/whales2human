@@ -1,0 +1,11 @@
+spec dates turns positive mean tail lo95 hi95
+P1 17 1118 8 -0.0602 0.2736 -0.1626 0.0389
+  previous B 1009 prior row still active 0
+G1 15 442 8 -0.1426 0.1550 -0.3245 0.0335
+  previous B 398 prior row still active 0
+G2 17 813 8 -0.0663 0.2246 -0.1695 0.0305
+  previous B 735 prior row still active 0
+G3 13 370 9 0.0581 0.5145 -0.1200 0.2105
+  previous B 341 prior row still active 0
+G4 17 1011 9 -0.0611 0.2652 -0.1642 0.0396
+  previous B 915 prior row still active 0
