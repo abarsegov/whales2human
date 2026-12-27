@@ -1,0 +1,6 @@
+printed 0.67 0.49 0.77 1.00 0.84 1.24 57
+track-recordings 155 recordings 58 recorder-days 49
+eligible track-minutes 1597 selected and contained 573
+independent rank and floor checks passed on original and draws 1, 2, 10000
+rank 0.67208264 0.48989656 0.77490983
+median ratio 1.00304414 0.83591726 1.24342300

@@ -1,0 +1,8 @@
+floor and draw percentiles 0.63947568 0.43597888 0.74147716
+floor range omitting a day 0.60040929 0.66350215
+panel median ratio bounds 0.95962971 1.02148121
+both gates guaranteed True
+reference-only rank and draw percentiles 0.67228017 0.48877621 0.77332515
+reference-only median ratio 0.99188229
+day-balanced absolute log error actual proxy 0.42187197 0.41805652
+difference and draw percentiles 0.00381545 -0.00063041 0.00839710

@@ -1,0 +1,9 @@
+all 1751 windows 399 recordings 44 days 36
+both selected 186 windows 119 recordings 25 days 21
+equal reference pairs excluded 0
+class / pairs / actual credit / proxy credit / actual ties
+forced correct 114 114 114 0
+forced reversed 23 0 0 0
+overlap 49 24.5 25 45
+coverage actual proxy 0.10622501 0.74462366 0.74731183
+all-pair accuracy bounds 0.07909766 0.97287264
