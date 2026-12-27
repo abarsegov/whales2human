@@ -24,8 +24,8 @@ Trains half an hour to three hours apart have nearly equal spacings (0.04 ms) in
 
 - **Units:** 4,180 trains with a size, 14 deployments at four stations, whole weeks of a recorder drawn again for the ranges.
 - **Strongest rival:** a group of like size that stays for days would look the same. With trains 1 to 3 days apart as the other whales the share is still 59% (46 to 78).
-- **Tried to break it:** made-up mixtures with a known answer come out right (`returns-made-up.txt`). One whale read as in the two halves of a train gives 66%.
-- **Weakest point:** companions whose spacings agree within 0.1 ms count as returns. Companions 0.3 ms apart do not.
+- **Tried to break it:** of six made-up mixtures with a known answer (`returns-made-up.txt`), three come out right, two are 5 and 8 points too low, and one is badly wrong, see the next line. One whale read as in the two halves of a train gives 66%.
+- **Weakest point:** companions whose spacings agree within 0.1 ms count as returns. In a made-up world without returns, where half of the pairs are such companions, 33% returns are found. So the shares above are upper readings if whales of nearly one size travel together. Companions 0.3 ms apart do not count.
 - **What it does to other pages:** the row on pace in `together-summary.md` gets the same remark. [#4020](https://github.com/DenisSergeevitch/whales2human/pull/4020) edits the same row and the same README row, so whichever comes second needs a merge by hand. We will do ours.
 - **What would refute it:** whales told apart by tag or by a clear size whose spacings, read hours apart, scatter as widely as those of strangers.
 - **Sources:** SRHGOM in SOURCES.md, through the published tables only.
