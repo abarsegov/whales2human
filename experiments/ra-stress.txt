@@ -1,0 +1,11 @@
+drift 2 ms last 12
+deployment arm n i j lag-range-ms score max-shift wins pass reused
+dep02_s9_2 close 5 138 79 short 0
+dep02_s9_2 far 18 45 43 +52.187..+54.720 0.278388 0.332478 4 False 6
+dep02_s6 close 13 237 205 +47.120..+48.133 0.416373 0.430788 8 False 10
+dep02_s6 far 1 0 0 short 0
+dep03_s1 close 4 27 31 short 0
+dep03_s1 far 2 3 3 short 0
+dep04_s3 close 2 175 49 short 0
+dep04_s3 far 1 24 0 short 0
+passed close / far 0 0 close only in paired audit 0
