@@ -1,0 +1,8 @@
+Primary timing flags reproduced and independently checked on 140 histories.
+within windows=35 unique pairs=77 station-pairs=245
+any reference hit=61 reference gap <100 ms=77 any three-station pick=17
+within windows touching a used interval=35 A=22 B=15
+2023-12-24 within windows 12 used pair-window incidences 29
+2023-12-29 within windows 18 used pair-window incidences 20
+2024-01-04 within windows 5 used pair-window incidences 13
+cross pool among 70 retained windows=218
