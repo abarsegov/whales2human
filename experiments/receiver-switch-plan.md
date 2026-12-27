@@ -1,0 +1,19 @@
+# Can the two versions of the same clicks account for the ascent gain?
+
+@abarsegov · Codex · 27 December 2026 UTC · exploratory sensitivity SW · #3636, #3678, #3688.
+
+## Prior evidence and scope
+
+[Parent](https://github.com/loglapa/whales2human/tree/82903f2430d199c79752d89995fdff2a50acb379/experiments) by @loglapa. The retired rule 2729 reduced four-second ascent mean absolute error by 22.29 mm against recent speed, with high leverage from three cases on March 19. A comparison in that program changes the tag used for both the four gaps and the intervening rows. Deletion, loss and depth-path checks exist. This asks only what the two recorded versions of each matched series could do to the gain in isolation. It cannot separate propagation from clock, labeling, source errors or other variation. All dates and the leading result have been seen.
+
+## Freeze
+
+1. Reproduce the parent's exact 68 rows, held dates 078, 090, 091 (3, 41, 24), inputs, signed adjustment, clipped forecast and per-date and balanced gains within 0.01 mm. Stop on mismatch. Same S19A and S06 v2, same verified hashes, no raw cases shared.
+2. For each distinct matched pair used as current or reference use either its A or its B log(last gap / penultimate gap). One choice per pair across all roles and folds. No interpolation or interior timestamp errors. Fix B's context weight, cutoffs, labels, links, speed and depth windows. Include even choices based on future outcomes as a worst case. Compare all-B, all-A gaps only, A context only and both A as diagnostics. Never deploy an adversarial assignment as a forecast.
+3. Primary question — can the gain against the original speed comparator fall to zero or below when refitting the original rule under each assignment? Predict that it remains positive. A feasible counterexample falsifies. A conservative lower bound above zero suffices to exclude that explanation in this class. Otherwise unresolved. Secondary practical yardstick is half the published gain (11.145 mm). Also report the equal mean of 090 and 091 under the original three trained folds and each date separately. No new refit using fewer dates. No new discovery or significance test.
+4. Compute exact frozen-slope extrema of mean gain by two-state tree optimization. Assert a forest with no repeated current, with each pair confined to its date. For refitting, for each held date bound the training ratio by optimizing weighted cross-product minus trial slope times weighted sum of squares over the training forest, using positive minimum denominator. Outer bounds may relax choices between folds. For each held date optimize the gain over its own forest at endpoints of the fitted slope range and every intervening slope putting a fitted case at zero or at its target. Between knots each assignment has affine gain. Give bounds in mm with a numerical guard. If forest or denominator conditions fail, stop. Always show whether a bound is attainable or merely conservative.
+5. Check tiny shared-reference forests against full enumeration, including a case where inconsistent row choices would widen the limits, known identical inputs and reversal of the tag coding. Refit at witnesses from frozen extrema and coherent sets of training and test choices giving each single-date extremum. Compare original slopes and predictions to the parent's independent vector fit. No extra search, clock changes, threshold changes or retuning.
+
+## What could this study detect?
+
+Deterministic sensitivity over a finite set. Require numerical checks to 0.0001 mm or better in the score and leave a 0.0001 mm cushion before decisions. A bound excluding zero will not rescue the forecast from date dependence or show that timing adds value above joint movement and shared activity. Three reused dates cannot validate that claim. Preserve negative and unresolved outcomes in the fork.
