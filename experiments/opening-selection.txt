@@ -1,0 +1,61 @@
+typed 1323 records 57 eligible 1121
+observed 82 units 14 1+1+3 69 explicit sides 12
+observed 30 units 10 1+1+3 25 explicit sides 3
+quantiles .025/.50/.975, missing rebuilt then fixed
+BLOCK 60 0 377027
+all n movable 82 82 slope 0.658848 rebuilt 0.088462/0.324214/0.549579 at_least 1 rank 0.001000 missing 0 0
+ fixed 0.106281/0.326547/0.551554 reselected-minus-fixed -0.138986/-0.005864/0.132091
+ pairs 74.000000/79.000000/85.000000 retained 69.000000/74.000000/78.000000
+early n movable 30 30 slope 0.525037 rebuilt -0.185763/0.233887/0.635783 at_least 152 rank 0.076500 missing 0 0
+ fixed -0.145887/0.251291/0.647519 reselected-minus-fixed -0.273389/-0.022772/0.235233
+ pairs 27.000000/31.000000/35.000000 retained 23.000000/27.000000/29.000000
+S04 n movable 26 26 slope 0.874728 rebuilt 0.173256/0.579151/0.901997 at_least 79 rank 0.040000 missing 0 0
+ fixed 0.124283/0.505062/0.860644 reselected-minus-fixed -0.154158/0.050716/0.316568
+ pairs 21.000000/24.000000/27.000000 retained 21.000000/24.000000/26.000000
+S62R n movable 56 56 slope 0.449113 rebuilt -0.129945/0.162018/0.458501 at_least 59 rank 0.030000 missing 0 0
+ fixed -0.079616/0.199479/0.492817 reselected-minus-fixed -0.204837/-0.035955/0.132713
+ pairs 50.000000/55.000000/59.000000 retained 46.000000/50.000000/54.000000
+omit CETI22-027 n movable 65 65 slope 0.650971 rebuilt 0.087195/0.341816/0.580304 at_least 8 rank 0.004500 missing 0 0
+omit CETI23-037 n movable 79 79 slope 0.653404 rebuilt 0.089226/0.323446/0.545079 at_least 4 rank 0.002500 missing 0 0
+omit CETI23-131 n movable 82 82 slope 0.658848 rebuilt 0.089540/0.324765/0.549579 at_least 1 rank 0.001000 missing 0 0
+omit CETI23-181 n movable 80 80 slope 0.657312 rebuilt 0.095132/0.332384/0.558280 at_least 2 rank 0.001500 missing 0 0
+omit CETI23-184 n movable 81 81 slope 0.650754 rebuilt 0.096132/0.329831/0.549034 at_least 1 rank 0.001000 missing 0 0
+omit CETI23-190 n movable 81 81 slope 0.659241 rebuilt 0.088401/0.324290/0.549481 at_least 1 rank 0.001000 missing 0 0
+omit CETI23-203 n movable 69 69 slope 0.668409 rebuilt 0.063091/0.319482/0.560955 at_least 3 rank 0.002000 missing 0 0
+omit CETI23-213 n movable 80 80 slope 0.669397 rebuilt 0.092673/0.333330/0.562042 at_least 1 rank 0.001000 missing 0 0
+omit CETI23-222 n movable 79 79 slope 0.664092 rebuilt 0.089582/0.327285/0.553355 at_least 1 rank 0.001000 missing 0 0
+omit CETI23-223 n movable 77 77 slope 0.702118 rebuilt 0.090123/0.334011/0.560890 at_least 0 rank 0.000500 missing 0 0
+omit CETI23-224 n movable 78 78 slope 0.668783 rebuilt 0.093641/0.334230/0.562968 at_least 1 rank 0.001000 missing 0 0
+omit CETI23-225 n movable 81 81 slope 0.719512 rebuilt 0.132525/0.363928/0.579999 at_least 1 rank 0.001000 missing 0 0
+omit CETI23-239 n movable 78 78 slope 0.654705 rebuilt 0.093658/0.342727/0.565908 at_least 6 rank 0.003500 missing 0 0
+omit sw140a n movable 71 71 slope 0.659945 rebuilt 0.097885/0.337709/0.565816 at_least 3 rank 0.002000 missing 0 0
+omit sw140b n movable 67 67 slope 0.448823 rebuilt -0.133014/0.144838/0.425530 at_least 32 rank 0.016500 missing 0 0
+omit sw143a n movable 82 82 slope 0.658848 rebuilt 0.090728/0.326926/0.549824 at_least 1 rank 0.001000 missing 0 0
+BLOCK 60 30 377028
+all n movable 82 81 slope 0.658848 rebuilt 0.215612/0.413780/0.618751 at_least 18 rank 0.009500 missing 0 0
+ fixed 0.279884/0.475034/0.665627 reselected-minus-fixed -0.171427/-0.063267/0.051169
+ pairs 72.000000/78.000000/83.000000 retained 68.000000/73.000000/78.000000
+early n movable 30 30 slope 0.525037 rebuilt -0.223134/0.154876/0.569520 at_least 88 rank 0.044500 missing 0 0
+ fixed -0.154415/0.228840/0.634352 reselected-minus-fixed -0.325882/-0.074448/0.209817
+ pairs 26.000000/30.000000/33.000000 retained 23.000000/26.000000/29.000000
+S04 n movable 26 25 slope 0.874728 rebuilt 0.438413/0.694905/0.971903 at_least 244 rank 0.122500 missing 0 0
+ fixed 0.496802/0.720757/0.967747 reselected-minus-fixed -0.162524/-0.002578/0.107279
+ pairs 22.000000/25.000000/26.000000 retained 22.000000/24.000000/26.000000
+S62R n movable 56 56 slope 0.449113 rebuilt -0.126154/0.171838/0.463763 at_least 69 rank 0.035000 missing 0 0
+ fixed -0.032696/0.258515/0.541048 reselected-minus-fixed -0.268472/-0.091906/0.095348
+ pairs 49.000000/54.000000/58.000000 retained 45.000000/49.000000/53.000000
+BLOCK 15 0 377029
+all n movable 82 81 slope 0.658848 rebuilt 0.541800/0.691314/0.832769 at_least 1318 rank 0.659500 missing 0 0
+ fixed 0.538786/0.674904/0.804269 reselected-minus-fixed -0.063183/0.015708/0.098867
+ pairs 74.000000/79.000000/83.000000 retained 71.000000/75.000000/79.000000
+early n movable 30 30 slope 0.525037 rebuilt 0.362945/0.647892/0.920569 at_least 1561 rank 0.781000 missing 0 0
+ fixed 0.336529/0.604354/0.891311 reselected-minus-fixed -0.095639/-0.000320/0.260166
+ pairs 26.000000/29.000000/32.000000 retained 24.000000/27.000000/29.000000
+S04 n movable 26 25 slope 0.874728 rebuilt 0.717690/0.912040/1.025314 at_least 1240 rank 0.620500 missing 0 0
+ fixed 0.726546/0.904661/1.022661 reselected-minus-fixed -0.025584/0.000127/0.073025
+ pairs 23.000000/25.000000/26.000000 retained 23.000000/25.000000/26.000000
+S62R n movable 56 56 slope 0.449113 rebuilt 0.298771/0.507772/0.740240 at_least 1384 rank 0.692500 missing 0 0
+ fixed 0.290532/0.481585/0.694460 reselected-minus-fixed -0.117181/0.026064/0.160190
+ pairs 49.000000/54.000000/58.000000 retained 47.000000/51.000000/54.000000
+observed and first five draws of each rule agree with parent and scalar checks
+observed clears all local controls by .05 with sufficient mobility False
