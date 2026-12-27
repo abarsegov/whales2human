@@ -1,0 +1,9 @@
+eligible 3553 6728 5514 12417 24016 minimum_favorable 1368
+disjoint quota 2596 3091 1568 1304 1430
+verified_witness True trial 1 quota_missing 0 0 0 0 0
+removed_advantage 1430 left 22586 hits 13053 low_hits 13115 rates 0.577924 0.580669
+labels 13448 largest_group 20 sha256 42d36627ad4c7cbc2e3a551e77bb21433e5f8a2a5d81e0fb3461b25d5497df15
+overlap quota 2635 2657 1699 2221 2494
+verified_witness True trial 0 quota_missing 0 0 0 0 0
+removed_advantage 2368 left 21522 hits 12112 low_hits 13112 rates 0.562773 0.609237
+labels 12704 largest_group 22 sha256 7900692ea001f6ef5c79924511bc64a2e9e589da0e3272a3026c23c25ee391cf

@@ -286,6 +286,116 @@ def forecast(t):
     print("Fair coin, planted hit, fractional deletions and history checks pass.")
 
 
+def partition(t, files, ij, cls, benefit, quota, trial):
+    # All affected edges are counted on each union, including induced ties.
+    orders = [(0, 1, 4, 2, 3), (4, 0, 1, 2, 3), (0, 4, 1, 3, 2), (0, 1, 2, 4, 3)]
+    precedence = np.argsort(orders[trial % 4])
+    i, j = ij
+    degree = np.bincount(np.r_[i, j])
+    priority = [0, 1, -1][(trial//4) % 3] * (degree[i]+degree[j])
+    ties = np.random.default_rng(40204 + trial).random(len(i))
+    order = np.lexsort((ties, priority, -benefit, precedence[cls]))
+    edges = defaultdict(dict)
+    for a, b, k, g in zip(i.tolist(), j.tolist(), cls.tolist(), benefit.tolist()):
+        edges[a][b] = edges[b][a] = k if g >= 0 else -1
+    remaining = quota.tolist()
+    root = list(range(len(t.h)))
+    members = [[k] for k in root]
+    sources = [{file} for file in files]
+    hours = t.h.tolist()
+    for e in order.tolist():
+        if remaining[cls[e]] == 0 or benefit[e] < 0:
+            continue
+        a, b = root[i[e]], root[j[e]]
+        if a == b or not sources[a].isdisjoint(sources[b]):
+            continue
+        group = members[a]+members[b]
+        if max(map(hours.__getitem__, group)) - min(map(hours.__getitem__, group)) >= 120:
+            continue
+        cross = [edges[v][w] for v in members[a] for w in members[b] if w in edges[v]]
+        if -1 in cross:
+            continue
+        after = [r-cross.count(k) for k, r in enumerate(remaining)]
+        if min(after) < 0:
+            continue
+        remaining = after
+        for v in members[b]:
+            root[v] = a
+        members[a] = group
+        members[b] = []
+        sources[a].update(sources[b])
+        sources[b].clear()
+    return np.array(root), np.array(remaining)
+
+
+def recount(t, files, med, labels):
+    # Recreate the eligible graph within each label without the original edges.
+    by = defaultdict(list)
+    for k, lab in enumerate(labels):
+        by[lab].append(k)
+    counts = np.zeros(5, int)
+    saved = 0
+    for ids in by.values():
+        assert len(set(files[k] for k in ids)) == len(ids)
+        assert len(set(t.rec[k] for k in ids)) == 1
+        assert max(t.h[ids]) - min(t.h[ids]) < 120
+        for a, b in itertools.combinations(sorted(ids, key=t.h.__getitem__), 2):
+            if np.isfinite(med[a]) and t.h[a]+.5 <= t.h[b] < t.h[a]+3.1:
+                gap = abs(t.sp[a]-t.sp[b])
+                k = sum(gap > e for e in EDGES)
+                counts[k] += 1
+                if k == 4 and t.pace[a] > med[a]:
+                    saved += 1 if t.pace[b] > med[a] else -1
+    return counts, saved
+
+
+def graph(t, path):
+    with gzip.open(path, "rt", encoding="utf8") as stream:
+        files = [r["file"] for r in csv.DictReader(stream)]
+    med, _ = history(t)
+
+    def eligible(pair):
+        return subset(pair, np.isfinite(med[pair[0]]))
+
+    ij = i, j = eligible(t.near)
+    cls = t.cls(ij)
+    near = np.bincount(cls)
+    far = t.hist(eligible(t.window(120, 720))).sum(0)
+    wide = cls == 4
+    first, second = t.pace[i] > med[i], t.pace[j] > med[i]
+    correct = (first == second).astype(int)
+    base = (~second).astype(int)
+    benefit = (correct - base) * wide
+    required = benefit.sum()
+    print("eligible", *near, "minimum_favorable", required)
+    for key, ref in zip(REFS, t.refs):
+        _, q = fractions(near, far, t.hist(eligible(ref)).sum(0))
+        quota = np.floor(near*q).astype(int)
+        print(key, "quota", *quota)
+        best = None
+        for trial in range(24):
+            labels, remaining = partition(t, files, ij, cls, benefit, quota, trial)
+            same = labels[i] == labels[j]
+            gain_removed = benefit[same].sum()
+            assert np.array_equal(np.bincount(cls[same], minlength=5), quota-remaining)
+            assert np.all(benefit[same] >= 0)
+            deficit = int(remaining.sum()) + max(0, required - gain_removed)
+            if best is None or deficit < best[0]:
+                best = (deficit, trial, labels, remaining, gain_removed)
+            if deficit == 0:
+                break
+        deficit, trial, labels, remaining, removed = best
+        counts, saved = recount(t, files, med, labels)
+        assert np.array_equal(counts, quota-remaining) and saved == removed
+        keep = wide & (labels[i] != labels[j])
+        assert (correct[keep]-base[keep]).sum() == required-removed
+        digest = hashlib.sha256(labels.astype("<i8").tobytes()).hexdigest()
+        print("verified_witness", bool(deficit == 0), "trial", trial, "quota_missing", *remaining)
+        print("removed_advantage", removed, "left", keep.sum(), "hits", correct[keep].sum(),
+              "low_hits", base[keep].sum(), "rates", f([correct[keep].mean(), base[keep].mean()]))
+        print("labels", len(set(labels)), "largest_group", np.bincount(labels).max(), "sha256", digest)
+
+
 if __name__ == "__main__":
     mode, path = sys.argv[1:]
     t = Trains(Path(path))
@@ -295,5 +405,7 @@ if __name__ == "__main__":
         limits(t)
     elif mode == "forecast":
         forecast(t)
+    elif mode == "graph":
+        graph(t, Path(path))
     else:
-        raise SystemExit("expected anchor, limits or forecast")
+        raise SystemExit("expected anchor, limits, forecast or graph")
