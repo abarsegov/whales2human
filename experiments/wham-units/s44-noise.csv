@@ -1,0 +1,9 @@
+receiver,arm,peaks,nonempty_views,prefix_draws,transfer_draws
+A,H-C,4,4,0,0
+A,H-S,4,4,0,0
+A,A-U,0,0,0,0
+A,H-Z,4,4,0,0
+P,H-C,4,4,0,0
+P,H-S,4,4,0,0
+P,A-U,0,0,0,0
+P,H-Z,4,4,0,0
