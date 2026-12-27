@@ -1,0 +1,15 @@
+134 cues, 314 local and 2134 full contrasts. Two exact solvers.
+segment pool involved edges primary_ceil_ms fits10 stress_ceil_ms fits10
+078 local 3 3 0.000 yes 0.000 yes
+078 full 3 3 0.000 yes 0.000 yes
+  directions fitting separately: 1 of 1
+090 local 64 121 6.658 yes 0.000 yes
+090 full 64 1521 8.026 yes 0.000 yes
+  directions fitting separately: 2 of 2
+091-late local 45 114 0.000 yes 0.000 yes
+091-late full 45 484 0.000 yes 0.000 yes
+  directions fitting separately: 2 of 2
+119 local 19 76 4.017 yes 0.000 yes
+119 full 22 126 14.044 no 0.000 yes
+  directions fitting separately: 1 of 2
+  single deletions restoring fit: 2 of 22

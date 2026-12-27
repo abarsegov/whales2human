@@ -1,0 +1,11 @@
+exact drift at 50 ppm feasible
+drift exceeds limit infeasible
+one side alone feasible
+one side alone feasible
+same middle mark infeasible
+boundary equality feasible
+one rate alone feasible
+one rate alone feasible
+disconnected opposite slopes infeasible
+no edges feasible
+Both exact implementations agree, chain minimum 11.000 ms

@@ -1,0 +1,18 @@
+segment filter involved edges primary_ceil_ms fits10 stress_ceil_ms fits10
+An empty graph has no information. Its constraint is vacuously feasible.
+078 interval 3 3 0.000 yes 0.000 yes
+078 starts 0 0 0.000 yes 0.000 yes
+078 both 0 0 0.000 yes 0.000 yes
+078 both+pulse 0 0 0.000 yes 0.000 yes
+090 interval 62 1459 1.907 yes 0.000 yes
+090 starts 0 0 0.000 yes 0.000 yes
+090 both 0 0 0.000 yes 0.000 yes
+090 both+pulse 0 0 0.000 yes 0.000 yes
+091-late interval 45 484 0.000 yes 0.000 yes
+091-late starts 24 133 0.000 yes 0.000 yes
+091-late both 24 133 0.000 yes 0.000 yes
+091-late both+pulse 0 0 0.000 yes 0.000 yes
+119 interval 21 120 8.437 yes 0.000 yes
+119 starts 3 3 0.000 yes 0.000 yes
+119 both 3 3 0.000 yes 0.000 yes
+119 both+pulse 0 0 0.000 yes 0.000 yes
