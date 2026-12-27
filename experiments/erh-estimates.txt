@@ -1,0 +1,17 @@
+expected direct checks passed. pp and refitted 95%
+O zero +36.975003 +29.606294 +43.201505
+E zero +2.863090 -1.675286 +6.843275
+OE O +0.472665 -1.001517 +1.634049
+OC O -0.358016 -1.803010 +0.671456
+OCE OE -0.402446 -1.369400 +0.241060
+OCE vs OE by test set +0.207161 -0.542157 -0.337523 -0.846825 -0.444375
+delete one train day, one test day -0.458995 -0.356180 -0.532980 -0.284864
+pooled direct checks passed. pp and refitted 95%
+O zero +36.975003 +29.606294 +43.201505
+E zero +3.743742 -3.852731 +10.480008
+OE O +0.393204 -2.309267 +2.495403
+OC O -0.358016 -1.803010 +0.671456
+OCE OE -0.246454 -0.889009 +0.102608
+OCE vs OE by test set -0.029370 -0.338844 -0.127781 -0.413052 -0.327277
+delete one train day, one test day -0.290154 -0.209136 -0.298283 -0.177725
+primary gate False

@@ -1,0 +1,11 @@
+one draw, held rows and gain_pp
+19194 3.994700
+19438 3.008339
+set links minutes recordings days expanded_links single_option_minutes
+adeon-2018-2020 22907 10416 832 94 255892 422
+northeast-2022 1684 1244 216 75 7283 223
+escarpment-2017 15083 6528 280 27 269612 136
+adeon-other 1170 886 107 36 6987 129
+northeast-2023 1371 1074 208 57 4647 235
+northeast-2024 701 619 139 41 1997 206
+gulf 1113 856 127 34 5677 145
