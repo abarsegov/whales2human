@@ -125,3 +125,106 @@ def inventory():
 
 if __name__ == "__main__" and sys.argv[1] == "links":
     inventory()
+
+
+def select(batches, angle, kind):
+    pieces = []
+    for b in batches:
+        k = abs(b[angle]) >= F.APART
+        d = {key: b[key][k] for key in ("name", "day", "rec", "whale", "minute", "own", "y")}
+        d["another"] = b["other"][k].copy()
+        if kind == "side":
+            d["another"] *= np.cos(np.radians(b[angle][k]))
+        _, ix, nn = np.unique(np.stack([d["whale"], d["minute"]], axis=1),
+                              axis=0, return_inverse=True, return_counts=True)
+        d["share"] = 1 / nn[ix]
+        pieces.append(d)
+    return {key: np.concatenate([d[key] for d in pieces]) for key in pieces[0]}
+
+
+def estimates(x):
+    return 100 * (x[..., [0, 2]] - x[..., [1, 3]]) / x[..., [0]]
+
+
+def fit_line(tr, te):
+    w0, w = F.weights(tr), F.weights(te)
+    columns = [te["y"]**2]
+    for rule in ("another whale", "its own", F.BOTH):
+        beta = F.fit(tr, rule, w0)
+        columns.append((te["y"] - F.design(te, rule) @ beta)**2)
+    sites, idx = np.unique(te["day"], return_inverse=True)
+    sums = np.stack([np.bincount(idx, w*x) for x in columns], axis=1)
+    return sites, sums
+
+
+def draws(a):
+    r = np.random.default_rng(0).integers(len(a), size=(4000, len(a)))
+    return estimates(a[r].sum(1))
+
+
+def fmt(arr):
+    return " ".join(f"{x:+.6f}" for x in np.ravel(arr))
+
+
+def interval(bs):
+    return np.percentile(bs, [2.5, 97.5], axis=0)
+
+
+def aligned(a, b):
+    days = np.union1d(a[0], b[0])
+    def fill(pair):
+        x = np.zeros((len(days), 4))
+        x[np.searchsorted(days, pair[0])] = pair[1]
+        return x
+    return days, fill(a), fill(b)
+
+
+def linear():
+    import re
+    ref = (F.HERE / "strict.txt").read_text().splitlines()
+    print("scores in points: partner over zero, then increment over own")
+    for kind in KINDS:
+        dev = [pairs(DEV, kind)]
+        test = [pairs(n, kind) for n in TEST]
+        for d in [*dev, *test]:
+            for o in (0, 90, 180, 270):
+                np.testing.assert_equal(d["C" + str(o)], d["C"])
+        results = {}
+        print(kind, "rule train test dates changedTestLinks vs native, scores and 95% bounds")
+        for angle in ("native", "A", "C", "A0", "A90", "A180", "A270", "C0", "C90", "C180", "C270"):
+            tr, te = select(dev, angle, kind), select(test, angle, kind)
+            if angle == "native":
+                for names, table in [([DEV], tr), (TEST, te)]:
+                    raw = S.cases(kind, names)
+                    for key in ("rec", "day", "minute", "whale", "name"):
+                        np.testing.assert_equal(raw[key], table[key])
+                    for key in ("own", "y", "another", "share"):
+                        np.testing.assert_allclose(raw[key], table[key], atol=1e-10, rtol=0)
+            days, vals = fit_line(tr, te)
+            results[angle] = (days, vals)
+            point = estimates(vals.sum(0))
+            band = interval(draws(vals))
+            diff = sum(np.sum((abs(t[angle]) >= 15) != (abs(t["native"]) >= 15)) for t in test)
+            print(angle, len(tr["y"]), len(te["y"]), len(days), diff, fmt(point), fmt(band.T))
+            if angle == "native":
+                for i in range(2):
+                    line = ref[ref.index(kind.upper()) + 5 + i]
+                    actual = [f"{x:+.1f}" for x in [point[i], *band[:, i]]]
+                    assert actual == re.findall(r"[+-]\d+\.\d+", line), (actual, line)
+                    assert f'{len(te["y"])} forecasts, {len(days)} days' in line
+            if angle.startswith("C"):
+                np.testing.assert_array_equal(vals, results["C"][1])
+        days, a, b = aligned(results["native"], results["C"])
+        print("site-day native then circular denominator partnerError ownError combinedError")
+        for day, x, y in zip(days, a, b):
+            print(day, fmt(x), fmt(y))
+        perturbed = estimates(b.sum(0)) - estimates(a.sum(0))
+        loo = estimates(b.sum(0)-b) - estimates(a.sum(0)-a)
+        print(kind, "delta", fmt(perturbed), "paired 95", fmt(interval(draws(b)-draws(a)).T))
+        print("date deletion range", fmt(loo.min(0)), fmt(loo.max(0)))
+        sign = lambda x: np.sign(interval(draws(x))).sum(0)
+        print("flagged", *((abs(perturbed) >= 1) | (sign(a) != sign(b))))
+
+
+if __name__ == "__main__" and sys.argv[1] == "linear":
+    linear()
