@@ -1,0 +1,6 @@
+selected tags 14 blocks 13 raw rows 3043 overlong REC rows excluded 108 zero barriers kept 11
+linked cross-tag pairs among selected rows 0 issued anchors touched 0
+issued first both outsider 7 6 4 1
+blocks with both 1 counts descending [4] outsider blocks outside 2 March 0
+necessary support conditions met False
+independent primary key, follow length and outsider checks passed

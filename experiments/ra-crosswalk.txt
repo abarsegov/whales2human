@@ -1,0 +1,11 @@
+exact REC identifiers S19A / S01 / shared 233 219 214
+S01 pooled no cuts issued first both outsider 15 14 9 5
+S19A primary issued first both outsider 7 6 4 1
+all clicks within 2 ms
+S19A rows matched / ambiguous / no candidate 2738 0 1195
+primary anchor rows both mapped / also issued in S01 1 1
+primary resolved windows, all four mapped / same label pattern / identical S01 issued and resolved sequence 0 0 0
+onset alone within 2 ms
+S19A rows matched / ambiguous / no candidate 2780 8 1145
+primary anchor rows both mapped / also issued in S01 1 1
+primary resolved windows, all four mapped / same label pattern / identical S01 issued and resolved sequence 0 0 0
