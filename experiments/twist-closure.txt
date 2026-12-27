@@ -1,0 +1,5 @@
+pulse fractions 1.00000000 -0.50109890 0.25128205 cost_g 0.00698129 rate_limit_deg_s 6.250159
+pulse fractions 1.00000000 -0.51125319 0.23433194 cost_g 0.00698129 rate_limit_deg_s 6.250159
+unbalanced velocity error 0.00821550 m/s
+turns deg 5.0 4.0 3.0 6.0
+PASS signs, hand and varying weight, independent polynomials, unbalanced and weak-flank failures
