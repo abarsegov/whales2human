@@ -1,0 +1,27 @@
+trains {'input': 2930, 'RC': 2182, 'BUZZ': 694, 'empty': 43, 'duplicates': 11}
+Switch columns constant twice monotone twice_moving. S early, O opposite, ? indeterminate
+182 comparable 3 lost 0
+182 bracketed 3 additional uses of shared brackets 0
+switch 42681 gap_s 89.200 time_fraction 0.40033 S S?O S?O S?O
+switch 46702 gap_s 142.300 time_fraction 0.95204 S S S S
+observed_early gain_deg -10.00000 -10.00000 both 0 forced_same 3 zero_possible 0
+observed_issue gain_deg +3.33333 +3.33333 both 0 forced_same 1 zero_possible 0
+constant gain_deg -10.00000 -10.00000 both 0 forced_same 3 zero_possible 0
+twice gain_deg -10.00000 -3.33333 both 1 forced_same 2 zero_possible 1
+monotone gain_deg -10.00000 -3.33333 both 1 forced_same 2 zero_possible 1
+twice_moving gain_deg -10.00000 -3.33333 both 1 forced_same 2 zero_possible 1
+186 comparable 9 lost 0
+186 bracketed 9 additional uses of shared brackets 4
+switch 61572 gap_s 58.600 time_fraction 0.54578 S S S S
+switch 62261 gap_s 57.000 time_fraction 0.30698 S S S S
+observed_early gain_deg -1.11111 -1.11111 both 0 forced_same 9 zero_possible 0
+observed_issue gain_deg +3.33333 +3.33333 both 0 forced_same 7 zero_possible 0
+constant gain_deg -1.11111 -1.11111 both 0 forced_same 9 zero_possible 0
+twice gain_deg -1.11111 -1.11111 both 0 forced_same 9 zero_possible 0
+monotone gain_deg -1.11111 -1.11111 both 0 forced_same 9 zero_possible 0
+twice_moving gain_deg -1.11111 -1.11111 both 0 forced_same 9 zero_possible 0
+bracketed switches 4
+constant switch patterns {'S': 4}
+twice switch patterns {'S?O': 1, 'S': 3}
+monotone switch patterns {'S?O': 1, 'S': 3}
+twice_moving switch patterns {'S?O': 1, 'S': 3}
