@@ -1,0 +1,4 @@
+exhaustive anchored words n=2..7 5460
+ordered four-gap assignments 614656
+sharp opposed corrections independent 12 quartet 16
+PASS unbiasedness, variances, cost extrema and both directed switch counts
