@@ -1,0 +1,14 @@
+outcome fit/score H_MSE N_MSE saving_pct
+real DD 2992.7340576 2943.5711581 +1.642742
+real DF 2728.1031410 2627.8806046 +3.673708
+real FD 2564.0026803 2458.9719317 +4.096359
+real FF 2209.3124450 1946.3356481 +11.903106
+real train_at_D_F +2.453617 +8.229398 score_at_D_F +2.030966 +7.806747
+real total training scoring interaction +10.260364 +5.341507 +4.918856 +5.775781
+earlier DD 8.7351573 8.0702764 +7.611550
+earlier DF 12.1566917 10.6090955 +12.730406
+earlier FD 14.7722564 14.0855770 +4.648439
+earlier FF 20.6514823 18.0552054 +12.571867
+earlier train_at_D_F -2.963111 -0.158538 score_at_D_F +5.118856 +7.923428
+earlier total training scoring interaction +4.960317 -1.560824 +6.521142 +2.804572
+DN-02 matched choices and DN-03 earlier example reproduced
