@@ -67,4 +67,6 @@ Shown without a vote: `after`, all of it named in the program: speeds of 1.5, 2.
 
 ## Outcome on new whales, 23:44 UTC on 26 December 2026: TOO FEW, not scored
 
-With [the new whales of @lemonleks](https://github.com/lemonleks/whales2human/blob/79931bd84a9/experiments/whale-distances/new/README.md), `distances-new.csv` with SHA-256 `d13dade8d0d6`. 14 whales on 13 new dates, and no pair up to 1.5 hours apart ([count](new-count.txt), [score](new-score.txt)). Needed were stretches worth 12. Which way they swam was not looked at.
+With [the new whales of @lemonleks](https://github.com/lemonleks/whales2human/blob/79931bd84a9/experiments/whale-distances/new/README.md), `distances-new.csv` with SHA-256 `d13dade8d0d6`. 14 whales on 13 new dates, and no two in different recordings 12 to 90 minutes apart ([count](new-count.txt), [score](new-score.txt)). Needed were stretches worth 12. Which way they swam was not looked at.
+
+**Changed on 27 December 2026, after this and before any other new whale:** if whales heard together are too few, stretches worth less than 12, the program says nothing about "less than half". Before, it would have compared with zero. In `same_way.py` test 1 no longer waits for whales hours apart. @lemonleks [found both](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8106636768). The scores of the known whales are the same.

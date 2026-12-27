@@ -129,7 +129,8 @@ def main(what, table, pool=None, known=None):
             return print("TOO FEW, not scored")
         m, lo = S.tell("other whales, 0.2 to 1.5 hours apart", other)
         S.tell("whales heard together", P)
-        half = against_half(other, P)
+        together = S.answer(*S.parts(P, S.stretches(P)), 10)[3] if len(P) > 1 else 0
+        half = against_half(other, P) if together >= ENOUGH else (np.nan,) * 3                       # with too few heard together nothing is said about half
         s, none = S.strangers(other, everyone)
         p = float(np.mean(s >= num.sum() / den.sum()))
         print(f"  strangers {s.mean():+.2f}, as high as the real pairs in {p:.2%}, {none} pairs without one\n  less half of the likeness of whales heard together {half[0]:+.2f} ({half[1]:+.2f} to {half[2]:+.2f})")
