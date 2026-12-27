@@ -1,0 +1,25 @@
+50 four-date pruning / all-omissions fixtures matched
+scalar cs -200 matched 840
+scalar cs 0 matched 836
+scalar cs 200 matched 865
+scalar cs 50 matched 845
+anchor -200 840 137 61 5 5 0.131708 0.132459 0.134397 0.135112
+anchor 0 836 135 60 5 4 0.129746 0.131322 0.132191 0.130928
+anchor 200 865 139 64 8 6 0.128568 0.127789 0.129834 0.130199
+moving supported shifts by day 401 341 401 401
+supported common 341 rows 831 867
+unguarded beats B 180 checked beats B 38 checked beats both 38 survives 0
+survivors in cs none
+common worst margins -0.0032990376 to -0.0004805056
+retained daily points 2 2 3 1
+best per-date worst margin 0.0013140939 passes True
+adversarial witness cs 80 -179 114 178 days 119 078 090 091
+union 1030 intersection 674 constant current cue 524 constant checked decision 531 always update 0
+fixed supported shifts by day 401 256 401 401
+supported common 256 rows 674 674
+unguarded beats B 130 checked beats B 63 checked beats both 63 survives 2
+survivors in cs 104..105
+common worst margins -0.0035334849 to 0.0001713738
+retained daily points 1 1 1 2
+best per-date worst margin 0.0008756206 passes True
+adversarial witness cs 75 -200 114 178 days 119 078 090 091
