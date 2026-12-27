@@ -101,3 +101,53 @@ def estimate(rows):
 if __name__ == "__main__" and sys.argv[1] == "transitions":
     for corrected in (False, True):
         load(corrected, show=True)
+
+
+def flips(differences):
+    hist = Counter({0: 1})
+    for delta in differences:
+        output = Counter()
+        for s, n in hist.items():
+            output[s+delta] += n
+            output[s-delta] += n
+        hist = output
+    assert sum(hist.values()) == 2**len(differences)
+    assert all(n == hist[-key] for key, n in hist.items())
+    return hist
+
+
+def interval(x):
+    x = sorted(x)
+    assert len(x) == 20000
+    return f"[{x[250]:+.6f}, {x[-251]:+.6f}]"
+
+
+def uncertainty(data):
+    ag = groups(data)
+    rng = random.Random(3887)
+    m = len(ag)
+    a, b = [], []
+    for _ in range(20000):
+        pairs = rng.choices(ag, k=m)
+        a.append(50*sum(d for d, _ in pairs)/sum(n for _, n in pairs))
+        b.append(50*fsum(d/n for d, n in pairs)/m)
+    print("page weight", f"{estimate(data):+.6f}", interval(a))
+    print("owner weight", f"{50*fsum(d/n for d, n in ag)/m:+.6f}", interval(b))
+    deltas = [d for d, _ in ag]
+    print("owner positive zero negative", *(sum(flag for flag in item) for item in
+          ([d > 0 for d in deltas], [d == 0 for d in deltas], [d < 0 for d in deltas])))
+    observed = sum(deltas)
+    hist = flips(deltas)
+    print("reversals at least observed", sum(count for x, count in hist.items() if x >= observed),
+          "of", sum(hist.values()), "tied", hist[observed])
+    print("owner net half-votes", sorted(deltas))
+
+
+if __name__ == "__main__" and sys.argv[1] == "owners":
+    demo = [0, -3, -1, 2, 2, 0, 4, -2]
+    assert flips(demo) == Counter(sum(v*s for v, s in zip(demo, sign))
+                                  for sign in product((-1, 1), repeat=len(demo)))
+    print("brute force fixture passed, draws=20000 seed=3887 central=97.5%")
+    for mode in (False, True):
+        print("corrected" if mode else "first")
+        uncertainty(load(mode)[0])

@@ -1,0 +1,13 @@
+brute force fixture passed, draws=20000 seed=3887 central=97.5%
+first
+page weight +15.873016 [-2.325581, +30.952381]
+owner weight +6.520737 [-13.410138, +25.637481]
+owner positive zero negative 9 18 4
+reversals at least observed 131072000 of 2147483648 tied 79167488
+owner net half-votes [-2, -2, -2, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 4, 4, 8]
+corrected
+page weight +9.473684 [-6.976744, +20.338983]
+owner weight +2.168803 [-14.953704, +18.920940]
+owner positive zero negative 9 21 6
+reversals at least observed 8283750400 of 68719476736 tied 3516923904
+owner net half-votes [-4, -2, -2, -2, -2, -2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 4, 6, 6, 6]
