@@ -1,0 +1,11 @@
+kind season tracks valid changed_mid changed_bp changed_bn antipodal_bp bn ties wide original both lost gained changed_another sign_flips threshold_links
+side 2018-2019 1201 1181 7 7 4 0 0 0 0 1565 1565 0 0 7 7 0
+side 2017-2018 898 870 9 8 5 0 0 0 0 1914 1924 0 10 5 5 0
+side 2019-2020 763 748 12 13 10 0 0 0 0 1447 1429 18 0 15 15 0
+depth 2018-2019 1201 1108 8 8 5 0 0 0 0 1449 1449 0 0 0 0 0
+depth 2017-2018 898 793 9 9 6 0 0 0 0 1937 1947 0 10 0 0 0
+depth 2019-2020 763 692 11 12 9 0 0 0 0 1510 1492 18 0 0 0 0
+rate 2018-2019 1201 1108 8 8 5 0 0 0 0 1468 1468 0 0 0 0 0
+rate 2017-2018 898 793 9 9 6 0 0 0 0 1947 1957 0 10 0 0 0
+rate 2019-2020 763 692 11 12 9 0 0 0 0 1512 1494 18 0 0 0 0
+original columns, independent masks/directions/rosters and rotations passed
