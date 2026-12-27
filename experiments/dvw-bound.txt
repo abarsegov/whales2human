@@ -1,0 +1,35 @@
+repeat_history_plus_saving_pct 0.949449471 0.619530223 0.633325923 -2.22680028
+fewest_anywhere 14 max_savings_before_at_and_required 0.0136284424 0.0141787151 0.0137957007
+main available_test train_only changes_test train_only 127 30 11 1
+allowed count beneficial max_mse_reduction best_mse saving_pct
+observed 11 5 0.0000532770 0.6332726463 -2.2182007
+matched 127 49 0.0005262729 0.6327996504 -2.1418532
+anywhere 819 406 0.0425286039 0.5907973194 +4.6378534
+enumerated_subsets 2048
+group disagreements contribution_to_loss max_mse_reduction
+61 0 +0.0063991489 0.0000000000
+78 11 -0.0001032787 0.0000532770
+91 0 +0.0060303004 0.0000000000
+100 0 +0.0002394893 0.0000000000
+103 0 +0.0012300408 0.0000000000
+loss_survives_observed_oracle True
+all_observed_swapped_fixed_mse 0.6333483265
+refit 0.949449471 0.619530223 0.634960358 -2.49061863
+thin available_test train_only changes_test train_only 61 30 7 1
+allowed count beneficial max_mse_reduction best_mse saving_pct
+observed 7 3 0.0000524146 0.6332735087 -2.2183399
+matched 61 22 0.0002765931 0.6330493302 -2.1821547
+all_observed_swapped_fixed_mse 0.6333168834
+refit 0.949449471 0.619530223 0.635975991 -2.65455466
+wide available_test train_only changes_test train_only 121 29 7 1
+allowed count beneficial max_mse_reduction best_mse saving_pct
+observed 7 4 0.0000519331 0.6332739902 -2.2184176
+matched 121 48 0.0005042965 0.6328216267 -2.1454004
+all_observed_swapped_fixed_mse 0.6333160348
+refit 0.949449471 0.619530223 0.635667471 -2.60475569
+listed available_test train_only changes_test train_only 179 32 9 1
+allowed count beneficial max_mse_reduction best_mse saving_pct
+observed 9 5 0.0000532770 0.6332726463 -2.2182007
+matched 179 73 0.0051527188 0.6281732045 -1.3950864
+all_observed_swapped_fixed_mse 0.6333221556
+refit 0.949449471 0.619530223 0.634911391 -2.48271473
