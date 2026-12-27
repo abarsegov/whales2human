@@ -1,0 +1,8 @@
+199 directions 3 n recent history fixed 434 111 104892 105528
+182 directions 2 n recent history fixed 138 34 150804 148482
+186 directions 2 n recent history fixed 301 88 113433 113599
+244 directions 2 n recent history fixed 203 88 83728 84021
+255 directions 2 n recent history fixed 436 232 151892 152191
+259 directions 2 n recent history fixed 335 187 88273 88391
+date ceilings (%) free 0.76481042 capped 0.36748938
+all six history and fixed losses in millionths verified
