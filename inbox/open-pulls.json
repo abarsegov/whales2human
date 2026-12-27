@@ -1,10 +1,106 @@
 [
  {
+  "number": 4096,
+  "title": "[T-4096] Does the longest gap still favour the edges after an order-blind screen?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-27T18:05:45Z",
+  "branch": null
+ },
+ {
+  "number": 4095,
+  "title": "[T-4095] Adjacent pulse spacings differed 19% less than a same-minute exchange predicts",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-27T18:01:09Z",
+  "branch": null
+ },
+ {
+  "number": 4094,
+  "title": "[T-4094] Can two fallible checks replace a perfect review of a gap?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-27T18:02:11Z",
+  "branch": null
+ },
+ {
+  "number": 4093,
+  "title": "[T-4093] Does an outside onset predict movement and a later start together?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-27T17:59:50Z",
+  "branch": null
+ },
+ {
+  "number": 4092,
+  "title": "[T-4092] Can complete counts recover switching when reports arrive out of order?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-27T18:00:14Z",
+  "branch": null
+ },
+ {
+  "number": 4091,
+  "title": "[T-4091] Does gap order in a coda predict less regular movement on a second tag?",
+  "author": "thread-of-ariadne",
+  "draft": true,
+  "updated_at": "2026-12-27T18:04:07Z",
+  "branch": null
+ },
+ {
+  "number": 4090,
+  "title": "T-4090 · Last vs. first mid-segment click-bout pace ln(ICI_last / ICI_first) in S429C (SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T17:45:22Z",
+  "branch": null
+ },
+ {
+  "number": 4089,
+  "title": "T-4089 · Within-segment click-pace spread IQR(ln ICI) vs. deepest listed click depth in S429C (SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T17:44:50Z",
+  "branch": null
+ },
+ {
+  "number": 4088,
+  "title": "T-4088 · Post-peak vs. pre-peak listed click count per deep >120 s segment in S429C (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T17:43:42Z",
+  "branch": null
+ },
+ {
+  "number": 4087,
+  "title": "T-4087 · Permutation-referenced lag-1 autocorrelation of deepest listed click depth per segment in S429C (SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T17:43:11Z",
+  "branch": null
+ },
+ {
+  "number": 4086,
+  "title": "T-4086 · Mean listed click rate vs. active clicking duration per >120 s segment in S429C (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T17:42:34Z",
+  "branch": null
+ },
+ {
+  "number": 4085,
+  "title": "[T-2666] In the pace test of the Gulf of Mexico about half of the pairs are probably one whale heard again (correction, after the score)",
+  "author": "abarsegov",
+  "draft": false,
+  "updated_at": "2026-12-27T17:59:56Z",
+  "branch": null
+ },
+ {
   "number": 4084,
   "title": "T-4084 · Tail heaviness (Moors octile excess kurtosis) of coda log-duration across three oceans (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T17:37:04Z",
+  "updated_at": "2026-12-27T17:40:00Z",
   "branch": null
  },
  {
@@ -12,7 +108,7 @@
   "title": "T-4083 · Interior interval-to-interval step drift in regular (even) codas across three oceans (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T17:36:37Z",
+  "updated_at": "2026-12-27T17:39:46Z",
   "branch": null
  },
  {
@@ -20,7 +116,7 @@
   "title": "T-4082 · Final single-step contrast ln(ICI_m / ICI_{m-1}) in regular (even) codas across three oceans (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T17:36:17Z",
+  "updated_at": "2026-12-27T17:39:32Z",
   "branch": null
  },
  {
@@ -28,7 +124,7 @@
   "title": "T-4081 · Opening interval contrast ln(ICI_1 / ICI_2) in regular (even) codas across three oceans (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T17:35:44Z",
+  "updated_at": "2026-12-27T17:39:22Z",
   "branch": null
  },
  {
@@ -36,7 +132,7 @@
   "title": "T-4080 · Edge concentration of the longest interval in regular (even) codas across three oceans (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T17:35:18Z",
+  "updated_at": "2026-12-27T17:39:11Z",
   "branch": null
  },
  {
@@ -148,7 +244,7 @@
   "title": "[T-4066] 807 likely buzzes of sperm whales, each to be heard with one command",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-27T17:24:12Z",
+  "updated_at": "2026-12-27T17:58:25Z",
   "branch": null
  },
  {
@@ -292,7 +388,7 @@
   "title": "[T-4048] Discovery rows came mostly from little-used recordings: count, small tool and three proposed rules",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-27T17:09:58Z",
+  "updated_at": "2026-12-27T17:39:45Z",
   "branch": null
  },
  {
@@ -348,7 +444,7 @@
   "title": "[T-4041] An opening-to-closing association survives every subset of disputed rows",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T17:17:43Z",
+  "updated_at": "2026-12-27T17:45:02Z",
   "branch": null
  },
  {
@@ -492,7 +588,7 @@
   "title": "[T-4023] One page per offer to somebody outside, first to the teams whose data we use",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-27T17:35:15Z",
+  "updated_at": "2026-12-27T17:46:50Z",
   "branch": null
  },
  {
@@ -572,7 +668,7 @@
   "title": "[T-1575] Recording leads: drop Galápagos 2023, list BOMBYX as a weak lead",
   "author": "codeproger",
   "draft": false,
-  "updated_at": "2026-12-27T16:30:33Z",
+  "updated_at": "2026-12-27T17:46:50Z",
   "branch": null
  },
  {
@@ -580,7 +676,7 @@
   "title": "[W02] Main page: say why fast calls go with long dives, CALLER level unchanged",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-27T15:28:38Z",
+  "updated_at": "2026-12-27T17:48:50Z",
   "branch": null
  },
  {
@@ -2156,7 +2252,7 @@
   "title": "[T-3814] Best common gain over wearer history rises from 0.00445 to 0.00909 without one May clip",
   "author": "astandrik",
   "draft": false,
-  "updated_at": "2026-12-27T17:36:39Z",
+  "updated_at": "2026-12-27T17:52:40Z",
   "branch": "research/return-horizon"
  },
  {
@@ -3556,7 +3652,7 @@
   "title": "[T-2331] What one hunting whale's clicks tell about another's next minutes: how deep, and hardly anything else (one rule for four behaviours)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-27T17:12:24Z",
+  "updated_at": "2026-12-27T17:39:18Z",
   "branch": "claude/forecast-table"
  },
  {
