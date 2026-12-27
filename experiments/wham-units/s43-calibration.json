@@ -1,0 +1,29 @@
+{
+  "training": "d565c6c76ea98a4498d9d7729ec9371f414799d94187f09e907dd14aae599a7a",
+  "pairing": "f8ec4663cbeae1edbbcedfbd422f6002525ac692bb81fbca1a85d55f50621a43",
+  "fit": "7bc021267150edc0ead660805149b954fc42dff2aee50fbbb79cc17f5b5befb8",
+  "acoustic": "43105f0b87166514609b852f69e29f6b3b3d0bd8003c8fafd73b69f19fead541",
+  "examples": "e718faea044735f7126098a822f59e67d59badef57a60227a644b1a0b63d2a4a",
+  "weights": "bfe53a5fcf84394879263399dd7d2e72f2c1317529fdc534b80727a4e7f0e9b5",
+  "count": 5520,
+  "reg": 4203.707913753067,
+  "R": {
+    "roots": [
+      0.9769985234457955,
+      0.9619061455958247
+    ],
+    "gap": 0.015092377849970862,
+    "orientation": 0.006011913019165754,
+    "residual": 5.48370272183184e-16
+  },
+  "S": {
+    "roots": [
+      0.3318776721164685,
+      0.32333442668354345
+    ],
+    "gap": 0.008543245432925062,
+    "orientation": 0.03794750356299561,
+    "residual": 3.171743410806043e-15
+  },
+  "cpu": 5.25
+}

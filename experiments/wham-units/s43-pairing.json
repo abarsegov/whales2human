@@ -1,0 +1,129 @@
+{
+  "code": "9eb2b26a0ec5d5cb03a70398fd41fbfb75c62a3371de8c6df99d9cd863410c52",
+  "examples": "e718faea044735f7126098a822f59e67d59badef57a60227a644b1a0b63d2a4a",
+  "training": "d565c6c76ea98a4498d9d7729ec9371f414799d94187f09e907dd14aae599a7a",
+  "base": "b128e6c5ee1df3c372ed436bd6e6b553088582e180d8ccdaf4c1598f358083d5",
+  "rows": [
+    {
+      "draw": 0,
+      "A": "7ed232438f2bd64c6dc211ae3032105477a25d67922584d1965aa248d99563e2",
+      "F": "400efc4380034ee8e0cb24932d95322d81ab5ca83bd8b929b4f5a6c17ddac98f"
+    },
+    {
+      "draw": 1,
+      "A": "71afb86f2140658600ecc37e6ff9a4f5315b6ef87f8e78579ab362123779a339",
+      "F": "1564e37f5f775b6515f6ed8f272f0115798e7f1511c314651550ae98b6313c3d"
+    },
+    {
+      "draw": 2,
+      "A": "64fe2417b0d590b1bdf252c3a41df4b806a4f227fd45620f438c982a408a1165",
+      "F": "d7ca71cb2a1ccb3c78bf43c5cd3a347c03437ce4c74344eda1ffb83d2cd72e24"
+    },
+    {
+      "draw": 3,
+      "A": "ac73c62457bec40b0448a22bdf6f2ee160e6e1fd8fcbd9e111a8be5c38f8057f",
+      "F": "2105b71de567db43106728b393a62df461f91eb1c2e244cb3cab3b2fb425cac8"
+    },
+    {
+      "draw": 4,
+      "A": "7224acf820bca331b1fc831b27e504225cfda9ee174802691d508b82bf618db1",
+      "F": "aa9f0d8b25458c92bb990a1447646f36c70c590bbfc8728b3fc434c140e4772a"
+    },
+    {
+      "draw": 5,
+      "A": "b635dbe8bb9292108dc05a4f59276e121644c3339696994d95ac31dcd420916e",
+      "F": "8640d94a1feea0e0ddb840769e1d986560562355a7a1a5fcfa6dd1648d2ed0b3"
+    },
+    {
+      "draw": 6,
+      "A": "83f358c16e5392b9998ae0bbc3d5ab325fe727b4308bddbf654d7877ad30c70b",
+      "F": "1a3d5d5eb85a96b77c42019dc15b9a1f3ec2b32591da2fb448b888397cfdf752"
+    },
+    {
+      "draw": 7,
+      "A": "9690067c983a8b56981a64c46c33dc8ef4aa1732e5a2cee2c742eca24cd67a00",
+      "F": "7e4a0ea33ea007b039aa47bdeb5c4fbe186c74f623366ccad32a876339a43225"
+    },
+    {
+      "draw": 8,
+      "A": "6ada45d99fe6ef7dff54c0889f54197ab8f0928a56bdf83138d37d0123f2e060",
+      "F": "bba96979380f76f923fdef98d6cad2440e36eed3c4eeae90a297d11b2183424c"
+    },
+    {
+      "draw": 9,
+      "A": "71f03d3e2ad8831060b0056848644a2fadeabda05493f51f4482b1c210aaca09",
+      "F": "d4f0b65e806157f48883b53cb66afe5fa0353e91f4908d91691f8eaa8d03e267"
+    },
+    {
+      "draw": 10,
+      "A": "34c9b5132081c94d13dc124a2f69c85c90befee47293253ba55b4dd64e95c617",
+      "F": "3267361452e211075a60191ba517729275f8c6f93e2b94cb7d54600022ffbc40"
+    },
+    {
+      "draw": 11,
+      "A": "7eae5f8c3657f28d053cea1b93ebca0c702e29fb357be42f29498fe6f42d3505",
+      "F": "f0d881309ce720411608c3bf0d44d9e21ac8842e23027181337bcad9b4d710c5"
+    },
+    {
+      "draw": 12,
+      "A": "c5c71d24d9100bdf1a1982e34f4d2b0edbaf806673916ca7f661e17c6721dcb3",
+      "F": "6afc98fe3a13f72dfcad8c661d75c99211651d1b6b0185c77a6121c6ac8bdcfd"
+    },
+    {
+      "draw": 13,
+      "A": "b4acaf059841714161be43d975e7125f04d61fb947c9aa1cb7417e6f569edf2a",
+      "F": "39265208a42762fac00b21e22267dd11569d180ef5cf2e4cf9b16cea6776b800"
+    },
+    {
+      "draw": 14,
+      "A": "50a99bba0ee4336c6e5409657b0348732b8314e673b74de91a083b0c61153cb5",
+      "F": "c7198e77750ba485a56d2e549b12269005a7cb9f924ecb94d81d94aa455b3d45"
+    },
+    {
+      "draw": 15,
+      "A": "289b29a115ede460c9275c6aaeed486fba9131b6524be19310232764a4359109",
+      "F": "8ee1baa9828176fe88373928ea6014113d8cd6e4294f7d137b8211d84c51f0ba"
+    },
+    {
+      "draw": 16,
+      "A": "493614230f7634fc1eaa0bf252bb441cf585d7778559428f6817a50a9bc0de8d",
+      "F": "025305f9d2f4eacd4e9b172cd2bdc88098c7e1f283adc393d48f1d96cc52d614"
+    },
+    {
+      "draw": 17,
+      "A": "7ae059cf13d844ff0dcb29cc26243f5e1c8462d0d26322eac81ce9dc1f2572eb",
+      "F": "8fb70680ed1dcf6a9562e9ecd382705f5b454794ff2adc45d87b133d39a66e9b"
+    },
+    {
+      "draw": 18,
+      "A": "a0b52211fea9586f21dd07ccc311944de32b991476312b29189075c60e7a2d3e",
+      "F": "0d7578a9856cf05de55d7a43487fffd0f0a7177d42e65a2a06bd2402238a3d43"
+    },
+    {
+      "draw": 19,
+      "A": "2c09ce380762a08c2b0e7e8ec80f6bb2d61d5a1c96623558312ba1af21eb6e54",
+      "F": "f63144b449ddad5693416090acd9536ce45a82b345ac87d719287a1bb01f40f5"
+    },
+    {
+      "draw": 20,
+      "A": "c2846c4699e9225215cc7748acae79b42127f9e9974940ed9c1fdaa03e8fadfa",
+      "F": "9a95321b61f10ed0bf25d07dbd4f8a29f405731dbfa6d1be7afeb23fd3505096"
+    },
+    {
+      "draw": 21,
+      "A": "6ca91bab193c17845e1e29f624223d26a90d53632a00f53d499d84f2341b081b",
+      "F": "ed76254ab8371b0e878adb565d0e9348a5ce4efe5e21d90eca2f4d2a0fabf02b"
+    },
+    {
+      "draw": 22,
+      "A": "0985b0e7db5741a51d6e777cfbd30f956ec299475d205e03755727d3d2b98a29",
+      "F": "c5536515dec9001d5b9959cffe85b9a003a2aa895bbf686f710455966e1b4398"
+    },
+    {
+      "draw": 23,
+      "A": "422a9a0b53ed09bf1ca6e2adcac7a35b6821f44396472fd0c2ac40960002b62f",
+      "F": "49efcbb9e114a2e750d25a0c492707cf617cd71507774a0108f884825739f658"
+    }
+  ],
+  "seconds": 64.01500000001397
+}
