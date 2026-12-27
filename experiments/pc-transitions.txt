@@ -1,0 +1,14 @@
+first pages 288 rows 351 nothing 35
+displaced win loss tie owners 127 104 2 59
+unheard win loss tie owners 27 48 1 32
+paired 63 owners 31
+both displaced_only unheard_only neither 15 16 6 26
+win to loss pct 51.6129 loss to win pct 18.7500
+paired difference pp +15.873016
+corrected pages 288 rows 383 nothing 21
+displaced win loss tie owners 136 110 2 60
+unheard win loss tie owners 46 59 1 36
+paired 95 owners 36
+both displaced_only unheard_only neither 26 24 15 30
+win to loss pct 48.0000 loss to win pct 33.3333
+paired difference pp +9.473684
