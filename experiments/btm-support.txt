@@ -1,0 +1,10 @@
+tracks 3309 clear ordered 156 same/unresolved/different 6 58 92 missing ordered 678
+stage unordered_pairs recordings
+all 836 567
+mean 417 295
+grid 320 239
+early 209 174
+late 144 125
+ordered 138 120
+selected 120 120
+selected by season [('2023', 47), ('2024', 26), ('georges2022', 8), ('georges2023', 2), ('georges2024', 3), ('jordan2023', 34)]

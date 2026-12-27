@@ -1,0 +1,8 @@
+few_short 37 complete 11 correct/tie/wrong 10 0 1 score 0.909091
+ordered 138 complete 21 correct/tie/wrong 20 0 1 score 0.952381
+mean 417 complete 41 correct/tie/wrong 37 0 4 score 0.902439
+complete 17 cut_us first last both within_tracks (twice as many tracks)
+40 0 0 0 24
+100 0 0 0 30
+150 0 1 0 30
+300 7 7 7 32

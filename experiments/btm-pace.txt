@@ -1,0 +1,33 @@
+btm_verify: synthetic tests passed
+independent support, assignment and both gains agree 120
+mean squared log-interval error, reduction positive
+station_days 47 weeks 27
+all n 88 gain 0.000824 all_exchanged 0.036228
+  up_to 1 0.000550 0.006364
+  up_to 4 0.000087 0.014157
+  up_to 8 -0.000074 0.020765
+  up_to 88 -0.000114 0.037166
+  minimum_to_zero_or_opposite 5
+complete_spacing n 15 gain 0.001000 all_exchanged 0.028630
+  up_to 0 0.001000 0.001000
+  up_to 1 0.000942 0.012394
+  up_to 15 0.000939 0.028692
+  minimum_to_zero_or_opposite unreachable
+without_aeon1 n 38 gain 0.002702 all_exchanged 0.050219
+  up_to 1 0.002091 0.015532
+  up_to 3 0.001784 0.026805
+  up_to 38 0.001676 0.051246
+  minimum_to_zero_or_opposite unreachable
+without_aeon2 n 79 gain 0.001618 all_exchanged 0.029884
+  up_to 1 0.001313 0.004877
+  up_to 3 0.000905 0.010298
+  up_to 7 0.000652 0.016402
+  up_to 79 0.000607 0.030895
+  minimum_to_zero_or_opposite unreachable
+without_aeon4 n 59 gain -0.001449 all_exchanged 0.035712
+  up_to 1 -0.001858 0.006814
+  up_to 2 -0.002001 0.010799
+  up_to 5 -0.002204 0.018977
+  up_to 59 -0.002232 0.036495
+  minimum_to_zero_or_opposite 1
+shared n 86 persistence, partner, other_week_reference MSE 0.025513 0.024807 0.021735

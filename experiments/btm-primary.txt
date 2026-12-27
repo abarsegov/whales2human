@@ -1,0 +1,7 @@
+selected 120 complete 17 correct/tie/wrong 16 0 1 score 0.941176
+coverage 0.141667 fallback 0.562500 bounds 0.133333 0.991667
+flipped 0.058824 station_days 8 seasons 4 weeks 7 week_interval 0.884615 1.000000
+without aeon1 13 0.923077
+without aeon2 16 0.937500
+without aeon4 5 1.000000
+conditional_gate False general_gate False
