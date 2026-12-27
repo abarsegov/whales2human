@@ -1,0 +1,7 @@
+nominal 836 retained at every shift 674
+retained by day [('119', 157), ('078', 79), ('090', 232), ('091', 206)]
+cs 103 full B 0.0003724582 stale 0.0011289192 worst -0.0005956220
+cs 104 full B 0.0009477051 stale 0.0015380269 worst 0.0001713738
+cs 105 full B 0.0009477051 stale 0.0015380269 worst 0.0001713738
+cs 106 full B 0.0006391608 stale 0.0010633433 worst -0.0002400186
+supported 256 passes [104, 105]
