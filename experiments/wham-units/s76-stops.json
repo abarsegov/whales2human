@@ -1,0 +1,243 @@
+{
+  "scope": "After scoring. Descriptive group counts, no selection.",
+  "stops": {
+    "H-X-K4": {
+      "counts": {
+        "share": 48
+      },
+      "median_share": 0.3504983,
+      "median_gap": 0.1589045
+    },
+    "H-X-V4": {
+      "counts": {
+        "gap": 37,
+        "share": 9,
+        "call": 2
+      },
+      "median_share": 0.5743182,
+      "median_gap": 0.2524427
+    },
+    "H-Rank-K4": {
+      "counts": {
+        "share": 44,
+        "gap": 4
+      },
+      "median_share": 0.4217095,
+      "median_gap": 0.1252845
+    },
+    "H-Rank-V4": {
+      "counts": {
+        "share": 48
+      },
+      "median_share": 0.2754843,
+      "median_gap": 0.159056
+    },
+    "H-Flat-K4": {
+      "counts": {
+        "share": 46,
+        "gap": 2
+      },
+      "median_share": 0.3711796,
+      "median_gap": 0.166899
+    },
+    "H-Flat-V4": {
+      "counts": {
+        "share": 48
+      },
+      "median_share": 0.2152981,
+      "median_gap": 0.1473915
+    },
+    "H-Match-K4": {
+      "counts": {
+        "share": 41,
+        "gap": 7
+      },
+      "median_share": 0.4434821,
+      "median_gap": 0.163022
+    },
+    "H-Match-V4": {
+      "counts": {
+        "share": 48
+      },
+      "median_share": 0.2909289,
+      "median_gap": 0.1423624
+    },
+    "H-Burst-K4": {
+      "counts": {
+        "gap": 19,
+        "share": 29
+      },
+      "median_share": 0.4760944,
+      "median_gap": 0.1597202
+    },
+    "H-Burst-V4": {
+      "counts": {
+        "share": 48
+      },
+      "median_share": 0.1824788,
+      "median_gap": 0.1428033
+    },
+    "D-X-K4": {
+      "counts": {
+        "share": 48
+      },
+      "median_share": 0.2874259,
+      "median_gap": 0.1503132
+    },
+    "D-X-V4": {
+      "counts": {
+        "share": 41,
+        "gap": 7
+      },
+      "median_share": 0.4596591,
+      "median_gap": 0.2121198
+    },
+    "D-Rank-K4": {
+      "counts": {
+        "share": 48
+      },
+      "median_share": 0.3748549,
+      "median_gap": 0.1224693
+    },
+    "D-Rank-V4": {
+      "counts": {
+        "share": 48
+      },
+      "median_share": 0.2493494,
+      "median_gap": 0.1685573
+    },
+    "D-Flat-K4": {
+      "counts": {
+        "share": 48
+      },
+      "median_share": 0.2929835,
+      "median_gap": 0.1467219
+    },
+    "D-Flat-V4": {
+      "counts": {
+        "share": 48
+      },
+      "median_share": 0.2234886,
+      "median_gap": 0.1537603
+    },
+    "D-Match-K4": {
+      "counts": {
+        "share": 47,
+        "gap": 1
+      },
+      "median_share": 0.3950515,
+      "median_gap": 0.1606093
+    },
+    "D-Match-V4": {
+      "counts": {
+        "share": 48
+      },
+      "median_share": 0.2345829,
+      "median_gap": 0.1470035
+    },
+    "D-Burst-K4": {
+      "counts": {
+        "gap": 3,
+        "share": 45
+      },
+      "median_share": 0.4344891,
+      "median_gap": 0.1478707
+    },
+    "D-Burst-V4": {
+      "counts": {
+        "share": 48
+      },
+      "median_share": 0.1941212,
+      "median_gap": 0.1607799
+    },
+    "U-X-K4": {
+      "counts": {
+        "call": 48
+      },
+      "median_share": 1.0,
+      "median_gap": 0.9829647
+    },
+    "U-X-V4": {
+      "counts": {
+        "call": 48
+      },
+      "median_share": 1.0,
+      "median_gap": 0.9829647
+    },
+    "U-Rank-K4": {
+      "counts": {
+        "gap": 48
+      },
+      "median_share": 1.0,
+      "median_gap": 0.04128
+    },
+    "U-Rank-V4": {
+      "counts": {
+        "gap": 48
+      },
+      "median_share": 1.0,
+      "median_gap": 0.04128
+    },
+    "U-Flat-K4": {
+      "counts": {
+        "gap": 41,
+        "share": 7
+      },
+      "median_share": 0.5609847,
+      "median_gap": 0.1721451
+    },
+    "U-Flat-V4": {
+      "counts": {
+        "gap": 41,
+        "share": 7
+      },
+      "median_share": 0.5609847,
+      "median_gap": 0.1721451
+    },
+    "U-Match-K4": {
+      "counts": {
+        "call": 48
+      },
+      "median_share": 1.0,
+      "median_gap": 0.9735934
+    },
+    "U-Match-V4": {
+      "counts": {
+        "call": 48
+      },
+      "median_share": 1.0,
+      "median_gap": 0.9735934
+    },
+    "U-Burst-K4": {
+      "counts": {
+        "gap": 40,
+        "share": 8
+      },
+      "median_share": 0.5896551,
+      "median_gap": 0.1611849
+    },
+    "U-Burst-V4": {
+      "counts": {
+        "gap": 40,
+        "share": 8
+      },
+      "median_share": 0.5896551,
+      "median_gap": 0.1611849
+    }
+  },
+  "H_missing": [],
+  "H_binary_V4_calls": [
+    [
+      "X",
+      10,
+      1,
+      30
+    ],
+    [
+      "X",
+      15,
+      0,
+      30
+    ]
+  ]
+}
