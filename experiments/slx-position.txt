@@ -1,0 +1,20 @@
+S01 all long paired codas 284 dates 13 mean, date interval, omit-one range
+gap four -0.0281262 -0.0547934 -0.0035256 -0.0325720 -0.0197085 unsupported 5
+gap five -0.0360730 -0.0582108 -0.0162738 -0.0420490 -0.0275915 unsupported 63
+five minus four -0.0079469 -0.0287736 +0.0155650 -0.0166317 -0.0028087
+S01 both nonfinal paired codas 236 dates 13 mean, date interval, omit-one range
+gap four -0.0269060 -0.0569196 +0.0012421 -0.0322988 -0.0176783 unsupported 5
+gap five -0.0491594 -0.0805655 -0.0232363 -0.0552809 -0.0374277 unsupported 61
+five minus four -0.0222534 -0.0447311 +0.0043080 -0.0325740 -0.0172330
+shared / union contexts 12 30 shared mass by position +0.8029711 +0.7990264
+change: within context, context frequencies, unmatched -0.0295761 +0.0079105 -0.0005878
+S02 all long paired codas 8370 dates 204 mean, date interval, omit-one range
+gap four -0.3628245 -0.5032448 -0.2347140 -0.3683726 -0.3369387 unsupported 324
+gap five -0.2781292 -0.3444053 -0.2145427 -0.2826204 -0.2674603 unsupported 649
+five minus four +0.0846953 -0.0317941 +0.2110138 +0.0574393 +0.0971896
+S02 both nonfinal paired codas 5540 dates 196 mean, date interval, omit-one range
+gap four -0.1506968 -0.2474564 -0.0702777 -0.1553846 -0.1226611 unsupported 209
+gap five -0.1315420 -0.1976353 -0.0693002 -0.1400177 -0.1164574 unsupported 281
+five minus four +0.0191548 -0.0576512 +0.0969474 +0.0015724 +0.0350092
+shared / union contexts 57 75 shared mass by position +0.9994706 +0.9868404
+change: within context, context frequencies, unmatched -0.0052276 +0.0242945 +0.0000880

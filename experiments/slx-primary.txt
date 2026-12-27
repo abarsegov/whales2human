@@ -1,0 +1,10 @@
+S02 primary codas 8370 fifth and later gaps 19049 dates 204 loss global tempo prefix fragment flat shuffled
++2.9444678 +3.5778936 +3.8697428 +4.1804752 +2.2309972 +2.6110584
+rival minus fragment, date interval, leave-one range, positive dates, pass
+tempo -0.6025816 -0.7464736 -0.4686129 -0.6135412 -0.5756759 31 False
+prefix -0.3107324 -0.3798750 -0.2462217 -0.3152486 -0.2974661 32 False
+flat -1.9494780 -2.2943236 -1.6283204 -1.9667514 -1.8975753 24 False
+shuffled -1.5694168 -1.8646613 -1.2987717 -1.5853028 -1.5162685 28 False
+joint gate False
+pooled targets by class [135, 575, 13770, 3958, 611]
+unseen three-bin input, exact backoff to prefix 1450

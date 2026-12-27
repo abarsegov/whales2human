@@ -1,0 +1,69 @@
+S02 all dates codas 8927 fifth and later gaps 19970 dates 225 loss global tempo prefix fragment flat shuffled
++3.0276863 +3.7712142 +4.1075585 +4.4476702 +2.2972179 +2.7449712
+rival minus fragment, date interval, leave-one range, positive dates, pass
+tempo -0.6764560 -0.8179860 -0.5416491 -0.6867179 -0.6524024 31 False
+prefix -0.3401116 -0.4099881 -0.2737491 -0.3443356 -0.3282203 37 False
+flat -2.1504523 -2.4961972 -1.8201913 -2.1670035 -2.1043126 24 False
+shuffled -1.7026990 -1.9942574 -1.4306372 -1.7176906 -1.6551283 28 False
+joint gate False
+S01 canonical codas 253 fifth and later gaps 687 dates 13 loss global tempo prefix fragment flat shuffled
++1.8111421 +1.5341321 +1.6178545 +1.6723172 +1.3265315 +1.6238178
+rival minus fragment, date interval, leave-one range, positive dates, pass
+tempo -0.1381851 -0.2263474 -0.0336084 -0.1704842 -0.1192367 2 False
+prefix -0.0544627 -0.0842852 -0.0278799 -0.0597141 -0.0457950 2 False
+flat -0.3457857 -0.5873260 -0.0792455 -0.4258260 -0.2943873 3 False
+shuffled -0.0484994 -0.2865452 +0.1706812 -0.0935450 +0.0368142 6 False
+joint gate False
+S01 no listed endpoints codas 222 fifth and later gaps 593 dates 12 loss global tempo prefix fragment flat shuffled
++2.0344578 +1.7110264 +1.7927021 +1.8532219 +1.5580940 +1.6708409
+rival minus fragment, date interval, leave-one range, positive dates, pass
+tempo -0.1421955 -0.2667111 -0.0178885 -0.1777955 -0.1036236 3 False
+prefix -0.0605197 -0.1056216 -0.0238601 -0.0667992 -0.0436752 3 False
+flat -0.2951279 -0.5762893 +0.0031720 -0.3778393 -0.2344517 4 False
+shuffled -0.1823810 -0.5608718 +0.1110762 -0.2426111 -0.0222985 4 False
+joint gate False
+S02 size 6 codas 2830 fifth and later gaps 2830 dates 187 loss global tempo prefix fragment flat shuffled
++3.4578320 +4.3925541 +4.7623501 +5.1998421 +2.6334043 +3.0364581
+rival minus fragment, date interval, leave-one range, positive dates, pass
+tempo -0.8072880 -1.0404094 -0.5901759 -0.8315880 -0.7445074 32 False
+prefix -0.4374919 -0.5530765 -0.3295255 -0.4445440 -0.4061660 36 False
+flat -2.5664378 -3.0786289 -2.0865542 -2.5999772 -2.4495023 23 False
+shuffled -2.1633840 -2.6324562 -1.7343656 -2.1917170 -2.0475809 28 False
+joint gate False
+S02 size 7 codas 2194 fifth and later gaps 4388 dates 175 loss global tempo prefix fragment flat shuffled
++2.6186334 +3.1808477 +3.4021741 +3.6297724 +2.0356630 +2.2597813
+rival minus fragment, date interval, leave-one range, positive dates, pass
+tempo -0.4489247 -0.5998666 -0.2983756 -0.4722279 -0.4189772 28 False
+prefix -0.2275983 -0.2970187 -0.1632365 -0.2332760 -0.2130275 32 False
+flat -1.5941094 -1.9647409 -1.2431340 -1.6229930 -1.5267889 33 False
+shuffled -1.3699911 -1.7029691 -1.0582404 -1.3915198 -1.3034486 35 False
+joint gate False
+S02 size 8 codas 1993 fifth and later gaps 5979 dates 160 loss global tempo prefix fragment flat shuffled
++2.4360462 +2.6185056 +2.7956375 +2.9364075 +1.7908351 +1.8923710
+rival minus fragment, date interval, leave-one range, positive dates, pass
+tempo -0.3179019 -0.4393351 -0.2030923 -0.3275162 -0.2966502 38 False
+prefix -0.1407701 -0.2004242 -0.0839552 -0.1448883 -0.1293137 41 False
+flat -1.1455724 -1.4183816 -0.8895024 -1.1658045 -1.1004015 25 False
+shuffled -1.0440365 -1.3235091 -0.7836964 -1.0613959 -0.9914525 38 False
+joint gate False
+S02 size 9 codas 913 fifth and later gaps 3652 dates 146 loss global tempo prefix fragment flat shuffled
++2.1597290 +2.2249923 +2.3311176 +2.4184956 +1.5022229 +1.6594762
+rival minus fragment, date interval, leave-one range, positive dates, pass
+tempo -0.1935033 -0.2906772 -0.1014523 -0.2083988 -0.1755916 38 False
+prefix -0.0873780 -0.1306197 -0.0466170 -0.0908540 -0.0793344 43 False
+flat -0.9162727 -1.1335217 -0.7180164 -0.9411914 -0.8736955 18 False
+shuffled -0.7590194 -0.9868275 -0.5547458 -0.7728326 -0.7119496 39 False
+joint gate False
+S02 size 10 codas 440 fifth and later gaps 2200 dates 122 loss global tempo prefix fragment flat shuffled
++1.9318129 +1.8985697 +1.9985550 +2.0517278 +1.3476402 +1.5218865
+rival minus fragment, date interval, leave-one range, positive dates, pass
+tempo -0.1531581 -0.2354653 -0.0716966 -0.1672305 -0.1391547 25 False
+prefix -0.0531727 -0.1048910 -0.0055487 -0.0608370 -0.0418172 35 False
+flat -0.7040875 -0.8785885 -0.5385955 -0.7256797 -0.6711292 20 False
+shuffled -0.5298412 -0.7315028 -0.3414201 -0.5598942 -0.4973379 34 False
+joint gate False
+S02 primary, equal locations then leave-one-location range, points only
+tempo -0.7126211 -0.6560671 -0.5614560
+prefix -0.3515458 -0.3450106 -0.2923207
+flat -2.1622072 -2.1727525 -1.8450050
+shuffled -1.6225071 -1.6547427 -1.5121414
