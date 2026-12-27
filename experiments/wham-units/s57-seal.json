@@ -1,0 +1,12 @@
+{
+  "events": "dbfd7abc1779ef016930af5f79e4733afce7df57163b69a4ff658267bb3c8b90",
+  "old_ledger": "76aac5707584ea81bfd7df24eb7462b7b147a842242fe7939b66fc1501652834",
+  "scenes": 408,
+  "fallback": [],
+  "scripts": {
+    "s57_events.py": "378fec61ce0053f2ecac26588652408bc9091917727f142764bdcc490efd586f",
+    "s57_score.py": "d4b7030b71ed74929128dea6692596754bfbbf1d999eb7df375454e7973b6b01",
+    "s57_clock.py": "f3c18588cd237cf23254e498d09138958ef84322ea790af276fdaf526ad08ae3",
+    "s57_count.py": "a9098a2080a27f9ac0a9ae8b52e2adacd0e859af215943ea6bf4e819ca5ab0bf"
+  }
+}

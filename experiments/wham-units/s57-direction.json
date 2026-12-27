@@ -1,0 +1,28 @@
+{
+  "H": {
+    "total": 23104,
+    "ties": 0,
+    "different_at_tie": 0,
+    "earlier": 0,
+    "later": 5947,
+    "same": 17157,
+    "later_without_ties": 5947,
+    "bias_ms": 4.610060675066426,
+    "grid_bias_ms": 0.1274255157395368,
+    "mae_ms": 5.552900107411386,
+    "grid_mae_ms": 4.382685007867413
+  },
+  "A": {
+    "total": 23104,
+    "ties": 0,
+    "different_at_tie": 0,
+    "earlier": 2569,
+    "later": 2425,
+    "same": 18110,
+    "later_without_ties": 2425,
+    "bias_ms": 0.018883483968379595,
+    "grid_bias_ms": 0.1274255157395368,
+    "mae_ms": 5.204700985311022,
+    "grid_mae_ms": 4.382685007867413
+  }
+}

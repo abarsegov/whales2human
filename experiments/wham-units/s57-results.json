@@ -1,0 +1,345 @@
+{
+  "fresh": {
+    "n": 384,
+    "totals": {
+      "Exact": {
+        "binary": 383,
+        "phasebits": 329,
+        "uniform": 384,
+        "oscillator": 366,
+        "ongrid": 372,
+        "shuffle": 384,
+        "noise": 384,
+        "strict": 300,
+        "safe": 384,
+        "paired": 325
+      },
+      "G0": {
+        "binary": 376,
+        "phasebits": 319,
+        "uniform": 384,
+        "oscillator": 340,
+        "ongrid": 352,
+        "shuffle": 384,
+        "noise": 384,
+        "strict": 246,
+        "safe": 384,
+        "paired": 304
+      },
+      "G1": {
+        "binary": 379,
+        "phasebits": 322,
+        "uniform": 384,
+        "oscillator": 338,
+        "ongrid": 345,
+        "shuffle": 384,
+        "noise": 384,
+        "strict": 248,
+        "safe": 384,
+        "paired": 307
+      },
+      "F0": {
+        "binary": 380,
+        "phasebits": 328,
+        "uniform": 384,
+        "oscillator": 352,
+        "ongrid": 370,
+        "shuffle": 384,
+        "noise": 384,
+        "strict": 284,
+        "safe": 384,
+        "paired": 313
+      },
+      "F1": {
+        "binary": 382,
+        "phasebits": 327,
+        "uniform": 384,
+        "oscillator": 354,
+        "ongrid": 360,
+        "shuffle": 384,
+        "noise": 384,
+        "strict": 279,
+        "safe": 384,
+        "paired": 313
+      },
+      "G": {
+        "binary": 371,
+        "phasebits": 308,
+        "uniform": 384,
+        "oscillator": 323,
+        "ongrid": 329,
+        "shuffle": 384,
+        "noise": 384,
+        "strict": 206,
+        "safe": 384,
+        "paired": 297
+      },
+      "F": {
+        "binary": 378,
+        "phasebits": 316,
+        "uniform": 384,
+        "oscillator": 343,
+        "ongrid": 352,
+        "shuffle": 384,
+        "noise": 384,
+        "strict": 250,
+        "safe": 384,
+        "paired": 306
+      }
+    },
+    "comparisons": {
+      "Exact-G": {
+        "both": 187,
+        "left": 113,
+        "right": 19,
+        "neither": 65,
+        "p": 9.059511714051798e-18,
+        "delta": 0.24479166666666666,
+        "material": true
+      },
+      "F-G": {
+        "both": 168,
+        "left": 82,
+        "right": 38,
+        "neither": 96,
+        "p": 3.6457512143567674e-05,
+        "delta": 0.11458333333333333,
+        "material": true
+      }
+    },
+    "paths": {
+      "F": {
+        "000": 63,
+        "001": 2,
+        "010": 12,
+        "011": 7,
+        "100": 33,
+        "101": 80,
+        "110": 26,
+        "111": 161
+      }
+    }
+  },
+  "prior": {
+    "n": 24,
+    "totals": {
+      "Exact": {
+        "binary": 24,
+        "phasebits": 23,
+        "uniform": 24,
+        "oscillator": 21,
+        "ongrid": 24,
+        "shuffle": 24,
+        "noise": 24,
+        "strict": 20,
+        "safe": 24,
+        "paired": 20
+      },
+      "G0": {
+        "binary": 23,
+        "phasebits": 23,
+        "uniform": 24,
+        "oscillator": 23,
+        "ongrid": 22,
+        "shuffle": 24,
+        "noise": 24,
+        "strict": 19,
+        "safe": 24,
+        "paired": 19
+      },
+      "G1": {
+        "binary": 23,
+        "phasebits": 23,
+        "uniform": 24,
+        "oscillator": 22,
+        "ongrid": 22,
+        "shuffle": 24,
+        "noise": 24,
+        "strict": 19,
+        "safe": 24,
+        "paired": 18
+      },
+      "H0": {
+        "binary": 24,
+        "phasebits": 21,
+        "uniform": 24,
+        "oscillator": 21,
+        "ongrid": 24,
+        "shuffle": 24,
+        "noise": 24,
+        "strict": 19,
+        "safe": 24,
+        "paired": 17
+      },
+      "A0": {
+        "binary": 23,
+        "phasebits": 23,
+        "uniform": 24,
+        "oscillator": 22,
+        "ongrid": 20,
+        "shuffle": 24,
+        "noise": 24,
+        "strict": 16,
+        "safe": 24,
+        "paired": 18
+      },
+      "H1": {
+        "binary": 24,
+        "phasebits": 22,
+        "uniform": 24,
+        "oscillator": 21,
+        "ongrid": 24,
+        "shuffle": 24,
+        "noise": 24,
+        "strict": 19,
+        "safe": 24,
+        "paired": 17
+      },
+      "A1": {
+        "binary": 23,
+        "phasebits": 22,
+        "uniform": 24,
+        "oscillator": 21,
+        "ongrid": 22,
+        "shuffle": 24,
+        "noise": 24,
+        "strict": 16,
+        "safe": 24,
+        "paired": 17
+      },
+      "H2": {
+        "binary": 22,
+        "phasebits": 23,
+        "uniform": 24,
+        "oscillator": 20,
+        "ongrid": 24,
+        "shuffle": 24,
+        "noise": 24,
+        "strict": 18,
+        "safe": 24,
+        "paired": 17
+      },
+      "A2": {
+        "binary": 24,
+        "phasebits": 22,
+        "uniform": 24,
+        "oscillator": 20,
+        "ongrid": 23,
+        "shuffle": 24,
+        "noise": 24,
+        "strict": 18,
+        "safe": 24,
+        "paired": 20
+      },
+      "H3": {
+        "binary": 22,
+        "phasebits": 23,
+        "uniform": 24,
+        "oscillator": 19,
+        "ongrid": 23,
+        "shuffle": 24,
+        "noise": 24,
+        "strict": 16,
+        "safe": 24,
+        "paired": 17
+      },
+      "A3": {
+        "binary": 24,
+        "phasebits": 23,
+        "uniform": 24,
+        "oscillator": 17,
+        "ongrid": 20,
+        "shuffle": 24,
+        "noise": 24,
+        "strict": 13,
+        "safe": 24,
+        "paired": 17
+      },
+      "G": {
+        "binary": 23,
+        "phasebits": 23,
+        "uniform": 24,
+        "oscillator": 22,
+        "ongrid": 21,
+        "shuffle": 24,
+        "noise": 24,
+        "strict": 18,
+        "safe": 24,
+        "paired": 18
+      },
+      "H": {
+        "binary": 22,
+        "phasebits": 21,
+        "uniform": 24,
+        "oscillator": 18,
+        "ongrid": 23,
+        "shuffle": 24,
+        "noise": 24,
+        "strict": 14,
+        "safe": 24,
+        "paired": 15
+      },
+      "A": {
+        "binary": 23,
+        "phasebits": 21,
+        "uniform": 24,
+        "oscillator": 17,
+        "ongrid": 16,
+        "shuffle": 24,
+        "noise": 24,
+        "strict": 8,
+        "safe": 24,
+        "paired": 14
+      }
+    },
+    "comparisons": {
+      "Exact-G": {
+        "both": 17,
+        "left": 3,
+        "right": 1,
+        "neither": 3
+      },
+      "G-H": {
+        "both": 13,
+        "left": 5,
+        "right": 1,
+        "neither": 5
+      },
+      "G-A": {
+        "both": 8,
+        "left": 10,
+        "right": 0,
+        "neither": 6
+      },
+      "Exact-H": {
+        "both": 14,
+        "left": 6,
+        "right": 0,
+        "neither": 4
+      },
+      "Exact-A": {
+        "both": 8,
+        "left": 12,
+        "right": 0,
+        "neither": 4
+      }
+    },
+    "paths": {
+      "H": {
+        "000": 3,
+        "010": 1,
+        "100": 2,
+        "101": 1,
+        "110": 4,
+        "111": 13
+      },
+      "A": {
+        "000": 3,
+        "010": 1,
+        "100": 3,
+        "110": 9,
+        "111": 8
+      }
+    }
+  }
+}

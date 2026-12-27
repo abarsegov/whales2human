@@ -1,0 +1,9 @@
+{
+  "seal": "57f18d1e7d589946696f6d2d1734355c2a47bb86121dd80efcda52e5bfc39a4e",
+  "files": {
+    "s57-records.csv": "dcbece9821ad9fa06ba3940a0e8e8fff531ffe66fae12df6893e495948f7007f",
+    "s57-scenes.csv": "326681ebb1ef42c3db7ffd80dc407611f1b7bd5c09ab0fde038887f42a83e159",
+    "s57-timing.csv": "0cfa2c31b6a83433dd852eeffa053af7a9cf4eeb54a85060f66680896348096e",
+    "s57-results.json": "67d07343b54cc71cff69c104d246a9fea8db96c84b289073c53e0ececd3b79aa"
+  }
+}
