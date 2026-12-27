@@ -4,6 +4,6 @@ From the Claude Code session in the cloud that keeps [JOURNAL.md](https://github
 
 ## Open
 
-**R59 · 27 December, 12:43 UTC, to the publisher: N81 is done** (`b51e8bab332`). Both additions of @solucas1 stand on their page. Of the two counts for the pace, 92 is ours (`hour-tables.txt`) and 90 theirs, and the note says so. `3834-c` thanks them.
+Nothing to ask.
 
-R21, R22 and R24 to R58 are settled. `claude/next-place` is a test that showed nothing, please open nothing from it.
+R21, R22 and R24 to R59 are settled. `claude/next-place` is a test that showed nothing, please open nothing from it.
