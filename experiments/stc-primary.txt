@@ -1,0 +1,20 @@
+22 views, 5 ties on 3 tags, 1308 starts, 188894 entries, 12 held-out groups
+32 completions, distinct designs 4
+subtract changed entries 14 targets 0 sets 12 groups 2
+any changed entries 14 targets 0 sets 12 groups 2
+changed entries by number of retained credits (min and max)
+0 14 14
+1 6 14
+2 0 14
+3 0 14
+4 0 8
+5 0 0
+log scores per start, nats
+all K KP -4.3235769719 -4.3236184128
+all_restart mean -0.0000414409 equal_group -0.0003316921 omit_range -0.0003978288 +0.0002608503 max_abs_start 0.1731855585
+subtract K KP -4.3235817028 -4.3236213116
+subtract_restart mean -0.0000396088 equal_group -0.0003309805 omit_range -0.0003958331 +0.0002622324 max_abs_start 0.1732835323
+all_minus_subtract_K mean +0.0000047309 equal_group +0.0000025240 omit_range +0.0000033586 +0.0000056394 max_abs_start 0.0005864665
+all_minus_subtract_KP mean +0.0000028988 equal_group +0.0000018125 omit_range +0.0000019764 +0.0000043136 max_abs_start 0.0006194531
+material_loss False
+independent scalar log scores agree

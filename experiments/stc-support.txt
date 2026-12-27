@@ -1,0 +1,12 @@
+22 views, 5 ties on 3 tags, 1308 starts, 188894 entries, 12 held-out groups
+32 completions, distinct designs 4
+subtract changed entries 14 targets 0 sets 12 groups 2
+any changed entries 14 targets 0 sets 12 groups 2
+changed entries by number of retained credits (min and max)
+0 14 14
+1 6 14
+2 0 14
+3 0 14
+4 0 8
+5 0 0
+scalar reconstruction and all-credit representation agree
