@@ -1,0 +1,24 @@
+sideways sign agreement=0.881473
+sideways_ahead5 pairs=412 later=275 dates=35 score=+0.36071837
+  PR seed 6 interval=[+0.156440,+0.549630] sign_tail=0.002150
+sideways_behind5 pairs=291 later=197 dates=27 score=+0.26269659
+  PR seed 6 interval=[+0.001324,+0.442090] sign_tail=0.044300
+  date n=27 score=+0.262697 95%=[+0.006123,+0.442353] invalid=0/20000 drop=[+0.211259,+0.311183] min_without=20191030 max_without=20191003 passes_panel=True
+  run_start_day_since_epoch n=20 score=+0.262697 95%=[-0.120875,+0.437137] invalid=0/20000 drop=[+0.173801,+0.344806] min_without=18199 max_without=18172 passes_panel=False
+    20191030 earlier max_abs_change=0.018449 without=+0.244247 pairs_on_date_by_arm=[5]
+      original contribution num=+4.7962 den=10.6229 weight=5.0000
+    20191030 later max_abs_change=0.015342 without=+0.278039 pairs_on_date_by_arm=[1]
+      original contribution num=-1.4146 den=1.4969 weight=1.0000
+sideways_behind12 pairs=252 later=177 dates=25 score=+0.19005993
+  PR seed 6 interval=[-0.146302,+0.410125] sign_tail=0.131450
+  date n=25 score=+0.190060 95%=[-0.123831,+0.413026] invalid=0/20000 drop=[+0.109137,+0.251932] min_without=20191030 max_without=20191031 passes_panel=False
+  run_start_day_since_epoch n=19 score=+0.190060 95%=[-0.158520,+0.426349] invalid=0/20000 drop=[+0.121305,+0.279223] min_without=18205 max_without=18172 passes_panel=False
+    20191030 earlier max_abs_change=0.029928 without=+0.160132 pairs_on_date_by_arm=[5]
+      original contribution num=+4.7962 den=10.6229 weight=5.0000
+    20191030 later max_abs_change=0.016671 without=+0.206731 pairs_on_date_by_arm=[1]
+      original contribution num=-1.4146 den=1.4969 weight=1.0000
+fringe [-12,-5) pairs=39 later=35 dates=14 later_lost=20 later_reweighted=15
+  original num=+31.348593 den=119.333842 weight=197.000000
+  removed num=+10.412756 den=19.381792 weight=26.983333
+  fraction num=+0.332160 den=0.162417 weight=0.136971
+  wide=+0.262697 no_fringe_frozen=+0.209459 rebalanced=+0.190060 deletion=-0.053238 reweight=-0.019399 net=-0.072637
