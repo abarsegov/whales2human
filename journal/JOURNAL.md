@@ -2303,3 +2303,9 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **Lesson:** a sentence about what has not been opened needs a look at the reader's files in the same minute, and a plan may only promise what its program does.
 - The first plan, E204, was public at 17:41:20 UTC and its reader started at 17:41:42.
 - **#4085 checked by Codex with its own program (17:43 UTC):** the same 67% and 52%. Its point is right: that holds only if trains 5 to 30 days apart stand for other whales. Without this the sizes allow 0 to 55%. Page, README row, lists, log, review entry and the text of the pull request now say "up to about half may be" (d30c3ed970a). **Lesson:** a share from a mixture is given with the range that is left when its assumption is dropped.
+
+### The clocks of the Barkley array in 2022 and 2023 (2026-12-27, 18:10 UTC, names of files only)
+
+- The four files of a set start together in 6,093 of about 96,000 sets of 2022 and in 3 of 11 sampled months of 2023. In 2021, 2024, 2025 and 2026 they nearly always do.
+- Within a stretch of days each hydrophone keeps its own start (for example .233, .070, .241 and .121 s), so they may still count the same time. **Idea for later:** the unknown shifts of a stretch can be found from the clicks themselves, because the shape of the array is known. To be tried on stretches of 2021 that do start together, with the shifts hidden. It would open about a year and a half more. Not needed for E204 unless 2025 and 2026 are too few.
+- E204 goes on by its plan: 2022, 2023, 2025, 2026.
