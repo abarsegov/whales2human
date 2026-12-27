@@ -1,0 +1,15 @@
+matched groups dates 456 6 13
+reversible closed failed half-intervals 87 87 0 696
+peak cost_g 0.009981624 max_rate_bound_deg_s 9.063795
+velocity_m_s <1e-12
+position_m <1e-12
+force_g <1e-12
+omit n closed weighted_fraction smaller_call_low reference smaller_call_high spans_half
+none 456 87 0.194554 0.425841 0.505388 0.620396 True
+061 323 57 0.188352 0.431310 0.511729 0.619663 True
+078 272 55 0.196484 0.426061 0.500196 0.622545 True
+091 398 74 0.180249 0.412764 0.494068 0.593013 True
+100 410 81 0.196150 0.455201 0.532985 0.651351 True
+103 434 82 0.188010 0.411010 0.479193 0.599020 True
+106 443 86 0.218080 0.418702 0.514158 0.636782 True
+PASS 23 digests, roster, floor clocks, disjoint supports and independent rotations
