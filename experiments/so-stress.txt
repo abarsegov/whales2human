@@ -1,0 +1,16 @@
+guy_coda_type eligible histories verified at 0 and 4 ms
+Any potential solo blocks 2 groups 1
+Isolated overlaps 398 empty blocks 0
+Isolated only blocks 1 groups 1
+Any prior completion blocks 0 groups 0
+decision_tree_coda_type eligible histories verified at 0 and 4 ms
+Any potential solo blocks 2 groups 1
+Isolated overlaps 398 empty blocks 0
+Isolated only blocks 1 groups 1
+Any prior completion blocks 0 groups 0
+any potential solo
+Both labels, identical blocks 2 date groups of identical blocks 1 date groups common to panels 1
+isolated only
+Both labels, identical blocks 1 date groups of identical blocks 1 date groups common to panels 1
+any prior completion
+Both labels, identical blocks 0 date groups of identical blocks 0 date groups common to panels 0

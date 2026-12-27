@@ -1,0 +1,26 @@
+guy_coda_type 74 blocks, separate failures 0, shared failures 9 in 5 date groups. Earlier histories verified.
+All
+  overlaps 454 unique rows 889
+  same role both >= 1 283
+  same role both >= 2 217
+  same form and role both >= 1 187
+  same form and role both >= 2 117
+Rigid shared failures
+  overlaps 119 unique rows 227
+  same role both >= 1 91
+  same role both >= 2 64
+  same form and role both >= 1 61
+  same form and role both >= 2 41
+decision_tree_coda_type 74 blocks, separate failures 0, shared failures 7 in 3 date groups. Earlier histories verified.
+All
+  overlaps 454 unique rows 889
+  same role both >= 1 283
+  same role both >= 2 217
+  same form and role both >= 1 185
+  same form and role both >= 2 117
+Rigid shared failures
+  overlaps 101 unique rows 194
+  same role both >= 1 81
+  same role both >= 2 61
+  same form and role both >= 1 55
+  same form and role both >= 2 40
