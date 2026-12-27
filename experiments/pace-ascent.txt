@@ -1,0 +1,22 @@
+PA-01 checked click file + 10 pressure files
+parent 340 ('061', 63) ('078', 14) ('090', 140) ('091', 69) ('119', 54)
+pre-pressure 366 kept 354 ('ok', 340) ('short_limits', 12) ('short_ok', 14)
+block triggers B-runs directions-by-tag
+061 74 7 ('061b', 40) ('061c', 34)
+078 14 3 ('078a', 3) ('078b', 11)
+090 209 20 ('090a', 76) ('090b', 64) ('091a', 38) ('091b', 31)
+119 57 9 ('119a', 30) ('119b', 27)
+support pass
+PA-02 models B context recent older B+recent
+MSE 26407.45473 30394.24380 30517.18225 30391.85274 26400.19253
+RMSE 162.50371 174.33945 174.69168 174.33259 162.48136
+block context-MSE recent-MSE gain-percent slope-m-per-SD gain-omit-percent
+061 30674.41016 31152.79660 -1.55956 -6.47071 -0.01471
+078 12517.12878 12518.31345 -0.00946 0.30536 -0.44982
+090 52984.68786 52963.07760 0.04079 1.54534 -0.74843
+119 25400.74841 25434.54133 -0.13304 1.71414 -0.47617
+gain-percent -0.40448 primary False
+PA-03 spaced counts 16 4 41 11 gain-percent -1.02303
+rolls pairs 40 ge 140 of 199 tail 0.705 min/median/max -2.57627 -0.09709 3.60398
+constant pass planted-gain-percent 99.85171 min-slope 59.92542
+all gates fail
