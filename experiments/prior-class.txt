@@ -1,0 +1,54 @@
+source before either screen | issued scored repeat 148 129 98
+transfer | issued scored repeat majority always0 always1 | missing boundary ambiguous
+sw061b 265 245 161 140 138 107 | 19 0 1
+sw085a 67 60 35 34 30 30 | 7 0 0
+sw097a 16 14 12 9 12 2 | 2 0 0
+sw100b 22 17 9 8 13 4 | 4 0 1
+sw103a 8 5 3 3 3 2 | 3 0 0
+sw106a 32 29 22 19 19 10 | 3 0 0
+sw114b 10 9 6 2 7 2 | 1 0 0
+sw115b 9 8 5 6 6 2 | 1 0 0
+sw133b 0 0 0 0 0 0 | 0 0 0
+sw134a 8 6 5 3 4 2 | 2 0 0
+total 437 393 258 224 232 161
+target 0 n repeat majority 232 160 128
+target 1 n repeat majority 161 98 96
+dates 9 mean repeat 0.678961 majority 0.553215 delta +0.125746
+delete-one delta +0.085909 to +0.157090
+all-issued bounds +0.056685 to +0.156596
+promising transfer: NO
+alternate | issued scored repeat majority always0 always1 | missing boundary ambiguous
+sw061b 265 245 161 140 138 107 | 19 0 1
+sw085a 67 60 35 34 30 30 | 7 0 0
+sw097a 16 14 12 9 12 2 | 2 0 0
+sw100a 5 4 3 2 2 2 | 1 0 0
+sw103a 8 5 3 3 3 2 | 3 0 0
+sw106b 8 6 5 2 4 2 | 2 0 0
+sw114a 0 0 0 0 0 0 | 0 0 0
+sw115b 9 8 5 6 6 2 | 1 0 0
+sw133a 3 3 2 1 2 1 | 0 0 0
+sw134a 8 6 5 3 4 2 | 2 0 0
+total 389 351 231 200 201 150
+target 0 n repeat majority 201 141 117
+target 1 n repeat majority 150 90 83
+dates 9 mean repeat 0.711772 majority 0.533069 delta +0.178704
+delete-one delta +0.138542 to +0.216667
+all-issued bounds +0.082800 to +0.212509
+thin | issued scored repeat majority always0 always1 | missing boundary ambiguous
+sw061b 31 29 18 12 13 16 | 2 0 0
+sw085a 12 12 7 6 6 6 | 0 0 0
+sw097a 3 3 3 1 3 0 | 0 0 0
+sw100b 5 5 3 3 4 1 | 0 0 0
+sw103a 2 2 2 1 1 1 | 0 0 0
+sw106a 4 4 3 2 3 1 | 0 0 0
+sw114b 1 1 1 0 1 0 | 0 0 0
+sw115b 1 1 1 0 0 1 | 0 0 0
+sw133b 0 0 0 0 0 0 | 0 0 0
+sw134a 2 2 1 1 1 1 | 0 0 0
+total 61 59 39 26 32 27
+target 0 n repeat majority 32 22 12
+target 1 n repeat majority 27 17 14
+dates 9 mean repeat 0.783780 majority 0.371903 delta +0.411877
+delete-one delta +0.338362 to +0.463362
+all-issued bounds +0.406810 to +0.413978
+All issued predictions agreed with a separate past-only reconstruction.
