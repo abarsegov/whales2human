@@ -1,0 +1,69 @@
+{
+  "totals": {
+    "H": {
+      "x": 17,
+      "y": 18,
+      "rank": 23,
+      "arc": 24,
+      "sat": 14,
+      "flat": 23,
+      "noise": 24,
+      "strict": 9,
+      "recovery": 16,
+      "quiet": 22,
+      "sensitive": 24,
+      "complete": 24
+    },
+    "D": {
+      "x": 1,
+      "y": 0,
+      "rank": 24,
+      "arc": 24,
+      "sat": 20,
+      "flat": 24,
+      "noise": 24,
+      "strict": 0,
+      "recovery": 0,
+      "quiet": 22,
+      "sensitive": 24,
+      "complete": 24
+    },
+    "B": {
+      "x": 24,
+      "y": 24,
+      "rank": 24,
+      "arc": 24,
+      "sat": 7,
+      "flat": 24,
+      "noise": 24,
+      "strict": 7,
+      "recovery": 24,
+      "quiet": 24,
+      "sensitive": 24,
+      "complete": 24
+    },
+    "T": {
+      "x": 0,
+      "y": 0,
+      "rank": 24,
+      "arc": 24,
+      "sat": 23,
+      "flat": 24,
+      "noise": 24,
+      "strict": 0,
+      "recovery": 0,
+      "quiet": 22,
+      "sensitive": 0,
+      "complete": 24
+    }
+  },
+  "gates": {
+    "sensitivity": true,
+    "interval": true,
+    "recovery": false,
+    "strict": false,
+    "quiet": true
+  },
+  "beyond": true,
+  "passed": false
+}
