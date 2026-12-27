@@ -1,0 +1,19 @@
+Block 2609 fit 1146 of 3600; joint signs [(('+',), 745), (('-',), 401)]
+ anchor 2609 inward B extrema m/s -0.317786 0.493609
+ common zero-drift intercept witnesses: 0.0 ('+',) 234.7 ('-',) overlap m 0.009792
+Block 2616 fit 1404 of 3600; joint signs [(('+',), 704), (('-',), 700)]
+ anchor 2616 inward B extrema m/s -0.463463 0.493401
+ common zero-drift intercept witnesses: 0.0 ('+',) 197.4 ('-',) overlap m 0.008187
+Block 2687 fit 1057 of 3600; joint signs [(('+',), 638), (('-',), 419)]
+ anchor 2687 inward B extrema m/s -0.333935 0.485881
+ common zero-drift intercept witnesses: 72.8 ('+',) 220.4 ('-',) overlap m 0.005081
+Block 2697 fit 3600 of 3600; joint signs [(('+',), 1800), (('-',), 1800)]
+ anchor 2697 inward B extrema m/s -0.491249 0.491249
+ common zero-drift intercept witnesses: 0.0 ('+',) 151.5 ('-',) overlap m 0.003449
+Block 2609 fit 0 of 3600; joint signs []
+ grid minimum per-lag residual allowance m 2.67607 (nominal 1.5 m); continuous-bearing lower bound 2.667343
+Block 2687 fit 562 of 3600; joint signs [(('+', '+'), 562)]
+ anchor 2687 inward B extrema m/s 0.347831 0.485881
+ anchor 2697 inward B extrema m/s 0.332218 0.409908
+ No opposing sign patterns with a shared zero-drift intercept found on grid
+All input SHA-256 digests matched. Grid witnesses only; no inference about real motion.
