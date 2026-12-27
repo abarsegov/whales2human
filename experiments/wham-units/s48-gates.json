@@ -1,0 +1,136 @@
+{
+  "transfer": {
+    "Matched": {
+      "Local": {
+        "matched": 0.8527218114268617,
+        "rotated": -0.00023495548948716458,
+        "gap": 0.845835724277308,
+        "wins": 24,
+        "passed": true
+      },
+      "Early": {
+        "matched": 0.8548896655123062,
+        "rotated": -0.006742761382508329,
+        "gap": 0.8618596055269689,
+        "wins": 24,
+        "passed": true
+      },
+      "Late": {
+        "matched": 0.8683493312928412,
+        "rotated": -0.0011728566945104664,
+        "gap": 0.8642686549227874,
+        "wins": 24,
+        "passed": true
+      },
+      "Absent": {
+        "matched": 0.854497230815901,
+        "rotated": -0.0024599369289449446,
+        "gap": 0.8542979153237846,
+        "wins": 24,
+        "passed": true
+      }
+    },
+    "Raw": {
+      "Local": {
+        "matched": 0.8522704061839896,
+        "rotated": -0.0012714967329029098,
+        "gap": 0.8476380183074546,
+        "wins": 24,
+        "passed": true
+      },
+      "Early": {
+        "matched": 0.8544108756332695,
+        "rotated": -0.0059572695616438125,
+        "gap": 0.8618333118157759,
+        "wins": 24,
+        "passed": true
+      },
+      "Late": {
+        "matched": 0.8688086153005139,
+        "rotated": -0.001054414947362246,
+        "gap": 0.8636559978932249,
+        "wins": 24,
+        "passed": true
+      },
+      "Absent": {
+        "matched": 0.8543916923980519,
+        "rotated": -0.002384588818814766,
+        "gap": 0.8540806746248755,
+        "wins": 24,
+        "passed": true
+      }
+    }
+  },
+  "local": 24,
+  "valid": true,
+  "counts": {
+    "Local": {
+      "Full": 24,
+      "Tail": 23,
+      "Both": 23
+    },
+    "Early": {
+      "Full": 24,
+      "Tail": 23,
+      "Both": 23
+    },
+    "Late": {
+      "Full": 24,
+      "Tail": 23,
+      "Both": 23
+    },
+    "Absent": {
+      "Full": 24,
+      "Tail": 23,
+      "Both": 23
+    },
+    "LEarly": {
+      "Full": 0,
+      "Tail": 2,
+      "Both": 0
+    },
+    "LLate": {
+      "Full": 0,
+      "Tail": 0,
+      "Both": 0
+    },
+    "LAbsent": {
+      "Full": 0,
+      "Tail": 8,
+      "Both": 0
+    },
+    "Remote": {
+      "Full": 0,
+      "Tail": 0,
+      "Both": 0
+    },
+    "Persistence": {
+      "Full": 24,
+      "Tail": 23,
+      "Both": 23
+    },
+    "Modulation": {
+      "Full": 0,
+      "Tail": 0,
+      "Both": 0
+    },
+    "Stability": {
+      "Full": 0,
+      "Tail": 0,
+      "Both": 0
+    }
+  },
+  "passes": {
+    "Local": true,
+    "Early": true,
+    "Late": true,
+    "Absent": true,
+    "LEarly": false,
+    "LLate": false,
+    "LAbsent": false,
+    "Remote": false,
+    "Persistence": true,
+    "Modulation": false,
+    "Stability": false
+  }
+}
