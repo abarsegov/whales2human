@@ -5,7 +5,7 @@
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code chose the question, wrote and published the plan, ran the test once and then tried to break it.
 - **Type:** planned test, undecided, with an exploratory comparison after the score.
-- **After this PR a reader should believe:** it is open whether hunting whales of the Gulf of Mexico share a click pace over 10 km. Within an hour the numbers look smaller than at one place, later they do not, and two unlike recorders could be part of the reason. Nothing here shows that whales listen to each other.
+- **After this PR a reader should believe:** it is open whether hunting whales of the Gulf of Mexico share a click pace over 10 km. Within an hour the numbers look smaller than at one place, later the gap is small and not sure, and two unlike recorders could be part of the reason. Nothing here shows that whales listen to each other.
 
 ## Evidence
 
@@ -16,7 +16,7 @@ A vertical array (Woods Hole) and a bottom recorder (Cornell) lay 10.0 km apart 
 | **Planned test: up to one hour apart, two whales**, 2,678 couples, 47 days | **+0.164** | asked for +0.17, false pairings as high in 3.3%: **undecided** |
 | The same without the heaviest run of dates | +0.202 | asked for +0.20 |
 | 10 km less one place, same days, after the score | -0.33 (-0.52 to -0.23) | -0.38 to -0.29 without any one run of dates |
-| 10 km less one place, one to three hours apart, after the score | -0.03 (-0.16 to +0.13) | asked by @crimeacs, no gap after the first hour |
+| 10 km less one place, one to three hours apart, after the score | -0.03 (-0.16 to +0.13) | asked by @crimeacs. Three to six hours apart, on all days, -0.12 (-0.25 to -0.03) |
 | Whales heard at one moment, after the score | -0.34 (-0.53 to -0.15) | -0.47 to -0.20 |
 | The same if the whole loss between the two recorders falls on the 10 km | -0.20 (-0.39 to +0.01) | worst case |
 | Known before: at once at one place, and 31 to 120 km apart | +0.52, +0.01 | T-2560, T-2666 |
