@@ -1,0 +1,32 @@
+{
+  "seal": "036cfc0b81248c190584d382eb5cd2895d29a536eec4eb8079c3ac1a7867bb86",
+  "files": {
+    "s46-profiles.csv": "3db38b657a06ae67bcadce3b62936fd82ff5d6e515a3f97bebd056202f41c4af",
+    "s46-peaks.csv": "daf2841c4cc07ea6e64e312bbd1dcdcca9b65f96c938a4df7fc23559f13d6350",
+    "s46-draws.csv": "e15e7ccedb106db72701ef830371935c5a860dbb55cd8919093ee853e33156cb",
+    "s46-summary.csv": "d5e70e000eda9654c66b460b53fe8562535cd6db56b78b622c0c2384d6208e79",
+    "s46-curves.csv": "becd958369b50eae7ba9759f0876fca5d464d444c783e89ded1221bbcb918265",
+    "s46-predictions.csv": "c2b05cd654dfe9d58c1632e9796cb4b075671d264a50503402832c8351e4d62c",
+    "s46-transfer.csv": "9829de8d845c0438617c727847c0432daa601f5c1c638e5d701caa1febb50067"
+  },
+  "results": {
+    "counts": {
+      "localization": 20,
+      "fixed": 24,
+      "following": 0,
+      "stable": 0
+    },
+    "gates": {
+      "localization": true,
+      "fixed": true,
+      "following": false,
+      "stable": false
+    },
+    "transfer": {
+      "L3": false,
+      "L12": true,
+      "Q3": false
+    }
+  },
+  "cpu": 0.625
+}
