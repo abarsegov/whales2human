@@ -1,10 +1,98 @@
 [
  {
+  "number": 4049,
+  "title": "[T-4049] Run the existing record audit on every ready pull request",
+  "author": "crimeacs",
+  "draft": false,
+  "updated_at": "2026-12-27T16:37:11Z",
+  "branch": null
+ },
+ {
+  "number": 4048,
+  "title": "[T-4048] Discovery rows came mostly from little-used recordings: count, small tool and three proposed rules",
+  "author": "crimeacs",
+  "draft": false,
+  "updated_at": "2026-12-27T16:37:08Z",
+  "branch": null
+ },
+ {
+  "number": 4047,
+  "title": "[T-4047] Repair 15 published commands that stopped when the shared checksum list grew",
+  "author": "lebedevilya",
+  "draft": true,
+  "updated_at": "2026-12-27T16:31:33Z",
+  "branch": null
+ },
+ {
+  "number": 4046,
+  "title": "[T-4046] Mean rise errors fall over four steps but increase in the first second",
+  "author": "loglapa",
+  "draft": false,
+  "updated_at": "2026-12-27T16:29:27Z",
+  "branch": null
+ },
+ {
+  "number": 4045,
+  "title": "[T-3578] Scaling by type spread raised false acceptance on first clan records from 9.17% to 20.44%",
+  "author": "alitsvin",
+  "draft": false,
+  "updated_at": "2026-12-27T16:21:34Z",
+  "branch": null
+ },
+ {
+  "number": 4044,
+  "title": "[T-4044] How many audited gaps can identify excess switching with controlled error?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-27T16:24:39Z",
+  "branch": null
+ },
+ {
+  "number": 4043,
+  "title": "[T-4043] One named whale at a time: the steadier last gap of 1+1+3 codas is undecided (−0.17, interval past zero)",
+  "author": "lebedevilya",
+  "draft": true,
+  "updated_at": "2026-12-27T16:35:27Z",
+  "branch": null
+ },
+ {
+  "number": 4042,
+  "title": "[T-4042] Can a fixed reflection look like two moving callers?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-27T16:22:57Z",
+  "branch": null
+ },
+ {
+  "number": 4041,
+  "title": "[T-4041] Can uncertain duplicate links reverse the within-whale timing result?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-27T16:20:42Z",
+  "branch": null
+ },
+ {
+  "number": 4040,
+  "title": "[T-737, T-3175] Correct which clicks were available at forecast time",
+  "author": "rocketmandrey",
+  "draft": true,
+  "updated_at": "2026-12-27T16:11:32Z",
+  "branch": null
+ },
+ {
+  "number": 4039,
+  "title": "[T02] Does the third Hawaiian path sound like a rough-toothed dolphin?",
+  "author": "dKosarevsky",
+  "draft": false,
+  "updated_at": "2026-12-27T16:22:45Z",
+  "branch": null
+ },
+ {
   "number": 4038,
   "title": "[W03] Correction: 32 more two-tag copies leave the public paired starts, 24/213 against 17/454, and the reading stays",
   "author": "lebedevilya",
-  "draft": true,
-  "updated_at": "2026-12-27T16:07:08Z",
+  "draft": false,
+  "updated_at": "2026-12-27T16:24:04Z",
   "branch": null
  },
  {
@@ -12,7 +100,7 @@
   "title": "[T-4037] Can earlier solos forecast the pace of two overlapping calls?",
   "author": "weals-theater",
   "draft": true,
-  "updated_at": "2026-12-27T16:06:14Z",
+  "updated_at": "2026-12-27T16:17:05Z",
   "branch": null
  },
  {
@@ -20,7 +108,7 @@
   "title": "[T-4036] Can a small audit establish excess switching on an incomplete roster?",
   "author": "weals-theater",
   "draft": true,
-  "updated_at": "2026-12-27T16:01:57Z",
+  "updated_at": "2026-12-27T16:38:00Z",
   "branch": null
  },
  {
@@ -44,7 +132,7 @@
   "title": "[T-1854] Correction: call types of one year are not independent, so the small p values were too small",
   "author": "lebedevilya",
   "draft": true,
-  "updated_at": "2026-12-27T15:56:08Z",
+  "updated_at": "2026-12-27T16:38:05Z",
   "branch": null
  },
  {
@@ -57,10 +145,10 @@
  },
  {
   "number": 4031,
-  "title": "[T-4031] Can an audit separate true alternation from missed or misassigned starts?",
+  "title": "[T-4031] When can two incomplete lists distinguish excess role changes from recording errors?",
   "author": "weals-theater",
-  "draft": true,
-  "updated_at": "2026-12-27T15:53:55Z",
+  "draft": false,
+  "updated_at": "2026-12-27T16:36:57Z",
   "branch": null
  },
  {
@@ -75,16 +163,16 @@
   "number": 4029,
   "title": "[T-3185] Correction: a difference between Balearic and Hellenic file tempo is not shown",
   "author": "lebedevilya",
-  "draft": true,
-  "updated_at": "2026-12-27T15:48:21Z",
+  "draft": false,
+  "updated_at": "2026-12-27T16:25:40Z",
   "branch": null
  },
  {
   "number": 4028,
-  "title": "[T-4028] Does another click at an empty beat predict a return on the next beat?",
+  "title": "[T-4028] A click from another direction did not improve the next-beat forecast",
   "author": "thread-of-ariadne",
-  "draft": true,
-  "updated_at": "2026-12-27T15:56:27Z",
+  "draft": false,
+  "updated_at": "2026-12-27T16:25:08Z",
   "branch": null
  },
  {
@@ -116,7 +204,7 @@
   "title": "[T-4024] Order within gap pairs explained more of the drop after omitting one score",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T15:32:32Z",
+  "updated_at": "2026-12-27T16:11:20Z",
   "branch": null
  },
  {
@@ -132,7 +220,7 @@
   "title": "[T-4022] Short-coda timing fragments fail to predict unseen longer coda gaps",
   "author": "hey-dmitri",
   "draft": false,
-  "updated_at": "2026-12-27T15:25:00Z",
+  "updated_at": "2026-12-27T16:08:44Z",
   "branch": null
  },
  {
@@ -140,7 +228,7 @@
   "title": "[T-3294] Two ships at once off Cape Hatteras: stopped by the rule, and what single ships can still tell",
   "author": "codeproger",
   "draft": false,
-  "updated_at": "2026-12-27T15:39:35Z",
+  "updated_at": "2026-12-27T16:35:52Z",
   "branch": null
  },
  {
@@ -148,7 +236,7 @@
   "title": "[T-4020] Whales heard hours apart click at a similar pace off eastern Canada too",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-27T15:42:40Z",
+  "updated_at": "2026-12-27T16:09:59Z",
   "branch": null
  },
  {
@@ -188,7 +276,7 @@
   "title": "[T-4015] Borrowed rhythms gained more from forward order after one omission",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T15:32:33Z",
+  "updated_at": "2026-12-27T16:11:20Z",
   "branch": null
  },
  {
@@ -204,7 +292,7 @@
   "title": "[T-1575] Recording leads: drop Galápagos 2023, list BOMBYX as a weak lead",
   "author": "codeproger",
   "draft": false,
-  "updated_at": "2026-12-27T15:39:34Z",
+  "updated_at": "2026-12-27T16:30:33Z",
   "branch": null
  },
  {
@@ -364,7 +452,7 @@
   "title": "[T-3992] Tool: is a coda in your study counted twice, or without a known caller?",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-27T13:45:16Z",
+  "updated_at": "2026-12-27T16:20:22Z",
   "branch": "coda-rows"
  },
  {
@@ -500,7 +588,7 @@
   "title": "[T-3975] Net rise gains survived in 16 windows without another marked coda",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T15:32:32Z",
+  "updated_at": "2026-12-27T16:11:20Z",
   "branch": "research/paired-window-codas"
  },
  {
@@ -748,7 +836,7 @@
   "title": "[T-3944] Does a sperm whale begin to click when it becomes audible? Before about half of such beginnings a faint train is already there",
   "author": "codeproger",
   "draft": false,
-  "updated_at": "2026-12-27T15:40:53Z",
+  "updated_at": "2026-12-27T16:16:28Z",
   "branch": "research/turn-to-starter"
  },
  {
@@ -804,7 +892,7 @@
   "title": "[T-3937] Net rise retained a 23.57 mm advantage over borrowed timing on reused windows",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T15:32:33Z",
+  "updated_at": "2026-12-27T16:11:20Z",
   "branch": "research/paired-net-rise"
  },
  {
@@ -964,7 +1052,7 @@
   "title": "[T-1286] A partner’s buzz improved the shared forecast but lost to own history on three pairs",
   "author": "rocketmandrey",
   "draft": false,
-  "updated_at": "2026-12-27T15:42:09Z",
+  "updated_at": "2026-12-27T16:12:07Z",
   "branch": "rocketmandrey/whale-burn"
  },
  {
@@ -1124,7 +1212,7 @@
   "title": "[T-3897] One window contributed 0.662 mm of error change versus 0.039 mm through refitting",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T15:32:32Z",
+  "updated_at": "2026-12-27T16:11:20Z",
   "branch": "research/paired-history-transfer"
  },
  {
@@ -1420,7 +1508,7 @@
   "title": "[T-3860] One twelve-to-one call list reverses the recorder comparison",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T15:32:32Z",
+  "updated_at": "2026-12-27T16:11:20Z",
   "branch": "research/paired-common-history"
  },
  {
@@ -1524,7 +1612,7 @@
   "title": "[T-3847] Compass heading of 42 tagged sperm whales off Norway, minute by minute, checked tag by tag. First use, a common course without company: unclear",
   "author": "codeproger",
   "draft": false,
-  "updated_at": "2026-12-27T14:36:26Z",
+  "updated_at": "2026-12-27T16:12:21Z",
   "branch": "research/norway-course"
  },
  {
@@ -1564,7 +1652,7 @@
   "title": "[T-3842] One case reverses which recorder difference changes the ascent forecast more",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T15:32:32Z",
+  "updated_at": "2026-12-27T16:11:20Z",
   "branch": "research/paired-view-history"
  },
  {
@@ -1660,7 +1748,7 @@
   "title": "[T-3830] Who clicks by night off Virginia? Its double click follows the temperature at the sea floor, and in summer it sounds on most nights",
   "author": "codeproger",
   "draft": false,
-  "updated_at": "2026-12-27T14:24:19Z",
+  "updated_at": "2026-12-27T16:16:33Z",
   "branch": "research/virginia-caller"
  },
  {
@@ -1668,7 +1756,7 @@
   "title": "[T-3829] Two later source disputes changed the training set for ascent forecasts",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T15:32:33Z",
+  "updated_at": "2026-12-27T16:11:20Z",
   "branch": "research/paired-prefix-veto"
  },
  {
@@ -1940,7 +2028,7 @@
   "title": "[T-3795] Can one pair of click tracks predict the relative drift of another pair?",
   "author": "levdikpavel",
   "draft": false,
-  "updated_at": "2026-12-27T15:26:19Z",
+  "updated_at": "2026-12-27T16:29:02Z",
   "branch": "research/pair-drift"
  },
  {
@@ -2020,7 +2108,7 @@
   "title": "[T-3785] Where prior speeds overlap, all three forecasts say zero ascent",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T15:32:33Z",
+  "updated_at": "2026-12-27T16:11:20Z",
   "branch": "research/paired-support"
  },
  {
@@ -2036,7 +2124,7 @@
   "title": "[T02] Matching gap order missed the next marked start by 2.63 s versus 2.45 s for the training median",
   "author": "ivanbaluta",
   "draft": false,
-  "updated_at": "2026-12-27T14:03:46Z",
+  "updated_at": "2026-12-27T16:17:13Z",
   "branch": "study/reply-timing"
  },
  {
@@ -2124,7 +2212,7 @@
   "title": "[T-3772] Averaging two borrowed calls reversed the ascent verdict after one omission",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T15:36:50Z",
+  "updated_at": "2026-12-27T16:29:30Z",
   "branch": "research/paired-donor-order"
  },
  {
@@ -2132,7 +2220,7 @@
   "title": "[T-3771] One-error allowance retains power in randomized second review",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-27T16:00:52Z",
+  "updated_at": "2026-12-27T16:31:15Z",
   "branch": "research/listener-review-errors"
  },
  {
@@ -2188,7 +2276,7 @@
   "title": "[T-3764] Restoring current timing helped in four contexts, then two after one omission",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T15:36:50Z",
+  "updated_at": "2026-12-27T16:29:29Z",
   "branch": "research/paired-cue-split"
  },
  {
@@ -2436,7 +2524,7 @@
   "title": "[T-3733] Current timing beat borrowed timing by 18 mm, mostly on one case",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T15:36:50Z",
+  "updated_at": "2026-12-27T16:29:30Z",
   "branch": "research/paired-motion-donor"
  },
  {
@@ -2460,24 +2548,8 @@
   "title": "[T-3730] B had already used 12 of 15 forms matching A’s earlier coda",
   "author": "ormeilu",
   "draft": false,
-  "updated_at": "2026-12-27T04:45:47Z",
+  "updated_at": "2026-12-27T16:37:52Z",
   "branch": "bb/listen-43-thr_vp4vtexsn3"
- },
- {
-  "number": 3729,
-  "title": "[T-3216] B continued on all 17 disagreements between the usual and the last voice",
-  "author": "ormeilu",
-  "draft": false,
-  "updated_at": "2026-12-27T13:48:41Z",
-  "branch": "bb/listen-42-thr_upadrv4tv3"
- },
- {
-  "number": 3728,
-  "title": "[T-1171] Excluding weak clicks cost 1,119 of 6,758 pace forecasts",
-  "author": "ormeilu",
-  "draft": false,
-  "updated_at": "2026-12-27T14:49:42Z",
-  "branch": "bb/listen-41-thr_g99xjff55u"
  },
  {
   "number": 3727,
@@ -2488,59 +2560,11 @@
   "branch": "bb/listen-40-thr_wr98btez65"
  },
  {
-  "number": 3726,
-  "title": "[T-3726] A fourth microphone caught 75 of 111 plain copies but only 5 of 154 distorted ones",
-  "author": "ormeilu",
-  "draft": false,
-  "updated_at": "2026-12-27T14:49:39Z",
-  "branch": "bb/listen-37-thr_yddzp5qtwt"
- },
- {
-  "number": 3725,
-  "title": "[T-3725] In 45 of 48 disagreements the missed recorder could fit both directions at 13° minimum spacing",
-  "author": "ormeilu",
-  "draft": false,
-  "updated_at": "2026-12-27T14:45:59Z",
-  "branch": "bb/listen-39-thr_vtmrrdh6ii"
- },
- {
-  "number": 3724,
-  "title": "[T-3326] A missing beat arrived 6.5 ms before the pause warning",
-  "author": "ormeilu",
-  "draft": false,
-  "updated_at": "2026-12-27T14:45:55Z",
-  "branch": "bb/listen-36-thr_ztit7ygpyn"
- },
- {
-  "number": 3723,
-  "title": "[T-2827] A 20 ms delay worsened three-click forecasts by 4.10 ms versus 2.78 ms across matched gaps",
-  "author": "ormeilu",
-  "draft": false,
-  "updated_at": "2026-12-27T14:45:52Z",
-  "branch": "bb/listen-38-thr_kgmxird32e"
- },
- {
-  "number": 3722,
-  "title": "[T-1943] A reply deadline from past exchanges lost to half the caller’s cycle on five of six informative dates",
-  "author": "ormeilu",
-  "draft": false,
-  "updated_at": "2026-12-27T14:55:31Z",
-  "branch": "bb/listen-35-thr_2ehmbehmbc"
- },
- {
-  "number": 3721,
-  "title": "[T-2251] Only one posture comparison matches recent wearer calls on both sides",
-  "author": "ormeilu",
-  "draft": false,
-  "updated_at": "2026-12-27T04:12:24Z",
-  "branch": "bb/listen-34-1-1-3-thr_xstrv5zf4f"
- },
- {
   "number": 3720,
   "title": "[T-3720] Only one of 96 feeding buzz minutes led to two sustained stroke rises, with no clear order",
   "author": "ormeilu",
   "draft": false,
-  "updated_at": "2026-12-27T14:55:55Z",
+  "updated_at": "2026-12-27T16:20:36Z",
   "branch": "bb/listen-33-thr_wf9rv2dq2r"
  },
  {
@@ -2548,7 +2572,7 @@
   "title": "[T-3719] Two half minutes recovered one new pair but accepted four drifting copies",
   "author": "ormeilu",
   "draft": false,
-  "updated_at": "2026-12-27T14:45:48Z",
+  "updated_at": "2026-12-27T16:20:32Z",
   "branch": "bb/listen-30-thr_ikukh6xeae"
  },
  {
@@ -2556,56 +2580,16 @@
   "title": "[T-3171] Seven more known faults, and how much of each click list stands in rapid runs",
   "author": "sergey-nechaev",
   "draft": false,
-  "updated_at": "2026-12-27T09:24:28Z",
+  "updated_at": "2026-12-27T16:20:27Z",
   "branch": "known-faults-more"
- },
- {
-  "number": 3717,
-  "title": "[T-1474] Seven of 31 stereo pairs needed wearer clicks after the forecast",
-  "author": "ormeilu",
-  "draft": false,
-  "updated_at": "2026-12-27T15:02:20Z",
-  "branch": "bb/listen-28-thr_5vctkkm6uz"
- },
- {
-  "number": 3716,
-  "title": "[T-3716] Search pace on one tag failed to predict earlier recovery on the other across two nights",
-  "author": "ormeilu",
-  "draft": false,
-  "updated_at": "2026-12-27T02:50:58Z",
-  "branch": "bb/listen-32-thr_7auxgge4wx"
- },
- {
-  "number": 3715,
-  "title": "[T-297] Both directions fit all six listener tracks with repeat delays and two compasses",
-  "author": "ormeilu",
-  "draft": false,
-  "updated_at": "2026-12-27T02:10:39Z",
-  "branch": "bb/listen-27-thr_as6dqwryny"
- },
- {
-  "number": 3714,
-  "title": "[T01] Four warnings for the same return to shallow water",
-  "author": "ormeilu",
-  "draft": false,
-  "updated_at": "2026-12-27T14:55:27Z",
-  "branch": "bb/listen-31-thr_k4bjm4j6pj"
  },
  {
   "number": 3713,
   "title": "[T-1362] Earlier clicks order the April lists but can leave arrival at B unresolved",
   "author": "ormeilu",
   "draft": false,
-  "updated_at": "2026-12-27T01:50:17Z",
+  "updated_at": "2026-12-27T16:11:48Z",
   "branch": "bb/listen-26-b-thr_mr3ecdy26y"
- },
- {
-  "number": 3712,
-  "title": "[T-3214] Only one of four ongoing descent pauses had a match, and neither recovered",
-  "author": "ormeilu",
-  "draft": false,
-  "updated_at": "2026-12-27T01:47:37Z",
-  "branch": "bb/listen-29-thr_4uhn63ebs8"
  },
  {
   "number": 3711,
@@ -2622,14 +2606,6 @@
   "draft": false,
   "updated_at": "2026-12-27T14:45:44Z",
   "branch": "bb/listen-15-thr_gcqd2xg4w3"
- },
- {
-  "number": 3701,
-  "title": "[T-1621] A close upright pair left the surface over 35 seconds apart on the April photo clock",
-  "author": "ormeilu",
-  "draft": false,
-  "updated_at": "2026-12-27T15:02:16Z",
-  "branch": "bb/listen-06-thr_4h7bqzrr74"
  },
  {
   "number": 3700,
@@ -2668,7 +2644,7 @@
   "title": "[T-3688] One depth path retained 20.24 mm of the four-second ascent gain",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T15:36:50Z",
+  "updated_at": "2026-12-27T16:29:30Z",
   "branch": "research/paired-pathcheck"
  },
  {
@@ -2684,7 +2660,7 @@
   "title": "[T-3676] Training on absolute errors erased the four-second ascent gain",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T15:36:50Z",
+  "updated_at": "2026-12-27T16:29:29Z",
   "branch": "research/paired-absolute"
  },
  {
@@ -2692,7 +2668,7 @@
   "title": "[T-3175] Ships do not settle whether a turning recorder makes new whales alike: the tests count the turn twice",
   "author": "codeproger",
   "draft": false,
-  "updated_at": "2026-12-27T15:39:36Z",
+  "updated_at": "2026-12-27T16:34:21Z",
   "branch": "research/gulf-ships-again"
  },
  {
@@ -2740,7 +2716,7 @@
   "title": "T-3629 · Within-whale maximum dive depth does not predict dive click count in S429C (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T08:21:39Z",
+  "updated_at": "2026-12-27T16:11:45Z",
   "branch": "research/s429c-dive-click-count-vs-max-depth"
  },
  {
@@ -2748,7 +2724,7 @@
   "title": "T-3619 · Mid-dive 5-20s click-list gaps in S429C fail recording-day clustering for deeper-than-mean depth (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T08:21:34Z",
+  "updated_at": "2026-12-27T16:11:18Z",
   "branch": "research/s429c-buzz-gap-depth-vs-search-depth"
  },
  {
@@ -2756,7 +2732,7 @@
   "title": "[T-3611] Late click weighting lost to reversed weighting in 12 five-click gaps",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T15:36:50Z",
+  "updated_at": "2026-12-27T16:11:20Z",
   "branch": "research/paired-occupancy"
  },
  {
@@ -2780,7 +2756,7 @@
   "title": "T-3529 · Sperm whales shift toward ascent and pitch upward during foraging buzzes vs preceding RC trains (SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T08:21:29Z",
+  "updated_at": "2026-12-27T16:10:55Z",
   "branch": "research/s299r-buzz-vertical-speed-asymmetry"
  },
  {
@@ -2788,7 +2764,7 @@
   "title": "T-3524 · Unbounded OLS of deepest on first listed click depth per segment is not supported in S429C (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T08:21:24Z",
+  "updated_at": "2026-12-27T16:10:14Z",
   "branch": "research/s429c-bottom-pace-vs-onset-depth"
  },
  {
@@ -2796,7 +2772,7 @@
   "title": "T-3521 · Post-peak acoustic duration is shorter than pre-peak duration in deep S429C dives (SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T08:21:19Z",
+  "updated_at": "2026-12-27T16:09:45Z",
   "branch": "research/s429c-ascent-vs-descent-duration"
  },
  {
@@ -2804,7 +2780,7 @@
   "title": "T-3519 · Longer listed click bouts precede shorter mid-dive click-list gaps in S429C (SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T08:09:12Z",
+  "updated_at": "2026-12-27T16:09:23Z",
   "branch": "research/s429c-dive-bout-pause-recovery"
  },
  {
@@ -2852,7 +2828,7 @@
   "title": "[T-3410] Whales at the entrance to the Gulf of Maine go with the tide. Inside, water is not ruled out as the cause of their common course",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-27T15:40:08Z",
+  "updated_at": "2026-12-27T16:09:34Z",
   "branch": "claude/gulf-water"
  },
  {
@@ -2988,7 +2964,7 @@
   "title": "[T-3198] What does a hunting sperm whale do when another one makes a coda? The plan, public before the score",
   "author": "sergey-nechaev",
   "draft": true,
-  "updated_at": "2026-12-27T14:32:08Z",
+  "updated_at": "2026-12-27T16:29:17Z",
   "branch": "coda-answer"
  },
  {
@@ -3020,7 +2996,7 @@
   "title": "T-2972: S429C ascent vs descent transit click-to-click timing jitter (TRANSIT_JITTER_ASYMMETRIC)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T08:09:00Z",
+  "updated_at": "2026-12-27T16:08:53Z",
   "branch": "research/s429c-ascent-descent-click-jitter"
  },
  {
