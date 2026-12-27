@@ -1,0 +1,7 @@
+Shared-motion null <1e-9 deg. Both projection and constrained-fit checks active.
+angle_deg informative_groups ideal_gain_pct background_gain_pct
+0 5 100.00000000 3.62184271
+90 5 100.00000000 -5.86183854
+180 5 100.00000000 -9.50081758
+270 5 100.00000000 -2.79206061
+All measured-background gains >=2%: False

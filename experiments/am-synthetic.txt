@@ -1,0 +1,4 @@
+ideal ramp max error in degrees 6.661338147750939e-16
+All four angles. Shared absolute movement, fixed amplitude: 0 deg
+Amplitudes 1 and 3 deg, shared absolute movement: 0.235702260 deg RMS
+Amplitude-proportional deflection + no phase shift reproduces every wave to 1e-9 deg.
