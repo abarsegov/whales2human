@@ -1,0 +1,20 @@
+selfcheck passed
+development pairs, targets, coefficient 3000 1228 0.4108559262
+test pairs, duration pass 3081 1206
+omit-busy targets, dates, original, duration 100 33 10.37629920 2.46261299
+allowed, adverse, targets with adverse link 67 38 30
+minimum, solver lower, fractional lower, reuse earlier 3.05667898 3.05667898 3.05667898 2.56199757
+pairs, later dates in one optimum 24 12
+equal-date targets, dates, original, duration 362 35 13.60917135 9.15736378
+allowed, adverse, targets with adverse link 1212 622 236
+minimum, solver lower, fractional lower, reuse earlier 8.61399785 8.61399785 8.61393688 8.46605986
+pairs, later dates in one optimum 158 14
+zero-spare targets, dates, original, duration 362 35 12.37169909 1.72644826
+allowed, adverse, targets with adverse link 1011 531 217
+minimum, solver lower, fractional lower, reuse earlier 6.82956284 6.82956284 6.82956284 5.38029112
+pairs, later dates in one optimum 148 11
+full targets, dates, original, duration 634 50 12.31786947 1.05574001
+allowed, adverse, targets with adverse link 1875 967 453
+minimum, solver lower, fractional lower, reuse earlier 0.01895893 0.01895893 0.01879400 -3.71267742
+pairs, later dates in one optimum 264 39
+Verified disjoint assignments, prediction rebuilds and solver bounds.
