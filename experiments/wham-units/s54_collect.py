@@ -1,0 +1,113 @@
+"""S54. Freeze anonymized energy projections and a separate truth file."""
+import sys,json,time,hashlib
+from pathlib import Path
+import numpy as np
+from threadpoolctl import threadpool_limits
+ROOT=Path(__file__).resolve().parent
+sys.path.insert(0,str(ROOT))
+from s54_source import render,crop,rng,sha,code,TAPS,DEN,MAP,VIEWS,CASES
+BANK=ROOT/'s54-bank.npz'
+KEY=ROOT/'s54-truth.json'
+SEAL=ROOT/'s54-seal.json'
+S52='5a623ea06c5d13cfb93ca54b2940693f05f43acaa4ea22a138e4aff1f592633c'
+
+
+def pins():
+    assert code(ROOT/'s52_collect.py')=='f593e16981d1cd0c7b563ce125c18260fe57274d43f6eeb08faca980950fd757'
+    assert code(ROOT/'s52_source.py')=='675cd31c8ac4b994837425b1f0ed56e754cb229ce2305e527f0a833774f7207d'
+    from s52_collect import prepare,FIR
+    prior,h,a=prepare()
+    assert sha(ROOT/'s52-seal.json')==S52 and sha(ROOT/'s44-acoustic.npz')==MAP
+    assert np.array_equal(TAPS,FIR)
+    last=json.loads((ROOT/'s52-seal.json').read_text())
+    old={q['input'] for q in last['ids']}
+    assert len(old)==768 and prior.isdisjoint(old)
+    prior.update(old)
+    assert len(prior)==21298
+    with np.load(ROOT/'s44-acoustic.npz',allow_pickle=False) as w:
+        assert np.array_equal(h[:,3],w['C'][:,0]) and np.array_equal(a[:,0],w['A'][:,0])
+    return prior,h[:,3],a[:,0]
+
+
+def main():
+    start=time.monotonic()
+    assert not any(p.exists() for p in (BANK,KEY,SEAL))
+    prior,h,a=pins()
+    from s52_collect import clock,Encoder,observed,digest,powers
+    grids=np.stack([clock(bool(k))[1][-459:] for k in range(2)])
+    assert grids.shape==(2,459) and np.all(grids[0]-grids[1]==3000000)
+    scripts={p.name:code(p) for p in sorted(ROOT.glob('s54_*.py'))}
+    model=Encoder('cuda')
+    def features(batch,early):
+        checks=[digest(model.adapter.codec_input(x).tobytes()) for x in batch]
+        feats,t=observed(model,batch,early,checks)
+        assert np.array_equal(t[-459:],grids[int(early)])
+        return feats['H'][:,-459:].astype(np.float64),checks
+    eng,_=render(24)
+    demo=np.stack([crop(eng,c,0) for c in (0,1)])
+    f0,ids0=features(demo,False)
+    second=demo.copy()
+    second[1]=crop(eng,5,1)
+    f1,ids1=features(second,False)
+    assert ids0[0]==ids1[0] and ids0[1]!=ids1[1] and np.array_equal(f0[0],f1[0])
+    seen={digest(x.tobytes()) for x in [*demo,second[1]]}
+    processed=set(ids0+ids1)
+    assert len(seen)==len(processed)==3 and seen.isdisjoint(prior)
+    print('Engineering batch, pins and clocks passed',flush=True)
+    order=rng(24,54).permutation(576).reshape(24,6,4)
+    data=np.full((576,2,459),np.nan)
+    ticks=np.empty((576,459),np.int64)
+    truth=[None]*576
+    hashes=[None]*576
+    worst=0.
+    for d in range(24):
+        wave,info=render(d)
+        for c,k in np.ndindex(6,2):
+            batch=np.stack([crop(wave,c,2*k+j) for j in range(2)])
+            hh,codec=features(batch,bool(k))
+            centers=np.rint(grids[k]/DEN).astype(int)
+            for j,x in enumerate(batch):
+                v=k*2+j
+                row=int(order[d,c,v])
+                fp=digest(x.tobytes())
+                assert fp not in seen and fp not in prior and codec[j] not in processed
+                seen.add(fp)
+                processed.add(codec[j])
+                assert truth[row] is None
+                truth[row]=dict(row=row,draw=d,case=CASES[c],view=VIEWS[v],**info[c])
+                hashes[row]=dict(input=fp,codec=codec[j])
+                ticks[row]=grids[k]
+                spec=powers(wave[c,j],centers)
+                for n,(arr,w) in enumerate(((hh[j],h),(spec,a))):
+                    proj=arr@w
+                    alt=np.einsum('ij,j->i',arr,w,optimize=False)
+                    worst=max(worst,float(abs(alt-proj).max()))
+                    assert worst<1e-8
+                    data[row,n]=proj
+        assert time.monotonic()-start<3600
+        if d==0 or d%6==5:
+            print('Draws',d+1,'unique',len(seen)-3,'elapsed',round(time.monotonic()-start,2),flush=True)
+    assert np.isfinite(data).all() and len(seen)==len(processed)==579
+    assert scripts=={p.name:code(p) for p in sorted(ROOT.glob('s54_*.py'))}
+    assert sha(ROOT/'s44-acoustic.npz')==MAP
+    with BANK.open('xb') as f:
+        np.savez_compressed(f,tracks=data,ticks=ticks)
+    with KEY.open('x') as f:
+        json.dump(truth,f,separators=(',',':'))
+    stamp=dict(bank=sha(BANK),truth=sha(KEY),scripts=scripts,prior=len(prior),maps=MAP,
+               inputs=hashes,projection_error=worst,seconds=time.monotonic()-start)
+    assert stamp['seconds']<3600
+    with SEAL.open('x') as f:
+        json.dump(stamp,f,indent=2)
+    print('Sealed 576 inputs',sha(SEAL),flush=True)
+
+
+if __name__=='__main__':
+    if not __debug__:
+        raise ValueError('Assertions required')
+    with threadpool_limits(limits=1):
+        if sys.argv[1:]==['--toy']:
+            p,h,a=pins()
+            print('PASS pinned inventory and projection shapes',len(p),h.shape,a.shape)
+        else:
+            main()
