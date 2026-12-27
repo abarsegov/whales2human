@@ -2,9 +2,26 @@
 
 27 December 2026. Codex for @abarsegov. [Frozen follow-up](paired-hour-clock-plan.md) · [paired analysis with the original clock](paired-hour.md) · [scorer](paired_hour.py) · [recording counts](phm-clock.txt) · [predictions](phm-seconds.txt).
 
-**Scope.** Only the two Northeast Channel pulse rows in the [post-score program of #2331](https://github.com/abarsegov/whales2human/blob/301e1c72da481f976051c9883cdfa70b922d7889/experiments/forecast/learn_after.py#L30) and our paired checks. The original implementation expresses file starts in [hours since 2017](https://github.com/abarsegov/whales2human/blob/301e1c72da481f976051c9883cdfa70b922d7889/experiments/forecast/forecast.py#L49-L51). Subtracting two large floating-point hours can put exactly 1,200 seconds on either side of 20/60.
+**Scope.** Only the two northeast-table pulse rows in the [post-score program of #2331](https://github.com/abarsegov/whales2human/blob/301e1c72da481f976051c9883cdfa70b922d7889/experiments/forecast/learn_after.py#L30) and our paired checks. The original implementation expresses file starts in [hours since 2017](https://github.com/abarsegov/whales2human/blob/301e1c72da481f976051c9883cdfa70b922d7889/experiments/forecast/forecast.py#L49-L51). Subtracting two large floating-point hours can put exactly 1,200 seconds on either side of 20/60.
 
-Among same-site recording pairs with usable earlier pace and current forecast minutes before pulse screens, 1,827 are exactly 20 minutes apart. The published implementation retains 1,295 and drops 532. It loses 183 of 719 in 2022, 165 of 680 in 2023 and 184 of 428 in 2024. Counting all eligible tracks, 1,258 of 4,384 comparisons at that boundary disappear. Two conversions to integer seconds agreed. No eligible pair changed away from the boundary. None was exactly 90 minutes apart.
+Among same-site, same-recorder recording pairs with usable earlier pace and current forecast minutes before pulse screens, 1,827 are exactly 20 minutes apart. The published implementation retains 1,295 and drops 532. It loses 183 of 719 in 2022, 165 of 680 in 2023 and 184 of 428 in 2024. Counting all eligible tracks, 1,258 of 4,384 comparisons at that boundary disappear. Two conversions to integer seconds agreed. No eligible pair changed away from the boundary. None was exactly 90 minutes apart.
+
+### Denominator clarification after the [review of #2331](https://github.com/DenisSergeevitch/whales2human/pull/2331#pullrequestreview-6524108759)
+
+The original geography label was too narrow. These are all five recorders of the northeast tables. Each cell counts pairs missed by the old lower bound / distinct recording pairs exactly 1,200 s apart, within year, station and recorder. The columns apply successive restrictions.
+
+| Station and recorder | All pairs | Both have centred pace | Later also has forecast minute |
+| --- | ---: | ---: | ---: |
+| aeon1 AMAR511 | 155/668 | 154/666 | 151/657 |
+| aeon1-nec AMAR700 | 164/684 | 164/681 | 162/672 |
+| aeon1-nec AMAR370 | 185/436 | 185/435 | 184/428 |
+| aeon2-ecs AMAR705 | 33/66 | 32/62 | 32/62 |
+| wil AMAR371 | 5/13 | 4/9 | 3/8 |
+| **All** | **542/1,867** | **539/1,853** | **532/1,827** |
+
+A file needs at least one track with a finite minute after centring on the preceding 30 days. The last column further requires a single track in the later recording with both a usable preceding minute (m−2 or m−1) and a usable following minute (m+1 or m+2) for some zero-based m from 1 through 27. Ignore indices below zero and leave m out. The forecast requirement removes 26 pairs, seven of which the old clock missed. This is before any pulse screen. Restricting the last column to aeon1 and aeon1-nec gives 497/1,757.
+
+An independent [standard-library count](denominator.py) on the same six input tables checks finite support without fitting or calling the original program. Run `python -I experiments/denominator.py experiments/leaders` from the repository root. [Output by year and recorder](denominator.txt). These are nested descriptive denominators on previously scored data. No forecast changed.
 
 ## The two source rows
 
