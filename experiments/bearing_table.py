@@ -213,3 +213,137 @@ if __name__ == "__main__":
     verify()
     if sys.argv[1] == "geometry":
         geometry()
+
+
+LABELS = ("another", "group", "own", "joint", "hour", "far", "added")
+CUTS = dict(side=9., depth=8.8, rate=5.1)
+INDEX = {0: "recording", 1: "forecast", 2: "day"}
+
+
+def subset(c, idx):
+    return {k: v[idx] for k, v in c.items()}
+
+
+def predict(train, test):
+    betas = [F.fit(train, who, F.weights(train)) for who in F.WHO]
+    return [F.design(test, who) @ beta for who, beta in zip(F.WHO, betas)]
+
+
+def value(c, pred, col, how="recording", season=None):
+    idx = slice(None) if season is None else c["name"] == season
+    result = subset(c, idx)
+    w = F.weights(result, how)
+    a = pred[3 if col == 6 else col][idx]
+    b = pred[2][idx] if col == 6 else np.zeros(len(a))
+    s = F.skill(result, a, w, other=b if col == 6 else None)
+    valid = np.isfinite(a) & np.isfinite(b)
+    day = result["day"][valid]
+    y = result["y"][valid]
+    gain = w[valid] * ((y-b[valid])**2 - (y-a[valid])**2)
+    total = w[valid] * y**2
+    days, index = np.unique(day, return_inverse=True)
+    vec = np.array([np.bincount(index, v) for v in (gain, total)]).T
+    assert np.isclose(s[0], gain.sum()/total.sum(), atol=1e-12)
+    return s, dict(zip(days, vec))
+
+
+def paired(l, r):
+    dates = sorted(set(l) | set(r))
+    v = np.array([[s.get(d, np.zeros(2)) for d in dates] for s in (l, r)])
+    draw = np.random.default_rng(0).integers(len(dates), size=(4000, len(dates)))
+
+    def delta(t):
+        return 100 * (t[1, ..., 0]/t[1, ..., 1] - t[0, ..., 0]/t[0, ..., 1])
+
+    avg = v.sum(axis=1)
+    draws = delta(v[:, draw, :].sum(2))
+    return delta(avg), np.percentile(draws, [2.5, 97.5]), delta(avg[:, None, :] - v)
+
+
+def triple(s):
+    return " ".join(f"{n:+.5f}" for n in [100*s[0], *(100*s[1])])
+
+
+def printed(kind, c, pred):
+    target = (F.HERE / "test.txt").read_text(encoding="utf-8").splitlines()
+    title = dict(side="SIDEWAYS SPEED", depth="DEPTH", rate="SPEED UP OR DOWN")[kind]
+    k = target.index(next(line for line in target if line.startswith(title + " coefficients")))
+    saved = []
+    for line in target[k+1:]:
+        if not line.startswith(" "):
+            break
+        if " forecasts," in line:
+            saved.append(line.strip())
+    printed_rows = io.StringIO()
+    with contextlib.redirect_stdout(printed_rows):
+        for how in INDEX.values():
+            for col in range(7) if how == "recording" else (0, 6):
+                label = F.WHO[col] if col < 6 else "what another whale adds to its own"
+                F.say(label, value(c, pred, col, how)[0])
+        for name in TEST:
+            F.say("another whale, " + name, value(c, pred, 0, season=name)[0])
+    actual = [line.strip() for line in printed_rows.getvalue().splitlines()]
+    if saved != actual:
+        raise ValueError((len(saved), len(actual), [(a,b) for a,b in zip(saved,actual) if a!=b][:2]))
+    print(kind, "reproduced", len(saved), "printed held rows")
+
+
+def plant(kind, c):
+    # The original one-fifth decision benchmark is itself estimated on development.
+    week = np.array([f"{a} {int(h // 168)}" for a, h in zip(c["name"], c["hour"])])
+    good = np.isfinite(c["another"] + c["own"])
+    d = subset(c, good)
+    d["y"] = d["y"] + .2 * (d["another"] - d["own"])
+    pred = {}
+    for col in (2, 3):
+        who = F.WHO[col]
+        g = np.full(len(d["y"]), np.nan)
+        for w in np.unique(week[good]):
+            test = week[good] == w
+            tr = subset(d, ~test)
+            g[test] = F.design(d, who)[test] @ F.fit(tr, who, F.weights(tr))
+        pred[col] = g
+    return value(d, pred, 6)[0]
+
+
+def scores():
+    for kind in KINDS:
+        for names in (DEV, TEST):
+            equal(F.cases(kind, names), cases(kind, names, A))
+        tr, c = (cases(kind, names, A) for names in (DEV, TEST))
+        printed(kind, c, predict(tr, c))
+    print("kind weighting source | A [95%] N | C [95%] N | delta [paired 95%] pp | CI_class_change")
+    for kind in KINDS:
+        saved = {}
+        for mode in (A, P, M, C):
+            tr, c = (cases(kind, names, mode) for names in (DEV, TEST))
+            guess = predict(tr, c)
+            saved[mode] = c, guess
+            if mode == C:
+                for rotation in (90, 180):
+                    a, b = (cases(kind, names, mode, rotation) for names in (DEV, TEST))
+                    equal(tr, a)
+                    equal(c, b)
+                    np.testing.assert_allclose(guess, predict(a, b), atol=1e-9, rtol=0)
+            bs = plant(kind, tr)
+            if mode == A:
+                assert round(bs[0]*100, 1) == CUTS[kind]
+            alone = value(c, guess, 0)[0]
+            added = value(c, guess, 6)[0]
+            print(kind, mode, "another", triple(alone), "added", triple(added),
+                  "plant20", triple(bs), "tells", bool(alone[1][0] > 0),
+                  "below20", bool(added[1][1] < bs[0]))
+        tasks = [(how, col, None) for how in INDEX.values()
+                 for col in (range(7) if how == "recording" else (0, 6))]
+        for how, col, season in tasks + [("recording", 0, s) for s in TEST]:
+            (a, old), (b, new) = (value(*saved[m], col, how, season) for m in (A, C))
+            diff, ci, _ = paired(old, new)
+            status = lambda s: (s[1][0] > 0, s[1][1] < 0)
+            assert abs(diff-100*(b[0]-a[0])) < 1e-9
+            print(kind, season or how, LABELS[col], triple(a), a[2], triple(b), b[2],
+                  f"{diff:+.5f} {ci[0]:+.5f} {ci[1]:+.5f}", status(a) != status(b))
+    print("rotated held and development tables and all predictions agree")
+
+
+if __name__ == "__main__" and sys.argv[1] == "scores":
+    scores()
