@@ -1,0 +1,4 @@
+same tags, one scope per REC pairs 2344 issued 14 first 13 both 9 outsider 5 tag prefixes with both 1
+all views, one scope per REC pairs 3621 issued 15 first 14 both 9 outsider 5 tag prefixes with both 1
+additional views only, issued / first / both / outsider 1 1 0 0
+minimum shortfall at 60 resolved 51

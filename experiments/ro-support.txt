@@ -1,0 +1,3 @@
+parent 2344 adjacent pairs, issued / first / both / outsider 14 13 9 5
+S01 rows 3840 exact RECs 219 tag prefixes 22
+unparsed RECs 0 worst-case extra pairs 0 unusable labels 0

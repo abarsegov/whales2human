@@ -1,0 +1,5 @@
+all views, distinct label per row pairs 3621 issued 86 first 76 both 45 outsider - tag prefixes with both 8
+additional two-mark windows after removing role-equality constraints 36
+minimum shortfall at 60 resolved 15
+second implementation matches all issue keys and follow lengths in both runs,
+and the numeric outsider flags. No outsider estimate under relabeling.
