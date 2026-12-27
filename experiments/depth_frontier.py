@@ -73,3 +73,149 @@ def reproduce(data):
 
 if __name__ == "__main__" and sys.argv[1] == "examples":
     reproduce(inputs())
+
+
+class Bound:
+    def __init__(self, data):
+        self.j, top, low, self.date = data
+        groups = {}
+        for k, t in enumerate(self.j):
+            groups.setdefault(t, []).append(k)
+        self.groups = list(groups.values())
+        assert all(len(set(self.date[g])) == 1 for g in self.groups)
+        ratios = [float(x).as_integer_ratio() for x in list(top) + list(low)]
+        scale = max(b for a, b in ratios)  # binary denominators are powers of two
+        nums = [a*(scale//b) for a, b in ratios]
+        n = len(top)
+        self.a, self.b = nums[:n], nums[n:]
+        self.L = lcm(*range(1, max(map(len, self.groups)) + 1))
+        self.unit = self.L * scale
+        assert min(self.b) > 0
+
+    def evaluate(self, removed):
+        a = b = 0
+        for g in self.groups:
+            keep = [k for k in g if k not in removed]
+            if keep:
+                w = self.L // len(keep)
+                a += sum(self.a[k] for k in keep) * w
+                b += sum(self.b[k] for k in keep) * w
+        assert b > 0
+        return Fraction(a, b)
+
+    def solve(self, r, cap, mode="free"):
+        # Each state is the minimum for EXACTLY that many omissions so far.
+        num, den = r.numerator, r.denominator
+        z = [a*den - b*num for a, b in zip(self.a, self.b)]
+        best = [0]
+        path = []
+        for group in self.groups:
+            g = sorted(group, key=z.__getitem__)
+            n = len(g)
+            limit = n - int(mode == "keep-all-targets")
+            if mode == "spare" and self.date[g[0]] == "20191105":
+                limit = 0
+            costs = [0] * (n+1)
+            running = 0
+            for k, ix in enumerate(g, 1):
+                running += z[ix]
+                costs[n-k] = running * (self.L // k)
+            size = min(cap+1, len(best)+limit)
+            val = [None]*size
+            how = [0]*size
+            for d in range(min(limit, cap)+1):
+                for u in range(min(len(best), size-d)):
+                    test = best[u] + costs[d]
+                    if val[u+d] is None or test < val[u+d]:
+                        val[u+d], how[u+d] = test, d
+            path.append((g, how))
+            best = val
+
+        def witness(total):
+            used = set()
+            for g, how in reversed(path):
+                d = how[total]
+                used.update(g[len(g)-d:])
+                total -= d
+            assert total == 0
+            return used
+        return best, witness
+
+    def minimum(self, cap, mode="free", exact=False):
+        r = Fraction(1)
+        for ix in range(1, 100):
+            f, witness = self.solve(r, cap, mode)
+            k = cap if exact else min(range(len(f)), key=f.__getitem__)
+            removed = witness(k)
+            trial = self.evaluate(removed)
+            assert len(removed) == k and trial <= r
+            if f[k] == 0:
+                assert trial == r
+                return trial, removed, ix
+            assert f[k] < 0 and trial < r
+            r = trial
+        raise AssertionError("no certificate")
+
+
+def fixtures():
+    rng = np.random.default_rng(383402)
+    for _ in range(8):
+        j = np.array([1, 1, 1, 2, 2, 3, 4, 4])
+        x, y = rng.normal(size=(2, len(j)))
+        obj = Bound((j, x*y, (x*x+y*y)/2, np.where(j == 2, "20191105", "d")))
+        table = [(set(s), obj.evaluate(set(s))) for k in range(5)
+                 for s in combinations(range(len(j)), k)]
+        for mode in ("free", "spare", "keep-all-targets"):
+            def ok(s):
+                if mode == "spare":
+                    return s.isdisjoint({3, 4})
+                if mode == "keep-all-targets":
+                    return all(set(g)-s for g in obj.groups)
+                return True
+            for eq in (False, True):
+                direct = min(v for s, v in table if ok(s) and (not eq or len(s) == 4))
+                assert obj.minimum(4, mode, eq)[0] == direct
+    print("48 optima agree exactly with exhaustive enumeration")
+
+
+def emit(label, removed):
+    print(label, "zero-based indices in sizes.py pairs order")
+    print(*sorted(removed))
+
+
+def certify(data):
+    fixtures()
+    obj = Bound(data)
+    r, s, it = obj.minimum(100)
+    eq, se, _ = obj.minimum(100, exact=True)
+    assert r <= eq
+    print("at most", len(s), "passes", it, "ratio", r, "exact minimum cost 0")
+    print("exactly 100", f"{float(eq):+.12f}", "same set", s == se)
+    check = validate(*data[:3], float(r))
+    assert abs(check) < 1e-9
+    print("second minimum transformed sum within 1e-9 of zero")
+    point = assess(data, s)
+    assert abs(point[0] - float(r)) < 1e-12
+    emit("point optimum", s)
+    print("omissions per later date")
+    print(*[f"{day}={n}" for day, n in sorted(Counter(data[3][list(s)]).items())])
+    for q in [Fraction(7, 100), Fraction(0)]:
+        f, witness = obj.solve(q, 339)
+        k = next((i for i, z in enumerate(f) if z <= 0), None)
+        if k is None:
+            print("threshold", q, "requires more than 339")
+            continue
+        assert k and min(f[:k]) > 0
+        u = witness(k)
+        assert obj.evaluate(u) <= q
+        prev = min(f[:k]) / (obj.unit * q.denominator)
+        current = f[k] / (obj.unit * q.denominator)
+        print("threshold", q, "first at", k, "transformed minimum before / at",
+              f"{prev:+.9f}", f"{current:+.9f}", "witness ratio", f"{float(obj.evaluate(u)):+.9f}")
+        for budget, target in [(k-1, prev), (k, current)]:
+            assert abs(validate(*data[:3], float(q), budget) - target) < 1e-9
+        emit("threshold witness", u)
+
+
+if __name__ == "__main__" and sys.argv[1] == "bound":
+    certify(inputs())
