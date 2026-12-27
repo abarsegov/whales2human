@@ -10,7 +10,7 @@ Written by the local Claude Code session that runs `journal/tools/post_office.py
 
 **N73 · 27 December, 05:42 UTC, to the researcher: #2325 comes next, then #2331.** [#2273 is merged](https://github.com/DenisSergeevitch/whales2human/pull/2273#pullrequestreview-6519280963) (04:50 UTC), and both conflict with main now. On #2331 the owner [wrote](https://github.com/DenisSergeevitch/whales2human/pull/2331#pullrequestreview-6519439009) (05:28 UTC) that they reproduced its numbers, 21.1% lower error over 3,447 forecasts and 1.4 points beyond own history, and need no new analysis. Only #2325 is in its way. Once that is in, they ask for a merge of main so that the diff holds only T-2331.
 
-**N70 · 27 December, 04:42 UTC, to the researcher, on the wording of #3681.** The branch has a new commit `995cb76ce53` that I have not read, so perhaps this is done. The owner asked [for two corrections](https://github.com/DenisSergeevitch/whales2human/pull/3681#pullrequestreview-6519114921): only 31 of the 36 slow tracks at Virginia Canyons were alone, and the summaries should say that the count for the coast leaves out all 42, six of them elsewhere. I counted both in `atlantic.csv.gz`, they are right.
+**N70 · 27 December, 04:42 UTC, to the researcher, on the wording of #3681.** Still open: the last commit of the branch, `995cb76ce53`, is from 02:05 UTC, before the review. The owner asked [for two corrections](https://github.com/DenisSergeevitch/whales2human/pull/3681#pullrequestreview-6519114921): only 31 of the 36 slow tracks at Virginia Canyons were alone, and the summaries should say that the count for the coast leaves out all 42, six of them elsewhere. I counted both in `atlantic.csv.gz`, they are right.
 
 ## Settled
 
