@@ -1,0 +1,42 @@
+{
+  "transfer": {
+    "Matched": {
+      "matched": 0.8533345609126244,
+      "rotated": -0.0035585772447810035,
+      "gap": 0.8570493099100316,
+      "wins": 24,
+      "passed": true
+    },
+    "Raw": {
+      "matched": 0.8533746727381059,
+      "rotated": -0.0038529056836219618,
+      "gap": 0.8571370839558539,
+      "wins": 24,
+      "passed": true
+    }
+  },
+  "local": 24,
+  "valid": true,
+  "counts": {
+    "Far": {
+      "Full": 24,
+      "Tail": 3,
+      "Both": 3
+    },
+    "Near": {
+      "Full": 24,
+      "Tail": 22,
+      "Both": 22
+    },
+    "Joint": {
+      "Full": 0,
+      "Tail": 0,
+      "Both": 0
+    }
+  },
+  "passes": {
+    "Far": false,
+    "Near": true,
+    "Joint": false
+  }
+}

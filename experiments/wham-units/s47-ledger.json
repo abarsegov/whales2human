@@ -1,0 +1,11 @@
+{
+  "seal": "585b0767892002facdd362a5b13d961fcdecfe1cbbea3d1afab59a5c0ae94d15",
+  "files": {
+    "s47-gates.json": "b1ab32de8ca6b36914dcf3952961a906079a6bf08775cb3b95a8640ab9b59071",
+    "s47-measures.csv": "99b9caa70498b7aa01bc55d5780f0ecf43bd213bcb729e2407bdc1fa82f05014",
+    "s47-transfer.csv": "cbe32dfabf31e4f84dba6335a08bed3f2e0324a2f7b621631bc6007792e85e79",
+    "s47-draws.csv": "c2cb2b9915a8cca650929d3ab1f1cbf2db7f72846d23813fb27799a8ed275a0a",
+    "s47-summary.csv": "b7a69a84a83a2d4490b9e93b1621ba9d4478fe3fc3507d9fade4e78067ae56e4"
+  },
+  "cpu": 0.578125
+}
