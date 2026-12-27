@@ -250,10 +250,65 @@ def compare(c, pred, variants_by_arm):
           show([all_gains.min() - 2.5, all_gains.min() - u[2]]))
 
 
+def challenge(e, pred, arms):
+    # Independent per-recording aggregation in ordinary Python.
+    from collections import defaultdict
+    from math import fsum
+    inputs = [pred, *arms.values()]
+    w = F.weights(e)
+    matrices = []
+    for p in inputs:
+        by_rec = defaultdict(list)
+        for r, (y, t, s) in zip(e["rec"], p.tolist()):
+            by_rec[r].append(((s-y)**2 - (t-y)**2, y*y))
+        def average_column(i):
+            return fsum(fsum(x[i] for x in group)/len(group) for group in by_rec.values())
+        point = 100 * average_column(0) / average_column(1)
+        np.testing.assert_allclose(point, stats(e, p)[0], atol=1e-10, rtol=0)
+        matrices.append(totals(p, w)[:, :2])
+    print("second aggregation passed")
+    names, a = grouped(np.column_stack(matrices), e["utc"])
+    a = a.reshape(len(names), len(inputs), 2)
+    random = np.random.default_rng(233103)
+    resampled = np.zeros((19999, len(inputs), 2))
+    conditions = []
+    for n in TEST:
+        idx = np.flatnonzero(np.isin(names, e["utc"][e["name"] == n]))
+        s = score(a[idx].sum(0))
+        diff = s[1:] - s[0]
+        print("season change", n, show(diff))
+        conditions.append(diff > 0)
+        draws = random.choice(idx, size=(len(resampled), len(idx)))
+        resampled += a[draws].sum(1)
+    boot = score(resampled)
+    d = boot[:, 1:] - boot[:, :1]
+    low = np.quantile(d, .05 / len(ARMS), axis=0)
+    print("paired lower bounds", show(low))
+    omit = score(a.sum(0) - a)
+    delta = omit[:, 1:] - omit[:, :1]
+    print("smallest change if omitting one date", show(delta.min(0)))
+    print("dates at minimum", *names[delta.argmin(0)])
+    conditions += [low > 0, delta.min(0) > 0, score(a.sum(0))[1:] > stats(e, pred)[2]]
+    print("stable", *np.all(conditions, axis=0))
+    print("all stable", np.all(conditions))
+
+
 if __name__ == "__main__":
+    if len(sys.argv) != 2 or sys.argv[1] not in ("base", "plant", "all"):
+        raise SystemExit("depth_plant.py base|plant|all")
     c, e = inputs()
     original = baseline(c, e)
     if sys.argv[1] != "base":
         print("DPT-02")
         injected = variants(c, e)
         compare(e, original, injected)
+    if sys.argv[1] == "all":
+        print("DPT-03")
+        challenge(e, original, injected)
+        zero = fit(c, c["y"] + inject(c, "zero"))
+        np.testing.assert_array_equal(zero, original)
+        print("unchanged targets: identical held predictions")
+        print("available two-minute means instead of last minute")
+        available = variants(c, e, mean=True)
+        compare(e, original, available)
+        challenge(e, original, available)

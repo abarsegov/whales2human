@@ -1,0 +1,42 @@
+DPT-03
+second aggregation passed
+season change 2017-2018 +2.511481 +5.962390 +5.080279
+season change 2019-2020 +4.568238 +5.422465 +6.925297
+paired lower bounds +2.451225 +3.326479 +4.106923
+smallest change if omitting one date +3.270255 +5.032281 +5.439361
+dates at minimum 20200626 20180910 20180430
+stable True True True
+all stable True
+unchanged targets: identical held predictions
+available two-minute means instead of last minute
+changed: rows / recording-weighted share, then gain and 95 and 99 bounds
+always 2018-2019 446 1.000000
+always 2017-2018 255 1.000000
+always 2019-2020 454 1.000000
+always pooled +4.675093 +3.367845 +6.407776 +2.805749 +7.236993
+always 2017-2018 +3.473773 +1.450621 +5.036588 +0.505369 +5.930244
+always 2019-2020 +5.824742 +3.691109 +9.127691 +3.213615 +10.579967
+close 2018-2019 298 0.581019
+close 2017-2018 163 0.593898
+close 2019-2020 240 0.594178
+close pooled +7.577167 +4.959549 +9.619079 +3.883869 +10.173095
+close 2017-2018 +7.994316 +3.142964 +10.601219 +1.715893 +11.083790
+close 2019-2020 +7.204845 +4.010105 +10.121805 +2.829363 +11.136009
+above 2018-2019 239 0.511787
+above 2017-2018 136 0.540522
+above 2019-2020 229 0.567202
+above pooled +6.457964 +4.393296 +9.372854 +3.750831 +10.671033
+above 2017-2018 +5.348431 +2.195297 +9.610527 +0.926430 +12.311935
+above 2019-2020 +7.560905 +4.662379 +12.067306 +3.911000 +14.327340
+points minus 2.5 +2.175093 +5.077167 +3.957964
+points minus original upper +4.257160 +7.159234 +6.040031
+paired changes +4.546561 +7.448634 +6.329432
+minimum minus development minimum and minus original upper +2.175093 +4.257160
+second aggregation passed
+season change 2017-2018 +3.447908 +7.968451 +5.322566
+season change 2019-2020 +5.600641 +6.980744 +7.336805
+paired lower bounds +3.170552 +4.558144 +4.141830
+smallest change if omitting one date +4.118501 +6.460600 +5.676226
+dates at minimum 20200626 20180910 20180430
+stable True True True
+all stable True
