@@ -219,6 +219,41 @@ def inputs():
     return c, subset(c, np.isin(c["name"], TEST))
 
 
+ARMS = ("always", "close", "above")
+
+
+def variants(c, e, mean=False):
+    out = {}
+    print("changed: rows / recording-weighted share, then gain and 95 and 99 bounds")
+    for arm in ARMS:
+        delta = inject(c, arm, mean)
+        for n in NAMES:
+            k = c["name"] == n
+            w = F.weights(subset(c, k))
+            print(arm, n, (delta[k] != 0).sum(), f"{np.average(delta[k] != 0, weights=w):.6f}")
+        pred = fit(c, c["y"] + delta)
+        out[arm] = pred
+        for n in ("pooled", *TEST):
+            k = e["name"] == n if n != "pooled" else np.ones(len(pred), bool)
+            print(arm, n, show(stats(subset(e, k), pred[k])))
+    return out
+
+
+def compare(c, pred, variants_by_arm):
+    u = stats(c, pred)
+    arms = [stats(c, variants_by_arm[a]) for a in ARMS]
+    all_gains = np.array([s[0] for s in arms])
+    print("points minus 2.5", show(all_gains - 2.5))
+    print("points minus original upper", show(all_gains - u[2]))
+    print("paired changes", show(all_gains - u[0]))
+    print("minimum minus development minimum and minus original upper",
+          show([all_gains.min() - 2.5, all_gains.min() - u[2]]))
+
+
 if __name__ == "__main__":
     c, e = inputs()
-    baseline(c, e)
+    original = baseline(c, e)
+    if sys.argv[1] != "base":
+        print("DPT-02")
+        injected = variants(c, e)
+        compare(e, original, injected)
