@@ -1,10 +1,458 @@
 [
  {
-  "number": 4126,
-  "title": "[NEW] Length-normalized final interval share vs. click count across four ocean catalogues",
+  "number": 4182,
+  "title": "[NEW] Edge vs. interior interval ratio in Dominica 5R1 regular codas (S01)",
   "author": "kviz781",
   "draft": true,
-  "updated_at": "2026-12-27T19:06:10Z",
+  "updated_at": "2026-12-27T19:37:31Z",
+  "branch": null
+ },
+ {
+  "number": 4181,
+  "title": "T-4181 · Closing burst ratio ln(ICI4 / ICI3) in Dominica 1+1+3 codas (S01) (Exploratory)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:37:18Z",
+  "branch": null
+ },
+ {
+  "number": 4180,
+  "title": "T-4180 · Second vs. first opening gap ratio ln(ICI2 / ICI1) in Dominica 1+1+3 codas (S01) (Exploratory)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:36:45Z",
+  "branch": null
+ },
+ {
+  "number": 4179,
+  "title": "T-4179 · Tempo elasticity of opening vs. closing gaps in Dominica 1+1+3 codas (S01) (Exploratory)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:36:19Z",
+  "branch": null
+ },
+ {
+  "number": 4178,
+  "title": "T-4178 · Within-whale swell state (Swell) vs. median click interval in S299R (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:35:49Z",
+  "branch": null
+ },
+ {
+  "number": 4177,
+  "title": "T-4177 · Within-whale 3D whale-to-vessel angle (Angle) vs. peak click level (zpeak0) in S299R (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:35:22Z",
+  "branch": null
+ },
+ {
+  "number": 4176,
+  "title": "T-4176 · Within-whale 3D whale-to-vessel angle (Angle) vs. median click interval in S299R (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:34:56Z",
+  "branch": null
+ },
+ {
+  "number": 4175,
+  "title": "T-4175 · Within-whale body pitch (pitch_mean) vs. peak click level (zpeak0) in S299R (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:34:29Z",
+  "branch": null
+ },
+ {
+  "number": 4174,
+  "title": "T-4174 · Within-whale body pitch (pitch_mean) vs. median click interval in S299R (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:34:00Z",
+  "branch": null
+ },
+ {
+  "number": 4173,
+  "title": "T-4173 · Same-caller vs. cross-caller lag-1 closing-interval (ICI_last) persistence in S19A (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:33:15Z",
+  "branch": null
+ },
+ {
+  "number": 4172,
+  "title": "UNDERPOWERED on <3.74 ms 4-half social-coda IPI (0/63) & T-2994 single-coda bridge (0/11); 14/15 q>=1.5 all-class agreement with 0 seabed shifts",
+  "author": "rskvazh",
+  "draft": false,
+  "updated_at": "2026-12-27T19:32:35Z",
+  "branch": null
+ },
+ {
+  "number": 4171,
+  "title": "T-4171 · Same-caller vs. cross-caller lag-1 opening-interval (ICI1) persistence in S19A (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:32:41Z",
+  "branch": null
+ },
+ {
+  "number": 4170,
+  "title": "T-4170 · Same-caller vs. cross-caller lag-1 mean-ICI persistence in S19A (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:32:06Z",
+  "branch": null
+ },
+ {
+  "number": 4169,
+  "title": "T-4169 · Same-caller vs. cross-caller lag-1 click-count persistence in S19A (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:31:39Z",
+  "branch": null
+ },
+ {
+  "number": 4168,
+  "title": "T-4168 · Same-caller vs. cross-caller lag-1 coda duration persistence in S19A (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:31:06Z",
+  "branch": null
+ },
+ {
+  "number": 4167,
+  "title": "T-4167 · Within-whale permutation-referenced lag-1 acoustic-segment duration persistence in S429C (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:30:27Z",
+  "branch": null
+ },
+ {
+  "number": 4166,
+  "title": "T-4166 · Within-whale bottom-phase depth vs. rapid-click interval share in S429C (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:29:39Z",
+  "branch": null
+ },
+ {
+  "number": 4165,
+  "title": "T-4165 · Within-whale deepest click depth vs. bottom-zone click fraction in S429C (Exploratory)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:28:55Z",
+  "branch": null
+ },
+ {
+  "number": 4164,
+  "title": "T-4164 · Within-whale deepest click depth vs. fractional time of deepest click in S429C (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:28:11Z",
+  "branch": null
+ },
+ {
+  "number": 4163,
+  "title": "T-4163 · Within-whale acoustic descent rate vs. deepest listed click depth in S429C (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:27:25Z",
+  "branch": null
+ },
+ {
+  "number": 4162,
+  "title": "T-4162 · Permutation-referenced lag-1 closing interval (ICI_last) persistence across four ocean catalogues (Exploratory)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:26:33Z",
+  "branch": null
+ },
+ {
+  "number": 4161,
+  "title": "T-4161 · Permutation-referenced lag-1 opening interval (ICI1) persistence across four ocean catalogues (Exploratory)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:25:50Z",
+  "branch": null
+ },
+ {
+  "number": 4160,
+  "title": "T-4160 · Permutation-referenced lag-1 coda tempo (mean ICI) persistence across four ocean catalogues (Exploratory)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:25:09Z",
+  "branch": null
+ },
+ {
+  "number": 4159,
+  "title": "T-4159 · Permutation-referenced lag-1 coda click-count persistence across four ocean catalogues (Exploratory)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:24:29Z",
+  "branch": null
+ },
+ {
+  "number": 4158,
+  "title": "T-4158 · Permutation-referenced lag-1 coda duration persistence across four ocean catalogues (Exploratory)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:23:56Z",
+  "branch": null
+ },
+ {
+  "number": 4157,
+  "title": "T-4157 · Within-whale sonar exposure vs. baseline buzz duration in S299R (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:23:05Z",
+  "branch": null
+ },
+ {
+  "number": 4156,
+  "title": "T-4156 · Within-whale sonar exposure vs. baseline regular-click train duration in S299R (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:22:34Z",
+  "branch": null
+ },
+ {
+  "number": 4155,
+  "title": "T-4155 · Within-whale sonar exposure vs. baseline body acceleration (odba_rms) in S299R (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:22:10Z",
+  "branch": null
+ },
+ {
+  "number": 4154,
+  "title": "T-4154 · Within-whale sonar exposure vs. baseline peak click level (zpeak0) in S299R (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:21:46Z",
+  "branch": null
+ },
+ {
+  "number": 4153,
+  "title": "T-4153 · Within-whale sonar exposure vs. baseline regular-click pace (ICI_med) in S299R (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:21:21Z",
+  "branch": null
+ },
+ {
+  "number": 4152,
+  "title": "T-4152 · Within-date first-peak dispersion ratio of 'a'-vowel vs. 'i'-vowel codas in S03 (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:20:43Z",
+  "branch": null
+ },
+ {
+  "number": 4151,
+  "title": "T-4151 · Within-date closing interval (ICI_last) vs. primary spectral peak (mean_pk1) in S03 (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:20:07Z",
+  "branch": null
+ },
+ {
+  "number": 4150,
+  "title": "T-4150 · Within-date opening interval (ICI1) vs. primary spectral peak (mean_pk1) in S03 (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:19:42Z",
+  "branch": null
+ },
+ {
+  "number": 4149,
+  "title": "T-4149 · Within-date coda duration vs. spectral peak spacing (mean_pk2 - mean_pk1) in S03 (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:19:15Z",
+  "branch": null
+ },
+ {
+  "number": 4148,
+  "title": "T-4148 · Within-date coda duration vs. first-peak click-to-click difference (meandiff_pk1) in S03 (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:18:48Z",
+  "branch": null
+ },
+ {
+  "number": 4147,
+  "title": "T-4147 · Exchange vs. solo coda tempo (mean ICI) in S19A (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:18:20Z",
+  "branch": null
+ },
+ {
+  "number": 4146,
+  "title": "T-4146 · Exchange vs. solo coda duration in S19A (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:17:50Z",
+  "branch": null
+ },
+ {
+  "number": 4145,
+  "title": "T-4145 · Overlapping vs. non-overlapping exchange coda tempo (mean ICI) in S19A (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:17:23Z",
+  "branch": null
+ },
+ {
+  "number": 4144,
+  "title": "T-4144 · Overlapping vs. non-overlapping exchange coda click count in S19A (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:16:15Z",
+  "branch": null
+ },
+ {
+  "number": 4143,
+  "title": "T-4143 · Overlapping vs. non-overlapping exchange coda duration in S19A (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:15:47Z",
+  "branch": null
+ },
+ {
+  "number": 4142,
+  "title": "[T-4142] Which mixtures of mistaken entries and missing starts erase excess switching?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-27T19:28:50Z",
+  "branch": null
+ },
+ {
+  "number": 4141,
+  "title": "T-4141 · Within-whale post-buzz pause duration vs. next RC opening interval in S299R (Exploratory)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:15:09Z",
+  "branch": null
+ },
+ {
+  "number": 4140,
+  "title": "T-4140 · Within-whale RC pause duration vs. next RC opening click interval in S299R (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:14:38Z",
+  "branch": null
+ },
+ {
+  "number": 4139,
+  "title": "T-4139 · Within-whale low-band RMS (rms1_25) vs. peak click level (zpeak0) in S299R (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:14:14Z",
+  "branch": null
+ },
+ {
+  "number": 4138,
+  "title": "T-4138 · Within-whale sea state vs. peak click level (zpeak0) in S299R regular click trains (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:13:44Z",
+  "branch": null
+ },
+ {
+  "number": 4137,
+  "title": "T-4137 · Within-whale sea state vs. median click interval in S299R regular click trains (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:13:14Z",
+  "branch": null
+ },
+ {
+  "number": 4136,
+  "title": "[T-4136] Can checking only past eligibility create a perfect forecast?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-27T19:17:22Z",
+  "branch": null
+ },
+ {
+  "number": 4135,
+  "title": "T-4135 · Turn-level mean-ICI matching between partner and recipient vs. within-REC shuffle in S19A (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:12:35Z",
+  "branch": null
+ },
+ {
+  "number": 4134,
+  "title": "T-4134 · Partner closing interval (ICI_last) vs. recipient response latency in S19A (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:12:02Z",
+  "branch": null
+ },
+ {
+  "number": 4133,
+  "title": "T-4133 · Intervening partner coda duration vs. recipient self-to-self interval in S19A (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:11:30Z",
+  "branch": null
+ },
+ {
+  "number": 4132,
+  "title": "T-4132 · Partner coda duration on same-type vs. different-type turns in S19A (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:11:00Z",
+  "branch": null
+ },
+ {
+  "number": 4131,
+  "title": "T-4131 · Same-type vs. different-type non-overlapping response latency in S19A (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:10:22Z",
+  "branch": null
+ },
+ {
+  "number": 4130,
+  "title": "T-4130 · Edge vs. interior interval ratio ln(mean_edge / mean_interior) across four ocean catalogues (Exploratory)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:09:56Z",
+  "branch": null
+ },
+ {
+  "number": 4129,
+  "title": "T-4129 · Second-half vs. first-half coda interval pace ln(mean_2nd / mean_1st) across four ocean catalogues (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:09:24Z",
+  "branch": null
+ },
+ {
+  "number": 4128,
+  "title": "T-4128 · Within-date coda duration vs. interior-interval CV across four ocean catalogues (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:08:59Z",
+  "branch": null
+ },
+ {
+  "number": 4127,
+  "title": "T-4127 · Length-normalized opening interval share vs. click count across four ocean catalogues (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:08:36Z",
+  "branch": null
+ },
+ {
+  "number": 4126,
+  "title": "T-4126 · Length-normalized final interval share vs. click count across four ocean catalogues (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T19:08:13Z",
   "branch": null
  },
  {
@@ -52,7 +500,7 @@
   "title": "[T-4120] Can selective merging mimic the recurring endings of seven-click codas?",
   "author": "weals-theater",
   "draft": true,
-  "updated_at": "2026-12-27T19:02:12Z",
+  "updated_at": "2026-12-27T19:13:53Z",
   "branch": null
  },
  {
@@ -100,7 +548,7 @@
   "title": "T-4114 · Partner inter-pulse interval (IPI size proxy) vs. recipient response latency in S19A (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:00:13Z",
+  "updated_at": "2026-12-27T19:34:19Z",
   "branch": null
  },
  {
@@ -188,15 +636,15 @@
   "title": "[T-4103] Can a single three-dimensional source explain four receivers and reflections?",
   "author": "weals-theater",
   "draft": true,
-  "updated_at": "2026-12-27T18:58:18Z",
+  "updated_at": "2026-12-27T19:10:43Z",
   "branch": null
  },
  {
   "number": 4102,
-  "title": "[T-4102] Can timestamps alone reveal two opposite switching regimes?",
+  "title": "[T-4102] Four timing differences can reveal opposite switching regimes without caller labels",
   "author": "weals-theater",
   "draft": true,
-  "updated_at": "2026-12-27T18:49:47Z",
+  "updated_at": "2026-12-27T19:24:26Z",
   "branch": null
  },
  {
@@ -260,15 +708,15 @@
   "title": "[T-4094] Two fallible gap checks recover switching when one channel has constant sensitivity",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T18:44:06Z",
+  "updated_at": "2026-12-27T19:30:11Z",
   "branch": null
  },
  {
   "number": 4093,
-  "title": "[T-4093] Does an outside onset predict movement and a later start together?",
+  "title": "[T-4093] Changing the link between movement and a later start falls short even with hindsight",
   "author": "weals-theater",
   "draft": true,
-  "updated_at": "2026-12-27T17:59:50Z",
+  "updated_at": "2026-12-27T19:27:00Z",
   "branch": null
  },
  {
@@ -380,7 +828,7 @@
   "title": "[T-4079] Shuffling four predicted rises reduces the gain of selected forecast 2729",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T18:33:48Z",
+  "updated_at": "2026-12-27T19:32:56Z",
   "branch": null
  },
  {
@@ -556,7 +1004,7 @@
   "title": "[NEW] After a companion coda, does the listener close the depth gap?",
   "author": "a-sido",
   "draft": true,
-  "updated_at": "2026-12-27T17:02:18Z",
+  "updated_at": "2026-12-27T19:15:35Z",
   "branch": null
  },
  {
@@ -580,7 +1028,7 @@
   "title": "[T-2068] Correction: the shared tempo of two voices depends on how calls are sorted by rhythm",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-27T17:26:00Z",
+  "updated_at": "2026-12-27T19:16:32Z",
   "branch": null
  },
  {
@@ -644,7 +1092,7 @@
   "title": "[T-4046] Mean rise errors fall over four steps but increase in the first second",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T16:53:07Z",
+  "updated_at": "2026-12-27T19:32:56Z",
   "branch": null
  },
  {
@@ -820,7 +1268,7 @@
   "title": "[T-4024] Order within gap pairs explained more of the drop after omitting one score",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T16:53:07Z",
+  "updated_at": "2026-12-27T19:32:56Z",
   "branch": null
  },
  {
@@ -852,7 +1300,7 @@
   "title": "[T-4020] Whales heard hours apart click at a similar pace off eastern Canada too",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-27T18:33:39Z",
+  "updated_at": "2026-12-27T19:11:22Z",
   "branch": null
  },
  {
@@ -892,7 +1340,7 @@
   "title": "[T-4015] Selected forecast 2729 failed the forward-order rule after one omission",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T17:09:05Z",
+  "updated_at": "2026-12-27T19:32:56Z",
   "branch": null
  },
  {
@@ -1204,7 +1652,7 @@
   "title": "[T-3975] Net rise gains survived in 16 windows without another marked coda",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T16:53:07Z",
+  "updated_at": "2026-12-27T19:32:56Z",
   "branch": "research/paired-window-codas"
  },
  {
@@ -1444,7 +1892,7 @@
   "title": "[T01] Correct the motion matches after the pitch repair in #2034",
   "author": "Nafarion",
   "draft": false,
-  "updated_at": "2026-12-27T13:11:03Z",
+  "updated_at": "2026-12-27T19:36:19Z",
   "branch": "correction/vertical-persistence-pitch"
  },
  {
@@ -1508,7 +1956,7 @@
   "title": "[T-3937] Net rise retained a 23.57 mm advantage over borrowed timing on reused windows",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T16:53:07Z",
+  "updated_at": "2026-12-27T19:32:56Z",
   "branch": "research/paired-net-rise"
  },
  {
@@ -1828,7 +2276,7 @@
   "title": "[T-3897] One window contributed 0.662 mm of error change versus 0.039 mm through refitting",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T16:53:07Z",
+  "updated_at": "2026-12-27T19:32:56Z",
   "branch": "research/paired-history-transfer"
  },
  {
@@ -2124,7 +2572,7 @@
   "title": "[T-3860] One twelve-to-one call list reverses the recorder comparison",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T16:53:07Z",
+  "updated_at": "2026-12-27T19:32:56Z",
   "branch": "research/paired-common-history"
  },
  {
@@ -2268,7 +2716,7 @@
   "title": "[T-3842] One case reverses which recorder difference changes the ascent forecast more",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T16:53:07Z",
+  "updated_at": "2026-12-27T19:32:56Z",
   "branch": "research/paired-view-history"
  },
  {
@@ -2324,7 +2772,7 @@
   "title": "[T-3835] How often does the BLE label window end while audio continues?",
   "author": "eugeneasib",
   "draft": false,
-  "updated_at": "2026-12-27T14:30:54Z",
+  "updated_at": "2026-12-27T19:36:22Z",
   "branch": "research/ble-label-coverage"
  },
  {
@@ -2372,7 +2820,7 @@
   "title": "[T-3829] Two later source disputes changed the training set for ascent forecasts",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T16:53:07Z",
+  "updated_at": "2026-12-27T19:32:56Z",
   "branch": "research/paired-prefix-veto"
  },
  {
@@ -2724,7 +3172,7 @@
   "title": "[T-3785] Where prior speeds overlap, all three forecasts say zero ascent",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T16:53:07Z",
+  "updated_at": "2026-12-27T19:32:56Z",
   "branch": "research/paired-support"
  },
  {
@@ -2828,7 +3276,7 @@
   "title": "[T-3772] Averaging two borrowed calls reversed the ascent verdict after one omission",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T18:33:02Z",
+  "updated_at": "2026-12-27T19:32:56Z",
   "branch": "research/paired-donor-order"
  },
  {
@@ -2836,7 +3284,7 @@
   "title": "[T-3771] One-error allowance retains power in randomized second review",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-27T18:31:22Z",
+  "updated_at": "2026-12-27T19:31:27Z",
   "branch": "research/listener-review-errors"
  },
  {
@@ -2892,7 +3340,7 @@
   "title": "[T-3764] Restoring current timing helped in four contexts, then two after one omission",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T18:33:02Z",
+  "updated_at": "2026-12-27T19:32:56Z",
   "branch": "research/paired-cue-split"
  },
  {
@@ -2952,68 +3400,12 @@
   "branch": "bb/listen-67-thr_n7tpfa92ut"
  },
  {
-  "number": 3756,
-  "title": "[T-486] A third voice returned after one of 13 changes to the forecast",
-  "author": "ormeilu",
-  "draft": false,
-  "updated_at": "2026-12-27T13:48:30Z",
-  "branch": "bb/listen-65-thr_jep8pp9frw"
- },
- {
-  "number": 3755,
-  "title": "[T02] Eight of 14 early starts preceded even the second click",
-  "author": "ormeilu",
-  "draft": false,
-  "updated_at": "2026-12-27T13:48:37Z",
-  "branch": "bb/listen-66-thr_c22dmvfxas"
- },
- {
-  "number": 3754,
-  "title": "[T-1074] Hiding one B mark produced 28 apparent skips that passed both slot checks",
-  "author": "ormeilu",
-  "draft": false,
-  "updated_at": "2026-12-27T14:47:24Z",
-  "branch": "bb/listen-64-thr_7cxibkyref"
- },
- {
-  "number": 3753,
-  "title": "[T-3753] The same seven comparisons favor either sender when both names are guessed",
-  "author": "ormeilu",
-  "draft": false,
-  "updated_at": "2026-12-27T14:47:21Z",
-  "branch": "bb/listen-62-thr_ccwwj2zmj4"
- },
- {
-  "number": 3752,
-  "title": "[T02] Switching recorders changed three of 19 next-caller forecasts despite a rotation screen",
-  "author": "ormeilu",
-  "draft": false,
-  "updated_at": "2026-12-27T03:06:33Z",
-  "branch": "bb/listen-61-thr_9tmdwi5hm5"
- },
- {
   "number": 3751,
   "title": "[T-3751] All 29 surface codas projected onto deep search fell on one dive without receiver annotations",
   "author": "ormeilu",
   "draft": false,
-  "updated_at": "2026-12-27T02:54:41Z",
+  "updated_at": "2026-12-27T19:15:58Z",
   "branch": "bb/listen-60-thr_3ganbhz527"
- },
- {
-  "number": 3750,
-  "title": "[T-2061] A first buzz outside the other tag’s depth range beat the visited edge only twice in 26 forecasts",
-  "author": "ormeilu",
-  "draft": false,
-  "updated_at": "2026-12-27T14:49:56Z",
-  "branch": "bb/listen-58-thr_p5t5pwmahu"
- },
- {
-  "number": 3749,
-  "title": "[T-651] Shortening the second series after a slowdown hurt five forecasts and left 61 unchanged",
-  "author": "ormeilu",
-  "draft": false,
-  "updated_at": "2026-12-27T13:48:44Z",
-  "branch": "bb/listen-63-thr_dcrajxp2sr"
  },
  {
   "number": 3746,
@@ -3062,14 +3454,6 @@
   "draft": false,
   "updated_at": "2026-12-27T16:51:55Z",
   "branch": "bb/listen-50-thr_hbm6qub6xi"
- },
- {
-  "number": 3738,
-  "title": "[T-3404] Could opposite adjustments on different dates rescue the buzz forecast?",
-  "author": "ignatnikitenko",
-  "draft": false,
-  "updated_at": "2026-12-27T16:46:59Z",
-  "branch": "t3404-date-oracle"
  },
  {
   "number": 3735,
@@ -3233,10 +3617,10 @@
  },
  {
   "number": 3587,
-  "title": "[T-3587] One in four published tests about two whales keeps saying yes when nobody can have answered",
+  "title": "[T-3587] One in four published tests about two whales still says yes when the partner's calls are turned round inside the exchange",
   "author": "sergey-nechaev",
   "draft": false,
-  "updated_at": "2026-12-27T18:27:19Z",
+  "updated_at": "2026-12-27T19:27:56Z",
   "branch": "never-met"
  },
  {
