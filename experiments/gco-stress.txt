@@ -1,0 +1,28 @@
+461 links. First exclusions {'outside': 20, 'partial or multiple': 7, 'count or incomplete': 34, 'shared click': 20, 'neither focal': 170, 'pulse': 18, 'gaps': 19, 'both focal': 51, 'coverage': 8, 'overlap': 44}
+119 10 eligible, 6 kept, 2 stricter credit, 5 isolated
+090 61 eligible, 39 kept, 26 stricter credit, 27 isolated
+091 40 eligible, 24 kept, 19 stricter credit, 18 isolated
+078 3 eligible, 1 kept, 0 stricter credit, 1 isolated
+shift=+0.0 backward=False prefix checks 70, missing (day,C<-.4,reason) {}
+matched all 69 main keys, cues, targets, predictions and errors
+metric cases persistence B_only joint addition unrestricted gain wins/ties/losses
+variable order support fail, descriptive only
+R gain 0.0000000% strictly beat 559 ties 309 higher 131
+restricted gain min median max (%) -12.7723866 -0.2454024 5.0918736
+omit 119        63 0.01969312 0.01977907 0.02468859 0.02501256 0.02487626   -1.312%  11/24/28
+omit 119 090    39 0.02733083 0.02573792 0.03629964 0.03694757 0.03694757   -1.785%   11/0/28
+slope omit 119 090 +0.007753026
+omit 119 091    24 0.01205540 0.01382021 0.01307755 0.01307755 0.01280494   +0.000%    0/24/0
+slope omit 119 091 -0.016838557
+omit 090        30 0.01911977 0.02931123 0.02696845 0.02700634 0.02700634   -0.140%    3/24/3
+omit 090 119     6 0.02618414 0.02288606 0.01923281 0.01930859 0.01930859   -0.394%     3/0/3
+slope omit 090 119 +0.007753026
+omit 090 091    24 0.01205540 0.03573641 0.03470409 0.03470409 0.03470409   +0.000%    0/24/0
+slope omit 090 091 +0.000000000
+omit 091        45 0.02675749 0.02409429 0.03137431 0.03137431 0.03067171   +0.000%    0/45/0
+omit 091 119     6 0.02618414 0.00493735 0.01877260 0.01877260 0.01736740   +0.000%     0/6/0
+slope omit 091 119 -0.016838557
+omit 091 090    39 0.02733083 0.04325122 0.04397602 0.04397602 0.04397602   +0.000%    0/39/0
+slope omit 091 090 +0.000000000
+all screens False
+independent augmented least squares agrees within 1e-8

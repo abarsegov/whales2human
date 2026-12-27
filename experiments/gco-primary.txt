@@ -1,0 +1,31 @@
+461 links. First exclusions {'outside': 20, 'partial or multiple': 7, 'count or incomplete': 34, 'shared click': 20, 'neither focal': 170, 'pulse': 18, 'gaps': 19, 'both focal': 51, 'coverage': 8, 'overlap': 44}
+119 10 eligible, 6 kept, 2 stricter credit, 5 isolated
+090 61 eligible, 39 kept, 26 stricter credit, 27 isolated
+091 40 eligible, 24 kept, 19 stricter credit, 18 isolated
+078 3 eligible, 1 kept, 0 stricter credit, 1 isolated
+shift=+0.0 backward=False prefix checks 70, missing (day,C<-.4,reason) {}
+matched all 69 main keys, cues, targets, predictions and errors
+metric cases persistence B_only joint addition unrestricted gain wins/ties/losses
+variable order support fail, descriptive only
+C               69 0.02185679 0.02259060 0.02318417 0.02327473 0.02353525   -0.391%  10/45/14
+C 119            6 0.02618414 0.01642928 0.02098711 0.02098711 0.02158249   +0.000%     0/6/0
+slope C 119 -0.012322516
+C 090           39 0.02733083 0.03045256 0.03106362 0.03106362 0.03124980   +0.000%    0/39/0
+slope C 090 -0.004680740
+C 091           24 0.01205540 0.02088994 0.01750176 0.01777345 0.01777345   -1.552%   10/0/14
+slope C 091 +0.002505198
+R               69 0.02185679 0.02259060 0.02318417 0.02318417 0.02292099   +0.000%    0/69/0
+R 119            6 0.02618414 0.01642928 0.02098711 0.02098711 0.02074955   +0.000%     0/6/0
+slope R 119 -0.012858320
+R 090           39 0.02733083 0.03045256 0.03106362 0.03106362 0.03095069   +0.000%    0/39/0
+slope R 090 -0.009016422
+R 091           24 0.01205540 0.02088994 0.01750176 0.01750176 0.01706275   +0.000%    0/24/0
+slope R 091 -0.019694732
+M               69 0.02185679 0.02259060 0.02318417 0.02329081 0.02352252   -0.460%  11/45/13
+M 119            6 0.02618414 0.01642928 0.02098711 0.02098711 0.02152261   +0.000%     0/6/0
+slope M 119 -0.011262602
+M 090           39 0.02733083 0.03045256 0.03106362 0.03106362 0.03122325   +0.000%    0/39/0
+slope M 090 -0.004337171
+M 091           24 0.01205540 0.02088994 0.01750176 0.01782170 0.01782170   -1.828%   11/0/13
+slope M 091 +0.003141416
+independent augmented least squares agrees within 1e-8

@@ -1,0 +1,15 @@
+461 links. First exclusions {'outside': 20, 'partial or multiple': 7, 'count or incomplete': 34, 'shared click': 20, 'neither focal': 170, 'pulse': 18, 'gaps': 19, 'both focal': 51, 'coverage': 8, 'overlap': 44}
+119 10 eligible, 6 kept, 2 stricter credit, 5 isolated
+090 61 eligible, 39 kept, 26 stricter credit, 27 isolated
+091 40 eligible, 24 kept, 19 stricter credit, 18 isolated
+078 3 eligible, 1 kept, 0 stricter credit, 1 isolated
+B-line ordered draws per row 999
+day rows five-click can-change fraction exhaustive-checked
+119 6 6 0 0.0000 6
+090 39 35 4 0.1026 39
+091 24 22 2 0.0833 24
+078 1 1 0 0.0000 1
+free boundary rows ever changed 69 / 69 draws changed 66309 / 68931 96.1962%
+free C rows ever changed 69 / 69 draws changed 63508 / 68931 92.1327%
+restricted C rows ever changed 6 / 69 draws changed 4597 / 68931 6.6690%
+restricted boundary or multiset changes 0
