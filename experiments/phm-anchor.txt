@@ -1,0 +1,4 @@
+bearing join [('collisions', 3), ('different_ids', 3), ('no_link', 255)]
+native M 2103 186 [255, 171, 123] gain and interval 2.399905 0.404141 4.405551
+native D 2337 176 [242, 233, 132] gain and interval 0.547911 -0.316176 1.452189
+common minutes, recorder-days, recordings by season 972 88 [116, 69, 41]

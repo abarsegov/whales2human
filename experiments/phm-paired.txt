@@ -1,0 +1,7 @@
+identical minutes 972 recorder-days 88 recordings [116, 69, 41]
+  M vs O +2.715433 -0.067924 +5.719774 by_season +3.2004 +3.4612 +0.3805 drop_days +2.3108 +3.3723
+  D vs O +0.017652 -0.616497 +0.586579 by_season +0.0657 +0.0878 -0.2082 drop_days -0.1150 +0.2149
+  MD vs O +2.686194 -0.247549 +5.790886 by_season +3.1846 +3.3513 +0.4395 drop_days +2.2782 +3.3793
+  MD vs M -0.029238 -0.351964 +0.309103 by_season -0.0158 -0.1099 +0.0590 drop_days -0.1202 +0.0405
+  M vs D +2.697781 -0.175010 +5.763898 by_season +3.1347 +3.3733 +0.5886 drop_days +2.3309 +3.3742
+  contrast_gate False
