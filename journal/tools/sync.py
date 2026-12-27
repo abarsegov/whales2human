@@ -29,7 +29,6 @@ BRANCHES = {                                                                # me
     "claude/who-leads": (2325, None),
     "claude/forecast-table": (2331, "claude/who-leads"),
     "claude/gulf-water": (3410, None),
-    "claude/turn-once": (3687, None),
     "claude/ten-km": (3711, None),
     "claude/two-ends": (3834, None),
 }
