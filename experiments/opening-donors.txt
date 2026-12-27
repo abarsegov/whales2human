@@ -1,0 +1,36 @@
+same edge, any original edge, touches either endpoint, both outside original panel
+slots units S04 S62R, real and weighted donor-mixture slopes
+BLOCK 60 0
+forced 0 expected 1.8575 3.9595 25.9236 23.1380
+fixed mean edges 82.0000 1.8534 3.9600 25.9775 23.0395
+rebuilt mean edges 79.2806 1.7724 3.8134 25.4032 23.9205
+duplicate worlds, max 0 0
+any 82 14 26 56 obs 0.658848 mix 0.328433
+different 82 14 26 56 obs 0.658848 mix 0.309283
+outside 79 14 23 56 obs 0.658735 mix 0.332140
+early outside 30 10 6 24 obs 0.525037 mix 0.333478
+broad support True
+BLOCK 60 30
+forced 0 expected 2.6808 4.9607 28.8674 21.2472
+fixed mean edges 82.0000 2.6258 4.9205 28.8729 21.3137
+rebuilt mean edges 77.8479 2.5498 4.7089 27.9530 20.9315
+duplicate worlds, max 0 0
+any 82 14 26 56 obs 0.658848 mix 0.470911
+different 80 13 25 55 obs 0.659384 mix 0.515783
+outside 73 13 18 55 obs 0.659688 mix 0.569453
+early outside 27 9 4 23 obs 0.518520 mix 0.415241
+broad support True
+BLOCK 15 0
+forced 6 expected 15.9226 20.2583 57.9821 7.7440
+fixed mean edges 82.0000 15.8224 20.2016 57.8869 7.8204
+rebuilt mean edges 78.4617 14.8904 19.0690 55.4327 8.5503
+duplicate worlds, max 0 0
+any 82 14 26 56 obs 0.658848 mix 0.666804
+different 63 12 21 42 obs 0.667816 mix 0.655644
+outside 41 12 11 30 obs 0.586910 mix 0.638213
+early outside 14 7 3 11 obs 0.144336 mix 0.714420
+broad support True
+common 60 0 41 12 11 30 obs 0.586910 mix 0.418402
+common 60 30 41 12 11 30 obs 0.586910 mix 0.431131
+common 15 0 41 12 11 30 obs 0.586910 mix 0.638213
+Both weighted slopes, slot enumeration and replay checks passed.
