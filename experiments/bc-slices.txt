@@ -1,0 +1,25 @@
+Hold totals within pair plus hour
+singles mixed cells 556 532 38
+pair singles mixed cells H-F C-F within
+241 218 216 17 +0.025173528 +0.011724744
+245 102 89 8 +0.000521491 +0.004458624
+255 161 161 8 +0.027729139 -0.000243199
+259 75 66 5 +0.058351911 +0.030925809
+mean H-F C-F wins screen +0.027944017 +0.011716494 3 True
+Hold totals within pair plus pattern
+singles mixed cells 556 556 16
+pair singles mixed cells H-F C-F within
+241 218 218 4 +0.023092663 +0.002237326
+245 102 102 4 -0.016887218 -0.005312009
+255 161 161 4 +0.018948823 +0.000716182
+259 75 75 4 +0.021034626 -0.003221022
+mean H-F C-F wins screen +0.011547224 -0.001394881 2 False
+Hold totals within pair plus both
+singles mixed cells 556 350 139
+pair singles mixed cells H-F C-F within
+241 218 157 59 +0.012508460 -0.000394057
+245 102 58 28 -0.011611533 -0.002990234
+255 161 81 32 +0.015851493 +0.001510765
+259 75 54 20 +0.017715931 -0.004016762
+mean H-F C-F wins screen +0.008616088 -0.001472572 1 False
+Within flag strata, expectation-only correction matches F within 1e-8 nats.

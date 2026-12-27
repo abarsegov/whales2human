@@ -1,0 +1,8 @@
+Training 729, early removed 132. Pinned inputs and repair verified.
+labels windows singles H-F C-F (native side scores, nats)
+original 1121 510 -0.008582 0.000631
+repaired 1121 556 0.019961 0.009463
+dives out 948 445 0.022704 0.010426
+all repaired H C F 0.421496124 0.410998314 0.401535426
+early repaired H C F 0.430696770 0.434458384 0.423939106
+199 repaired H C F 0.434903607 0.420120820 0.415001562

@@ -1,0 +1,24 @@
+labels fit singles H-F C-F wins screen 245_C-F (allocation)
+original all 510 +0.015061868 +0.006299649 2 False -0.013275516
+original early 510 +0.012284105 +0.008894450 2 False -0.010744745
+original 199 510 +0.022124585 +0.003113957 2 False -0.016181057
+repaired all 556 +0.023998222 +0.010491154 3 True +0.002250309
+repaired early 556 +0.020725223 +0.013189848 3 True +0.004588744
+repaired 199 556 +0.029799727 +0.007435420 2 False -0.000770602
+dives out all 445 +0.028482931 +0.012229718 3 True +0.009523740
+dives out early 445 +0.026070864 +0.014522857 3 True +0.010924509
+dives out 199 445 +0.033963164 +0.009122361 3 True +0.007145360
+All 156 later deletions reproduce two ordinary C wins and 245 loss.
+Allocation after later training deletions. Intervals are ranges, not confidence limits.
+H-F mean min max +0.020255496 +0.026931073
+241 min max positives +0.019017145 +0.029223939 156
+245 min max positives -0.028789128 -0.007381865 0
+255 min max positives +0.024003895 +0.033719627 156
+259 min max positives +0.052912389 +0.065258109 156
+C-F mean min max +0.005358811 +0.009194764
+241 min max positives +0.003238748 +0.007804299 156
+245 min max positives -0.001947037 +0.000662587 42
+255 min max positives -0.004072983 -0.002347078 0
+259 min max positives +0.024216517 +0.031046878 156
+Conditional C wins 0..4: 0 0 114 42 0
+Conditional size and breadth screen: 42 of 156
