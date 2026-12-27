@@ -22,7 +22,7 @@
 | Shared course at Virginia Canyons (T-1976), two seasons | +0.26, +0.64 | the same |
 
 - **One pair makes the change in the shared pace:** two callers in one recording, 101 degrees apart, at 1.69 and 1.74 s. Days on which both are far from the usual pace weigh more in our score. @codeproger [found the double click in both](https://github.com/DenisSergeevitch/whales2human/pull/3654#issuecomment-8107813226), so this is no pair of whales, and the pulse spacing we had for them is the gap between the two beats.
-- **Lone "whales" looked slow** because 35 of the 42 have no other whale in the recording.
+- **Lone "whales" looked slow** because 35 of the 42 have no other track in the recording: 31 of the 36 at Virginia Canyons and 4 of the 6 elsewhere.
 - **Data:** [SADEON](https://github.com/DenisSergeevitch/whales2human/blob/main/SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive), University of New Hampshire, JASCO Applied Sciences and NOAA. Checked-in tables only, no recording read.
 - **Commands** (Python 3.11, numpy, scipy, numba), in `experiments/night-callers`: `python3 pace_callers.py`, `python3 crowd_callers.py`, two minutes together.
 
