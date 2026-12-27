@@ -1,0 +1,28 @@
+pinned S19A, May sheets checked/retained 27/17 May marks/wearer 399/228
+tag anchors eligible early2 target target_with_early2
+106a 55 52 31 2 1
+114a 0 0 0 0 0
+119a 36 35 5 3 0
+061b 860 792 135 38 4
+078a 112 106 21 11 1
+085a 228 209 42 11 2
+090a 189 173 54 7 0
+091a 63 56 46 7 5
+097a 29 25 25 1 1
+100a 22 22 8 4 4
+115b 38 35 35 0 0
+133a 21 17 3 2 0
+134a 25 24 17 2 1
+140a 49 47 12 4 0
+140b 79 76 25 12 1
+143a 43 43 14 4 2
+group eligible early2 target target_with_early2 support
+A 879 201 40 5 True
+UF 488 117 29 3 True
+S 116 76 11 6 True
+J 63 28 8 5 True
+May20 123 37 16 1 True
+May23 43 14 4 2 False
+S19A anchors excluded eligible early2 target target_with_early2 1678 132 1546 422 88 19
+S04 anchors excluded eligible early2 target target_with_early2 171 5 166 51 20 3
+PASS independent trigger counts and truncation of future click lists
