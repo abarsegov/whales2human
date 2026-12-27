@@ -1,0 +1,16 @@
+RW-01 checked 10 files, 6 cues, 5 early cues with returns, 1 late without listed return
+RW-02 cue seconds-capped full last-sample-full longest-zero-samples recorded-target
+140b.11/27 10.000000 1 1 0 1
+140b.12/10 10.000000 1 1 0 1
+140b.12/11 10.000000 1 1 0 1
+140b.25/8 10.000000 1 1 0 1
+143a.7/38 10.000000 1 1 1 1
+143a.5/8 10.000000 1 1 1 0
+RW-03 cue lead-s-from-second last latest-input
+140b.11/27 4.179583 3.370783 3.370783
+140b.12/10 0.548400 0.315417 0.315417
+140b.12/11 3.121633 2.876483 2.876483
+140b.25/8 2.814350 2.448550 2.448550
+143a.7/38 3.938133 3.044267 3.044267
+strictly positive, then latest >=250ms 5 5 5 5
+synthetic boundary checks pass
