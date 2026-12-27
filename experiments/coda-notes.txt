@@ -1,0 +1,7 @@
+A n nf plain 37 3 28
+B n nf plain 17 0 17
+complete assignments by independent enumeration 1
+mutual pairs nf_A nf_B nf_either plain_both 14 2 0 2 9
+maximum pairs nf_A nf_B nf_either plain_both 16 2 0 2 11
+plain median seconds then shifts 0.07000 0.20000 0.23000 0.24000 0.21000 0.32000 0.27000 0.15000 0.24000 0.19000 0.22000
+plain rank including ties 1 of 11
