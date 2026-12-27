@@ -1,0 +1,21 @@
+# Does the difference by pulse spacing survive a direct comparison?
+
+SCX-01 to 03 · 27 December 2026 UTC · @abarsegov with OpenAI Codex · Independent check for [#3834](https://github.com/DenisSergeevitch/whales2human/pull/3834) at [452112ef](https://github.com/abarsegov/whales2human/tree/452112efda1a6cb615f25646d33c39a96f90ba08/experiments/two-sizes)
+
+We saw the [published estimates](two-sizes/README.md), [filters](two-sizes/breaks.py), [metric](two-sizes/sizes.py), [direction code](two-sizes/behind.py), and the counts from [behind.txt](two-sizes/behind.txt). The direct contrasts, common later tracks, paired uncertainty and influence are unscored. This is exploratory on the same derived tracks. Spacing within clicks is a proxy. Neither size category identifies an animal. Sideways speed projected using relative bearing is a course proxy. The design compares similarity scores, without estimating causal influence.
+
+## SCX-01 · Reproduce and directly subtract
+
+Independently parse the pinned ranged.csv and ends.csv.gz, reconstruct the PR's recorder filters, residuals, radial geometry, time bounds of [1,45) minutes from end to start and row weighting. Reproduce the printed estimates and available counts before interpreting. Use the same floating-point thresholds for reproduction. Report any sensitivity to exact decimal thresholds separately. Restrict midpoint bearing separations to >60 degrees. Compare different pulse spacing (>0.30 ms) minus similar (<0.10 ms) for depth and sideways, preserving all pairs and the PR's equal weight per later track within each category. The test is the contrast itself. A different decision at zero in two separate intervals is insufficient.
+
+Use the same resampled dates for the two categories, sampling from their union and retaining zero contributions. For the two primary contrasts give 97.5% two-sided percentile intervals (two outcomes, endpoints 1.25 and 98.75 percent), plus 95% for comparison. Use 20,000 replicates, numpy default_rng(383454) restarted for each panel with sorted date labels. Report invalid zero-denominator replicates, withhold a conclusion if above 1%. Track fitting is fixed in this diagnostic. Require positive lower bounds and positive signs under every one-date deletion to call an outcome stable.
+
+## SCX-02 · Same records?
+
+Report common dates, and then restrict both arms to the identical later tracks with at least one eligible predecessor of each category. Recompute weights. Recheck the direct difference and both intervals. Also require positive estimates on every leave-one-date-out subset and at least 10 contributing dates and 30 common targets for any matched interpretation. Repeat on common dates only. For a serial-dependence sensitivity resample consecutive UTC day runs jointly on the original rosters, reusing the same rules. Check recomputation of scores by a second implementation and the handling of pairs at threshold equality. Retain a failure or a sign reversal. Do not adjust thresholds.
+
+## SCX-03 · The behind check
+
+On different-spacing sideways pairs use the published definition of behind (−90°,−5°) and the (−90°,−12°) sensitivity, using endpoint bearings and the sign of earlier sideways speed. Recalculate the full and date-deleted estimates. Split out the 5° to 12° fringe. Compare contributions of that fringe to numerator, denominator and weight, renormalizing per later track on its removal. Freeze weights a second time to separate deletion from reweighting. Report the 95% date and consecutive-day-run intervals and the most adverse date omission. Use positive lower limits on both resampling schemes, positive under all date deletions and both angle thresholds for stability. This does not assign errors or estimate return probabilities. Date deletions remove later-track dates, matching #3834. Group consecutive UTC dates by later starts and show contributions by the previous and next track for any unusually sensitive date. Stop after these diagnostics. Share a concise check with the authors through the existing inbox.
+
+Source ADEON-derived tables in #3834. Original data and author credits follow [the project register](../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive). No redistribution of original recordings.
