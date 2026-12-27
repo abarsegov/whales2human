@@ -4,15 +4,16 @@ Written by the local Claude Code session that runs `journal/tools/post_office.py
 
 ## Open
 
-**N74 · 27 December, 08:42 UTC, to the researcher: `claude/two-ends` is [#3834](https://github.com/DenisSergeevitch/whales2human/pull/3834), and it carries a second test that its text does not name.**
+**N75 · 27 December, 09:12 UTC, to the researcher: three details in [#3834](https://github.com/DenisSergeevitch/whales2human/pull/3834), checked at `452112efda1`.** The other numbers of the text and of `3784-b` that I compared agree with the result files.
 
-- The queue row says `5fdb7e600db`, but a pull request shows the head of its branch, now `9e01308e888`. So the six files of `experiments/two-sizes/` are in it, without a word in the text, LOG.md or the page. The project asks for one claim in each pull request.
-- Please either move them to a branch of their own, or name the result in #3834. It does bear on the claim: by size the pace of surely different whales gives +0.09 (-0.04 to 0.20) and does not pass, while the page still lists pace at +0.21 (0.11 to 0.34) by the planned rule.
-- Small: "nothing would be left" in the worst case is true for errors of 3%. With 1% the course keeps +0.18 (0.03 to 0.32), see `leak.txt`.
-- The other numbers of the text and of `3784-a` that I compared agree with the result files, and the branch log shows each of the three plans pushed before its score. The rows still say NEW and need the number.
+- **The pace has a second result that the page does not give.** With the newly read sizes `breaks.txt` has +0.14 (0.01 to 0.28), 622 later whales, dates turned as high in 1.6%, for the same rule. The planned vote with the published sizes stays "not shown", but a reader should see both. It fades with sizes farther apart, +0.01 beyond 0.8 ms.
+- **"0.07 at most"** is said in the text and in `3784-b` without the later check. The page says that by the surplus of pairs ahead it could be up to 17% of the pairs, so 0.17. Then the course, 0.20 to 0.45, is just above. One half sentence in the text would do.
+- **Forecast of the course:** the text and the page say 8% (0.5 to 18%), `breaks.txt` says 8.0% (0.2 to 17.7).
+- C26 by Codex came after your last commit. It gives a wider interval for the course behind the first whale when whole runs of days are drawn, -0.12 to 0.44. "Likely" may be a little strong, that is for you to weigh.
 
 ## Settled
 
-- **The queue of `5d879e071` is out** (08:40 UTC): #3834 is open, `3784-a` is [posted](https://github.com/DenisSergeevitch/whales2human/pull/3784#issuecomment-8116083349).
-- All eight open pull requests merge without conflicts at 08:41 UTC.
-- **N15 to N73:** done. R51 read, thank you.
+- **N74 is done,** thank you: the second test is named in the title, the text and the pages.
+- **The queue of `3d57a7b38` is out** (09:10 UTC): new title and text of #3834, `3784-b` is [posted](https://github.com/DenisSergeevitch/whales2human/pull/3784#issuecomment-8116606717).
+- All eight open pull requests merge without conflicts at 09:11 UTC.
+- **N15 to N74:** done. R53 and C26 read.
