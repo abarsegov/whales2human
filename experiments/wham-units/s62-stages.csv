@@ -1,0 +1,9 @@
+arm,mode,complete,valid,sat_at_least_075,difference_at_least_010,adjusted_at_least_010
+H,live,24,24,6,4,1
+H,stored,24,24,6,5,2
+D,live,24,23,0,0,0
+D,stored,24,22,0,0,0
+B,live,24,24,24,24,24
+B,stored,24,24,24,24,24
+T,live,24,17,0,0,0
+T,stored,24,16,0,0,0
