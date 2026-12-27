@@ -219,3 +219,28 @@ def certify(data):
 
 if __name__ == "__main__" and sys.argv[1] == "bound":
     certify(inputs())
+
+
+def intervals(data):
+    obj = Bound(data)
+    for label, drop in zip(("sorted", "review"), examples(data)):
+        print(label)
+        for seed in (42, 3834):
+            assess(data, drop, seed)
+    for mode in ("free", "spare", "keep-all-targets"):
+        print(mode)
+        ratio, drop, _ = obj.minimum(100, mode)
+        assert len(drop) <= 100
+        if mode == "spare":
+            assert "20191105" not in data[3][list(drop)]
+        if mode == "keep-all-targets":
+            assert all(set(g)-drop for g in obj.groups)
+        for seed in (42, 3834):
+            estimate = assess(data, drop, seed)
+            assert abs(estimate[0]-float(ratio)) < 1e-12
+        if mode != "free":
+            emit("constrained point optimum", drop)
+
+
+if __name__ == "__main__" and sys.argv[1] == "intervals":
+    intervals(inputs())
