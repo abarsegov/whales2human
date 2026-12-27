@@ -1,0 +1,166 @@
+{
+  "totals": {
+    "H0": {
+      "binary": 24,
+      "phasebits": 21,
+      "uniform": 24,
+      "oscillator": 19,
+      "ongrid": 20,
+      "shuffle": 24,
+      "noise": 24,
+      "strict": 12,
+      "safe": 24,
+      "paired": 20
+    },
+    "H1": {
+      "binary": 23,
+      "phasebits": 21,
+      "uniform": 24,
+      "oscillator": 22,
+      "ongrid": 21,
+      "shuffle": 24,
+      "noise": 24,
+      "strict": 16,
+      "safe": 24,
+      "paired": 19
+    },
+    "E0": {
+      "binary": 23,
+      "phasebits": 20,
+      "uniform": 24,
+      "oscillator": 18,
+      "ongrid": 22,
+      "shuffle": 24,
+      "noise": 24,
+      "strict": 14,
+      "safe": 24,
+      "paired": 19
+    },
+    "E1": {
+      "binary": 23,
+      "phasebits": 20,
+      "uniform": 24,
+      "oscillator": 20,
+      "ongrid": 22,
+      "shuffle": 24,
+      "noise": 24,
+      "strict": 14,
+      "safe": 24,
+      "paired": 20
+    },
+    "B": {
+      "binary": 24,
+      "phasebits": 21,
+      "uniform": 24,
+      "oscillator": 23,
+      "ongrid": 22,
+      "shuffle": 24,
+      "noise": 24,
+      "strict": 18,
+      "safe": 24,
+      "paired": 21
+    },
+    "Exact": {
+      "binary": 24,
+      "phasebits": 21,
+      "uniform": 24,
+      "oscillator": 23,
+      "ongrid": 22,
+      "shuffle": 24,
+      "noise": 24,
+      "strict": 18,
+      "safe": 24,
+      "paired": 21
+    }
+  },
+  "timing": {
+    "H0": {
+      "complete": 24,
+      "quiet": 21,
+      "n": 22400,
+      "error": 184344097200,
+      "mae_ms": 5.8316660972424685
+    },
+    "H1": {
+      "complete": 24,
+      "quiet": 21,
+      "n": 22400,
+      "error": 86420513290,
+      "mae_ms": 2.7338850829208172
+    },
+    "E0": {
+      "complete": 24,
+      "quiet": 24,
+      "n": 22400,
+      "error": 184683807600,
+      "mae_ms": 5.842412726251215
+    },
+    "E1": {
+      "complete": 24,
+      "quiet": 24,
+      "n": 22400,
+      "error": 113709693568,
+      "mae_ms": 3.5971695051830257
+    },
+    "B": {
+      "complete": 24,
+      "quiet": 24,
+      "n": 22400,
+      "error": 391960800,
+      "mae_ms": 0.012399553571428572
+    }
+  },
+  "timing_pairs": {
+    "H": {
+      "common": 24,
+      "success": 24,
+      "passed": true
+    },
+    "E": {
+      "common": 24,
+      "success": 24,
+      "passed": true
+    }
+  },
+  "H1_contrasts": {
+    "H0": {
+      "both": 10,
+      "only_H1": 6,
+      "only_other": 2,
+      "neither": 6
+    },
+    "E0": {
+      "both": 11,
+      "only_H1": 5,
+      "only_other": 3,
+      "neither": 5
+    },
+    "E1": {
+      "both": 13,
+      "only_H1": 3,
+      "only_other": 1,
+      "neither": 7
+    },
+    "B": {
+      "both": 16,
+      "only_H1": 0,
+      "only_other": 2,
+      "neither": 6
+    },
+    "Exact": {
+      "both": 16,
+      "only_H1": 0,
+      "only_other": 2,
+      "neither": 6
+    }
+  },
+  "p": 0.14453125,
+  "gates": {
+    "strict": false,
+    "safe": true,
+    "paired": false,
+    "gain": true,
+    "tail": false
+  },
+  "transfer": false
+}
