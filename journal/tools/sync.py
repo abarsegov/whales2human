@@ -26,12 +26,10 @@ import settle  # noqa: E402
 MAIN = "https://github.com/DenisSergeevitch/whales2human"
 # branch: (pull request, branches it builds on)
 BRANCHES = {                                                                # merged and taken out: #1254 to #1257, #1522, #1523, #1613, #1614, #1782, #1977, #1978, #2038, #2069, #2097, #2122, #2135, #1976, #1979, #2558, #2559, #2560, #2564, #2666, #2719, #2158, #2272, #2311, #2788, #2022, #2150, #2310, #2388, #2787, #2859, #2868, #2389, #2700, #2967, #2969, #3136, #3007, #3166, #3173, #3175
-    "claude/pace-by-day": (2273, None),
-    "claude/who-leads": (2325, "claude/pace-by-day"),
+    "claude/who-leads": (2325, None),
     "claude/forecast-table": (2331, "claude/who-leads"),
     "claude/gulf-water": (3410, None),
     "claude/nearer-together": (3591, None),
-    "claude/two-landers": (3512, None),
     "claude/night-callers": (3681, None),
     "claude/turn-once": (3687, None),
     "claude/ten-km": (3711, None),

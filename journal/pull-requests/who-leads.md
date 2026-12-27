@@ -1,5 +1,5 @@
 <!-- Title: [T-2325] A hunting whale is not shown to follow the whale ahead, the one behind or the one that was there first (frozen tests, 15% of the pace excluded under the planned weighting only) -->
-Builds on #2273 and contains its commits. Please review that first. New here: `theories/failed/ahead-or-behind.md` and `experiments/leaders/`.
+Builds on #2273, which is merged. New here: `theories/failed/ahead-or-behind.md` and `experiments/leaders/`.
 
 ## One claim
 

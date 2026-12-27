@@ -1,5 +1,5 @@
 <!-- Title: [T-2331] What one hunting whale's clicks tell about another's next minutes: how deep, and hardly anything else (one rule for four behaviours) -->
-Builds on #2325, which builds on #2273, and contains their commits. Please review those first. The depth and speed tables need #2272 to be made again. New here: `discoveries/neighbour-forecast.md` and `experiments/forecast/`.
+Builds on #2325 and contains its commits. Please review that first. #2272 and #2273 are merged. New here: `discoveries/neighbour-forecast.md` and `experiments/forecast/`.
 
 ## One claim
 
