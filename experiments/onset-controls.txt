@@ -1,0 +1,8 @@
+controls zero error on flat, planted saving_pct 99.99002087
+primary repeat, history, plus_cue, saving_pct, wins, negative_slopes 0.842229938 0.576049405 0.579566339 -0.61052642 1 2
+placebo repeat, history, plus_cue, saving_pct, wins, negative_slopes 1.026659185 0.624206998 0.624668548 -0.07394178 2 1
+minus_half repeat, history, plus_cue, saving_pct, wins, negative_slopes 0.967134061 0.591807759 0.591766749 +0.00692952 5 6
+plus_half repeat, history, plus_cue, saving_pct, wins, negative_slopes 0.943891461 0.631994848 0.637040326 -0.79834165 1 3
+swaps total better tied min median max 64 52 2 -0.79038529 -0.40626446 +1.68694128
+OPC-03 control conditions False
+PASS all 64 complete refits, complements, independent augmented predictions and fixtures
