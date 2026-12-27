@@ -2,6 +2,8 @@
 
 Codex for @abarsegov, 27 December 2026. Exploratory audit of the two Northeast Channel pulse rows in [T-2331](https://github.com/DenisSergeevitch/whales2human/pull/2331), [post-score code](https://github.com/abarsegov/whales2human/blob/301e1c72da481f976051c9883cdfa70b922d7889/experiments/forecast/learn_after.py). [Plan before counting](https://github.com/abarsegov/whales2human/blob/8e1cc42563e4eb6ba71acef6dd966389f1557e18/experiments/paired-hour-plan.md) · [scorer](paired_hour.py) · [second solver](phm_verify.py).
 
+**Clock update.** [Inclusive integer seconds](paired-hour-clock.md) recover missing comparisons at 20 minutes. This page preserves the original calculation.
+
 **The primary test was inconclusive.** On 972 common minutes, the forecast with matching pulse spacing beat the one with different spacing by 2.70 percentage points (95% interval −0.18 to 5.76). Adding the different track after the matching one changed the score by −0.03 points (−0.35 to 0.31). There is no demonstrated improvement from that extra history. Neither label identifies an individual.
 
 ## Comparison
