@@ -1,0 +1,14 @@
+tick derived, crossing offset (s) 2 recent ends 25 all non-focal
+B records 25 A credited 7 matching known ID 0
+breakdown [('different_ID', 7), ('excluded_link', 2), ('no_A_credit', 15), ('unlinked', 1)]
+A then B: + meets guard, - below guard, ? unresolved
+credited first first last +- ++ joint [('++', 2), ('+-', 3), ('?+', 2)]
+credited early first last +- ++ joint [('++', 2), ('+-', 3), ('?+', 1), ('?-', 1)]
+credited late first last +- ++ joint [('++', 3), ('+-', 3), ('?+', 1)]
+credited end first last +- ++ joint [('++', 3), ('+-', 3), ('?+', 1)]
+same_ID none
+at issue A B + +
+run + A B relative to issue -8.72 -24.00
+both ends before earlier run, all and matching ID 3 0
+run +? A B relative to issue -40.72 -24.00
+both ends before earlier run, all and matching ID 0 0
