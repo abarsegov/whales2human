@@ -1,0 +1,30 @@
+PASS clocks, missing peaks, competing peaks, ambiguity, closed endpoint
+tag_A tag_B held offset_s peak distinct_A distinct_B distant_peak
+sw078a sw078b 0 abstain
+sw078a sw078b 1 abstain
+sw078a sw078c 0 abstain
+sw078a sw078c 1 abstain
+sw078b sw078c 0 abstain
+sw078b sw078c 1 abstain
+sw090a sw090b 0 -1449.76250 225 192 192 69
+sw090a sw090b 1 -1449.64925 86 64 64 34
+sw091a sw091b 0 abstain
+sw091a sw091b 1 -2000.20190 88 70 70 40
+sw100a sw100b 0 abstain
+sw100a sw100b 1 abstain
+sw106a sw106b 0 abstain
+sw106a sw106b 1 abstain
+sw114a sw114b 0 abstain
+sw114a sw114b 1 abstain
+sw119a sw119b 0 -1870.16090 47 42 42 21
+sw119a sw119b 1 -1870.15850 52 52 52 15
+sw133a sw133b 0 abstain
+sw133a sw133b 1 abstain
+clocks 5 of 20
+main 396 275 48d2fc3c2f7e40247577eee97fa25b417ea11a01285500bfd1809d13f0e924f5
+thin 223 206 009cbd9539a59d4fa0ae69ae344d6ddd525e6a28d4a3252e3588bea37c99a310
+wide 432 256 86eb8b50b74b6b5870c37bd7a1e42bf1037092791f653829bc979ef243aa659b
+minus 9 9 7610201809a7e8c7f58db275256ee8aa2da0bcaa7ba76a98602334c76dca9828
+plus 11 9 519d971dbbaa10915f1af29b41f2458ba3627e432efe06e317fe010e5b1b9f54
+main listed 274 unlisted 1 catalog edges 461 isolated 445
+plausibility gate True
