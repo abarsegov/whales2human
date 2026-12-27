@@ -1,0 +1,5 @@
+RS-04 one screened candidate in window, instrumented and original agree
+marks 5 within-30ms 1 shadow False
+earlier listed 1 earlier louder 1 echo True
+filled 0 of 4, regular True continuation False
+independent gate arithmetic pass
