@@ -1,0 +1,17 @@
+SM-01 name n groups score membership-SHA-256
+tags 78 11 +0.705920 daf28808f05d133e1ae10d3ef29d87005a9e59dd778c12701b48cf797393dc63
+birth 291 17 +1.228716 56b4c304a4c3fba0ff9ea7dc0106b042ce4593238262155ad1dd54ede4b4003c
+zero pass tags sites 105
+zero pass birth sites 351
+SM-02 one gap
+name plant n common lost gained shift within difference material membership-SHA-256
+tags -5 84 77 1-shared 7-shared -5.847718 -5.000000 -0.847718 no 405c8b00e4beed0a12e1581ac6f7bf469bc1972cdf463ac712582165b2a36a3c
+tags +5 84 77 1-shared 7-shared +4.256162 +5.000000 -0.743838 no 165357f3b93883dc1479cb2538041d3140c42256adc78bcebadf5e76dc80c085
+birth -5 280 279 12-shared 1-shared -5.015565 -5.000000 -0.015565 no 4827aa3450238de79b3331a49126482d78111e8e5e99e3cc867aa7d312b672fe
+birth +5 279 278 1-label,12-shared 1-shared +4.639351 +5.000000 -0.360649 no 5366cc7197cc0b8b49177673e94d6b52d992a403cc1930ecdee71a2bab179df2
+SM-03 sustained
+name plant n common lost gained shift within difference material membership-SHA-256
+tags -5 85 76 1-match,1-shared 1-match,8-shared -5.735386 -4.578621 -0.735386 no c19a4f72052ed6a3df4703d1f2f019e57eb7f02070662cc4c673d9f891b6e522
+tags +5 81 74 4-shared 7-shared +4.219808 +5.181936 -0.780192 no 8bfa38e756618694e95837dc44926c3e895dcaeeab557e266d42c4e52c37744a
+birth -5 276 275 1-match,15-shared 1-shared -5.376763 -5.595486 -0.376763 no 1010f5dff001afdfca0e05e1301194b50362323a2b17c4fb09a8d089e0bd9ccf
+birth +5 274 273 1-label,17-shared 1-shared +4.937928 +5.295916 -0.062072 no 191e1abce577c95190b62da3c6b6a928f1438868b73b382775d9b706963c6962
