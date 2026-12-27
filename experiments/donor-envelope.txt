@@ -1,0 +1,14 @@
+selfcheck passed
+Passed planted and held outcome checks
+replay current nearest and first date advantages mm 60.48504 78.70949 8.22012 -7.66011 156.18283
+held count current_beats_all box_first box_second both pooled (training dates sorted)
+focus substitute better tied worse total 36 0 948 984
+focus advantage range mm -42.09594122 242.91635163
+focus motion coordinates outside first second pooled 0 4 0
+focus timing outside pairs pooled 0 0
+078 3 0 3 0 0 3
+090 41 0 6 8 0 24
+091 24 0 0 24 0 24
+score full mm -30.54626639 62.94006216
+score omit focus mm -36.38282394 49.32726410
+scalar checks 8856 worst gap mm 0
