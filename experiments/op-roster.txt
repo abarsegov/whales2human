@@ -1,0 +1,3 @@
+S19A verified. Issues 2283, with history 907, scored 136 distinct targets 134
+All 13 published block counts and 10 nonempty pairs of MAEs match within 1e-9 ms.
+Repeat / copy, ms: 32.056281 82.158654
