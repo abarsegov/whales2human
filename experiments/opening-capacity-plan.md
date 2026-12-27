@@ -1,0 +1,9 @@
+# How many outside replacements fit at once?
+
+OS-03 · 27 December 2026 UTC · @abarsegov with OpenAI Codex · follow-up after seeing the [OS-02 marginal counts](opening-donors.txt). The 41 common pairs in 12 recording units just reach the previous marginal half-panel cutoff. One donor could be counted in several competing pools of choices.
+
+Keep the original 82 pairs and the same three partitions. Restrict the target to those 41 common pairs. For each rule separately find the largest number of target pairs admitting **one simultaneous assignment** of outside vectors in their original blocks. Each distinct onset slot gets a different donor, a shared endpoint gets just one donor, and every participating donor must be absent from every original pair. Other slots can take the remaining vectors, completing the permutation. This is about capacity in fixed slots, before any reselection. Check the nesting of 15 s blocks inside both wider partitions. If nested, a single assignment under 15 s witnesses feasibility under all three rules.
+
+Use exact subset optimization within connected components sharing blocks. Count maximizing subsets of pairs, not permutations. Check the maximizing size independently and include synthetic capacity and shared-endpoint cases. Report whether half the original panel (41 pairs across at least seven units) can be replaced at once. If not, retain the marginal slopes only as descriptive statistics. No cherry-picking among maximizers.
+
+On the original common 41, report the fixed-slot observed and weighted outsider slopes separately for each data source, and the range of outsider minus observed after omitting one recording unit. Identify sign reversals if any. This tests sensitivity to pooling only. No new seeds, widths or significance decisions. Keep OS-01 unchanged.
