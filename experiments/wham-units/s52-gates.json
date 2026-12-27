@@ -1,0 +1,261 @@
+{
+  "transfer": {
+    "Matched": {
+      "Local": {
+        "matched": 0.8354127804113767,
+        "rotated": -0.013076186289004945,
+        "gap": 0.8418604414905917,
+        "wins": 24,
+        "passed": true
+      },
+      "Early": {
+        "matched": 0.8387568991729437,
+        "rotated": -0.0028912548002897245,
+        "gap": 0.8344102099609785,
+        "wins": 24,
+        "passed": true
+      },
+      "Late": {
+        "matched": 0.8246688585834071,
+        "rotated": -0.016309479865537768,
+        "gap": 0.8316989867350307,
+        "wins": 24,
+        "passed": true
+      },
+      "Solo": {
+        "matched": 0.6919073584076441,
+        "rotated": 0.0054989344582704,
+        "gap": 0.6839055195770445,
+        "wins": 24,
+        "passed": true
+      }
+    },
+    "Raw": {
+      "Local": {
+        "matched": 0.8339909709490401,
+        "rotated": -0.012485217658944638,
+        "gap": 0.8415196698435154,
+        "wins": 24,
+        "passed": true
+      },
+      "Early": {
+        "matched": 0.8389636581852316,
+        "rotated": -0.002611639606433302,
+        "gap": 0.8353791361274734,
+        "wins": 24,
+        "passed": true
+      },
+      "Late": {
+        "matched": 0.8241795259455661,
+        "rotated": -0.016559639233936968,
+        "gap": 0.8291928921559936,
+        "wins": 24,
+        "passed": true
+      },
+      "Solo": {
+        "matched": 0.6898303254894131,
+        "rotated": 0.0003921058007434596,
+        "gap": 0.6836312335874881,
+        "wins": 24,
+        "passed": true
+      }
+    }
+  },
+  "acoustic": 24,
+  "zero_max": 7.746586172378323e-17,
+  "counts": {
+    "Local": {
+      "alignedFull": 24,
+      "alignedTail": 24,
+      "aligned": 24,
+      "largeFull": 24,
+      "largeTail": 24,
+      "large": 24,
+      "joint": 24
+    },
+    "Early": {
+      "alignedFull": 24,
+      "alignedTail": 24,
+      "aligned": 24,
+      "largeFull": 24,
+      "largeTail": 24,
+      "large": 24,
+      "joint": 24
+    },
+    "Late": {
+      "alignedFull": 24,
+      "alignedTail": 24,
+      "aligned": 24,
+      "largeFull": 24,
+      "largeTail": 24,
+      "large": 24,
+      "joint": 24
+    },
+    "Solo": {
+      "alignedFull": 24,
+      "alignedTail": 24,
+      "aligned": 24,
+      "largeFull": 24,
+      "largeTail": 24,
+      "large": 24,
+      "joint": 24
+    },
+    "LocalGap": {
+      "alignedFull": 23,
+      "alignedTail": 17,
+      "aligned": 17,
+      "largeFull": 1,
+      "largeTail": 13,
+      "large": 1,
+      "joint": 1
+    },
+    "EarlyGap": {
+      "alignedFull": 24,
+      "alignedTail": 21,
+      "aligned": 21,
+      "largeFull": 0,
+      "largeTail": 1,
+      "large": 0,
+      "joint": 0
+    },
+    "LateGap": {
+      "alignedFull": 24,
+      "alignedTail": 20,
+      "aligned": 20,
+      "largeFull": 0,
+      "largeTail": 0,
+      "large": 0,
+      "joint": 0
+    },
+    "Remote": {
+      "alignedFull": 23,
+      "alignedTail": 8,
+      "aligned": 8,
+      "largeFull": 0,
+      "largeTail": 0,
+      "large": 0,
+      "joint": 0
+    },
+    "CoreIn": {
+      "alignedFull": 0,
+      "alignedTail": 2,
+      "aligned": 0,
+      "largeFull": 0,
+      "largeTail": 0,
+      "large": 0,
+      "joint": 0
+    },
+    "CoreOut": {
+      "alignedFull": 24,
+      "alignedTail": 22,
+      "aligned": 22,
+      "largeFull": 0,
+      "largeTail": 3,
+      "large": 0,
+      "joint": 0
+    },
+    "CoreWithIn": {
+      "alignedFull": 24,
+      "alignedTail": 21,
+      "aligned": 21,
+      "largeFull": 0,
+      "largeTail": 2,
+      "large": 0,
+      "joint": 0
+    },
+    "CoreWithOut": {
+      "alignedFull": 0,
+      "alignedTail": 2,
+      "aligned": 0,
+      "largeFull": 0,
+      "largeTail": 0,
+      "large": 0,
+      "joint": 0
+    },
+    "CoreCross": {
+      "alignedFull": 1,
+      "alignedTail": 3,
+      "aligned": 1,
+      "largeFull": 0,
+      "largeTail": 0,
+      "large": 0,
+      "joint": 0
+    },
+    "WideIn": {
+      "alignedFull": 7,
+      "alignedTail": 6,
+      "aligned": 3,
+      "largeFull": 0,
+      "largeTail": 0,
+      "large": 0,
+      "joint": 0
+    },
+    "WideOut": {
+      "alignedFull": 24,
+      "alignedTail": 23,
+      "aligned": 23,
+      "largeFull": 0,
+      "largeTail": 0,
+      "large": 0,
+      "joint": 0
+    },
+    "WideWithIn": {
+      "alignedFull": 24,
+      "alignedTail": 23,
+      "aligned": 23,
+      "largeFull": 0,
+      "largeTail": 0,
+      "large": 0,
+      "joint": 0
+    },
+    "WideWithOut": {
+      "alignedFull": 5,
+      "alignedTail": 3,
+      "aligned": 2,
+      "largeFull": 0,
+      "largeTail": 0,
+      "large": 0,
+      "joint": 0
+    },
+    "WideCross": {
+      "alignedFull": 23,
+      "alignedTail": 20,
+      "aligned": 19,
+      "largeFull": 0,
+      "largeTail": 0,
+      "large": 0,
+      "joint": 0
+    },
+    "Persistence": {
+      "alignedFull": 24,
+      "alignedTail": 24,
+      "aligned": 24,
+      "largeFull": 24,
+      "largeTail": 24,
+      "large": 24,
+      "joint": 24
+    },
+    "RemoteContext": {
+      "alignedFull": 24,
+      "alignedTail": 19,
+      "aligned": 19,
+      "largeFull": 0,
+      "largeTail": 0,
+      "large": 0,
+      "joint": 0
+    },
+    "Exterior": {
+      "alignedFull": 24,
+      "alignedTail": 21,
+      "aligned": 21,
+      "largeFull": 0,
+      "largeTail": 0,
+      "large": 0,
+      "joint": 0
+    }
+  },
+  "valid": true,
+  "crossed": 192,
+  "primary": false,
+  "secondary": true
+}

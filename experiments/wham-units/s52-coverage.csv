@@ -1,0 +1,9 @@
+mask,quantity,n,minimum,median,maximum,nonzero
+Core,protected,96,55,63.0,70,96
+Core,added,96,14,23.0,30,96
+Core,changed_inside,192,10,19.0,28,192
+Core,changed_outside,192,108,117.0,127,192
+Wide,protected,96,175,178.0,180,96
+Wide,added,96,0,0.0,0,0
+Wide,changed_inside,192,34,42.0,49,192
+Wide,changed_outside,192,89,96.0,103,192
