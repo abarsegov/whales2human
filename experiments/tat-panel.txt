@@ -1,0 +1,19 @@
+2022 midnight=0 shared_week=0 files=3654 empty=50 selected=1170
+  grid_pairs=18517 edges=3726 cooldown=4622 no_target=8269
+  opportunities 1900 days 170 weeks 44
+  hit 412 days 111
+  miss 1488 days 161
+  independently checked files 285 schedules with cutoff tests 209
+2023 midnight=0 shared_week=6 files=3024 empty=26 selected=1002
+  grid_pairs=14142 edges=2611 cooldown=4218 no_target=5585
+  opportunities 1728 days 119 weeks 34
+  hit 367 days 79
+  miss 1361 days 119
+  independently checked files 224 schedules with cutoff tests 186
+2024 midnight=0 shared_week=0 files=2695 empty=30 selected=801
+  grid_pairs=12842 edges=2451 cooldown=3489 no_target=5625
+  opportunities 1277 days 125 weeks 36
+  hit 283 days 69
+  miss 994 days 121
+  independently checked files 234 schedules with cutoff tests 238
+Input digests and dual projections passed. Local panel SHA256 94b4ed80308adaf246bb2e34522e5ed422b0b33f883cc4f3b64e408c8fc06e65

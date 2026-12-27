@@ -1,0 +1,8 @@
+Local panel SHA256 94b4ed80308adaf246bb2e34522e5ed422b0b33f883cc4f3b64e408c8fc06e65
+main gain +0.058465% week interval [-0.497667,+0.597209] deletions [-0.047491,+0.148595]
+any-adjusted gain -0.294756% week interval [-0.653040,+0.081204] deletions [-0.362395,-0.226431]
+Full candidate rule False support True
+conditional shuffled-label plant 0 seconds passed 0 / 200
+conditional shuffled-label plant 2 seconds passed 36 / 200
+conditional shuffled-label plant 5 seconds passed 198 / 200
+Conditional score sensitivity only. No biological power or causal estimate.

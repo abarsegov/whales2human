@@ -1,0 +1,16 @@
+Local panel SHA256 94b4ed80308adaf246bb2e34522e5ed422b0b33f883cc4f3b64e408c8fc06e65
+Support True test days 295 weeks 80
+2022 no mark / other mark / hit 1244 244 412
+2023 no mark / other mark / hit 1127 234 367
+2024 no mark / other mark / hit 843 151 283
+main hit slope -0.627974 s
+  2022 days 170 MSE 31.384158 31.436696 gain -0.167403%
+  2024 days 125 MSE 29.898980 29.785094 gain +0.380903%
+  pooled days 295 MSE 30.754845 30.736864 gain +0.058465%
+  largest added loss: year 2022 H=1 actual=16 base=2.2729 full=1.6551
+any mark adjusted hit slope +0.656615 s
+  2022 days 170 MSE 31.868599 31.960253 gain -0.287600%
+  2024 days 125 MSE 29.873675 29.964832 gain -0.305140%
+  pooled days 295 MSE 31.023292 31.114736 gain -0.294756%
+  largest added loss: year 2022 H=0 actual=17 base=1.1295 full=0.7037
+All four fits, clipped predictions and daily MSE matched independent least squares.
