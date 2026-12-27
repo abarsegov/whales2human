@@ -85,3 +85,8 @@ Known by now: counts of 2022 only, 1 case in 1 run of dates. 2023 is being read.
 - **More of 2022 and 2023 can be read.** The plan takes sets of four files that start together. In these two years most do not: 480 sets near a whale do in 2022 and 11,447 do not, in 2023 it is 6,934 and 3,730. Their clocks can be set right from the clicks ([how, and how well](https://github.com/abarsegov/whales2human/blob/claude/pacific-boxes/experiments/pacific-boxes/plan.md)): bearings come back to half a degree or better, and an error stays the same for days.
 - They are read by the same programs into folders of their own (`2022a`, `2023a`) and count like the other years. The reading stops as before, after the first year with 32 runs of dates or more in all. That depends on counts only.
 - Without a vote: the score with and without these sets.
+
+## Added 21:36 UTC on 27 December, before any case of a test year is opened
+
+- The note above says that a clock error stays the same for days. The clocks do, the bearing does not quite: it moves a little as a whale rises or sinks. Codex found it. Tried on all of 2021, bearings of whales change their drift by 0.002 to 0.005 degrees a minute, so 0.1 degrees in 20 minutes ([measured](https://github.com/abarsegov/whales2human/blob/claude/pacific-boxes/experiments/pacific-boxes/plan.md)). Whales here are followed within degrees, so the rule stays.
+- The sets read for the clocks are now spread evenly over a stretch. The reading of the recovered sets was started again.

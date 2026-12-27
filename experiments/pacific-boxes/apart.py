@@ -2,6 +2,9 @@
 
     python3 apart.py try WORK [N]                   a year whose files start together: clocks spoiled on purpose and found again, N times for each length of a stretch
     python3 apart.py cut WORK SETS JOBS             the same from the sound: SETS sets of that year with the beginnings of their files cut off by different amounts, then found again
+    python3 apart.py spoil WORK HOURS OUT [LATER]   a copy of that year with the clocks spoiled anew every HOURS, found again as in `clocks`. LATER: hours by which these stretches begin
+                                                    later, so that other sets are read for the clocks. Then together.py track OUT and
+    python3 apart.py compare WORK OUT               do the whales drift as before? Asked by Codex: an error that stays the same moves a bearing by more or less as the whale rises and sinks
     python3 apart.py index PLACE FROM TO WORK       WORK/sets.json, only the sets that start apart, with the number of their stretch
     python3 apart.py clocks WORK SEEK.csv KNOWN JOBS   the lateness of every stretch from some of its sets -> WORK/clocks.csv. KNOWN: together.pkl of a year whose files start together
     python3 apart.py detect WORK SEEK.csv JOBS      as hear.py detect, every set within 1.5 h of a file with a whale, with the clocks put right in the sound -> WORK/clicks
@@ -105,6 +108,70 @@ def align(x, start, late=(0, 0, 0)):
     skip -= min(0, skip.min())
     n = min(len(q) - k for q, k in zip(x, skip))
     return [q[k:k + n] for q, k in zip(x, skip)], left[1:] - left[0]
+
+
+def spread(files):
+    """at most MORE of them, evenly over the whole stretch, and FEW of these, evenly again"""
+    many = [files[i] for i in np.unique(np.linspace(0, len(files) - 1, min(MORE, len(files))).round().astype(int))]
+    return [many[i] for i in np.unique(np.linspace(0, len(many) - 1, min(FEW, len(many))).round().astype(int))], many
+
+
+def spoil(work, hours, out, later=0):
+    r, rng = pickle.load(open(work / "together.pkl", "rb")), np.random.default_rng(4)
+    use(r["place"])
+    T, part, n = np.asarray(r["cal"]["T"]), {}, [0, 0, 0]
+    for p in sorted((work / "clicks").glob("*.npz")):
+        part.setdefault(int((hear.when(p.stem).timestamp() - later * 3600) // (hours * 3600)), []).append(p)
+    (out / "clicks").mkdir(parents=True)
+    (out / "sets.json").write_text((work / "sets.json").read_text())
+    for files in part.values():
+        hid = rng.uniform(-700, 700, 3)
+        for some in spread(files):
+            s = np.concatenate([clean(load(p)) for p in some])
+            if len(s) >= LEAST:
+                break
+        if len(s) < LEAST:
+            n[2] += len(files)
+            continue
+        x, _ = solve(s + MOVE @ (hid * 1e-6), T)
+        n[0], n[1] = n[0] + 1, n[1] + len(files)
+        for p in files:
+            d = load(p).astype(float)
+            d[:, 2:5] += MOVE @ ((hid - x) * 1e-6)
+            np.savez(out / "clicks" / p.name, d=d.astype("f4"))
+    print(f"clocks spoiled anew every {hours} h, from hour {later} on: {n[0]} stretches with {n[1]} sets set right, {n[2]} sets left out for too few clicks")
+
+
+def compare(work, out):
+    import together as W
+    from runs_needed import pairs
+    a, b = (pickle.load(open(w / "together.pkl", "rb"))["files"] for w in (work, out))
+    old, new, both, same, tracks = [], [], [], {}, 0
+    for k, whales in b.items():
+        tracks += len(whales)
+        for i, w in enumerate(whales):
+            for v in a.get(k, []):                                           # the same whale in the year as it is: the same half minutes, within 5 degrees
+                t = np.intersect1d(w[:, 0], v[:, 0])
+                if len(t) >= 0.8 * max(len(w), len(v)) and abs(np.median((w[np.isin(w[:, 0], t), 1] - v[np.isin(v[:, 0], t), 1] + 180) % 360 - 180)) < 5:
+                    p, q = (np.polyfit(x[np.isin(x[:, 0], t), 0] / 60, x[np.isin(x[:, 0], t), 1], 1)[0] for x in (v, w))
+                    old, new = old + [p], new + [q]
+                    same.setdefault(k, []).append((q - p, np.median(v[:, 1]), p))
+                    break
+    old, new = np.array(old), np.array(new)
+    e = new - old
+    print(f"{len(e)} of {tracks} tracks are found in the year as it is. Drift there {np.median(abs(old)):.3f} degrees a minute in the middle. It changes by {np.median(abs(e)):.4f} in the middle,"
+          f" nine tenths below {np.percentile(abs(e), 90):.4f}. Correlation of the two {np.corrcoef(old, new)[0, 1]:.4f}, slope {np.polyfit(old, new, 1)[0]:.3f}")
+    made = real = 0
+    for v in same.values():
+        for i in range(len(v)):
+            for j in range(i):
+                c = np.cos(np.radians(v[i][1] - v[j][1]))
+                made, real = made + c * v[i][0] * v[j][0], real + abs(c * v[i][2] * v[j][2])
+    print(f"the errors of two whales at once, by themselves, add {made / real:+.5f} to the score")
+    for name, f in (("as it is", work), ("spoiled and set right", out)):
+        g = pairs(W.together([f]))
+        y, m = sum(q[0].sum() for q in g), sum(abs(q[0]).sum() for q in g)
+        print(f"score of the year {name}: {y / m:+.3f}, {sum(len(q[0]) for q in g)} pairs in {len(g)} runs of dates")
 
 
 def begins(names):
@@ -227,11 +294,11 @@ def clocks(work, q, todo, known, jobs):
         part.setdefault(q["sets"][k][1], []).append(k)
     (work / "raw").mkdir(exist_ok=True)
     take = {n: [] for n in part}
-    for most in (FEW, MORE):                                                 # evenly spread over the stretch, more of them only where the clicks are too few
-        want = {n: [k for k in part[n]][::max(1, len(part[n]) // most)][:most] for n in part if sum(len(clean(load(work / "raw" / f"{k}.npz"))) for k in take[n]) < LEAST}
+    for step in (0, 1):                                                      # more of them only where the clicks are too few
+        want = {n: spread(part[n])[step] for n in part if sum(len(clean(load(work / "raw" / f"{k}.npz"))) for k in take[n]) < LEAST}
         read([(q["sets"][k][0], work / "raw" / f"{k}.npz", how, (0, 0, 0), None, None) for v in want.values() for k in v], jobs)
         for n, v in want.items():
-            take[n] = sorted({*take[n], *(k for k in v if (work / "raw" / f"{k}.npz").exists())})
+            take[n] = [k for k in v if (work / "raw" / f"{k}.npz").exists()]     # the first ones are among them
     for n, v in take.items():
         s = np.concatenate([clean(load(work / "raw" / f"{k}.npz")) for k in v] or [np.zeros((0, 3))])
         x, share = solve(s, T) if len(s) >= LEAST else (np.full(3, np.nan), None)
@@ -251,6 +318,10 @@ def main():
         hide(Path(a[0]), *map(int, a[1:]))
     elif what == "cut":
         cut(Path(a[0]), int(a[1]), int(a[2]))
+    elif what == "spoil":
+        spoil(Path(a[0]), int(a[1]), Path(a[2]), *map(int, a[3:]))
+    elif what == "compare":
+        compare(Path(a[0]), Path(a[1]))
     elif what == "index":
         index(*a[:3], Path(a[3]))
     elif what == "clocks":
