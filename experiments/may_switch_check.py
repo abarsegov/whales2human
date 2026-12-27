@@ -7,7 +7,7 @@ import re
 import xlrd
 
 
-def verify(folder, manifests):
+def verify(folder, manifests, allow_equal=False):
     folder, manifests = Path(folder), Path(manifests)
     expected = []
     for line in (manifests / 'inputs.sha256').read_text().splitlines():
@@ -98,7 +98,7 @@ def verify(folder, manifests):
             ws = [r for r in before if r['role'] == 0 and r['start'] < u['start']]
             if not qs or not ws: continue
             q, w = qs[-1], ws[-1]
-            if w['count'] == v['count']: continue
+            if not allow_equal and w['count'] == v['count']: continue
             primary = not ({w['count'],v['count']} & {q['count'],u['count']})
             key = (s['stem'], v['row'])
             if primary and any(r['role'] == 1 for r in rows[i+1:]): ceiling.add(key)

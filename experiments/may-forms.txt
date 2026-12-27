@@ -1,0 +1,9 @@
+27 launch, 3 screen only. Missing roles, unplaced, retained sheets, flagged wearers 8 0 19 9
+All possible finer forms, no switch screen
+date, issued, scored, unique returns, disjoint, floor, W hits/disjoint, V hits/disjoint, either hits/disjoint
+sw140 25 16 16 11 True 4/4 5/4 6/5
+fixed count-disjoint 5 upper gains vs V and split +0.016100 +0.003050
+sw143 12 10 10 7 True 2/2 3/2 3/2
+fixed count-disjoint 1 upper gains vs V and split -0.001800 -0.005900
+equal-date upper gains +0.007150 -0.001425
+Both readers, both schedulers, label witnesses and direct Brier checks agree.
