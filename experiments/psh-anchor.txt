@@ -1,0 +1,8 @@
+T-1469 inputs verified (LF SHA-256). 202 rows, 140 meet both delay tests.
+click rows=10674 buoy snapshots=140 max feature error=0
+latest history pick minus t0 (us)=703000 late windows (+1 ms)=6
+n=140 persistence=0.079212915 M0=0.065394786 M1=0.064887982 gain=+0.000506805
+2023-12-24 23 slope=-0.14583638
+2023-12-29 96 slope=-0.04403244
+2024-01-04 17 slope=-0.07296120
+2024-01-11 4 slope=-0.09374964

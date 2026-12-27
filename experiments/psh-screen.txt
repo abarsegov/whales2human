@@ -1,0 +1,15 @@
+All counts are windows. Distinct pairs are unordered click row IDs.
+primary any=135 double=107 within=35 available=134 kept=70
+  by date 2023-12-24=10/23 2023-12-29=50/96 2024-01-04=6/17 2024-01-11=4/4
+  kept pair uses=285 distinct=218 repeated=62 max uses=3
+  primary retained rows (1-based among 140): 1,8,9,10,11,12,14,15,16,23,24,35,36,37,40,41,42,43,44,47,48,51,52,54,55,56,65,66,67,68,69,70,72,73,74,75,76,77,80,82,85,86,91,92,93,94,99,100,101,103,104,107,108,109,111,114,115,117,118,119,127,128,129,130,131,136,137,138,139,140
+faster any=49 double=5 within=0 available=134 kept=5
+  by date 2023-12-24=1/23 2023-12-29=3/96 2024-01-04=1/17 2024-01-11=0/4
+  kept pair uses=10 distinct=10 repeated=0 max uses=1
+wider any=129 double=83 within=29 available=134 kept=56
+  by date 2023-12-24=6/23 2023-12-29=40/96 2024-01-04=6/17 2024-01-11=4/4
+  kept pair uses=206 distinct=156 repeated=43 max uses=3
+early any=135 double=107 within=35 available=134 kept=70
+  by date 2023-12-24=10/23 2023-12-29=50/96 2024-01-04=6/17 2024-01-11=4/4
+  kept pair uses=284 distinct=217 repeated=62 max uses=3
+Agreement with independent screen on all four flags per row and setting.
