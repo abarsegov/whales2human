@@ -1,0 +1,13 @@
+constant zero, planted saving_pct 99.97078108
+label repeat history plus_bit saving_pct
+common 0.949449471 0.619530223 0.633325923 -2.22680028
+minus_half 1.075919857 0.697816290 0.708447440 -1.52348843
+plus_half 0.982650996 0.662777511 0.659601337 +0.47922165
+10ms_earlier 0.949449471 0.619530223 0.632343420 -2.06821187
+10ms changes on test 127
+single-tag rows dates groups 514 7 5
+single-tag 0.877393298 0.591098556 0.605579428 -2.44982363
+rotated saving_pct -0.668488 -1.751484 +0.396480 +0.629524 -0.492977 -1.236356 +0.428230 +1.543884 +0.106255 -0.280224 -0.421278 +0.652752 +1.482042 -1.630017 -2.236771 -6.641534 -1.921970 -5.559850 -6.315115
+at least original 15 of 19
+DPL-03 gate False
+PASS complete refits, chronological transformations and unchanged history scores
