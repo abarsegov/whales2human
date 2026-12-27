@@ -1,0 +1,798 @@
+{
+  "decomposition": {
+    "H": {
+      "Near": {
+        "single": 0.19086015047017538,
+        "auxiliary": 0.18710569115937473,
+        "uncorrelated": 0.0944028676714439,
+        "cross": 0.08964301943016527,
+        "relative": 0.9500735070689142,
+        "before": 0.18505336571232242,
+        "after": 0.18613766669892698,
+        "n": 23,
+        "negative": 0
+      },
+      "Half": {
+        "single": 0.19086015047017538,
+        "auxiliary": 0.18115232861549446,
+        "uncorrelated": 0.09343226992332386,
+        "cross": 0.002371121618763188,
+        "relative": 0.02121139437675284,
+        "before": 0.09449581766651893,
+        "after": 0.10546145096695426,
+        "n": 23,
+        "negative": 8
+      }
+    },
+    "J": {
+      "Near": {
+        "single": 0.2054209723668055,
+        "auxiliary": 0.20670718590455986,
+        "uncorrelated": 0.10295204680550796,
+        "cross": 0.09669978373492075,
+        "relative": 0.9504383135208925,
+        "before": 0.1996518305404287,
+        "after": 0.20095119443071208,
+        "n": 24,
+        "negative": 0
+      },
+      "Half": {
+        "single": 0.2054209723668055,
+        "auxiliary": 0.19588031520842697,
+        "uncorrelated": 0.10259775449629698,
+        "cross": 0.003399125892643305,
+        "relative": 0.03355799709624053,
+        "before": 0.1041169710284564,
+        "after": 0.11664718726359749,
+        "n": 24,
+        "negative": 6
+      }
+    },
+    "D": {
+      "Near": {
+        "single": 0.339407853353546,
+        "auxiliary": 0.33420625333675497,
+        "uncorrelated": 0.1681318033118081,
+        "cross": 0.15910824097942156,
+        "relative": 0.9511040801964312,
+        "before": 0.325005497205187,
+        "after": 0.3286306443994543,
+        "n": 23,
+        "negative": 0
+      },
+      "Half": {
+        "single": 0.339407853353546,
+        "auxiliary": 0.33298518898517615,
+        "uncorrelated": 0.17002878962923326,
+        "cross": 0.0018544185658986795,
+        "relative": 0.011173256525577185,
+        "before": 0.17041120385021502,
+        "after": 0.20540199058780176,
+        "n": 23,
+        "negative": 9
+      }
+    },
+    "K": {
+      "Near": {
+        "single": 0.3779080219232238,
+        "auxiliary": 0.37627388105856396,
+        "uncorrelated": 0.18948265850992724,
+        "cross": 0.1784107270929282,
+        "relative": 0.9493386895546089,
+        "before": 0.36812050092000637,
+        "after": 0.3722268986328667,
+        "n": 24,
+        "negative": 0
+      },
+      "Half": {
+        "single": 0.3779080219232238,
+        "auxiliary": 0.36496262919695277,
+        "uncorrelated": 0.18364735567957416,
+        "cross": 0.005134660840639613,
+        "relative": 0.029412499618046463,
+        "before": 0.18614215469982148,
+        "after": 0.22778734504231052,
+        "n": 24,
+        "negative": 7
+      }
+    }
+  },
+  "transitions": {
+    "H": {
+      "One": {
+        "X": {
+          "incompatible": 0,
+          "flip": 13,
+          "both": 35,
+          "neither": 0
+        },
+        "Bits": {
+          "incompatible": 0,
+          "flip": 8,
+          "both": 38,
+          "neither": 2
+        },
+        "Rank": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        },
+        "Sat": {
+          "incompatible": 0,
+          "flip": 14,
+          "both": 0,
+          "neither": 34
+        },
+        "Flat": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        },
+        "Noise": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        }
+      },
+      "Near": {
+        "X": {
+          "incompatible": 0,
+          "flip": 12,
+          "both": 36,
+          "neither": 0
+        },
+        "Bits": {
+          "incompatible": 0,
+          "flip": 9,
+          "both": 38,
+          "neither": 1
+        },
+        "Rank": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        },
+        "Sat": {
+          "incompatible": 0,
+          "flip": 17,
+          "both": 0,
+          "neither": 31
+        },
+        "Flat": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        },
+        "Noise": {
+          "incompatible": 1,
+          "flip": 0,
+          "both": 0,
+          "neither": 47
+        }
+      },
+      "Half": {
+        "X": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 48,
+          "neither": 0
+        },
+        "Bits": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 48,
+          "neither": 0
+        },
+        "Rank": {
+          "incompatible": 1,
+          "flip": 0,
+          "both": 0,
+          "neither": 47
+        },
+        "Sat": {
+          "incompatible": 1,
+          "flip": 22,
+          "both": 6,
+          "neither": 19
+        },
+        "Flat": {
+          "incompatible": 0,
+          "flip": 1,
+          "both": 0,
+          "neither": 47
+        },
+        "Noise": {
+          "incompatible": 1,
+          "flip": 0,
+          "both": 0,
+          "neither": 47
+        }
+      }
+    },
+    "J": {
+      "One": {
+        "X": {
+          "incompatible": 0,
+          "flip": 10,
+          "both": 35,
+          "neither": 3
+        },
+        "Bits": {
+          "incompatible": 0,
+          "flip": 11,
+          "both": 36,
+          "neither": 1
+        },
+        "Rank": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        },
+        "Sat": {
+          "incompatible": 0,
+          "flip": 13,
+          "both": 3,
+          "neither": 32
+        },
+        "Flat": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        },
+        "Noise": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        }
+      },
+      "Near": {
+        "X": {
+          "incompatible": 0,
+          "flip": 11,
+          "both": 36,
+          "neither": 1
+        },
+        "Bits": {
+          "incompatible": 0,
+          "flip": 10,
+          "both": 37,
+          "neither": 1
+        },
+        "Rank": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        },
+        "Sat": {
+          "incompatible": 0,
+          "flip": 16,
+          "both": 2,
+          "neither": 30
+        },
+        "Flat": {
+          "incompatible": 0,
+          "flip": 1,
+          "both": 0,
+          "neither": 47
+        },
+        "Noise": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        }
+      },
+      "Half": {
+        "X": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 48,
+          "neither": 0
+        },
+        "Bits": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 48,
+          "neither": 0
+        },
+        "Rank": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        },
+        "Sat": {
+          "incompatible": 0,
+          "flip": 16,
+          "both": 12,
+          "neither": 20
+        },
+        "Flat": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        },
+        "Noise": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        }
+      }
+    },
+    "D": {
+      "One": {
+        "X": {
+          "incompatible": 0,
+          "flip": 24,
+          "both": 7,
+          "neither": 17
+        },
+        "Bits": {
+          "incompatible": 0,
+          "flip": 22,
+          "both": 7,
+          "neither": 19
+        },
+        "Rank": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        },
+        "Sat": {
+          "incompatible": 0,
+          "flip": 4,
+          "both": 0,
+          "neither": 44
+        },
+        "Flat": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        },
+        "Noise": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        }
+      },
+      "Near": {
+        "X": {
+          "incompatible": 0,
+          "flip": 23,
+          "both": 8,
+          "neither": 17
+        },
+        "Bits": {
+          "incompatible": 0,
+          "flip": 21,
+          "both": 10,
+          "neither": 17
+        },
+        "Rank": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        },
+        "Sat": {
+          "incompatible": 0,
+          "flip": 5,
+          "both": 0,
+          "neither": 43
+        },
+        "Flat": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        },
+        "Noise": {
+          "incompatible": 1,
+          "flip": 0,
+          "both": 0,
+          "neither": 47
+        }
+      },
+      "Half": {
+        "X": {
+          "incompatible": 0,
+          "flip": 5,
+          "both": 43,
+          "neither": 0
+        },
+        "Bits": {
+          "incompatible": 0,
+          "flip": 5,
+          "both": 43,
+          "neither": 0
+        },
+        "Rank": {
+          "incompatible": 1,
+          "flip": 0,
+          "both": 0,
+          "neither": 47
+        },
+        "Sat": {
+          "incompatible": 1,
+          "flip": 14,
+          "both": 2,
+          "neither": 31
+        },
+        "Flat": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        },
+        "Noise": {
+          "incompatible": 1,
+          "flip": 0,
+          "both": 0,
+          "neither": 47
+        }
+      }
+    },
+    "K": {
+      "One": {
+        "X": {
+          "incompatible": 0,
+          "flip": 19,
+          "both": 2,
+          "neither": 27
+        },
+        "Bits": {
+          "incompatible": 0,
+          "flip": 18,
+          "both": 3,
+          "neither": 27
+        },
+        "Rank": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        },
+        "Sat": {
+          "incompatible": 0,
+          "flip": 4,
+          "both": 0,
+          "neither": 44
+        },
+        "Flat": {
+          "incompatible": 0,
+          "flip": 1,
+          "both": 0,
+          "neither": 47
+        },
+        "Noise": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        }
+      },
+      "Near": {
+        "X": {
+          "incompatible": 0,
+          "flip": 18,
+          "both": 3,
+          "neither": 27
+        },
+        "Bits": {
+          "incompatible": 0,
+          "flip": 19,
+          "both": 4,
+          "neither": 25
+        },
+        "Rank": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        },
+        "Sat": {
+          "incompatible": 0,
+          "flip": 2,
+          "both": 0,
+          "neither": 46
+        },
+        "Flat": {
+          "incompatible": 0,
+          "flip": 1,
+          "both": 0,
+          "neither": 47
+        },
+        "Noise": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        }
+      },
+      "Half": {
+        "X": {
+          "incompatible": 0,
+          "flip": 12,
+          "both": 34,
+          "neither": 2
+        },
+        "Bits": {
+          "incompatible": 0,
+          "flip": 10,
+          "both": 37,
+          "neither": 1
+        },
+        "Rank": {
+          "incompatible": 0,
+          "flip": 1,
+          "both": 0,
+          "neither": 47
+        },
+        "Sat": {
+          "incompatible": 0,
+          "flip": 11,
+          "both": 0,
+          "neither": 37
+        },
+        "Flat": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        },
+        "Noise": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        }
+      }
+    },
+    "B": {
+      "One": {
+        "X": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 48,
+          "neither": 0
+        },
+        "Bits": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 48,
+          "neither": 0
+        },
+        "Rank": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        },
+        "Sat": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 48,
+          "neither": 0
+        },
+        "Flat": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        },
+        "Noise": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        }
+      },
+      "Near": {
+        "X": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 48,
+          "neither": 0
+        },
+        "Bits": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 48,
+          "neither": 0
+        },
+        "Rank": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        },
+        "Sat": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 48,
+          "neither": 0
+        },
+        "Flat": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        },
+        "Noise": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        }
+      },
+      "Half": {
+        "X": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 48,
+          "neither": 0
+        },
+        "Bits": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 48,
+          "neither": 0
+        },
+        "Rank": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        },
+        "Sat": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 48,
+          "neither": 0
+        },
+        "Flat": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        },
+        "Noise": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        }
+      }
+    },
+    "T": {
+      "One": {
+        "X": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 1,
+          "neither": 47
+        },
+        "Bits": {
+          "incompatible": 0,
+          "flip": 1,
+          "both": 2,
+          "neither": 45
+        },
+        "Rank": {
+          "incompatible": 0,
+          "flip": 1,
+          "both": 0,
+          "neither": 47
+        },
+        "Sat": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 2,
+          "neither": 46
+        },
+        "Flat": {
+          "incompatible": 0,
+          "flip": 1,
+          "both": 1,
+          "neither": 46
+        },
+        "Noise": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 0,
+          "neither": 48
+        }
+      },
+      "Near": {
+        "X": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 1,
+          "neither": 47
+        },
+        "Bits": {
+          "incompatible": 0,
+          "flip": 1,
+          "both": 2,
+          "neither": 45
+        },
+        "Rank": {
+          "incompatible": 0,
+          "flip": 1,
+          "both": 0,
+          "neither": 47
+        },
+        "Sat": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 2,
+          "neither": 46
+        },
+        "Flat": {
+          "incompatible": 0,
+          "flip": 1,
+          "both": 1,
+          "neither": 46
+        },
+        "Noise": {
+          "incompatible": 1,
+          "flip": 0,
+          "both": 0,
+          "neither": 47
+        }
+      },
+      "Half": {
+        "X": {
+          "incompatible": 0,
+          "flip": 0,
+          "both": 1,
+          "neither": 47
+        },
+        "Bits": {
+          "incompatible": 0,
+          "flip": 2,
+          "both": 0,
+          "neither": 46
+        },
+        "Rank": {
+          "incompatible": 1,
+          "flip": 1,
+          "both": 0,
+          "neither": 46
+        },
+        "Sat": {
+          "incompatible": 1,
+          "flip": 0,
+          "both": 2,
+          "neither": 45
+        },
+        "Flat": {
+          "incompatible": 0,
+          "flip": 2,
+          "both": 0,
+          "neither": 46
+        },
+        "Noise": {
+          "incompatible": 1,
+          "flip": 0,
+          "both": 0,
+          "neither": 47
+        }
+      }
+    }
+  }
+}

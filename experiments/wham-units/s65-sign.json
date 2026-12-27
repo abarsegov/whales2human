@@ -1,0 +1,221 @@
+{
+  "H": {
+    "One": {
+      "sat_calls": 14,
+      "sat_complete": 14,
+      "sat_exact_sign": 9,
+      "sat_at_least_26": 14,
+      "matched_binary": 13,
+      "same_partition": 8,
+      "sat_draws": 12,
+      "all_false_exact": 7,
+      "recovered_draws": 9,
+      "overlap_draws": 6,
+      "conflict_draws": 4
+    },
+    "Near": {
+      "sat_calls": 17,
+      "sat_complete": 17,
+      "sat_exact_sign": 12,
+      "sat_at_least_26": 17,
+      "matched_binary": 15,
+      "same_partition": 10,
+      "sat_draws": 15,
+      "all_false_exact": 10,
+      "recovered_draws": 10,
+      "overlap_draws": 8,
+      "conflict_draws": 3
+    },
+    "Half": {
+      "sat_calls": 34,
+      "sat_complete": 34,
+      "sat_exact_sign": 32,
+      "sat_at_least_26": 34,
+      "matched_binary": 34,
+      "same_partition": 32,
+      "sat_draws": 20,
+      "all_false_exact": 18,
+      "recovered_draws": 24,
+      "overlap_draws": 20,
+      "conflict_draws": 3
+    }
+  },
+  "J": {
+    "One": {
+      "sat_calls": 19,
+      "sat_complete": 19,
+      "sat_exact_sign": 14,
+      "sat_at_least_26": 19,
+      "matched_binary": 18,
+      "same_partition": 13,
+      "sat_draws": 13,
+      "all_false_exact": 8,
+      "recovered_draws": 9,
+      "overlap_draws": 6,
+      "conflict_draws": 4
+    },
+    "Near": {
+      "sat_calls": 20,
+      "sat_complete": 20,
+      "sat_exact_sign": 17,
+      "sat_at_least_26": 20,
+      "matched_binary": 18,
+      "same_partition": 15,
+      "sat_draws": 16,
+      "all_false_exact": 13,
+      "recovered_draws": 11,
+      "overlap_draws": 9,
+      "conflict_draws": 6
+    },
+    "Half": {
+      "sat_calls": 40,
+      "sat_complete": 40,
+      "sat_exact_sign": 38,
+      "sat_at_least_26": 40,
+      "matched_binary": 40,
+      "same_partition": 38,
+      "sat_draws": 18,
+      "all_false_exact": 16,
+      "recovered_draws": 24,
+      "overlap_draws": 18,
+      "conflict_draws": 5
+    }
+  },
+  "D": {
+    "One": {
+      "sat_calls": 4,
+      "sat_complete": 4,
+      "sat_exact_sign": 3,
+      "sat_at_least_26": 4,
+      "sat_draws": 4,
+      "all_false_exact": 3,
+      "matched_binary": 1,
+      "same_partition": 1
+    },
+    "Near": {
+      "sat_calls": 5,
+      "sat_complete": 5,
+      "sat_exact_sign": 4,
+      "sat_at_least_26": 5,
+      "sat_draws": 5,
+      "all_false_exact": 4,
+      "matched_binary": 1,
+      "same_partition": 1
+    },
+    "Half": {
+      "sat_calls": 18,
+      "sat_complete": 18,
+      "sat_exact_sign": 15,
+      "sat_at_least_26": 18,
+      "matched_binary": 18,
+      "same_partition": 15,
+      "sat_draws": 15,
+      "all_false_exact": 12,
+      "recovered_draws": 15,
+      "overlap_draws": 10,
+      "conflict_draws": 9
+    }
+  },
+  "K": {
+    "One": {
+      "sat_calls": 4,
+      "sat_complete": 4,
+      "sat_exact_sign": 3,
+      "sat_at_least_26": 4,
+      "matched_binary": 3,
+      "same_partition": 3,
+      "sat_draws": 4,
+      "all_false_exact": 3
+    },
+    "Near": {
+      "sat_calls": 2,
+      "sat_complete": 2,
+      "sat_exact_sign": 2,
+      "sat_at_least_26": 2,
+      "matched_binary": 2,
+      "same_partition": 2,
+      "sat_draws": 2,
+      "all_false_exact": 2
+    },
+    "Half": {
+      "sat_calls": 11,
+      "sat_complete": 11,
+      "sat_exact_sign": 9,
+      "sat_at_least_26": 11,
+      "matched_binary": 11,
+      "same_partition": 9,
+      "sat_draws": 11,
+      "all_false_exact": 9,
+      "recovered_draws": 9,
+      "overlap_draws": 4,
+      "conflict_draws": 3
+    }
+  },
+  "B": {
+    "One": {
+      "sat_calls": 96,
+      "sat_complete": 96,
+      "sat_exact_sign": 96,
+      "sat_at_least_26": 96,
+      "matched_binary": 96,
+      "same_partition": 96,
+      "sat_draws": 24,
+      "all_false_exact": 24,
+      "recovered_draws": 24,
+      "overlap_draws": 24,
+      "conflict_draws": 0
+    },
+    "Near": {
+      "sat_calls": 96,
+      "sat_complete": 96,
+      "sat_exact_sign": 96,
+      "sat_at_least_26": 96,
+      "matched_binary": 96,
+      "same_partition": 96,
+      "sat_draws": 24,
+      "all_false_exact": 24,
+      "recovered_draws": 24,
+      "overlap_draws": 24,
+      "conflict_draws": 0
+    },
+    "Half": {
+      "sat_calls": 96,
+      "sat_complete": 96,
+      "sat_exact_sign": 96,
+      "sat_at_least_26": 96,
+      "matched_binary": 96,
+      "same_partition": 96,
+      "sat_draws": 24,
+      "all_false_exact": 24,
+      "recovered_draws": 24,
+      "overlap_draws": 24,
+      "conflict_draws": 0
+    }
+  },
+  "T": {
+    "One": {
+      "sat_calls": 4,
+      "sat_complete": 4,
+      "sat_exact_sign": 0,
+      "sat_at_least_26": 0,
+      "sat_draws": 1,
+      "all_false_exact": 0
+    },
+    "Near": {
+      "sat_calls": 4,
+      "sat_complete": 4,
+      "sat_exact_sign": 0,
+      "sat_at_least_26": 0,
+      "sat_draws": 1,
+      "all_false_exact": 0
+    },
+    "Half": {
+      "sat_calls": 4,
+      "sat_complete": 4,
+      "sat_exact_sign": 0,
+      "sat_at_least_26": 0,
+      "sat_draws": 1,
+      "all_false_exact": 0
+    }
+  }
+}
