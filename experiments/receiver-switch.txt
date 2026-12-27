@@ -1,0 +1,17 @@
+SW-01 12 toy forests x 64 assignments, reversal, equal inputs, shared constraint OK
+SW-02 rules matched, cases 3/41/24, distinct calls 112 components 44 reused 24
+contrasts differing >1e-12 112 context weights differing >1e-12 30
+mm 078 090 091 equal_dates last_two
+speed_MAE 144.330536 97.849204 0.000000 80.726580 48.924602
+BB_gain 73.966738 -0.120518 -6.989965 22.285418 -3.555242
+AB_gapsA 71.886026 -0.143756 -7.605465 21.378935 -3.874611
+BA_contextA 79.472794 -0.324231 -7.167834 23.993576 -3.746032
+AA_bothA 77.365591 -0.356498 -7.800384 23.069569 -4.078441
+SW-03 fold, slope B, min/max refit slopes, frozen min/max mm, relaxed min/max mm
+078 -2.796712 -2.846949 -2.733354 72.159922 73.967408 71.015382 74.907402
+090 -2.397667 -2.455719 -2.391962 -0.158333 -0.045662 -0.227516 -0.039130
+091 -2.502928 -2.565385 -2.501751 -7.474685 -6.939142 -7.661204 -6.935879
+all frozen_exact 21.508968 22.327534 refit_outer 21.042221 22.644131 refit_witnesses 21.061549 22.626050
+last_two frozen_exact -3.816509 -3.492402 refit_outer -3.944360 -3.487505 refit_witnesses -3.932488 -3.495330
+Witness range is an inner bound. The relaxed outer limits need not be attainable together.
+SW-04 reversing the two labels leaves all date bounds invariant OK
