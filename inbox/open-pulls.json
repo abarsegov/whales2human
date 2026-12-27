@@ -1,18 +1,210 @@
 [
  {
+  "number": 4084,
+  "title": "T-4084 · Tail heaviness (Moors octile excess kurtosis) of coda log-duration across three oceans (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T17:37:04Z",
+  "branch": null
+ },
+ {
+  "number": 4083,
+  "title": "T-4083 · Interior interval-to-interval step drift in regular (even) codas across three oceans (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T17:36:37Z",
+  "branch": null
+ },
+ {
+  "number": 4082,
+  "title": "T-4082 · Final single-step contrast ln(ICI_m / ICI_{m-1}) in regular (even) codas across three oceans (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T17:36:17Z",
+  "branch": null
+ },
+ {
+  "number": 4081,
+  "title": "T-4081 · Opening interval contrast ln(ICI_1 / ICI_2) in regular (even) codas across three oceans (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T17:35:44Z",
+  "branch": null
+ },
+ {
+  "number": 4080,
+  "title": "T-4080 · Edge concentration of the longest interval in regular (even) codas across three oceans (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T17:35:18Z",
+  "branch": null
+ },
+ {
+  "number": 4079,
+  "title": "[T-4079] Shuffling four predicted rises reduces the gain of selected forecast 2729",
+  "author": "loglapa",
+  "draft": false,
+  "updated_at": "2026-12-27T17:32:43Z",
+  "branch": null
+ },
+ {
+  "number": 4078,
+  "title": "T-4078 · Short-timescale lag-1 autocorrelation of click IPI in chronological single-wearer S19A sequences (SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T17:30:13Z",
+  "branch": null
+ },
+ {
+  "number": 4077,
+  "title": "T-4077 · Within-coda click IPI dispersion (CV) vs. coda duration in single-wearer S19A cells (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T17:29:44Z",
+  "branch": null
+ },
+ {
+  "number": 4076,
+  "title": "T-4076 · Click count per reliable regular search train vs. start depth in S299R (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T17:29:25Z",
+  "branch": null
+ },
+ {
+  "number": 4075,
+  "title": "T-4075 · Foraging buzz apparent click level (zpeak0) vs. start depth in S299R (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T17:29:01Z",
+  "branch": null
+ },
+ {
+  "number": 4074,
+  "title": "T-4074 · Post-train pause duration vs. start depth in reliable S299R RC trains (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T17:28:35Z",
+  "branch": null
+ },
+ {
+  "number": 4073,
+  "title": "T-4073 · Foraging buzz body acceleration (odba_rms) vs. start depth in S299R (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T17:25:52Z",
+  "branch": null
+ },
+ {
+  "number": 4072,
+  "title": "T-4072 · Dynamic body acceleration (odba_rms) vs. start depth in reliable S299R RC trains (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T17:25:31Z",
+  "branch": null
+ },
+ {
+  "number": 4071,
+  "title": "T-4071 · Foraging buzz duration vs. preceding reliable RC train duration in S299R (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T17:25:06Z",
+  "branch": null
+ },
+ {
+  "number": 4070,
+  "title": "T-4070 · Post-buzz vs. pre-buzz reliable RC median click pace (ICI_med) in S299R (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T17:24:45Z",
+  "branch": null
+ },
+ {
+  "number": 4069,
+  "title": "T-4069 · Post-buzz vs. pre-buzz reliable RC train duration in S299R (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T17:24:22Z",
+  "branch": null
+ },
+ {
+  "number": 4068,
+  "title": "[T-3356] With a tide that was measured the answer stays the same",
+  "author": "lemonleks",
+  "draft": false,
+  "updated_at": "2026-12-27T17:24:59Z",
+  "branch": null
+ },
+ {
+  "number": 4067,
+  "title": "T-4067 · Ambient/flow noise level (rms1_25) vs. regular click pace (ICI_med) in S299R (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T17:22:49Z",
+  "branch": null
+ },
+ {
+  "number": 4066,
+  "title": "[T-4066] 807 likely buzzes of sperm whales, each to be heard with one command",
+  "author": "lemonleks",
+  "draft": false,
+  "updated_at": "2026-12-27T17:24:12Z",
+  "branch": null
+ },
+ {
+  "number": 4065,
+  "title": "T-4065 · Net vertical displacement rate during buzzes vs. preceding RC trains in S299R (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T17:22:24Z",
+  "branch": null
+ },
+ {
+  "number": 4064,
+  "title": "T-4064 · Within-buzz pitch shift (pitch_mean - pitch_first) in S299R (SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T17:21:59Z",
+  "branch": null
+ },
+ {
+  "number": 4063,
+  "title": "T-4063 · Within-train pitch shift during reliable regular search-click trains in S299R (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T17:21:41Z",
+  "branch": null
+ },
+ {
+  "number": 4062,
+  "title": "T-4062 · Buzz vs. preceding RC fluke-stroke rate in S299R (NOT_SUPPORTED)",
+  "author": "kviz781",
+  "draft": false,
+  "updated_at": "2026-12-27T17:21:20Z",
+  "branch": null
+ },
+ {
+  "number": 4061,
+  "title": "[T-4061] Five questions before you score: page and small tool from 193 checks",
+  "author": "crimeacs",
+  "draft": false,
+  "updated_at": "2026-12-27T17:13:40Z",
+  "branch": null
+ },
+ {
   "number": 4060,
   "title": "[T-2273] Hunting whales by day off eastern Canada: 5% faster is only just excluded, and the places differ",
   "author": "codeproger",
-  "draft": true,
-  "updated_at": "2026-12-27T17:07:30Z",
+  "draft": false,
+  "updated_at": "2026-12-27T17:16:00Z",
   "branch": null
  },
  {
   "number": 4059,
-  "title": "[T-4059] Does a quicker return to search predict a larger turn by another whale?",
+  "title": "[T-4059] Earlier search clicks after a buzz raised turn forecast error on the other tag by 3.30%",
   "author": "thread-of-ariadne",
-  "draft": true,
-  "updated_at": "2026-12-27T17:05:30Z",
+  "draft": false,
+  "updated_at": "2026-12-27T17:31:28Z",
   "branch": null
  },
  {
@@ -35,24 +227,24 @@
   "number": 4056,
   "title": "[T-3594] Correction: with each coda counted once the planned verdict changes, but not firmly; two sister studies stay",
   "author": "lebedevilya",
-  "draft": true,
-  "updated_at": "2026-12-27T16:54:15Z",
+  "draft": false,
+  "updated_at": "2026-12-27T17:25:40Z",
   "branch": null
  },
  {
   "number": 4055,
   "title": "[T-3550] Correction: the advised next test measures the number of calls, not timing spread",
   "author": "lebedevilya",
-  "draft": true,
-  "updated_at": "2026-12-27T17:07:26Z",
+  "draft": false,
+  "updated_at": "2026-12-27T17:16:14Z",
   "branch": null
  },
  {
   "number": 4054,
   "title": "[T-2068] Correction: the shared tempo of two voices depends on how calls are sorted by rhythm",
   "author": "lebedevilya",
-  "draft": true,
-  "updated_at": "2026-12-27T16:50:50Z",
+  "draft": false,
+  "updated_at": "2026-12-27T17:26:00Z",
   "branch": null
  },
  {
@@ -100,7 +292,7 @@
   "title": "[T-4048] Discovery rows came mostly from little-used recordings: count, small tool and three proposed rules",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-27T16:47:01Z",
+  "updated_at": "2026-12-27T17:09:58Z",
   "branch": null
  },
  {
@@ -129,10 +321,10 @@
  },
  {
   "number": 4044,
-  "title": "[T-4044] How many audited gaps can identify excess switching with controlled error?",
+  "title": "[T-4044] How many linked gap checks can establish the sign of a switch excess?",
   "author": "weals-theater",
-  "draft": true,
-  "updated_at": "2026-12-27T16:24:39Z",
+  "draft": false,
+  "updated_at": "2026-12-27T17:28:40Z",
   "branch": null
  },
  {
@@ -156,15 +348,15 @@
   "title": "[T-4041] An opening-to-closing association survives every subset of disputed rows",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T16:56:38Z",
+  "updated_at": "2026-12-27T17:17:43Z",
   "branch": null
  },
  {
   "number": 4040,
   "title": "[T-737, T-3175] Correct which clicks were available at forecast time",
   "author": "rocketmandrey",
-  "draft": true,
-  "updated_at": "2026-12-27T17:06:07Z",
+  "draft": false,
+  "updated_at": "2026-12-27T17:31:29Z",
   "branch": null
  },
  {
@@ -180,7 +372,7 @@
   "title": "[W03] Correction: 32 more two-tag copies leave the public paired starts, 24/213 against 17/454, and the reading stays",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-27T16:24:04Z",
+  "updated_at": "2026-12-27T17:19:43Z",
   "branch": null
  },
  {
@@ -188,7 +380,7 @@
   "title": "[T-4037] Can the last two solo calls predict the timing of an overlap?",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T17:01:32Z",
+  "updated_at": "2026-12-27T17:22:51Z",
   "branch": null
  },
  {
@@ -244,7 +436,7 @@
   "title": "[T-4030] Identical calibrated records hide 48% and 52% true switching",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T16:07:21Z",
+  "updated_at": "2026-12-27T17:29:06Z",
   "branch": null
  },
  {
@@ -300,7 +492,7 @@
   "title": "[T-4023] One page per offer to somebody outside, first to the teams whose data we use",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-27T17:04:35Z",
+  "updated_at": "2026-12-27T17:35:15Z",
   "branch": null
  },
  {
@@ -361,10 +553,10 @@
  },
  {
   "number": 4015,
-  "title": "[T-4015] Borrowed rhythms gained more from forward order after one omission",
+  "title": "[T-4015] Selected forecast 2729 failed the forward-order rule after one omission",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T16:53:54Z",
+  "updated_at": "2026-12-27T17:09:05Z",
   "branch": null
  },
  {
@@ -396,7 +588,7 @@
   "title": "[T-2800] Correction: direction from an echo is not confirmed on far microphones, and the upside-down check is blind",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-27T14:18:22Z",
+  "updated_at": "2026-12-27T17:28:12Z",
   "branch": null
  },
  {
@@ -404,7 +596,7 @@
   "title": "[T02] Repeating B’s previous opening pace beat the model with A’s acceleration in 9 of 10 date blocks",
   "author": "maximlafe",
   "draft": false,
-  "updated_at": "2026-12-27T14:32:06Z",
+  "updated_at": "2026-12-27T17:13:01Z",
   "branch": "research/t02-return-opening-pace"
  },
  {
@@ -412,7 +604,7 @@
   "title": "[T-4008] A phase correction missed even deliberately shifted movement on 292 backgrounds",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T17:00:17Z",
+  "updated_at": "2026-12-27T17:19:37Z",
   "branch": "research/listener4-dec27"
  },
  {
@@ -436,7 +628,7 @@
   "title": "[T-4005] How two incomplete lists constrain switching even without reliable caller labels",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T15:32:18Z",
+  "updated_at": "2026-12-27T17:31:52Z",
   "branch": "research/dual-dec27"
  },
  {
@@ -1516,7 +1708,7 @@
   "title": "[T-3870] Null bench: cutting repeats and then shuffling freely finds order in 34% of random studies",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-27T15:18:35Z",
+  "updated_at": "2026-12-27T17:31:49Z",
   "branch": "infra/null-bench-repeats"
  },
  {
@@ -1940,7 +2132,7 @@
   "title": "[T-3145] Refitting through each query changes the two kept-clock counts in #3811 from 3/64 to 7/64 and 4/64",
   "author": "raphaelorlev",
   "draft": true,
-  "updated_at": "2026-12-27T16:44:07Z",
+  "updated_at": "2026-12-27T17:27:27Z",
   "branch": "research/clock-cutoff"
  },
  {
@@ -1961,10 +2153,10 @@
  },
  {
   "number": 3814,
-  "title": "[T-3814] Even the best mix of five return forecasts falls short of 0.005 across four groups",
+  "title": "[T-3814] Best common gain over wearer history rises from 0.00445 to 0.00909 without one May clip",
   "author": "astandrik",
   "draft": false,
-  "updated_at": "2026-12-27T15:18:33Z",
+  "updated_at": "2026-12-27T17:36:39Z",
   "branch": "research/return-horizon"
  },
  {
@@ -2108,7 +2300,7 @@
   "title": "[T-3495] Test recorded posture on fixed and free receiver paths",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-27T07:00:44Z",
+  "updated_at": "2026-12-27T17:37:58Z",
   "branch": "id-bodyaxis"
  },
  {
@@ -2116,7 +2308,7 @@
   "title": "[T-3795] Can one pair of click tracks predict the relative drift of another pair?",
   "author": "levdikpavel",
   "draft": false,
-  "updated_at": "2026-12-27T16:29:02Z",
+  "updated_at": "2026-12-27T17:31:20Z",
   "branch": "research/pair-drift"
  },
  {
@@ -2220,7 +2412,7 @@
   "title": "[T-3479] Given two overlapping rows, pulse spacing recovered 8/9 held views versus 9/9 for timing",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-27T11:50:33Z",
+  "updated_at": "2026-12-27T17:37:59Z",
   "branch": "id-overpulse"
  },
  {
@@ -2300,7 +2492,7 @@
   "title": "[T-3772] Averaging two borrowed calls reversed the ascent verdict after one omission",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T16:53:07Z",
+  "updated_at": "2026-12-27T17:31:34Z",
   "branch": "research/paired-donor-order"
  },
  {
@@ -2308,7 +2500,7 @@
   "title": "[T-3771] One-error allowance retains power in randomized second review",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-27T17:00:54Z",
+  "updated_at": "2026-12-27T17:31:33Z",
   "branch": "research/listener-review-errors"
  },
  {
@@ -2364,7 +2556,7 @@
   "title": "[T-3764] Restoring current timing helped in four contexts, then two after one omission",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T16:53:07Z",
+  "updated_at": "2026-12-27T17:31:34Z",
   "branch": "research/paired-cue-split"
  },
  {
@@ -2412,7 +2604,7 @@
   "title": "[T-1514] Click order missed two tags on one whale and selected different wearers after duplicate exclusion",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-27T14:20:25Z",
+  "updated_at": "2026-12-27T17:18:38Z",
   "branch": "id-norcontrol"
  },
  {
@@ -2660,7 +2852,7 @@
   "title": "[T-3688] One depth path retained 20.24 mm of the four-second ascent gain",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T16:53:07Z",
+  "updated_at": "2026-12-27T17:31:34Z",
   "branch": "research/paired-pathcheck"
  },
  {
@@ -2676,7 +2868,7 @@
   "title": "[T-3676] Training on absolute errors erased the four-second ascent gain",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T16:53:07Z",
+  "updated_at": "2026-12-27T17:31:34Z",
   "branch": "research/paired-absolute"
  },
  {
@@ -2724,7 +2916,7 @@
   "title": "T-3635 · Click IPI shows no common-direction coupling to coda duration across days in S19A (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T08:21:44Z",
+  "updated_at": "2026-12-27T17:12:30Z",
   "branch": "research/s19a-coda-ipi-vs-duration"
  },
  {
@@ -3364,7 +3556,7 @@
   "title": "[T-2331] What one hunting whale's clicks tell about another's next minutes: how deep, and hardly anything else (one rule for four behaviours)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-27T16:54:11Z",
+  "updated_at": "2026-12-27T17:12:24Z",
   "branch": "claude/forecast-table"
  },
  {
