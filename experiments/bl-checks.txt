@@ -1,0 +1,30 @@
+numpy 2.5.5 sklearn 1.10.0
+side common rows with same stranger recording [('2018-2019', 510), ('2017-2018', 333), ('2019-2020', 252)]
+common side held A -0.12842 -8.61655 +6.95550 -11.84414 +8.67123 C +0.03267 -8.88063 +7.12048 -12.52966 +8.78307 delta +0.16110 -0.76213 +0.89734 omit1 -0.20566 +0.32776
+flags side 1pp False 99-low crosses False 95-high crosses published plant False
+common side 2017-2018 A +4.08251 -4.03529 +9.77302 -9.14791 +11.61177 C +4.91250 -3.27340 +9.90565 -8.80035 +11.43999 delta +0.82999 -0.32451 +1.51430 omit1 +0.38927 +1.14070
+common side 2019-2020 A -6.33412 -19.44165 +8.86245 -22.40856 +12.55790 C -7.15879 -20.28973 +8.53728 -23.39939 +11.81115 delta -0.82467 -1.93086 +0.02029 omit1 -1.09276 -0.51011
+side plant always changed 453 gain +11.70003 +11.7% (+5.4 to +19.2, 99%: +3.8 to +21.6), 510 forecasts, 25 days
+side plant close changed 339 gain +13.26898 +13.3% (+7.2 to +20.8, 99%: +5.7 to +23.4), 510 forecasts, 25 days
+side plant above changed 217 gain +11.49028 +11.5% (+5.0 to +19.9, 99%: +3.4 to +22.6), 510 forecasts, 25 days
+side held -0.77850 upper95 +4.63116 min_plant +11.49028 below True above_zero99 False
+numpy 2.5.5 sklearn 1.10.0
+depth common rows with same stranger recording [('2018-2019', 134), ('2017-2018', 294), ('2019-2020', 255)]
+common depth held A -0.10835 -0.41249 +0.11916 -0.53858 +0.20330 C -0.11438 -0.41588 +0.11245 -0.54462 +0.19674 delta -0.00604 -0.01672 +0.00403 omit1 -0.00806 -0.00422
+flags depth 1pp False 99-low crosses False 95-high crosses published plant False
+common depth 2017-2018 A -0.04659 -0.22391 +0.13609 -0.32504 +0.21874 C -0.05150 -0.23431 +0.13385 -0.33303 +0.21390 delta -0.00491 -0.01345 +0.00192 omit1 -0.00692 -0.00353
+common depth 2019-2020 A -0.23231 -1.37716 +0.37444 -2.06907 +0.60638 C -0.24060 -1.40723 +0.37694 -2.09586 +0.60503 delta -0.00829 -0.04147 +0.02054 omit1 -0.01494 -0.00266
+depth plant always changed 391 gain +3.18561  +3.2% (+1.6 to +5.2, 99%: +1.2 to +6.0), 445 forecasts, 20 days
+depth plant close changed 273 gain +2.66302  +2.7% (+0.2 to +5.7, 99%: -0.6 to +6.8), 445 forecasts, 20 days
+depth plant above changed 199 gain +4.62056  +4.6% (+2.8 to +7.8, 99%: +2.5 to +9.1), 445 forecasts, 20 days
+depth held -0.06924 upper95 +0.12055 min_plant +2.66302 below True above_zero99 False
+numpy 2.5.5 sklearn 1.10.0
+rate common rows with same stranger recording [('2018-2019', 141), ('2017-2018', 312), ('2019-2020', 272)]
+common rate held A -5.56136 -11.23777 -0.20147 -12.91146 +1.72995 C -5.37193 -11.19705 +0.14542 -12.86540 +2.01901 delta +0.18943 -0.04654 +0.40759 omit1 +0.13655 +0.24688
+flags rate 1pp False 99-low crosses False 95-high crosses published plant False
+common rate 2017-2018 A -4.31791 -10.48408 +1.25097 -12.73062 +3.48536 C -4.05430 -10.51949 +1.77299 -12.82783 +4.20428 delta +0.26361 -0.13964 +0.66199 omit1 +0.16401 +0.39281
+common rate 2019-2020 A -6.89151 -15.51673 +3.84133 -18.60645 +7.77692 C -6.78144 -15.60138 +4.07848 -18.70623 +7.87652 delta +0.11007 -0.13266 +0.33931 omit1 -0.00509 +0.16420
+rate plant always changed 421 gain +0.66489  +0.7% (-3.0 to +4.6, 99%: -4.6 to +6.1), 477 forecasts, 21 days
+rate plant close changed 301 gain +1.55366  +1.6% (-2.2 to +5.0, 99%: -3.8 to +6.1), 477 forecasts, 21 days
+rate plant above changed 201 gain +2.31307  +2.3% (-0.9 to +6.4, 99%: -1.9 to +7.9), 477 forecasts, 21 days
+rate held -1.26539 upper95 +2.63982 min_plant +0.66489 below False above_zero99 False

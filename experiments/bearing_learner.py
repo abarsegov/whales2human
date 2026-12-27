@@ -218,3 +218,48 @@ def test_scores():
 
 if __name__ == "__main__" and sys.argv[1] == "scores":
     test_scores()
+
+
+def checks(kind):
+    assert kind in KIND
+    L.LEARNERS = ("true", "strange")
+    x, y = [cases(kind, correct) for correct in (False, True)]
+    a, b = intersection(x, y)
+    k = x["far"][a] == y["far"][b]
+    cx, cy = B.subset(x, a[k]), B.subset(y, b[k])
+    for field in ("name", "rec", "i", "m", "far", "own", "y", "day"):
+        np.testing.assert_array_equal(cx[field], cy[field])
+    print(kind, "common rows with same stranger recording",
+          [(s, int((cx["name"] == s).sum())) for s in ALL])
+    paired("common", kind, [(z, L.seasons(z, TEST)) for z in (cx, cy)])
+    plants = []
+    for spec in PLANTS:
+        z = cases(kind, True, plant=spec, names=DEV)
+        # Confirm that the only change from the corrected development panel
+        # is precisely the prescribed change to the training and scoring target.
+        d = B.subset(y, y["name"] == DEV[0])
+        for field in d:
+            if field != "y":
+                np.testing.assert_array_equal(z[field], d[field])
+        size, label = spec
+        diff = d["true"][:, 0] - d["own"][:, 0]
+        keep = np.isfinite(diff)
+        if label == "above":
+            keep &= diff > 0
+        if label == "close":
+            keep &= d["true"][:, -2] < 40
+        expected = d["y"].copy()
+        expected[keep] += size * diff[keep]
+        np.testing.assert_array_equal(z["y"], expected)
+        g = L.cross(z)
+        v, interval, _ = contrast(z, g, np.ones(len(z["y"]), bool))
+        print(kind, "plant", label, "changed", int((expected != d["y"]).sum()),
+              f"gain {v:+.5f}", L.more(z, g["true"], g["strange"]))
+        plants.append(v)
+    val, ci, _ = contrast(y, L.seasons(y, TEST), np.isin(y["name"], TEST))
+    print(kind, f"held {val:+.5f} upper95 {ci[1]:+.5f} min_plant {min(plants):+.5f}",
+          "below", bool(ci[1] < min(plants)), "above_zero99", bool(ci[2] > 0))
+
+
+if __name__ == "__main__" and sys.argv[1] == "checks":
+    checks(sys.argv[2])
