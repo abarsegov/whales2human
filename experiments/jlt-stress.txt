@@ -1,0 +1,30 @@
+1308 returns, 188894 entries, 1304 targets, 12 held-out groups
+added hidden start 50595, continuation only 5450
+none / start / continuation / both +0.00639626 -0.02663943 +0.00781828 -0.02526283
+all n 1304 steps 52437 first_ms 374.978700 persistent_ms 378.100000 returns_positive 2 close 0 gain250 +0.00375174 min_to250 +0.00375174 pass
+positive_again_ms 375.000000 378.066600
+equal_folds n 1304 steps 52437 first_ms 410.908300 persistent_ms 413.249900 returns_positive 3 close 0 gain250 +0.00560980 min_to250 +0.00560980 pass
+positive_again_ms 410.966600 411.024900 412.200000
+without_2014-04-16 n 1228 steps 52029 first_ms 358.425800 persistent_ms 358.425800 returns_positive 0 close 0 gain250 +0.00319037 min_to250 +0.00319037 pass
+without_2014-04-24 n 1280 steps 52307 first_ms 365.457900 persistent_ms 366.200000 returns_positive 2 close 0 gain250 +0.00341798 min_to250 +0.00341798 pass
+positive_again_ms 365.508400 366.174900
+without_2014-04-29 n 1202 steps 50850 first_ms 452.208300 persistent_ms 454.683400 returns_positive 7 close 0 gain250 +0.00487594 min_to250 +0.00487594 pass
+positive_again_ms 452.208400 452.225000 452.316700 452.541700 452.683300 452.855300 454.616700
+without_2015-03-02 n 920 steps 18666 first_ms 392.430000 persistent_ms 392.430000 returns_positive 0 close 0 gain250 +0.00517706 min_to250 +0.00517706 pass
+without_2015-03-19 n 1213 steps 51699 first_ms 380.949900 persistent_ms 380.949900 returns_positive 0 close 0 gain250 +0.00381554 min_to250 +0.00381554 pass
+without_2015-03-26 n 1118 steps 44277 first_ms 390.255000 persistent_ms 390.508300 returns_positive 1 close 0 gain250 +0.00401007 min_to250 +0.00401007 pass
+positive_again_ms 390.325100
+without_2015-03-31 n 1039 steps 47637 first_ms 318.815600 persistent_ms 318.815600 returns_positive 0 close 0 gain250 +0.00190679 min_to250 +0.00190679 pass
+without_2015-04-07 n 1291 steps 52402 first_ms 380.400000 persistent_ms 380.400000 returns_positive 0 close 0 gain250 +0.00378739 min_to250 +0.00378739 pass
+without_2015-04-10 n 1230 steps 51718 first_ms 382.541700 persistent_ms 382.750000 returns_positive 1 close 0 gain250 +0.00381877 min_to250 +0.00381877 pass
+positive_again_ms 382.741000
+without_2016-04-12 n 1262 steps 52197 first_ms 374.958300 persistent_ms 374.958300 returns_positive 0 close 0 gain250 +0.00378762 min_to250 +0.00378762 pass
+without_2016-04-24 n 1298 steps 52429 first_ms 373.800100 persistent_ms 373.800100 returns_positive 0 close 0 gain250 +0.00370372 min_to250 +0.00370372 pass
+without_2016-05-12 n 1263 steps 52228 first_ms 373.800100 persistent_ms 373.800100 returns_positive 0 close 0 gain250 +0.00366722 min_to250 +0.00366722 pass
+trim n 1295 steps 52162 first_ms 330.957700 persistent_ms 331.008300 returns_positive 1 close 0 gain250 +0.00242938 min_to250 +0.00242938 pass
+positive_again_ms 331.000100
+long n 1277 steps 47291 first_ms 406.050000 persistent_ms 406.050000 returns_positive 0 close 0 gain250 +0.00468940 min_to250 +0.00468940 pass
+start n 1304 steps 47376 first_ms 374.978700 persistent_ms 378.100000 returns_positive 1 close 0 gain250 +0.00375174 min_to250 +0.00375174 pass
+positive_again_ms 378.066600
+continuation n 1304 steps 5341 first_ms none persistent_ms none returns_positive 0 close 0 gain250 +0.00639626 min_to250 +0.00639626 pass
+different verdicts 0 of 17

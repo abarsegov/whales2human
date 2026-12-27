@@ -1,0 +1,16 @@
+1308 returns, 188894 entries, 1304 targets, 12 held-out groups
+added hidden start 50595, continuation only 5450
+none / start / continuation / both +0.00639626 -0.02663943 +0.00781828 -0.02526283
+all n 1304 steps 52437 first_ms 374.978700 persistent_ms 378.100000 returns_positive 2 close 0 gain250 +0.00375174 min_to250 +0.00375174 pass
+positive_again_ms 375.000000 378.066600
+boundary_ms 374.978700 tied 1 before_after +0.0000037405 -0.0000019953
+boundary_ms 378.100000 tied 1 before_after +0.0000030340 -0.0000076814
+ms 0 added 0 gain +0.00639626
+ms 50 added 3123 gain +0.00787459
+ms 100 added 6296 gain +0.00778942
+ms 200 added 12452 gain +0.00485002
+ms 250 added 15557 gain +0.00375174
+ms 500 added 29686 gain -0.00247178
+ms 750 added 42379 gain -0.01075082
+ms 1000 added 56045 gain -0.02526283
+direct histories and log normalizers agree at 12 delays

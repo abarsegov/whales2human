@@ -1,0 +1,3 @@
+1308 returns, 188894 entries, 1304 targets, 12 held-out groups
+added hidden start 50595, continuation only 5450
+none / start / continuation / both +0.00639626 -0.02663943 +0.00781828 -0.02526283
