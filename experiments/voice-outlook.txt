@@ -1,0 +1,6 @@
+files / expected minutes / observed / missing / extra / duplicates 1824 18240 18240 0 0 0
+train rows / clear rows / nights 14632 5270 38
+two clear / separated / eligible site-minutes 830 229 179
+directed rows / nights / nights with >=5 / largest night 358 13 7 134
+not unique / shorter / similar / longer / ambiguous within not unique 270 27 28 33 9
+STOP insufficient support before model fitting
