@@ -1,0 +1,9 @@
+# OPC-04 · when can the annotation be known?
+
+27 December 2026 UTC · @abarsegov with OpenAI Codex · supplementary audit after OPC-01 to 03
+
+I know the 456-pair result, the −0.611% primary saving and the small gain at a half second earlier. I inspected the S19A column names, the T-429 interpretation of intervals and the T-3799 matcher. No new forecast or choice between lags. Keep the identical pairs and all date assignments. Repeat the sample and input checks.
+
+Assume marked role and onset are supplied at the first mark. Calculate the time of the third click as the printed decimal onset plus ICI1 and ICI2 in seconds. Require both intervals positive and finite. For 1.5, 2 and 2.5 seconds after each onset, count how many third clicks precede (strictly), tie, or follow the first actual target sample, floor((u+lag)fs)/fs. Record missing timing separately. Report the smallest lead and longest valid two-gap duration. This tests the availability of three clicks, not real-time role recognition.
+
+A comparison time has a stricter retrospective definition. The parent's exclusion of listed non-wearer starts through +2 s inclusive cannot be certified before +2 even with instantaneous labels. Count control screens known strictly before, at or after the analogous first control sample. Also count how many chosen controls lie before versus after the cue, and how many full control blocks through the floor sample at +5 s are strictly past at the cue onset. Verify non-overlap and the absence of listed non-wearer starts inside the screened control interval. These checks do not prove the matching process could run live. It also uses full-block quality, future options and reservations. Report only aggregate counts. No status change to the [prior plan](onset-curve-plan.md), no re-selection or outcome scoring.
