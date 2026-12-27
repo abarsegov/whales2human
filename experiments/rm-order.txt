@@ -1,0 +1,17 @@
+12 h offset 0 h, blocks 318 varying 248, deployments 12
+near file pairs 1851/3029 (61.1093%)
+observed 17.42489% expected 15.94490% excess 1.47999%
+null range 15.12785% to 16.77038% upper tail 0.00050
+omit dep02_s1 excess 1.45352 pp
+omit dep02_s3 excess 1.52798 pp
+omit dep02_s6 excess 1.68175 pp
+omit dep02_s9_2 excess 1.97099 pp
+omit dep03_s1 excess 1.23851 pp
+omit dep03_s3 excess 1.46052 pp
+omit dep03_s6 excess 1.35237 pp
+omit dep03_s9 excess 1.29420 pp
+omit dep04_s3 excess 1.45041 pp
+omit dep04_s6 excess 1.53518 pp
+omit dep04_s7 excess 1.52749 pp
+omit dep04_s9 excess 1.31403 pp
+order prediction passed False

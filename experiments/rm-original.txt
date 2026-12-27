@@ -1,0 +1,32 @@
+eligible trains 4180 deployments 14
+near 7298 ties40 ties150 changed 86 0 8
+days 249295 ties40 ties150 changed 1552 0 119
+one 452 ties40 ties150 changed 8 0 0
+float gap bins in %
+ near  19.6  15.6  20.3  19.1   9.9   7.2   5.1   3.3
+ days  10.5  10.2  14.6  17.1  12.5  14.1  16.0   5.2
+  one  27.4  19.5  18.6  17.9   5.5   4.4   3.1   3.5
+at 150 all / selected % 66.9459 51.8837
+at 40 all / selected % 53.6432 41.5739
+decimal gap bins in %
+ near  19.5  15.7  20.3  19.1   9.9   7.2   5.1   3.3
+ days  10.4  10.2  14.6  17.1  12.5  14.1  16.0   5.2
+  one  27.4  19.5  18.6  17.9   5.5   4.4   3.1   3.5
+at 150 all / selected % 66.9459 51.8837
+at 40 all / selected % 53.1290 41.1755
+eligible trains 1660 deployments 14
+near 1200 ties40 ties150 changed 14 0 2
+days 39490 ties40 ties150 changed 240 0 19
+one 107 ties40 ties150 changed 0 0 0
+float gap bins in %
+ near  22.7  16.1  18.8  17.1  10.0   7.5   5.9   2.0
+ days  10.2   9.5  13.9  15.7  13.4  15.2  16.8   5.2
+  one  38.3  25.2  15.0  15.9   0.0   1.9   1.9   1.9
+at 150 all / selected % 53.1674 26.8906
+at 40 all / selected % 44.3021 22.4068
+decimal gap bins in %
+ near  22.5  16.2  18.8  17.1  10.0   7.5   5.9   2.0
+ days  10.2   9.5  13.9  15.7  13.4  15.2  16.8   5.2
+  one  38.3  25.2  15.0  15.9   0.0   1.9   1.9   1.9
+at 150 all / selected % 53.1674 26.8906
+at 40 all / selected % 43.8052 22.1555

@@ -1,0 +1,39 @@
+planted mixture and feasible-set tests passed
+all
+degree-balanced weeks 255
+float r150 0.6148 selected 0.4600 r40 0.5024
+40us observed 0.1895 predicted 0.2091 residual -1.9554 pp [-4.5096,0.3979] undefined 0
+cumulative residual pp -1.955 -2.928 +0.000 +1.316 +3.135 +2.473 +0.607
+free other histogram, intervals from zero up to 0.6863 / 0.5136
+decimal r150 0.6148 selected 0.4600 r40 0.4938
+40us observed 0.1878 predicted 0.2089 residual -2.1102 pp [-4.6589,0.2939] undefined 0
+cumulative residual pp -2.110 -2.928 +0.000 +1.316 +3.135 +2.473 +0.607
+free other histogram, intervals from zero up to 0.6802 / 0.5089
+equal-pair weeks 255
+float r150 0.6695 selected 0.5188 r40 0.5364
+40us observed 0.1957 predicted 0.2182 residual -2.2574 pp [-5.0996,0.3436] undefined 0
+cumulative residual pp -2.257 -3.096 +0.000 +1.423 +3.498 +3.039 +0.800
+free other histogram, intervals from zero up to 0.7132 / 0.5528
+decimal r150 0.6695 selected 0.5188 r40 0.5313
+40us observed 0.1946 predicted 0.2181 residual -2.3513 pp [-5.2108,0.2419] undefined 0
+cumulative residual pp -2.351 -3.096 +0.000 +1.423 +3.498 +3.039 +0.800
+free other histogram, intervals from zero up to 0.7093 / 0.5497
+clear
+degree-balanced weeks 219
+float r150 0.5052 selected 0.2401 r40 0.4143
+40us observed 0.2222 predicted 0.2488 residual -2.6649 pp [-8.0541,2.5190] undefined 0
+cumulative residual pp -2.665 -4.722 +0.000 +0.409 +4.277 +4.010 +1.693
+free other histogram, intervals from zero up to 0.5640 / 0.2681
+decimal r150 0.5052 selected 0.2401 r40 0.4043
+40us observed 0.2190 predicted 0.2486 residual -2.9626 pp [-8.3877,2.2456] undefined 0
+cumulative residual pp -2.963 -4.722 +0.000 +0.409 +4.277 +4.010 +1.693
+free other histogram, intervals from zero up to 0.5559 / 0.2642
+equal-pair weeks 219
+float r150 0.5317 selected 0.2689 r40 0.4430
+40us observed 0.2267 predicted 0.2516 residual -2.4912 pp [-8.0253,2.8228] undefined 0
+cumulative residual pp -2.491 -4.270 +0.000 +1.294 +4.997 +4.387 +1.439
+free other histogram, intervals from zero up to 0.5915 / 0.2992
+decimal r150 0.5317 selected 0.2689 r40 0.4381
+40us observed 0.2250 predicted 0.2514 residual -2.6353 pp [-8.1950,2.6954] undefined 0
+cumulative residual pp -2.635 -4.270 -0.000 +1.294 +4.997 +4.387 +1.439
+free other histogram, intervals from zero up to 0.5872 / 0.2970
