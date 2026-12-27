@@ -1,0 +1,27 @@
+support [('certain', 1033), ('measured', 1050), ('multiple possible partners', 132), ('optional new', 8), ('optional published', 17), ('published', 2825), ('uncertain vote', 211)]
+date counts original, mandatory, possible 23 23 23
+strict target only mean=+0.00515336 wins=9 tail=0.30361938 lower=-0.00651501 min_drop=+0.00236670 pass=False
+candidate impossible within scope
+closed target only mean=+0.00648366 wins=10 tail=0.15087891 lower=-0.00480741 min_drop=+0.00379202 pass=False
+candidate impossible within scope
+closed all angles, fixed roles mean=+0.01401797 wins=12 tail=0.01757812 lower=+0.00251449 min_drop=+0.01162640 pass=True
+unresolved
+closed all angles, variable roster mean=+0.01503052 wins=12 tail=0.01757812 lower=+0.00353058 min_drop=+0.01271127 pass=True
+unresolved
+run strict target only / closed target only / closed all angles, fixed roles / closed all angles, variable roster
+20180909 +0.00462843 +0.00647367 +0.01757257 +0.02592018
+20181004 -0.04250000 -0.04250000 -0.04250000 -0.04250000
+20181125 +0.03750000 +0.03750000 +0.04750000 +0.04750000
+20181129 -0.00945652 -0.00945652 -0.00695652 -0.00440217
+20181218 -0.00734470 -0.00734470 +0.00492235 +0.00492235
+20190410 +0.02000000 +0.02000000 +0.02375000 +0.02375000
+20190826 +0.02892857 +0.02892857 +0.02892857 +0.02892857
+20191003 -0.01850000 -0.01850000 +0.01308333 +0.01308333
+20191030 +0.00703635 +0.00908117 +0.01427035 +0.01635187
+20191105 +0.02215909 +0.02215909 +0.02931818 +0.02931818
+20200126 -0.00027778 +0.00250000 +0.01027778 +0.01027778
+20200608 +0.00620060 +0.00702477 +0.01616156 +0.01836623
+20200615 +0.04416667 +0.04416667 +0.04416667 +0.04416667
+20200626 -0.02138889 -0.01027778 -0.00583333 -0.00583333
+20200706 +0.00614865 +0.00750000 +0.01560811 +0.01560811
+PASS all issues, eligibility, pairs, targets, integer Brier grid, strict agreement
