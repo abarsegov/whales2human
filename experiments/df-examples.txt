@@ -1,0 +1,7 @@
+independent ordered pair and term checks passed 1994 754
+full
+seed 42 drop 0 targets 754 days 50 point +0.401187981 interval +0.281744 +0.516584 omit +0.337466 (20191105) +0.427378 (20191031)
+sorted
+seed 42 drop 100 targets 697 days 48 point +0.201804197 interval +0.094927 +0.307005 omit +0.154483 (20191105) +0.224788 (20181218)
+spare 20191105 then sort
+seed 42 drop 100 targets 695 days 47 point +0.244869816 interval +0.052537 +0.434408 omit +0.116519 (20191105) +0.277083 (20191031)
