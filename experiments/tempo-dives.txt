@@ -1,0 +1,17 @@
+parent pairs dates nonblank 1/0 and slopes 251 10 240 240 0.454294 0.406759
+retained source rows before collapsing [('credit', 3), ('focal', 3), ('link', 18), ('motion', 3), ('no_qualified', 237), ('reverse', 3), ('strict', 3)]
+physical candidates, focal marks, dates, labeled wearers, wearers on multiple dates
+credit 2 4 1 2 0
+credit opposed 0 0 0 0 0
+credit sign 0 0 0 0 0
+credit depth 1 2 1 2 0
+strict 2 4 1 2 0
+strict opposed 0 0 0 0 0
+minimum screen not met
+strict sign 0 0 0 0 0
+strict depth 1 2 1 2 0
+usual 0 0 0 0 0
+usual opposed 0 0 0 0 0
+usual sign 0 0 0 0 0
+usual depth 0 0 0 0 0
+Decimal selection, reverse lookup and synthetic checks passed.
