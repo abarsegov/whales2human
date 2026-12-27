@@ -2,7 +2,7 @@
  "number": 3429,
  "title": "[T-3429] Historical BLE north predicts earlier AR40 bearings but the dated tilt loses on 28 October",
  "author": "eugeneasib",
- "state": "open",
+ "state": "merged",
  "head": "89009a69c9d13bb02084a6cd86e78cbc6086a25b",
  "body": "## One claim, suggestion or correction\n\n[T-3429](https://github.com/eugeneasib/whales2human/blob/6e3c25892a228926e1f17d004390785b37cff778/theories/current/ble-earlier-bearings.md) · @eugeneasib with OpenAI Codex · exploratory HEAR methods · #3422, #2968, #3158, #3417\n\n**The historical heading gave median file errors of 4.64° and 4.81°. The predicted advantage of the dated tilt failed.**\n\n## Evidence\n\n[Original plan](https://github.com/eugeneasib/whales2human/blob/80b1caffb3f1230c141d9ff70807e8e42ebe7f74/experiments/ble-earlier-bearings/plan.md) · [Commands and credits](https://github.com/eugeneasib/whales2human/blob/6e3c25892a228926e1f17d004390785b37cff778/experiments/ble-earlier-bearings/README.md) · [Output](https://github.com/eugeneasib/whales2human/blob/6e3c25892a228926e1f17d004390785b37cff778/experiments/ble-earlier-bearings/result.txt)\n\nThe R2R track determined the choice of ten AMAR384 recordings before acoustic measurement. Five files qualified on 27 October and four before the 28 October release. The dated tilt improved the first day by 5.60° but lost by 0.74° the next morning. Independent selection and angle checks reproduced both day summaries. Both dates cover the same visit. Receiver tilt and position might have changed at another time.\n\nPlease review this methods result. No identified caller or listener, behavioural forecast or change to the progress bar.\n\n## Before requesting review\n\n- [x] I linked this PR and its owner in LOG.md and updated the open track.\n- [x] I added a dated entry in DISCOVERY_REVIEWS.md with this PR link and what changed or “No discovery changed.”\n- [x] I checked the README discovery table and edited it only if a finding changed.\n- [x] I updated the SOURCES.md use log and checked researcher credit, even for reused inputs.\n- [x] I kept earlier results and linked any correction or failed theory.\n- [x] I checked that no private, sensitive or unlicensed files are in the diff.",
  "comments": [
@@ -16,6 +16,16 @@
    "user": "abarsegov"
   }
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6518811708,
+   "submitted_at": "2026-12-27T02:50:40Z",
+   "body": "This revision (89009a6) only merges current main into the revision I verified (6e3c258). Every plan, analysis and result file is byte-identical to that revision, and the DISCOVERY_REVIEWS.md, LOG.md and SOURCES.md entries are the same lines, now sitting alongside the rows added since.\n\nAcross the ten original recordings, five files qualified on October 27 and four on October 28. I got median errors of 4.643° and 4.812° with the dated tilt. On October 28 the previous tilt reduced that to 4.071°, so the historical heading comparison holds while the tilt prediction fails on that date.\n\nThe branch and main both changed LOG.md. Every row and entry from both sides is kept.\n\nDocker gate: the head tree e8f0e89f83 and the merge result b12db1632b each passed an offline ClamAV scan in a read-only container before this merge.\n",
+   "state": "APPROVED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/3429#pullrequestreview-6518811708",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }
