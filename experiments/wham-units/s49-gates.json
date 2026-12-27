@@ -1,0 +1,196 @@
+{
+  "transfer": {
+    "Matched": {
+      "Train": {
+        "matched": 0.8518114605724829,
+        "rotated": -0.0036558664706886667,
+        "gap": 0.8448158801181448,
+        "wins": 24,
+        "passed": true
+      },
+      "Prefix": {
+        "matched": 0.8535469691271786,
+        "rotated": -0.008177161894400152,
+        "gap": 0.8607123355125748,
+        "wins": 24,
+        "passed": true
+      },
+      "Pair": {
+        "matched": 0.8068555918777085,
+        "rotated": -0.00853877955732213,
+        "gap": 0.8158519008707301,
+        "wins": 24,
+        "passed": true
+      },
+      "Solo": {
+        "matched": 0.7676878047754744,
+        "rotated": 0.0011085815272037702,
+        "gap": 0.7712813143820444,
+        "wins": 24,
+        "passed": true
+      }
+    },
+    "Raw": {
+      "Train": {
+        "matched": 0.8512784992123292,
+        "rotated": -0.0034330872217773908,
+        "gap": 0.8447412613094669,
+        "wins": 24,
+        "passed": true
+      },
+      "Prefix": {
+        "matched": 0.8535486460170337,
+        "rotated": -0.0075171179648034795,
+        "gap": 0.8604882892884069,
+        "wins": 24,
+        "passed": true
+      },
+      "Pair": {
+        "matched": 0.8063157668575547,
+        "rotated": -0.007672066806361889,
+        "gap": 0.8163699884947635,
+        "wins": 24,
+        "passed": true
+      },
+      "Solo": {
+        "matched": 0.7675261885601764,
+        "rotated": -0.0006838735573441975,
+        "gap": 0.7693297490950181,
+        "wins": 24,
+        "passed": true
+      }
+    }
+  },
+  "local": 24,
+  "valid": true,
+  "counts": {
+    "Train": {
+      "Full": 24,
+      "Tail": 22,
+      "Both": 22
+    },
+    "Prefix": {
+      "Full": 24,
+      "Tail": 23,
+      "Both": 23
+    },
+    "Pair": {
+      "Full": 24,
+      "Tail": 22,
+      "Both": 22
+    },
+    "Solo": {
+      "Full": 24,
+      "Tail": 22,
+      "Both": 22
+    },
+    "TrainGap": {
+      "Full": 24,
+      "Tail": 22,
+      "Both": 22
+    },
+    "PrefixGap": {
+      "Full": 24,
+      "Tail": 22,
+      "Both": 22
+    },
+    "PairGap": {
+      "Full": 16,
+      "Tail": 19,
+      "Both": 12
+    },
+    "Factor": {
+      "Full": 0,
+      "Tail": 0,
+      "Both": 0
+    },
+    "Persistence": {
+      "Full": 24,
+      "Tail": 22,
+      "Both": 22
+    },
+    "C_Train": {
+      "Full": 24,
+      "Tail": 22,
+      "Both": 22
+    },
+    "C_Prefix": {
+      "Full": 24,
+      "Tail": 22,
+      "Both": 22
+    },
+    "C_Pair": {
+      "Full": 24,
+      "Tail": 22,
+      "Both": 22
+    },
+    "R_Train": {
+      "Full": 0,
+      "Tail": 0,
+      "Both": 0
+    },
+    "R_Prefix": {
+      "Full": 3,
+      "Tail": 15,
+      "Both": 2
+    },
+    "R_Pair": {
+      "Full": 23,
+      "Tail": 20,
+      "Both": 20
+    },
+    "O_Train": {
+      "Full": 0,
+      "Tail": 0,
+      "Both": 0
+    },
+    "O_Prefix": {
+      "Full": 0,
+      "Tail": 0,
+      "Both": 0
+    },
+    "O_Pair": {
+      "Full": 10,
+      "Tail": 13,
+      "Both": 9
+    },
+    "Primary": {
+      "Full": 0,
+      "Tail": 0,
+      "Both": 0
+    },
+    "Generalization": {
+      "Full": 0,
+      "Tail": 0,
+      "Both": 0
+    },
+    "Robust": {
+      "Full": 0,
+      "Tail": 0,
+      "Both": 0
+    }
+  },
+  "passes": {
+    "Train": true,
+    "Prefix": true,
+    "Pair": true,
+    "Solo": true,
+    "TrainGap": true,
+    "PrefixGap": true,
+    "PairGap": false,
+    "Factor": false,
+    "Persistence": true,
+    "C_Train": true,
+    "C_Prefix": true,
+    "C_Pair": true,
+    "R_Train": false,
+    "R_Prefix": false,
+    "R_Pair": true,
+    "O_Train": false,
+    "O_Prefix": false,
+    "O_Pair": false,
+    "Primary": false,
+    "Generalization": false,
+    "Robust": false
+  }
+}
