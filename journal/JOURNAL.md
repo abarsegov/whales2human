@@ -2235,3 +2235,4 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
   - **First look, development only, no verdict possible: no common way.** Score -0.01 (Atlantic +0.44). Seven runs are too few to say anything.
   - New in `together.py`: a track that is the echo of another one (its clicks match at one slowly changing delay) is left out. Finds all of 300 made ones, wrongly 0.7%. Among the real tracks 2 of 653.
 - Reviews and notes read at 14:18 UTC, nothing for us to do. No conflicts in our five.
+- **ONC, whales with a distance (14:25 UTC).** `ranged.py` follows whales by their surface echoes with the programs of the landers. At Barkley, April to mid June 2021, only 26 hunting whales within 4 km on 2 dates, half of them at 245 to 295 m. So the second question of the plan (surely different whales minutes later) will hardly get its 100 whales there. The deeper places may have more. The first question needs bearings only and is not touched by this.
