@@ -1,0 +1,8 @@
+season original corrected lost added nearestChanged companionFeatures strangerFeatures
+2018-2019 446 445 1 0 1 1 3
+2017-2018 255 255 0 0 3 6 1
+2019-2020 454 454 0 0 6 10 4
+native  +0.1% (-0.1 to +0.4, 99%: -0.2 to +0.5), 709 forecasts, 24 days
+points +0.128533
+circular  +0.1% (-0.2 to +0.3, 99%: -0.3 to +0.4), 709 forecasts, 24 days
+points +0.056557

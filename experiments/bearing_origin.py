@@ -228,3 +228,128 @@ def linear():
 
 if __name__ == "__main__" and sys.argv[1] == "linear":
     linear()
+
+
+def trace(name, use_circle):
+    # Recover nearest track identifiers from the strict lottery, in row order.
+    v, b, _, rec, site = F.table("depth", name)
+    hour = F.stamp(rec)
+    z = v - S.usual(v, hour, rec, site)[:, None]
+    past = F.window(z, -2, -1)
+    past[~(F.window(S.ranges(name, z.shape), -2, -1) <= S.FAR)] = np.nan
+    target = F.window(z, 1, 2)
+    bp = bearing(b)/200 if use_circle else F.window(b, -2, -1)
+    if use_circle:
+        # Independent vector sum of the two past bearings, resolving only nonzero vectors.
+        u = np.exp(1j * np.deg2rad(b))
+        u[~np.isfinite(b)] = 0
+        buf = np.pad(u, ((0, 0), (2, 0)))
+        vec = buf[:, :-2] + buf[:, 1:-1]
+        q = np.where(abs(vec) > 1e-9, np.degrees(np.angle(vec)), np.nan)
+        assert np.array_equal(np.isnan(q), np.isnan(bp))
+        assert np.nanmax(abs(F.turn(q - bp))) < 1e-8
+    rng = np.random.default_rng(2)
+    for s in np.unique(site):
+        pool = np.flatnonzero(site == s)
+        for i in pool:
+            local = pool[(rec[pool] == rec[i]) & (pool != i)]
+            other = np.unique(rec[pool[np.abs(hour[pool] - hour[i]) >= 72]])
+            if not len(local) or not len(other):
+                continue
+            donor = pool[rec[pool] == rng.choice(other)]
+            for m in range(1, 28):
+                if not (np.isfinite(past[i, m]) and np.isfinite(target[i, m])):
+                    continue
+                if not np.isfinite(past[donor, m]).any():
+                    continue
+                q = abs(F.turn(bp[local, m] - bp[i, m]))
+                k = np.isfinite(past[local, m]) & (q >= 15)
+                if k.any():
+                    j = local[k][q[k].argmin()]
+                    yield (name, rec[i], i, m), j, target[i, m], past[i, m], z[j, m-1], q[k].min()
+
+
+def learner_table(use_circle):
+    from unittest.mock import patch
+    import learn as L
+    original_window, original_table = F.window, F.table
+    holder = {}
+    data = {}
+
+    def table(kind, name):
+        tab = original_table(kind, name)
+        if kind == "depth":
+            holder["b"] = tab[1]
+        return tab
+
+    def window(v, a, b):
+        if use_circle and v is holder["b"]:
+            assert (a, b) == (-2, -1)
+            return bearing(v)/200
+        return original_window(v, a, b)
+
+    class Done(Exception):
+        pass
+
+    def capture(c, test):
+        assert tuple(test) == tuple(TEST)
+        data.update(c)
+        raise Done
+
+    with patch.object(F, "window", window), patch.object(F, "table", table), \
+            patch.object(F, "usual", F.usual), patch.object(L, "LEARNERS", L.LEARNERS), \
+            patch.object(L, "seasons", capture):
+        try:
+            S.learner()
+        except Done:
+            pass
+    rows = [x for n in (DEV, *TEST) for x in trace(n, use_circle)]
+    ids = {r[0]: i for i, r in enumerate(rows)}
+    assert len(rows) == len(ids) == len(data["y"])
+    assert [(key[0], key[1], key[3]) for key in ids] == list(
+        zip(data["name"], data["rec"], data["own"][:, -1]))
+    np.testing.assert_allclose(np.array([x[2:] for x in rows]),
+                               np.column_stack([data["y"], data["last"],
+                                                data["true"][:, 0], data["true"][:, -2]]),
+                               rtol=0, atol=1e-9)
+    return data, ids, [x[1] for x in rows]
+
+
+def learner():
+    from unittest.mock import patch
+    import learn as L
+
+    a, left, old = learner_table(False)
+    b, right, new = learner_table(True)
+    print("season original corrected lost added nearestChanged companionFeatures strangerFeatures")
+    for n in [DEV, *TEST]:
+        x = {k for k in left if k[0] == n}
+        y = {k for k in right if k[0] == n}
+        both = sorted(x & y)
+        i, j = [left[k] for k in both], [right[k] for k in both]
+        np.testing.assert_array_equal(a["own"][i], b["own"][j])
+        np.testing.assert_array_equal(a["y"][i], b["y"][j])
+        switches = sum(old[t] != new[u] for t, u in zip(i, j))
+        def changed(key):
+            return (~np.isclose(a[key][i], b[key][j], rtol=0, atol=1e-9, equal_nan=True).all(1)).sum()
+        print(n, len(x), len(y), len(x-y), len(y-x), switches, changed("true"), changed("strange"))
+    if set(left) == set(right) and all(np.allclose(
+            a[t], b[t], rtol=0, atol=1e-9, equal_nan=True) for t in ("true", "strange")):
+        print("no substantive change in input, no refit")
+        return
+    for label, c in [("native", a), ("circular", b)]:
+        with patch.object(L, "LEARNERS", ("true", "strange")):
+            pred = L.seasons(c, TEST)
+        k = np.isin(c["name"], TEST)
+        held = {key: col[k] for key, col in c.items()}
+        t, s = pred["true"][k], pred["strange"][k]
+        print(label, L.more(held, t, s))
+        w, y = F.weights(held), held["y"]
+        score = 100 * np.sum(w * ((s-y)**2 - (t-y)**2)) / np.sum(w*y*y)
+        print("points", f"{score:+.6f}")
+        if label == "native":
+            assert abs(score - .128533) < 1e-6
+
+
+if __name__ == "__main__" and sys.argv[1] == "learner":
+    learner()
