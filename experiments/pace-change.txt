@@ -1,0 +1,12 @@
+rows 2374 both 2058 picks [('absent', 316), ('x', 988), ('y', 1070)] equal depths 1488
+opposite fast ID 756 of which different depths 308 blocks choosing both IDs 386 off midpoint 778
+rows 1193 both 1000 picks [('absent', 193), ('x', 452), ('y', 548)] equal depths 738
+opposite fast ID 350 of which different depths 141 blocks choosing both IDs 154 off midpoint 393
+MAE change=49.745222 pool=49.600269 reverse=50.139980 fast=49.225625 deeper=48.272714 fixed=46.969373
+gain pool=-0.144954 reverse=0.394758 fast=-0.519597 deeper=-1.472508 fixed=-2.775850
+drop BLE2018-384 786 gain pool=-0.429515 reverse=0.103479 fast=-0.701153 deeper=-1.801882 fixed=-3.264137
+sperm only 920 gain pool=0.007601 reverse=0.642902 fast=-0.442823 deeper=-1.221858 fixed=-2.700481
+omit min pool=-0.328021 reverse=0.064657 fast=-0.625892 deeper=-1.595121 fixed=-2.921947
+omit max pool=0.005312 reverse=0.678692 fast=-0.283787 deeper=-1.261510 fixed=-2.579842
+issued vs pool low=-1.631486 high=1.692983
+prefix and exact ratio checks passed, forecast gate False
