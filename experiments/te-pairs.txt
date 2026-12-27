@@ -1,0 +1,25 @@
+Eligible linked cues / greedy past mate screens / independent match: 47 17 yes
+Adjacent before endpoint
+group edges pulse max_ms max_upper50_ms nominal robust50 cap50 robust100 cap100 robust50_pulse
+total 27 0 0.808300 5.716791 0 0 0 0 0 0
+2014-04-29 7 0 0.808300 5.716791 0 0 0 0 0 0
+2015-03-19 0
+2015-03-31/04-01 20 0 0.600000 5.028837 0 0 0 0 0 0
+Adjacent with both starts
+group edges pulse max_ms max_upper50_ms nominal robust50 cap50 robust100 cap100 robust50_pulse
+total 13 0 0.600000 4.801786 0 0 0 0 0 0
+2014-04-29 0
+2015-03-19 0
+2015-03-31/04-01 13 0 0.600000 4.801786 0 0 0 0 0 0
+Any compatible before endpoint
+group edges pulse max_ms max_upper50_ms nominal robust50 cap50 robust100 cap100 robust50_pulse
+total 70 1 1.091700 6.448372 0 0 0 0 0 0
+2014-04-29 25 0 0.858300 6.144663 0 0 0 0 0 0
+2015-03-19 0
+2015-03-31/04-01 45 1 1.091700 6.448372 0 0 0 0 0 0
+Any compatible with both starts
+group edges pulse max_ms max_upper50_ms nominal robust50 cap50 robust100 cap100 robust50_pulse
+total 32 0 0.725000 5.846112 0 0 0 0 0 0
+2014-04-29 0
+2015-03-19 0
+2015-03-31/04-01 32 0 0.725000 5.846112 0 0 0 0 0 0

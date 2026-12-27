@@ -1,0 +1,29 @@
+Opposite-credit links / also B-attached: 134 134
+Relaxed within 30 s
+group edges pulse max_ms max_upper50_ms nominal robust50 cap50 robust100 cap100 robust50_pulse
+total 314 46 11.698800 16.908277 3 0 0 0 0 0
+  final_ICI_ok / nominal / robust50 / cap50: 307 0 0 0
+  robust50 with same signed >=10 ms penultimate / cap50: 0 0
+2014-04-29 76 0 8.251000 13.225829 0 0 0 0 0 0
+  final_ICI_ok / nominal / robust50 / cap50: 74 0 0 0
+  robust50 with same signed >=10 ms penultimate / cap50: 0 0
+2015-03-19 3 0 0.341900 4.449833 0 0 0 0 0 0
+  final_ICI_ok / nominal / robust50 / cap50: 3 0 0 0
+  robust50 with same signed >=10 ms penultimate / cap50: 0 0
+2015-03-31/04-01 235 46 11.698800 16.908277 3 0 0 0 0 0
+  final_ICI_ok / nominal / robust50 / cap50: 230 0 0 0
+  robust50 with same signed >=10 ms penultimate / cap50: 0 0
+Relaxed across uninterrupted deployment
+group edges pulse max_ms max_upper50_ms nominal robust50 cap50 robust100 cap100 robust50_pulse
+total 2134 387 158.888100 1592.118827 1351 0 0 0 0 0
+  final_ICI_ok / nominal / robust50 / cap50: 2066 1292 0 0
+  robust50 with same signed >=10 ms penultimate / cap50: 0 0
+2014-04-29 126 0 24.035700 71.978714 10 0 0 0 0 0
+  final_ICI_ok / nominal / robust50 / cap50: 120 8 0 0
+  robust50 with same signed >=10 ms penultimate / cap50: 0 0
+2015-03-19 3 0 0.341900 4.449833 0 0 0 0 0 0
+  final_ICI_ok / nominal / robust50 / cap50: 3 0 0 0
+  robust50 with same signed >=10 ms penultimate / cap50: 0 0
+2015-03-31/04-01 2005 387 158.888100 1592.118827 1341 0 0 0 0 0
+  final_ICI_ok / nominal / robust50 / cap50: 1943 1284 0 0
+  robust50 with same signed >=10 ms penultimate / cap50: 0 0

@@ -1,0 +1,9 @@
+T02 dual nominated / scored: 17 8
+2014-04-29 4 0
+2015-03-19 0 0
+2015-03-31/04-01 13 8
+Scored max shift (ms) 0.600000
+end MAE (ms) 248.892462
+emission MAE (ms) 248.929162
+Both pulse checks on scored: 0
+Constructed zero, small and +/-15 ms contrasts: bound and threshold OK
