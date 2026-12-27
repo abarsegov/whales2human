@@ -1,0 +1,12 @@
+numpy 2.5.5 sklearn 1.10.0
+outcome season native corrected removed added nearest features far_record old_record far_X old_X
+side 2018-2019 510 510 0 0 0 18 0 0 20 7
+side 2017-2018 333 333 0 0 0 28 0 0 30 28
+side 2019-2020 563 547 96 80 5 60 215 138 225 158
+depth 2018-2019 456 445 147 136 0 12 175 98 177 89
+depth 2017-2018 294 294 0 0 0 8 0 0 12 5
+depth 2019-2020 550 514 115 79 0 30 180 121 195 144
+rate 2018-2019 502 477 145 120 0 14 216 113 218 111
+rate 2017-2018 312 312 0 0 0 11 0 0 14 5
+rate 2019-2020 571 542 110 81 0 30 189 124 204 147
+All native features exactly match learn.py. Reference directions and rotations agree.
