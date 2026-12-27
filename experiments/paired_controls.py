@@ -151,3 +151,37 @@ if __name__ == "__main__" and sys.argv[1] == "owners":
     for mode in (False, True):
         print("corrected" if mode else "first")
         uncertainty(load(mode)[0])
+
+
+def subset(name, cases):
+    if not cases:
+        print(name, "empty")
+        return
+    print(name, "pages", len(cases), "owners", len(groups(cases)), "D_only U_only",
+          sum(r["d"] > 0 for r in cases), sum(r["d"] < 0 for r in cases),
+          f"{estimate(cases):+.6f}")
+
+
+def challenges():
+    data, missing = load(True)
+    gaps = [estimate([r for r in data if r["owner"] != o]) for o in sorted({r["owner"] for r in data})]
+    print(f"omit owner pp {min(gaps):+.6f} to {max(gaps):+.6f}")
+    for c in sorted({r["rec"] for r in data}):
+        subset("without recording category " + c, [r for r in data if r["rec"] != c])
+    for c in sorted({r["sub"] for r in data}):
+        subset("unheard " + c, [r for r in data if r["sub"] == c])
+    subset("same real value and direction", [r for r in data if r["same"]])
+    subset("other pairs", [r for r in data if not r["same"]])
+    net2 = sum(r["d"] for r in data)
+    assert net2 > 0 and net2 % 2 == 0
+    net = net2 // 2
+    n = len(data)
+    print("missing pairs considered", missing)
+    print("if all added pp", *(f"{100*(net+s*missing)/(n+missing):+.6f}" for s in (-1, 1)))
+    print("added reverse-only to tie or reverse", net, net+1)
+    print("existing positive pairs flipped to reach <=0 or <0", (net+1)//2, net//2+1)
+    print("if all unpaired differences set to zero pp", f"{100*net/len(table('frame')):+.6f}")
+
+
+if __name__ == "__main__" and sys.argv[1] == "challenges":
+    challenges()

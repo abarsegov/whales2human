@@ -1,0 +1,14 @@
+omit owner pp +7.058824 to +12.087912
+without recording category Dominica 2014-2016 pages 37 owners 20 D_only U_only 11 3 +21.621622
+without recording category Norway pages 65 owners 25 D_only U_only 14 12 +3.076923
+without recording category both pages 92 owners 35 D_only U_only 23 15 +8.695652
+without recording category other pages 91 owners 33 D_only U_only 24 15 +9.890110
+unheard before pages 78 owners 29 D_only U_only 20 13 +8.974359
+unheard later pages 17 owners 12 D_only U_only 4 2 +11.764706
+same real value and direction pages 11 owners 5 D_only U_only 4 1 +27.272727
+other pairs pages 84 owners 35 D_only U_only 20 14 +7.142857
+missing pairs considered 21
+if all added pp -10.344828 +25.862069
+added reverse-only to tie or reverse 9 10
+existing positive pairs flipped to reach <=0 or <0 5 5
+if all unpaired differences set to zero pp +3.125000
