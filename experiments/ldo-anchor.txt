@@ -1,0 +1,8 @@
+total first second clear-second 296 38 258 171
+set records days zero-intercept slope
+first 12 6 -0.888429
+F2 116 35 -0.327640
+F5 114 34 -0.340478
+steep 63 18 -0.402281
+screened 107 33 -0.036273
+planted 169 43 0.996648

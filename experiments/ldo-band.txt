@@ -1,0 +1,9 @@
+set n days singleton span_gt_.2 hits_zero hits_unit hits_band
+real 114 34 11 0 98 97 98
+best-band misses 16 zero misses 16 107 possible False
+b 0 min ms for 107 1979/10000 0.1979000
+b 1 min ms for 107 3950389/18750000 0.2106874
+screened 107 33 10 0 96 95 96
+best-band misses 11 zero misses 11 107 possible False
+b 0 min ms for 107 3229/10000 0.3229000
+b 1 min ms for 107 33464513/100000000 0.3346451
