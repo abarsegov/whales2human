@@ -1,0 +1,27 @@
+GMT A B any_B absent_B ambiguous_B mutual 37 17 16 1 2 14
+relative A B any_B absent_B ambiguous_B mutual 37 17 16 1 2 14
+register reproduced unique on both 14 mutual sets differ by 0
+pad 0 both>=4 0
+sw19_241a 0 1 2-3 >=4 14 0 0 0
+sw19_241b 0 1 2-3 >=4 14 0 0 0
+hits, paired then rotations 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+paired 0/14 shifted 0/182
+pulse gate fail
+pad 0.10 both>=4 0
+sw19_241a 0 1 2-3 >=4 14 0 0 0
+sw19_241b 0 1 2-3 >=4 14 0 0 0
+hits, paired then rotations 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+paired 0/14 shifted 0/182
+pulse gate fail
+pad 0.50 both>=4 0
+sw19_241a 0 1 2-3 >=4 14 0 0 0
+sw19_241b 0 1 2-3 >=4 14 0 0 0
+hits, paired then rotations 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+paired 0/14 shifted 0/182
+pulse gate fail
+positive duration pairs 14 ends within 1.5s 14
+median duration difference (s), actual then shifted 0.14000 0.54000 0.34000 0.32000 0.34500 0.38500 0.27000 0.55500 0.35500 0.31000 0.20500 0.25500 0.47000 0.48500
+ties with actual 0 rank 1 of 14 worst delete-one rank 1 of 13
+sw19_241a RC first 4s >=4 956 of 1000
+sw19_241b RC first 4s >=4 833 of 849
+Separate XDR and interval comparison agree on paired counts, duration median and hits.
