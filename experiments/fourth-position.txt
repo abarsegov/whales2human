@@ -1,0 +1,19 @@
+078c windows before, across, after 3 0 0
+091a windows before, across, after 0 0 24
+Passed planted and held outcome checks
+parent mm actual error, speed gain, F L gains full and omitted +60.485037 +20.241543 +26.994172 +31.565381 -1.241051 +5.177589
+preserve B timing flags 1 27 15 of 3 41 24, changes 25 third 078 preserved False
+actual supported True denominator failures [] ties vs actual 68
+previous supported True denominator failures [] ties vs actual 47
+previous-refit supported True denominator failures [] ties vs actual 46
+middle supported True denominator failures [] ties vs actual 47
+middle-refit supported True denominator failures [] ties vs actual 47
+independent checks 340 within 1e-7 mm True
+errors actual mm by date +87.823083 +93.632028 +0.000000
+gains mm by date, equal, third 078 score excluded, individual third 078, omit each date, flag-preserving dates and mean
+speed +56.507453 +4.217176 +0.000000 +20.241543 +2.200385 +164.754398 +2.108588 +28.253726 +30.362314 +25.186344 +1.009491 +0.000000 +8.731945
+previous +53.601365 +5.279136 +0.000000 +19.626834 +1.101328 +164.754398 +2.639568 +26.800683 +29.440251 +13.867182 +1.606966 +0.000000 +5.158049
+previous-refit +58.488683 +12.258952 +0.000000 +23.582545 +5.871592 +164.754398 +6.129476 +29.244341 +35.373817 +32.903202 +5.358783 +0.000000 +12.753995
+middle +78.265907 +4.589887 +0.000000 +27.618598 -0.335154 +245.988420 +2.294943 +39.132953 +41.427897 +26.718798 +1.393265 +0.000000 +9.370688
+middle-refit +58.486770 +5.039754 +0.000000 +21.175508 +2.232624 +172.144072 +2.519877 +29.243385 +31.763262 +25.325748 +2.634972 +0.000000 +9.320240
+support and gain criteria False
