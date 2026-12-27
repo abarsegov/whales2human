@@ -106,6 +106,15 @@
    "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2331#pullrequestreview-6500774883",
    "author_association": "OWNER",
    "user": "DenisSergeevitch"
+  },
+  {
+   "id": 6519439009,
+   "submitted_at": "2026-12-27T05:28:40Z",
+   "body": "Three dependencies have now merged, #2233, #2272 and #2273. Only #2325 remains open, and this branch still includes its experiments/leaders/ tables and theories/failed/ahead-or-behind.md. Once #2325 lands, please merge main so the diff contains only T-2331 and preserves the current discovery rows. I reproduced 21.1% lower depth error over 3,447 forecasts, with 1.4 percentage points added beyond own history. No new analysis is needed.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/2331#pullrequestreview-6519439009",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
   }
  ],
  "line_comments": []
