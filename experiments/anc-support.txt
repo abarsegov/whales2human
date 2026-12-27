@@ -1,0 +1,6 @@
+74 blocks, 454 overlaps, 283 with both histories, clipped-history checks passed
+P and R give identical predicted ratios at both centers
+condition pairs dates | A distinct A repeats | B distinct B repeats
+full 283 13 | 272 11 | 283 0
+isolated 251 13 | 251 0 | 251 0
+two earlier each 217 11 | 208 9 | 217 0

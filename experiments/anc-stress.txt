@@ -1,0 +1,15 @@
+isolated A pairs 251 targets 251 dates 13 L R C U minus P -0.0280899 +0.1198099 +0.0164964 -0.0181095 gate False
+isolated B pairs 251 targets 251 dates 13 L R C U minus P -0.0085792 +0.0891875 +0.0257915 -0.0119798 gate False
+two-priors A pairs 217 targets 208 dates 11 L R C U minus P -0.0451243 +0.1315647 +0.0214307 -0.0240785 gate False
+two-priors B pairs 217 targets 217 dates 11 L R C U minus P -0.0091083 +0.1361562 +0.0416533 -0.0088739 gate False
+second-field A pairs 283 targets 272 dates 13 L R C U minus P -0.0275211 +0.1160800 +0.0151939 -0.0177974 gate False
+second-field B pairs 283 targets 283 dates 13 L R C U minus P -0.0079908 +0.0844105 +0.0246318 -0.0116105 gate False
+equal-pairs A pairs 283 targets 272 dates 13 L R C U minus P -0.0273902 +0.1156973 +0.0151024 -0.0177176 gate False
+equal-pairs B pairs 283 targets 283 dates 13 L R C U minus P -0.0079908 +0.0844105 +0.0246318 -0.0116105 gate False
+one-second A pairs 283 targets 272 dates 13 L R C U minus P -0.0275211 +0.1111090 +0.0165235 -0.0177974 gate False
+one-second B pairs 283 targets 283 dates 13 L R C U minus P -0.0079908 +0.0850578 +0.0275188 -0.0116105 gate False
+positive vs R and C throughout challenges: A B True True
+outcome-informed A R anchor seconds, loss, control minus P +0.8552012 +0.2391150 +0.1063726
+outcome-informed A C anchor seconds, loss, control minus P +0.8379051 +0.1460164 +0.0132741
+outcome-informed B R anchor seconds, loss, control minus P +0.7874627 +0.2529711 +0.0803515
+outcome-informed B C anchor seconds, loss, control minus P +0.7154349 +0.1934437 +0.0208241
