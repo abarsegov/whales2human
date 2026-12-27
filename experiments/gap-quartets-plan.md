@@ -1,0 +1,23 @@
+# Can a quarter-sample of complete gaps cap listening time?
+
+GQA-01 to 03 · 27 December 2026 UTC · @abarsegov with OpenAI Codex · Audit design, no behavioral inference
+
+[PR #3813](https://github.com/DenisSergeevitch/whales2human/pull/3813) estimated the total number of adjacent equal role labels with arbitrary first-pass omissions between known boundary marks. It held expected recovered marks fixed and explicitly left listening time open. We saw [the method](https://github.com/weals-theater/whales2human/blob/298a5d886da7de05bc314fde863e6cd951bd2d38/experiments/random-list/proof.md) and aggregate counts, including independent complete-gap variances 594 and 41,982 at p=1/4. No duration-based results yet. The algebra below was known before testing. We compare only designs with perfect complete-gap recovery.
+
+## GQA-01 · Fixed design and checks
+
+A gap joins consecutive first-pass marks inside a fixed block. For each gap observe the elapsed time and whether the two endpoint labels agree. Partition the whole frame by that agreement bit. Within each class sort by decreasing duration, breaking ties by fixed tag order then chronological order of the visible gap. Take consecutive groups of four. Pad each incomplete final group with zero-cost dummy gaps. Independently draw one uniform slot per group. Audit the entire real interval selected. A dummy does nothing. No labels, counts or timings inside a gap enter the draw. Require all blocks and their endpoints known in advance.
+
+Use the first-pass equal count plus four times the sum of audited corrections (true internal edge total of equal labels minus apparent endpoint equality). Show exact unbiasedness, the deterministic maximum cost and its additive bound above one quarter of total cost. Cost equals gap seconds plus h seconds of overhead for each real gap, primary h=0, sensitivity h=2. Ignore real travel, context, overlap and recall except as limitations. Compare variance to independent whole-gap selection with p=1/4. Prove the universal 4/3 ratio bound, give a sharp counterexample, and check the no-increase property for both #3813 masks. Verify by enumeration on short words and every assignment of four toy gaps with up to two missing events. Provide a draw routine and a scorer that does not need unaudited labels. No field sampling.
+
+## GQA-02 · Reproduce and challenge on the fixed benchmark
+
+Same [S19A list and block rules](https://github.com/weals-theater/whales2human/blob/298a5d886da7de05bc314fde863e6cd951bd2d38/experiments/random-list/plan.md), aab40e2, SHA-256 17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856. Fixed tag order 106a 114a 119a 061b 078a 085a 090a 091a 097a 100a 103a 115b 133a 134a. Sort exact TsTo, break at recording changes and gaps over ten seconds. Discard all tied or nonbinary times with a break. Use Focal 1.0 vs 0.0 in fixed blocks. Protect both ends including singletons. Hide interior changes from the immediately prior full label, then independently examine the converse mask hiding interior repeats. Keep the block boundaries even if a retained gap exceeds ten seconds. Require the known 2,888 marks, 221 blocks, 2,667 edges and 1,389 equal neighbors and both independent variances before interpreting.
+
+For each mask predict ≥10% variance reduction relative to independent whole-gap selection and a worst possible listening cost ≤30% of all gap seconds for **both** overhead choices. Report exact bounds, expected cost and restored count, standard deviations, quartets, and independent verification. No sampling p-value. A variance improvement on a reused list is not evidence of a whale response.
+
+## GQA-03 · Stress tests
+
+Repeat the full sort and grouping after dropping each tag in turn. Require both practical limits on every deletion. Compare, descriptively, sorting by duration alone and the endpoint split with chronological order instead of duration. Stress with a third mask retaining both ends and alternating the type of internal omission by block (odd blocks hide changes, even hide repeats, global block number starting at one before omissions). Do not require it to pass. Show a failure case with opposed corrections and discuss audibility, clock uncertainty, bias from incompletely reviewed gaps, lack of timestamps, and budgets below the bound. Stop without optimizing a new partition.
+
+[S19A](../SOURCES.md#s19a-retagged-deployment), Dominica Sperm Whale Project, retagged by Maor Assayag, Shane Gero, Orr Paradise and Roee Diamant. Link only, report aggregates. Known first-pass anchors and artificial losses are a benchmark for planning. A field protocol would need verified endpoints and independent measurement of effort and accuracy.
