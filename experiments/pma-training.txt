@@ -1,0 +1,47 @@
+earlier drop attempts across histories=93 fallbacks=0 inputs changed=11
+earlier fixed
+  full M0=0.064934724 M1=0.064528958 gain=+0.000405766
+  retained M0=0.060036647 M1=0.058333999 gain=+0.001702648
+  2023-12-24 gain=-0.002419057 slope=-0.145836381 omit=+0.001582775 retained=+0.000377167
+  2023-12-29 gain=+0.001095698 slope=-0.044032441 omit=+0.000118294 retained=+0.002327672
+  2024-01-04 gain=+0.001661453 slope=-0.072961204 omit=-0.000117437 retained=+0.002269323
+  2024-01-11 gain=+0.002603776 slope=-0.093749638 omit=+0.000112698 retained=+0.002603776
+  date wins 3 of 4
+earlier refit
+  full M0=0.064959026 M1=0.064585048 gain=+0.000373978
+  retained M0=0.060293375 M1=0.058761882 gain=+0.001531493
+  2023-12-24 gain=-0.002254819 slope=-0.137447014 omit=+0.001469311 retained=+0.000456825
+  2023-12-29 gain=+0.000869430 slope=-0.032903422 omit=+0.000167540 retained=+0.001813883
+  2024-01-04 gain=+0.001680325 slope=-0.073290058 omit=-0.000170333 retained=+0.002245300
+  2024-01-11 gain=+0.002441475 slope=-0.082345495 omit=+0.000098312 retained=+0.002441475
+  date wins 3 of 4
+later drop attempts across histories=93 fallbacks=0 inputs changed=20
+later fixed
+  full M0=0.064782261 M1=0.063988382 gain=+0.000793879
+  retained M0=0.060036647 M1=0.058333999 gain=+0.001702648
+  2023-12-24 gain=-0.001552483 slope=-0.145836381 omit=+0.001771530 retained=+0.000377167
+  2023-12-29 gain=+0.001090385 slope=-0.044032441 omit=+0.000670335 retained=+0.002327672
+  2024-01-04 gain=+0.002119777 slope=-0.072961204 omit=+0.000241422 retained=+0.002269323
+  2024-01-11 gain=+0.002603776 slope=-0.093749638 omit=+0.000552560 retained=+0.002603776
+  date wins 3 of 4
+later refit
+  full M0=0.064640144 M1=0.063595149 gain=+0.001044995
+  retained M0=0.059852765 M1=0.057731839 gain=+0.002120926
+  2023-12-24 gain=-0.001589761 slope=-0.148861616 omit=+0.002142810 retained=+0.000403362
+  2023-12-29 gain=+0.001407643 slope=-0.059326998 omit=+0.000893891 retained=+0.003095778
+  2024-01-04 gain=+0.002516273 slope=-0.092433912 omit=+0.000431962 retained=+0.002741354
+  2024-01-11 gain=+0.003047067 slope=-0.113201373 omit=+0.000778052 retained=+0.003047067
+  date wins 3 of 4
+omit disputed from training
+  full M0=0.068160351 M1=0.067213695 gain=+0.000946657
+  retained M0=0.059606793 M1=0.057682146 gain=+0.001924646
+  2023-12-24 gain=-0.002245682 slope=-0.098298919 omit=+0.002276798 retained=-0.000226150
+  2023-12-29 gain=+0.000635140 slope=-0.032518873 omit=+0.001076456 retained=+0.001470478
+  2024-01-04 gain=+0.003335054 slope=-0.140254621 omit=-0.000048509 retained=+0.005059148
+  2024-01-11 gain=+0.003735304 slope=-0.076450242 omit=+0.000574837 retained=+0.003735304
+  date wins 3 of 4
+Sign of added slope under any allowed A-only training changes
+  2023-12-24 numerator=[-1.655491072,-1.503327911] slopes at numerator endpoints -0.147809444 -0.140310262
+  2023-12-29 unresolved (training includes over-budget A history)
+  2024-01-04 unresolved (training includes over-budget A history)
+  2024-01-11 unresolved (training includes over-budget A history)

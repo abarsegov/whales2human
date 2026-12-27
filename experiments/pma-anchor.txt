@@ -1,0 +1,10 @@
+140 held-date levels, 35 disputed windows, 77 distinct pairs.
+M0 0.065394786 M1 0.064887982 gain +0.000506805
+within n=35 weight=0.295105 contribution=-0.000348236 own_caps M0=0.086459903 M1=0.087540707 gain=-0.001080804
+retained n=70 weight=0.502517 contribution=+0.000946695 own_caps M0=0.060036647 M1=0.058333999 gain=+0.001702648
+other n=35 weight=0.202378 contribution=-0.000091654 own_caps M0=0.028871396 M1=0.029216824 gain=-0.000345428
+2023-12-24 n=23 disputed=12 gain=-0.002436265 slope=-0.145836381
+2023-12-29 n=96 disputed=18 gain=+0.001095178 slope=-0.044032441
+2024-01-04 n=17 disputed=5 gain=+0.002022712 slope=-0.072961204
+2024-01-11 n=4 disputed=0 gain=+0.002603776 slope=-0.093749638
+Independent augmented least squares matches all predictions and slopes.
