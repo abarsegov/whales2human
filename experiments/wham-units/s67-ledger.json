@@ -1,0 +1,10 @@
+{
+  "lock": "15c4920c3704df57efd31841d6c463bab58a05c67011ec308a4f151de35aab2d",
+  "files": {
+    "s67-panels.npy": "e39bdabcd5f5dbcbef8a7d0ae1d0eefbc1b43ce3d5270993f2fa49a72b3db9fc",
+    "s67-records.csv": "2f7acc8f43ced977c1cff49bed03a6436d77e2d1df15b25909f2dbb689ee06a9",
+    "s67-tests.csv": "121224141b65b90911dd322e083c845884c785031ba209c87d8214849460deeb",
+    "s67-scenes.csv": "8d9dcf4b7e52d6fc93175fa01fb886448ea6a7eac92d82d3fa54aab018aca9ee",
+    "s67-results.json": "806da871a2fa9bc962dd473de173cfef5627bc41a80cc6963193f329b7dc6ef9"
+  }
+}
