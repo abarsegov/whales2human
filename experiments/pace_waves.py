@@ -226,11 +226,15 @@ def provenance(cache, show=False):
         h = sha256(data).hexdigest()
         assert h == file.with_name(file.name+".sha256").read_text("ascii").strip()
         manifest.append(" ".join(map(str, (*j, h))))
-    signature = sha256(("\n".join(manifest)+"\n").encode("ascii")).hexdigest()
+    body = ("\n".join(manifest)+"\n").encode("ascii")
+    signature = sha256(body).hexdigest()
+    published = ROOT / "pwv-chunks.sha256"
+    if published.exists() and published.read_bytes().replace(b"\r\n", b"\n") != body:
+        raise ValueError("recording manifest differs from published version")
     if show:
         print("manifest", len(jobs), signature)
-        print("file station element second sha256")
-        print(*manifest, sep="\n")
+        if not published.exists():
+            published.write_bytes(body)
     return pairs, clicks, signature
 
 
@@ -238,9 +242,144 @@ def source(cache):
     provenance(cache, show=True)
 
 
+def clip_at(cache, name, s, t):
+    from pwv_fetch import path
+    start, end = t - 1000, t + 2000
+    channels = []
+    for ch in CHANNELS:
+        chunks = [np.fromfile(path(cache, name, s, ch, k), dtype="<f4")
+                  for k in range(start//FS, (end-1)//FS + 1)]
+        channels.append(np.concatenate(chunks)[start % FS:start % FS + 3000])
+    a = np.asarray(channels)
+    assert a.shape == (4, 3000) and np.isfinite(a).all()
+    return a
+
+
+def measure(clip, shift):
+    from scipy.signal import butter, sosfilt
+    from numpy.lib.stride_tricks import sliding_window_view
+    bank = butter(4, [3000, 20000], fs=FS, btype="bandpass", output="sos")
+    x = sosfilt(bank, clip.astype(float))
+    t = 1000 + shift
+    a = sliding_window_view(x[0]**2, 30)
+    power = np.sqrt(np.mean(a, axis=-1))
+    peak = t - 100 + int(power[t-115:t+86].argmax())
+    noise = np.median(power[t-815:t-314])
+    strong = noise > 0 and power[peak-15] >= 3.5 * noise
+    ref = x[0, peak-120:peak+120]
+    samples = sliding_window_view(x[1:, peak-152:peak+152], 240, axis=1)
+    dots = samples @ ref
+    best = dots.argmax(axis=1)
+    ix = np.arange(3), best
+    scales = np.linalg.norm(ref) * np.linalg.norm(samples[ix], axis=1)
+    passes = (scales > 0) & (dots[ix] >= .6*scales)
+    lags = (0, *(int(k)-32 for k in best))
+    radius = np.linalg.norm(np.array(lags) - np.mean(lags))
+    held = strong and passes[0] and passes[1]
+    full = held and passes[2] and 16 <= radius <= 22
+    return bool(held), bool(full), peak, lags
+
+
+def distance(left, right):
+    if not (left[1] and right[1]):
+        return None
+    delta = np.subtract(left[3], right[3])
+    # Four times the squared norm is integer, including the boundary at 8.
+    return int(4*(delta @ delta) - delta.sum()**2)
+
+
+def record(kind, pair, picked):
+    x, y, z = picked
+    direct = distance(x[0], y[0])
+    ordinary = distance(x[0], z[0])
+    return dict(kind=kind, date=pair.date, held=x[0][0] and y[0][0],
+                shifted=x[1][0] and y[1][0], direct=direct, ordinary=ordinary,
+                direction=direct is not None, far=direct is not None and direct > 256,
+                matched=direct is not None and ordinary is not None,
+                control=ordinary is not None and ordinary > 256)
+
+
+def stats(data, label, test=False):
+    n = len(data)
+    matched = [r for r in data if r["matched"]]
+    m = len(matched)
+    a, b, full, far = [sum(r[k] for r in data) for k in ("held", "shifted", "direction", "far")]
+    u, v = [sum(r[k] for r in matched) for k in ("far", "control")]
+    print(f"{label} n={n} bothABC={a} shifted={b} bothDirections={full} "
+          f"far={far} matched={m} targetFar={u} ordinaryFar={v}")
+    if not test:
+        return
+    days = sorted({r["date"] for r in data})
+    dates_m = {r["date"] for r in matched}
+    delta = []
+    for d in days:
+        others = [r for r in matched if r["date"] != d]
+        diff = sum(int(r["far"]) - int(r["control"]) for r in others)
+        delta.append(diff)
+        print("  omit", d, "net far count / remaining triples", diff, len(others))
+    gates = [n >= 12 and len(days) >= 3, 2*a >= n and 4*(a-b) >= n,
+             m >= 10 and len(dates_m) >= 3, m > 0 and 4*(u-v) >= m,
+             bool(delta) and min(delta) > 0]
+    print("coverage, sound, matched coverage, distance advantage, omissions", *gates)
+    print("within interleaving test", "pass" if all(gates) else "not met")
+
+
+def waves(cache):
+    import pwv_verify
+    pairs, clicks, signature = provenance(cache)
+    print("verified manifest", signature)
+    measurements, counts, lines = {}, [], []
+    for kind, p in pairs:
+        picked = []
+        for i in markers(p):
+            pos = position(clicks, i, p.station)
+            if pos not in measurements:
+                raw = clip_at(cache, *pos)
+                outcomes = [measure(raw, shift) for shift in (0, 1100)]
+                for shift, value in zip((0, 1100), outcomes):
+                    assert value == pwv_verify.measure(raw, shift), (i, shift)
+                measurements[pos] = outcomes
+            picked.append(measurements[pos])
+        if len(picked) == 2:
+            picked.append([(False, False, None, None)]*2)
+        row = record(kind, p, picked)
+        counts.append(row)
+        flags = ["".join(str(int(a[k][j])) for a in picked)
+                 for k, j in ((0, 0), (1, 0), (0, 1))]
+        lines.append((kind, p.first, p.second, *flags, row["direct"], row["ordinary"]))
+    print("independently reproduced all flags, peak indices and lags for",
+          2*len(measurements), "nominal or shifted probes")
+    for kind in ("within", "cross"):
+        group = [r for r in counts if r["kind"] == kind]
+        stats(group, kind, test=kind == "within")
+        for d in sorted({r["date"] for r in group}):
+            stats([r for r in group if r["date"] == d], "  " + d)
+    print("kind first second ABC shiftedABC direction target_4d2 ordinary_4d2")
+    print("Flags in anchor, second, ordinary order. Missing distances are None.")
+    for line in lines:
+        print(*line)
+
+
+def fixtures(cache):
+    import io
+    import h5py
+    import pwv_fetch
+    import pwv_verify
+    pwv_verify._test()
+    pwv_verify._test(measure)
+    data = np.random.default_rng(1469).standard_normal(FS).astype("<f4")
+    with h5py.File(io.BytesIO(), "w") as h:
+        ds = h.create_dataset("audio", data=data, chunks=(FS,), shuffle=True,
+                              compression="gzip", compression_opts=1, fletcher32=True)
+        ds.flush()
+        mask, compressed = ds.id.read_direct_chunk((0,))
+    assert mask == 0 and pwv_fetch._decode(compressed) == data.tobytes()
+    print("HDF5 round trip passed")
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=("timing", "sample", "download", "source", "waves"))
+    parser.add_argument("mode", choices=("timing", "sample", "download", "source", "waves", "fixtures"))
     parser.add_argument("--cache", type=Path, default=Path("audio-cache"))
     args = parser.parse_args()
     globals()[args.mode](args.cache)

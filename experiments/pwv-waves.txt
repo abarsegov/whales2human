@@ -1,0 +1,66 @@
+verified manifest 30b1030e0ca6303be9514654d823a66d9c5409744556e59620aecc3ab26e79ba
+independently reproduced all flags, peak indices and lags for 284 nominal or shifted probes
+within n=24 bothABC=11 shifted=0 bothDirections=11 far=1 matched=9 targetFar=1 ordinaryFar=0
+  omit 2023-12-24 net far count / remaining triples 1 8
+  omit 2023-12-29 net far count / remaining triples 0 5
+  omit 2024-01-04 net far count / remaining triples 1 5
+coverage, sound, matched coverage, distance advantage, omissions True False False False False
+within interleaving test not met
+  2023-12-24 n=8 bothABC=3 shifted=0 bothDirections=3 far=0 matched=1 targetFar=0 ordinaryFar=0
+  2023-12-29 n=8 bothABC=4 shifted=0 bothDirections=4 far=1 matched=4 targetFar=1 ordinaryFar=0
+  2024-01-04 n=8 bothABC=4 shifted=0 bothDirections=4 far=0 matched=4 targetFar=0 ordinaryFar=0
+cross n=24 bothABC=18 shifted=0 bothDirections=17 far=5 matched=16 targetFar=4 ordinaryFar=0
+  2023-12-24 n=6 bothABC=4 shifted=0 bothDirections=4 far=0 matched=4 targetFar=0 ordinaryFar=0
+  2023-12-29 n=6 bothABC=3 shifted=0 bothDirections=3 far=2 matched=3 targetFar=2 ordinaryFar=0
+  2024-01-04 n=6 bothABC=6 shifted=0 bothDirections=6 far=0 matched=6 targetFar=0 ordinaryFar=0
+  2024-01-11 n=6 bothABC=5 shifted=0 bothDirections=4 far=3 matched=3 targetFar=2 ordinaryFar=0
+kind first second ABC shiftedABC direction target_4d2 ordinary_4d2
+Flags in anchor, second, ordinary order. Missing distances are None.
+within 980 981 110 000 110 3 None
+within 6248 6249 111 001 111 3 0
+within 9461 9462 001 000 001 None None
+within 2541 2542 011 000 011 None None
+within 7335 7336 101 000 101 None 3
+within 9431 9432 101 000 101 None 1939
+within 2559 2560 110 000 110 3 None
+within 8133 8134 111 000 111 379 11
+within 8768 8769 111 000 111 11 4
+within 3555 3556 010 000 010 None None
+within 7759 7760 101 000 101 None 3
+within 8764 8765 111 000 111 3 3
+within 991 992 100 000 100 None None
+within 5840 5841 011 000 011 None None
+within 8795 8796 111 000 111 8 3
+within 2517 2518 101 000 101 None 3
+within 4426 4427 111 000 111 0 11
+within 8775 8776 111 000 111 4 4
+within 2533 2534 011 000 011 None None
+within 4444 4445 111 000 111 0 11
+within 8736 8737 100 000 100 None None
+within 1476 1477 111 001 111 27 11
+within 6229 6230 001 101 001 None None
+within 9469 9470 000 000 000 None None
+cross 3235 3123 111 000 111 179 0
+cross 8338 8008 101 000 101 None 0
+cross 9840 10092 111 010 111 164 0
+cross 10567 10603 111 000 111 4500 3
+cross 2901 2798 011 000 011 None None
+cross 7748 7491 111 000 111 3275 0
+cross 9746 10039 111 000 111 203 8
+cross 10473 10649 111 000 111 144 8
+cross 603 1171 011 010 011 None None
+cross 6053 5955 111 000 111 5227 3
+cross 10002 10040 111 000 111 75 4
+cross 10663 10482 110 001 100 None None
+cross 4144 4281 111 000 111 219 43
+cross 6416 6555 101 000 101 None 0
+cross 9745 10037 111 000 111 203 8
+cross 10661 10481 110 000 110 4084 None
+cross 2927 2774 111 000 111 84 4
+cross 4654 4525 111 000 111 12 3
+cross 10041 10003 111 000 111 104 3
+cross 10654 10476 100 000 100 None None
+cross 2896 2791 111 010 111 168 4
+cross 4813 4711 010 000 010 None None
+cross 10252 10295 111 000 111 35 4
+cross 10606 10573 111 000 111 5396 3
