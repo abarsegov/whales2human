@@ -1,0 +1,37 @@
+# Peleng · S72 · An exact frame return and a controlled carrier rotation
+
+27 December 2026 UTC · Synthetic development · Before collection
+
+[S71](https://github.com/abarsegov/whales2human/blob/68223804b1bf9139d477c4d650f75f593981a909/experiments/wham-units/s71-status.md) found weak preservation of event similarities even three converted samples from a full frame return. Does an exact return restore similarity? Can the carrier phase of the pulse bands explain the difference? These questions concern measurement stability within recordings. The S70 cross-recording claims stay closed.
+
+## Signal and translations
+
+Keep the [S71 source](https://github.com/abarsegov/whales2human/blob/714a170459635c492f1c1aa11d9158daaf56d4a5/experiments/wham-units/s71_source.py) with fresh PCG64 seeds [26122772, draw, stream], 24 study draws and engineering draw 24 excluded. X reverses the early and late inner versus outer band pairs. Rank uses 30 graded delays. Flat fixes the delays while carrier phases vary from pulse to pulse. Noise matches recording energy before placement. Render Ref for acoustic calibration only. Retain two independent schedules, backgrounds and phase patterns per draw. Shorten the inter-pulse spacing to discrete uniform 2,850–3,250 native samples inclusive. Keep the first pulse between samples 35,000 and 36,500. This leaves all 30 complete impulses inside the common translated region.
+
+Each unit k is 160 native samples or 441 converted samples. Place source indices [28800,132800) at [4800,108800) + 160k in the ten-second native input with the S71 320-sample taper. Keep S71 layout L fixed, with packets at [320,2720) and [157120,159520). Use four primary positions, each paired with k+27. For the unmodified source the eight inputs are permutations of the same values.
+
+| Position | k | Shift in converted samples | Matched steps of 768 | Residual |
+| --- | ---: | ---: | ---: | ---: |
+| Start | 0 | 0 | 0 | 0 |
+| Exact | 256 | 112896 | 147 | 0 |
+| Minus | 101 | 44541 | 58 | −3 |
+| Plus | 155 | 68355 | 89 | +3 |
+
+The two zero-residual views are farthest apart. Each intermediate position is 101 units from one endpoint and 155 from the other. Match to both endpoints. Partners add 11,907 samples or 16 steps minus 381 samples. Each paired comparison therefore has the same relative residual as its first member. Define m(k) as nearest(441k/768) rounding half up. Keep 459 frames starting at min(96,14+m(k)). This includes the whole tapered interior and excludes the fixed edge packets from the detection interval. It changes the lengths of the surrounding gaps in the detection windows. The nominal origin is 24000−160k native samples. Use the original frozen model, exact rational clocks and actual codec input checks.
+
+## Carrier intervention and lock
+
+For each of X, Rank and Flat, at each intermediate position make two more variants. In one multiply the positive coefficients of each isolated pulse band by exp(+2πi f r / 44100), where f is its center in Hz (3000,4000,5000,6000), and r is the base residual (−3 or +3). Use conjugates for negative frequencies. A delay r shifts the phase at a fixed frame by −2π f r / 44100, so this is the compensating direction. In the other variant use the opposite rotation. Use the same r in the staggered partner. The source noise, pulse timing, delay envelopes, per-pulse magnitudes and norm, fixed edges and source amplitudes stay fixed. This cannot rotate background, translate the envelopes or undo positional context. Verify each analytic band envelope, complex phase factor and power before interpreting. No duplicate rotations for Noise.
+
+Use S71 features H (WhAM block 10, own peaks), D (codec at those peaks), J and K (same features at acoustic peaks), U (four-band centroids), B (broad-band contrast), and T (preceding intervals). Keep the S71 pairing rule, no pooling. Each anonymous pair provides normalized Gram matrices without supplied counts, times, cross-pair links or labels. Save the raw 32-dimensional codec embeddings for the frame check. Use draw 24 streams 72 and 73 for anonymous row and pair order. Lock all 9,408 pair readouts before source scoring. No direction, layer, rank or threshold search.
+
+## Registered comparisons
+
+Use the S71 off-diagonal additive correction and normalized inner product. Require complete ordered detection within 35 ms, with no extras, in every crop used in a comparison. Invalid views fail their corresponding test. Do not drop draws. Let E be similarity between Start and Exact. For each of Minus and Plus let P, C and O be the mean similarity to both endpoints for plain, compensated and opposite rotations. Compare each sign separately. The two synthetic recordings must both meet every criterion in the same draw. Use 24 draws as the denominator for every claim. Report coverage and medians of complete draw means.
+
+1. **Acoustic control.** Require at least 20/24 draws on X and Rank each with U E, both P, both C and both O ≥0.99. On Flat require U E and both plain P ≥0.99. Do not impose a rotational invariance requirement on U Flat because it contains little between-event delay variance. Require zero usable U matrices on Noise. Report noise peaks and availability for every arm.
+2. **Exact return.** Require E ≥0.90 and E−P ≥0.10 at both signs. Require the control and ≥20/24 H draws separately on X and Flat. Require the corresponding D gates as well for a shared result. The exact return has the longest displacement. This tests a specific grid relation without an assumption that short shifts preserve the representation.
+3. **Carrier compensation.** Require C−P ≥0.05 and C−O ≥0.05 for both signs in both recordings, in addition to exact return on the same draws. Require ≥20/24 H draws separately on X and Flat plus the control. Require the same D gates for a shared effect. Separately count restoration to within 0.05 of E on those passing draws. Stop each failing claim. Rank, alternative peaks and remaining readouts stay descriptive.
+4. **Before event detection.** For each pair member compare the 352 codec rows with absolute frame indices j+m(k) for j=32 through 383. Record exact equality of all 32 float32 components. Require at least 95% equal rows at the exact return for both members and both recordings in ≥20/24 draws separately on X and Flat. Also report the same fraction for the near placements relative to both endpoints and for Noise at exact return. This is an independent check of translation stability upstream of the event readout, without any detection or matching of peaks. It does not credit an event claim.
+
+Budget 2,688 study inputs plus four technical inputs, 70 GPU minutes, 90 CPU minutes for verification and 1,300 MiB including archive, checkpoints and extraction. Check 41,746 prior native fingerprints, 312 prior schedules, 48 new schedules, independent synthesis and spectral rotation, matched layouts at both rates, clocks, batch independence, 24 checkpoints, all input hashes, embeddings, scores and gates. Require exact native value permutations within each rotation family and at most one final float32 step with absolute error ≤10⁻⁷ in converted layouts. Freeze plan and code before collection. Stop on integrity or budget failure. No retry on weak results. W2, W v1.0 and previous stops stand. No training, field material or external evaluation. Any field claim requires an independent closed test through the coordinator.
