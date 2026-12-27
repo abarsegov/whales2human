@@ -1,0 +1,11 @@
+crg_verify: synthetic fixtures passed
+numpy 2.5.5 sklearn 1.10.0
+rate original true/strange -1.3% (-5.3 to +2.6, 99%: -6.9 to +3.7), 854 forecasts, 28 days gain_pp -1.26233 flag False
+rate original earlier/strange -1.8% (-6.6 to +3.4, 99%: -8.3 to +5.8), 680 forecasts, 23 days gain_pp -1.80173 flag False
+rate original true/earlier +0.8% (-6.6 to +6.8, 99%: -9.3 to +9.1), 680 forecasts, 23 days gain_pp +0.80800 flag False
+rate exact true/strange -3.1% (-6.8 to -0.4, 99%: -8.0 to +0.6), 824 forecasts, 30 days gain_pp -3.13684 flag True
+rate exact earlier/strange -7.4% (-13.0 to -2.8, 99%: -15.6 to -1.5), 658 forecasts, 25 days gain_pp -7.39432 flag True
+rate exact true/earlier +3.5% (-0.6 to +8.0, 99%: -1.6 to +9.8), 658 forecasts, 25 days gain_pp +3.52729 flag True
+rate fixed true/strange -1.3% (-5.3 to +2.6, 99%: -6.9 to +3.7), 854 forecasts, 28 days gain_pp -1.26233 flag False
+rate fixed earlier/strange -1.8% (-5.4 to +2.8, 99%: -6.8 to +4.6), 687 forecasts, 24 days gain_pp -1.84186 flag False
+rate fixed true/earlier +1.8% (-2.5 to +4.9, 99%: -4.1 to +5.7), 687 forecasts, 24 days gain_pp +1.79318 flag True

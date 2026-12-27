@@ -1,0 +1,11 @@
+crg_verify: synthetic fixtures passed
+numpy 2.5.5 sklearn 1.10.0
+depth original true/strange -0.1% (-0.3 to +0.1, 99%: -0.4 to +0.2), 808 forecasts, 27 days gain_pp -0.06924 flag False
+depth original earlier/strange -0.0% (-0.2 to +0.2, 99%: -0.3 to +0.3), 638 forecasts, 23 days gain_pp -0.01836 flag False
+depth original true/earlier -0.1% (-0.4 to +0.1, 99%: -0.5 to +0.2), 638 forecasts, 23 days gain_pp -0.08554 flag False
+depth exact true/strange -0.1% (-0.4 to +0.1, 99%: -0.5 to +0.2), 784 forecasts, 29 days gain_pp -0.12256 flag False
+depth exact earlier/strange -0.2% (-0.4 to +0.0, 99%: -0.5 to +0.1), 621 forecasts, 25 days gain_pp -0.15128 flag False
+depth exact true/earlier +0.0% (-0.2 to +0.3, 99%: -0.3 to +0.5), 621 forecasts, 25 days gain_pp +0.02287 flag False
+depth fixed true/strange -0.1% (-0.3 to +0.1, 99%: -0.4 to +0.2), 808 forecasts, 27 days gain_pp -0.06924 flag False
+depth fixed earlier/strange -0.0% (-0.2 to +0.1, 99%: -0.3 to +0.2), 644 forecasts, 24 days gain_pp -0.01407 flag False
+depth fixed true/earlier -0.1% (-0.3 to +0.2, 99%: -0.4 to +0.2), 644 forecasts, 24 days gain_pp -0.07382 flag False
