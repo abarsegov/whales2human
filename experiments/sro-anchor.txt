@@ -1,0 +1,12 @@
+2023 475/559 retained. joint 0.242362277 0.094333389 recent 0.285818459
+season 2022
+  series n=271 starts_before_last=271 ends_before_closure=271 min_lead_s=7.335
+  listeners n=591 starts_before_last=591 ends_before_closure=591 min_lead_s=7.335
+season 2024
+  series n=178 starts_before_last=178 ends_before_closure=178 min_lead_s=6.675
+  listeners n=456 starts_before_last=456 ends_before_closure=456 min_lead_s=6.675
+T-3946 kept (none 48, no disjoint controls 93)
+  series n=374 starts_before_last=374 ends_before_closure=374 min_lead_s=6.675
+  listeners n=906 starts_before_last=906 ends_before_closure=906 min_lead_s=6.675
+weeks 53 joint and recent percent -5.31018930 -5.59675129
+Nine SHA-256 checks and independent control windows, residuals and fits agree.

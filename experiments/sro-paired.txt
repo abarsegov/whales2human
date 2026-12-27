@@ -1,0 +1,18 @@
+2022 old_none=33 old_unpaired=49 unmatched=498 new_none=0 new_unpaired=0 paired=11
+  paired series=4 weeks=4 earlier=0 later=0 changed_y=0 loud_low=11
+2024 old_none=15 old_unpaired=44 unmatched=394 new_none=0 new_unpaired=0 paired=3
+  paired series=2 weeks=2 earlier=0 later=0 changed_y=0 loud_low=3
+Paired coverage 14/906, 6 weeks.
+2022 observed, joint expected, recent expected
+  estimated 149 90.510456 91.084659 percent 64.621864 63.584079
+  second 149 90.510456 91.084659 percent 64.621864 63.584079
+  change (pp) joint +0.000000 recent +0.000000
+2024 observed, joint expected, recent expected
+  estimated 66 8.112521 8.890866 percent 713.557255 642.334887
+  second 66 8.112521 8.890866 percent 713.557255 642.334887
+  change (pp) joint +0.000000 recent +0.000000
+pooled observed, joint expected, recent expected
+  estimated 215 98.622977 99.975525 percent 118.001938 115.052634
+  second 215 98.622977 99.975525 percent 118.001938 115.052634
+  change (pp) joint +0.000000 recent +0.000000
+Coverage gate failed. Descriptive only. No small/material decision or interval.
