@@ -1,0 +1,30 @@
+M kept added lost changed_mean 2103 76 0 301
+  float 2103 186 [255, 171, 123] gain and interval +2.399905 +0.404141 +4.405551
+  seconds 2179 191 [265, 174, 131] gain and interval +2.766708 +0.710011 +4.786137
+  material False
+D kept added lost changed_mean 2337 120 0 304
+  float 2337 176 [242, 233, 132] gain and interval +0.547911 -0.316176 +1.452189
+  seconds 2457 180 [251, 247, 143] gain and interval +0.473429 -0.339036 +1.293901
+  material False
+MD kept added lost changed_mean 972 66 0 185
+exact_joint minutes 1038 recorder-days 93 recordings [122, 72, 46]
+  M vs O +3.039332 +0.275641 +6.075615 by_season +3.8233 +3.6614 +0.2956 drop_days +2.5934 +3.7246
+  D vs O -0.065271 -0.667631 +0.521390 by_season -0.1835 +0.1376 -0.0863 drop_days -0.1855 +0.1002
+  MD vs O +2.803892 -0.047182 +5.913198 by_season +3.5575 +3.3339 +0.2660 drop_days +2.3345 +3.5235
+  MD vs M -0.235440 -0.675499 +0.233358 by_season -0.2658 -0.3274 -0.0296 drop_days -0.3534 -0.1478
+  M vs D +3.104604 +0.315475 +6.155876 by_season +4.0068 +3.5238 +0.3819 drop_days +2.7522 +3.8210
+  contrast_gate True
+exact_common_earlier_recording minutes 682 recorder-days 55 recordings [84, 37, 21]
+  M vs O +6.335678 +2.822646 +10.707615 by_season +6.9071 +4.6394 +7.0121 drop_days +5.3214 +6.9114
+  D vs O -0.853728 -1.809774 -0.029231 by_season -0.4753 -2.2757 -0.0392 drop_days -1.0220 -0.4887
+  MD vs O +6.565705 +2.948861 +10.740318 by_season +7.1539 +4.8305 +7.2487 drop_days +5.5864 +7.1393
+  MD vs M +0.230027 -0.541163 +0.849119 by_season +0.2468 +0.1911 +0.2367 drop_days +0.0542 +0.3605
+  M vs D +7.189407 +3.487768 +11.762463 by_season +7.3824 +6.9151 +7.0512 drop_days +6.0634 +7.8457
+  contrast_gate True
+exact_prefix minutes 453 recorder-days 67 recordings [76, 37, 26]
+  M vs O +1.746681 -0.746447 +4.083085 by_season +1.3632 +4.9221 +0.3173 drop_days +1.3303 +2.3607
+  D vs O -0.488130 -1.107558 +0.021167 by_season -0.8662 -0.1525 +0.0183 drop_days -0.5624 -0.3489
+  MD vs O +1.151665 -1.539056 +3.574244 by_season +0.8663 +4.7135 -0.7336 drop_days +0.7267 +1.9300
+  MD vs M -0.595017 -1.156115 -0.158454 by_season -0.4969 -0.2086 -1.0509 drop_days -0.6630 -0.3993
+  M vs D +2.234812 -0.364835 +4.648520 by_season +2.2294 +5.0746 +0.2990 drop_days +1.6906 +2.8850
+  contrast_gate False

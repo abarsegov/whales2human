@@ -1,0 +1,14 @@
+seconds float_in exact_in file_pairs track_pairs
+1199 - - 0 0
+1200 False True 532 1258
+1200 True True 1295 3126
+1201 - - 0 0
+5399 - - 0 0
+5400 - - 0 0
+5401 - - 0 0
+float files tracks 5236 12910
+integer files tracks 5768 14168
+changed files tracks 532 1258
+2022 exactly 1200 s files and omitted 719 183
+2023 exactly 1200 s files and omitted 680 165
+2024 exactly 1200 s files and omitted 428 184

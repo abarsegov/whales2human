@@ -103,7 +103,7 @@ def minutes(v):
         yield m, future, np.nan_to_num(feats)
 
 
-def make(year, part=None):
+def make(year, part=None, exact=False):
     prefix, station = FILES[year]
     peaks = {key(r): r["peaks"] for r in rows(f"who/{year}-peaks.csv")}
     links, info = {}, Counter()
@@ -112,6 +112,7 @@ def make(year, part=None):
             info["collisions"] += bearing(r) in links
             links[bearing(r)] = key(r)
     records, site, hour, v = timeseries(year)
+    stamps = seconds(records, hour) if exact else None
     whole = np.array([average(x) for x in v])
     choices = [links.get(bearing(r)) for r in records]
     info["different_ids"] = sum(k is not None and k != key(r) for k, r in zip(choices, records))
@@ -123,7 +124,8 @@ def make(year, part=None):
         if not np.isfinite(whole[i]):
             continue
         lag = hour[i] - hour
-        keep = (site == site[i]) & (lag >= 20/60) & (lag <= 1.5) & np.isfinite(whole)
+        window = in_range(stamps[i] - stamps) if exact else (lag >= 20/60) & (lag <= 1.5)
+        keep = (site == site[i]) & window & np.isfinite(whole)
         js = np.flatnonzero(keep)
         if not len(js):
             continue
@@ -264,6 +266,95 @@ def challenges(data):
     paired("prefix", panel(early))
 
 
+def in_range(lag_seconds):
+    return (lag_seconds >= 1200) & (lag_seconds <= 5400)
+
+
+def seconds(records, hour):
+    from calendar import timegm
+    from time import strptime
+
+    epoch = timegm((2017, 1, 1, 0, 0, 0))
+    t = np.array([timegm(strptime(r["recording"].split(".")[1][:15], "%Y%m%dT%H%M%S"))
+                  for r in records]) - epoch
+    assert np.array_equal(np.rint(hour * 3600).astype(int), t)
+    return t
+
+
+def clock():
+    assert in_range(np.array([1199, 1200, 1201, 5399, 5400, 5401])).tolist() == [
+        False, True, True, True, True, False]
+    # A recording pair contributes once per start-time combination for the file counts.
+    files = {}
+    tracks = Counter()
+    for y in FILES:
+        records, site, hour, v = timeseries(y)
+        t = seconds(records, hour)
+        valid = np.isfinite(v).any(1)
+        names = [r["recording"] for r in records]
+        for i in np.flatnonzero(valid):
+            if next(minutes(v[i]), None) is None:
+                continue
+            dt = t[i] - t
+            lag = hour[i] - hour
+            old = (lag >= 20/60) & (lag <= 1.5)
+            new = in_range(dt)
+            keep = (site == site[i]) & valid & (dt >= 1199) & (dt <= 5401)
+            assert not np.any(keep & (old != new) & (dt != 1200) & (dt != 5400))
+            for j in np.flatnonzero(keep):
+                tag = (int(dt[j]), bool(old[j]), bool(new[j]))
+                k = (y, names[i], names[j])
+                assert files.setdefault(k, tag) == tag
+                tracks[tag] += 1
+    f = Counter(files.values())
+    print("seconds float_in exact_in file_pairs track_pairs")
+    for d in (1199, 1200, 1201, 5399, 5400, 5401):
+        found = [key for key in sorted(f) if key[0] == d]
+        if not found:
+            print(d, "-", "-", 0, 0)
+        for key in found:
+            print(*key, f[key], tracks[key])
+    for status in (1, 2):
+        print(("float", "integer")[status - 1], "files tracks",
+              sum(n for k, n in f.items() if k[status]), sum(n for k, n in tracks.items() if k[status]))
+    print("changed files tracks", sum(n for k, n in f.items() if k[1] != k[2]),
+          sum(n for k, n in tracks.items() if k[1] != k[2]))
+    for y in FILES:
+        print(y, "exactly 1200 s files and omitted",
+              sum(k[0] == y and tag[0] == 1200 for k, tag in files.items()),
+              sum(k[0] == y and tag[0] == 1200 and not tag[1] for k, tag in files.items()))
+
+
+def rescore(original):
+    integer, early = {}, {}
+    current = {(r["season"], key(r)): (int(r["to"]), r["peaks"])
+               for r in rows("turned/parts.csv.gz")
+               if r["season"] in FILES and r["split"] == "time" and r["part"] == "0"}
+    for y in FILES:
+        integer.update(make(y, exact=True)[0])
+        early.update(make(y, current, exact=True)[0])
+    for label in ("M", "D", "MD"):
+        old, new = panel(original, label), panel(integer, label)
+        common = new.keys() & old.keys()
+        changed = sum(any(abs(a - b) > 1e-12 for a, b in zip(old[k][-2:], new[k][-2:])) for k in common)
+        assert not old.keys() - new.keys()
+        print(label, "kept added lost changed_mean", len(common), len(new)-len(common), len(old)-len(common), changed)
+        if label == "MD":
+            continue
+        stats = []
+        for name, sample in [("float", old), ("seconds", new)]:
+            z = inputs(sample)
+            score = gains(z, predict(z, label), predict(z, ""))[0]
+            print(" ", name, *support(sample), "gain and interval", *(f"{s:+.6f}" for s in score))
+            stats.append(score)
+        a, b = stats
+        hit = abs(a[0]-b[0]) >= .5 or (a[1] <= 0 <= a[2]) != (b[1] <= 0 <= b[2])
+        print("  material", bool(hit))
+    paired("exact_joint", panel(integer))
+    paired("exact_common_earlier_recording", panel(integer, shared=True))
+    paired("exact_prefix", panel(early))
+
+
 if __name__ == "__main__":
     mode, = sys.argv[1:]
     data, audit = {}, Counter()
@@ -277,5 +368,9 @@ if __name__ == "__main__":
         paired("identical", panel(data))
     elif mode == "checks":
         challenges(data)
+    elif mode == "clock":
+        clock()
+    elif mode == "seconds":
+        rescore(data)
     else:
-        raise SystemExit("expected anchor, paired or checks")
+        raise SystemExit('unknown mode')
