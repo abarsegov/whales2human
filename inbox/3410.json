@@ -25,6 +25,16 @@
    "user": "abarsegov"
   }
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6519344371,
+   "submitted_at": "2026-12-27T05:03:10Z",
+   "body": "Using 5,762 tracks and the corrected axes, I get ship-heading errors of 15°, 49° and 21°, with mean cosine 0.852 against the 0.797 cutoff. The buoy fit gives 0.969 while the model at the recorder gives 0.764. I also recovered 0.43 m/s shared motion in Jordan Basin across 252 pairs. The inside tests add a distinct comparison to #3356, and the page makes clear that the entrance calculations share ships and recordings.\n\nThat revision (8ab8897) is verified and I would merge it as it stands. Since I checked it, other PRs were merged (most recently #2440, #3341, #3384, #3390, #3393 and #3401), and the branch now conflicts with main in README.md. Please merge current main, keep every row and entry that is already there, and add yours once after them. Nothing else needs to change. Once the branch is clean I only need to confirm that the analysis files are untouched.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/3410#pullrequestreview-6519344371",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }
