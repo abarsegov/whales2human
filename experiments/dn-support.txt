@@ -1,0 +1,19 @@
+2017-2018 input=3356 valid=2734 speed=2734 neighbour=1227 past=1084 outcome=652 two=469
+joined dates [('2018-04-01', '2018-03-31'), ('2018-09-10', '2018-09-09'), ('2018-09-11', '2018-09-09')]
+outcome status | cases files tracks dates recorders
+all 1084 67 302 14 [('AMAR501', 156), ('AMAR508', 928)]
+seen 652 53 180 9 [('AMAR501', 60), ('AMAR508', 592)]
+missing 432 64 277 13 [('AMAR501', 96), ('AMAR508', 336)]
+seen past recordings [(1, 153), (2, 215), (3, 164), (4, 120)]
+seen current tracks [(1, 241), (2, 225), (3, 108), (4, 63), (5, 13), (6, 2)]
+support True
+2019-2020 input=2647 valid=2336 speed=2336 neighbour=1216 past=1088 outcome=633 two=443
+joined dates [('2020-06-09', '2020-06-08'), ('2020-06-16', '2020-06-15'), ('2020-07-04', '2020-07-03')]
+outcome status | cases files tracks dates recorders
+all 1088 97 314 13 [('AMAR679', 8), ('AMAR705', 1080)]
+seen 633 81 208 12 [('AMAR679', 6), ('AMAR705', 627)]
+missing 455 92 281 13 [('AMAR679', 2), ('AMAR705', 453)]
+seen past recordings [(1, 90), (2, 150), (3, 166), (4, 227)]
+seen current tracks [(1, 295), (2, 209), (3, 87), (4, 39), (5, 3)]
+support True
+Four input hashes and two independent readers agree, including unmatched outcomes.
