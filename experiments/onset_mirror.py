@@ -131,3 +131,128 @@ def support():
 
 if __name__ == "__main__" and sys.argv[1] == "support":
     support()
+
+
+def panels(audit=False):
+    marks = inventory(audit)
+    extra, flags = otv.load(ROOT, DATA)
+    d, tags = otv.panel(extra)
+    master = ome.load(ROOT, DATA)
+    held = np.isin(master.day, master.dates)
+    assert len(master.day) == 500 and held.sum() == 475
+    for label, table in [("original", transfer.subset(master, held)), ("extra", d)]:
+        rows = marks[label]
+        np.testing.assert_array_equal([r.day for r in rows], table.day)
+        np.testing.assert_array_equal([r.past for r in rows], table.lag)
+        np.testing.assert_array_equal([r.rate for r in rows], table.rate)
+        if label == "extra":
+            assert [(r.tag, r.tick) for r in rows] == [(r.tag, r.tick) for r in extra]
+        matched = np.array([bool(r.future) for r in rows])
+        alt = np.array([r.future or r.past for r in rows])
+        yield label, master, table, matched, alt, flags if label == "extra" else None
+
+
+def predict(train, x, y, w, test):
+    beta = transfer.coefficients(x, y, w)
+    estimate = transfer.apply(test, beta)
+    ref = fc.predict(x, y, w, test)
+    assert len(train.day) == len(x)
+    np.testing.assert_allclose(ref, estimate, rtol=0, atol=1e-9)
+    return estimate
+
+
+def forecast(master, d, alt, sensor, plant=False):
+    study = prior.Study(master)
+    y = transfer.target(d, sensor, plant)
+    guesses = np.zeros((len(y), 5, 3), dtype=complex)
+    coverage = np.zeros(len(y), int)
+    for mask, original, w, median in study.folds:
+        date = master.day[original][0]
+        ids = d.day == date
+        if not ids.any():
+            continue
+        tr = transfer.subset(master, mask)
+        te = transfer.subset(d, ids)
+        assert tr.day.max() < date and set(tr.group).isdisjoint(te.group)
+        coverage[ids] += 1
+        # Typical delays are computed with training weights only.
+        seconds, _ = prior.medians(master, mask, w)
+        med = np.array([[math.floor(x*F(float(rate))+F(1, 2)) for x in seconds] for rate in te.rate])
+        inputs = transfer.features(tr, sensor, median[mask])[:3]
+        trial = transfer.features(te, sensor, med)[:3]
+        control = transfer.features(te, sensor, med, alt[ids])[2]
+        response = transfer.target(tr, sensor, plant)
+        for col, (a, b) in enumerate(zip(inputs, trial), 1):
+            guesses[ids, col] = predict(tr, a, response, w, b)
+        guesses[ids, 4] = predict(tr, inputs[2], response, w, control)
+    assert (coverage == 1).all()
+    return guesses, y
+
+
+def loss(guess, y):
+    return np.sum(abs(guess-y[:, None, :])**2, axis=-1)
+
+
+def average(d, errors, k):
+    assert k.any()
+    return fc.weights(d.day[k], d.group[k]) @ errors[k]
+
+
+def gain(row):
+    return 100*(1-row[3]/row[4])
+
+
+def typical(row):
+    return 100*(1-row[3]/row[2])
+
+
+EXPECTED = {
+    ("original", 0): [1., 1.0135843, 1.0231426, .9545845],
+    ("original", 1): [1., 1.0014361, 1.0212248, .9613118],
+    ("extra", 0): [1., .9300996, .9029112, .8530365],
+    ("extra", 1): [1., 1.0345992, 1.0924781, 1.0069199],
+}
+
+
+def report():
+    print("panel sensor selection n zero recent median true mirror vs_median% vs_mirror% win loss tie")
+    for label, master, d, keep, alt, _ in panels():
+        for s, axis in enumerate("AM"):
+            pred, y = forecast(master, d, alt, s)
+            err = loss(pred, y)
+            all_rows = np.ones(len(keep), bool)
+            full = average(d, err, all_rows)
+            np.testing.assert_allclose(full[:4], EXPECTED[label, s], rtol=0, atol=1e-7)
+            def line(name, k, equal=False, joint=True):
+                row = err[k].mean(0) if equal else average(d, err, k)
+                msg = [label, axis, name, k.sum(), *(f"{v:.7f}" for v in row[:4])]
+                if joint:
+                    gap = err[k, 4] - err[k, 3]
+                    print(*msg, f"{row[4]:.7f}", f"{typical(row):+.5f}", f"{gain(row):+.5f}",
+                          (gap > 0).sum(), (gap < 0).sum(), (gap == 0).sum())
+                else:
+                    print(*msg, "-", f"{typical(row):+.5f}", "-")
+                return row
+            line("all", all_rows, joint=False)
+            line("excluded", ~keep, joint=False)
+            main = line("paired", keep)
+            eq = line("equal_row", keep, True)
+            for day in np.unique(d.day[keep]):
+                line("day_"+str(day), keep & (d.day == day))
+            positives, deletions = [], []
+            for g in np.unique(d.group[keep]):
+                positives.append(gain(line("group_"+str(g), keep & (d.group == g))) > 0)
+                deletions.append(gain(line("omit_"+str(g), keep & (d.group != g))) > 0)
+            if s == 0 and label == "original":
+                ok = (gain(main) >= 1 and main[3] < min(main[:3]) and
+                      sum(positives) >= 4 and all(deletions) and gain(eq) > 0)
+            elif label == "extra":
+                ok = gain(main) > 0 and all(positives) and all(deletions)
+            else:
+                ok = gain(main) > 0
+            print(label, axis, "performance gate alone", bool(ok))
+    print("full replay and independent ridge solvers agree")
+
+
+if __name__ == "__main__" and sys.argv[1] == "score":
+    report()
