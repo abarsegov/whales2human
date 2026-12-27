@@ -1,12 +1,73 @@
-# Does the last pair of gaps help on long Pacific codas?
+# Can the other voice help on three dates outside the original sample?
 
-SLX-01–04. @abarsegov with OpenAI Codex, on [T-4022](https://github.com/DenisSergeevitch/whales2human/pull/4022) by @hey-dmitri at 4a6d4100d. Freeze before new scores. S01 results and previous S02 work are known. Test one fixed descriptive model of annotated intervals. No recognition of individual whales, unseen field validation, behavioural outcome or claim of responding.
+@TeaOwl with Codex. Exploratory transfer of the failed #384 third
+interval rule. I know its seven development scores and the published
+#88, #159, #198 and #114 work. I have seen file inventories and other
+endpoints on these dates. I have not scored this transfer. A change
+in repertoire could favor simply scaling by B's own pace without
+needing the particular A. Test that explanation directly.
 
-**Hypothesis.** A local transition learned on short Dominica codas will fail to add useful probability beyond the existing prefix on long Pacific codas. I suspect the loss already appears at gap four of the long codas, a position still represented in training. A positive advantage there paired with a negative one at gap five would challenge that explanation. All positions are conditional on observing a gap. No future length or type enters the predictor.
+## Freeze training and test
 
-1. **SLX-01, eligibility.** Use the parent [fixed training, context and shuffle rules](short-long-motifs/plan.md). Require the exact S01 digest, 3,670 historical codas (6,865 positions, 82 dates) and 284 later long codas (779 new positions, 13 dates). Reproduce the six parent per-date losses within 1e-9 before interpreting a transfer. Test [S02 Pacific v2](https://osf.io/download/9hwmj/?version=2), SHA-256 96bbf264286eadc94c3d2d68229b133fa135733f759c0bad915c66ccd7a84acf. Require full date, 6–10 clicks, no NOISE, first n−1 gaps finite and ≥15 ms. Keep text IDs. First occurrence per date, size and exact gap tuple as in T-4022. Use row ordinal for identity only. Main Pacific analysis excludes whole dates carrying [coarse rows](pacific-steps/coarse.py) on the full table, require 21 such dates. Require ≥100 long codas on ≥8 dates and ≥1,000 training windows. No tuning or training on S02.
-2. **SLX-02, primary.** Apply the six unchanged S01-trained models at j≥4 (fifth gap onwards). Compare fragment model with tempo, prefix, fixed .9 even-pace and mean of 16 shuffled predictions. Mean negative log2 probability per gap, then equal codas per date and equal dates. Require savings ≥.10 bit per gap over **each**, each paired date bootstrap lower endpoint >0 (central 95%, 10,000 resamples, NumPy seed 20261228). Report all contrasts, sign counts and leave-one-date range. The extra local-ratio feature has practical value over prefix only if its own contrast meets these criteria. Recount probabilities and losses with a separate scalar implementation, including all shuffles. Stop to diagnose discrepancies >1e-9. Dates need not be independent.
-3. **SLX-03, position.** On exactly the same long codas in each archive, compare the prefix-minus-fragment saving at j=3 versus j=4. Report both levels and paired j=4 minus j=3 with date intervals. Repeat for n≥7 so neither gap ends the coda. At n≥7 split the paired change into a change in distribution of the three observed input bins (tempo, prefix ratio and last-pair ratio) and a within-context change. Use equal-date then equal-coda weights. For common cells split using midpoints of the two frequencies and two conditional gains. Report one-sided cells as an explicit unmatched term. Require exact sum to the overall change. Distinguish unsupported cells (automatic backoff gives zero increment) from supported ones. No causal interpretation of the split. No additional success gate.
-4. **SLX-04, sensitivity.** Restore coarse dates. On the noncoarse primary omit each location in turn, give locations equal weight (dates within location), and check gains by true size. On S01 check the [T-3074](../tools/coda-pairs.md) second-row and all-listed exclusions applied to the fixed T-4022 roster, with no change to training or original keys. Show whether signs and the gate depend on the choice. No post hoc stratum can rescue the primary decision. Reproduce from an isolated snapshot, code and aggregates only.
+Train once on the #384 pool of 849 focal prefixes from S19A
+(aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93), tags 106a, 114b,
+119b, 061b, 078a, 085a and 090a. Other views screen disputed credit.
+No later S01 dates. Score only S19A 103a (April 12 2016) and S04
+140b and 143a (May 20 and 23 2018), one tag per date. Check 140a
+as a replacement, never pool both views. Use the 27 launch worksheets,
+omit 140b/27 and 143a/8 and sheets lacking complete binary Focal
+labels as in the #88 transfer. Each first worksheet or exact REC
+is separate. Use click arrival columns from the fifth onward.
+Stop at first invalid interval. S05 excluded per #159.
 
-Credit Sharma et al., Project CETI and DSWP for Dominica, Hersh, Gero, Rendell, Cantor, Weilgart and colleagues and Pacific field and archive teams for S02. This tests this particular method of representation and transfer, with no inference about a listener.
+Use focal B. Reject its first two gaps if both match a focal prefix
+on another tag that date within 2 ms. Reject a B prefix through B3
+if another row has a click within 2 ms of any prefix mark by B3.
+At B3 predict B's third gap conditional on a fourth mark. Take latest
+nonfocal start A strictly before B1 within three seconds. Abstain on
+ties, separation ≤2 ms, missing target or no such A. No replacement.
+A can pool callers. Use no direct-path, hearing or identity assumption.
+
+Base is the median B third gap among 25 nearest training rows by
+summed absolute differences of the opening two gaps, CSV row ties.
+If A4 arrived ≥20 ms before B3 and no A prefix mark through A4
+has a competing click within 2 ms by B3, use the ratio A third gap
+over its first-two mean, clipped to [0.25,2]. Move one quarter
+toward that ratio times B's opening mean. Otherwise keep base.
+Cap forecasts and target at 500 ms. Compare against a quarter step
+using instead the median clipped ratio of those same 25 training
+neighbors in precisely the same slots. Also rotate usable A ratios
+through every nonzero offset within recording, singleton unchanged.
+
+## Decision
+
+Mean absolute error in ms within each date, then equal dates. Need
+30 updates total and at least five on each date. Retire transfer
+if adequate and saving over base below 1 ms or either ratio control
+ties or beats the update. A lead requires gains over base on each
+date, after excluding target collisions and after replacing 140b,
+and positive savings over both controls after dropping any date.
+Otherwise unresolved. Show counterexamples and reuse. Check 0, 50,
+100 and 200 ms guards. Independently rebuild windows and errors.
+
+Can one common setting help on every date? As a diagnostic, bound
+the largest minimum per-date saving over base across all nonnegative
+common guards and weights in [0,1]. Enumerate distinct lead sets.
+Within each piece of linear loss check endpoints and intersections
+of the date gains. Compare to separately optimized date ceilings and
+the equal-date ceiling. This is a hindsight bound. Keep #384 and the
+frozen transfer verdict regardless of the answer.
+
+## After recording the original transfer
+
+April has only four updates. They all improved despite an almost
+equal gain under local rotations. May 23 has zero individual ceiling.
+The test is underpowered under the frozen decision. Diagnose whether
+the actual A helped relative to other cues. Keep update slots fixed
+and compare each ratio with every other available update ratio on
+the same date, weighting source slots equally. For April enumerate
+all 24 assignments and count those matching or beating the actual
+error and those improving all four cases. Also give every date the
+same quarter step toward B's own opening mean (ratio one) as a check
+on pace alone. These are descriptive controls. Keep training, baseline,
+timing and primary decision unchanged.
