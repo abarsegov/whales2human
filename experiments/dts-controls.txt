@@ -1,0 +1,11 @@
+gain_pct observed shifted_median rank190 maximum ge_of_199
+pooled +0.020961 +0.119135 +1.075408 +1.685360 158
+date +1.568047 +2.444972 +4.804556 +7.453454 157
+tag +2.072509 +2.798356 +5.171139 +8.231827 146
+forward -1.307880 -1.362928 -0.109724 +1.180279 94
+DTS02 tag_rank forward_rank all False False False False
+amplitude median_forward_gain_pct DTS02_passes_of_100
+0.00 -1.414282 0
+0.08 -0.723872 4
+0.40 +11.536319 100
+PASS zero residuals, per-tag label counts and amplitude-zero identity
