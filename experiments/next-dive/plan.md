@@ -64,7 +64,7 @@ python3 next_dive.py score formulas.json WORK/next-dive/*/cases.csv     # once
 
 ## Added 18:09 UTC on 27 December, while the first test year is being searched
 
-Known by now: names of files, and that the search of 2022 for whales is running since 17:56 UTC. No table of clicks, no case and no pace of a test year has been made. Nothing in the rule changes.
+Known by now: names of files, and that the search of 2022 for whales is running since 17:56 UTC. No followed whale and no case of a test year has been made. The table of the search has a column with the pace of the longest rows in each five minutes. It is written to a file that I have not read, and the first version of this paragraph was wrong to say that no pace had been made. Nothing in the rule changes.
 
 - **In 2022 and most of 2023 the four hydrophones did not start their files together.** 6,093 sets of four in 2022 begin at the same millisecond and 89,874 do not. Without that the bearings are not known, so only the first are read, as in 2021. One hour in the middle of each month was looked at for the other years: together in May, November and December 2023, and in every month of 2025 and 2026 that has files.
 - So 2022 and 2023 will give few cases, and most of the test will be 2025 and 2026. The order of the years stays.
