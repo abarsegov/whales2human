@@ -1,0 +1,7 @@
+All 4905 panel rows match 94b4ed80308adaf246bb2e34522e5ed422b0b33f883cc4f3b64e408c8fc06e65
+Local panel SHA256 94b4ed80308adaf246bb2e34522e5ed422b0b33f883cc4f3b64e408c8fc06e65
+2022 daily MSE persistence 51.199629 history 31.384158 history+hit 31.436696 gains +38.702373% +38.599759%
+2024 daily MSE persistence 52.510200 history 29.898980 history+hit 29.785094 gains +43.060624% +43.277508%
+pooled daily MSE persistence 51.754955 history 30.754845 history+hit 30.736864 gains +40.576038% +40.610780%
+history gain interval [+34.856896,+45.366792] deletions [+39.865377,+41.962226] beats persistence True
+history+hit gain interval [+35.014972,+45.336875] deletions [+39.901135,+41.934663] beats persistence True
