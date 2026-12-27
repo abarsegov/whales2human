@@ -144,3 +144,90 @@ def diagnostics():
 
 if __name__ == "__main__" and sys.argv[1] == "diagnosis":
     diagnostics()
+
+
+def run_checks():
+    from di_reference import reference
+
+    a, b = panels()
+    xt, xv = matrix(a), matrix(b)
+    actual, target = [response(z, "real") for z in (a, b)]
+    u, i, _ = D.block(a)
+    v, j, _ = D.block(b)
+    w = np.array([D.block(a, t)[2] for t in (False, True)])
+    q = np.array([D.block(b, t)[2] for t in (False, True)])
+    ref = reference(a, b)
+    original = raw(a, b, "real")
+    gains = {}
+    passed = []
+    wins = []
+    for f, tag in enumerate("DF"):
+        pred, rank, fraction, _ = update(xt, xv, actual, w[f], True)
+        err = (pred-target)**2
+        print("train", tag, "rank", rank, "fraction", f"{fraction:.6f}")
+        for sw, score in enumerate("DF"):
+            code = tag+score
+            losses = err @ q[sw]
+            gains[code] = D.gain(losses)
+            print(code, "MSE", *(f"{l:.6f}" for l in losses), f"saving {gains[code]:+.6f}")
+            for method, values in (("raw", original), ("orth", gains)):
+                np.testing.assert_allclose(ref[method][code], values[code], atol=1.e-7, rtol=0)
+        own = D.fit(D.forward(a, D.OWN), actual, D.forward(b, D.OWN), w[f], True)
+        e = (own-target)**2 @ q[f]
+        versus = 100*(1-(err[1]@q[f])/e)
+        plant = update(xt, xv, response(a, "plant"), w[f], True)[0]
+        test_plant = response(b, "plant")
+        injection = D.gain((plant-test_plant)**2 @ q[f])
+        print(tag*2, f"own MSE {e:.5f} saving vs own {versus:+.6f} planted {injection:+.6f}")
+        passed.append(bool(versus > 0 and injection >= 5))
+        print("group weight H_loss new_loss contribution_pp")
+        scale = err[0]@q[f]
+        contributions = []
+        for d, name in enumerate(v):
+            k = j == d
+            mass = q[f, k].sum()
+            r = err[:, k] @ q[f, k]
+            contributions.append(100*(r[0]-r[1])/scale)
+            print(name, f"{mass:.6f}", *(f"{s:.5f}" for s in r/mass), f"{contributions[-1]:+.6f}")
+        assert np.isclose(sum(contributions), gains[tag*2])
+        wins.append(int((np.array(contributions) > 0).sum()))
+    print("independent calculations compared, all eight gains agree within 1e-7 points")
+    decompose(gains, "orthogonal")
+
+    def refit(tr, te):
+        wt, qt = w*tr[i], q*te[j]
+        wt /= wt.sum(1, keepdims=True)
+        qt /= qt.sum(1, keepdims=True)
+        values, ranks = [], []
+        for h in range(2):
+            z, r, _, _ = update(xt, xv, actual, wt[h])
+            values.append(D.gain((z-target)**2 @ qt[h]))
+            ranks.append(r)
+        return values, ranks
+
+    ones = [np.ones(len(names)) for names in (u, v)]
+    assert np.allclose(refit(*ones)[0], [gains["DD"], gains["FF"]])
+    omit = []
+    for panel, names in enumerate((u, v)):
+        for k, name in enumerate(names):
+            args = list(ones)
+            args[panel] = (np.arange(len(names)) != k).astype(float)
+            item, rank = refit(*args)
+            print(("omit_train", "omit_test")[panel], name, *(f"{p:+.5f}" for p in item), "rank", *rank)
+            omit.append(item)
+    rng = np.random.default_rng(23312097)
+    draws, ranks = np.empty((4000, 2)), np.empty((4000, 2), dtype=int)
+    for n in range(4000):
+        left, right = [np.bincount(rng.integers(len(g), size=len(g)), minlength=len(g)) for g in (u, v)]
+        draws[n], ranks[n] = refit(left, right)
+    print("rank <6 in 4000 draws D F", *(ranks < 6).sum(0), "minimum", *ranks.min(0))
+    for label, vals in zip(("DD", "FF", "FF-DD"), (draws[:, 0], draws[:, 1], draws[:, 1]-draws[:, 0])):
+        print(label, "95pct", *(f"{v:+.6f}" for v in np.percentile(vals, [2.5, 97.5])))
+    print("dates ahead DD FF total", *wins, len(v))
+    print("gates DD>=5 lower>0 majority omissions FF>0 DD_own_and_plant FF_own_and_plant",
+          bool(gains["DD"] >= 5), bool(np.percentile(draws[:, 0], 2.5) > 0),
+          wins[0] > len(v)/2, bool(np.min(np.array(omit)[:, 0]) > 0), bool(gains["FF"] > 0), *passed)
+
+
+if __name__ == "__main__" and sys.argv[1] == "checks":
+    run_checks()
