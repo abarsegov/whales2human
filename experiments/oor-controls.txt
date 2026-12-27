@@ -1,8 +1,10 @@
 steady same pair agreement, interior vector difference 1.538842
+steady agreement with 20s target -0.809017 0.654508
 swaps all_groups observed_difference as_large total 6 -0.006640076 46 64
 panel n zero recent endpoints reversed actual vs_end_pct vs_rev_pct
 artificial_A 477 0.61474429 0.63839175 0.54374521 0.46650981 0.00299787 +99.44866 +99.35738
 matched_test_by_date [(15061, 31), (15078, 2), (15085, 5), (15090, 12), (15091, 6), (15097, 7), (15100, 7), (16103, 1), (16133, 4), (16134, 2)]
+matched_training_by_date [(15061, 5), (15078, 36), (15085, 36), (15090, 36), (15091, 52), (15097, 52), (15100, 68), (16103, 75), (16133, 69), (16134, 69)]
 same_rows_A 77 1.00000000 0.95992077 1.12740255 1.16695540 1.15058347 -2.05614 +1.40296
 masked_A 77 1.00000000 1.00681844 1.08734985 1.11344457 1.14667244 -5.45570 -2.98424
 same_rows_M 77 1.00000000 0.90218379 1.03319175 1.06928644 1.08722329 -5.22958 -1.67746

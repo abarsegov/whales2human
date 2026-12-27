@@ -48,6 +48,13 @@ def steady():
     change = np.linalg.norm((z[2]+z[3]-z[4]-z[5])/2)
     assert delta < 1e-10 and change > .1
     print("steady same pair agreement, interior vector difference", f"{change:.6f}")
+    # The same illustrative clock, with a fixed future onset at 20 s.
+    target = data.harmonic(values[200+k], k, rate, True)[0]
+    actual = np.vdot((z[2]+z[3])/2, target).real
+    mirror = np.vdot((z[4]+z[5])/2, target).real
+    assert abs(actual-np.cos(6*np.pi/5)) < 1e-10
+    assert abs(mirror-(1+np.cos(18*np.pi/5))/2) < 1e-10
+    print("steady agreement with 20s target", f"{actual:.6f}", f"{mirror:.6f}")
 
 
 def report(root, folder):
@@ -82,6 +89,8 @@ def report(root, folder):
     raw = [r for r in rows if (r.day, r.tick) in keys]
     assert [(r.day, r.tick) for r in raw] == [(r.day, r.tick) for r in masked]
     print("matched_test_by_date", [(d, sum(r.day == d for r in masked)) for d in dates])
+    print("matched_training_by_date", [(d, sum(r.day < d and r.group != data.GROUP[d % 1000]
+                                               for r in masked)) for d in dates])
     for sensor, name in enumerate("AM"):
         matched = forecast.score(raw, sensor, dates)
         clean = forecast.score(masked, sensor, dates)
