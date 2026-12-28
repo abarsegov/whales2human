@@ -1,0 +1,8 @@
+published identity axis degrees 0.000000 max abs sine error 0.000000000 first ray 1.000000 1.000000
+published turn axis degrees 60.000000 max abs sine error 0.866025404 first ray 1.000000 0.500000
+published reflection axis degrees 0.000000 max abs sine error 0.000000000 first ray 0.577350 0.577350
+published random failures of 100 100 max 0.957901066
+proposed identity axis degrees 0.000000 max abs sine error 0.000000000 first ray 1.000000 1.000000
+proposed turn axis degrees 0.000000 max abs sine error 0.000000000 first ray 1.000000 1.000000
+proposed reflection axis degrees 0.000000 max abs sine error 0.000000000 first ray 0.577350 0.577350
+proposed random failures of 100 0 max 0.000000000

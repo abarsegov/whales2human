@@ -1,0 +1,35 @@
+near, far, shared 14 22 14
+near only []
+far only ['chbAMAR493', 'chbAMAR507', 'hatAMAR378', 'hatAMAR381', 'hatAMAR509', 'jaxAMAR494', 'jaxAMAR495', 'jaxAMAR504']
+site, separation deg, turn drift deg (old/new), residual (old/new), rough tilt deg (old/new)
+bleAMAR384 station labels ble/adeon_ble_amar384.1-2-3-4.16 None
+bleAMAR384 0.540717 22.161542 0.000000 0.025406 0.005611 9.762457 9.426188
+bleAMAR501 station labels ble/adeon_ble_amar501 None
+bleAMAR501 0.000000 27.809281 0.000000 0.000000 0.000000 9.940797 9.940797
+bleAMAR508 station labels ble/adeon_ble_amar508 None
+bleAMAR508 0.000000 22.820756 0.000000 0.000000 0.000000 10.251966 10.251966
+bleAMAR705 station labels ble/adeon_ble_amar705.1-2-3-4.16 None
+bleAMAR705 12.439902 27.346018 0.000000 0.376342 0.003603 19.816101 7.379038
+chbAMAR706 station labels chb/adeon_chb_amar706.1-2-3-4.16 None
+chbAMAR706 0.175269 24.881988 0.000000 0.011220 0.008879 19.874703 19.719759
+savAMAR505 station labels sav/adeon_sav_amar505 None
+savAMAR505 0.000000 22.880534 0.000000 0.000000 0.000000 4.285108 4.285108
+savAMAR509 station labels sav/adeon_sav_amar509.1-2-3-4.16 None
+savAMAR509 1.229108 25.916372 0.000000 0.050519 0.006211 10.265130 9.300646
+savAMAR510 station labels sav/adeon_sav_amar510 None
+savAMAR510 0.000000 27.487968 0.000000 0.000000 0.000000 8.822927 8.822927
+savAMAR679 station labels sav/adeon_sav_amar679.1-2-3-4.16 None
+savAMAR679 7.570560 25.163753 0.000000 0.311480 0.004383 15.630406 17.784630
+vacAMAR510 station labels vac/adeon_vac_amar510.1-2-3-4.16 None
+vacAMAR510 4.141752 45.711521 0.000000 0.112878 0.017394 6.209084 2.071250
+wilAMAR379 station labels wil/adeon_wil_amar379 None
+wilAMAR379 0.000000 17.842015 0.000000 0.000000 0.000000 15.246207 15.246207
+wilAMAR504 station labels wil/adeon_wil_amar504.1-2-3-4.16 None
+wilAMAR504 17.791116 29.691100 0.000000 0.603534 0.003320 19.592042 8.659107
+wilAMAR511 station labels wil/adeon_wil_amar511 None
+wilAMAR511 0.000000 28.171576 0.000000 0.000000 0.000000 5.938334 5.938334
+wilAMAR532 station labels wil/adeon_wil_amar532.1-2-3-4.16 None
+wilAMAR532 3.373801 26.044572 0.000000 0.109888 0.004846 15.272967 12.075894
+axis separation max 17.791116 over 1 and 5 degrees 6 3
+published drift max 45.711521 over 1 and 5 degrees 14 14
+candidate drift max 0.000000 over 1 and 5 degrees 0 0
