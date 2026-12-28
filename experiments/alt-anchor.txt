@@ -1,0 +1,6 @@
+Git pin, balanced versions, levels, backgrounds and true_clicks partition OK
+injected dB: 6 8 10 12 14 16 18 20
+all 66 3.03% 7.58% 27.27% 59.09% 89.39% 93.94% 96.97% 96.97%
+halves 66 0.00% 1.52% 5.30% 21.21% 38.64% 67.42% 77.27% 84.09%
+natural 22 0.00% 0.00% 4.55% 40.91% 63.64% 68.18% 90.91% 95.45%
+gap at 10 to 18 dB 31.3636% [25.9091%, 36.8182%]

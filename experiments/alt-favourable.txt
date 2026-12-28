@@ -1,0 +1,8 @@
+full only 84 thinning only 2 disagreeing thinnings 43 of 330
+components 59 largest 3 sources 66
+mean half 31.3636% [26.1538%, 36.8750%]
+best per source 24.8485% [20.0000%, 30.1587%]
+best per cell 24.8485% [20.0000%, 30.1587%]
+disagreement 13.0303% [10.0000%, 16.1765%]
+omit one recorder (11) 23.3962% to 26.1818%
+scalar contingency check passed, stronger gate True

@@ -1,0 +1,11 @@
+Injected 20 dB, full denominator 66 thinned 132
+Condition: the full version passed loud >= 20, 62 sources
+conditional counts in order neither / exactly one / both halves
+found: full 64 (96.970%), thinned 111 (84.091%)
+conditional 5 7 50
+loud: full 62 (93.939%), thinned 101 (76.515%)
+conditional 9 6 47
+pace and loud: full 62 (93.939%), thinned 87 (65.909%)
+conditional 15 8 39
+conditional halves missing 17 found below cut 7 passing loud but failing pace 14 retained 86
+reported 94/77 matches True
