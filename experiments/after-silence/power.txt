@@ -1,0 +1,13 @@
+# python3 after_silence.py power first-2021, 28 December 2026, before any two stops of a test year were compared
+1055 dives, stops in 100 minutes by the time in the dive: [1.8, 1.4, 0.9, 3.4]
+first ten minutes over later in the hour above 1 by the 95% interval, with 20, 40, 60, 80, 120 expected stops of listeners. Behind it the middle width of the interval, high end over low
+hours differ by 0.0 for 1.0 h, answer  0 in 100: ratios 1.04 1.05, first over later 1.00     6% (2.1)    5% (1.7)    4% (1.6)    2% (1.5)    3% (1.4)
+hours differ by 0.5 for 0.5 h, answer  0 in 100: ratios 1.15 1.06, first over later 1.08     9% (2.3)    7% (1.8)   11% (1.6)   11% (1.5)   15% (1.4)
+hours differ by 0.5 for 1.0 h, answer  0 in 100: ratios 1.14 1.09, first over later 1.04     7% (2.1)    6% (1.7)    7% (1.6)    7% (1.5)    9% (1.4)
+hours differ by 1.0 for 0.5 h, answer  0 in 100: ratios 1.53 1.19, first over later 1.29    20% (2.2)   27% (1.8)   52% (1.6)   63% (1.5)   79% (1.4)
+hours differ by 1.0 for 1.0 h, answer  0 in 100: ratios 1.55 1.35, first over later 1.15    16% (2.1)   18% (1.7)   25% (1.6)   23% (1.5)   37% (1.4)
+hours differ by 1.0 for 3.0 h, answer  0 in 100: ratios 1.56 1.44, first over later 1.09    10% (2.1)   11% (1.7)   14% (1.5)   18% (1.4)   19% (1.3)
+hours differ by 0.5 for 1.0 h, answer  5 in 100: ratios 1.33 1.11, first over later 1.20    19% (2.2)   29% (1.7)   38% (1.5)   43% (1.4)   59% (1.4)
+hours differ by 0.5 for 1.0 h, answer  8 in 100: ratios 1.46 1.13, first over later 1.29    32% (2.1)   47% (1.7)   64% (1.5)   74% (1.4)   90% (1.3)
+hours differ by 0.5 for 1.0 h, answer 12 in 100: ratios 1.57 1.20, first over later 1.31    41% (2.0)   62% (1.6)   76% (1.5)   87% (1.4)   95% (1.3)
+hours differ by 0.5 for 1.0 h, answer 16 in 100: ratios 1.66 1.18, first over later 1.41    49% (2.1)   74% (1.6)   87% (1.5)   93% (1.4)  100% (1.4)

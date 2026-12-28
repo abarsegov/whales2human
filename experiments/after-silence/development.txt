@@ -1,0 +1,24 @@
+# Development year, Barkley 2021 as first read, seen before the plan (28 December 2026)
+279 clean stops, 138 listeners in 12 runs of dates. Expected stops of listeners 23.5, by run [11.7, 4.6, 2.6, 1.2, 1.2, 0.6, 0.4, 0.3, 0.3, 0.3, 0.2, 0.2, 0.0, 0.0, 0.0, 0.0, 0.0]. Later in the hour 105.2
+THE TEST                           39 of  23.5 expected, 1.66 (1.22 to 2.77)   later  132 of 105.2 expected, 1.25 (0.91 to 1.99)   first over later 1.32 (1.01 to 2.10)   138 listeners, 17 runs of dates
+First question, a stop tells of another stop within ten minutes: held
+Second question, more so than later in the hour: held
+
+Without a vote
+without the heaviest run           26 of  11.8 expected, 2.20 (1.59 to 3.01)   later   84 of  60.1 expected, 1.40 (0.84 to 2.14)   first over later 1.57 (1.02 to 2.28)   - listeners, 16 runs of dates
+without the three heaviest         11 of   4.5 expected, 2.42 (0.90 to 3.47)   later   41 of  27.9 expected, 1.47 (1.17 to 1.64)   first over later 1.64 (0.69 to 2.37)   - listeners, 14 runs of dates
+within 5 minutes                   20 of  14.0 expected, 1.43 (0.82 to 3.28)   later   79 of  62.7 expected, 1.26 (0.88 to 2.05)   first over later 1.13 (0.78 to 1.81)   138 listeners, 17 runs of dates
+within 20 minutes                  54 of  38.4 expected, 1.41 (1.15 to 2.26)   later   83 of  70.4 expected, 1.18 (0.80 to 1.72)   first over later 1.19 (1.01 to 1.73)   138 listeners, 18 runs of dates
+later only to half an hour         39 of  23.5 expected, 1.66 (1.22 to 2.77)   later   54 of  44.5 expected, 1.21 (0.82 to 2.26)   first over later 1.36 (0.99 to 2.18)   138 listeners, 17 runs of dates
+8 to 20 degrees apart              12 of   6.9 expected, 1.75 (0.58 to 3.53)   later   28 of  29.2 expected, 0.96 (0.56 to 1.22)   first over later 1.82 (0.55 to 4.21)   41 listeners, 16 runs of dates
+20 to 45 degrees apart             12 of   6.9 expected, 1.74 (1.20 to 3.70)   later   43 of  34.0 expected, 1.26 (0.83 to 2.14)   first over later 1.38 (0.91 to 3.40)   41 listeners, 17 runs of dates
+45 to 180 degrees apart            15 of   9.8 expected, 1.54 (1.26 to 2.46)   later   61 of  42.0 expected, 1.45 (1.07 to 2.52)   first over later 1.06 (0.77 to 1.44)   56 listeners, 10 runs of dates
+begun 0 to 3 minutes apart          9 of   7.3 expected, 1.23 (0.54 to 2.46)   later    5 of   4.6 expected, 1.10 (0.00 to 1.54)   first over later 1.12 (0.47 to 2457074514.80)   45 listeners, 12 runs of dates
+begun 3 to 15 minutes apart        22 of  10.7 expected, 2.06 (1.47 to 3.36)   later   29 of  17.4 expected, 1.67 (1.08 to 2.59)   first over later 1.23 (0.92 to 1.83)   65 listeners, 16 runs of dates
+begun 15 minutes apart or more      8 of   5.5 expected, 1.45 (0.95 to 5.31)   later   98 of  83.3 expected, 1.18 (0.87 to 2.06)   first over later 1.23 (0.71 to 3.12)   28 listeners, 17 runs of dates
+first-2021                         39 of  23.5 expected, 1.66 (1.22 to 2.77)   later  132 of 105.2 expected, 1.25 (0.91 to 1.99)   first over later 1.32 (1.01 to 2.10)   138 listeners, 17 runs of dates
+
+# Beams without a whale (empty_beams.py)
+8 to 20 degrees, 24 beams. Middle number of clicks [0, 0, 0, 0]. Quiet enough 100%, 96%, 100%, 96% (10 to 5 min before, 5 to 0 before, 0 to 5 after, 5 to 10 after)
+20 to 45 degrees, 38 beams. Middle number of clicks [0, 0, 0, 0]. Quiet enough 100%, 100%, 100%, 100% (10 to 5 min before, 5 to 0 before, 0 to 5 after, 5 to 10 after)
+45 to 180 degrees, 53 beams. Middle number of clicks [0, 0, 0, 0]. Quiet enough 100%, 100%, 100%, 100% (10 to 5 min before, 5 to 0 before, 0 to 5 after, 5 to 10 after)
