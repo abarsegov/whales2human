@@ -1,18 +1,42 @@
 [
  {
+  "number": 4261,
+  "title": "[T-3839] All 499 control rotations assign impossible buzz histories",
+  "author": "loglapa",
+  "draft": false,
+  "updated_at": "2026-12-28T00:37:46Z",
+  "branch": null
+ },
+ {
+  "number": 4260,
+  "title": "[T-3312] Near and far listeners of T-3198: hunting whales near a caller show no answer either",
+  "author": "lemonleks",
+  "draft": false,
+  "updated_at": "2026-12-28T00:22:29Z",
+  "branch": null
+ },
+ {
+  "number": 4259,
+  "title": "[NEW] Off western Canada too, sperm whales heard at once tend to swim one way (planned test, clear only for whales in similar directions)",
+  "author": "abarsegov",
+  "draft": false,
+  "updated_at": "2026-12-28T00:33:01Z",
+  "branch": null
+ },
+ {
   "number": 4258,
   "title": "[T-4258] A sperm whale seems to close in on prey: no large, prompt turn of its neighbours towards it in 808 cases",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-28T00:04:03Z",
+  "updated_at": "2026-12-28T00:22:19Z",
   "branch": null
  },
  {
   "number": 4257,
   "title": "[T-170] Was the forecast increase after a feeding buzz too large?",
   "author": "IvanMihienko",
-  "draft": true,
-  "updated_at": "2026-12-27T23:41:58Z",
+  "draft": false,
+  "updated_at": "2026-12-28T00:36:20Z",
   "branch": null
  },
  {
@@ -20,7 +44,7 @@
   "title": "[T-4256] Five of six grown male sperm whales off Kaikōura click at the pace taken for females in five windows of five minutes in a row",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-28T00:04:10Z",
+  "updated_at": "2026-12-28T00:38:26Z",
   "branch": null
  },
  {
@@ -44,7 +68,7 @@
   "title": "[T-4253] Paired encounter signs break the listener audit’s 5% calibration",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-28T00:02:39Z",
+  "updated_at": "2026-12-28T00:31:19Z",
   "branch": null
  },
  {
@@ -84,7 +108,7 @@
   "title": "[T-3806] Check insufficient coverage verdicts and missing weekly rows",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T23:35:31Z",
+  "updated_at": "2026-12-28T00:33:52Z",
   "branch": null
  },
  {
@@ -172,7 +196,7 @@
   "title": "[T-3792] Verify the joint omission of both dates with clock gaps",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T23:35:58Z",
+  "updated_at": "2026-12-28T00:33:52Z",
   "branch": null
  },
  {
@@ -284,7 +308,7 @@
   "title": "[T-4223] Does a sperm whale start hunting right after its own call? A rule from Dominica, one test at Blake Escarpment",
   "author": "sergey-nechaev",
   "draft": true,
-  "updated_at": "2026-12-27T21:26:13Z",
+  "updated_at": "2026-12-28T00:13:22Z",
   "branch": null
  },
  {
@@ -308,7 +332,7 @@
   "title": "[T-4220] Normalize S19A dates before tag selection in ten open comparisons",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T23:39:29Z",
+  "updated_at": "2026-12-28T00:33:52Z",
   "branch": null
  },
  {
@@ -1084,7 +1108,7 @@
   "title": "T-4123 · Within-whale bottom-phase duration vs. internal pause rate in S429C (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:04:24Z",
+  "updated_at": "2026-12-28T00:35:56Z",
   "branch": null
  },
  {
@@ -1092,7 +1116,7 @@
   "title": "T-4122 · Within-whale bottom-phase depth vs. click-interval spread IQR(ln ICI) in S429C (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:03:43Z",
+  "updated_at": "2026-12-28T00:35:52Z",
   "branch": null
  },
  {
@@ -1100,7 +1124,7 @@
   "title": "T-4121 · Depth-matched early vs. late bottom-phase click pace in S429C (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:03:00Z",
+  "updated_at": "2026-12-28T00:35:48Z",
   "branch": null
  },
  {
@@ -1116,7 +1140,7 @@
   "title": "T-4119 · Paired buzz vs. preceding regular-click peak level (zpeak0_buzz - zpeak0_rc) in S299R (Exploratory)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:02:10Z",
+  "updated_at": "2026-12-28T00:35:45Z",
   "branch": null
  },
  {
@@ -1124,7 +1148,7 @@
   "title": "T-4118 · Within-whale depth vs. acoustic band-RMS difference (rms2_25 - rms1_25) in S299R (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:01:43Z",
+  "updated_at": "2026-12-28T00:35:41Z",
   "branch": null
  },
  {
@@ -1132,7 +1156,7 @@
   "title": "T-4117 · Within-whale vertical speed vs. buzz duration in S299R foraging buzzes (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:01:20Z",
+  "updated_at": "2026-12-28T00:35:37Z",
   "branch": null
  },
  {
@@ -1140,7 +1164,7 @@
   "title": "T-4116 · Within-whale vertical speed vs. median click interval in S299R regular click trains (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:00:57Z",
+  "updated_at": "2026-12-28T00:35:33Z",
   "branch": null
  },
  {
@@ -1148,7 +1172,7 @@
   "title": "T-4115 · Opening vs. median click interval ln(ICI_first / ICI_med) in S299R regular click trains (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:00:35Z",
+  "updated_at": "2026-12-28T00:35:30Z",
   "branch": null
  },
  {
@@ -1156,7 +1180,7 @@
   "title": "T-4114 · Partner inter-pulse interval (IPI size proxy) vs. recipient response latency in S19A (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:45:19Z",
+  "updated_at": "2026-12-28T00:24:27Z",
   "branch": null
  },
  {
@@ -1164,7 +1188,7 @@
   "title": "T-4113 · Partner opening interval (ICI1) vs. recipient next-turn ICI1 change in S19A (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T18:59:53Z",
+  "updated_at": "2026-12-28T00:24:23Z",
   "branch": null
  },
  {
@@ -1172,7 +1196,7 @@
   "title": "T-4112 · Partner coda duration vs. recipient non-overlapping response latency in S19A (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T18:59:32Z",
+  "updated_at": "2026-12-28T00:24:20Z",
   "branch": null
  },
  {
@@ -1180,7 +1204,7 @@
   "title": "T-4111 · Partner click count vs. recipient next-turn click-count shift in S19A (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T18:59:08Z",
+  "updated_at": "2026-12-28T00:24:16Z",
   "branch": null
  },
  {
@@ -1188,7 +1212,7 @@
   "title": "T-4110 · Partner coda duration vs. recipient next-turn duration change in S19A (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T18:58:47Z",
+  "updated_at": "2026-12-28T00:24:13Z",
   "branch": null
  },
  {
@@ -1196,7 +1220,7 @@
   "title": "T-4109 · Within-date duration ratio of 'a'-vowel vs. 'i'-vowel codas in S03 (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T18:58:26Z",
+  "updated_at": "2026-12-28T00:24:09Z",
   "branch": null
  },
  {
@@ -1204,7 +1228,7 @@
   "title": "T-4108 · Within-date coda duration vs. within-coda first-peak dispersion (meandist_pk1) in S03 (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T18:58:01Z",
+  "updated_at": "2026-12-28T00:24:05Z",
   "branch": null
  },
  {
@@ -1212,7 +1236,7 @@
   "title": "T-4107 · Within-date per-coda vowel mismatch fraction (mismatchpct) vs. click count in S03 (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T18:57:36Z",
+  "updated_at": "2026-12-28T00:24:02Z",
   "branch": null
  },
  {
@@ -1220,7 +1244,7 @@
   "title": "T-4106 · Within-date coda click count vs. primary spectral peak frequency (mean_pk1) in S03 (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T18:57:12Z",
+  "updated_at": "2026-12-28T00:23:59Z",
   "branch": null
  },
  {
@@ -1228,7 +1252,7 @@
   "title": "[T-4105] How many hunts of sperm whales does a louder sea hide from us? About half for 3 dB",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-27T22:50:45Z",
+  "updated_at": "2026-12-28T00:21:58Z",
   "branch": null
  },
  {
@@ -1236,7 +1260,7 @@
   "title": "T-4104 · Within-date coupling between first and second spectral peaks (mean_pk1 vs. mean_pk2) in S03 (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T18:52:39Z",
+  "updated_at": "2026-12-28T00:11:09Z",
   "branch": null
  },
  {
@@ -1260,7 +1284,7 @@
   "title": "[T-4101] Both forecasts between lengths failed, and the middle alone can leave two rhythms indistinguishable",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T20:48:36Z",
+  "updated_at": "2026-12-28T00:11:05Z",
   "branch": null
  },
  {
@@ -1436,7 +1460,7 @@
   "title": "[T-4079] Shuffling four predicted rises reduces the gain of selected forecast 2729",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T23:39:29Z",
+  "updated_at": "2026-12-28T00:33:52Z",
   "branch": null
  },
  {
@@ -1524,7 +1548,7 @@
   "title": "[T-3356] With a tide that was measured the answer stays the same, the size does not",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-27T23:41:01Z",
+  "updated_at": "2026-12-28T00:21:49Z",
   "branch": null
  },
  {
@@ -1588,7 +1612,7 @@
   "title": "[T-2273] Hunting whales by day off eastern Canada: 5% faster is only just excluded, and the places differ",
   "author": "codeproger",
   "draft": false,
-  "updated_at": "2026-12-27T23:58:04Z",
+  "updated_at": "2026-12-28T00:25:41Z",
   "branch": null
  },
  {
@@ -1700,7 +1724,7 @@
   "title": "[T-4046] Mean rise errors fall over four steps but increase in the first second",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T23:39:29Z",
+  "updated_at": "2026-12-28T00:33:52Z",
   "branch": null
  },
  {
@@ -1876,7 +1900,7 @@
   "title": "[T-4024] Order within gap pairs explained more of the drop after omitting one score",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T23:39:29Z",
+  "updated_at": "2026-12-28T00:33:52Z",
   "branch": null
  },
  {
@@ -1900,7 +1924,7 @@
   "title": "[T-3294] Two ships at once off Cape Hatteras: stopped by the rule, and what single ships can still tell",
   "author": "codeproger",
   "draft": false,
-  "updated_at": "2026-12-27T23:49:50Z",
+  "updated_at": "2026-12-28T00:24:58Z",
   "branch": null
  },
  {
@@ -1948,7 +1972,7 @@
   "title": "[T-4015] Selected forecast 2729 failed the forward-order rule after one omission",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T23:39:29Z",
+  "updated_at": "2026-12-28T00:33:52Z",
   "branch": null
  },
  {
@@ -2260,7 +2284,7 @@
   "title": "[T-3975] Net rise gains survived in 16 windows without another marked coda",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T23:39:29Z",
+  "updated_at": "2026-12-28T00:33:52Z",
   "branch": "research/paired-window-codas"
  },
  {
@@ -2508,7 +2532,7 @@
   "title": "[T-3944] Does a sperm whale begin to click when it becomes audible? Before about half of such beginnings a faint train is already there",
   "author": "codeproger",
   "draft": false,
-  "updated_at": "2026-12-27T23:39:50Z",
+  "updated_at": "2026-12-28T00:23:29Z",
   "branch": "research/turn-to-starter"
  },
  {
@@ -2564,7 +2588,7 @@
   "title": "[T-3937] Net rise retained a 23.57 mm advantage over borrowed timing on reused windows",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T23:39:29Z",
+  "updated_at": "2026-12-28T00:33:52Z",
   "branch": "research/paired-net-rise"
  },
  {
@@ -2884,7 +2908,7 @@
   "title": "[T-3897] One window contributed 0.662 mm of error change versus 0.039 mm through refitting",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T23:39:29Z",
+  "updated_at": "2026-12-28T00:33:52Z",
   "branch": "research/paired-history-transfer"
  },
  {
@@ -3180,7 +3204,7 @@
   "title": "[T-3860] One twelve-to-one call list reverses the recorder comparison",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-27T23:39:29Z",
+  "updated_at": "2026-12-28T00:33:52Z",
   "branch": "research/paired-common-history"
  },
  {
@@ -3280,70 +3304,6 @@
   "branch": "research/predictive-text"
  },
  {
-  "number": 3847,
-  "title": "[T-3847] Compass heading of 42 tagged sperm whales off Norway, minute by minute, checked tag by tag. First use, a common course without company: unclear",
-  "author": "codeproger",
-  "draft": false,
-  "updated_at": "2026-12-27T22:55:02Z",
-  "branch": "research/norway-course"
- },
- {
-  "number": 3846,
-  "title": "[T-3588] Removing the intended delay leaves a unique rival in 152 of 825 queries",
-  "author": "alitsvin",
-  "draft": false,
-  "updated_at": "2026-12-27T14:23:05Z",
-  "branch": "id-buoycontest"
- },
- {
-  "number": 3845,
-  "title": "[T-3845] A movement peak fell short of the target for predicting a return on beat two",
-  "author": "EugenDeSavoyen",
-  "draft": false,
-  "updated_at": "2026-12-27T14:34:31Z",
-  "branch": "research/missing-click-control"
- },
- {
-  "number": 3844,
-  "title": "[T02] No full rhythm match in 177 and 24 adjacent two-role joins against earlier dates",
-  "author": "dKosarevsky",
-  "draft": false,
-  "updated_at": "2026-12-27T14:25:29Z",
-  "branch": "research/finish-for-me"
- },
- {
-  "number": 3843,
-  "title": "[T-3183] Correction: the all-dates Dominica excess is +0.530 points, not +1.743; for named whales what stays rests on one whale",
-  "author": "lebedevilya",
-  "draft": false,
-  "updated_at": "2026-12-27T16:55:45Z",
-  "branch": "research/near-pair-clock"
- },
- {
-  "number": 3842,
-  "title": "[T-3842] One case reverses which recorder difference changes the ascent forecast more",
-  "author": "loglapa",
-  "draft": false,
-  "updated_at": "2026-12-27T23:39:29Z",
-  "branch": "research/paired-view-history"
- },
- {
-  "number": 3841,
-  "title": "[T-3570] Spectral letters flag exchanged endings but reject too many intact rows",
-  "author": "alitsvin",
-  "draft": false,
-  "updated_at": "2026-12-27T14:23:01Z",
-  "branch": "id-letterjoin"
- },
- {
-  "number": 3840,
-  "title": "[T-3840] Three next-coda forecasts fail across both recorder views",
-  "author": "hey-dmitri",
-  "draft": false,
-  "updated_at": "2026-12-27T13:48:47Z",
-  "branch": "research/paired-view-next-coda"
- },
- {
   "number": 3815,
   "title": "[T-3815] One pressure fault reversed two reported gains and entered 13 comparisons through one wait",
   "author": "weals-theater",
@@ -3436,7 +3396,7 @@
   "title": "[T-3771] One-error allowance retains power in randomized second review",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-28T00:01:42Z",
+  "updated_at": "2026-12-28T00:31:41Z",
   "branch": "research/listener-review-errors"
  },
  {
@@ -3868,7 +3828,7 @@
   "title": "[T-3198] What does a hunting sperm whale do when another one makes a coda? The plan, public before the score",
   "author": "sergey-nechaev",
   "draft": true,
-  "updated_at": "2026-12-27T18:27:14Z",
+  "updated_at": "2026-12-28T00:20:47Z",
   "branch": "coda-answer"
  },
  {
