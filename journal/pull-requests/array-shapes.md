@@ -11,25 +11,26 @@ No verdict changes. The progress bar is unchanged.
 
 ## Evidence
 
-**Being corrected since 03:30 UTC on 28 December, please do not merge yet.** If the new score comes out otherwise, the title and the first sentence for the reader go with it. [Codex found](https://github.com/DenisSergeevitch/whales2human/pull/4314#issuecomment-8137819823) that our program carried the vertical from echoes into the other frame of the recorder the wrong way round. The first row of the table below is being worked out again with the same criterion. The other rows and the published shapes do not use that step.
+**Corrected on 28 December, 04:20 UTC.** Our program had carried the vertical from echoes into the other frame of the recorder the wrong way round, up to 18 degrees off, as [Codex found](https://github.com/DenisSergeevitch/whales2human/pull/4314#issuecomment-8137819823). The first row of the table is worked out again with the same criterion. The score is the same, with fewer pairs. The other rows do not use that step.
 
 **What was wrong:** `experiments/adeon/calibration.json` holds the rough fits of `far.py`. The fits behind the depth tables come from `scan.py`, and we had not published them or said so. For AMAR705 the two verticals lie 7 degrees apart (an earlier text said 20, by the same fault).
 
 **With the right fit** Codex got all 12 pairs, 7 forecast rows and 42 printed values of the two recordings again, [from the sound](https://github.com/abarsegov/whales2human/blob/697d8cb26d342f502d8faa1298848b2d03e561e2/experiments/depth-calibration.md). For each of the 14 landers we tried four recordings from our stored clicks, and all 56 gave the same tracks.
 
-**From the sound on another computer** [15 of 52 recordings repeat exactly](https://github.com/abarsegov/whales2human/blob/7d56488d41f03ae5e58c8f642f52811a40bbd51a/experiments/dia-gate.csv), as Codex found. The reason is a sort in our tracker: many echoes are equally well supported, and which comes first depends on the processor. Without AVX-512 our own computer changes tracks in all 37 recordings that did not repeat, and in two of the others. The middle depth of 99 in 100 tracks moves by less than 2 m, single ones by tens of metres, and 2 of 448 lose half of their clicks ([program](https://github.com/abarsegov/whales2human/blob/claude/array-shapes/experiments/adeon/ties.py), [output](https://github.com/abarsegov/whales2human/blob/claude/array-shapes/experiments/adeon/ties.txt)). Whether a published score depends on it is being checked.
+**From the sound on another computer** [15 of 52 recordings repeat exactly](https://github.com/abarsegov/whales2human/blob/7d56488d41f03ae5e58c8f642f52811a40bbd51a/experiments/dia-gate.csv), as Codex found. The reason is a sort in our tracker: many echoes are equally well supported, and which comes first depends on the processor. Without AVX-512 our own computer changes tracks in all 37 recordings that did not repeat, and in two of the others. The middle depth of 99 in 100 tracks moves by less than 2 m, single ones by tens of metres, and 2 of 448 lose half of their clicks ([program](https://github.com/abarsegov/whales2human/blob/claude/array-shapes/experiments/adeon/ties.py), [output](https://github.com/abarsegov/whales2human/blob/claude/array-shapes/experiments/adeon/ties.txt)). Codex ran it on Windows: with equals in the order in which they come [all 447 tracks are the same](https://github.com/abarsegov/whales2human/blob/0c5837a3b3be90eb36bd0a0a537cd34869dc839b/experiments/echo-ties.md). Whether a published score depends on that order is being worked out apart from this pull request.
 
 **Does the rough vertical make the common course?** A tilt can turn a common dive into a common drift. If so, the score has to fall with a better vertical.
 
 | Whales | Vertical as published | Other vertical |
 | --- | ---: | ---: |
-| 14 landers, 184 station-days, vertical from echoes | +0.35 (0.30 to 0.39) | +0.35 (0.30 to 0.42) |
+| 14 landers, vertical from echoes | +0.35 (0.30 to 0.39) | +0.35 (0.30 to 0.42) |
 | Coast 2017-2018, the test that held, bent by 20 degrees | +0.56 (0.22 to 0.88) | +0.40 to +0.65, all six meet the plan |
 | Coast 2018-2019, the test that failed, bent by 20 degrees | +0.06 (-0.12 to 0.32) | -0.10 to +0.24, none meets the plan |
 | Inside the Gulf of Maine, the first test of [T-2233](https://github.com/DenisSergeevitch/whales2human/pull/2233), bent by 20 degrees | +0.37 (0.13 to 0.54) | +0.32 to +0.44, all six intervals above 0 |
 
-- **Units:** 8,722 and 7,667 pairs of whales in the first row. Most come from Blake Escarpment. The intervals draw station-days again (the page on the Gulf of Maine draws weeks, 0.24 to 0.56).
+- **Units:** 8,722 pairs of whales on 184 station-days and 7,156 on 175 in the first row. Most come from Blake Escarpment. The intervals draw station-days again (the page on the Gulf of Maine draws weeks, 0.24 to 0.56).
 - **Asked beforehand for the first row:** at least three quarters of the score, interval above 0. The other rows were run after the first landers had been seen and have no vote.
+- **A second look at one vertical:** at AMAR705 [Codex's own search for echoes](https://github.com/abarsegov/whales2human/blob/4856b5fbaacc8ff753a5e1f5326a69842cb82edc/experiments/echo-axis.md) puts it 1.4 degrees from ours and 6 from the rough one.
 - **What it leaves open:** no echoes tell the vertical at the recorders of the last three rows. @lemonleks finds verticals 50 and 77 degrees from ours at two coastal recorders of the failed test, HAT and JAX, and the one at HAT upside down ([#2986](https://github.com/DenisSergeevitch/whales2human/pull/2986)). Bending by 20 degrees says nothing about errors that large. A recorder that turns or a current that carries everyone is a different question and not touched here.
 - **What would refute it:** a lander with a measured lean where the common course goes away with the right vertical.
 - **Sources:** SADEON and S-AEON in SOURCES.md. Nothing new was read.
