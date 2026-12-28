@@ -1,0 +1,7 @@
+release / files / stations / dates / station-dates / tracks / station runs / beyond 570 s
+first-test 332 4 82 88 528 61 143
+development 938 4 186 230 1191 119 0
+test 912 4 155 181 1252 85 0
+first-test development shared clocks and station-dates 0 0
+first-test test shared clocks and station-dates 0 0
+development test shared clocks and station-dates 0 0

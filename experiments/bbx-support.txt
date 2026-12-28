@@ -1,0 +1,17 @@
+distinct files 2182 possible focal nominations 389
+stratum / horizon / edges / optimistic rows / contributing sites / source station-days
+first-test 600 0 0 0 0
+first-test 540-660 0 0 0 0
+first-test 1-1200 129 26 1 7
+development 600 0 0 0 0
+development 540-660 0 0 0 0
+development 1-1200 376 45 3 26
+test 600 0 0 0 0
+test 540-660 0 0 0 0
+test 1-1200 432 67 3 21
+cross-only 600 0 0 0 0
+cross-only 540-660 0 0 0 0
+cross-only 1-1200 0 0 0 0
+union 600 0 0 0 0
+union 540-660 0 0 0 0
+union 1-1200 937 138 3 54
