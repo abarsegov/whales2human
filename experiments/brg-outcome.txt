@@ -1,0 +1,28 @@
+Cases, dates, files, pairs: 12 6 9 218
+Nonempty trajectories supplied for independent verification: 48
+Speed 20 m/s: full 6 on 4 dates, strict majority 12
+  H=868 retained 198, nonempty 12, full 6
+  H=900 retained 198, nonempty 12, full 6
+Primary threshold reached: True
+  Shuffle full passes (both depths) min/median/max, ties or above: 4 5.0 6 88 of 199
+  Shuffle frequencies (total passes, number of draws): [(4, 21), (5, 90), (6, 88)]
+  Omit date, remaining windows, full, full dates, majority
+  20181218 10 5 3 10
+  20190410 11 6 4 11
+  20200607 11 5 3 11
+  20200626 9 6 4 9
+  20200704 10 5 3 10
+  20200706 9 3 3 9
+Speed 5 m/s: full 2 on 2 dates, strict majority 12
+  H=868 retained 179, nonempty 12, full 2
+  H=900 retained 178, nonempty 12, full 2
+  Shuffle full passes (both depths) min/median/max, ties or above: 0 1.0 3 21 of 199
+  Shuffle frequencies (total passes, number of draws): [(0, 88), (1, 90), (2, 20), (3, 1)]
+  Omit date, remaining windows, full, full dates, majority
+  20181218 10 2 2 10
+  20190410 11 2 2 11
+  20200607 11 1 1 11
+  20200626 9 2 2 9
+  20200704 10 1 1 10
+  20200706 9 2 2 9
+verified certificates: 48

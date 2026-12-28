@@ -1,0 +1,41 @@
+Verified 74 pinned inputs including 56 four-channel recordings.
+Beam changes, changes on flagged rows, identical directed matches: 4 0 424
+Records 20 of 89
+Records 40 of 89
+Records 60 of 89
+Records 80 of 89
+Earlier Counter({'past': 268, 'scored': 78, 'target': 63, 'empty': 12, 'sparse': 6})
+Target Counter({'no pair': 241, 'flag': 79, 'wave': 41, 'checked': 38, 'empty': 12, 'held out': 9, 'unstable': 7})
+Exclude 13 after audit 12
+Scored 10 by the target echo comparison
+BLE2018-384 39106 forecast opportunities
+SAV2018-509 6090 forecast opportunities
+HAT2018-501 556 forecast opportunities
+BLE2019-705 31613 forecast opportunities
+SAV2019-679 2295 forecast opportunities
+HAT2019-378 1151 forecast opportunities
+Prefix tests 321 882 180
+Gain by day 0.0001857099
+first 427 checked 78 current echoes 38 with both audio votes and regularity 90 eligible 17 retained 1
+revised 427 checked 79 current echoes 39 with both audio votes and regularity 88 eligible 17 retained 1
+Three summaries matched byte for byte
+Forecast masks and gains matched
+Cohort {'files': 89, 'marks': 188, 'windows': 427, 'enough': 152, 'empty': 12, 'past': 268, 'sparse': 6, 'target': 63, 'scored': 78, 'flagged': 79, 'same_available': 79, 'same_checked': 38, 'same_excluded': 10, 'majority': 20, 'one': 13, 'passed': 12, 'high_support': 90, 'high_scored': 17, 'high_passed': 1}
+Earlier pairs 1272 / exclusions after checks 12 on 6 dates
+ordered 10
+listed_order 7
+central 3
+cross 12
+v40 5
+v100 0
+late 8
+loose 6
+earlier 6
+joint 2
+advance 0
+second 0
+two_seconds 0
+Feasible without moving mean A 11
+Drop 20200626 remaining 9 on 5 dates
+Fits at both depths, and positive wait if detached 12 12
+Explicit contamination tests 21324

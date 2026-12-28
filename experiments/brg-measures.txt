@@ -1,0 +1,4 @@
+Verified 74 pinned inputs including 56 four-channel recordings.
+All triplets, current angles, ceilings and original individual counts match
+Windows, A references, files, dates, anchors 12 12 9 6 218
+By date [('20181218', 2), ('20190410', 1), ('20200607', 1), ('20200626', 3), ('20200704', 2), ('20200706', 3)]
