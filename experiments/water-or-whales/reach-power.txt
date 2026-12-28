@@ -1,0 +1,5 @@
+no common way          all +0.00, near +0.01, far -0.00 | falls   2%, near alike   3%, both   0% | interval above 0   2%, all three   0%
+common, any distance   all +0.30, near +0.34, far +0.24 | falls   2%, near alike  73%, both   2% | interval above 0   9%, all three   2%
+falls, 15 km           all +0.26, near +0.34, far +0.11 | falls  14%, near alike  72%, both  13% | interval above 0  30%, all three  12%
+falls, 7 km            all +0.19, near +0.26, far +0.06 | falls  12%, near alike  51%, both   8% | interval above 0  22%, all three   8%
+falls, 4 km            all +0.12, near +0.19, far +0.00 | falls  15%, near alike  32%, both  10% | interval above 0  18%, all three   9%

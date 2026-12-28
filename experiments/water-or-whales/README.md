@@ -24,6 +24,8 @@ python3 distance.py speed ../pacific-boxes/tracks-2024.csv.gz heights-2024.csv.g
 python3 layers.py ../pacific-boxes/tracks-2024.csv.gz work/current-2024 > layers-2024.txt
 python3 distance.py made ../pacific-boxes/tracks-2024.csv.gz heights-2024.csv.gz work/current-2024 > made-2024.txt
 python3 stress.py ../pacific-boxes/tracks-2024.csv.gz work/current-2024 > stress.txt
+python3 reach.py ../pacific-boxes/tracks-2024.csv.gz heights-2024.csv.gz > reach-2024.txt         # nearer pairs more alike? no part of the plan, not asked of the new years
+python3 reach.py --power ../pacific-boxes/tracks-2024.csv.gz heights-2024.csv.gz > reach-power.txt
 python3 read.py work/cq work/current 8 2021 ...                    # counts only, years in the order of the plan. Fetches the current of dates with pairs, needs xarray and h5netcdf
 python3 beyond.py score work/cq/*/tracks.csv.gz work/current       # once
 python3 distance.py look work/cq/2021/heights.csv.gz work/cq/2021/CQSH      # each year
