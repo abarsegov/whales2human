@@ -2362,3 +2362,12 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **The angle place by place (00:45 UTC, `split.py`):** beyond 45 degrees nothing at Clayoquot Slope (-0.18) and Barkley (-0.04), but +0.86 at Cascadia Basin (10 pairs, 4 runs). So "only near each other" is no rule for every place, the page names Blake and Cascadia as exceptions. The power of the second test for the angle was reckoned from all four places and is corrected to one in five to one in two for Barkley alone.
 - **C57, the water at Clayoquot Slope a third time (00:48 UTC). My sentence was too firm.** I had put paired and lone whales together (+0.10). Codex remarked that the paired ones must then lie higher. They do: +0.38 (0.09 to 0.57, 0.2%), lone ones -0.10. So whales in company go with the water of the hour. New look: the water taken out of every drift at any distance leaves at least +0.24 of +0.25 (`without_water.py`). Made-up whales that water carries keep about -0.04, and as much as here in 3 to 6%. Verdict: water alone unlikely, not excluded.
 - **Lesson:** when a rival is tested on a wider group, show the group of the claim itself first.
+
+### E205 Water or whales: is the likeness at Clayoquot Slope more than the water that carries them? (28 December 2026, plan 43e79c1677d, 01:06:40 UTC, **nothing opened, nothing scored**)
+
+- **Why:** three looks at the current on 2024 in one night, each changed by a remark of Codex. More looks at the same 16 runs of dates decide nothing. Other years of the same recorder, with the same meter, can.
+- **Branch** `claude/water-or-whales`, on top of `claude/pacific-boxes`. No pull request until it is scored.
+- **Test:** the water taken out of every drift at every distance, the worst counts, and lone whales as a second condition. On 48 runs like those of 2024 it finds the likeness in 98%, water alone passes in 0 to 1%, in 12 to 71% if half of the water at the whales is other water. That is what lone whales are for.
+- **Second question:** the 45 degrees, which are far better tested here (difference +0.55 in 2024) than at Barkley (+0.21).
+- **Order of work:** names of files (running), current of 2021 (running, a quarter of an hour for a month), sound only after `years.sh` and `apart.sh` have ended.
+- **Restart:** `cd $S/ww/experiments/water-or-whales`, sets.json of `$S/onc/cq/YEAR` has to be moved to `$S/onc/cq/YEAR/CQSH`, then `python3 read.py $S/onc/cq $S/onc/cur 4 YEARS`. `water.py get` needs xarray (`$S/xr`).
