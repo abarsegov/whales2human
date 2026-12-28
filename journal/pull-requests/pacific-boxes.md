@@ -32,7 +32,7 @@ Four recorders of Ocean Networks Canada stand on the sea floor at 641 to 2,657 m
 - **Bent sound** would act most on far whales. Whales whose clicks come in steeply, so from near, are the most alike.
 - **Left out one by one:** any recorder +0.18 to +0.35, any run of dates +0.20 to +0.24, any whale +0.19 to +0.24. Whales of other days in the same directions +0.03.
 
-**What does not fit:** July to December gives only +0.04 (-0.17 to 0.31). The difference to the first half-year is +0.23 (-0.06 to 0.51), it is gone with equal weight for the places heard in both halves (-0.08, by Codex), and the Atlantic seasons show none. Counted one by one, 226 of 430 pairs go the same way. The likeness is in whales whose drift is clear.
+**What does not fit:** July to December gives only +0.04 (-0.17 to 0.31). The difference to the first half-year is +0.23 (-0.06 to 0.51), it is gone with equal weight for the places heard in both halves (-0.08, by Codex). The Atlantic seasons cannot settle it, their halves come from different places. Counted one by one, 226 of 430 pairs go the same way. The likeness is in whales whose drift is clear.
 
 - **Read:** [page](https://github.com/abarsegov/whales2human/blob/claude/pacific-boxes/discoveries/shared-course-pacific.md), [output of the one score](https://github.com/abarsegov/whales2human/blob/claude/pacific-boxes/experiments/pacific-boxes/evaluation.txt), [checks afterwards](https://github.com/abarsegov/whales2human/blob/claude/pacific-boxes/experiments/pacific-boxes/after.txt).
 - **Data:** Ocean Networks Canada Society, all sixteen hydrophones and the current meter cited by DOI in SOURCES.md. The repository gets only our own directions of whales, no sound.
