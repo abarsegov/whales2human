@@ -2420,3 +2420,7 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
   - Not touched: `far.py`, `../pacific-boxes`, the frozen tests E204, E205 and T2 have no such sort.
   - **Next, E209:** the planned scores that rest on `scan.py` tracks once more with equals as they come and from behind. Criterion, set now: every published verdict has to stay under both, else the page says that it hangs on the order of equals.
   - **Lesson:** `kind="stable"` in every sort that decides something, and a second order as a check.
+- **The final rule of E205 on made-up seas (04:13 UTC, 28 December), before any score.** `strong.py`, written without the program of @sergey-nechaev's agent, gives the same table for the rule of that time (largest gap 19 points at 100 tries).
+  - With the bar asked at 800 m too, water alone passes in 0 to 2% for whales of up to 0.3 m/s if it is up to three times as strong as at the meter. For whales of 0.5 m/s it passes in 13, 35 and 69% at two, three and four times.
+  - So a "more than water" will be told as "more than water up to about twice as strong as at the meter". The rule itself is not touched. Answer queued as 4259-c.
+- **C66: the cause of the tracks that did not repeat is confirmed on Windows.** With equals as they come Codex gets all 447 rows of our table byte for byte.
