@@ -1,0 +1,19 @@
+# OLM · What does the neighbour add beyond the focal track's own earlier minute?
+
+28 December 2026 UTC · @abarsegov with Codex · [#4265](https://github.com/DenisSergeevitch/whales2human/pull/4265) and [T-1789](https://github.com/DenisSergeevitch/whales2human/pull/1789). [BPF](ble-prefix.md) and [PBR](prefix-bearing.md) compared refreshed estimates against older values. Keeping the old neighbour measurement M scored better than the focal-only rule H on average, but those equations differ. H does not have the same earlier snapshot as M. This audit is prompted by those results. Known samples and outcomes, exploratory only.
+
+## OLM-01 · Freeze a replacement at the same age
+
+Use all 268 [sealed decisions](bpf-forecast.txt). Keep the clock, coefficients, focal depth, current and preceding speeds fixed in [the neighbour rule](depth-refresh/score.py). For S substitute the **focal** depth and vertical speed measured in its own earlier snapshot for the two neighbour inputs of M. In both cases these are unprojected measurements from [t−186,t−126) in sound ending at t−126. Use the printed values at the original precision. No new fitting. Verify exact M and S independently and the identity M−S = 0.000256 × (old neighbour depth − old focal depth) + 0.010 × (old neighbour speed − old focal speed). Keep H as context. Freeze a digest of all predictions before joint scoring.
+
+Two challenges address averaging. For C use the equal-date mean of older neighbour inputs on **strictly earlier UTC dates** only, averaged within date over every forecast regardless of eligibility for later scoring. No C on the first date. For D use the uniform mean of the individual neighbour summaries within each other file on the same date, then average these file means equally. Do not include the recipient recording. Require at least one donor file. D is an offline context check and may use recordings later in the day. Neither control uses a target or needs a response match. Use exact means without additional rounding. Thus C and D are predictions using mean inputs, not mean loss over randomly selected donors.
+
+## OLM-02 · Primary comparison
+
+Primary endpoint is squared error for all 232 verified BPF slopes over [t+6,t+120), using the prefix range held constant. Rerun BPF's sample matcher and label checks. Before scoring reproduce the locked F and M errors. Equal rows within each recording-start UTC date then equal dates. Main contrast S minus M and percentage of S error saved. Report 95% paired date percentiles, 20,000 resamples with NumPy default_rng(178973), the range omitting single dates and date wins. Verify losses with independent exact arithmetic. Show H minus M = (H minus S) + (S minus M) in squared error. The first term includes the equation change. It cannot isolate a biological mechanism.
+
+## OLM-03 · Falsification and stop
+
+Repeat on all 117 alternate outcomes linked from prefix bearings using the exact [PBR link digest](pbr-links.txt), on both outcomes on the identical 108 forecasts, on the same-single-neighbour BPF subset, omitting 3 May and with equal weights on consecutive-date blocks fixed across all dates. Test C and D against M separately on their available rows on each outcome. Report the S comparison on those same rows. No replacements for missing readings or links.
+
+Only consider evidence of useful local neighbour information if the primary comparison covers eight blocks, saves ≥1%, the lower bound and every omission are positive, M beats H, all S challenges stay positive, and C and D each lose to M on both outcomes with at least four comparable dates per check. Otherwise record which comparisons fail and stop. These controls do not give the focal a model trained specifically on its earlier observations. Groups may act as less noisy indicators of a common layer. No independent animals, perception, behavioural response or communication claim.
