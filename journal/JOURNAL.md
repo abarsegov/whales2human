@@ -2447,8 +2447,23 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
   - Criterion for #4259 published before any new score (1ca8eb273a4): the finding stands if turned whales reach the mended score in less than 2.5%.
   - E204 (next dive), E205 (water) and the second test: the mended reading decides, the first is told beside it, "undecided" if they differ. Written before any score of theirs.
   - **Lesson:** a screening has to be tried on the fullest files, not only on empty ones. And a result that sits on the borders of files is a result about files.
-  - **Outcome for #4259 (06:40 UTC, scored once): stands.** +0.22, reached in 0.18%, 448 pairs, 47 runs of dates. 5% of the pairs were missing. Cascadia alone from +0.91 to +0.80.
+  - **Outcome for #4259 (06:40 UTC, scored once): stands.** +0.22, reached in 0.18%, 448 pairs, 47 runs of dates. 18 of 448 pairs had been missing. Cascadia alone from +0.91 to +0.80.
 - **#2331 merged 28 December, 06:18 UTC** (one rule for four behaviours, T-2331).
 - **E212 · Does a hunting whale fall silent sooner after another one has? (development 2021, 06:45 UTC)** E211 asked for ends of followed tracks, now the raw clicks are asked: 279 clean stops of loud whales, 130 times another one still clicked. It stops within ten minutes in 35 cases, 24 are expected from its own time in the dive. Empty beams are as quiet before a stop as after it, so stops are not easier to notice then.
   - **A trap found with made-up whales:** if all whales have good and bad half hours, the test would say "held" in 38 to 80% of the tries with no answer at all. So a second question is needed: more in the first ten minutes than 10 to 60 minutes after a stop. 2021: 1.27 times (0.79 to 1.74), open.
   - Next: the mended files of 2021, power of both questions, plan, then once on the test years.
+
+## PAUSED by the owner, 28 December 2026, 07:06 UTC. How to go on
+
+All programs are stopped. Nothing below has been scored, so every plan is still good.
+
+| Question | State | To go on |
+| --- | --- | --- |
+| **E212**, does a hunting whale fall silent sooner after another one? [`claude/after-silence`](https://github.com/abarsegov/whales2human/tree/claude/after-silence/experiments/after-silence) | Plan, program, power and tables of 2021 and 2024 are there. 2021 alone (exploratory): 1.66 times as many stops in the first ten minutes, 1.32 (1.01 to 2.10) against later in the hour. 2024 gives 17.9 expected stops, 80 are wanted | Read Barkley 2022, 2023, 2025, 2026, `refill.py`, `tables`, score once |
+| **E204**, the pace of the next dive. [`claude/next-dive`](https://github.com/abarsegov/whales2human/tree/claude/next-dive/experiments/next-dive) | 76 cases, 20 runs of dates, 24 are needed. 2025 read in part | Read 2025, `refill.py` on all years, cases again, score once |
+| **E205**, water or whales? [`claude/water-or-whales`](https://github.com/abarsegov/whales2human/tree/claude/water-or-whales/experiments/water-or-whales) | Clayoquot Slope 2025 in part, 13 of 48 runs of dates | Read on in the order of the plan, `refill.py`, score once |
+| **Second test of the drift**, Barkley 2022, 2023, 2025, 2026 ([plan](https://github.com/abarsegov/whales2human/blob/claude/pacific-boxes/experiments/pacific-boxes/plan.md)) | Same readings as E204 | Score once after them |
+
+- **What will be lost:** the clicks themselves lie only in this cloud session. If it is cleared, 2022, 2023 and 2025 have to be read again, about a day with a free key of the archive (`ONC_TOKEN`). Counts, cases and tracks of the first reading are saved in the branches.
+- **Open pull requests:** #4085, #4259, #4314. All answered, none in conflict at 07:02 UTC, all wait for the maintainer. No branch of a paused test has a pull request.
+- **C70 of Codex:** the mended reading ran with workers made by fork (Python 3.13), which inherit the spacing of the array. 605 of 608 sets have all four hydrophones read.
