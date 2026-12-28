@@ -1,0 +1,4 @@
+RFA-01: boundary selection, seek counts, detect/refill handoff, retry, rerun and stale target checks passed
+screen[0] is unfiltered count; heard in refill means processed, not old-gate acceptance
+Scheduled rejected counts: 100 101 299 300. First pass 3 read and 1 error. Retry 4 read. Stale file untouched but counted.
+Limit: synthetic I/O and detector, inline pool, copy instead of symlink; no worker geometry or acoustic validation

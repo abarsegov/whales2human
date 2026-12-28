@@ -1,0 +1,6 @@
+Start methods: spawn
+Azimuths (degrees): 0 45 90 135 180 225 270 315
+parent: Canadian, first spacing 1.4121 m, kept 6 6 6 6 6 6 6 6 total 48 matches 8 of 8
+spawn-parent-only: other, first spacing 0.5890 m, kept 0 0 6 0 0 0 0 0 total 6 matches 0 of 8
+spawn-initialized: Canadian, first spacing 1.4121 m, kept 6 6 6 6 6 6 6 6 total 48 matches 8 of 8
+Within each condition, hear.detect and refill.read agree for every bearing.
