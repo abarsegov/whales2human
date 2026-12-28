@@ -11,7 +11,7 @@ In 2024 whales heard at once off western Canada [tended to swim one way](../../d
 ## Recordings
 
 - Box array at Clayoquot Slope (1,314 m), frame heading 93 degrees since 14 September 2020, and the 75 kHz current profiler at Bullseye, 700 to 1,100 m, by the hour. It is fetched for dates with whales in company only ([`current.py`](current.py), the same numbers as from whole months). [Ocean Networks Canada](../../SOURCES.md#s-onc-box-ocean-networks-canada-box-arrays).
-- **Years:** 2020 from 15 September, 2021, 2022, 2023, 2025, 2026 to November. They are read in the order of how many file sets have four hydrophones that start together, most first. 2020 has 29,292 and 2021 has 47,462, the others are being listed and stand [below](#order-of-the-years) once they are. Files that start apart are not used.
+- **Years:** 2020 from 15 September, 2021, 2022, 2023, 2025, 2026 to November. They are read in the order of how many file sets have four hydrophones that start together, most first. The [order](#order-of-the-years): 2025, 2026, 2023, 2021, 2020, 2022. Files that start apart are not used.
 - Read with the programs and settings of 2024, unchanged: [`weeks.py`](../pacific-boxes/weeks.py), five minutes every three hours, then what lies within 90 minutes of a whale. [`read.py`](read.py) prints counts only.
 - A year is the 52 weeks from 1 January, the one or two days after them belong to none. Weeks without files are left out, so 2020 starts in September and 2026 ends in November.
 - It stops after the first **whole** year that brings 48 runs of dates with pairs and a current in all, or when the years are used up. No year is broken off.
@@ -70,7 +70,18 @@ If the verdict is "more than water", the page of #4259 says so with all numbers,
 
 ## Order of the years
 
-Added when the lists of names are complete, before any sound is opened.
+Written 02:07 UTC on 28 December 2026, when the lists of names were complete and before any sound was opened. The first year is read from the next minute on.
+
+| Order | Year | Sets that start together | Sets that start apart, not used | Days with sets |
+| ---: | --- | ---: | ---: | ---: |
+| 1 | 2025 | 88,780 | 95 | 335 |
+| 2 | 2026 | 68,619 | 101 | 260 |
+| 3 | 2023 | 52,451 | 46,366 | 231 |
+| 4 | 2021 | 47,462 | 10,516 | 187 |
+| 5 | 2020 | 29,292 | 41 | 106 |
+| 6 | 2022 | 25,245 | 68,554 | 103 |
+
+On some days the archive keeps only files with the high frequencies taken out (names with `-LPF`). Clicks are not in them, so these days are holes. Other holes are days without files or with fewer than four hydrophones.
 
 ## Changes before any sound was opened
 
