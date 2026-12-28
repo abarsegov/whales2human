@@ -1,0 +1,21 @@
+106 of 131 pairs, 209 tracks in company, 15 runs of dates with pairs
+  whales 0.10 m/s, water 1 times: like 2024  75%, at every distance  67%, speed above the bar at 525 m   0%, at 800 m   0% | more than water: as asked before   0%, final rule   0% | speed told 0.10, 0.02
+  whales 0.10 m/s, water 2 times: like 2024  99%, at every distance  99%, speed above the bar at 525 m   0%, at 800 m   0% | more than water: as asked before   0%, final rule   0% | speed told 0.21, 0.14
+  whales 0.10 m/s, water 3 times: like 2024 100%, at every distance  99%, speed above the bar at 525 m  14%, at 800 m   0% | more than water: as asked before  14%, final rule   0% | speed told 0.32, 0.23
+  whales 0.10 m/s, water 4 times: like 2024 100%, at every distance 100%, speed above the bar at 525 m  81%, at 800 m  10% | more than water: as asked before  81%, final rule  10% | speed told 0.43, 0.32
+  whales 0.20 m/s, water 1 times: like 2024  24%, at every distance  20%, speed above the bar at 525 m   0%, at 800 m   0% | more than water: as asked before   0%, final rule   0% | speed told 0.20, 0.14
+  whales 0.20 m/s, water 2 times: like 2024  85%, at every distance  80%, speed above the bar at 525 m   0%, at 800 m   0% | more than water: as asked before   0%, final rule   0% | speed told 0.27, 0.19
+  whales 0.20 m/s, water 3 times: like 2024 100%, at every distance  99%, speed above the bar at 525 m  43%, at 800 m   1% | more than water: as asked before  43%, final rule   1% | speed told 0.36, 0.26
+  whales 0.20 m/s, water 4 times: like 2024  99%, at every distance  99%, speed above the bar at 525 m  93%, at 800 m  21% | more than water: as asked before  92%, final rule  21% | speed told 0.46, 0.34
+  whales 0.30 m/s, water 1 times: like 2024  14%, at every distance  12%, speed above the bar at 525 m   2%, at 800 m   0% | more than water: as asked before   0%, final rule   0% | speed told 0.30, 0.22
+  whales 0.30 m/s, water 2 times: like 2024  60%, at every distance  52%, speed above the bar at 525 m  52%, at 800 m   0% | more than water: as asked before  26%, final rule   0% | speed told 0.35, 0.26
+  whales 0.30 m/s, water 3 times: like 2024  81%, at every distance  73%, speed above the bar at 525 m  88%, at 800 m   2% | more than water: as asked before  66%, final rule   2% | speed told 0.41, 0.30
+  whales 0.30 m/s, water 4 times: like 2024  99%, at every distance  98%, speed above the bar at 525 m  99%, at 800 m  55% | more than water: as asked before  97%, final rule  54% | speed told 0.50, 0.37
+  whales 0.50 m/s, water 1 times: like 2024   8%, at every distance   5%, speed above the bar at 525 m 100%, at 800 m  75% | more than water: as asked before   5%, final rule   2% | speed told 0.50, 0.37
+  whales 0.50 m/s, water 2 times: like 2024  19%, at every distance  14%, speed above the bar at 525 m 100%, at 800 m  89% | more than water: as asked before  14%, final rule  13% | speed told 0.54, 0.40
+  whales 0.50 m/s, water 3 times: like 2024  47%, at every distance  37%, speed above the bar at 525 m 100%, at 800 m  94% | more than water: as asked before  37%, final rule  35% | speed told 0.56, 0.42
+  whales 0.50 m/s, water 4 times: like 2024  74%, at every distance  69%, speed above the bar at 525 m 100%, at 800 m  99% | more than water: as asked before  69%, final rule  69% | speed told 0.63, 0.47
+  whales 0.65 m/s, water 1 times: like 2024   5%, at every distance   5%, speed above the bar at 525 m 100%, at 800 m 100% | more than water: as asked before   5%, final rule   5% | speed told 0.66, 0.50
+  whales 0.65 m/s, water 2 times: like 2024  11%, at every distance   7%, speed above the bar at 525 m 100%, at 800 m 100% | more than water: as asked before   7%, final rule   7% | speed told 0.67, 0.50
+  whales 0.65 m/s, water 3 times: like 2024  25%, at every distance  21%, speed above the bar at 525 m 100%, at 800 m 100% | more than water: as asked before  21%, final rule  21% | speed told 0.71, 0.53
+  whales 0.65 m/s, water 4 times: like 2024  60%, at every distance  54%, speed above the bar at 525 m 100%, at 800 m 100% | more than water: as asked before  54%, final rule  54% | speed told 0.75, 0.57

@@ -8,6 +8,18 @@
 - [`layers.py`](layers.py) asks whether the water gets stronger towards the whales: [2024](layers-2024.txt).
 - [`company.py`](company.py) compares the speeds of lone whales and of those in company, with [the loudness of their clicks in 2024](levels-2024.csv.gz).
 
+**What the final rule cannot see, worked out on 28 December 2026 before any score.** @sergey-nechaev's agent asked what happens if the water at the whales is stronger than at the meter ([table](https://github.com/DenisSergeevitch/whales2human/pull/4259#issuecomment-8135954837)). [`strong.py`](strong.py) is our own program for it, in which the same made-up whales give the pairs and the speed. How often water alone ends as "more than water", in brackets under the rule that this table was made for ([output](strong.txt), 100 tries each, good to 10 points):
+
+| Own speed of the whales | Water as strong as at the meter | 2 times | 3 times | 4 times |
+| --- | ---: | ---: | ---: | ---: |
+| 0.10 m/s | 0% (0%) | 0% (0%) | 0% (14%) | 10% (81%) |
+| 0.20 m/s | 0% (0%) | 0% (0%) | 1% (43%) | 21% (92%) |
+| 0.30 m/s | 0% (0%) | 0% (26%) | 2% (66%) | 54% (97%) |
+| 0.50 m/s | 2% (5%) | 13% (14%) | 35% (37%) | 69% (69%) |
+| 0.65 m/s | 5% (5%) | 7% (7%) | 21% (21%) | 54% (54%) |
+
+In brackets the two programs agree. Asking for the bar at 800 m too closes the gap for slow whales up to three times. **For whales of 0.5 m/s and more it does not:** water three times as strong makes them alike by itself in 21 to 35% of the tries. So the answer "more than water" will mean water up to about twice as strong as at the meter, not any water.
+
 ```sh
 export ONC_TOKEN=...                                               # free personal key of Ocean Networks Canada
 cd ../pacific-boxes
@@ -24,6 +36,7 @@ python3 distance.py speed ../pacific-boxes/tracks-2024.csv.gz heights-2024.csv.g
 python3 layers.py ../pacific-boxes/tracks-2024.csv.gz work/current-2024 > layers-2024.txt
 python3 distance.py made ../pacific-boxes/tracks-2024.csv.gz heights-2024.csv.gz work/current-2024 > made-2024.txt
 python3 stress.py ../pacific-boxes/tracks-2024.csv.gz work/current-2024 > stress.txt
+python3 strong.py ../pacific-boxes/tracks-2024.csv.gz heights-2024.csv.gz work/current-2024 100 > strong.txt        # 45 minutes
 python3 reach.py ../pacific-boxes/tracks-2024.csv.gz heights-2024.csv.gz > reach-2024.txt         # nearer pairs more alike? no part of the plan, not asked of the new years
 python3 reach.py --power ../pacific-boxes/tracks-2024.csv.gz heights-2024.csv.gz > reach-power.txt
 python3 read.py work/cq work/current 8 2021 ...                    # counts only, years in the order of the plan. Fetches the current of dates with pairs, needs xarray and h5netcdf
