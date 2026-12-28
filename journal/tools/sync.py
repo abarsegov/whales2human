@@ -29,6 +29,7 @@ BRANCHES = {                                                                # me
     "claude/forecast-table": (2331, None),
     "claude/heard-again": (4085, None),
     "claude/pacific-boxes": (4259, None),
+    "claude/array-shapes": (0, None),
 }
 TRAILER = ("\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\n"
            "Claude-Session: https://claude.ai/code/session_01Vqa8tJKbwkNCjgzPtyBBMv")
