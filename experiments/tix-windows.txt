@@ -1,0 +1,4 @@
+bleAMAR705: 51 recordings, 450 tracks as numpy 2.3.5 orders equal values on this machine
+  equal values as they come         other tracks in 34 of 51 | not repeated elsewhere 32 of 36, repeated 2 of 15 | depth of a track moves by less than 1.7 m in 99 of 100, 2 tracks lose half of their clicks
+  equal values from behind          other tracks in 36 of 51 | not repeated elsewhere 32 of 36, repeated 4 of 15 | depth of a track moves by less than 0.5 m in 99 of 100, 1 tracks lose half of their clicks
+  every delay one float32 step off  other tracks in 2 of 51 | not repeated elsewhere 1 of 36, repeated 1 of 15 | depth of a track moves by less than 0.0 m in 99 of 100, 0 tracks lose half of their clicks
