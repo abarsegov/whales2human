@@ -1,0 +1,6 @@
+Published rows, recordings, dates 714 66 15
+Recorder, recordings, dates, objects, bytes
+AMAR501 20 6 80 295168353
+AMAR508 46 9 184 2095645763
+Total objects and bytes 264 2390814116
+First AMAR501.20180206T184031Z.flac

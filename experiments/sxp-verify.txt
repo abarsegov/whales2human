@@ -1,0 +1,1 @@
+SXP synthetic channel, native boundary, role reversal and ambiguity checks passed
