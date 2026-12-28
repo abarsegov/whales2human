@@ -1,0 +1,16 @@
+Verified sealed forecasts and 447 reference tracks, including the TIX forecast digest
+Decisions 268
+unlinked 4
+ambiguous 0
+linked 264
+no target 32
+scored 232
+high overlap 231
+one linked neighbour 55
+conventional target 231
+in 254 208
+full predictor available 208
+Original 254 with forecast link 209 with measurable label 208
+New scored coordinates 24
+Scored by file count and date count 45 12
+Outcome SHA256 3db78e56b5cc3e61b93f54a64b977e146c4eef4c37d3fa15e0f98aa8690dc9b9
