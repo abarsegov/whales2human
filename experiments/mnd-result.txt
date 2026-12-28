@@ -1,0 +1,23 @@
+tracks-2024.csv.gz recordings 1181 tracks 1825
+ pairs 430 runs 46 turns >= observed 16 / 10000
+ score +0.212322610 signed 237.1509492 mass 1116.9368591 max term error 2.58e-12
+tracks-2024-mended.csv.gz recordings 1210 tracks 1884
+ pairs 448 runs 47 turns >= observed 18 / 10000
+ score +0.216861109 signed 251.8709446 mass 1161.4389768 max term error 3.29e-12
+Matched full-track pairs 0 old-only 430 revised-only 448
+Class, recordings, old pairs/signed/absolute, revised pairs/signed/absolute, normalized change
+same 62 0 +0.000000 0.000000 0 +0.000000 0.000000 +0.000000000
+changed 1118 430 +237.150949 1116.936859 443 +244.280586 1142.798381 -0.001996807
+removed 1 0 +0.000000 0.000000 0 +0.000000 0.000000 +0.000000000
+added 30 0 +0.000000 0.000000 5 +7.590359 18.640596 +0.006535306
+Total change +0.004538499
+original affected 430 score +0.2123226
+revised affected 448 score +0.2168611
+Unchanged recordings alone undefined, revised affected mass 100.0000%, lower bound -1.0000000
+After dropping each site (remaining pairs, lower bound)
+BACNH 159 -1.0000000
+CBCH 434 -1.0000000
+CQSH 313 -1.0000000
+KEMFH 438 -1.0000000
+Union runs 47 omission bounds -1.0000000 to -1.0000000 minimum omits BACNH 2024-01-22 positive 0
+Drop 47 touched union runs, remaining runs 0 scored recordings 0 pairs 0 score undefined

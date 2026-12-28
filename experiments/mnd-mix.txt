@@ -1,0 +1,11 @@
+100 exhaustive synthetic mixture comparisons passed
+Recording keys 1211 minimum absolute mass 1086.582682
+Minimum +0.164066389 437 pairs
+Maximum +0.263721658 441 pairs
+Omit BACNH +0.31071040 +0.36890274
+Omit CBCH +0.14738229 +0.24569787
+Omit CQSH +0.13152986 +0.25731772
+Omit KEMFH +0.13344585 +0.23780506
+Omit one union run 47 positive lower limits 47
+Lower range +0.14682245 KEMFH 2024-04-10 to +0.20770654 BACNH 2024-03-16
+Upper range +0.23361454 BACNH 2024-05-29 to +0.29748103 BACNH 2024-03-16
