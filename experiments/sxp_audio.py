@@ -64,7 +64,7 @@ def fixture():
     z = render(x)
     assert np.array_equal(z[:3], base[:3]) and not np.array_equal(z[3], base[3])
     assert schedule(360*RATE-1) == [] and schedule(360*RATE) == [240]
-    assert schedule(480*RATE-1) == [240, 300] and schedule(480*RATE) == TIMES
+    assert schedule(480*RATE-1) == [240, 300] and schedule(480*RATE) == list(TIMES)
 
 
 def detect(data):
