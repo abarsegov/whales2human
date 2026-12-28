@@ -1,0 +1,18 @@
+AMAR705.20200503T153956Z.flac d shape (8271, 10) SHA256 little-endian float32 C-order 1402f054c88d405ef21de749b36c71c8e3677bac2fe134ae70ab0ea59f0327cf
+AMAR705.20200503T155956Z.flac d shape (9684, 10) SHA256 little-endian float32 C-order 17c215e4590f1bcc066d479143342dca18ade875b4ce3f72fde4fe81b037fdc3
+AMAR705.20200503T153956Z.flac usable detections 8271 screened tracks 4 edges reconstructed/listed 4 2
+  missing pairs [] extra pairs [(0, 3), (1, 3)]
+AMAR705.20200503T155956Z.flac usable detections 9684 screened tracks 4 edges reconstructed/listed 2 10
+  missing pairs [(0, 1), (0, 3), (0, 5), (0, 6), (1, 5), (2, 3), (3, 4), (3, 6), (4, 6)] extra pairs [(1, 3)]
+Published rows 7 rebuilt 4
+Missing keys [('AMAR705.20200503T155956Z.flac', 0, 120), ('AMAR705.20200503T155956Z.flac', 0, 180), ('AMAR705.20200503T155956Z.flac', 0, 300), ('AMAR705.20200503T155956Z.flac', 1, 120)]
+Extra keys [('AMAR705.20200503T153956Z.flac', 1, 120)]
+Rebuilt rows by file [4, 0] values 18 differences 18
+153956 0 120 endpoint differs last_rate,rate_before,depth_m,next_rate,neighbours_rate,neighbours_depth_m
+153956 0 180 other differs last_rate,rate_before,depth_m,next_rate,neighbours_rate,neighbours_depth_m
+153956 0 240 endpoint differs last_rate,rate_before,depth_m,next_rate,neighbours_rate,neighbours_depth_m
+155956 0 120 other absent
+155956 0 180 endpoint absent
+155956 0 300 endpoint absent
+155956 1 120 other absent
+Attribution gate FAIL

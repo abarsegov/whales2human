@@ -1,0 +1,3 @@
+AMAR705.20200503T153956Z.flac SHA256 OK 19045493 bytes 8623936 frames 538.996 s
+AMAR705.20200503T155956Z.flac SHA256 OK 20480261 bytes 8623904 frames 538.994 s
+14 Git pins matched; bleAMAR705 T, up; 4 channels, 16 kHz, one spent date
