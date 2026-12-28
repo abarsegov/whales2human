@@ -24,7 +24,10 @@ def reference_reader():
         blocks.append(buf.getvalue())
     before = b.lander.fetch
     try:
-        b.lander.fetch = lambda i: blocks[i]
+        def local_fetch(i, last=None):
+            assert last is None
+            return blocks[i]
+        b.lander.fetch = local_fetch
         expected = b.lander.load_low(range(4))
     finally:
         b.lander.fetch = before
