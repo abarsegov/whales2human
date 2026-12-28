@@ -1,0 +1,11 @@
+Joint A and B, lag 1
+Full joint enumeration agrees through four inputs, including common shuffle
+2 ordered/full/fixed perplexity 4.387276285 4.736927134 4.387276285 penalties +7.969656% +0.000000%
+6 ordered/full/fixed perplexity 4.199964603 5.521181900 4.199964603 penalties +31.457820% +0.000000%
+8 ordered/full/fixed perplexity 4.154231633 5.781723794 4.154231633 penalties +39.176731% +0.000000%
+ordered change in perplexity from 6 to 8 -1.088889%
+full penalty at 8 positive True
+at 2 fixed-last penalty zero True
+at 8 fixed-last penalty zero True
+at 8 fixed-last penalty positive above 1e-11 False
+State aggregation, binomial check and exact masses agree

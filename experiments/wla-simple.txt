@@ -1,0 +1,12 @@
+A alone, lag 1
+2 ordered/full/fixed perplexity 2.309401077 2.493452409 2.309401077 penalties +7.969656% +0.000000%
+latest position retained 50.000000% label retained 87.500000%
+6 ordered/full/fixed perplexity 2.309401077 3.035888306 2.309401077 penalties +31.457820% +0.000000%
+latest position retained 16.666667% label retained 59.207819%
+8 ordered/full/fixed perplexity 2.309401077 3.214148929 2.309401077 penalties +39.176731% +0.000000%
+latest position retained 12.500000% label retained 52.027606%
+zero fixed-last loss True
+ordered 6 and 8 agree True
+full penalty positive at 2 and 8 True
+at least 22.7% at 8 True
+integer mass, explicit permutations at 2 and independent DP agree
