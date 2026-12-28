@@ -1,0 +1,10 @@
+April decisions, recordings, times 2 1 1
+1 AMAR705.20200415T035958Z.flac 360 prior focal and peers 1 [0] current 0 [1] single matched True
+Second focal and current peers 0 [2] verified singleton True
+Old depths focal, neighbour 694.0 221.8 old rates -0.0044 1.3389
+Predicted S M -0.043282672 -0.150732872
+2 AMAR705.20200415T035958Z.flac 360 prior focal and peers 0 [1] current 1 [0] single matched True
+Second focal and current peers 2 [0] verified singleton True
+Old depths focal, neighbour 221.8 694.0 old rates 1.3389 -0.0044
+Predicted S M 0.613909305 0.721359505
+Same file True same issue True within-file overlap seconds 114 reciprocal True
