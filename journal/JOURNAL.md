@@ -2447,3 +2447,8 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
   - Criterion for #4259 published before any new score (1ca8eb273a4): the finding stands if turned whales reach the mended score in less than 2.5%.
   - E204 (next dive), E205 (water) and the second test: the mended reading decides, the first is told beside it, "undecided" if they differ. Written before any score of theirs.
   - **Lesson:** a screening has to be tried on the fullest files, not only on empty ones. And a result that sits on the borders of files is a result about files.
+  - **Outcome for #4259 (06:40 UTC, scored once): stands.** +0.22, reached in 0.18%, 448 pairs, 47 runs of dates. 5% of the pairs were missing. Cascadia alone from +0.91 to +0.80.
+- **#2331 merged 28 December, 06:18 UTC** (one rule for four behaviours, T-2331).
+- **E212 · Does a hunting whale fall silent sooner after another one has? (development 2021, 06:45 UTC)** E211 asked for ends of followed tracks, now the raw clicks are asked: 279 clean stops of loud whales, 130 times another one still clicked. It stops within ten minutes in 35 cases, 24 are expected from its own time in the dive. Empty beams are as quiet before a stop as after it, so stops are not easier to notice then.
+  - **A trap found with made-up whales:** if all whales have good and bad half hours, the test would say "held" in 38 to 80% of the tries with no answer at all. So a second question is needed: more in the first ten minutes than 10 to 60 minutes after a stop. 2021: 1.27 times (0.79 to 1.74), open.
+  - Next: the mended files of 2021, power of both questions, plan, then once on the test years.
