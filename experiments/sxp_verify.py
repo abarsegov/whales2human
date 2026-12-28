@@ -60,7 +60,8 @@ def links():
     assert run() == original
     # Ambiguity on either side eliminates the corresponding forecast.
     current["tracks"].append(state(1, 400., .3))
-    assert run() == [a]
+    # The first focal link survives but its neighbour is now ambiguous.
+    assert run() == [dict(a, single=False)]
     old["tracks"][0]["ids"].pop()
     assert not run()
 
