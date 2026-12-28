@@ -1,0 +1,14 @@
+Pairs, date runs, agreement 430 46 0.21232261
+Heaviest run, absolute weight share BACNH.20240316T183000Z BACNH.20240321T155000Z 0.141466
+Subset order n windows over-threshold flagged no-window median-of-medians max-of-medians
+all original 430 1971 5 0 0 0.166667 0.278638
+all reverse 430 1971 8 1 0 0.164062 0.305882
+heavy original 87 370 1 0 0 0.163265 0.250000
+heavy reverse 87 370 1 0 0 0.163538 0.250000
+Pair exclusions changed on reversal 1
+Excluded track, partner, original and reversed: flag minutes hits
+BACNH.20240922T000000Z 1 0 True 7 4 True 7 4
+BACNH.20240922T003000Z 1 0 True 4 3 True 4 3
+BACNH.20241025T002000Z 0 1 True 2 1 True 2 1
+CQSH.20240823T084000Z 1 2 True 3 2 True 3 2
+CQSH.20240823T090000Z 1 2 True 2 1 True 2 1

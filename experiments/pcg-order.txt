@@ -1,0 +1,42 @@
+Asymmetry BACNH.20240821T020000Z 2 1 kept kept scored True clicks 99 457
+original False shares@delay 0.200000@+0.66100 0.131579@+5.93684 0.352941@+2.94900 0.428571@-0.42199
+reverse True shares@delay 0.200000@-0.67643 0.157895@-5.84905 0.411765@+6.35132 0.428571@-7.26838
+All released within-stretch comparisons, hits in original order, asymmetries 1070 5 1
+Scored pairs, asymmetries 430 1
+Additional original survivors removed by either-order and both-track checks 1 7
+published score +0.21232261 turns reaching 16 of 10000
+all pairs: +0.21, turned whales reach it in 0.16%, 95% of them below +0.12. 430 pairs, 46 runs of dates
+without a vote: runs drawn again +0.10 to +0.36, whole runs turned reach it in 0.04%, 31 of 46 runs above 0
+without the heaviest run (14% of the weight): +0.24
+  less than 90 degrees apart  score +0.21, plain product +0.17, 363 pairs
+  more than 90 degrees apart  score +0.21, plain product -0.18, 67 pairs
+  less than 60                score +0.24, plain product +0.23, 310 pairs
+  60 to 120                   score +0.07, plain product -0.17, 91 pairs
+  more than 120               score +0.05, plain product -0.03, 29 pairs
+either-order score +0.21280724 turns reaching 15 of 10000
+all pairs: +0.21, turned whales reach it in 0.15%, 95% of them below +0.12. 429 pairs, 46 runs of dates
+without a vote: runs drawn again +0.10 to +0.36, whole runs turned reach it in 0.03%, 31 of 46 runs above 0
+without the heaviest run (14% of the weight): +0.24
+  less than 90 degrees apart  score +0.21, plain product +0.17, 362 pairs
+  more than 90 degrees apart  score +0.21, plain product -0.18, 67 pairs
+  less than 60                score +0.24, plain product +0.23, 309 pairs
+  60 to 120                   score +0.07, plain product -0.17, 91 pairs
+  more than 120               score +0.05, plain product -0.03, 29 pairs
+discordant-members score +0.21280724 turns reaching 15 of 10000
+all pairs: +0.21, turned whales reach it in 0.15%, 95% of them below +0.12. 429 pairs, 46 runs of dates
+without a vote: runs drawn again +0.10 to +0.36, whole runs turned reach it in 0.03%, 31 of 46 runs above 0
+without the heaviest run (14% of the weight): +0.24
+  less than 90 degrees apart  score +0.21, plain product +0.17, 362 pairs
+  more than 90 degrees apart  score +0.21, plain product -0.18, 67 pairs
+  less than 60                score +0.24, plain product +0.23, 309 pairs
+  60 to 120                   score +0.07, plain product -0.17, 91 pairs
+  more than 120               score +0.05, plain product -0.03, 29 pairs
+both-members score +0.20949164 turns reaching 18 of 10000
+all pairs: +0.21, turned whales reach it in 0.18%, 95% of them below +0.12. 427 pairs, 46 runs of dates
+without a vote: runs drawn again +0.10 to +0.35, whole runs turned reach it in 0.04%, 31 of 46 runs above 0
+without the heaviest run (14% of the weight): +0.24
+  less than 90 degrees apart  score +0.21, plain product +0.17, 360 pairs
+  more than 90 degrees apart  score +0.21, plain product -0.18, 67 pairs
+  less than 60                score +0.24, plain product +0.22, 307 pairs
+  60 to 120                   score +0.07, plain product -0.17, 91 pairs
+  more than 120               score +0.05, plain product -0.03, 29 pairs
