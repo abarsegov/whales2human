@@ -1,0 +1,17 @@
+# Can two copies of a single angular slope receive different simulated measurements?
+
+DNE-01 to 03, [R77 follow-up in #4259](https://github.com/DenisSergeevitch/whales2human/pull/4259). The 2024 [Clayoquot source](https://github.com/abarsegov/whales2human/tree/c918b0fb5d5a2dfb5f5bf4845b0da04f0d6687ac/experiments/pacific-boxes), the earlier [partial bounds](pacific-current.md), the author's two omission results and carried.py summaries are known. Freeze before counting repeated fitted segments or comparing noise schemes. No other site test or raw audio.
+
+## DNE-01. Check the newly released run totals
+
+Read water-runs.txt and the original tracks-2024.csv.gz. Recompute the 16 Clayoquot run boundaries, 165 paired track occurrences, direction weights and heard masses. Cross-check the printed entries to ±0.000501. For each run omission and the full table bound near weight and modeled over observed mass using ±0.0005 per printed term, including zero as a lower bound. Call a switch only if the entire intervals pass both rules (near > .5 and size >= .5). Check all 16 omissions and report any indeterminacy. The hourly vectors are unavailable here. This checks aggregation only.
+
+## DNE-02. Is fresh error on every appearance consistent with the observations?
+
+Reconstruct the source's 131 pairs, 76 linked names and +0.25 rounded score or stop. Identify a slope by (recording, track index, exact indices of points used for fitting). For all 262 appearances count distinct slopes, repeats, tracks and partially shared regressions. Identical observations must give identical fitted estimates. Verify equal angle, standard error, linked name and slope within identical keys. Count pairs touched by repeats. For the published code, identify whether a single realization reuses the noise draw when the key repeats. If no key repeats, there is no exact-duplication objection.
+
+## DNE-03. Is a change material in a reference simulation?
+
+This is a mechanism check without a current, **not a replay of the author's measured-current worlds**. Retain the actual geometry, per-overlap slope errors and linked names. One isotropic heading per linked name, speed 1 m/s, 4,000 worlds, NumPy seed 7701. Use the parent's common range fitted from median absolute noiseless drift and the observed median. Compare the same headings under independent unit normal errors by appearance, one shared draw per exact slope (use the first occurrence), and one draw per original bearing point propagated to slopes using normalized centred times. The last two approaches preserve unit marginal variance and exact copies. The point model is a sensitivity, since adjacent bearings already overlap in time.
+
+Report median and central 95% score intervals, frequency at or above the actual observed score, and paired frequency changes with Monte Carlo standard errors. Define a notable change in this reference only as at least 2 percentage points and more than two paired standard errors, or a median change of at least .02. Also report frequency of sign disagreement between each duplicate appearance and its first occurrence and median absolute noisy drift versus calibration target. Keep any structural issue separate from its numerical impact. The same program may optionally accept local hourly vectors to test the identical comparison at 1 m/s without redistributing them. No search over speed, seeds or observations. Keep the original annual result distinct.
