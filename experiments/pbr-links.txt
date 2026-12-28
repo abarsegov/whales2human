@@ -1,0 +1,12 @@
+Verified BPF decisions and raw snapshots 268 153
+Bearing SHA256 0b482dc438d0d3141025b5e2a191ea1694fe9f24a3e1c090cd71e8e20b54a2c2
+Geometry rotation missing no-match ambiguous unique both-single
+base 0 0 58 65 145 43
+base 90 0 263 1 4 0
+base 180 0 268 0 0 0
+base 270 0 243 9 16 0
+h900 0 1 69 55 143 36
+h900 90 1 262 1 4 0
+h900 180 1 267 0 0 0
+h900 270 1 242 6 19 0
+Assignment SHA256 f4307b20b0ed0796fa13161990c6ae79b132879ed5e75b3882d06c6f27c4272c
