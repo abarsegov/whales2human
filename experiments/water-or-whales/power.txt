@@ -1,0 +1,37 @@
+16 runs of dates of 2024, drawn again. Held: turned whales reach the score in less than 2.5%. Beyond: the same at every distance of the whales
+  16 runs, as in 2024                                           held  53%   beyond the water  46%
+  16 runs, half of 2024                                         held  14%   beyond the water  12%
+  16 runs, water alone, own speed 0.10 m/s                      held  68%   beyond the water   1%
+  16 runs, water alone, own speed 0.15 m/s                      held  20%   beyond the water   1%
+  16 runs, water alone, own speed 0.20 m/s                      held  11%   beyond the water   1%
+  16 runs, water alone, own speed 0.30 m/s                      held   3%   beyond the water   1%
+  16 runs, water alone, own speed 0.10 m/s, half other water    held  70%   beyond the water  22%
+  16 runs, water alone, own speed 0.15 m/s, half other water    held  34%   beyond the water   8%
+  16 runs, water alone, own speed 0.20 m/s, half other water    held  17%   beyond the water   6%
+  32 runs, as in 2024                                           held  91%   beyond the water  85%
+  32 runs, half of 2024                                         held  31%   beyond the water  27%
+  32 runs, water alone, own speed 0.10 m/s                      held  94%   beyond the water   1%
+  32 runs, water alone, own speed 0.15 m/s                      held  35%   beyond the water   2%
+  32 runs, water alone, own speed 0.20 m/s                      held  15%   beyond the water   2%
+  32 runs, water alone, own speed 0.30 m/s                      held   6%   beyond the water   0%
+  32 runs, water alone, own speed 0.10 m/s, half other water    held  94%   beyond the water  48%
+  32 runs, water alone, own speed 0.15 m/s, half other water    held  60%   beyond the water  17%
+  32 runs, water alone, own speed 0.20 m/s, half other water    held  24%   beyond the water   7%
+  48 runs, as in 2024                                           held  99%   beyond the water  98%
+  48 runs, half of 2024                                         held  43%   beyond the water  40%
+  48 runs, water alone, own speed 0.10 m/s                      held  99%   beyond the water   1%
+  48 runs, water alone, own speed 0.15 m/s                      held  50%   beyond the water   0%
+  48 runs, water alone, own speed 0.20 m/s                      held  18%   beyond the water   1%
+  48 runs, water alone, own speed 0.30 m/s                      held   4%   beyond the water   1%
+  48 runs, water alone, own speed 0.10 m/s, half other water    held 100%   beyond the water  71%
+  48 runs, water alone, own speed 0.15 m/s, half other water    held  74%   beyond the water  22%
+  48 runs, water alone, own speed 0.20 m/s, half other water    held  39%   beyond the water  12%
+  64 runs, as in 2024                                           held 100%   beyond the water 100%
+  64 runs, half of 2024                                         held  52%   beyond the water  51%
+  64 runs, water alone, own speed 0.10 m/s                      held 100%   beyond the water   1%
+  64 runs, water alone, own speed 0.15 m/s                      held  61%   beyond the water   1%
+  64 runs, water alone, own speed 0.20 m/s                      held  24%   beyond the water   2%
+  64 runs, water alone, own speed 0.30 m/s                      held   7%   beyond the water   2%
+  64 runs, water alone, own speed 0.10 m/s, half other water    held  99%   beyond the water  78%
+  64 runs, water alone, own speed 0.15 m/s, half other water    held  85%   beyond the water  30%
+  64 runs, water alone, own speed 0.20 m/s, half other water    held  41%   beyond the water  12%

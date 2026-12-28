@@ -1,0 +1,70 @@
+"""Do whales that are heard alone go the way of the water at Clayoquot Slope? Water carries everyone, company or not.
+
+    python3 lone.py score TABLE.csv.gz [...] CURRENT
+    python3 lone.py expect TABLE.csv.gz CURRENT        what carried whales would give, also when half of the water at the whales is not that at the meter
+
+Lone: a track in no pair, of a whale that is in no pair on that run of dates. Score sum(z s) / sum|z s| as in ../pacific-boxes/alone.py, s the current of the hour across the line of sight.
+Interval from drawing runs of dates again."""
+import sys
+
+import numpy as np
+
+import beyond as B
+import alone                                                                 # ../pacific-boxes
+import together as T
+import water
+
+far = T.far
+
+
+def lone(tables, folder):
+    """bearing, error, drift, current east and north, whale, run of dates of every lone track"""
+    files = {}
+    for t in tables:
+        files.update({k: v for k, v in T.read(t).items() if k[1].startswith("CQSH")})
+    r = alone.table(files, water.current(folder), B.HEADING)
+    day = r[:, 9].astype(int)
+    order = np.unique(day)
+    run = dict(zip(order, np.r_[0, np.cumsum(np.diff(order) > 1)]))
+    run = np.array([run[d] for d in day])
+    with_company = {(w, k) for w, k, p in zip(r[:, 7], run, r[:, 8]) if p}
+    keep = np.array([(w, k) not in with_company for w, k in zip(r[:, 7], run)])
+    r, run = r[keep], run[keep]
+    return r[:, 0], r[:, 1], r[:, 2], r[:, 3], r[:, 4], np.unique(r[:, 7], return_inverse=True)[1], np.unique(run, return_inverse=True)[1]
+
+
+def interval(z, s, run, reps=10000, seed=1):
+    N, M = np.bincount(run, z * s), np.bincount(run, abs(z * s))
+    d = np.random.default_rng(seed).integers(len(N), size=(reps, len(N)))
+    return N.sum() / M.sum(), *np.percentile(N[d].sum(1) / M[d].sum(1), [2.5, 97.5])
+
+
+def score(tables, folder):
+    b, err, k, u, v, who, run = lone(tables, folder)
+    y, lo, hi = interval(np.clip(k / err, -far.CUT, far.CUT), B.across(u, v, b), run)
+    print(f"{len(b)} lone tracks of {who.max() + 1} whales on {run.max() + 1} runs of dates: {y:+.2f} ({lo:+.2f} to {hi:+.2f})")
+
+
+def expect(table, folder, tries=2000):
+    b, err, k, u, v, who, run = lone([table], folder)
+    now, s, rng = np.array(list(water.current(folder).values())), B.across(u, v, b), np.random.default_rng(1)
+    print(f"{len(b)} lone tracks of {who.max() + 1} whales on {run.max() + 1} runs of dates in 2024. Likeness of drift and water if the water carries them (95% of the tries)")
+    for other in (False, True):
+        for speed in (0.1, 0.15, 0.2, 0.3, 0.5, 1.0):
+            L = []
+            for _ in range(tries):
+                w = s
+                if other:
+                    o = now[rng.integers(len(now), size=run.max() + 1)][run]
+                    w = np.sqrt(0.5) * (s + B.across(*o.T, b))
+                over = (w + speed * np.sin(rng.uniform(0, 2 * np.pi, who.max() + 1)[who] - np.radians(b))) / np.exp(rng.normal(0, 0.5, who.max() + 1))[who]
+                z = np.clip(over * np.median(abs(k)) / np.median(abs(over)) / err + rng.normal(0, 1, len(b)), -far.CUT, far.CUT)
+                L.append((z * s).sum() / abs(z * s).sum())
+            print(f"  own speed {speed:.2f} m/s{', half other water' if other else '':18s} {np.median(L):+.2f} ({np.percentile(L, 2.5):+.2f} to {np.percentile(L, 97.5):+.2f})")
+
+
+if __name__ == "__main__":
+    if sys.argv[1] == "score":
+        score(sys.argv[2:-1], sys.argv[-1])
+    else:
+        expect(*sys.argv[2:4])
