@@ -2349,3 +2349,8 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **Own pull request:** `claude/pacific-boxes`, 089236f0e64, page `discoveries/shared-course-pacific.md`, row "to open". First use of Ocean Networks Canada here, all instruments cited by DOI. Progress bar unchanged.
 - **#3834 merged** (7ff4f79cfa5). Taken out of the synchronising.
 - **New for the backlog:** is the likeness beyond 45 degrees really nothing (Atlantic and Pacific together, on new data), and does it fade from July to December (Barkley in the other years, planned as a look without a vote before it is scored).
+- **T-4259 (28 December, 00:10 UTC):** opened, Codex checks it independently (C53).
+- **The likeness fades with the angle in the Atlantic too** (`split_atlantic.py`, seasons scored before): shallow landers +0.50 up to 45 degrees, +0.34 to 90, -0.06 beyond. E041 had seen the same on other seasons. No season there (+0.44 in both half-years). Both questions are written into the plan of the second test at Barkley before its score.
+- **Can the current alone do it at Clayoquot Slope?** (`carried.py`, after the score). Made-up whales that swim each their own way, with the measured current added: 0.00 to +0.02 for whales of 0.5 m/s or more, +0.10 at 0.2 m/s, +0.41 at 0.1 m/s. Heard +0.25. So only for very slow whales, or a current eight times as strong. The guess of 3 km in the frozen check had assumed such slow whales without saying so.
+- **Lesson:** a distance that is guessed is also a guess about speed. Say both.
+- **Git store cleaned:** 21 thousand left-over files of my trial merges removed (11 GB), fourteen old drafts kept under `refs/keep`. 12.8 GB free.

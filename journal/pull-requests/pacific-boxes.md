@@ -27,7 +27,7 @@ Four recorders of Ocean Networks Canada stand on the sea floor at 641 to 2,657 m
 **Tried to break it**
 
 - **A turning recorder** makes whales on opposite sides go round together. They do not, and at Barkley Canyon the whales do not follow the compass of the frame. At the other three the compass is coarse.
-- **The current:** only Clayoquot Slope has a meter near by. The common way lies within 45 degrees of the current in 47% of the weight, and from 50% on our plan calls the current the likelier cause. **A narrow miss, so a part from the current is not excluded.** The whales that drift fastest are the most alike, +0.45 (0.21 to 0.75).
+- **The current:** only Clayoquot Slope has a meter near by. The common way lies within 45 degrees of the current in 47% of the weight, and from 50% on our plan calls the current the likelier cause. **A narrow miss.** Looked at again without a guess about distances: whales that swim 0.5 m/s or more, each its own way, would get a likeness of 0.00 to +0.02 from the measured current, and +0.25 was heard. It would do only for whales slower than 0.2 m/s (at Blake Escarpment they do about 1 m/s). So the current alone is unlikely, but not excluded. The whales that drift fastest are the most alike, +0.45 (0.21 to 0.75).
 - **One whale and its echo:** clicks of the two tracks match at one delay no more often than by chance.
 - **Bent sound** would act most on far whales. Whales whose clicks come in steeply, so from near, are the most alike.
 - **Left out one by one:** any recorder +0.18 to +0.35, any run of dates +0.20 to +0.24, any whale +0.19 to +0.24. Whales of other days in the same directions +0.03.
