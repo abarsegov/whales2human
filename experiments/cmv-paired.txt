@@ -1,0 +1,9 @@
+silent near: 100 cases, 11 encounters, +0.0673 [-0.0911, +0.2257]
+silent far: 126 cases, 10 encounters, -0.0139 [-0.0852, +0.0574]
+1000 draws, full aggregate SHA256 1a2f9ca27ebe469e877913c8b46551fd423ba3a9dc42c07b4da74c51ecf30534
+mixed calls actual 34 in 9 encounters, unsupported 0, control counts min/median/max 17/35/53
+near minus far: observed +2.9412% expected -0.7236%
+excess +3.6648% [-20.2811%, +27.6107%] two-sided rank 0.633
+omit one -4.6409% to +9.6312% jackknife SE 10.3842% move SD 8.2470%
+scalar check and 10 pp arithmetic offset check passed
+positive gate False upper limit under +10 pp False

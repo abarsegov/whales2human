@@ -1,0 +1,4 @@
+Verified manifest, five files and four parquet releases
+recordings 129 calls 445 clicks 639709
+counts near far unmatched unknown [100 126 166  10] total 402
+mixed codas 34 active encounters 9
