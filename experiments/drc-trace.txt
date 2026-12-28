@@ -1,0 +1,38 @@
+Attribution gate PASS
+Contributor audit. Paired detections, span, valid move per track
+AMAR705.20200503T153956Z.flac 120 contributors (1,)
+  focal 0 69 57.931s valid +1.3192 m/s 335.9 m
+  other 1 85 59.631s valid +2.1695 m/s 412.4 m
+  other 2 0 0.000s no earlier range -
+  group +2.1695 m/s, 412.4 m
+AMAR705.20200503T153956Z.flac 240 contributors (1,)
+  focal 0 70 58.356s valid +0.5561 m/s 450.2 m
+  other 1 79 59.286s valid +2.2447 m/s 628.2 m
+  other 2 0 0.000s no earlier range -
+  group +2.2447 m/s, 628.2 m
+Shared, gained, lost [1] [] [] stable singleton True
+Y, F, P +1.802000 +0.499410 +0.510060 P minus F loss -0.027632375
+ shift -6 focal valid True True old/current [1] [1] same memberships True
+ shift 6 focal valid True True old/current [1] [1] same memberships True
+AMAR705.20200503T155956Z.flac 180 contributors (1, 5)
+  focal 0 56 59.126s valid +0.9645 m/s 413.4 m
+  other 1 56 58.133s valid +0.8766 m/s 465.0 m
+  other 2 0 0.000s no earlier range -
+  other 3 0 0.000s no earlier range -
+  other 5 27 50.697s valid +2.1187 m/s 290.9 m
+  other 6 0 0.000s no earlier range -
+  group +1.4976 m/s, 377.9 m
+AMAR705.20200503T155956Z.flac 300 contributors (2,)
+  focal 0 46 58.615s valid +0.2032 m/s 473.1 m
+  other 1 0 0.000s no rate -
+  other 2 48 41.508s valid +1.0612 m/s 463.6 m
+  other 3 0 0.000s no earlier range -
+  other 5 0 0.000s no rate -
+  other 6 0 0.000s no earlier range -
+  group +1.0612 m/s, 463.6 m
+Shared, gained, lost [] [2] [1, 5] stable singleton False
+Y, F, P +0.508900 +0.185485 +0.213917 P minus F loss -0.017581718
+ shift -6 focal valid True True old/current [1, 5] [] same memberships False
+ shift 6 focal valid True True old/current [1, 5] [2] same memberships True
+Both updates kept one identical local ID False
+Checks of traced memberships, means and exact forecast algebra passed

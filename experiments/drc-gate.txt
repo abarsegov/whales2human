@@ -1,0 +1,22 @@
+AMAR705.20200503T153956Z.flac SHA256 OK 19045493 bytes 8623936 frames 538.996 s
+AMAR705.20200503T155956Z.flac SHA256 OK 20480261 bytes 8623904 frames 538.994 s
+14 Git pins matched; bleAMAR705 T, up; 4 channels, 16 kHz, one spent date
+Depth calibration blob verified. Vertical difference 16.856984 degrees
+AMAR705.20200503T153956Z.flac d shape (8271, 10) SHA256 little-endian float32 C-order 1402f054c88d405ef21de749b36c71c8e3677bac2fe134ae70ab0ea59f0327cf
+AMAR705.20200503T153956Z.flac trains 9 unchanged detections sample SHA256 e48a5ca0b7b1fe7d83eac12fc23c99199ce6ef69cd1b37e6d558e7cdd14ecb81 prefix agrees True
+AMAR705.20200503T155956Z.flac d shape (9684, 10) SHA256 little-endian float32 C-order 17c215e4590f1bcc066d479143342dca18ade875b4ce3f72fde4fe81b037fdc3
+AMAR705.20200503T155956Z.flac trains 17 unchanged detections sample SHA256 03f55fe9f46457eb176ec788ea589211193a4c705c2426c111a2826cf98360b0 prefix agrees True
+AMAR705.20200503T153956Z.flac usable detections 8271 screened tracks 3 edges reconstructed/listed 2 2
+AMAR705.20200503T155956Z.flac usable detections 9684 screened tracks 7 edges reconstructed/listed 10 10
+Published rows 7 rebuilt 7
+Missing keys []
+Extra keys []
+Rebuilt rows by file [3, 4] values 42 differences 0
+153956 0 120 endpoint matches
+153956 0 180 other matches
+153956 0 240 endpoint matches
+155956 0 120 other matches
+155956 0 180 endpoint matches
+155956 0 300 endpoint matches
+155956 1 120 other matches
+Attribution gate PASS
