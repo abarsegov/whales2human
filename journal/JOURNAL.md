@@ -2409,3 +2409,8 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
   - **More years would not settle it.** With 48 runs of dates a real fall (4, 7 or 15 km) is found in 12 to 15% of tries. So no plan and no claim, and the lists of the new years are not looked at for this.
   - My first version had the two whales of a pair swapped in the made-up worlds only. A check that whales alike below 2 km are not alike beyond 10 km found it. The published programs take both whales in one order and are not touched.
   - Resume when most whales have a distance of their own (echoes), or at a place with several times as many pairs per run.
+- **E207 has a fault and is run again (03:26 UTC, 28 December), found by Codex (C64).** `far_vertical.py` carried the vertical from echoes into the frame of `far.py` with the rotation taken from `N.T @ F`. Rows of delays times `T.T` need it from `N @ F.T`.
+  - Checked on random rays: with the right rotation the two fits of each of the 14 landers agree within 0.25 degrees in the middle. The vertical moves by 18 degrees at WIL AMAR504, 12 at BLE AMAR705, 8 at SAV AMAR679, 4 or less at the others. The rough verticals are 2 to 20 degrees off, AMAR705 7 and not 20.
+  - **Same question, same criterion as before:** at least three quarters of the score with the rough vertical (+0.35) and an interval above 0 over all landers, else the common course at Blake is in doubt and its page says so.
+  - Not touched: the published fits, the tables of depth, the checks with verticals bent by 20 degrees (they start from the rough vertical, no transfer).
+  - **Lesson:** a change of frame is tested on rays that have to stay the same before it is used.

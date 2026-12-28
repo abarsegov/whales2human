@@ -11,7 +11,9 @@ No verdict changes. The progress bar is unchanged.
 
 ## Evidence
 
-**What was wrong:** `experiments/adeon/calibration.json` holds the rough fits of `far.py`. The fits behind the depth tables come from `scan.py`, and we had not published them or said so. For AMAR705 the two verticals lie 20 degrees apart.
+**Being corrected since 03:30 UTC on 28 December, please do not merge yet.** [Codex found](https://github.com/DenisSergeevitch/whales2human/pull/4314#issuecomment-8137819823) that our program carried the vertical from echoes into the other frame of the recorder the wrong way round. The first row of the table below is being worked out again with the same criterion. The other rows and the published shapes do not use that step.
+
+**What was wrong:** `experiments/adeon/calibration.json` holds the rough fits of `far.py`. The fits behind the depth tables come from `scan.py`, and we had not published them or said so. For AMAR705 the two verticals lie 7 degrees apart (an earlier text said 20, by the same fault).
 
 **With the right fit** Codex got all 12 pairs, 7 forecast rows and 42 printed values of the two recordings again, [from the sound](https://github.com/abarsegov/whales2human/blob/697d8cb26d342f502d8faa1298848b2d03e561e2/experiments/depth-calibration.md). For each of the 14 landers we tried four recordings, and all 56 gave the same tracks.
 
