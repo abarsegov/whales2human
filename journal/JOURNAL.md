@@ -2403,3 +2403,9 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **E207, result (03:04 UTC, 28 December): the finding stands.** 14 landers, echo vertical against rough one: +0.35 (0.30 to 0.42) against +0.35 (0.30 to 0.39), 184 station-days. Without AMAR384 and CHB +0.34 against +0.33. Asked was three quarters of the size. Afterwards, no vote: verticals bent by 20 degrees leave the test that held off the coast at +0.40 to +0.65 (all six meet the plan), the one that failed at -0.10 to +0.24 (none does), the first test in the Gulf of Maine at +0.32 to +0.44.
   - Codex repeated the two AMAR705 recordings from the sound with the right fit: all 12 pairs, 7 rows, 42 values (C62).
   - Written up as `claude/array-shapes`, to open. **Lesson:** a file of fitted numbers says in its own first line which tables it belongs to.
+- **E208, do whales nearer to each other swim more alike? Closed on power, before a plan (03:13 UTC, 28 December).** Exploratory, the 131 pairs of 2024 at Clayoquot Slope already scored, distances borrowed (whales 525 m deep).
+  - Nearer than 10 km +0.42 (71 pairs), farther -0.05 (60 pairs), difference +0.47 (0.18 to 1.20 from 16 runs of dates). The 10 km were chosen after looking at four classes.
+  - **The rival explains it.** If the common way does not fall with distance at all, a difference as large comes in 8.6% of made-up worlds as alike as this one.
+  - **More years would not settle it.** With 48 runs of dates a real fall (4, 7 or 15 km) is found in 12 to 15% of tries. So no plan and no claim, and the lists of the new years are not looked at for this.
+  - My first version had the two whales of a pair swapped in the made-up worlds only. A check that whales alike below 2 km are not alike beyond 10 km found it. The published programs take both whales in one order and are not touched.
+  - Resume when most whales have a distance of their own (echoes), or at a place with several times as many pairs per run.

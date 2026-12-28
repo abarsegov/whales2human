@@ -26,7 +26,7 @@ No verdict changes. The progress bar is unchanged.
 
 - **Units:** 8,722 and 7,667 pairs of whales in the first row. Most come from Blake Escarpment. The intervals draw station-days again (the page on the Gulf of Maine draws weeks, 0.24 to 0.56).
 - **Asked beforehand for the first row:** at least three quarters of the score, interval above 0. The other rows were run after the first landers had been seen and have no vote.
-- **What it leaves open:** no echoes tell the vertical at the recorders of the last three rows. @lemonleks finds verticals 50 and 77 degrees from ours at two of them ([#2986](https://github.com/DenisSergeevitch/whales2human/pull/2986)). A recorder that turns or a current that carries everyone is a different question and not touched here.
+- **What it leaves open:** no echoes tell the vertical at the recorders of the last three rows. @lemonleks finds verticals 50 and 77 degrees from ours at two coastal recorders of the failed test, HAT and JAX, and the one at HAT upside down ([#2986](https://github.com/DenisSergeevitch/whales2human/pull/2986)). Bending by 20 degrees says nothing about errors that large. A recorder that turns or a current that carries everyone is a different question and not touched here.
 - **What would refute it:** a lander with a measured lean where the common course goes away with the right vertical.
 - **Sources:** SADEON and S-AEON in SOURCES.md. Nothing new was read.
 - **Replay:** `experiments/README.md`, sections on the depth tables and on Hatteras. `track_published.py`, `far_vertical.py`, `far_wrong.py`, `far_bent.py`. No manual step.
