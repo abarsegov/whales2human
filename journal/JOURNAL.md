@@ -2371,3 +2371,4 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
 - **Second question:** the 45 degrees, which are far better tested here (difference +0.55 in 2024) than at Barkley (+0.21).
 - **Order of work:** names of files (running), current of 2021 (running, a quarter of an hour for a month), sound only after `years.sh` and `apart.sh` have ended.
 - **Restart:** `cd $S/ww/experiments/water-or-whales`, sets.json of `$S/onc/cq/YEAR` has to be moved to `$S/onc/cq/YEAR/CQSH`, then `python3 read.py $S/onc/cq $S/onc/cur 4 YEARS`. `water.py get` needs xarray (`$S/xr`).
+- **T-4259 recounted by @sergey-nechaev's agent (01:10 UTC inbox)** with a program made from the words of the plan: +0.212, 0.22%, and the same two halves by angle. New check of theirs: whales mirrored before the pairs are chosen give +0.002, so the 12 degrees make no likeness. Answer `4259-a`. N105: among made-up seas as alike as the real one the water leaves as much in 5 to 19%.
