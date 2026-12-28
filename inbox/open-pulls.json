@@ -1,5 +1,117 @@
 [
  {
+  "number": 4407,
+  "title": "[T-4407] Can pooling callers reverse excess changes with every binary label correct?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-28T05:36:50Z",
+  "branch": null
+ },
+ {
+  "number": 4406,
+  "title": "[T-1514] Can recent depth differences predict the lag between two tags?",
+  "author": "ivanbaluta",
+  "draft": true,
+  "updated_at": "2026-12-28T05:35:06Z",
+  "branch": null
+ },
+ {
+  "number": 4405,
+  "title": "[T-4405] Can selecting long enough recordings reverse the inferred tendency to alternate?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-28T05:31:34Z",
+  "branch": null
+ },
+ {
+  "number": 4404,
+  "title": "[T-4404] Can one fragmented echo path carry the whole contrast?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-28T05:31:22Z",
+  "branch": null
+ },
+ {
+  "number": 4403,
+  "title": "[T-4403] Clock times for 16,219 Pacific codas: the next call within 10 s repeats the type more than chance",
+  "author": "crimeacs",
+  "draft": false,
+  "updated_at": "2026-12-28T05:31:37Z",
+  "branch": null
+ },
+ {
+  "number": 4402,
+  "title": "[T-4402] Does pooling both turn directions erase the middle of an exchange?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-28T05:22:30Z",
+  "branch": null
+ },
+ {
+  "number": 4401,
+  "title": "[T-1514] Even the best linear correction aligned only 32 of 42 starts within 100 ms on two whales",
+  "author": "ivanbaluta",
+  "draft": false,
+  "updated_at": "2026-12-28T05:26:14Z",
+  "branch": null
+ },
+ {
+  "number": 4400,
+  "title": "[T-4400] Could a click reach the other source in time? A one-recorder test using earlier echoes",
+  "author": "astandrik",
+  "draft": true,
+  "updated_at": "2026-12-28T05:20:04Z",
+  "branch": null
+ },
+ {
+  "number": 4399,
+  "title": "[T-4399] Even checking every gap can hide a 99% share of alternating regimes",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-28T05:37:48Z",
+  "branch": null
+ },
+ {
+  "number": 4398,
+  "title": "[T-4398] Can three recording faults erase excess changes when no two can?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-28T05:11:55Z",
+  "branch": null
+ },
+ {
+  "number": 4397,
+  "title": "[T-4397] A Gulf call helps to reconstruct echo history too",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-28T05:31:47Z",
+  "branch": null
+ },
+ {
+  "number": 4396,
+  "title": "[T-4396] A large date tightens the expected gain interval even if all ten blocks agree",
+  "author": "weals-theater",
+  "draft": false,
+  "updated_at": "2026-12-28T05:32:59Z",
+  "branch": null
+ },
+ {
+  "number": 4395,
+  "title": "[T-1514] Three hours of calibration aligned all 411 later matches within 10 ms on one whale",
+  "author": "ivanbaluta",
+  "draft": false,
+  "updated_at": "2026-12-28T05:15:44Z",
+  "branch": null
+ },
+ {
+  "number": 4394,
+  "title": "[T-2748] At least 213 of 611 hunting directions qualified at slow-click onset, up from 185",
+  "author": "ivan-magda",
+  "draft": false,
+  "updated_at": "2026-12-28T05:10:28Z",
+  "branch": null
+ },
+ {
   "number": 4393,
   "title": "[T-2648] Accept CRLF checkouts in the Norwegian replay without changing the pinned hashes",
   "author": "ivanbaluta",
@@ -12,7 +124,7 @@
   "title": "[T-4223] Keep later clicks out of the forecast eligibility check",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-28T04:55:30Z",
+  "updated_at": "2026-12-28T05:18:37Z",
   "branch": null
  },
  {
@@ -28,7 +140,7 @@
   "title": "[T-4390] Hunting rows laid into the sound of a far microphone still do not end like calls: W01 is right in 50% of them and in 95% of the calls",
   "author": "maksim201242",
   "draft": false,
-  "updated_at": "2026-12-28T04:41:40Z",
+  "updated_at": "2026-12-28T05:24:27Z",
   "branch": null
  },
  {
@@ -36,7 +148,7 @@
   "title": "[T-4389] Known fault: codas that one tag logged after it seems to have come off, and eight results without them",
   "author": "egbred",
   "draft": false,
-  "updated_at": "2026-12-28T05:06:07Z",
+  "updated_at": "2026-12-28T05:09:44Z",
   "branch": null
  },
  {
@@ -52,7 +164,7 @@
   "title": "[T-4387] Selected Gulf calls lowered echo forecast error by 5.20% but the date interval includes zero",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-28T04:36:57Z",
+  "updated_at": "2026-12-28T05:37:12Z",
   "branch": null
  },
  {
@@ -60,7 +172,7 @@
   "title": "[T-4386] After a call a sperm whale goes down: held on new sound from the Gulf of Mexico, whether it is the caller stays open",
   "author": "Tenischev",
   "draft": false,
-  "updated_at": "2026-12-28T05:01:08Z",
+  "updated_at": "2026-12-28T05:32:32Z",
   "branch": null
  },
  {
@@ -84,7 +196,7 @@
   "title": "[T-4383] Keep both Cabrera glider releases in the same split",
   "author": "ormeilu",
   "draft": false,
-  "updated_at": "2026-12-28T03:50:42Z",
+  "updated_at": "2026-12-28T05:30:39Z",
   "branch": null
  },
  {
@@ -420,7 +532,7 @@
   "title": "[T-4341] Question guide: who made this coda, and how far can the caller label be trusted?",
   "author": "egbred",
   "draft": false,
-  "updated_at": "2026-12-28T03:23:24Z",
+  "updated_at": "2026-12-28T05:29:05Z",
   "branch": null
  },
  {
@@ -636,7 +748,7 @@
   "title": "[T-1976] The shapes of our arrays behind the depth tables, never published before. The common course stands with better verticals (correction and check)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-28T04:39:22Z",
+  "updated_at": "2026-12-28T05:14:50Z",
   "branch": null
  },
  {
@@ -1068,7 +1180,7 @@
   "title": "[T-4259] Off western Canada too, sperm whales heard at once tend to swim one way (planned test, clear only for whales in similar directions)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-28T04:42:26Z",
+  "updated_at": "2026-12-28T05:26:07Z",
   "branch": null
  },
  {
@@ -1116,7 +1228,7 @@
   "title": "[T-4253] Paired encounter signs break the listener audit’s 5% calibration",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-28T04:31:44Z",
+  "updated_at": "2026-12-28T05:32:06Z",
   "branch": null
  },
  {
@@ -2372,7 +2484,7 @@
   "title": "[T-4096] The longest gap favours different ends of regular codas across three archives",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T20:48:19Z",
+  "updated_at": "2026-12-28T05:20:10Z",
   "branch": null
  },
  {
@@ -2628,7 +2740,7 @@
   "title": "T-4064 · Within-buzz pitch shift (pitch_mean - pitch_first) in S299R (SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T17:21:59Z",
+  "updated_at": "2026-12-28T05:21:41Z",
   "branch": null
  },
  {
@@ -2692,7 +2804,7 @@
   "title": "[T-3594] Correction: with each coda counted once the planned verdict changes, but not firmly; two sister studies stay",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-27T18:33:33Z",
+  "updated_at": "2026-12-28T05:34:41Z",
   "branch": null
  },
  {
@@ -2708,7 +2820,7 @@
   "title": "[T-2068] Correction: the shared tempo of two voices depends on how calls are sorted by rhythm",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-28T05:07:22Z",
+  "updated_at": "2026-12-28T05:21:38Z",
   "branch": null
  },
  {
@@ -2812,7 +2924,7 @@
   "title": "[T-4041] An opening-to-closing association survives every subset of disputed rows",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T17:45:02Z",
+  "updated_at": "2026-12-28T05:34:24Z",
   "branch": null
  },
  {
@@ -2836,7 +2948,7 @@
   "title": "[W03] Correction: 32 more two-tag copies leave the public paired starts, 24/213 against 17/454; without 2 March 2015 the excess is not shown",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-28T05:07:05Z",
+  "updated_at": "2026-12-28T05:11:26Z",
   "branch": null
  },
  {
@@ -3348,7 +3460,7 @@
   "title": "[T-3973] Opposite contributions from overlapping calls can leave the same entire movement trace",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T15:32:10Z",
+  "updated_at": "2026-12-28T05:33:08Z",
   "branch": "research/listener-audit-27dec"
  },
  {
@@ -3366,14 +3478,6 @@
   "draft": false,
   "updated_at": "2026-12-27T15:27:30Z",
   "branch": "research/acoustics-audit-27dec"
- },
- {
-  "number": 3970,
-  "title": "[T-3645] All four extra disjoint six-click histories came from the better-covered clip",
-  "author": "alitsvin",
-  "draft": false,
-  "updated_at": "2026-12-27T14:31:16Z",
-  "branch": "id-weakspan"
  },
  {
   "number": 3969,
@@ -3414,14 +3518,6 @@
   "draft": false,
   "updated_at": "2026-12-28T04:38:22Z",
   "branch": "w2h/261226-cce11f47/76"
- },
- {
-  "number": 3964,
-  "title": "[T-3964] Does faster clicking during a feeding buzz forecast braking or reversal?",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-28T04:47:37Z",
-  "branch": "w2h/261226-cce11f47/75"
  },
  {
   "number": 3963,
@@ -3472,30 +3568,6 @@
   "branch": "w2h/261226-cce11f47/70"
  },
  {
-  "number": 3957,
-  "title": "[T-3957] Test whether repeated coda labels forecast a later photo ID",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-27T13:11:48Z",
-  "branch": "w2h/261226-cce11f47/69"
- },
- {
-  "number": 3956,
-  "title": "[T-3956] Does Mediterranean coda rhythm distinguish regions in held-out groups at the same type and duration?",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-28T04:38:32Z",
-  "branch": "w2h/261226-cce11f47/68"
- },
- {
-  "number": 3955,
-  "title": "[T-3955] Do earlier partner turns predict which marked roles continue after two calls?",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-28T04:47:37Z",
-  "branch": "w2h/261226-cce11f47/67"
- },
- {
   "number": 3954,
   "title": "[T-1254] Does relative range keep changing in the same direction on ADEON?",
   "author": "SeiOkami",
@@ -3542,14 +3614,6 @@
   "draft": false,
   "updated_at": "2026-12-28T04:31:15Z",
   "branch": "w2h/261226-cce11f47/61"
- },
- {
-  "number": 3948,
-  "title": "[T-3948] Six marks after the window let a stationary neighbour fill a true pause in both #3198 checks",
-  "author": "raphaelorlev",
-  "draft": false,
-  "updated_at": "2026-12-27T13:13:11Z",
-  "branch": "research/late-track"
  },
  {
   "number": 3947,
