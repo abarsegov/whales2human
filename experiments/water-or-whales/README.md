@@ -5,6 +5,7 @@
 - [Plan](plan.md), written before any sound of these years was opened.
 - [`beyond.py`](beyond.py) takes the water out and scores the rest, [`lone.py`](lone.py) asks whales without company, [`read.py`](read.py) reads the years. [What it can find](power.txt), [what lone whales would show](lone-expect.txt), [how often they clear the water](lone-power.txt), [what the question about the angle can find](angle-power.txt), [the verdict when lone whales are faster](stress.txt).
 - [`distance.py`](distance.py) tells from the echo off the surface how far away and how fast the whales are: [2024](distance-2024.txt), [what water makes of such whales](made-2024.txt), [heights and delays](heights-2024.csv.gz).
+- [`layers.py`](layers.py) asks whether the water gets stronger towards the whales: [2024](layers-2024.txt).
 - [`company.py`](company.py) compares the speeds of lone whales and of those in company, with [the loudness of their clicks in 2024](levels-2024.csv.gz).
 
 ```sh
@@ -20,6 +21,7 @@ python3 company.py look levels-2024.csv.gz work/t24/CQSH           # needs the c
 python3 company.py compare ../pacific-boxes/tracks-2024.csv.gz levels-2024.csv.gz > company-2024.txt
 python3 distance.py look heights-2024.csv.gz work/t24/CQSH
 python3 distance.py speed ../pacific-boxes/tracks-2024.csv.gz heights-2024.csv.gz work/current-2024 > distance-2024.txt
+python3 layers.py ../pacific-boxes/tracks-2024.csv.gz work/current-2024 > layers-2024.txt
 python3 distance.py made ../pacific-boxes/tracks-2024.csv.gz heights-2024.csv.gz work/current-2024 > made-2024.txt
 python3 stress.py ../pacific-boxes/tracks-2024.csv.gz work/current-2024 > stress.txt
 python3 read.py work/cq work/current 8 2021 ...                    # counts only, years in the order of the plan. Fetches the current of dates with pairs, needs xarray and h5netcdf

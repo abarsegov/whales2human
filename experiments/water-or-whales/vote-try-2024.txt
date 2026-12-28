@@ -1,3 +1,7 @@
 51 tracks with an echo that fits. Depth taken: 525 m
-company: 209 tracks at 16.7 km, own speed 0.68 m/s (0.55 to 0.75)
-alone: 171 tracks at 16.8 km, own speed 0.58 m/s (0.47 to 0.79)
+company: 209 tracks. Water across the line of sight, 620 to 800 m: 0.059 m/s, so the bar is 0.30 m/s
+  525 m deep, 16.7 km away: own speed 0.68 m/s (0.55 to 0.75)
+  800 m deep, 13.0 km away: own speed 0.49 m/s (0.42 to 0.57)
+alone: 171 tracks. Water across the line of sight, 620 to 800 m: 0.070 m/s, so the bar is 0.30 m/s
+  525 m deep, 16.8 km away: own speed 0.58 m/s (0.47 to 0.79)
+  800 m deep, 13.1 km away: own speed 0.45 m/s (0.32 to 0.58)

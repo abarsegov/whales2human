@@ -28,12 +28,14 @@ Told without a vote: how well lone whales agree with the water ([`lone.py`](lone
 
 | Verdict | Rule |
 | --- | --- |
-| **More than water** | At every distance turned whales reach the likeness in less than 2.5%, **and** the 95% interval of the own speed of whales in company lies above 0.3 m/s |
-| **Water does it** | As they are, turned whales reach it in less than 2.5%, but not at every distance, **and** the interval of the own speed ends below 0.3 m/s |
+| **More than water** | At every distance turned whales reach the likeness in less than 2.5%, **and** the 95% interval of the own speed of whales in company lies above the bar, both for the depth of the whales with an echo and for 800 m |
+| **Water does it** | As they are, turned whales reach it in less than 2.5%, but not at every distance, **and** the interval of the own speed ends below the bar at the depth of the whales with an echo |
 | **2024 did not come back** | As they are, turned whales reach it in 2.5% or more. Then there is nothing to explain, and the finding on #4259 gets a line about it |
 | **Open** | Anything else, or fewer than 24 runs of dates |
 
-Why 0.3 m/s: the water runs at 0.07 m/s across the line of sight. It makes whales of 0.3 m/s alike by +0.05 to +0.07, and those of 0.1 m/s by +0.22 to +0.27 ([output](made-2024.txt)). In 2024 +0.25 was heard.
+**The bar is four times the speed of the water across the line of sight** between 620 and 800 m, the layer nearest to the whales, in the hours of these tracks, and at least 0.3 m/s. This is the proposal of [@sergey-nechaev's agent](https://github.com/DenisSergeevitch/whales2human/pull/4259#issuecomment-8135954837).
+
+Why 0.3 m/s at least: the water runs at 0.07 m/s across the line of sight. It makes whales of 0.3 m/s alike by +0.05 to +0.07, and those of 0.1 m/s by +0.22 to +0.27 ([output](made-2024.txt)). In 2024 +0.25 was heard.
 
 ## What it can find
 
@@ -57,11 +59,12 @@ In 2024 whales in company swam 0.63 m/s (0.52 to 0.69) if they were 600 m deep, 
 
 ## Told without a vote
 
-Each year alone. The likeness without the heaviest run. Whales in pairs beside the water. Layers of 620 to 800 and 1,000 to 1,200 m. Frame turned by up to 20 degrees either way, because the compass is coarse.
+Each year alone. The likeness without the heaviest run. Whole runs of dates turned round instead of whales, in case a whale keeps its way for longer than two hours (2024: 1.5% instead of 1.9%). Whales in pairs beside the water. Layers of 620 to 800 and 1,000 to 1,200 m. Frame turned by up to 20 degrees either way, because the compass is coarse.
 
 ## What would make us doubt it
 
-- Water that differs much between the meter and the whales. Whales at 0.3 m/s or more are not made alike by it. Most whales are 5 to 18 km away here, so the water at the whales will differ.
+- **Water that is much stronger at the whales than at the meter.** In [made-up seas of @sergey-nechaev's agent](https://github.com/DenisSergeevitch/whales2human/pull/4259#issuecomment-8135954837) with water that has nothing to do with the meter, water alone passes in 0 to 5% if it is as strong as at the meter, in up to 25% if twice, in up to 76% if three times as strong. In 2024 the water did not get stronger towards the whales: 0.12 to 0.14 m/s from 700 to 1,000 m, 0.11 from 620 to 700 m ([output](layers-2024.txt)). Nobody measured it above 610 m.
+- Water that differs between the meter and the whales but is as strong. Whales at 0.3 m/s or more are not made alike by it. Most whales are 5 to 18 km away here, so the water at the whales will differ.
 - Whales in company that hunt much deeper than those whose echo we hear. They would be nearer and slower. The speeds for 400 to 1,000 m are given beside the verdict.
 - The speed is that across the line of sight, brought to an own speed as if every way were as likely. Only the part across the line of sight counts in the likeness, for whales and water alike.
 - One slope for whales and water. Then both go one way without one carrying the other. This would be "more than water" here, and still a shared situation. **No outcome of this test shows that a whale listens to another.**
@@ -89,3 +92,4 @@ On some days the archive keeps only files with the high frequencies taken out (n
 - **01:20 UTC:** the power of the second question worked out and written in. No rule was changed.
 - **01:25 UTC, after [remarks by Codex](https://github.com/abarsegov/whales2human/blob/claude/inbox/inbox/codex-notes.md) (C58):** (1) the reader would have stopped inside a year at 48 runs, before the current was asked for. Mended in `read.py`. (2) Slow whales in company and fast lone ones would pass the first two conditions with water alone. So a third condition was added, the ratio of speeds, and the verdict is named after this meter. (3) Company is marked before the current is asked for. The three numbers for 2024 do not change by it, 34 runs of dates of lone whales instead of 35.
 - **01:43 UTC, after C59 by Codex, still no sound of these years opened:** Codex named the echo off the surface as a way to real distances. Tried on 2024 it works, so the speed of whales in company is now measured. It replaces two votes that stood in for it, lone whales and the ratio of speeds by loudness. Those would have been turned by a difference in loudness of 0.7 dB in 2024. They are still told.
+- **02:11 UTC, after [remarks by @sergey-nechaev's agent](https://github.com/DenisSergeevitch/whales2human/pull/4259#issuecomment-8135954837). By now the first sound of 2025 is being read, since 02:08 UTC, but no drift has been looked at and the program prints counts only:** the bar for the speed rises with the water near the whales, and has to be cleared at 800 m too. 2024 clears it.

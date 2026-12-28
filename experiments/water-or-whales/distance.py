@@ -233,7 +233,8 @@ def made(tracks, table, folder, tries=4000):
 
 
 def vote(folder, *files):
-    """own speed of whales in company: typical sea, depth in the middle of the tracks with an echo (525 m, as in 2024, if fewer than 20 have one)"""
+    """own speed of whales in company: typical sea, depth in the middle of the tracks with an echo (525 m, as in 2024, if fewer than 20 have one), and 800 m.
+    The bar: four times the water across the line of sight from 620 to 800 m in the hours of these tracks, at least 0.3 m/s (asked for by @sergey-nechaev)"""
     now, tab = water.current(folder), tables(sound())
     H = {(r["recording"], int(r["whale"])): r for t in files[1::2] for r in csv.DictReader(gzip.open(t, "rt"))}
     every = {x[0]: x for x in lone.every(files[::2])}
@@ -241,12 +242,18 @@ def vote(folder, *files):
     ok = f[:, 2] < 12
     depth = np.median(f[ok, 0]) if ok.sum() >= 20 else 525.0
     print(f"{ok.sum()} tracks with an echo that fits. Depth taken: {depth:.0f} m")
+    main_layer, water.TOP, water.BOTTOM = (water.TOP, water.BOTTOM), 620.0, 800.0
+    above = water.current(folder)
+    water.TOP, water.BOTTOM = main_layer
     for name, want in (("company", True), ("alone", False)):
         x = [every[k] for k in every if k in H and H[k]["height"] and every[k][7] == want]
         b, err, k = np.array([y[1:4] for y in x]).T
-        R = ranges(np.array([float(H[y[0]]["height"]) for y in x]), tab, depth)
-        cur = np.array([now.get(y[4], (np.nan, np.nan)) for y in x])
-        print(f"{name}: {len(x)} tracks at {np.median(R):.1f} km, own speed {'%.2f m/s (%.2f to %.2f)' % swim(k, err, R, B.across(cur[:, 0], cur[:, 1], b), np.array([y[6] for y in x]))}")
+        cur, up = (np.array([w.get(y[4], (np.nan, np.nan)) for y in x]) for w in (now, above))
+        a = np.nanmedian(abs(B.across(up[:, 0], up[:, 1], b)))
+        print(f"{name}: {len(x)} tracks. Water across the line of sight, 620 to 800 m: {a:.3f} m/s, so the bar is {max(0.3, 4 * a):.2f} m/s")
+        for z in (depth, 800.0):
+            R = ranges(np.array([float(H[y[0]]["height"]) for y in x]), tab, z)
+            print(f"  {z:.0f} m deep, {np.median(R):.1f} km away: own speed {'%.2f m/s (%.2f to %.2f)' % swim(k, err, R, B.across(cur[:, 0], cur[:, 1], b), np.array([y[6] for y in x]))}")
 
 
 if __name__ == "__main__":

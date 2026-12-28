@@ -1,0 +1,10 @@
+8712 hours of 2024. Speed in m/s: middle, one of ten hours above. Likeness with the layer 620 to 700 m (1 is the same water)
+    620 to   700 m  0.112  0.208   1.00
+    700 to   800 m  0.128  0.206   0.86
+    800 to   900 m  0.135  0.209   0.64
+    900 to  1000 m  0.125  0.206   0.48
+   1000 to  1100 m  0.107  0.200   0.40
+   1100 to  1200 m  0.081  0.172   0.30
+    620 to   800 m  0.118  0.199   0.95
+    700 to  1100 m  0.116  0.177   0.66
+Clayoquot Slope, 2024: whole runs of dates turned round or not at random reach the likeness in 1.51%, 16 runs
