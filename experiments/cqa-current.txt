@@ -1,0 +1,9 @@
+CQSH runs and paired track occurrences 16 165
+subsets, min and max crossing deletions, subsets with joint guarantee 1631 2 5 858
+near share after deleting any run 0.35909637 to 0.56901677
+largest near share after one deletion per subset 0.51961369 to 0.56901677
+size contradiction margin across subsets -0.32085165 to 0.36620746
+using primary pair weights 0.16643153 to 0.80842492
+using equal runs 0.31250000 to 0.68750000
+size crossover km 3.75000000 to 3.81000000
+all subsets force some deletion passing both gates False

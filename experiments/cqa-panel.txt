@@ -1,0 +1,7 @@
+pairs names runs 430 287 46
+score 0.212322610, tail 16/10000
+pooled dates 2024-01-18 2024-11-10
+place-first date extrema in source recount 2024-01-22 2024-04-28
+source together checks passed
+source recount checks passed
+source after checks passed

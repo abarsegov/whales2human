@@ -1,0 +1,10 @@
+half pairs 315 115 half runs 31 16 straddling 1 sites with both halves 3
+pooled first 0.27244392 second 0.03768045 gap 0.23476347
+exponential interval -0.02590334 0.48337267
+omissions losing support 0
+defined omission gaps 0.15975144 to 0.29141658
+equal common sites first 0.44124270 second 0.52281070 gap -0.08156800
+exponential interval -0.24542297 0.21914850
+omissions losing support 1
+defined omission gaps -0.18414348 to -0.00879316
+seasonal stability gate False
