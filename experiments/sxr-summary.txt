@@ -1,0 +1,5 @@
+Deployment files duration-seconds(n) long-files long-dates long-blocks cutoffs bytes-for-long
+sav509 40 [(299, 13), (539, 27)] 27 13 12 81 630422119
+sav679 8 [(299, 1), (537, 3), (539, 4)] 7 5 5 21 199236581
+wil504 30 [(299, 9), (539, 21)] 21 16 14 63 496780514
+all 78 [(299, 23), (537, 3), (539, 52)] 55 32 29 165 1326439214

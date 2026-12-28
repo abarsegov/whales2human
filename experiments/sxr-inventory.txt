@@ -1,0 +1,7 @@
+Roster sample, one-object, SXQ dates, BPF dates 160 112 12 12
+Array n registry station-fit season-date SXQ-date BPF-date break retained dates blocks bytes
+sav509 40 40 40 0 0 0 0 40 19 17 807887251
+sav679 13 13 13 0 0 5 0 8 6 6 212194041
+wil504 30 30 30 0 0 0 0 30 21 18 614089012
+wil532 29 29 29 0 0 0 29 0 0 0 0
+Retained files dates blocks bytes 78 43 36 1634170304

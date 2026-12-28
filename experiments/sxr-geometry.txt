@@ -1,0 +1,5 @@
+Common-delay and frame fixtures passed
+Array periods min-days min-pairs vertical-deg abs-elevation-deg(p50 p95 max) singular-values eligible
+sav509 1 11 2043 2.05780 1.42562 2.37132 2.50314 1.00448 0.99592 0.98774 1
+sav679 1 4 411 1.76993 1.39378 2.68247 2.86711 1.04490 1.00710 0.98851 1
+wil504 1 13 1405 1.22795 0.91714 1.51990 1.59156 1.00544 0.99922 0.98579 1
