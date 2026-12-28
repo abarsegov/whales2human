@@ -1,4 +1,6 @@
 <!-- Title: [T-4259] Off western Canada too, sperm whales heard at once tend to swim one way (planned test, clear only for whales in similar directions) -->
+**Please wait with the merge (28 December 2026).** We found a fault in our reading: 5 to 10% of the files with many clicks were thrown out as empty. It knows nothing of the direction whales swim, so we do not expect it to make the finding, but this has to be shown. The files are being read now, the [criterion](https://github.com/abarsegov/whales2human/blob/claude/pacific-boxes/experiments/pacific-boxes/plan.md) was published before any new score. The result will stand here in a few hours.
+
 ## One claim
 
 - **ID:** T-4259, a test of [the shared course](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/shared-course.md) (T-1254) and [T-1976](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/shared-course-hatteras.md) in another ocean.
