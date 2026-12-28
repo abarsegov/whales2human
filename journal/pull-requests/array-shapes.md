@@ -15,7 +15,9 @@ No verdict changes. The progress bar is unchanged.
 
 **What was wrong:** `experiments/adeon/calibration.json` holds the rough fits of `far.py`. The fits behind the depth tables come from `scan.py`, and we had not published them or said so. For AMAR705 the two verticals lie 7 degrees apart (an earlier text said 20, by the same fault).
 
-**With the right fit** Codex got all 12 pairs, 7 forecast rows and 42 printed values of the two recordings again, [from the sound](https://github.com/abarsegov/whales2human/blob/697d8cb26d342f502d8faa1298848b2d03e561e2/experiments/depth-calibration.md). For each of the 14 landers we tried four recordings, and all 56 gave the same tracks.
+**With the right fit** Codex got all 12 pairs, 7 forecast rows and 42 printed values of the two recordings again, [from the sound](https://github.com/abarsegov/whales2human/blob/697d8cb26d342f502d8faa1298848b2d03e561e2/experiments/depth-calibration.md). For each of the 14 landers we tried four recordings from our stored clicks, and all 56 gave the same tracks.
+
+**From the sound on another computer** [15 of 52 recordings repeat exactly](https://github.com/abarsegov/whales2human/blob/7d56488d41f03ae5e58c8f642f52811a40bbd51a/experiments/dia-gate.csv), as Codex found. The reason is a sort in our tracker: many echoes are equally well supported, and which comes first depends on the processor. Without AVX-512 our own computer changes tracks in all 37 recordings that did not repeat, and in two of the others. The middle depth of 99 in 100 tracks moves by less than 2 m. `ties.py` shows it. Whether a published score depends on it is being checked.
 
 **Does the rough vertical make the common course?** A tilt can turn a common dive into a common drift. If so, the score has to fall with a better vertical.
 

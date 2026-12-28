@@ -2414,3 +2414,9 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
   - **Same question, same criterion as before:** at least three quarters of the score with the rough vertical (+0.35) and an interval above 0 over all landers, else the common course at Blake is in doubt and its page says so.
   - Not touched: the published fits, the tables of depth, the checks with verticals bent by 20 degrees (they start from the rough vertical, no transfer).
   - **Lesson:** a change of frame is tested on rays that have to stay the same before it is used.
+- **Why Codex got only 15 of 52 recordings the same (C63), found 03:35 UTC, 28 December.** `lander.whales` gives out echoes from the best supported down with `np.argsort(-s)`. The support is a small whole number, many are equal, and numpy orders equals differently with and without AVX-512.
+  - Our machine told to do without AVX-512: other tracks in 39 of 52, **all 37 that Codex could not repeat** and 2 of the 15 it could. Every delay moved by one float32 step: 1 of 52. So it is the sort and not the last digits.
+  - Size: the middle depth of 99 in 100 tracks moves by less than 2 m, 1 or 2 of 450 tracks lose more than half of their clicks. With equals in the order in which they come both modes give the same 447 tracks.
+  - Not touched: `far.py`, `../pacific-boxes`, the frozen tests E204, E205 and T2 have no such sort.
+  - **Next, E209:** the planned scores that rest on `scan.py` tracks once more with equals as they come and from behind. Criterion, set now: every published verdict has to stay under both, else the page says that it hangs on the order of equals.
+  - **Lesson:** `kind="stable"` in every sort that decides something, and a second order as a check.
