@@ -1,0 +1,5 @@
+original pairs 15 of 22 [('both', 4), ('listed', 5), ('neither', 6)]
+stable unique under block omissions [('listed', 5)]
+co-unique comparisons fixed expanded 4 5 conflicts 0 0
+pivot neither omissions [('neither', 4)]
+control gate False candidate False

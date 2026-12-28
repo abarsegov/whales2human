@@ -1,0 +1,6 @@
+8 settings, one common pivot. allocations/feasible, screened then wider
+256/128 128/64 64/32 32/16 256/128 128/64 64/32 32/16
+pivot has no registered other tag. two S07 crops share exact PCM
+pairs [('clip', 1), ('interleaved', 5), ('overlap', 1), ('pass', 15)] retained blocks 4
+isolated [('other', 1), ('pass', 97)] retained blocks 5
+pivot support pass
