@@ -1,0 +1,19 @@
+Verified both writer paths. File counts [('exact', 15), ('numeric-only', 33), ('structural', 4)]
+Published/rebuilt/common rows 535 536 535
+Only published []
+Only rebuilt [('AMAR705.20200626T175956Z.flac', 2, 360)]
+Both endpoints in replay 257 of 257
+Replay fingerprint fdd41deaf1249d3d280662713778f338608ad784d2a21e7b6364ad59eb44d4dc
+Column, n, unequal text, numeric changes, median abs (all), median abs (changed), max, >1 printed unit, >1 m or 0.01 m/s. Worst key, original, replay.
+last_rate 535 214 214 0.00000 0.00345 0.3056 200 65
+  ('AMAR705.20200609T053956Z.flac', 1, 240) -0.0874 -0.3930
+rate_before 535 211 211 0.00000 0.00460 1.3795 204 61
+  ('AMAR705.20200703T225958Z.flac', 0, 120) 1.3839 0.0044
+depth_m 535 174 174 0.00000 0.40000 5.8000 136 36
+  ('AMAR705.20200626T165956Z.flac', 2, 180) 581.8 587.6
+next_rate 535 234 234 0.00000 0.00090 0.0913 202 26
+  ('AMAR705.20200626T173956Z.flac', 1, 120) 0.0767 -0.0146
+neighbours_rate 535 282 282 0.00010 0.00255 0.2823 266 59
+  ('AMAR705.20200626T175956Z.flac', 0, 360) 0.5537 0.2714
+neighbours_depth_m 535 222 222 0.00000 0.30000 260.4000 155 32
+  ('AMAR705.20200706T123958Z.flac', 0, 360) 600.0 339.6
