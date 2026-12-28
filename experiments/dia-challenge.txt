@@ -1,0 +1,40 @@
+Exact recordings 15 /52, pairs 54 /257, prior forced recovered 18 /32
+Verified contributor sets and means, known May cases, graph bounds and exact loss formulas
+Assignment fingerprint bf2bfc0c27d4d69a0d0156a9a8d455bce1275eeedaf41441210f88563c49d9d7
+Complete coverage False
+Primary n/files/dates/blocks 27 9 7 5
+  MSE F P H M 0.352405123 0.351875029 0.390243240 0.375857289
+  P-F -0.000530094 95% -0.011298931 +0.008481586 relative % -0.1506 95% -1.4882 +5.2418
+  H-F M-F +0.037838117 +0.023452165 P-F wins ties losses 4 0 3
+  P-F block -0.000800293 date deletion range -0.003826265 +0.003986952
+Both shifts n/files/dates/blocks 23 9 7 5
+  MSE F P H M 0.353709349 0.353354499 0.393395913 0.376719098
+  P-F -0.000354850 95% -0.011345206 +0.009246694 relative % -0.1004 95% -1.5065 +5.6659
+  H-F M-F +0.039686564 +0.023009749 P-F wins ties losses 4 0 3
+  P-F block -0.000445873 date deletion range -0.003962613 +0.004191404
+Without 3 May n/files/dates/blocks 26 8 6 4
+  MSE F P H M 0.128348987 0.132335939 0.140790582 0.130873607
+  P-F +0.003986952 95% +0.000145403 +0.010269431 relative % +3.0128 95% +0.2316 +6.2096
+  H-F M-F +0.012441595 +0.002524620 P-F wins ties losses 4 0 2
+  P-F block +0.005907727 date deletion range +0.000934957 +0.004880649
+Any overlap, original n/files/dates/blocks 50 13 8 6
+  MSE F P H M 0.354999387 0.354726811 0.388750524 0.374895416
+  P-F -0.000272575 95% -0.009697223 +0.007363007 relative % -0.0768 95% -1.3530 +4.1059
+  H-F M-F +0.033751137 +0.019896030 P-F wins ties losses 5 0 3
+  P-F block -0.001002783 date deletion range -0.003061076 +0.003635968
+Any overlap, shared tracks only n/files/dates/blocks 50 13 8 6
+  MSE F P H M 0.355203604 0.355287483 0.388750524 0.375369254
+  P-F +0.000083879 95% -0.009365374 +0.007685273 relative % +0.0236 95% -1.2912 +4.2387
+  H-F M-F +0.033546919 +0.020165650 P-F wins ties losses 6 0 2
+  P-F block -0.000587784 date deletion range -0.002653700 +0.004043344
+Changed overlap, original n/files/dates/blocks 13 4 3 3
+  MSE F P H M 0.346845774 0.340874349 0.344479849 0.345410532
+  P-F -0.005971424 95% -0.012497550 -0.001825207 relative % -1.7518 95% -256.0031 -1.4565
+  H-F M-F -0.002365925 -0.001435241 P-F wins ties losses 0 0 3
+  P-F block -0.005971424 date deletion range -0.008044533 -0.002708362
+Changed overlap, shared tracks only n/files/dates/blocks 13 4 3 3
+  MSE F P H M 0.347254598 0.342967525 0.344479849 0.347179526
+  P-F -0.004287073 95% -0.012911578 +0.000344620 relative % -1.2500 95% -1.6653 +48.3364
+  H-F M-F -0.002774749 -0.000075073 P-F wins ties losses 1 0 2
+  P-F block -0.004287073 date deletion range -0.006602920 +0.000025179
+Promising by all gates False
