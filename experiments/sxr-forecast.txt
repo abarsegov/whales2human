@@ -1,0 +1,14 @@
+Source files, verified 55 55
+Prefix SHA256 ba06908a58f8d185214ae7268e30a79ef24d493d3517533d8d436bfbdb3381b0
+scheduled files 55
+snapshots 275
+cutoffs 165
+current tracks 225
+ambiguous early tracks 0
+linked 148
+focal rates 14
+decisions 4
+same single 2
+Forecast files, slots, dates 2 3 2
+By issue [(240, 2), (300, 1), (360, 1)]
+Forecast SHA256 692699338f3e30a007fc594e97aa1c1e6e0615c33c7fbc5e03e6ae0e6d33ff89
