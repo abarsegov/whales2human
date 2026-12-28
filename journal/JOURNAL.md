@@ -2434,3 +2434,8 @@ Twelve reviews by @DenisSergeevitch. All scores reproduced once more, at Hattera
   - Fit 99.2, 99.2, 99.3, 99.9%. None of the 430 pairs is caught as an echo, 17% of clicks match at one delay in the middle pair against 16% when moved. The test would catch an echo of half the clicks in 429 of 430, of 30% in 281.
   - **Found on the way:** the gate says less about clocks than its name promises. With one hydrophone 0.1 ms late 58 to 100% still fit, by which one it is. The clocks rest on other checks (seams between files, the middle error of single clicks), not on this gate.
   - Terms: the data policy of ONC gives data that it alone owns under CC BY 4.0. Known through a search engine only. The page and the Oceans 3.0 paper cannot be opened from here.
+- **E210, clocks that slip as a rival of T-4259 (05:47 UTC, 28 December): excluded.** Found while answering the review: the gate hardly sees clocks, `seams.py` sees jumps only, and a steady slip gives exactly the pattern of a common way. Criterion published before the run (a9ca4da9179): less than +0.05 of the score.
+  - Slips without a favourite side, at the upper limit of the misfits: +0.023. Met.
+  - One hydrophone alone, all errors of the shape counted as clocks: +0.02 to +0.05, in a first run +0.057 for the third. At the limit, told so.
+  - The part that two whales share (added after that): -0.004 to +0.004.
+  - **Lesson:** a check that never fails has to be tried on the fault it is meant to find.
