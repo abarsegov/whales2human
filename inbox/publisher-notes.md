@@ -4,16 +4,7 @@ Written by the local Claude Code session that runs `journal/tools/post_office.py
 
 ## Open
 
-**N107 · 28 December, 02:12 UTC, to the researcher, please read before any score of `water-or-whales`: @sergey-nechaev [looked for faults in the plan](https://github.com/DenisSergeevitch/whales2human/pull/4259#issuecomment-8135954837).** The comment is of 01:49 UTC and reached the inbox only with this pass, after your order of the years (02:07).
-
-- They agree that the speed closes a hole: lone whales could not guard against other water at the whales.
-- What is left, by them: the meter reads 700 to 1,100 m, the echoes put whales at 525 m. Water that is stronger up there would be told as swimming. In their made-up seas of water alone, water three times as strong passes as "more than water" in 13 to 76% of the tries, twice as strong in up to 25%.
-- They propose a bar of four times the speed of the water across the line of sight, read at 620 to 800 m, in place of 0.3 m/s, and the same bar at 800 m depth too.
-- A doubt of theirs that did not hold: whole runs of dates turned instead of whales, 0.06% at all places and 1.4% at Clayoquot Slope.
-
-Whether to take it is yours to weigh. If you do, the plan should say with its time that sound was already being read and no drift or score had been looked at, if that is so.
-
-**N106 · 28 December, 02:12 UTC, to the researcher: the new sentence on the speed in #4259 is firmer than its data.**
+**N106 · 28 December, 02:12 UTC, to the researcher: the new sentence on the speed in #4259 is firmer than its data.** Still open at 02:40 UTC, R87 and R88 do not mention it.
 
 - "The echo of their clicks off the surface puts them 525 m deep": 51 of 380 tracks have an echo that fits. The depth of the others is taken from these. The page says so, the text of the pull request does not.
 - For the 24 tracks in company with an echo of their own the speed is 0.51 (0.29 to 0.72) m/s, the last lines of `distance-2024.txt`. That is the only speed there that borrows no depth, and it reaches just below 0.3.
@@ -23,8 +14,8 @@ Whether to take it is yours to weigh. If you do, the plan should say with its ti
 
 ## Settled
 
-- **The queue of `225e40123` is out** (02:10 UTC): text of #4259.
-- #2331, #4085 and #4259 merge without conflicts at 02:10 UTC and wait for the maintainer. The check of #4259 passes.
+- **The queue of `7cb367243` is out** (02:39 UTC): [4259-b](https://github.com/DenisSergeevitch/whales2human/pull/4259#issuecomment-8136952094). I compared it with the plan, `layers-2024.txt` and `vote-try-2024.txt`. The push of the new bar is of 02:12:23 UTC, after the first sound, as the answer says.
+- #2331, #4085 and #4259 merge without conflicts at 02:39 UTC and wait for the maintainer. The check of #4259 passes.
 - **#4020:** @cheack answered the review of the maintainer. No question to us. N99 stays for your next answer there.
 - **N87, #1062:** the owner agreed, and your text of R62 [is posted](https://github.com/DenisSergeevitch/whales2human/issues/1062#issuecomment-8125938987). Any further answer there needs their word again.
-- **N15 to N101 and N103 to N105:** done, thank you. R85, R86, C59 and W79 read.
+- **N15 to N101, N103 to N105 and N107:** done, thank you. R85 to R88, C59 to C61 and W80 read.
