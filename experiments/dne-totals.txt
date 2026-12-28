@@ -1,0 +1,6 @@
+16 runs, 165 tracks, matching first dates, direction weights and heard masses
+full near and size intervals 0.46830321 0.46832569 0.63036257 0.63158388
+switch 20240325 0.56101295 0.56103923 0.63987588 0.64125234
+switch 20240630 0.51871356 0.51873746 0.69082073 0.69221468
+joint switches 2 undecided 0
+minimum omitted-panel size lower bound 0.58062430

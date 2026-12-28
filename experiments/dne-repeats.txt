@@ -1,0 +1,5 @@
+131 pairs, 76 linked names, 262 slope appearances, score 0.24857516
+track occurrences 165 distinct regressions 238
+repeated keys 19 extra copies 24
+pairs touched 38 distinct overlapping regression pairs 99
+multiplicity and count [(1, 219), (2, 15), (3, 3), (4, 1)]

@@ -1,0 +1,8 @@
+current zero speed 1 m/s, 4000 worlds
+range km 18.058005 observed median abs drift 0.134835
+method / low median high / tail / copy sign disagreement / median abs noisy drift
+fresh -0.292523 0.004353 0.315524 0.064250 0.165260 0.131437
+once -0.295177 0.005769 0.317570 0.065750 0.000000 0.131442
+paired tail difference 0.001500 SE 0.001620 notable False
+points -0.299826 0.001205 0.316877 0.068000 0.000000 0.131617
+paired tail difference 0.003750 SE 0.003152 notable False
