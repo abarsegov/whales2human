@@ -1,0 +1,17 @@
+Heard +0.25. Whales that swim each its own way in the measured water, 600 m deep in the typical sea: middle likeness, and how often it is as large as the one heard
+  own speed 0.1 m/s                   +0.22    43.6%
+  own speed 0.2 m/s                   +0.10    21.4%
+  own speed 0.3 m/s                   +0.05    15.1%
+  own speed 0.4 m/s                   +0.03    12.0%
+  own speed 0.5 m/s                   +0.02    11.1%
+  own speed 0.6 m/s                   +0.01     9.6%
+  own speed 0.8 m/s                   +0.00     8.3%
+  own speed 1.0 m/s                   +0.00     7.8%
+  own speed 0.1 m/s, half other water +0.27    54.3%
+  own speed 0.2 m/s, half other water +0.13    26.2%
+  own speed 0.3 m/s, half other water +0.07    17.3%
+  own speed 0.4 m/s, half other water +0.04    13.5%
+  own speed 0.5 m/s, half other water +0.02    11.5%
+  own speed 0.6 m/s, half other water +0.01    10.2%
+  own speed 0.8 m/s, half other water +0.00     8.4%
+  own speed 1.0 m/s, half other water +0.00     8.0%

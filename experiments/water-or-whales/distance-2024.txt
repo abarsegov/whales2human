@@ -1,0 +1,42 @@
+54 of 380 tracks have at least 8 clicks with their echo
+typical sea: 51 fit. Depth in the middle 525 m (80% 275 to 700), distance 9.1 km (80% 4.8 to 14.2), misfit 0.9
+surface 3 degrees warmer: 45 fit. Depth in the middle 600 m (80% 370 to 815), distance 9.5 km (80% 4.8 to 12.9), misfit 2.1
+surface 3 degrees colder: 37 fit. Depth in the middle 425 m (80% 145 to 520), distance 6.7 km (80% 4.4 to 9.6), misfit 4.3
+straight rays: 43 fit. Depth in the middle 550 m (80% 220 to 765), distance 8.5 km (80% 4.8 to 15.7), misfit 3.7
+
+The current across the line of sight: 0.071 m/s in the middle, one of ten hours above 0.119
+
+Speed over ground across the line of sight, m/s, middle of the tracks. In brackets behind it the own speed that this takes, with 95%
+  typical sea                400 m deep: company at 18.4 km 0.50 [0.75, 0.61 to 0.85], alone at 18.5 km 0.45 [0.67, 0.53 to 0.91]
+  typical sea                600 m deep: company at 15.7 km 0.41 [0.63, 0.52 to 0.69], alone at 15.8 km 0.38 [0.55, 0.42 to 0.74]
+  typical sea                800 m deep: company at 13.0 km 0.33 [0.49, 0.42 to 0.57], alone at 13.1 km 0.31 [0.45, 0.32 to 0.58]
+  typical sea               1000 m deep: company at  9.9 km 0.24 [0.34, 0.27 to 0.44], alone at 10.0 km 0.23 [0.33, 0.21 to 0.40]
+  surface 3 degrees warmer   400 m deep: company at 15.4 km 0.43 [0.65, 0.52 to 0.78], alone at 15.4 km 0.41 [0.62, 0.45 to 0.73]
+  surface 3 degrees warmer   600 m deep: company at 20.9 km 0.50 [0.75, 0.65 to 0.89], alone at 21.0 km 0.45 [0.67, 0.51 to 0.89]
+  surface 3 degrees warmer   800 m deep: company at 14.0 km 0.34 [0.50, 0.44 to 0.60], alone at 14.1 km 0.33 [0.48, 0.34 to 0.60]
+  surface 3 degrees warmer  1000 m deep: company at  9.9 km 0.24 [0.34, 0.27 to 0.44], alone at 10.0 km 0.23 [0.33, 0.21 to 0.40]
+  surface 3 degrees colder   400 m deep: company at 16.2 km 0.44 [0.66, 0.54 to 0.77], alone at 16.3 km 0.43 [0.64, 0.47 to 0.83]
+  surface 3 degrees colder   600 m deep: company at 14.5 km 0.39 [0.58, 0.48 to 0.65], alone at 14.6 km 0.36 [0.53, 0.40 to 0.70]
+  surface 3 degrees colder   800 m deep: company at 12.6 km 0.32 [0.48, 0.40 to 0.56], alone at 12.7 km 0.30 [0.44, 0.32 to 0.57]
+  surface 3 degrees colder  1000 m deep: company at  9.9 km 0.24 [0.34, 0.27 to 0.44], alone at 10.0 km 0.23 [0.33, 0.21 to 0.40]
+  straight rays              400 m deep: company at 30.0 km 0.72 [1.08, 0.90 to 1.30], alone at 30.0 km 0.62 [0.91, 0.72 to 1.20]
+  straight rays              600 m deep: company at 30.0 km 0.70 [1.05, 0.78 to 1.30], alone at 30.0 km 0.58 [0.85, 0.67 to 1.18]
+  straight rays              800 m deep: company at 30.0 km 0.65 [0.97, 0.69 to 1.28], alone at 30.0 km 0.54 [0.78, 0.53 to 1.18]
+  straight rays             1000 m deep: company at 30.0 km 0.59 [0.88, 0.58 to 1.09], alone at 30.0 km 0.54 [0.79, 0.36 to 1.08]
+
+The vertical of the array off by so many degrees, typical sea, 600 m deep, whales in company:
+  -1.0: 18.0 km, own speed 0.72, 0.60 to 0.78
+  -0.5: 16.9 km, own speed 0.68, 0.55 to 0.73
+  +0.5: 14.6 km, own speed 0.58, 0.48 to 0.65
+  +1.0: 13.3 km, own speed 0.53, 0.44 to 0.61
+
+Do clicks from higher up, so from nearer whales, come from whales that drift faster? If the distances are right the speed is the same
+   -2.3 to  -0.7 degrees, 18.2 km: drift 0.082 degrees a minute, error of it 0.035, own speed 0.61, 0.40 to 1.06
+   -0.7 to  +0.0 degrees, 16.8 km: drift 0.098 degrees a minute, error of it 0.033, own speed 0.68, 0.54 to 0.99
+   +0.0 to  +1.6 degrees, 14.8 km: drift 0.096 degrees a minute, error of it 0.038, own speed 0.62, 0.45 to 0.90
+   +1.6 to +25.0 degrees,  4.7 km: drift 0.243 degrees a minute, error of it 0.039, own speed 0.47, 0.31 to 0.56
+
+Only tracks with an echo, own distance: company 0.51 (0.29 to 0.72) on 24 tracks, alone 0.71 (0.12 to 0.99) on 27 tracks
+
+One whale from one recording to the next: change of distance, m/s
+  +0.5 +0.4 +1.2 +1.8 +1.2 +1.3 -0.2 +2.0 +1.3 -0.5 +0.2 +1.7 +2.7 +1.9 -1.8 +0.0 -3.2 +0.0

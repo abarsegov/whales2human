@@ -76,7 +76,7 @@ def power(table, folder, tries=300, reps=1000):
     heard, now = np.median(abs(np.r_[r[:, 3], r[:, 6]])), np.array(list(water.current(folder).values()))
     print(f"{len(R)} runs of dates of 2024, drawn again. Held: turned whales reach the score in less than 2.5%. Beyond: the same at every distance of the whales")
     for n in (16, 32, 48, 64):
-        for world in ("as in 2024", "half of 2024", 0.1, 0.15, 0.2, 0.3, -0.1, -0.15, -0.2):      # below 0: the water at the whales is not that at the meter
+        for world in ("as in 2024", "half of 2024", 0.1, 0.15, 0.2, 0.3, 0.5, -0.1, -0.15, -0.2, -0.3, -0.5):      # below 0: the water at the whales is not that at the meter
             held = beyond = 0
             for _ in range(tries):
                 x, at = [], 0

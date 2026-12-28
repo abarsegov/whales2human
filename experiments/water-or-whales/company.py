@@ -54,6 +54,7 @@ def compare(tracks, table, reps=10000):
     faster = lambda i: np.median(k[i][~with_[i]]) / np.median(k[i][with_[i]]) * 10 ** ((np.median(dB[i][with_[i]]) - np.median(dB[i][~with_[i]])) / 20)
     d = [faster(i) for i in draws if with_[i].any() and (~with_[i]).any()]
     print(f"  speed of lone whales by that of whales in company, drift times distance, distance from loudness: {faster(np.arange(len(k))):.2f} ({np.percentile(d, 2.5):.2f} to {np.percentile(d, 97.5):.2f})")
+    print(f"  lone whales louder at the whale by {20 * np.log10(2.5 / np.percentile(d, 97.5)):+.1f} dB would bring the upper end to 2.5")
     for name, q in (("drift, degrees a minute", [abs(x[3]) for x, _ in r]), ("level of the louder clicks, dB", [m[0] for _, m in r]), ("noise, dB", [m[1] for _, m in r]), ("steepness, degrees", [m[2] for _, m in r])):
         q = np.array(q)
         d = np.array([np.median(q[k][~with_[k]]) - np.median(q[k][with_[k]]) for k in draws if with_[k].any() and (~with_[k]).any()])

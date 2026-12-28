@@ -1,5 +1,6 @@
 209 tracks in company, 171 alone
   speed of lone whales by that of whales in company, drift times distance, distance from loudness: 1.13 (0.66 to 2.31)
+  lone whales louder at the whale by +0.7 dB would bring the upper end to 2.5
   drift, degrees a minute          company   0.108   alone   0.109   alone minus company +0.001 (-0.041 to +0.084)
   level of the louder clicks, dB   company -70.300   alone -71.300   alone minus company -1.000 (-5.900 to +3.550)
   noise, dB                        company -92.700   alone -92.900   alone minus company -0.200 (-4.800 to +4.900)

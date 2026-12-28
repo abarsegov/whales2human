@@ -4,6 +4,7 @@
 
 - [Plan](plan.md), written before any sound of these years was opened.
 - [`beyond.py`](beyond.py) takes the water out and scores the rest, [`lone.py`](lone.py) asks whales without company, [`read.py`](read.py) reads the years. [What it can find](power.txt), [what lone whales would show](lone-expect.txt), [how often they clear the water](lone-power.txt), [what the question about the angle can find](angle-power.txt), [the verdict when lone whales are faster](stress.txt).
+- [`distance.py`](distance.py) tells from the echo off the surface how far away and how fast the whales are: [2024](distance-2024.txt), [what water makes of such whales](made-2024.txt), [heights and delays](heights-2024.csv.gz).
 - [`company.py`](company.py) compares the speeds of lone whales and of those in company, with [the loudness of their clicks in 2024](levels-2024.csv.gz).
 
 ```sh
@@ -18,10 +19,15 @@ python3 lone.py power ../pacific-boxes/tracks-2024.csv.gz work/current-2024 > lo
 python3 angle_power.py ../pacific-boxes/tracks-2024.csv.gz > angle-power.txt
 python3 company.py look levels-2024.csv.gz work/t24/CQSH           # needs the clicks of 2024, see ../pacific-boxes
 python3 company.py compare ../pacific-boxes/tracks-2024.csv.gz levels-2024.csv.gz > company-2024.txt
+python3 distance.py look heights-2024.csv.gz work/t24/CQSH
+python3 distance.py speed ../pacific-boxes/tracks-2024.csv.gz heights-2024.csv.gz work/current-2024 > distance-2024.txt
+python3 distance.py made ../pacific-boxes/tracks-2024.csv.gz heights-2024.csv.gz work/current-2024 > made-2024.txt
 python3 stress.py ../pacific-boxes/tracks-2024.csv.gz work/current-2024 > stress.txt
 python3 read.py work/cq work/current 8 2021 ...                    # counts only, years in the order of the plan
 python3 beyond.py score work/cq/*/tracks.csv.gz work/current       # once
-python3 lone.py score work/cq/*/tracks.csv.gz work/current         # once
+python3 distance.py look work/cq/2021/heights.csv.gz work/cq/2021/CQSH      # each year
+python3 distance.py vote work/current work/cq/2021/tracks.csv.gz work/cq/2021/heights.csv.gz ...      # once
+python3 lone.py score work/cq/*/tracks.csv.gz work/current         # no vote
 ```
 
 Owner @abarsegov, with a Claude Code agent. Recordings and current: [Ocean Networks Canada](../../SOURCES.md#s-onc-box-ocean-networks-canada-box-arrays).
