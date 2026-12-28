@@ -1,0 +1,13 @@
+2024: 131 pairs, 79 of two whales, 16 runs of dates. Up to 45 degrees +0.37, farther -0.18
+  16 runs of dates, as in 2024   held  98%   turned round   0%
+  16 runs of dates, half of 2024 held  33%   turned round   0%
+  16 runs of dates, nothing      held   5%   turned round   5%
+  32 runs of dates, as in 2024   held 100%   turned round   0%
+  32 runs of dates, half of 2024 held  45%   turned round   0%
+  32 runs of dates, nothing      held   4%   turned round   4%
+  48 runs of dates, as in 2024   held 100%   turned round   0%
+  48 runs of dates, half of 2024 held  55%   turned round   0%
+  48 runs of dates, nothing      held   4%   turned round   3%
+  64 runs of dates, as in 2024   held 100%   turned round   0%
+  64 runs of dates, half of 2024 held  62%   turned round   0%
+  64 runs of dates, nothing      held   4%   turned round   2%

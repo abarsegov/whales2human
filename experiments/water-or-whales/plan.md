@@ -55,11 +55,11 @@ How often lone whales clear the water, with three times the lone runs of dates o
 | 1 m/s of their own | 88 to 93% |
 | Not moved by water | 99% |
 
-So water alone hardly ever passes both conditions. Slow whales that swim one way and are carried too would end as "open". The power for the second question below has not been worked out.
+So water alone hardly ever passes both conditions. Slow whales that swim one way and are carried too would end as "open".
 
 ## A second question, with its own verdict
 
-**Is the likeness larger for whales up to 45 degrees apart?** In 2024 it was +0.37 against -0.18 here, seen after the score. [`split.py`](../pacific-boxes/split.py) once on the same tables: **held** if the whole 95% interval of the difference lies above 0, **turned round** if below, else open. The season is printed by the same program and has no vote.
+**Is the likeness larger for whales up to 45 degrees apart?** In 2024 it was +0.37 against -0.18 here, seen after the score. [`split.py`](../pacific-boxes/split.py) once on the same tables: **held** if the whole 95% interval of the difference lies above 0, **turned round** if below, else open. The season is printed by the same program and has no vote. With 48 runs of dates a difference as large as in 2024 is found in all tries, one that is there in every second run in 55%. Where there is none the rule says held in 4% and turned round in 3%, so a little more often than the 2.5% that the interval promises ([output](angle-power.txt)).
 
 ## Told without a vote
 
@@ -79,3 +79,4 @@ Added when the lists of names are complete, before any sound is opened.
 ## Changes before any sound was opened
 
 - **28 December 2026, 01:16 UTC:** the power of the lone whales worked out and written in above. It showed a fault in the rule for "water does it": an interval above 0 alone would come in 20 to 51% of the tries from whales of 0.5 to 1 m/s, which water cannot make alike. The interval has to reach +0.35 as well. Nothing else was changed.
+- **01:20 UTC:** the power of the second question worked out and written in. No rule was changed.
