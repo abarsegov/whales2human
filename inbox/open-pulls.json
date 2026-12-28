@@ -1,5 +1,45 @@
 [
  {
+  "number": 4393,
+  "title": "[T-2648] Accept CRLF checkouts in the Norwegian replay without changing the pinned hashes",
+  "author": "ivanbaluta",
+  "draft": false,
+  "updated_at": "2026-12-28T04:57:19Z",
+  "branch": null
+ },
+ {
+  "number": 4392,
+  "title": "[T-4223] Keep later clicks out of the forecast eligibility check",
+  "author": "loglapa",
+  "draft": false,
+  "updated_at": "2026-12-28T04:55:30Z",
+  "branch": null
+ },
+ {
+  "number": 4391,
+  "title": "[T-2648] A fixed correction beat a linear forecast on 80 sonar pairs by median error",
+  "author": "ivanbaluta",
+  "draft": false,
+  "updated_at": "2026-12-28T04:49:08Z",
+  "branch": null
+ },
+ {
+  "number": 4390,
+  "title": "[T-4390] Hunting rows laid into the sound of a far microphone still do not end like calls: W01 is right in 50% of them and in 95% of the calls",
+  "author": "maksim201242",
+  "draft": false,
+  "updated_at": "2026-12-28T04:41:40Z",
+  "branch": null
+ },
+ {
+  "number": 4389,
+  "title": "[T-4389] Known fault: codas that one tag logged after it seems to have come off, and eight results without them",
+  "author": "egbred",
+  "draft": false,
+  "updated_at": "2026-12-28T05:06:07Z",
+  "branch": null
+ },
+ {
   "number": 4388,
   "title": "[T-996] Shifted times beat four proposed schedules on all three Gulf tag pairs",
   "author": "ivanbaluta",
@@ -20,7 +60,7 @@
   "title": "[T-4386] After a call a sperm whale goes down: held on new sound from the Gulf of Mexico, whether it is the caller stays open",
   "author": "Tenischev",
   "draft": false,
-  "updated_at": "2026-12-28T04:25:25Z",
+  "updated_at": "2026-12-28T05:01:08Z",
   "branch": null
  },
  {
@@ -36,7 +76,7 @@
   "title": "[T-4384] Does an echo found with one hydrophone come from where a surface echo must?",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-28T03:57:40Z",
+  "updated_at": "2026-12-28T04:52:35Z",
   "branch": null
  },
  {
@@ -473,10 +513,10 @@
  },
  {
   "number": 4329,
-  "title": "[T-4329] Seen but silent: a control without sea lions fooled us, and the table of heard humpbacks mostly holds",
+  "title": "[T-4329] Seen but silent: the humpback calls we thought a table had missed were most likely sea lions",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-28T04:35:09Z",
+  "updated_at": "2026-12-28T04:48:46Z",
   "branch": null
  },
  {
@@ -596,7 +636,7 @@
   "title": "[T-1976] The shapes of our arrays behind the depth tables, never published before. The common course stands with better verticals (correction and check)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-28T04:15:42Z",
+  "updated_at": "2026-12-28T04:39:22Z",
   "branch": null
  },
  {
@@ -660,7 +700,7 @@
   "title": "[T-4306] Disagreements narrow a bound on missed starts by 29.6% under independent review",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-28T04:33:14Z",
+  "updated_at": "2026-12-28T04:41:54Z",
   "branch": null
  },
  {
@@ -940,7 +980,7 @@
   "title": "[T-2986] How faint may a whale be? Our tracker finds the same whale less often if it clicks half as fast, and a check for it",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-28T03:46:32Z",
+  "updated_at": "2026-12-28T04:40:40Z",
   "branch": null
  },
  {
@@ -980,7 +1020,7 @@
   "title": "[T-1789] Show the corrected range comparison beside the original forecast",
   "author": "ormeilu",
   "draft": false,
-  "updated_at": "2026-12-28T04:34:48Z",
+  "updated_at": "2026-12-28T05:00:13Z",
   "branch": null
  },
  {
@@ -1004,7 +1044,7 @@
   "title": "[T-2986] Two corrections: a power that was too high (T-3099), and 28 double clicks among the rows to start with (T-2986)",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-28T03:10:53Z",
+  "updated_at": "2026-12-28T04:40:29Z",
   "branch": null
  },
  {
@@ -1020,7 +1060,7 @@
   "title": "[T-3312] Near and far listeners of T-3198: hunting whales near a caller show no answer either",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-28T03:46:21Z",
+  "updated_at": "2026-12-28T04:40:20Z",
   "branch": null
  },
  {
@@ -1028,7 +1068,7 @@
   "title": "[T-4259] Off western Canada too, sperm whales heard at once tend to swim one way (planned test, clear only for whales in similar directions)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-28T02:44:05Z",
+  "updated_at": "2026-12-28T04:42:26Z",
   "branch": null
  },
  {
@@ -1036,7 +1076,7 @@
   "title": "[T-4258] A sperm whale seems to close in on prey: no large, prompt turn of its neighbours towards it in 808 cases",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-28T03:46:11Z",
+  "updated_at": "2026-12-28T04:40:10Z",
   "branch": null
  },
  {
@@ -1068,7 +1108,7 @@
   "title": "[T-4254] Distance from two echoes does not carry over to the ADEON landers: the late copy there is not the seabed",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-27T23:40:45Z",
+  "updated_at": "2026-12-28T04:42:22Z",
   "branch": null
  },
  {
@@ -1092,7 +1132,7 @@
   "title": "[T-3404] Even unrestricted steps by date save only 0.765% on six paired groups",
   "author": "ignatnikitenko",
   "draft": false,
-  "updated_at": "2026-12-27T23:17:27Z",
+  "updated_at": "2026-12-28T04:46:53Z",
   "branch": null
  },
  {
@@ -1100,7 +1140,7 @@
   "title": "[T-4250] Can an echo pass for a click of a call?",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-28T04:24:23Z",
+  "updated_at": "2026-12-28T04:51:06Z",
   "branch": null
  },
  {
@@ -1116,7 +1156,7 @@
   "title": "[T-3806] Check insufficient coverage verdicts and missing weekly rows",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-28T03:39:08Z",
+  "updated_at": "2026-12-28T04:43:45Z",
   "branch": null
  },
  {
@@ -1316,7 +1356,7 @@
   "title": "[T-4223] Does a hunt begin where a sperm whale has just called? A rule from Dominica, one test at Blake Escarpment",
   "author": "sergey-nechaev",
   "draft": true,
-  "updated_at": "2026-12-28T03:58:35Z",
+  "updated_at": "2026-12-28T04:52:02Z",
   "branch": null
  },
  {
@@ -1340,7 +1380,7 @@
   "title": "[T-4220] Normalize S19A dates before tag selection in ten open comparisons",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-28T03:39:08Z",
+  "updated_at": "2026-12-28T04:45:50Z",
   "branch": null
  },
  {
@@ -1364,7 +1404,7 @@
   "title": "[T-4217] Which onset comparisons of hunting records give 5% false alarms?",
   "author": "lari4",
   "draft": false,
-  "updated_at": "2026-12-28T03:58:30Z",
+  "updated_at": "2026-12-28T04:44:34Z",
   "branch": null
  },
  {
@@ -1388,7 +1428,7 @@
   "title": "[T-2796] Guide-number lookup: a list of the 102 numbers read by hand, and a run with the offline checks",
   "author": "lari4",
   "draft": false,
-  "updated_at": "2026-12-28T04:30:34Z",
+  "updated_at": "2026-12-28T04:44:32Z",
   "branch": null
  },
  {
@@ -1396,7 +1436,7 @@
   "title": "[T-2805] Update the chance guide: 124 more pages read, two rows that were out of date corrected",
   "author": "lari4",
   "draft": false,
-  "updated_at": "2026-12-28T04:34:20Z",
+  "updated_at": "2026-12-28T04:41:50Z",
   "branch": null
  },
  {
@@ -1529,10 +1569,10 @@
  },
  {
   "number": 4196,
-  "title": "[T-3499] resolve repeats 433 of 511 conflicted merges instead of 383, and an author can settle 19 of 39 waiting PRs",
+  "title": "[T-3499] resolve repeats 393 of 511 conflicted merges instead of 383, and an author can settle 17 of 39 waiting PRs",
   "author": "sergey-nechaev",
   "draft": false,
-  "updated_at": "2026-12-28T03:58:19Z",
+  "updated_at": "2026-12-28T04:56:00Z",
   "branch": null
  },
  {
@@ -2260,7 +2300,7 @@
   "title": "[T-4105] How many hunts of sperm whales does a louder sea hide from us? About half for 3 dB",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-28T03:45:49Z",
+  "updated_at": "2026-12-28T04:39:59Z",
   "branch": null
  },
  {
@@ -2340,7 +2380,7 @@
   "title": "[T-4095] Adjacent pulse spacings differed 19% less than a same-minute exchange predicts",
   "author": "alitsvin",
   "draft": false,
-  "updated_at": "2026-12-27T18:59:54Z",
+  "updated_at": "2026-12-28T04:59:03Z",
   "branch": null
  },
  {
@@ -2468,7 +2508,7 @@
   "title": "[T-4079] Shuffling four predicted rises reduces the gain of selected forecast 2729",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-28T03:39:08Z",
+  "updated_at": "2026-12-28T04:43:45Z",
   "branch": null
  },
  {
@@ -2668,7 +2708,7 @@
   "title": "[T-2068] Correction: the shared tempo of two voices depends on how calls are sorted by rhythm",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-27T19:16:32Z",
+  "updated_at": "2026-12-28T05:07:22Z",
   "branch": null
  },
  {
@@ -2732,7 +2772,7 @@
   "title": "[T-4046] Mean rise errors fall over four steps but increase in the first second",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-28T03:39:08Z",
+  "updated_at": "2026-12-28T04:43:45Z",
   "branch": null
  },
  {
@@ -2793,10 +2833,10 @@
  },
  {
   "number": 4038,
-  "title": "[W03] Correction: 32 more two-tag copies leave the public paired starts, 24/213 against 17/454, and the reading stays",
+  "title": "[W03] Correction: 32 more two-tag copies leave the public paired starts, 24/213 against 17/454; without 2 March 2015 the excess is not shown",
   "author": "lebedevilya",
   "draft": false,
-  "updated_at": "2026-12-27T20:25:23Z",
+  "updated_at": "2026-12-28T05:07:05Z",
   "branch": null
  },
  {
@@ -2908,7 +2948,7 @@
   "title": "[T-4024] Order within gap pairs explained more of the drop after omitting one score",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-28T03:39:08Z",
+  "updated_at": "2026-12-28T04:43:46Z",
   "branch": null
  },
  {
@@ -2932,7 +2972,7 @@
   "title": "[T-3294] Two ships at once off Cape Hatteras: stopped by the rule, and what single ships can still tell",
   "author": "codeproger",
   "draft": false,
-  "updated_at": "2026-12-28T02:56:04Z",
+  "updated_at": "2026-12-28T04:56:33Z",
   "branch": null
  },
  {
@@ -2940,7 +2980,7 @@
   "title": "[T-4020] Whales heard hours apart click at a similar pace off eastern Canada too",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-28T03:11:10Z",
+  "updated_at": "2026-12-28T04:41:07Z",
   "branch": null
  },
  {
@@ -2980,7 +3020,7 @@
   "title": "[T-4015] Selected forecast 2729 failed the forward-order rule after one omission",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-28T03:39:08Z",
+  "updated_at": "2026-12-28T04:43:45Z",
   "branch": null
  },
  {
@@ -3076,7 +3116,7 @@
   "title": "[T-4002] Can local speech history recover which Map Task question a reply answers?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-28T04:27:25Z",
+  "updated_at": "2026-12-28T04:40:25Z",
   "branch": "w2h/261226-cce11f47/100"
  },
  {
@@ -3084,7 +3124,7 @@
   "title": "[T-795] Test whether pursuit gap order predicts a return to search",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-28T04:29:16Z",
+  "updated_at": "2026-12-28T04:40:26Z",
   "branch": "w2h/261226-cce11f47/99"
  },
  {
@@ -3092,7 +3132,7 @@
   "title": "[T-4000] Does joint GPS visibility select paired shallow exits?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-28T04:29:16Z",
+  "updated_at": "2026-12-28T04:40:19Z",
   "branch": "w2h/261226-cce11f47/98"
  },
  {
@@ -3100,7 +3140,7 @@
   "title": "[T-3999] Does normalized coda dispersion link archival caller codes across dates?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-28T04:29:29Z",
+  "updated_at": "2026-12-28T04:47:57Z",
   "branch": "w2h/261226-cce11f47/97"
  },
  {
@@ -3116,7 +3156,7 @@
   "title": "[T-3997] Test whether a fin-whale song converges toward another track's cadence",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-28T04:29:45Z",
+  "updated_at": "2026-12-28T04:40:11Z",
   "branch": "w2h/261226-cce11f47/95"
  },
  {
@@ -3124,7 +3164,7 @@
   "title": "[T-3996] Do short changes in tag motion forecast a companion's next change?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-28T04:28:46Z",
+  "updated_at": "2026-12-28T04:47:51Z",
   "branch": "w2h/261226-cce11f47/94"
  },
  {
@@ -3132,7 +3172,7 @@
   "title": "[T-12] Can local tempo drift explain a marked reply’s apparent cue?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-28T04:29:45Z",
+  "updated_at": "2026-12-28T04:39:45Z",
   "branch": "w2h/261226-cce11f47/93"
  },
  {
@@ -3140,7 +3180,7 @@
   "title": "[T-3994] Does an interrupted speaker resume after being addressed?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-28T04:28:44Z",
+  "updated_at": "2026-12-28T04:39:38Z",
   "branch": "w2h/261226-cce11f47/92"
  },
  {
@@ -3148,7 +3188,7 @@
   "title": "[T-3993] Does the latest other coda's form occur less often in the next marked return?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-28T04:29:59Z",
+  "updated_at": "2026-12-28T04:40:11Z",
   "branch": "w2h/261226-cce11f47/91"
  },
  {
@@ -3204,7 +3244,7 @@
   "title": "[T02] Compare terminal arrival and emission clocks for a second caller",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-28T04:28:38Z",
+  "updated_at": "2026-12-28T04:40:03Z",
   "branch": "w2h/261226-cce11f47/90"
  },
  {
@@ -3220,7 +3260,7 @@
   "title": "[T-3984] Does shifting one or both interior clicks change four-click coda type recovery?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-28T04:36:14Z",
+  "updated_at": "2026-12-28T04:47:50Z",
   "branch": "w2h/261226-cce11f47/88"
  },
  {
@@ -3244,7 +3284,7 @@
   "title": "[T02] Forecast the next Mauritius click gap from earlier head motion",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-28T04:29:19Z",
+  "updated_at": "2026-12-28T04:47:44Z",
   "branch": "w2h/261226-cce11f47/86"
  },
  {
@@ -3252,7 +3292,7 @@
   "title": "[T01] Can donor buzz marks improve movement forecasts during shared sonar passes?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-28T04:36:00Z",
+  "updated_at": "2026-12-28T04:39:56Z",
   "branch": "w2h/261226-cce11f47/85"
  },
  {
@@ -3268,7 +3308,7 @@
   "title": "[T-3978] Test whether an interior click is more compact after the longer gap",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-28T04:35:43Z",
+  "updated_at": "2026-12-28T04:39:39Z",
   "branch": "w2h/261226-cce11f47/83"
  },
  {
@@ -3276,7 +3316,7 @@
   "title": "[T02] Does a double credit change the recipient's pace forecast?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-28T04:35:43Z",
+  "updated_at": "2026-12-28T04:39:32Z",
   "branch": "w2h/261226-cce11f47/82"
  },
  {
@@ -3284,7 +3324,7 @@
   "title": "[T-929] Test a one-beat skip on a tag wearer's calling clock",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-28T04:27:03Z",
+  "updated_at": "2026-12-28T04:39:32Z",
   "branch": "w2h/261226-cce11f47/81"
  },
  {
@@ -3292,7 +3332,7 @@
   "title": "[T-3975] Net rise gains survived in 16 windows without another marked coda",
   "author": "loglapa",
   "draft": false,
-  "updated_at": "2026-12-28T03:39:08Z",
+  "updated_at": "2026-12-28T04:43:45Z",
   "branch": "research/paired-window-codas"
  },
  {
@@ -3356,7 +3396,7 @@
   "title": "[T-3967] Can state age improve the next-minute forecast?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-28T04:38:22Z",
+  "updated_at": "2026-12-28T04:47:44Z",
   "branch": "w2h/261226-cce11f47/78"
  },
  {
@@ -3380,7 +3420,7 @@
   "title": "[T-3964] Does faster clicking during a feeding buzz forecast braking or reversal?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-28T04:38:15Z",
+  "updated_at": "2026-12-28T04:47:37Z",
   "branch": "w2h/261226-cce11f47/75"
  },
  {
@@ -3444,7 +3484,7 @@
   "title": "[T-3956] Does Mediterranean coda rhythm distinguish regions in held-out groups at the same type and duration?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-28T04:29:13Z",
+  "updated_at": "2026-12-28T04:38:32Z",
   "branch": "w2h/261226-cce11f47/68"
  },
  {
@@ -3452,7 +3492,7 @@
   "title": "[T-3955] Do earlier partner turns predict which marked roles continue after two calls?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-28T04:38:24Z",
+  "updated_at": "2026-12-28T04:47:37Z",
   "branch": "w2h/261226-cce11f47/67"
  },
  {
@@ -3468,7 +3508,7 @@
   "title": "[T01] Test whether turning is concentrated after a marked nonfocal coda starts",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-28T04:38:17Z",
+  "updated_at": "2026-12-28T04:47:40Z",
   "branch": "w2h/261226-cce11f47/65"
  },
  {
@@ -3528,43 +3568,19 @@
   "branch": "research/quiet-baseline"
  },
  {
-  "number": 3945,
-  "title": "[T01] Correct the motion matches after the pitch repair in #2034",
-  "author": "Nafarion",
-  "draft": false,
-  "updated_at": "2026-12-27T19:52:59Z",
-  "branch": "correction/vertical-persistence-pitch"
- },
- {
   "number": 3944,
   "title": "[T-3944] Does a sperm whale begin to click when it becomes audible? Before about half of such beginnings a faint train is already there",
   "author": "codeproger",
   "draft": false,
-  "updated_at": "2026-12-28T02:54:48Z",
+  "updated_at": "2026-12-28T04:54:47Z",
   "branch": "research/turn-to-starter"
- },
- {
-  "number": 3943,
-  "title": "[T-3943] A recent buzz did not improve another whale's heading forecast over six groups",
-  "author": "dshvedov",
-  "draft": false,
-  "updated_at": "2026-12-27T13:19:13Z",
-  "branch": "research/receiver-forecast"
- },
- {
-  "number": 3942,
-  "title": "[T-3942] Does coda form explain the opposite tempo–rhythm slopes in Dominica and the Pacific?",
-  "author": "SeiOkami",
-  "draft": false,
-  "updated_at": "2026-12-28T04:29:20Z",
-  "branch": "w2h/261226-cce11f47/60"
  },
  {
   "number": 3941,
   "title": "[T-3941] Does increasing feeding activity on one tag predict the other wearer's stroke rate?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-28T04:29:27Z",
+  "updated_at": "2026-12-28T04:50:41Z",
   "branch": "w2h/261226-cce11f47/59"
  },
  {
@@ -3572,7 +3588,7 @@
   "title": "[T-472] Does a later click screen select the pressure responses used to score a search cue?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-28T04:31:15Z",
+  "updated_at": "2026-12-28T04:47:33Z",
   "branch": "w2h/261226-cce11f47/58"
  },
  {
@@ -3580,7 +3596,7 @@
   "title": "[T-3939] Does companion depth predict next-hour travel?",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-28T04:30:17Z",
+  "updated_at": "2026-12-28T04:45:25Z",
   "branch": "w2h/261226-cce11f47/57"
  },
  {
@@ -3588,7 +3604,7 @@
   "title": "[T-748] Test first-click stereo phase on later S07 recording blocks",
   "author": "SeiOkami",
   "draft": false,
-  "updated_at": "2026-12-28T04:32:03Z",
+  "updated_at": "2026-12-28T04:39:37Z",
   "branch": "w2h/261226-cce11f47/56"
  },
  {
@@ -3596,7 +3612,7 @@
   "title": "[T-3928] Does a change of tag alter the forecast of the next coda's click count?",
   "author": "SeiOkami",
   "draft": true,
-  "updated_at": "2026-12-28T04:38:10Z",
+  "updated_at": "2026-12-28T04:47:53Z",
   "branch": "w2h/261226-cce11f47/50"
  },
  {
@@ -3604,7 +3620,7 @@
   "title": "[T-3927] Does a Pacific coda shape contrast travel with the clan?",
   "author": "SeiOkami",
   "draft": true,
-  "updated_at": "2026-12-28T04:38:03Z",
+  "updated_at": "2026-12-28T04:47:47Z",
   "branch": "w2h/261226-cce11f47/48"
  },
  {
@@ -3612,7 +3628,7 @@
   "title": "[T-3926] Compare a wearer's coda closing gap after its own and another voice's coda",
   "author": "SeiOkami",
   "draft": true,
-  "updated_at": "2026-12-28T04:38:03Z",
+  "updated_at": "2026-12-28T04:47:47Z",
   "branch": "w2h/261226-cce11f47/47"
  },
  {
@@ -4196,7 +4212,7 @@
   "title": "[T-2069] A five-second gap in one click train did not predict more breaks in the other",
   "author": "Undegress",
   "draft": false,
-  "updated_at": "2026-12-26T14:53:19Z",
+  "updated_at": "2026-12-28T04:59:56Z",
   "branch": "research/after-clicks-stop"
  },
  {

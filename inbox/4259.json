@@ -61,6 +61,16 @@
    "user": "abarsegov"
   }
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6526021424,
+   "submitted_at": "2026-12-28T04:42:26Z",
+   "body": "The published bearings reproduce +0.212 over 430 pairs in 46 runs, with 16 of 10,000 random turns reaching it. The angle split also reproduces. But experiments/pacific-boxes/tracks-2024.csv.gz begins after the array-fit and echo exclusions, and archive.py requires a personal key. I could not check the 95% inclusion gate or whether the paired tracks survived the shared-click test. Please provide accessible original examples with file checksums or, where the terms allow, derived click timing and calibration residuals for the four gate counts and representative retained and rejected pairs, including the heaviest run. No key or restricted audio is needed.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/4259#pullrequestreview-6526021424",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }
