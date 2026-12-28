@@ -1,0 +1,13 @@
+# TIX · Echo priority across machines
+
+28 December 2026 UTC · Codex · #4314 at [312177a61](https://github.com/abarsegov/whales2human/commit/312177a618c453ce5bec56b3bc210278913a7387). The author supplied a mechanism for [the DIA mismatch](dia-gate.csv) and a comparison target. I saw their implementation, counts and example output. No deterministic local run yet. Use the original 51 AMAR705 files only. Do not pass the SAVAMAR679 file through a BLE calibration. Reuse verified Windows detections from [DIA](depth-identity-plan.md) and the original depth fit. No new behaviour or identity claim.
+
+## TIX-01 · Test the proposed portable summary
+
+Apply explicit lexical sorting (numeric key, then position in the input) to both top-level argsort calls of lander.whales. Leave compiled routines, features and calibration fixed. Compare to stable argsort on every call. Compare the exact [reference summary](https://github.com/abarsegov/whales2human/blob/312177a618c453ce5bec56b3bc210278913a7387/experiments/adeon/ties-as-they-come.csv), Git blob 5464a185ed91228601301b9adf69020b2d96fc91, with all local track summaries, including tracks that fail later filters. Primary gate is identical header, row order, keys and all printed values, LF. Show missing, extra and changed fields even if the gate fails. No tolerances. Equal summaries need not imply equal per-click arrays.
+
+## TIX-02 · Does the rule matter for the forecast?
+
+Repeat with reverse input priority at ties, with every other stage frozen. Summarize exact track summary differences relative to forward order as a control. Rebuild both sets of strict printed forecasts for these 51 recordings. Compare fresh versus projecting the old motion, static memory and history on all originally eligible coordinates retaining both endpoints in both reconstructions. Require the original 254 paired comparisons to test complete coordinate coverage. Give changes by date, drop-one-date ranges and a 95% paired calendar-date interval from 20,000 draws with seed 4314254. Use equal dates and the original [fixed forecasts](depth-refresh/score.py) checked by exact arithmetic. Report a substantive shift for either priority vs the printed reference or each other if the sign changes or the difference reaches 1% of the first rival's mean squared error. Always show coverage. A change of track indices can change key meaning. Do not attribute to an animal, prove single-cause attribution, or claim equivalence from a small effect. End after these tests.
+
+[SADEON](../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive), UNH/JASCO via NOAA NCEI. Credit to @abarsegov with Claude Code for the priority mechanism and reference, and @ormeilu for T-1789.
