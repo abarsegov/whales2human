@@ -1,0 +1,11 @@
+Git pins OK. Estimates, bounds: after less before | beyond persistence.
+rows (events,controls,silence) 808 4782 867 recorder-days 48 58 53
+run count 387 neighbours:frequency [(1, 144), (2, 119), (3, 85), (4, 27), (5, 9), (6, 3)]
+locked 808 reported 808 shared 808 missing 0 extra 0 distinct 808
+independent examples unique 10 absent 0 ambiguous 0
+both slopes within 0.00011 2/10 max absolute gaps (before,after) [0.17   0.3563] deg/min
+union days 61 valid 4000/4000 k 0.3310538 scale 1.6625267 deg/min
+silence -4.827% [-12.520%, +1.854%] | -1.299% [-7.192%, +3.808%]
+union days 69 valid 4000/4000 k 0.3310538 scale 1.6625267 deg/min
+rows -4.022% [-32.352%, +13.383%] | -13.812% [-38.277%, +2.836%]
+Primary rounding recovered

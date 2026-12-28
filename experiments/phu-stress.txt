@@ -1,0 +1,18 @@
+Git pins OK. Estimates, bounds: after less before | beyond persistence.
+rows (events,controls,silence) 808 4782 867 recorder-days 48 58 53
+run count 387 neighbours:frequency [(1, 144), (2, 119), (3, 85), (4, 27), (5, 9), (6, 3)]
+rows cell mix 196.000 184.000 215.000 213.000
+calm rows [1377 1280 1256  869] control days [42 32 32 29]
+calm scales [1.70672 1.66189 1.62273 1.65095]
+union days 69 valid 10000/10000 k 0.3310538 scale 1.6594619 deg/min
+rows -4.029% [-31.992%, +13.747%] | -13.838% [-38.163%, +4.027%]
+independent points agree, both upper ends below 20%: True
+omit day global -5.918% to +3.328% | -16.173% to -7.531%
+omit day matched -5.922% to +3.334% | -16.178% to -7.546%
+runs cell mix 87.800 83.200 113.267 102.733
+union days 69 valid 10000/10000 k 0.3310538 scale 1.6576967 deg/min
+runs -14.270% [-67.442%, +14.239%] | -19.729% [-66.029%, +6.992%]
+independent points agree, both upper ends below 20%: True
+omit day global -17.402% to +1.101% | -22.629% to -6.551%
+omit day matched -17.428% to +1.104% | -22.658% to -6.571%
+runs minus rows -10.240% [-37.016%, +4.008%] | -5.891% [-29.382%, +6.464%]
