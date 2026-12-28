@@ -21,20 +21,23 @@ KM = np.r_[np.geomspace(1.5, 60, 24), 1e6]
 rng = np.random.default_rng(1)
 
 
-def pairs(tables, folder):
-    """columns of carried.rows, and the run of dates of every pair"""
+def dated(tables, folder):
+    """columns of carried.rows, and the day of every pair"""
     files = {}
     for t in tables:
         files.update({k: v for k, v in T.read(t).items() if k[1].startswith("CQSH")})
-    now, day, run = water.current(folder), [], []
+    now, day = water.current(folder), []
     for (rec, _), w in sorted(files.items(), key=lambda f: f[0][0]):
         if int(water.begin(rec) // 3600) in now:
             n = sum(len(far.pairs({(rec, _): [w[i], w[j]]})[1]) for i in range(len(w)) for j in range(i))
             day += [int(water.begin(rec) // 86400)] * n
-    for d in day:
-        run.append(run[-1] + (d > last + 1) if run else 0)
-        last = d
-    return carried.rows(files, now, HEADING), np.array(run)
+    return carried.rows(files, now, HEADING), np.array(day, int)
+
+
+def pairs(tables, folder):
+    """columns of carried.rows, and the run of dates of every pair"""
+    r, day = dated(tables, folder)
+    return r, np.r_[0, np.cumsum(np.diff(day) > 1)][:len(day)]
 
 
 def across(u, v, bearing):

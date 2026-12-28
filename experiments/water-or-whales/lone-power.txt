@@ -1,40 +1,40 @@
-Cleared: the 95% interval of the lone whales ends below +0.35. Named: it lies above 0
-   35 runs of dates, own speed 0.10 m/s                     cleared   0%   named 100%
-   35 runs of dates, own speed 0.15 m/s                     cleared   0%   named  97%
-   35 runs of dates, own speed 0.20 m/s                     cleared   0%   named  85%
-   35 runs of dates, own speed 0.30 m/s                     cleared   7%   named  51%
-   35 runs of dates, own speed 0.50 m/s                     cleared  20%   named  27%
-   35 runs of dates, own speed 1.00 m/s                     cleared  45%   named  12%
-   35 runs of dates, not moved by water                     cleared  66%   named   4%
-   35 runs of dates, own speed 0.10 m/s, half other water   cleared   0%   named  96%
-   35 runs of dates, own speed 0.15 m/s, half other water   cleared   0%   named  83%
-   35 runs of dates, own speed 0.20 m/s, half other water   cleared   4%   named  65%
-   35 runs of dates, own speed 0.30 m/s, half other water   cleared  12%   named  41%
-   35 runs of dates, own speed 0.50 m/s, half other water   cleared  36%   named  16%
-   35 runs of dates, own speed 1.00 m/s, half other water   cleared  48%   named   9%
-   70 runs of dates, own speed 0.10 m/s                     cleared   0%   named 100%
-   70 runs of dates, own speed 0.15 m/s                     cleared   0%   named 100%
-   70 runs of dates, own speed 0.20 m/s                     cleared   0%   named  99%
-   70 runs of dates, own speed 0.30 m/s                     cleared  11%   named  77%
-   70 runs of dates, own speed 0.50 m/s                     cleared  42%   named  39%
-   70 runs of dates, own speed 1.00 m/s                     cleared  76%   named  14%
-   70 runs of dates, not moved by water                     cleared  92%   named   4%
-   70 runs of dates, own speed 0.10 m/s, half other water   cleared   0%   named 100%
-   70 runs of dates, own speed 0.15 m/s, half other water   cleared   0%   named  99%
-   70 runs of dates, own speed 0.20 m/s, half other water   cleared   2%   named  92%
-   70 runs of dates, own speed 0.30 m/s, half other water   cleared  23%   named  59%
-   70 runs of dates, own speed 0.50 m/s, half other water   cleared  52%   named  30%
-   70 runs of dates, own speed 1.00 m/s, half other water   cleared  78%   named  11%
-  105 runs of dates, own speed 0.10 m/s                     cleared   0%   named 100%
-  105 runs of dates, own speed 0.15 m/s                     cleared   0%   named 100%
-  105 runs of dates, own speed 0.20 m/s                     cleared   0%   named 100%
-  105 runs of dates, own speed 0.30 m/s                     cleared  13%   named  92%
-  105 runs of dates, own speed 0.50 m/s                     cleared  58%   named  51%
-  105 runs of dates, own speed 1.00 m/s                     cleared  88%   named  20%
-  105 runs of dates, not moved by water                     cleared  99%   named   2%
-  105 runs of dates, own speed 0.10 m/s, half other water   cleared   0%   named 100%
-  105 runs of dates, own speed 0.15 m/s, half other water   cleared   0%   named 100%
-  105 runs of dates, own speed 0.20 m/s, half other water   cleared   3%   named  97%
-  105 runs of dates, own speed 0.30 m/s, half other water   cleared  30%   named  77%
-  105 runs of dates, own speed 0.50 m/s, half other water   cleared  73%   named  38%
-  105 runs of dates, own speed 1.00 m/s, half other water   cleared  93%   named  12%
+Cleared: the 95% interval of the lone whales ends below +0.35. Named: it lies above 0 and reaches +0.35
+   34 runs of dates, own speed 0.10 m/s                     cleared   0%   named 100%
+   34 runs of dates, own speed 0.15 m/s                     cleared   0%   named  98%
+   34 runs of dates, own speed 0.20 m/s                     cleared   0%   named  87%
+   34 runs of dates, own speed 0.30 m/s                     cleared   7%   named  53%
+   34 runs of dates, own speed 0.50 m/s                     cleared  26%   named  26%
+   34 runs of dates, own speed 1.00 m/s                     cleared  44%   named  12%
+   34 runs of dates, not moved by water                     cleared  70%   named   3%
+   34 runs of dates, own speed 0.10 m/s, half other water   cleared   0%   named  96%
+   34 runs of dates, own speed 0.15 m/s, half other water   cleared   0%   named  86%
+   34 runs of dates, own speed 0.20 m/s, half other water   cleared   3%   named  67%
+   34 runs of dates, own speed 0.30 m/s, half other water   cleared  16%   named  39%
+   34 runs of dates, own speed 0.50 m/s, half other water   cleared  30%   named  20%
+   34 runs of dates, own speed 1.00 m/s, half other water   cleared  48%   named  10%
+   68 runs of dates, own speed 0.10 m/s                     cleared   0%   named 100%
+   68 runs of dates, own speed 0.15 m/s                     cleared   0%   named 100%
+   68 runs of dates, own speed 0.20 m/s                     cleared   0%   named  98%
+   68 runs of dates, own speed 0.30 m/s                     cleared   9%   named  78%
+   68 runs of dates, own speed 0.50 m/s                     cleared  42%   named  39%
+   68 runs of dates, own speed 1.00 m/s                     cleared  68%   named  16%
+   68 runs of dates, not moved by water                     cleared  92%   named   3%
+   68 runs of dates, own speed 0.10 m/s, half other water   cleared   0%   named 100%
+   68 runs of dates, own speed 0.15 m/s, half other water   cleared   0%   named  98%
+   68 runs of dates, own speed 0.20 m/s, half other water   cleared   2%   named  90%
+   68 runs of dates, own speed 0.30 m/s, half other water   cleared  24%   named  58%
+   68 runs of dates, own speed 0.50 m/s, half other water   cleared  53%   named  24%
+   68 runs of dates, own speed 1.00 m/s, half other water   cleared  80%   named   9%
+  102 runs of dates, own speed 0.10 m/s                     cleared   0%   named 100%
+  102 runs of dates, own speed 0.15 m/s                     cleared   0%   named 100%
+  102 runs of dates, own speed 0.20 m/s                     cleared   0%   named 100%
+  102 runs of dates, own speed 0.30 m/s                     cleared  12%   named  88%
+  102 runs of dates, own speed 0.50 m/s                     cleared  57%   named  42%
+  102 runs of dates, own speed 1.00 m/s                     cleared  90%   named  10%
+  102 runs of dates, not moved by water                     cleared  99%   named   1%
+  102 runs of dates, own speed 0.10 m/s, half other water   cleared   0%   named 100%
+  102 runs of dates, own speed 0.15 m/s, half other water   cleared   0%   named 100%
+  102 runs of dates, own speed 0.20 m/s, half other water   cleared   2%   named  97%
+  102 runs of dates, own speed 0.30 m/s, half other water   cleared  29%   named  69%
+  102 runs of dates, own speed 0.50 m/s, half other water   cleared  74%   named  24%
+  102 runs of dates, own speed 1.00 m/s, half other water   cleared  91%   named   8%

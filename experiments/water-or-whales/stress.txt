@@ -1,0 +1,19 @@
+36 runs of dates in 2024, 15 with pairs, 115 drawn in every try. Water alone, own speeds in m/s
+  in company 0.10, alone 0.10 ( 1.0 times)   beyond the water  66%   lone whales clear it   0%   both   0%
+  in company 0.10, alone 0.15 ( 1.5 times)   beyond the water  66%   lone whales clear it   0%   both   0%
+  in company 0.10, alone 0.20 ( 2.0 times)   beyond the water  64%   lone whales clear it   3%   both   2%
+  in company 0.10, alone 0.30 ( 3.0 times)   beyond the water  72%   lone whales clear it  28%   both  21%
+  in company 0.10, alone 0.50 ( 5.0 times)   beyond the water  70%   lone whales clear it  77%   both  55%
+  in company 0.10, alone 1.00 (10.0 times)   beyond the water  67%   lone whales clear it  93%   both  62%
+  in company 0.15, alone 0.15 ( 1.0 times)   beyond the water  26%   lone whales clear it   0%   both   0%
+  in company 0.15, alone 0.22 ( 1.5 times)   beyond the water  26%   lone whales clear it   9%   both   3%
+  in company 0.15, alone 0.30 ( 2.0 times)   beyond the water  23%   lone whales clear it  32%   both   8%
+  in company 0.15, alone 0.45 ( 3.0 times)   beyond the water  25%   lone whales clear it  65%   both  17%
+  in company 0.15, alone 0.75 ( 5.0 times)   beyond the water  26%   lone whales clear it  89%   both  23%
+  in company 0.15, alone 1.50 (10.0 times)   beyond the water  25%   lone whales clear it  95%   both  24%
+  in company 0.20, alone 0.20 ( 1.0 times)   beyond the water   9%   lone whales clear it   3%   both   0%
+  in company 0.20, alone 0.30 ( 1.5 times)   beyond the water  10%   lone whales clear it  29%   both   4%
+  in company 0.20, alone 0.40 ( 2.0 times)   beyond the water  12%   lone whales clear it  59%   both   6%
+  in company 0.20, alone 0.60 ( 3.0 times)   beyond the water  10%   lone whales clear it  81%   both   9%
+  in company 0.20, alone 1.00 ( 5.0 times)   beyond the water   9%   lone whales clear it  93%   both   8%
+  in company 0.20, alone 2.00 (10.0 times)   beyond the water   7%   lone whales clear it  97%   both   7%

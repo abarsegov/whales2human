@@ -3,18 +3,22 @@
 **Plan, nothing scored.** In 2024 whales heard at once at Clayoquot Slope [tended to swim one way](../../discoveries/shared-course-pacific.md), and they also went with the current that a meter near by measured. This test asks in other years whether their likeness is more than the water that carries them all.
 
 - [Plan](plan.md), written before any sound of these years was opened.
-- [`beyond.py`](beyond.py) takes the water out and scores the rest, [`lone.py`](lone.py) asks whales without company, [`read.py`](read.py) reads the years. [What it can find](power.txt), [what lone whales would show](lone-expect.txt), [how often they clear the water](lone-power.txt), [what the question about the angle can find](angle-power.txt).
+- [`beyond.py`](beyond.py) takes the water out and scores the rest, [`lone.py`](lone.py) asks whales without company, [`read.py`](read.py) reads the years. [What it can find](power.txt), [what lone whales would show](lone-expect.txt), [how often they clear the water](lone-power.txt), [what the question about the angle can find](angle-power.txt), [the verdict when lone whales are faster](stress.txt).
+- [`company.py`](company.py) compares the speeds of lone whales and of those in company, with [the loudness of their clicks in 2024](levels-2024.csv.gz).
 
 ```sh
 export ONC_TOKEN=...                                               # free personal key of Ocean Networks Canada
 cd ../pacific-boxes
 python3 hear.py index CQSH 2021-01-01 2022-01-01 work/cq/2021/CQSH
-python3 water.py get work/current 2021-01 2021-02                  # and so on, a quarter of an hour for a month
+python3 water.py get work/current 2021-01 2021-02                  # and so on, a quarter of an hour for a month. Needs xarray and h5netcdf
 cd ../water-or-whales
 python3 beyond.py power ../pacific-boxes/tracks-2024.csv.gz work/current-2024 > power.txt
 python3 lone.py expect ../pacific-boxes/tracks-2024.csv.gz work/current-2024 > lone-expect.txt
 python3 lone.py power ../pacific-boxes/tracks-2024.csv.gz work/current-2024 > lone-power.txt
 python3 angle_power.py ../pacific-boxes/tracks-2024.csv.gz > angle-power.txt
+python3 company.py look levels-2024.csv.gz work/t24/CQSH           # needs the clicks of 2024, see ../pacific-boxes
+python3 company.py compare ../pacific-boxes/tracks-2024.csv.gz levels-2024.csv.gz > company-2024.txt
+python3 stress.py ../pacific-boxes/tracks-2024.csv.gz work/current-2024 > stress.txt
 python3 read.py work/cq work/current 8 2021 ...                    # counts only, years in the order of the plan
 python3 beyond.py score work/cq/*/tracks.csv.gz work/current       # once
 python3 lone.py score work/cq/*/tracks.csv.gz work/current         # once

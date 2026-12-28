@@ -11,27 +11,49 @@ import sys
 import numpy as np
 
 import beyond as B
-import alone                                                                 # ../pacific-boxes
+import runs_needed as R                                                      # ../pacific-boxes
 import together as T
 import water
 
 far = T.far
 
 
-def lone(tables, folder):
-    """bearing, error, drift, current east and north, whale, run of dates of every lone track"""
+def every(tables):
+    """every track of six windows or more: (recording, number in it), bearing, error, drift, hour, whale, run of dates, in company on that run of dates or not.
+    Company is marked before anything is asked about the current"""
     files = {}
     for t in tables:
         files.update({k: v for k, v in T.read(t).items() if k[1].startswith("CQSH")})
-    r = alone.table(files, water.current(folder), B.HEADING)
-    day = r[:, 9].astype(int)
-    order = np.unique(day)
-    run = dict(zip(order, np.r_[0, np.cumsum(np.diff(order) > 1)]))
-    run = np.array([run[d] for d in day])
-    with_company = {(w, k) for w, k, p in zip(r[:, 7], run, r[:, 8]) if p}
-    keep = np.array([(w, k) not in with_company for w, k in zip(r[:, 7], run)])
-    r, run = r[keep], run[keep]
-    return r[:, 0], r[:, 1], r[:, 2], r[:, 3], r[:, 4], np.unique(r[:, 7], return_inverse=True)[1], np.unique(run, return_inverse=True)[1]
+    name, out, paired = R.chains(files), [], set()
+    days = sorted({int(water.begin(rec) // 86400) for rec, _ in files})
+    run = dict(zip(days, np.r_[0, np.cumsum(np.diff(days) > 1)]))
+    for (rec, day), whales in sorted(files.items(), key=lambda f: f[0][0]):
+        k = run[int(water.begin(rec) // 86400)]
+        for i in range(len(whales)):
+            for j in range(i):
+                if len(far.pairs({(rec, day): [whales[i], whales[j]]})[0]):
+                    paired |= {(name[rec, i], k), (name[rec, j], k)}
+        for i, w in enumerate(whales):
+            if len(w) >= 6:
+                t = (w[:, 0] - w[:, 0].mean()) / 60
+                d = (t @ w[:, 1]) / (t @ t)
+                e = w[:, 1] - w[:, 1].mean() - d * t
+                err = np.sqrt(2 * max((e @ e) / max(len(t) - 2, 1), 0.05 ** 2) / (t @ t))
+                out.append(((rec, i), w[:, 1].mean() + B.HEADING, err, d, int(water.begin(rec) // 3600), name[rec, i], k))
+    return [(*r, (r[5], r[6]) in paired) for r in out]
+
+
+def lone(tables, folder):
+    """bearing, error, drift, current east and north, whale, run of dates of every lone track with a current of the hour"""
+    now = water.current(folder)
+    alone = [r for r in every(tables) if not r[7]]
+    r = [x for x in alone if x[4] in now]
+    if len(r) < len(alone):
+        print(f"{len(alone) - len(r)} of {len(alone)} lone tracks have no current of the hour and are left out")
+    b, err, d = np.array([x[1:4] for x in r]).T
+    u, v = np.array([now[x[4]] for x in r]).T
+    who = {w: n for n, w in enumerate(dict.fromkeys(x[5] for x in r))}
+    return b, err, d, u, v, np.array([who[x[5]] for x in r]), np.unique([x[6] for x in r], return_inverse=True)[1]
 
 
 def interval(z, s, run, reps=10000, seed=1):
@@ -68,7 +90,7 @@ def power(table, folder, tries=400):
     b, err, k, u, v, who, run = lone([table], folder)
     now, heard, rng = np.array(list(water.current(folder).values())), np.median(abs(k)), np.random.default_rng(2)
     of = [np.flatnonzero(run == i) for i in range(run.max() + 1)]
-    print("Cleared: the 95% interval of the lone whales ends below +0.35. Named: it lies above 0")
+    print("Cleared: the 95% interval of the lone whales ends below +0.35. Named: it lies above 0 and reaches +0.35")
     for n in (len(of), 2 * len(of), 3 * len(of)):                            # 2024 had 16 runs of dates with pairs beside these
         for other in (False, True):
             for speed in (0.1, 0.15, 0.2, 0.3, 0.5, 1.0, None):
@@ -88,7 +110,7 @@ def power(table, folder, tries=400):
                 y, lo, hi = np.array(got).T
                 name = "not moved by water" if speed is None else f"own speed {speed:.2f} m/s{', half other water' if other else ''}"
                 if speed is not None or not other:
-                    print(f"  {n:3d} runs of dates, {name:38s} cleared {(hi < 0.35).mean():4.0%}   named {(lo > 0).mean():4.0%}", flush=True)
+                    print(f"  {n:3d} runs of dates, {name:38s} cleared {(hi < 0.35).mean():4.0%}   named {((lo > 0) & (hi >= 0.35)).mean():4.0%}", flush=True)
 
 
 if __name__ == "__main__":
