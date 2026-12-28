@@ -1,0 +1,14 @@
+slots 153
+previous tracks 459
+current tracks 544
+ambiguous older 0
+linked 432
+slots with forecasts 112
+both last rates 308
+preceding rate 302
+older neighbour 276
+both neighbour sets 268
+one same neighbour 60
+Files and dates 45 12
+By nominal time [(240, 82), (300, 91), (360, 95)]
+Sealed forecast SHA256 bf1b6c0574be86e4eff918fb4cc251fcab683efa4a541f270ad5a9b22b8b905f

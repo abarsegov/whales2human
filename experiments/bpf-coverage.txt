@@ -1,0 +1,8 @@
+Synthetic FLAC boundary checks passed
+Cutoff, files, silent or no usable clicks, no tracks, tracks, edges, valid last rates
+120 51 0 1 133 134 118
+180 51 0 0 155 192 123
+240 51 0 0 171 223 141
+300 51 0 0 179 242 132
+360 51 0 0 194 286 128
+Prefix signature d5fe0e42c5189973cbe956b2336502910a41867b99747385fb2699b9f1f01d2c
