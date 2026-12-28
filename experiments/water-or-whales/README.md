@@ -3,7 +3,7 @@
 **Plan, nothing scored.** In 2024 whales heard at once at Clayoquot Slope [tended to swim one way](../../discoveries/shared-course-pacific.md), and they also went with the current that a meter near by measured. This test asks in other years whether their likeness is more than the water that carries them all.
 
 - [Plan](plan.md), written before any sound of these years was opened.
-- [`beyond.py`](beyond.py) takes the water out and scores the rest, [`lone.py`](lone.py) asks whales without company, [`read.py`](read.py) reads the years. [What it can find](power.txt), [what lone whales would show](lone-expect.txt).
+- [`beyond.py`](beyond.py) takes the water out and scores the rest, [`lone.py`](lone.py) asks whales without company, [`read.py`](read.py) reads the years. [What it can find](power.txt), [what lone whales would show](lone-expect.txt), [how often they clear the water](lone-power.txt).
 
 ```sh
 export ONC_TOKEN=...                                               # free personal key of Ocean Networks Canada
@@ -13,6 +13,7 @@ python3 water.py get work/current 2021-01 2021-02                  # and so on, 
 cd ../water-or-whales
 python3 beyond.py power ../pacific-boxes/tracks-2024.csv.gz work/current-2024 > power.txt
 python3 lone.py expect ../pacific-boxes/tracks-2024.csv.gz work/current-2024 > lone-expect.txt
+python3 lone.py power ../pacific-boxes/tracks-2024.csv.gz work/current-2024 > lone-power.txt
 python3 read.py work/cq work/current 8 2021 ...                    # counts only, years in the order of the plan
 python3 beyond.py score work/cq/*/tracks.csv.gz work/current       # once
 python3 lone.py score work/cq/*/tracks.csv.gz work/current         # once

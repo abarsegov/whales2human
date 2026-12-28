@@ -26,7 +26,7 @@ In 2024 whales heard at once off western Canada [tended to swim one way](../../d
 | Verdict | Rule |
 | --- | --- |
 | **More than water** | At every distance turned whales reach the likeness in less than 2.5%, **and** the interval of the lone whales ends below +0.35 |
-| **Water does it** | As they are, turned whales reach it in less than 2.5%, but not at every distance, **and** the interval of the lone whales lies above 0 |
+| **Water does it** | As they are, turned whales reach it in less than 2.5%, but not at every distance, **and** the interval of the lone whales lies above 0 and reaches +0.35 |
 | **2024 did not come back** | As they are, turned whales reach it in 2.5% or more. Then there is nothing to explain, and the finding on #4259 gets a line about it |
 | **Open** | Anything else, or fewer than 24 runs of dates |
 
@@ -44,6 +44,18 @@ Why +0.35: whales with a speed of their own of 0.2 m/s would give that much if h
 | The same, half of the water at the whales is other water | 39 to 100% | **12 to 71%** |
 
 The last line is why lone whales are asked too. With 32 runs whales as in 2024 are found in about 84%.
+
+How often lone whales clear the water, with three times the lone runs of dates of 2024 ([output](lone-power.txt)):
+
+| Lone whales | Cleared, interval ends below +0.35 |
+| --- | ---: |
+| Carried, 0.1 to 0.2 m/s of their own, all or half of the water that of the meter | **0 to 3%** |
+| Carried, 0.3 m/s of their own | 13 to 30% |
+| 0.5 m/s of their own | 58 to 73% |
+| 1 m/s of their own | 88 to 93% |
+| Not moved by water | 99% |
+
+So water alone hardly ever passes both conditions. Slow whales that swim one way and are carried too would end as "open". The power for the second question below has not been worked out.
 
 ## A second question, with its own verdict
 
@@ -63,3 +75,7 @@ If the verdict is "more than water", the page of #4259 says so with both numbers
 ## Order of the years
 
 Added when the lists of names are complete, before any sound is opened.
+
+## Changes before any sound was opened
+
+- **28 December 2026, 01:16 UTC:** the power of the lone whales worked out and written in above. It showed a fault in the rule for "water does it": an interval above 0 alone would come in 20 to 51% of the tries from whales of 0.5 to 1 m/s, which water cannot make alike. The interval has to reach +0.35 as well. Nothing else was changed.

@@ -1,6 +1,7 @@
 """Do whales that are heard alone go the way of the water at Clayoquot Slope? Water carries everyone, company or not.
 
     python3 lone.py score TABLE.csv.gz [...] CURRENT
+    python3 lone.py power TABLE.csv.gz CURRENT         how often the rule of plan.md clears or names the water, with the lone runs of dates of 2024 drawn again
     python3 lone.py expect TABLE.csv.gz CURRENT        what carried whales would give, also when half of the water at the whales is not that at the meter
 
 Lone: a track in no pair, of a whale that is in no pair on that run of dates. Score sum(z s) / sum|z s| as in ../pacific-boxes/alone.py, s the current of the hour across the line of sight.
@@ -63,8 +64,35 @@ def expect(table, folder, tries=2000):
             print(f"  own speed {speed:.2f} m/s{', half other water' if other else '':18s} {np.median(L):+.2f} ({np.percentile(L, 2.5):+.2f} to {np.percentile(L, 97.5):+.2f})")
 
 
+def power(table, folder, tries=400):
+    b, err, k, u, v, who, run = lone([table], folder)
+    now, heard, rng = np.array(list(water.current(folder).values())), np.median(abs(k)), np.random.default_rng(2)
+    of = [np.flatnonzero(run == i) for i in range(run.max() + 1)]
+    print("Cleared: the 95% interval of the lone whales ends below +0.35. Named: it lies above 0")
+    for n in (len(of), 2 * len(of), 3 * len(of)):                            # 2024 had 16 runs of dates with pairs beside these
+        for other in (False, True):
+            for speed in (0.1, 0.15, 0.2, 0.3, 0.5, 1.0, None):
+                got = []
+                for _ in range(tries):
+                    d = [of[i] for i in rng.integers(len(of), size=n)]
+                    i, r = np.concatenate(d), np.repeat(np.arange(n), [len(x) for x in d])
+                    w = np.unique(np.c_[r, who[i]], axis=0, return_inverse=True)[1].ravel()
+                    s = across = B.across(u[i], v[i], b[i])
+                    if speed is None:                                        # whales that the water does not move at all
+                        across = np.zeros(len(i))
+                    elif other:
+                        across = np.sqrt(0.5) * (s + B.across(*now[rng.integers(len(now), size=n)][r].T, b[i]))
+                    over = (across + (speed or 1) * np.sin(rng.uniform(0, 2 * np.pi, w.max() + 1)[w] - np.radians(b[i]))) / np.exp(rng.normal(0, 0.5, w.max() + 1))[w]
+                    z = np.clip(over * heard / np.median(abs(over)) / err[i] + rng.normal(0, 1, len(i)), -far.CUT, far.CUT)
+                    got.append(interval(z, s, r, 1000, None))
+                y, lo, hi = np.array(got).T
+                name = "not moved by water" if speed is None else f"own speed {speed:.2f} m/s{', half other water' if other else ''}"
+                if speed is not None or not other:
+                    print(f"  {n:3d} runs of dates, {name:38s} cleared {(hi < 0.35).mean():4.0%}   named {(lo > 0).mean():4.0%}", flush=True)
+
+
 if __name__ == "__main__":
     if sys.argv[1] == "score":
         score(sys.argv[2:-1], sys.argv[-1])
     else:
-        expect(*sys.argv[2:4])
+        dict(expect=expect, power=power)[sys.argv[1]](*sys.argv[2:4])
