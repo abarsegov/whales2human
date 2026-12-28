@@ -1,0 +1,11 @@
+Anchor reproduced. Each model column gives loss minus fresh in (m/s)^2 and fraction saved.
+all original n/files/dates 257 52 13 P -0.0003274 -0.137% M +0.0065564 +2.665% H +0.0148746 +5.849%
+Matched before follow-up 139 missing future 22
+3 May 20200503T153956Z 0 240 unlinked
+3 May 20200503T155956Z 0 300 scored
+original on support n/files/dates 117 35 11 P -0.0011830 -1.046% M +0.0012741 +1.102% H +0.0100543 +8.084%
+second on support n/files/dates 117 35 11 P -0.0006383 -0.646% M -0.0002343 -0.236% H +0.0061433 +5.818%
+absolute diff mean 0.152071 median 0.098567 m/s sign agreement 100 of 117
+Scored dates ['20200415', '20200503', '20200607', '20200608', '20200609', '20200612', '20200615', '20200626', '20200703', '20200704', '20200706']
+P date wins/ties/losses 4 0 7 95% [-5.4180%, +2.9934%] omit [-3.0072%, +0.2063%]
+support gate True benefit gate before challenges False

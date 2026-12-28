@@ -1,0 +1,23 @@
+Loss minus fresh, absolute and fractional. Fixed predictions throughout.
+strict original n/files/dates 86 30 10 P -0.0001142 -0.094% M -0.0003447 -0.284% H +0.0104309 +7.887%
+same bins original n/files/dates 86 30 10 P +0.0017676 +0.551% M -0.0003524 -0.111% H +0.0112657 +3.413%
+same bins second n/files/dates 86 30 10 P -0.0013141 -1.278% M -0.0013334 -1.297% H +0.0057705 +5.249%
+900 m before follow-up 136 future missing 24 base only 12 900 m only 7
+contiguous blocks 8
+overlap 868 n/files/dates 105 34 11 P -0.0006058 -0.570% M -0.0004802 -0.451% H +0.0065473 +5.771%
+overlap 900 n/files/dates 105 34 11 P -0.0006837 -0.622% M -0.0004764 -0.432% H +0.0071747 +6.088%
+omit 3 May n/files/dates 116 34 10 P -0.0002768 -0.256% M -0.0006015 -0.557% H +0.0063939 +5.560%
+equal files n/files/dates 117 35 11 P -0.0021719 -1.649% M -0.0014620 -1.104% H +0.0048330 +3.484%
+equal blocks n/files/dates 117 35 11 P +0.0003608 +0.322% M +0.0007755 +0.690% H +0.0072227 +6.082%
+Base absolute median 0.098567
+base +90 n/files/dates 2 1 1 P +0.0003921 +2.626% H -0.0019940 -15.893%
+rotated absolute median 0.407067
+base +180 no eligible outcomes
+base +270 n/files/dates 3 1 1 P -0.0079433 -2.043% H +0.0226048 +5.390%
+rotated absolute median 0.291300
+h900 +90 n/files/dates 2 1 1 P +0.0004079 +2.718% H -0.0019265 -15.199%
+rotated absolute median 0.407983
+h900 +180 no eligible outcomes
+h900 +270 n/files/dates 6 2 2 P -0.0039882 -1.500% H +0.0164041 +5.729%
+rotated absolute median 0.309083
+Rate check unresolved eligible controls 0 weight and height gates False block gate True
