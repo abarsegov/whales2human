@@ -1,0 +1,47 @@
+Using forward forecast fingerprint 68fd26d526df0633a53cc1500754fb66a7dbf53d3690912d130e0ca8422c071a
+BLE files 51 priority -1 lexical/stable checks 102
+Tracks first/second, missing, extra 447 453 1 7
+Changed or unmatched track keys, affected files 216 37
+Changed fields on common keys [('clicks', 189), ('first_s', 81), ('last_s', 76), ('middle_depth_m', 176), ('with_echo', 166)]
+Output SHA256 10a8fe5a2aec4d9dcdce3fad7aedc5c7afb0206cb8590b8f25ad42386999d659
+Identical CSV bytes False
+Original updates, forward eligible, reverse eligible, shared 254 254 254 254
+Excluded []
+Files and calendar dates 51 12
+printed MSE F P H M 0.214066905 0.213352953 0.230747428 0.220980859
+forward MSE F P H M 0.213330916 0.212580768 0.229891254 0.220189761
+reverse MSE F P H M 0.214717141 0.214194053 0.231564240 0.221850825
+printed vs forward
+P-F first/second/shift -0.000713951 -0.000750148 -0.000036196 relative to rival % -0.01697 material False
+  paired shift 95% -0.000097873 +0.000011977 drop range -0.000046788 -0.000011033 date sign changes 0
+M-F first/second/shift +0.006913955 +0.006858845 -0.000055110 relative to rival % -0.02494 material False
+  paired shift 95% -0.000162216 +0.000014071 drop range -0.000065272 -0.000006464 date sign changes 0
+H-F first/second/shift +0.016680523 +0.016560338 -0.000120185 relative to rival % -0.05209 material False
+  paired shift 95% -0.000280117 -0.000008997 drop range -0.000140332 -0.000052171 date sign changes 0
+printed vs reverse
+P-F first/second/shift -0.000713951 -0.000523088 +0.000190864 relative to rival % +0.08946 material False
+  paired shift 95% -0.000205228 +0.000729894 drop range -0.000043070 +0.000287638 date sign changes 1
+M-F first/second/shift +0.006913955 +0.007133684 +0.000219729 relative to rival % +0.09943 material False
+  paired shift 95% -0.000168968 +0.000782900 drop range -0.000028136 +0.000329041 date sign changes 1
+H-F first/second/shift +0.016680523 +0.016847099 +0.000166576 relative to rival % +0.07219 material False
+  paired shift 95% -0.000086698 +0.000526350 drop range +0.000009594 +0.000219371 date sign changes 0
+forward vs reverse
+P-F first/second/shift -0.000750148 -0.000523088 +0.000227060 relative to rival % +0.10681 material False
+  paired shift 95% -0.000207478 +0.000825199 drop range -0.000032037 +0.000327232 date sign changes 1
+M-F first/second/shift +0.006858845 +0.007133684 +0.000274839 relative to rival % +0.12482 material False
+  paired shift 95% -0.000172658 +0.000940081 drop range -0.000021673 +0.000394313 date sign changes 1
+H-F first/second/shift +0.016560338 +0.016847099 +0.000286761 relative to rival % +0.12474 material False
+  paired shift 95% -0.000014621 +0.000769534 drop range +0.000061764 +0.000325781 date sign changes 0
+By date, projected minus fresh
+20200415 +0.001075352 +0.001075352 +0.001075352
+20200503 -0.022607046 -0.022607046 -0.022607046
+20200607 +0.005041580 +0.005041580 +0.005051964
+20200608 -0.001263873 -0.001256748 -0.001244991
+20200609 -0.001691689 -0.001662762 -0.002174099
+20200612 +0.019246931 +0.019246931 +0.019246931
+20200615 +0.000268301 +0.000348608 +0.000041077
+20200621 -0.003326675 -0.003436783 -0.003050095
+20200626 +0.001313912 +0.001187360 +0.001959830
+20200703 -0.001857177 -0.001859415 -0.001699415
+20200704 -0.001643976 -0.001956966 +0.001120155
+20200706 -0.003123057 -0.003121886 -0.003996718
