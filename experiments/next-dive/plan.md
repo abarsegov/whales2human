@@ -90,3 +90,12 @@ Known by now: counts of 2022 only, 1 case in 1 run of dates. 2023 is being read.
 
 - The note above says that a clock error stays the same for days. The clocks do, the bearing does not quite: it moves a little as a whale rises or sinks. Codex found it. Tried on all of 2021, bearings of whales change their drift by 0.002 to 0.005 degrees a minute, so 0.1 degrees in 20 minutes ([measured](https://github.com/abarsegov/whales2human/blob/claude/pacific-boxes/experiments/pacific-boxes/plan.md)). Whales here are followed within degrees, so the rule stays.
 - The sets read for the clocks are now spread evenly over a stretch. The reading of the recovered sets was started again.
+
+## Added 06:00 UTC on 28 December, before any case of a test year is opened
+
+Known by now: counts only, 76 cases in 20 runs of dates from 2022 and 2023. 2025 is being read.
+
+- **A fault in the reading.** The program that reads the sound threw out files full of clicks, 5 to 10% of those with 300 clicks or more, because rows come by chance where many whales click ([how it was found and mended](https://github.com/abarsegov/whales2human/blob/claude/pacific-boxes/experiments/pacific-boxes/plan.md)). For this question that matters: a file that is thrown out in the middle of a dive looks like a pause of five minutes, and the "next dive" is then the same dive.
+- **What is done.** After the reading stops, by the same rule and the same counts as before, every set thrown out with 100 clicks or more at the first hydrophone is read in full ([`refill.py`](../pacific-boxes/refill.py)). `together.py track` and `next_dive.py cases` run again on all years. **The mended reading decides,** by the frozen formulas and the frozen rule: gain above 0 and chance below 2.5%. If it has fewer than 24 runs of dates the test is undecided and not opened.
+- **The first reading is scored too and told beside it.** If the two verdicts differ, the text calls the test undecided.
+- The formulas were fitted on 2021 with the fault in it. They stay as they are. What the mending does to 2021 is told as well.
