@@ -99,3 +99,7 @@ Known by now: counts only, 76 cases in 20 runs of dates from 2022 and 2023. 2025
 - **What is done.** After the reading stops, by the same rule and the same counts as before, every set thrown out with 100 clicks or more at the first hydrophone is read in full ([`refill.py`](../pacific-boxes/refill.py)). `together.py track` and `next_dive.py cases` run again on all years. **The mended reading decides,** by the frozen formulas and the frozen rule: gain above 0 and chance below 2.5%. If it has fewer than 24 runs of dates the test is undecided and not opened.
 - **The first reading is scored too and told beside it.** If the two verdicts differ, the text calls the test undecided.
 - The formulas were fitted on 2021 with the fault in it. They stay as they are. What the mending does to 2021 is told as well.
+
+## Paused 07:02 UTC on 28 December, not scored
+
+2022 and 2023 are read: 76 cases in 20 runs of dates. 2025 is read in part. 24 runs are needed, and the files full of clicks have to be read again first. Kept in [saved](saved/): cases and tracks of the first reading. No case has been opened.
