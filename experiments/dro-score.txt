@@ -1,0 +1,24 @@
+all forecasts 257 recordings 52 dates 13
+P -0.000327396 without May 3 +0.001529241
+P date wins/ties/losses 6 0 7 95% [-0.005119417, +0.004273554] omit [-0.001958590, +0.001529241] unresolved
+M +0.006556444 without May 3 +0.000407211
+H +0.014874608 without May 3 +0.007675372
+degree one forecasts 32 recordings 9 dates 8
+P +0.002697074 without May 3 +0.002697074
+P date wins/ties/losses 4 0 4 95% [-0.001257620, +0.007984833] omit [+0.000332809, +0.003557610] unresolved
+M +0.002127733 without May 3 +0.002127733
+H -0.000817724 without May 3 -0.000817724
+forced single forecasts 32 recordings 9 dates 8
+P +0.002697074 without May 3 +0.002697074
+P date wins/ties/losses 4 0 4 95% [-0.001257620, +0.007984833] omit [+0.000332809, +0.003557610] unresolved
+M +0.002127733 without May 3 +0.002127733
+H -0.000817724 without May 3 -0.000817724
+forced same set forecasts 56 recordings 17 dates 11
+P -0.000072846 without May 3 -0.000072846
+P date wins/ties/losses 4 0 7 95% [-0.005503584, +0.005187369] omit [-0.002004823, +0.002012633] unresolved
+M +0.000070183 without May 3 +0.000070183
+H -0.000319365 without May 3 -0.000319365
+P conditional bound dates 8 required 32 optional on these dates 41
+additional dates with only optional singletons 4 updates 8
+P conditional assignment bounds [+0.000202177, +0.006037157]
+independent set and bound checks passed

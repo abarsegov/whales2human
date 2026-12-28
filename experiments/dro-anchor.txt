@@ -1,0 +1,4 @@
+Five pins verified. All focal IDs covered. Undirected edges 834
+Both exports have the same 629 keys, 257 updates, 13 dates
+Original reciprocal matches 58 on 9 dates. Outside 199
+Both 3 May updates (original lines 22 and 26) are outside
