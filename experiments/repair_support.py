@@ -141,7 +141,8 @@ def analysis(old,new,x,y):
     changed_runs = {runs[day(k)] for k in status if k not in unchanged and day(k) in days}
     clean_data = [p for p in y if p[0] in unchanged]
     num,den = sums(p[3] for p in clean_data)
-    print(f"Unchanged recordings alone {num/den:+.7f},",
+    fixed = f"{num/den:+.7f}" if den else "undefined"
+    print(f"Unchanged recordings alone {fixed},",
           f"revised affected mass {1-den/totals[1][1]:.4%}, lower bound {worst(y):+.7f}")
     assert abs(worst(y)-fsum(p[3] if p[0] in unchanged else -abs(p[3]) for p in y)/totals[1][1])<1e-12
     print("After dropping each site (remaining pairs, lower bound)")
