@@ -1,0 +1,8 @@
+held out 13 dates weight 0.00000 to 1.00000
+saved vs P -0.002040235 (-0.85332%) vs F -0.001712838 wins/ties/losses 3 3 7
+refitted omit one: -0.002281082 to +0.000604228, omit May 3 +0.000604228
+earlier dates 10 dates weight 0.00000 to 0.51390
+saved vs P -0.000172575 (-0.08578%) vs F -0.001395971 wins/ties/losses 1 6 3
+in-sample best fixed w 0.167865 saved 0.000013888 (0.00581%)
+independent three-point checks passed
+practical gate False

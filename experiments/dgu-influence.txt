@@ -1,0 +1,15 @@
+original May 3 share 93.3308%
+original line 22 Y M F P +1.89490 +0.45542 +0.51446 +0.52346 best to worst PFMH
+original line 26 Y M F P +0.64050 +0.13100 +0.14701 +0.17846 best to worst PFMH
+all dates M minus F +0.00752276 dates won 6 / 13
+all dates P minus F -0.00048294 dates won 6 / 13
+omit May 3 M minus F +0.00054351 dates won 5 / 12
+omit May 3 P minus F +0.00176140 dates won 6 / 12
+corrected May 3 share 94.2669%
+original line 22 Y M F P +1.80200 +0.44341 +0.49941 +0.51006 best to worst PFMH
+original line 26 Y M F P +0.50890 +0.16791 +0.18549 +0.21392 best to worst PFMH
+all dates M minus F +0.00655644 dates won 7 / 13
+all dates P minus F -0.00032740 dates won 6 / 13
+omit May 3 M minus F +0.00040721 dates won 6 / 12
+omit May 3 P minus F +0.00152924 dates won 6 / 12
+change in M-F -0.000966312, inputs -0.000474815, target -0.000491496

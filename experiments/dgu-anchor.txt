@@ -1,0 +1,10 @@
+Three Git pins, station dates, 629 unique keys, 257 matched keys, 13 dates agree
+original
+M minus fresh +0.007522756 -0.001389501 +0.022545859
+H minus fresh +0.016925927 +0.004148673 +0.035890100
+P minus fresh -0.000482942 -0.006257141 +0.004575057
+corrected
+M minus fresh +0.006556444 -0.001395597 +0.019869276
+H minus fresh +0.014874608 +0.003107797 +0.032041407
+P minus fresh -0.000327396 -0.005238827 +0.004252307
+All published means and interval endpoints reproduced
