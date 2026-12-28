@@ -1,0 +1,1293 @@
+{
+  "scope": "Individual recording counts after scoring. Conditions overlap. V4 only.",
+  "counts": {
+    "H-X": {
+      "available": 48,
+      "valid": 48,
+      "candidate": 48,
+      "candhit": 48,
+      "radial": 11,
+      "axial": 26,
+      "call": 0,
+      "geocall": 9,
+      "oldcall": 1,
+      "hit": 0,
+      "measuredF": 48,
+      "largeF": 1,
+      "both": 9,
+      "correctCounts": {
+        "28": 1,
+        "29": 1,
+        "30": 46
+      },
+      "calls": []
+    },
+    "H-Rank": {
+      "available": 48,
+      "valid": 48,
+      "candidate": 48,
+      "candhit": 14,
+      "radial": 0,
+      "axial": 0,
+      "call": 0,
+      "geocall": 0,
+      "oldcall": 0,
+      "hit": 48,
+      "measuredF": 48,
+      "largeF": 0,
+      "both": 0,
+      "correctCounts": {
+        "19": 3,
+        "20": 1,
+        "21": 7,
+        "22": 1,
+        "23": 7,
+        "24": 7,
+        "25": 8,
+        "26": 6,
+        "27": 5,
+        "28": 2,
+        "29": 1
+      },
+      "calls": []
+    },
+    "H-Flat": {
+      "available": 48,
+      "valid": 48,
+      "candidate": 48,
+      "candhit": 0,
+      "radial": 1,
+      "axial": 0,
+      "call": 0,
+      "geocall": 0,
+      "oldcall": 0,
+      "hit": 48,
+      "measuredF": 48,
+      "largeF": 0,
+      "both": 0,
+      "correctCounts": {},
+      "calls": []
+    },
+    "H-Match": {
+      "available": 48,
+      "valid": 48,
+      "candidate": 48,
+      "candhit": 44,
+      "radial": 0,
+      "axial": 0,
+      "call": 0,
+      "geocall": 0,
+      "oldcall": 0,
+      "hit": 0,
+      "measuredF": 48,
+      "largeF": 0,
+      "both": 0,
+      "correctCounts": {
+        "23": 1,
+        "24": 1,
+        "25": 2,
+        "26": 7,
+        "27": 7,
+        "28": 17,
+        "29": 11,
+        "30": 2
+      },
+      "calls": []
+    },
+    "H-Burst": {
+      "available": 48,
+      "valid": 48,
+      "candidate": 48,
+      "candhit": 0,
+      "radial": 0,
+      "axial": 0,
+      "call": 0,
+      "geocall": 0,
+      "oldcall": 0,
+      "hit": 48,
+      "measuredF": 48,
+      "largeF": 0,
+      "both": 0,
+      "correctCounts": {},
+      "calls": []
+    },
+    "H-Ring": {
+      "available": 48,
+      "valid": 48,
+      "candidate": 48,
+      "candhit": 0,
+      "radial": 0,
+      "axial": 0,
+      "call": 0,
+      "geocall": 0,
+      "oldcall": 0,
+      "hit": 48,
+      "measuredF": 48,
+      "largeF": 0,
+      "both": 0,
+      "correctCounts": {},
+      "calls": []
+    },
+    "H-Smooth": {
+      "available": 48,
+      "valid": 48,
+      "candidate": 48,
+      "candhit": 31,
+      "radial": 0,
+      "axial": 0,
+      "call": 0,
+      "geocall": 0,
+      "oldcall": 0,
+      "hit": 48,
+      "measuredF": 48,
+      "largeF": 0,
+      "both": 0,
+      "correctCounts": {
+        "23": 7,
+        "24": 5,
+        "25": 5,
+        "26": 7,
+        "27": 8,
+        "28": 13,
+        "29": 3
+      },
+      "calls": []
+    },
+    "H-Sharp": {
+      "available": 48,
+      "valid": 48,
+      "candidate": 48,
+      "candhit": 43,
+      "radial": 0,
+      "axial": 0,
+      "call": 0,
+      "geocall": 0,
+      "oldcall": 0,
+      "hit": 48,
+      "measuredF": 48,
+      "largeF": 0,
+      "both": 0,
+      "correctCounts": {
+        "21": 1,
+        "24": 2,
+        "25": 2,
+        "26": 10,
+        "27": 10,
+        "28": 12,
+        "29": 8,
+        "30": 3
+      },
+      "calls": []
+    },
+    "H-Noise": {
+      "available": 0,
+      "valid": 0,
+      "candidate": 0,
+      "candhit": 0,
+      "radial": 0,
+      "axial": 0,
+      "call": 0,
+      "geocall": 0,
+      "oldcall": 0,
+      "hit": 48,
+      "measuredF": 0,
+      "largeF": 0,
+      "both": 0,
+      "correctCounts": {},
+      "calls": []
+    },
+    "D-X": {
+      "available": 48,
+      "valid": 48,
+      "candidate": 48,
+      "candhit": 48,
+      "radial": 1,
+      "axial": 1,
+      "call": 0,
+      "geocall": 0,
+      "oldcall": 0,
+      "hit": 0,
+      "measuredF": 48,
+      "largeF": 2,
+      "both": 0,
+      "correctCounts": {
+        "28": 1,
+        "29": 4,
+        "30": 43
+      },
+      "calls": []
+    },
+    "D-Rank": {
+      "available": 48,
+      "valid": 48,
+      "candidate": 48,
+      "candhit": 9,
+      "radial": 0,
+      "axial": 0,
+      "call": 0,
+      "geocall": 0,
+      "oldcall": 0,
+      "hit": 48,
+      "measuredF": 48,
+      "largeF": 0,
+      "both": 0,
+      "correctCounts": {
+        "16": 1,
+        "17": 1,
+        "18": 2,
+        "19": 1,
+        "20": 2,
+        "21": 4,
+        "22": 10,
+        "23": 9,
+        "24": 4,
+        "25": 5,
+        "26": 6,
+        "27": 3
+      },
+      "calls": []
+    },
+    "D-Flat": {
+      "available": 48,
+      "valid": 48,
+      "candidate": 48,
+      "candhit": 0,
+      "radial": 0,
+      "axial": 0,
+      "call": 0,
+      "geocall": 0,
+      "oldcall": 0,
+      "hit": 48,
+      "measuredF": 48,
+      "largeF": 0,
+      "both": 0,
+      "correctCounts": {},
+      "calls": []
+    },
+    "D-Match": {
+      "available": 48,
+      "valid": 48,
+      "candidate": 48,
+      "candhit": 29,
+      "radial": 0,
+      "axial": 0,
+      "call": 0,
+      "geocall": 0,
+      "oldcall": 0,
+      "hit": 0,
+      "measuredF": 48,
+      "largeF": 0,
+      "both": 0,
+      "correctCounts": {
+        "17": 2,
+        "19": 1,
+        "22": 1,
+        "23": 3,
+        "24": 5,
+        "25": 7,
+        "26": 10,
+        "27": 4,
+        "28": 10,
+        "29": 3,
+        "30": 2
+      },
+      "calls": []
+    },
+    "D-Burst": {
+      "available": 48,
+      "valid": 48,
+      "candidate": 48,
+      "candhit": 0,
+      "radial": 0,
+      "axial": 0,
+      "call": 0,
+      "geocall": 0,
+      "oldcall": 0,
+      "hit": 48,
+      "measuredF": 48,
+      "largeF": 0,
+      "both": 0,
+      "correctCounts": {},
+      "calls": []
+    },
+    "D-Ring": {
+      "available": 48,
+      "valid": 48,
+      "candidate": 48,
+      "candhit": 0,
+      "radial": 0,
+      "axial": 0,
+      "call": 0,
+      "geocall": 0,
+      "oldcall": 0,
+      "hit": 48,
+      "measuredF": 48,
+      "largeF": 0,
+      "both": 0,
+      "correctCounts": {},
+      "calls": []
+    },
+    "D-Smooth": {
+      "available": 48,
+      "valid": 48,
+      "candidate": 48,
+      "candhit": 19,
+      "radial": 0,
+      "axial": 0,
+      "call": 0,
+      "geocall": 0,
+      "oldcall": 0,
+      "hit": 48,
+      "measuredF": 48,
+      "largeF": 0,
+      "both": 0,
+      "correctCounts": {
+        "15": 2,
+        "19": 1,
+        "20": 1,
+        "21": 4,
+        "22": 3,
+        "23": 5,
+        "24": 5,
+        "25": 8,
+        "26": 7,
+        "27": 5,
+        "28": 6,
+        "30": 1
+      },
+      "calls": []
+    },
+    "D-Sharp": {
+      "available": 48,
+      "valid": 48,
+      "candidate": 48,
+      "candhit": 32,
+      "radial": 0,
+      "axial": 0,
+      "call": 0,
+      "geocall": 0,
+      "oldcall": 0,
+      "hit": 48,
+      "measuredF": 48,
+      "largeF": 0,
+      "both": 0,
+      "correctCounts": {
+        "15": 1,
+        "16": 1,
+        "18": 2,
+        "22": 1,
+        "24": 5,
+        "25": 6,
+        "26": 8,
+        "27": 7,
+        "28": 10,
+        "29": 5,
+        "30": 2
+      },
+      "calls": []
+    },
+    "D-Noise": {
+      "available": 0,
+      "valid": 0,
+      "candidate": 0,
+      "candhit": 0,
+      "radial": 0,
+      "axial": 0,
+      "call": 0,
+      "geocall": 0,
+      "oldcall": 0,
+      "hit": 48,
+      "measuredF": 0,
+      "largeF": 0,
+      "both": 0,
+      "correctCounts": {},
+      "calls": []
+    },
+    "U-X": {
+      "available": 48,
+      "valid": 48,
+      "candidate": 48,
+      "candhit": 48,
+      "radial": 48,
+      "axial": 48,
+      "call": 48,
+      "geocall": 48,
+      "oldcall": 48,
+      "hit": 48,
+      "measuredF": 48,
+      "largeF": 48,
+      "both": 48,
+      "correctCounts": {
+        "30": 48
+      },
+      "calls": [
+        [
+          0,
+          0,
+          30
+        ],
+        [
+          0,
+          1,
+          30
+        ],
+        [
+          1,
+          0,
+          30
+        ],
+        [
+          1,
+          1,
+          30
+        ],
+        [
+          2,
+          0,
+          30
+        ],
+        [
+          2,
+          1,
+          30
+        ],
+        [
+          3,
+          0,
+          30
+        ],
+        [
+          3,
+          1,
+          30
+        ],
+        [
+          4,
+          0,
+          30
+        ],
+        [
+          4,
+          1,
+          30
+        ],
+        [
+          5,
+          0,
+          30
+        ],
+        [
+          5,
+          1,
+          30
+        ],
+        [
+          6,
+          0,
+          30
+        ],
+        [
+          6,
+          1,
+          30
+        ],
+        [
+          7,
+          0,
+          30
+        ],
+        [
+          7,
+          1,
+          30
+        ],
+        [
+          8,
+          0,
+          30
+        ],
+        [
+          8,
+          1,
+          30
+        ],
+        [
+          9,
+          0,
+          30
+        ],
+        [
+          9,
+          1,
+          30
+        ],
+        [
+          10,
+          0,
+          30
+        ],
+        [
+          10,
+          1,
+          30
+        ],
+        [
+          11,
+          0,
+          30
+        ],
+        [
+          11,
+          1,
+          30
+        ],
+        [
+          12,
+          0,
+          30
+        ],
+        [
+          12,
+          1,
+          30
+        ],
+        [
+          13,
+          0,
+          30
+        ],
+        [
+          13,
+          1,
+          30
+        ],
+        [
+          14,
+          0,
+          30
+        ],
+        [
+          14,
+          1,
+          30
+        ],
+        [
+          15,
+          0,
+          30
+        ],
+        [
+          15,
+          1,
+          30
+        ],
+        [
+          16,
+          0,
+          30
+        ],
+        [
+          16,
+          1,
+          30
+        ],
+        [
+          17,
+          0,
+          30
+        ],
+        [
+          17,
+          1,
+          30
+        ],
+        [
+          18,
+          0,
+          30
+        ],
+        [
+          18,
+          1,
+          30
+        ],
+        [
+          19,
+          0,
+          30
+        ],
+        [
+          19,
+          1,
+          30
+        ],
+        [
+          20,
+          0,
+          30
+        ],
+        [
+          20,
+          1,
+          30
+        ],
+        [
+          21,
+          0,
+          30
+        ],
+        [
+          21,
+          1,
+          30
+        ],
+        [
+          22,
+          0,
+          30
+        ],
+        [
+          22,
+          1,
+          30
+        ],
+        [
+          23,
+          0,
+          30
+        ],
+        [
+          23,
+          1,
+          30
+        ]
+      ]
+    },
+    "U-Rank": {
+      "available": 48,
+      "valid": 48,
+      "candidate": 48,
+      "candhit": 48,
+      "radial": 0,
+      "axial": 48,
+      "call": 0,
+      "geocall": 0,
+      "oldcall": 0,
+      "hit": 48,
+      "measuredF": 48,
+      "largeF": 0,
+      "both": 0,
+      "correctCounts": {
+        "30": 48
+      },
+      "calls": []
+    },
+    "U-Flat": {
+      "available": 48,
+      "valid": 48,
+      "candidate": 48,
+      "candhit": 0,
+      "radial": 0,
+      "axial": 1,
+      "call": 0,
+      "geocall": 0,
+      "oldcall": 0,
+      "hit": 48,
+      "measuredF": 48,
+      "largeF": 0,
+      "both": 0,
+      "correctCounts": {},
+      "calls": []
+    },
+    "U-Match": {
+      "available": 48,
+      "valid": 48,
+      "candidate": 48,
+      "candhit": 48,
+      "radial": 48,
+      "axial": 48,
+      "call": 48,
+      "geocall": 48,
+      "oldcall": 48,
+      "hit": 48,
+      "measuredF": 48,
+      "largeF": 48,
+      "both": 48,
+      "correctCounts": {
+        "30": 48
+      },
+      "calls": [
+        [
+          0,
+          0,
+          30
+        ],
+        [
+          0,
+          1,
+          30
+        ],
+        [
+          1,
+          0,
+          30
+        ],
+        [
+          1,
+          1,
+          30
+        ],
+        [
+          2,
+          0,
+          30
+        ],
+        [
+          2,
+          1,
+          30
+        ],
+        [
+          3,
+          0,
+          30
+        ],
+        [
+          3,
+          1,
+          30
+        ],
+        [
+          4,
+          0,
+          30
+        ],
+        [
+          4,
+          1,
+          30
+        ],
+        [
+          5,
+          0,
+          30
+        ],
+        [
+          5,
+          1,
+          30
+        ],
+        [
+          6,
+          0,
+          30
+        ],
+        [
+          6,
+          1,
+          30
+        ],
+        [
+          7,
+          0,
+          30
+        ],
+        [
+          7,
+          1,
+          30
+        ],
+        [
+          8,
+          0,
+          30
+        ],
+        [
+          8,
+          1,
+          30
+        ],
+        [
+          9,
+          0,
+          30
+        ],
+        [
+          9,
+          1,
+          30
+        ],
+        [
+          10,
+          0,
+          30
+        ],
+        [
+          10,
+          1,
+          30
+        ],
+        [
+          11,
+          0,
+          30
+        ],
+        [
+          11,
+          1,
+          30
+        ],
+        [
+          12,
+          0,
+          30
+        ],
+        [
+          12,
+          1,
+          30
+        ],
+        [
+          13,
+          0,
+          30
+        ],
+        [
+          13,
+          1,
+          30
+        ],
+        [
+          14,
+          0,
+          30
+        ],
+        [
+          14,
+          1,
+          30
+        ],
+        [
+          15,
+          0,
+          30
+        ],
+        [
+          15,
+          1,
+          30
+        ],
+        [
+          16,
+          0,
+          30
+        ],
+        [
+          16,
+          1,
+          30
+        ],
+        [
+          17,
+          0,
+          30
+        ],
+        [
+          17,
+          1,
+          30
+        ],
+        [
+          18,
+          0,
+          30
+        ],
+        [
+          18,
+          1,
+          30
+        ],
+        [
+          19,
+          0,
+          30
+        ],
+        [
+          19,
+          1,
+          30
+        ],
+        [
+          20,
+          0,
+          30
+        ],
+        [
+          20,
+          1,
+          30
+        ],
+        [
+          21,
+          0,
+          30
+        ],
+        [
+          21,
+          1,
+          30
+        ],
+        [
+          22,
+          0,
+          30
+        ],
+        [
+          22,
+          1,
+          30
+        ],
+        [
+          23,
+          0,
+          30
+        ],
+        [
+          23,
+          1,
+          30
+        ]
+      ]
+    },
+    "U-Burst": {
+      "available": 48,
+      "valid": 48,
+      "candidate": 48,
+      "candhit": 0,
+      "radial": 0,
+      "axial": 1,
+      "call": 0,
+      "geocall": 0,
+      "oldcall": 0,
+      "hit": 48,
+      "measuredF": 48,
+      "largeF": 0,
+      "both": 0,
+      "correctCounts": {},
+      "calls": []
+    },
+    "U-Ring": {
+      "available": 48,
+      "valid": 48,
+      "candidate": 48,
+      "candhit": 0,
+      "radial": 48,
+      "axial": 0,
+      "call": 0,
+      "geocall": 0,
+      "oldcall": 0,
+      "hit": 48,
+      "measuredF": 48,
+      "largeF": 0,
+      "both": 0,
+      "correctCounts": {},
+      "calls": []
+    },
+    "U-Smooth": {
+      "available": 48,
+      "valid": 48,
+      "candidate": 48,
+      "candhit": 48,
+      "radial": 48,
+      "axial": 48,
+      "call": 0,
+      "geocall": 48,
+      "oldcall": 0,
+      "hit": 48,
+      "measuredF": 48,
+      "largeF": 0,
+      "both": 48,
+      "correctCounts": {
+        "30": 48
+      },
+      "calls": []
+    },
+    "U-Sharp": {
+      "available": 48,
+      "valid": 48,
+      "candidate": 48,
+      "candhit": 48,
+      "radial": 48,
+      "axial": 48,
+      "call": 48,
+      "geocall": 48,
+      "oldcall": 48,
+      "hit": 0,
+      "measuredF": 48,
+      "largeF": 48,
+      "both": 48,
+      "correctCounts": {
+        "30": 48
+      },
+      "calls": [
+        [
+          0,
+          0,
+          30
+        ],
+        [
+          0,
+          1,
+          30
+        ],
+        [
+          1,
+          0,
+          30
+        ],
+        [
+          1,
+          1,
+          30
+        ],
+        [
+          2,
+          0,
+          30
+        ],
+        [
+          2,
+          1,
+          30
+        ],
+        [
+          3,
+          0,
+          30
+        ],
+        [
+          3,
+          1,
+          30
+        ],
+        [
+          4,
+          0,
+          30
+        ],
+        [
+          4,
+          1,
+          30
+        ],
+        [
+          5,
+          0,
+          30
+        ],
+        [
+          5,
+          1,
+          30
+        ],
+        [
+          6,
+          0,
+          30
+        ],
+        [
+          6,
+          1,
+          30
+        ],
+        [
+          7,
+          0,
+          30
+        ],
+        [
+          7,
+          1,
+          30
+        ],
+        [
+          8,
+          0,
+          30
+        ],
+        [
+          8,
+          1,
+          30
+        ],
+        [
+          9,
+          0,
+          30
+        ],
+        [
+          9,
+          1,
+          30
+        ],
+        [
+          10,
+          0,
+          30
+        ],
+        [
+          10,
+          1,
+          30
+        ],
+        [
+          11,
+          0,
+          30
+        ],
+        [
+          11,
+          1,
+          30
+        ],
+        [
+          12,
+          0,
+          30
+        ],
+        [
+          12,
+          1,
+          30
+        ],
+        [
+          13,
+          0,
+          30
+        ],
+        [
+          13,
+          1,
+          30
+        ],
+        [
+          14,
+          0,
+          30
+        ],
+        [
+          14,
+          1,
+          30
+        ],
+        [
+          15,
+          0,
+          30
+        ],
+        [
+          15,
+          1,
+          30
+        ],
+        [
+          16,
+          0,
+          30
+        ],
+        [
+          16,
+          1,
+          30
+        ],
+        [
+          17,
+          0,
+          30
+        ],
+        [
+          17,
+          1,
+          30
+        ],
+        [
+          18,
+          0,
+          30
+        ],
+        [
+          18,
+          1,
+          30
+        ],
+        [
+          19,
+          0,
+          30
+        ],
+        [
+          19,
+          1,
+          30
+        ],
+        [
+          20,
+          0,
+          30
+        ],
+        [
+          20,
+          1,
+          30
+        ],
+        [
+          21,
+          0,
+          30
+        ],
+        [
+          21,
+          1,
+          30
+        ],
+        [
+          22,
+          0,
+          30
+        ],
+        [
+          22,
+          1,
+          30
+        ],
+        [
+          23,
+          0,
+          30
+        ],
+        [
+          23,
+          1,
+          30
+        ]
+      ]
+    },
+    "U-Noise": {
+      "available": 0,
+      "valid": 0,
+      "candidate": 0,
+      "candhit": 0,
+      "radial": 0,
+      "axial": 0,
+      "call": 0,
+      "geocall": 0,
+      "oldcall": 0,
+      "hit": 48,
+      "measuredF": 0,
+      "largeF": 0,
+      "both": 0,
+      "correctCounts": {},
+      "calls": []
+    }
+  }
+}
