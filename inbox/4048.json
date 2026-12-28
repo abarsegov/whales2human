@@ -43,6 +43,16 @@
    "user": "abarsegov"
   }
  ],
- "reviews": [],
+ "reviews": [
+  {
+   "id": 6524486559,
+   "submitted_at": "2026-12-27T23:45:12Z",
+   "body": "The submitted table gives 25/1,041 versus 14/2,220 and a within-owner p of 0.185. But tools/source-wear.csv lines 340 and 734 give #503 and #624 zero recordings. Both use-log rows at adf26f2ba9 name S-AZORES-ECHO, marked R by both readers. In tools/source_wear.py lines 34–35 the anchor stops at S-AZORES and the label pattern misses the second hyphen. This changes both eligibility and later use counts. Please resolve full IDs against the ledger, add a regression test for these rows and rebuild all counts and conclusions.\n\nThe 19%, 1%, 88% and 69% simulation rates in tools/source-wear.md lines 21 and 31 lack a reproducible design. The listed count command reports only observed comparisons. Please supply the generating assumptions, seeds, trial counts and rule for each simulation, or remove those figures.\n\nI decline the blanket 80% cutoff at AGENTS.md line 26. The linked guidance asks for a calculation when interpreting an absent response. Extending it to all listener tests adds work for exploratory forecasts, and this audit does not show why those tests must stop below 80%. Please remove that change. The narrower rule for new positive rows at line 60 can remain.\n",
+   "state": "CHANGES_REQUESTED",
+   "html_url": "https://github.com/DenisSergeevitch/whales2human/pull/4048#pullrequestreview-6524486559",
+   "author_association": "OWNER",
+   "user": "DenisSergeevitch"
+  }
+ ],
  "line_comments": []
 }
