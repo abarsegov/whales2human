@@ -11,7 +11,6 @@
 export ONC_TOKEN=...                                               # free personal key of Ocean Networks Canada
 cd ../pacific-boxes
 python3 hear.py index CQSH 2021-01-01 2022-01-01 work/cq/2021/CQSH
-python3 water.py get work/current 2021-01 2021-02                  # and so on, a quarter of an hour for a month. Needs xarray and h5netcdf
 cd ../water-or-whales
 python3 beyond.py power ../pacific-boxes/tracks-2024.csv.gz work/current-2024 > power.txt
 python3 lone.py expect ../pacific-boxes/tracks-2024.csv.gz work/current-2024 > lone-expect.txt
@@ -23,7 +22,7 @@ python3 distance.py look heights-2024.csv.gz work/t24/CQSH
 python3 distance.py speed ../pacific-boxes/tracks-2024.csv.gz heights-2024.csv.gz work/current-2024 > distance-2024.txt
 python3 distance.py made ../pacific-boxes/tracks-2024.csv.gz heights-2024.csv.gz work/current-2024 > made-2024.txt
 python3 stress.py ../pacific-boxes/tracks-2024.csv.gz work/current-2024 > stress.txt
-python3 read.py work/cq work/current 8 2021 ...                    # counts only, years in the order of the plan
+python3 read.py work/cq work/current 8 2021 ...                    # counts only, years in the order of the plan. Fetches the current of dates with pairs, needs xarray and h5netcdf
 python3 beyond.py score work/cq/*/tracks.csv.gz work/current       # once
 python3 distance.py look work/cq/2021/heights.csv.gz work/cq/2021/CQSH      # each year
 python3 distance.py vote work/current work/cq/2021/tracks.csv.gz work/cq/2021/heights.csv.gz ...      # once

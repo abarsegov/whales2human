@@ -4,13 +4,14 @@
 
 A year has 52 weeks from 1 January, the one or two days after them belong to none. Weeks without a single set of files are left out, so 2020 begins in September.
 weeks.py would stop inside a year at 48 runs of dates. That stop is taken out here: a year is read to its end, and its table counts only if every week of it is in weeks.txt.
-After each year: runs of dates that have pairs and a current of the hour, over all years. Stops with ENOUGH of them. Whether to go on depends on nothing but this count."""
+After each year the current of its dates with whales in company is fetched. Then: runs of dates that have pairs and a current of the hour, over all years. Stops with ENOUGH of them. Whether to go on depends on nothing but this count."""
 import datetime as dt
 import json
 import sys
 from pathlib import Path
 
 import beyond as B                                                           # finds ../pacific-boxes
+import current as C
 import weeks
 
 ENOUGH = 48
@@ -41,6 +42,7 @@ def main(root, current, jobs, *years):
         if not whole(place, y):
             raise SystemExit(f"the table of {y} was written before the year was read to its end")
         tables.append(str(table))
+        C.get(current, table)                                                # only dates with whales in company, prints no drift
         r, run = B.pairs(tables, current)
         n = run[-1] + 1 if len(run) else 0
         print(f"{', '.join(years[:len(tables)])}: {len(order(place, y))} weeks in {y}. {len(r)} pairs on {n} runs of dates with a current of the hour", flush=True)

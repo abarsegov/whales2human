@@ -10,7 +10,7 @@ In 2024 whales heard at once off western Canada [tended to swim one way](../../d
 
 ## Recordings
 
-- Box array at Clayoquot Slope (1,314 m), frame heading 93 degrees since 14 September 2020, and the 75 kHz current profiler at Bullseye, 700 to 1,100 m, by the hour. [Ocean Networks Canada](../../SOURCES.md#s-onc-box-ocean-networks-canada-box-arrays).
+- Box array at Clayoquot Slope (1,314 m), frame heading 93 degrees since 14 September 2020, and the 75 kHz current profiler at Bullseye, 700 to 1,100 m, by the hour. It is fetched for dates with whales in company only ([`current.py`](current.py), the same numbers as from whole months). [Ocean Networks Canada](../../SOURCES.md#s-onc-box-ocean-networks-canada-box-arrays).
 - **Years:** 2020 from 15 September, 2021, 2022, 2023, 2025, 2026 to November. They are read in the order of how many file sets have four hydrophones that start together, most first. 2020 has 29,292 and 2021 has 47,462, the others are being listed and stand [below](#order-of-the-years) once they are. Files that start apart are not used.
 - Read with the programs and settings of 2024, unchanged: [`weeks.py`](../pacific-boxes/weeks.py), five minutes every three hours, then what lies within 90 minutes of a whale. [`read.py`](read.py) prints counts only.
 - A year is the 52 weeks from 1 January, the one or two days after them belong to none. Weeks without files are left out, so 2020 starts in September and 2026 ends in November.
@@ -43,13 +43,13 @@ Why 0.3 m/s: the water runs at 0.07 m/s across the line of sight. It makes whale
 | --- | ---: | ---: |
 | Whales as in 2024 | 98% | 97% |
 | Every second run without anything in common | 43% | 39% |
-| Water alone, whales with 0.1 to 0.5 m/s of their own | 3 to 99% | **0 to 2%** |
+| Water alone, whales with 0.1 to 0.5 m/s of their own | 3 to 100% | **1 to 2%** |
 | The same with 0.1 to 0.2 m/s, half of the water at the whales is other water | 35 to 99% | **7 to 65%** |
 | The same with 0.3 and 0.5 m/s | 3 to 10% | **2 to 4%** |
 
 The line before the last is why the speed has a vote. With 32 runs whales as in 2024 are found in about 87%.
 
-In 2024 whales in company swam 0.63 m/s (0.51 to 0.70) if they were 600 m deep, and 0.35 (0.28 to 0.44) if they were 1,000 m deep.
+In 2024 whales in company swam 0.63 m/s (0.52 to 0.69) if they were 600 m deep, and 0.34 (0.27 to 0.44) if they were 1,000 m deep.
 
 ## A second question, with its own verdict
 
