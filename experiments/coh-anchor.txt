@@ -1,0 +1,6 @@
+repaired
+scored, movable, lag-matched movable 815 719 101 strata with variation 21
+original
+scored, movable, lag-matched movable 779 684 94 strata with variation 19
+omit
+scored, movable, lag-matched movable 715 623 80 strata with variation 14

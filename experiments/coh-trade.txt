@@ -1,0 +1,7 @@
+Histogram reachability agrees with exhaustive fixtures
+repaired
+arbitrary histogram-preserving changes: rows 0 groups 0 directions 0
+original
+arbitrary histogram-preserving changes: rows 0 groups 0 directions 0
+omit
+arbitrary histogram-preserving changes: rows 0 groups 0 directions 0

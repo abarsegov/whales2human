@@ -1,0 +1,9 @@
+repaired
+sender any changed 0 among lag-matched movable 0
+sender+receiver any changed 0 among lag-matched movable 0
+original
+sender any changed 0 among lag-matched movable 0
+sender+receiver any changed 0 among lag-matched movable 0
+omit
+sender any changed 0 among lag-matched movable 0
+sender+receiver any changed 0 among lag-matched movable 0
