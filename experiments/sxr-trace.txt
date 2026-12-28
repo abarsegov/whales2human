@@ -1,0 +1,16 @@
+Array times times-with-two current linked old-peer new-peer both
+AMAR504 63 5 23 18 0 0 0
+AMAR509 81 41 179 120 8 6 4
+AMAR679 21 6 23 10 0 0 0
+all 165 52 225 148 8 6 4
+Speed availability among linked tracks in order: old, latest, preceding
+000 87
+010 1
+011 5
+100 39
+110 2
+111 14
+AMAR509.20181130T050141Z.flac 300 focal 1 0 peers [0] [3]
+AMAR509.20181130T050141Z.flac 360 focal 5 2 peers [0, 4] [0, 6]
+AMAR509.20190424T030141Z.flac 240 focal 0 0 peers [1] [1]
+AMAR509.20190424T030141Z.flac 240 focal 1 1 peers [0] [0]

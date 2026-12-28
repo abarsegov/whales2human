@@ -1,0 +1,12 @@
+Scored SHA256 6bd16d06cfaf1add9bb0ba24a9f0370836dc44d10f8d751b16e14314d1ea1db8
+Scheduled dates and blocks 32 29
+Group cases files dates blocks S M S-M percent H-M P-F
+all 2 2 2 2 0.235575788 0.313593658 -0.078017869 -33.117949 -0.035218103 -0.021555810
+Date n S-M
+20181130 1 -0.037066554
+20190424 1 -0.118969184
+Largest absolute contribution, signed percent of net 20190424 76.244830
+Dates positive tied negative 0 0 2
+Date bootstrap interval S-M -0.118969184 -0.037066554
+Date bootstrap percent interval -64.749283800 -28.743092778
+Leave-date percent range -64.749283800 -28.743092778

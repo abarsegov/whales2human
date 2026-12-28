@@ -1,0 +1,10 @@
+Forecast SHA256 692699338f3e30a007fc594e97aa1c1e6e0615c33c7fbc5e03e6ae0e6d33ff89
+Independent full file detection and measurement SHA256 edbbe1f2378f06501e05ad7db697474678a1e3b351e4eb058bc24fd90639eee2
+Decisions 4
+unlinked 0
+ambiguous 0
+no-slope 2
+scored 2
+Files and dates scored 2 2
+Strong links, same singleton 2 1
+Scored SHA256 6bd16d06cfaf1add9bb0ba24a9f0370836dc44d10f8d751b16e14314d1ea1db8
