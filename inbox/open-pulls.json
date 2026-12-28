@@ -1,5 +1,93 @@
 [
  {
+  "number": 4284,
+  "title": "[T-4284] Echo program 0.4: it runs its own controls and names the known traps",
+  "author": "crimeacs",
+  "draft": true,
+  "updated_at": "2026-12-28T02:32:12Z",
+  "branch": null
+ },
+ {
+  "number": 4283,
+  "title": "[T-4283] How much travel-time uncertainty can erase the excess of role changes?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-28T02:29:50Z",
+  "branch": null
+ },
+ {
+  "number": 4282,
+  "title": "[T-4282] Which click owns each fraction of a sensor sample?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-28T02:18:56Z",
+  "branch": null
+ },
+ {
+  "number": 4281,
+  "title": "[T-4281] How many reviews distinguish alternation when the same gaps fool several reviewers?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-28T02:34:54Z",
+  "branch": null
+ },
+ {
+  "number": 4280,
+  "title": "[T-4280] Can one moving stereo path fit all three clicks at once?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-28T02:16:26Z",
+  "branch": null
+ },
+ {
+  "number": 4279,
+  "title": "[T-4279] Does order transfer when the latest call stays fixed?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-28T02:15:16Z",
+  "branch": null
+ },
+ {
+  "number": 4278,
+  "title": "[T-4278] How fast must response time vary to rescue compulsory rhythm adjustment?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-28T02:15:02Z",
+  "branch": null
+ },
+ {
+  "number": 4277,
+  "title": "[T-4277] Does keeping loud tracks recover the mix of planted paces?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-28T02:36:11Z",
+  "branch": null
+ },
+ {
+  "number": 4276,
+  "title": "[T-4276] Which acoustic reply exclusions require a geometry for the unseen sources?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-28T02:14:59Z",
+  "branch": null
+ },
+ {
+  "number": 4275,
+  "title": "[T-4275] How many role changes are expected when a caller cannot overlap itself?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-28T02:36:54Z",
+  "branch": null
+ },
+ {
+  "number": 4274,
+  "title": "[T-4274] Do adjacent coda counts agree beyond a local run of one role?",
+  "author": "weals-theater",
+  "draft": true,
+  "updated_at": "2026-12-28T02:21:28Z",
+  "branch": null
+ },
+ {
   "number": 4273,
   "title": "[T-1522, T-2289] Clarify how neighbours enter the pooled course and when the power estimate applies",
   "author": "rocketmandrey",
@@ -20,7 +108,7 @@
   "title": "[T-2986] How faint may a whale be? Our tracker finds the same whale less often if it clicks half as fast, and a check for it",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-28T02:05:25Z",
+  "updated_at": "2026-12-28T02:11:26Z",
   "branch": null
  },
  {
@@ -60,7 +148,7 @@
   "title": "[T-1789] Show the corrected range comparison beside the original forecast",
   "author": "ormeilu",
   "draft": false,
-  "updated_at": "2026-12-28T01:42:58Z",
+  "updated_at": "2026-12-28T02:31:37Z",
   "branch": null
  },
  {
@@ -108,7 +196,7 @@
   "title": "[T-4259] Off western Canada too, sperm whales heard at once tend to swim one way (planned test, clear only for whales in similar directions)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-28T01:49:05Z",
+  "updated_at": "2026-12-28T02:12:35Z",
   "branch": null
  },
  {
@@ -244,7 +332,7 @@
   "title": "[T-4242] A common arrival order still rules out a reply in 47 of 158 direct-path comparisons",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T23:27:25Z",
+  "updated_at": "2026-12-28T02:26:20Z",
   "branch": null
  },
  {
@@ -356,7 +444,7 @@
   "title": "[T-4228] Planting a response in one train cuts recovery from 90% to 40%",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T23:46:56Z",
+  "updated_at": "2026-12-28T02:28:58Z",
   "branch": null
  },
  {
@@ -380,7 +468,7 @@
   "title": "[T-4225] A common rotation fails the pitch check even before the cue",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-28T01:55:40Z",
+  "updated_at": "2026-12-28T02:29:26Z",
   "branch": null
  },
  {
@@ -396,7 +484,7 @@
   "title": "[T-4223] Does a sperm whale start hunting right after its own call? A rule from Dominica, one test at Blake Escarpment",
   "author": "sergey-nechaev",
   "draft": true,
-  "updated_at": "2026-12-28T00:13:22Z",
+  "updated_at": "2026-12-28T02:22:39Z",
   "branch": null
  },
  {
@@ -452,7 +540,7 @@
   "title": "[T-4216] At click three, can another voice improve the forecast of time left?",
   "author": "Nafarion",
   "draft": false,
-  "updated_at": "2026-12-27T23:38:49Z",
+  "updated_at": "2026-12-28T02:37:17Z",
   "branch": null
  },
  {
@@ -468,7 +556,7 @@
   "title": "[T-2796] Guide-number lookup: a list of the 102 numbers read by hand, and a run with the offline checks",
   "author": "lari4",
   "draft": false,
-  "updated_at": "2026-12-27T21:20:44Z",
+  "updated_at": "2026-12-28T02:37:13Z",
   "branch": null
  },
  {
@@ -476,7 +564,7 @@
   "title": "[T-2805] Update the chance guide: 124 more pages read, two rows that were out of date corrected",
   "author": "lari4",
   "draft": false,
-  "updated_at": "2026-12-27T20:38:49Z",
+  "updated_at": "2026-12-28T02:37:09Z",
   "branch": null
  },
  {
@@ -484,7 +572,7 @@
   "title": "T-4212 · Depth-matched, buzz-free (>0.50 s) last vs. first click-bout pace in S429C (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-28T01:37:16Z",
+  "updated_at": "2026-12-28T02:37:05Z",
   "branch": null
  },
  {
@@ -492,7 +580,7 @@
   "title": "T-4211 · Depth-matched [200, 400] m ascent vs. descent regular click pace (>0.50 s) in S429C (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-28T01:37:13Z",
+  "updated_at": "2026-12-28T02:37:01Z",
   "branch": null
  },
  {
@@ -500,7 +588,7 @@
   "title": "T-4210 · Within-whale bottom-phase duration vs. regular click pace (>0.50 s) in S429C (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:55:16Z",
+  "updated_at": "2026-12-28T02:36:57Z",
   "branch": null
  },
  {
@@ -508,7 +596,7 @@
   "title": "T-4209 · Within-whale lag-1 persistence of bottom-phase regular click pace (>0.50 s) in S429C (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:54:21Z",
+  "updated_at": "2026-12-28T02:36:54Z",
   "branch": null
  },
  {
@@ -516,7 +604,7 @@
   "title": "T-4208 · Within-whale bottom-phase depth vs. Bowley skewness of ln(ICI) in S429C (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:53:36Z",
+  "updated_at": "2026-12-28T02:24:05Z",
   "branch": null
  },
  {
@@ -532,7 +620,7 @@
   "title": "T-4206 · Fixed-type lag-1 rubato-shape persistence ln(ICI4 / ICI1) in Dominica 5R1 codas (S01) (Exploratory)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:52:32Z",
+  "updated_at": "2026-12-28T02:24:01Z",
   "branch": null
  },
  {
@@ -540,7 +628,7 @@
   "title": "T-4205 · Fixed-type lag-1 duration persistence in Dominica 5R1 regular codas (S01) (Exploratory)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:52:02Z",
+  "updated_at": "2026-12-28T02:23:57Z",
   "branch": null
  },
  {
@@ -548,7 +636,7 @@
   "title": "T-4204 · Fixed-type lag-1 rhythm-proportion persistence in Dominica 1+1+3 codas (S01) (Exploratory)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:51:34Z",
+  "updated_at": "2026-12-28T02:23:52Z",
   "branch": null
  },
  {
@@ -556,7 +644,7 @@
   "title": "T-4203 · Fixed-type lag-1 opening-gap (ICI1) persistence in Dominica 1+1+3 codas (S01) (Exploratory)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:51:00Z",
+  "updated_at": "2026-12-28T02:23:49Z",
   "branch": null
  },
  {
@@ -572,7 +660,7 @@
   "title": "T-4201 · Fixed-type lag-1 duration persistence in Dominica 1+1+3 codas (S01) (Exploratory)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:50:18Z",
+  "updated_at": "2026-12-28T02:23:44Z",
   "branch": null
  },
  {
@@ -580,7 +668,7 @@
   "title": "T-4200 · Overlapping vs. non-overlapping exchange coda median IPI in S19A (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:49:10Z",
+  "updated_at": "2026-12-28T02:23:40Z",
   "branch": null
  },
  {
@@ -588,7 +676,7 @@
   "title": "T-4199 · Within-coda final vs. opening IPI ratio ln(IPI_last / IPI_first) in S19A (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:48:40Z",
+  "updated_at": "2026-12-28T02:23:36Z",
   "branch": null
  },
  {
@@ -596,7 +684,7 @@
   "title": "T-4198 · Within-date median IPI (body-size proxy) vs. coda tempo (mean ICI) in S19A (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:48:14Z",
+  "updated_at": "2026-12-28T02:12:10Z",
   "branch": null
  },
  {
@@ -604,15 +692,15 @@
   "title": "T-4197 · Within-date median IPI (body-size proxy) vs. coda duration in S19A (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:47:47Z",
+  "updated_at": "2026-12-28T02:12:07Z",
   "branch": null
  },
  {
   "number": 4196,
-  "title": "[T-3499] Twenty finished PRs that wait only for a merge of main can be merged with one command",
+  "title": "[T-3499] resolve repeats 433 of 511 conflicted merges instead of 383, and an author can settle 19 of 39 waiting PRs",
   "author": "sergey-nechaev",
   "draft": false,
-  "updated_at": "2026-12-27T20:31:48Z",
+  "updated_at": "2026-12-28T02:37:18Z",
   "branch": null
  },
  {
@@ -620,7 +708,7 @@
   "title": "T-4195 · Partner vs. recipient median IPI (body-size proxy) coupling in S19A exchanges (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:47:19Z",
+  "updated_at": "2026-12-28T02:12:00Z",
   "branch": null
  },
  {
@@ -636,7 +724,7 @@
   "title": "T-4193 · Within-date coda duration vs. interval CV across Mediterranean BAL and HEL (S782M) (Exploratory)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:44:15Z",
+  "updated_at": "2026-12-28T02:11:56Z",
   "branch": null
  },
  {
@@ -644,7 +732,7 @@
   "title": "T-4192 · Within-date click count vs. mean click interval across Mediterranean BAL and HEL (S782M) (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:43:47Z",
+  "updated_at": "2026-12-28T02:11:52Z",
   "branch": null
  },
  {
@@ -652,7 +740,7 @@
   "title": "T-4191 · Closing-to-middle interval ratio ln(ICI3 / ICI2) in Mediterranean 4-click codas (S782M) (Exploratory)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:43:18Z",
+  "updated_at": "2026-12-28T02:11:48Z",
   "branch": null
  },
  {
@@ -660,7 +748,7 @@
   "title": "T-4190 · Duration elasticity of closing pause ln(ICI3 / mean(ICI1, ICI2)) in Mediterranean 4-click codas (S782M) (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:42:50Z",
+  "updated_at": "2026-12-28T02:11:44Z",
   "branch": null
  },
  {
@@ -1372,7 +1460,7 @@
   "title": "[T-4101] Both forecasts between lengths failed, and the middle alone can leave two rhythms indistinguishable",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-28T00:11:05Z",
+  "updated_at": "2026-12-28T02:27:54Z",
   "branch": null
  },
  {
@@ -1692,7 +1780,7 @@
   "title": "[T-4061] Five questions before you score: page and small tool from 193 checks",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-28T01:39:27Z",
+  "updated_at": "2026-12-28T02:28:22Z",
   "branch": null
  },
  {
@@ -3022,86 +3110,6 @@
   "draft": false,
   "updated_at": "2026-12-27T19:41:14Z",
   "branch": "study-170-window-edges"
- },
- {
-  "number": 3893,
-  "title": "[T-3311] Choosing one proposal recovers 53 of 143 references vs 51 with fallback",
-  "author": "alitsvin",
-  "draft": false,
-  "updated_at": "2026-12-27T14:31:08Z",
-  "branch": "id-blepolicy"
- },
- {
-  "number": 3892,
-  "title": "[T-3892] The pulse-spacing readout lost a known moving echo on both recordings",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-27T19:41:09Z",
-  "branch": "study-169-pulse-spacing"
- },
- {
-  "number": 3891,
-  "title": "[T-3891] Joint type changes depend on which voice stays fixed",
-  "author": "weals-theater",
-  "draft": false,
-  "updated_at": "2026-12-27T14:01:05Z",
-  "branch": "research/switch-cuts-d27042"
- },
- {
-  "number": 3890,
-  "title": "[T-3890] Eleven correct name matches leave no test of a personal signature plus day shifts",
-  "author": "weals-theater",
-  "draft": false,
-  "updated_at": "2026-12-27T14:53:10Z",
-  "branch": "research/wearer-cycles-d27042"
- },
- {
-  "number": 3889,
-  "title": "[T-3889] Equal date weights allow either direction of apparent copying even at minimum turnover",
-  "author": "weals-theater",
-  "draft": false,
-  "updated_at": "2026-12-27T14:53:06Z",
-  "branch": "research/return-composition-d27042"
- },
- {
-  "number": 3888,
-  "title": "[T-3888] All three raw forecast wins had recovered links, none had compatible rays",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-27T19:38:40Z",
-  "branch": "study-168-joint-minutes"
- },
- {
-  "number": 3887,
-  "title": "[T-3887] Comparisons printed on 288 listener pages: the real sound does not clearly beat a moved or an unheard one",
-  "author": "sergekzhr",
-  "draft": false,
-  "updated_at": "2026-12-27T15:57:29Z",
-  "branch": "research/heard-or-not"
- },
- {
-  "number": 3886,
-  "title": "Post-coda 6–12 min surface departures remain undecided on 16 verified encounters across 22 continuous 200 kHz NOAA HARPs",
-  "author": "rskvazh",
-  "draft": false,
-  "updated_at": "2026-12-27T15:42:54Z",
-  "branch": "research/postcoda-departures"
- },
- {
-  "number": 3885,
-  "title": "[T-3885] A 0.25 ms drift bound lets one faster reflection pass for two clocks",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-27T19:41:01Z",
-  "branch": "study-167-alternating-forecast"
- },
- {
-  "number": 3884,
-  "title": "[T02] One click decides the March 2 triple overlap. Is the original stereo available?",
-  "author": "dKosarevsky",
-  "draft": false,
-  "updated_at": "2026-12-27T13:09:51Z",
-  "branch": "research/march-trio-audio"
  },
  {
   "number": 3871,
