@@ -1,0 +1,23 @@
+# SXP · Can the older neighbour control transfer to a different season?
+
+28 December 2026 UTC · @abarsegov with Codex. [#1522](https://github.com/DenisSergeevitch/whales2human/pull/1522), [#4265](https://github.com/DenisSergeevitch/whales2human/pull/4265). [OLM](older-minute.md) and [APA](april-attribution.md) found an unstable advantage dominated by one pair. Here the transfer question is fixed before extracting any 2017–18 forecasts. Different recorders and recording dates from the 2020 analysis. This season has been studied before, the published files were selected with whole-record information, calibration used existing recordings and animals may recur. No untouched validation claim.
+
+## SXP-01 · Coverage and input integrity
+
+Use every unique recording name in [corrected season dives](adeon/corrected/season-dives.csv). Read just names for sampling. Expect 66 names from 714 rows per the existing discussion. Ignore the order, measurement fields and multiplicity of rows for all analysis. Audit [season files](adeon/season-files.csv) by deployment, full timestamp and channels 1–4. Pin the [released depth fit](https://github.com/abarsegov/whales2human/blob/63fc9c29ab4a4397fb02090c7adad728df532204/experiments/adeon/calibration-depth.json) by its Git blob. Require a matching low-bandwidth fit. Verify manifest bytes, SHA-256, mono FLAC at 8 kHz and equal sample counts. Check available local copies first. Pilot the first lexicographically sorted name before the remaining downloads. No guessed object names or substitute data. Record incomplete files. If access is partial only describe coverage and any partial scores, never treat missing files as quiet.
+
+## SXP-02 · Truncate before resampling
+
+Use exactly the [BPF](ble-prefix-plan.md) early schedule. Forecast at seconds 240, 300 and 360 if the recording reaches t+120. Rebuild the t−120 and t snapshots separately, cutting each channel strictly before snapshot time minus six seconds at the native 8 kHz, before stacking and polyphase conversion. Require a boundary fixture detecting changes inside and ignoring changes outside the cut. Keep scan.py low-frequency filtering, quiet and density checks, usable click selection, float32 handoff, low tracking settings, local array geometry, site depth, explicit forward priority at equal scores as in TIX, and BPF source screens, preceding velocities and apart graph.
+
+Link direct sample indices on the 16 kHz grid strictly before the common boundary. Use the BPF rule of at least 30 shared and ≥60% of each set uniquely both ways. Keep all BPF-required current and earlier rates, depths and contributing peers. No conditioning on whether a time or target appears in season-dives. Check stability of extraction on a separate replay. Seal forecasts and membership before scoring. If no opportunities remain, stop.
+
+## SXP-03 · Fixed outcome and test
+
+Reconstruct complete tracks independently, apply the same unique link to the focal prefix using shared past indices, then estimate vertical speed over [t+6,t+120) from later echo delays at the prefix range held at t, with the same depth_checks.move screens. No label for a failed link or missing estimate. Round to four decimals. No changes to the fixed coefficients. Check prediction arithmetic and loss independently.
+
+Primary comparison is squared error of S (own earlier minute) less M (neighbours in the same earlier minute) as a percentage of S error. Aggregate equally within UTC recording-start date, then equally over dates, pooling stations on a shared date. Paired date 95% percentile interval with NumPy default_rng(178980), 20,000 draws. Show date wins, every single-date deletion range and fraction of net improvement from the date of greatest absolute contribution. Also report H minus M and projected P minus fresh F on the same decisions. The latter is descriptive.
+
+## SXP-04 · Try to break the comparison
+
+Report the primary comparison for same linked single neighbours, for links covering ≥80% of both focal index sets, equal consecutive-date blocks defined on the scheduled roster, and deleting each site. Repeat on non-overlapping early windows by keeping only the first scored cutoff per file with all its focal tracks. No claim of support unless verified coverage is complete, at least 60 outcomes on eight blocks and two sites, savings ≥1%, paired lower bound and all date omissions positive, H worse than M, all listed challenges positive with ≥10 cases each and no one date supplies half or more of net gain. Report failures and stop. If input access or track construction fails, document the precise obstacle and a reproducible point to resume. No claims of animal identity or causal response.
