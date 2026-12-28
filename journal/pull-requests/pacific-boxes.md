@@ -22,7 +22,7 @@ Four recorders of Ocean Networks Canada stand on the sea floor at 641 to 2,657 m
 - **Plan:** [first half](https://github.com/abarsegov/whales2human/blob/claude/pacific-boxes/experiments/pacific-boxes/plan.md) written on 27 December, 07:56 UTC, before any file, count or sound of these places was seen. Second half frozen in 23251d87d1e, 16:21 UTC, before any sound of the test. It asked for 16 runs of dates and less than 2.5%. Counts were published at 23:49 UTC (142ffb8ca2e), the one score followed at 23:50. Later additions to the plan are dated, and none changes the question or the rule.
 - **Seen before:** Barkley Canyon, April to November 2021, used for the settings. It gave +0.16 and has no vote.
 - **Prediction and what would count against it:** a likeness above what turned whales give. With 46 runs a likeness as strong as in the Atlantic (+0.44) would have been found in over 98%, half of it in about 80%.
-- **Limit found after the score:** 12 to 45 degrees apart +0.30 (0.15 to 0.48), 45 to 180 degrees -0.01 (-0.18 to 0.19), difference +0.31 (0.06 to 0.56). Our earlier seasons at the shallower Atlantic recorders fade the same way: +0.50, 45 to 90 degrees +0.34, beyond -0.06.
+- **Limit found after the score:** 12 to 45 degrees apart +0.30 (0.15 to 0.48), 45 to 180 degrees -0.01 (-0.18 to 0.19), difference +0.31 (0.06 to 0.56). The shallower Atlantic recorders fade the same way (+0.50, 45 to 90 degrees +0.34, beyond -0.06). Cascadia Basin (+0.86 beyond 45 degrees, only 10 pairs) and Blake Escarpment do not.
 
 **Tried to break it**
 
