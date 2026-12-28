@@ -1,0 +1,189 @@
+{
+  "scope": "Descriptive only. Counts of unordered event pairs within recording, averaged by draw. No new decisions.",
+  "changed": 224,
+  "stable": 211,
+  "counts": {
+    "H": {
+      "V4": {
+        "Match": {
+          "complete": 24,
+          "median_changed": 178.0,
+          "median_stable": 176.25
+        },
+        "Sharp": {
+          "complete": 24,
+          "median_changed": 176.0,
+          "median_stable": 169.5
+        }
+      },
+      "K4": {
+        "Match": {
+          "complete": 24,
+          "median_changed": 23.5,
+          "median_stable": 191.5
+        },
+        "Sharp": {
+          "complete": 24,
+          "median_changed": 26.0,
+          "median_stable": 188.75
+        }
+      }
+    },
+    "J": {
+      "V4": {
+        "Match": {
+          "complete": 24,
+          "median_changed": 166.0,
+          "median_stable": 167.25
+        },
+        "Sharp": {
+          "complete": 24,
+          "median_changed": 164.5,
+          "median_stable": 161.75
+        }
+      },
+      "K4": {
+        "Match": {
+          "complete": 24,
+          "median_changed": 16.0,
+          "median_stable": 197.5
+        },
+        "Sharp": {
+          "complete": 24,
+          "median_changed": 15.5,
+          "median_stable": 197.0
+        }
+      }
+    },
+    "D": {
+      "V4": {
+        "Match": {
+          "complete": 24,
+          "median_changed": 155.5,
+          "median_stable": 150.0
+        },
+        "Sharp": {
+          "complete": 24,
+          "median_changed": 153.0,
+          "median_stable": 148.75
+        }
+      },
+      "K4": {
+        "Match": {
+          "complete": 24,
+          "median_changed": 23.5,
+          "median_stable": 192.5
+        },
+        "Sharp": {
+          "complete": 24,
+          "median_changed": 22.0,
+          "median_stable": 191.5
+        }
+      }
+    },
+    "K": {
+      "V4": {
+        "Match": {
+          "complete": 24,
+          "median_changed": 140.0,
+          "median_stable": 138.5
+        },
+        "Sharp": {
+          "complete": 24,
+          "median_changed": 143.0,
+          "median_stable": 142.5
+        }
+      },
+      "K4": {
+        "Match": {
+          "complete": 24,
+          "median_changed": 18.5,
+          "median_stable": 194.25
+        },
+        "Sharp": {
+          "complete": 24,
+          "median_changed": 28.0,
+          "median_stable": 187.5
+        }
+      }
+    },
+    "B": {
+      "V4": {
+        "Match": {
+          "complete": 24,
+          "median_changed": 81.0,
+          "median_stable": 159.5
+        },
+        "Sharp": {
+          "complete": 24,
+          "median_changed": 80.0,
+          "median_stable": 159.25
+        }
+      },
+      "K4": {
+        "Match": {
+          "complete": 24,
+          "median_changed": 81.0,
+          "median_stable": 159.5
+        },
+        "Sharp": {
+          "complete": 24,
+          "median_changed": 80.0,
+          "median_stable": 159.25
+        }
+      }
+    },
+    "U": {
+      "V4": {
+        "Match": {
+          "complete": 24,
+          "median_changed": 224.0,
+          "median_stable": 211.0
+        },
+        "Sharp": {
+          "complete": 24,
+          "median_changed": 224.0,
+          "median_stable": 211.0
+        }
+      },
+      "K4": {
+        "Match": {
+          "complete": 24,
+          "median_changed": 224.0,
+          "median_stable": 211.0
+        },
+        "Sharp": {
+          "complete": 24,
+          "median_changed": 224.0,
+          "median_stable": 211.0
+        }
+      }
+    },
+    "T": {
+      "V4": {
+        "Match": {
+          "complete": 24,
+          "median_changed": 8.0,
+          "median_stable": 204.5
+        },
+        "Sharp": {
+          "complete": 24,
+          "median_changed": 8.0,
+          "median_stable": 203.5
+        }
+      },
+      "K4": {
+        "Match": {
+          "complete": 24,
+          "median_changed": 7.5,
+          "median_stable": 204.5
+        },
+        "Sharp": {
+          "complete": 24,
+          "median_changed": 8.0,
+          "median_stable": 203.5
+        }
+      }
+    }
+  }
+}
