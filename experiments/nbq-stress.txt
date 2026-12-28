@@ -1,0 +1,10 @@
+run omission minimum +0.00714683 +0.01129917
+run omission maximum +0.01314247 +0.01650123
+site omission minimum +0.00763188 +0.01182669
+site omission maximum +0.01540657 +0.01361796
+3 degrees rows runs sites 121 34 4
+strict gains +0.01101436 +0.00688166
+own attainable gain -0.03243477 +0.07994502
+own reversals to nonpositive 3
+shrunk attainable gain -0.06223636 +0.03369534
+shrunk reversals to nonpositive 3

@@ -1,0 +1,6 @@
+positive slopes 43 of 106
+loss own shrunk combined +0.17737159 +0.17923199 +0.16672520
+gain own shrunk +0.01064638 +0.01250679
+lower -0.00420015 +0.00091076
+upper +0.02628111 +0.02198345
+effect and interval gate False

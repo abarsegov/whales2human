@@ -1,0 +1,6 @@
+source pairs 430 runs 46
+forecasts 368 source blocks 180
+all nominations and scores identical with every other block hidden
+excluded [('ambiguous', 39), ('no near start', 115), ('no next block in table', 95), ('short', 13)]
+scored rows runs sites 106 32 4
+support gate True
