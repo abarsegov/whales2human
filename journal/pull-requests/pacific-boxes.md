@@ -1,7 +1,7 @@
-<!-- Title: [NEW] Off western Canada too, sperm whales heard at once tend to swim one way (planned test, clear only for whales in similar directions) -->
+<!-- Title: [T-4259] Off western Canada too, sperm whales heard at once tend to swim one way (planned test, clear only for whales in similar directions) -->
 ## One claim
 
-- **ID:** new, a test of [the shared course](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/shared-course.md) (T-1254) and [T-1976](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/shared-course-hatteras.md) in another ocean.
+- **ID:** T-4259, a test of [the shared course](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/shared-course.md) (T-1254) and [T-1976](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/shared-course-hatteras.md) in another ocean.
 - **Owner:** @abarsegov.
 - **Agent:** Claude Code found the recordings, wrote and published the plan, read the sound, scored it once and then tried to break the result. A second program by the same agent, sharing no code, gives the same score. Codex reviewed the program for a later test. No other person has recounted this yet.
 - **Type:** planned test on recordings that no page of this project had used. One finding added.
