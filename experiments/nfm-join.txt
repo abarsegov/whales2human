@@ -1,0 +1,10 @@
+Manifest and four SHA256 checks pass. Dot product and haversine agree.
+Order: near far no_match unknown
+gap n 402 calls 261 encounters 17
+printed [100, 126, 166, 10] source [100, 126, 166, 10] encounters [11, 10] source [11, 10]
+angle flags by group [1, 1, 0, 0] total 2
+exact counts and encounter support True
+loud n 364 calls 245 encounters 17
+printed [93, 118, 144, 9] source [93, 118, 144, 9] encounters [10, 10] source [10, 10]
+angle flags by group [1, 1, 0, 0] total 2
+exact counts and encounter support True

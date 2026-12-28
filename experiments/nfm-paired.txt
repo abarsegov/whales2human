@@ -1,0 +1,12 @@
+gap nominal mixed calls 34 encounters 9 units pp
+mean +2.9412 signs +/0/- 6 22 6
+largest encounter 13/34
+omit encounter -6.8966 to +7.1429
+gap stable mixed calls 33 encounters 9 units pp
+mean +3.0303 signs +/0/- 6 21 6
+largest encounter 12/33
+omit encounter -7.1429 to +7.1429
+loud nominal mixed calls 31 encounters 8 units dB
+mean -0.4653 signs +/0/- 14 0 17
+loud stable mixed calls 30 encounters 8 units dB
+mean -0.5467 signs +/0/- 13 0 17

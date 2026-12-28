@@ -1,0 +1,19 @@
+gap nominal units pp
+counts near far missing 100 126 176 means 18.0000 11.9048 22.1591
+complete contrast +6.0952
+all assignments [-25.1323, +35.3038]
+fixed k 78/176 [-13.9948, +25.3260]
+independent bounds agree for all k, gaps among missing 39
+gaps assigned near feasible 0 39 last negative 13 first positive 14
+gap angle flags free units pp
+counts near far missing 99 125 178 means 18.1818 12.0000 21.9101
+complete contrast +6.1818
+all assignments [-25.3638, +35.6225]
+fixed k 79/178 [-13.9948, +25.3260]
+independent bounds agree for all k, gaps among missing 39
+gaps assigned near feasible 0 39 last negative 13 first positive 14
+loud nominal units dB
+counts near far missing 93 118 153 means 1.9613 2.3233 2.4588
+complete contrast -0.3620
+all assignments [-1.5095, +1.1559]
+fixed k 67/153 [-1.4508, +1.1437]
