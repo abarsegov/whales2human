@@ -1,0 +1,11 @@
+All sample files, groups 160 [('far', 20), ('near', 40), ('pairs', 70), ('table', 30)]
+Deployment, total, verified registry, 8k fit, exact dive/minute overlaps, date overlaps, outside names, outside dates, dates, blocks, bytes
+sav505 5 5 5 0 0 0 2 5 3 2 2 117093217
+sav509 40 40 0 0 0 0 0 0 0 0 0 0
+sav510 4 4 4 0 0 0 2 4 2 2 2 30332495
+sav679 13 13 0 0 0 0 0 0 0 0 0 0
+wil379 27 27 27 0 5 2 20 22 7 4 4 221839308
+wil504 30 30 0 0 0 0 0 0 0 0 0 0
+wil511 12 12 12 0 1 0 6 11 6 4 4 86396235
+wil532 29 29 0 0 0 0 0 0 0 0 0 0
+Eligible names, dates, blocks, sites 18 12 12 [('sav', 5), ('wil', 13)]
