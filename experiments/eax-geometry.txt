@@ -1,0 +1,21 @@
+Verified all observed eigenvector and weighted SVD fits
+Held-out plane error degrees 7.301152 blocks 9
+Date rotations min/median/max 21.065685 32.298739 49.245832
+Controls no worse than observed 0 /199, pass True
+Full axis angle to depth and transported rough 1.37413 6.04491
+Omitted 1 20200415 degrees to depth/rough 1.76165 5.65898
+Omitted 2 20200503 degrees to depth/rough 1.41638 5.98283
+Omitted 3 20200607 20200608 20200609 degrees to depth/rough 2.01842 5.45356
+Omitted 4 20200612 degrees to depth/rough 1.43781 6.00627
+Omitted 5 20200615 degrees to depth/rough 1.48387 6.00723
+Omitted 6 20200621 degrees to depth/rough 0.46821 7.26916
+Omitted 7 20200626 degrees to depth/rough 1.09905 6.30265
+Omitted 8 20200703 20200704 degrees to depth/rough 1.57585 5.80381
+Omitted 9 20200706 degrees to depth/rough 1.46760 5.92019
+Delay comparisons 3265 groups 51 files
+Height 868 valid 3152 raw hits 2387 weighted valid/all hits 0.972389 0.739063
+  paired hit/shift/gain 0.739063 0.249365 0.489698
+Height 900 valid 3152 raw hits 2332 weighted valid/all hits 0.972389 0.742990
+  paired hit/shift/gain 0.742990 0.232013 0.510977
+Within angle bounds True
+All gates passed True

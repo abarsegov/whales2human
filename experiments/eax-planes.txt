@@ -1,0 +1,4 @@
+Verified all observed eigenvector and weighted SVD fits
+Held-out plane error degrees 7.301152 blocks 9
+Date rotations min/median/max 21.065685 32.298739 49.245832
+Controls no worse than observed 0 /199, pass True

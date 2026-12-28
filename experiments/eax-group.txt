@@ -1,0 +1,15 @@
+Synthetic path and insufficient-pair checks passed, 51 detector digests matched
+Groups, distinct pairs, files, days, blocks 3265 68191 51 12 9
+20200415 files with groups/all 1 1 groups 27 pairs 370
+20200503 files with groups/all 2 2 groups 209 pairs 3271
+20200607 files with groups/all 2 2 groups 74 pairs 1188
+20200608 files with groups/all 4 4 groups 250 pairs 4184
+20200609 files with groups/all 5 5 groups 402 pairs 7208
+20200612 files with groups/all 1 1 groups 31 pairs 494
+20200615 files with groups/all 8 8 groups 393 pairs 8744
+20200621 files with groups/all 1 1 groups 38 pairs 833
+20200626 files with groups/all 11 11 groups 754 pairs 17707
+20200703 files with groups/all 3 3 groups 121 pairs 2561
+20200704 files with groups/all 2 2 groups 116 pairs 2517
+20200706 files with groups/all 11 11 groups 850 pairs 19114
+Groups SHA256 fecbdae1fc6ff69adb0a3e2981319457b7b0be6057db7f83daa4bedf931e97d2
