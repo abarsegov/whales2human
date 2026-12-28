@@ -1,0 +1,11 @@
+# AFV · Does a change of coordinates preserve elevation?
+
+28 December 2026 UTC · @abarsegov with Codex · review of [#4314](https://github.com/DenisSergeevitch/whales2human/pull/4314), head e0dcba268443b485d8c39436159fb90fb8a805a8. The reported two-fit tilt and shared-course result are known. I inspected far_vertical.ways, far.one and lander.directions before this check and suspect a transposition. This is an algebra and implementation audit without behaviour scores.
+
+## AFV-01 · Equivariance
+
+For each fit let T map a column of measured delays to a vector before normalization, as in lander.directions. The published transfer and an orthogonal least-squares map on output vectors must both keep the absolute sine of elevation unchanged when the calibration differs solely by a rotation or reflection of output coordinates. Preserve the sign convention of ways, also check the unsigned axis since up to sign suffices for a plane. Use identity, an explicit 30° turn about z of a unit matrix and a reflection, then 100 seeded pairs of orthogonal changes of basis on a common nonspherical matrix. Check three basis rays and fixed oblique probes. A single discrepancy above 1e−10 on pure basis changes rejects the claim of coordinate invariance. Independently derive the candidate rotation by mapping the coordinate vectors directly. No behavioural tests.
+
+## AFV-02 · Relevance to the released fits
+
+Use all common entries in calibration-depth.json and calibration.json from the named revision, reported separately if metadata or conventions differ. Verify the far calibrations use the same direction convention. Compare each mapping to the explicit raw-delay transformation by its orthogonal least-squares residual and measure the angle between transferred vertical axes. Also reorient the output coordinates of the near fit alone by a fixed 30° z rotation, applying it to both the fit and its vertical. This cannot change physical estimates in the far coordinates. Report the maximum angular changes and counts over 1° and 5°, plus AMAR705 explicitly. Compare an independent polar decomposition of the candidate map. No replacement of the saved calibration, no claims that refitting would change the course score. Return the discrepancy or negative result to the owner for any full rerun. Stop after these checks.
