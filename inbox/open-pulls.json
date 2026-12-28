@@ -1,10 +1,26 @@
 [
  {
+  "number": 4273,
+  "title": "[T-1522, T-2289] Clarify how neighbours enter the pooled course and when the power estimate applies",
+  "author": "rocketmandrey",
+  "draft": false,
+  "updated_at": "2026-12-28T01:41:04Z",
+  "branch": null
+ },
+ {
+  "number": 4272,
+  "title": "[T-3626] A simulated approach followed by recovery reduced drift toward the caller in 145 of 195 fits",
+  "author": "ivan-magda",
+  "draft": false,
+  "updated_at": "2026-12-28T01:42:29Z",
+  "branch": null
+ },
+ {
   "number": 4270,
-  "title": "[T-2986] How faint may a whale be? Our tracker finds the same whale less often if it clicks half as fast",
+  "title": "[T-2986] How faint may a whale be? Our tracker finds the same whale less often if it clicks half as fast, and a check for it",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-28T01:28:24Z",
+  "updated_at": "2026-12-28T02:05:25Z",
   "branch": null
  },
  {
@@ -44,7 +60,7 @@
   "title": "[T-1789] Show the corrected range comparison beside the original forecast",
   "author": "ormeilu",
   "draft": false,
-  "updated_at": "2026-12-28T00:54:08Z",
+  "updated_at": "2026-12-28T01:42:58Z",
   "branch": null
  },
  {
@@ -68,7 +84,7 @@
   "title": "[T-2986] Two corrections: a power that was too high (T-3099), and 28 double clicks among the rows to start with (T-2986)",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-28T01:15:39Z",
+  "updated_at": "2026-12-28T01:57:22Z",
   "branch": null
  },
  {
@@ -84,7 +100,7 @@
   "title": "[T-3312] Near and far listeners of T-3198: hunting whales near a caller show no answer either",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-28T01:22:13Z",
+  "updated_at": "2026-12-28T01:56:38Z",
   "branch": null
  },
  {
@@ -92,7 +108,7 @@
   "title": "[T-4259] Off western Canada too, sperm whales heard at once tend to swim one way (planned test, clear only for whales in similar directions)",
   "author": "abarsegov",
   "draft": false,
-  "updated_at": "2026-12-28T01:14:03Z",
+  "updated_at": "2026-12-28T01:49:05Z",
   "branch": null
  },
  {
@@ -116,7 +132,7 @@
   "title": "[T-4256] Five of six grown male sperm whales off Kaikōura click at the pace taken for females in five windows of five minutes in a row",
   "author": "lemonleks",
   "draft": false,
-  "updated_at": "2026-12-28T01:14:27Z",
+  "updated_at": "2026-12-28T02:05:32Z",
   "branch": null
  },
  {
@@ -244,7 +260,7 @@
   "title": "[T02] Could any fixed copying weight rescue the entry forecast?",
   "author": "Grigory1606",
   "draft": false,
-  "updated_at": "2026-12-27T23:28:01Z",
+  "updated_at": "2026-12-28T01:55:34Z",
   "branch": null
  },
  {
@@ -300,7 +316,7 @@
   "title": "[T-4233] Local roles and transition types preserve most of the tempo contrast",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T23:41:12Z",
+  "updated_at": "2026-12-28T01:38:50Z",
   "branch": null
  },
  {
@@ -364,7 +380,7 @@
   "title": "[T-4225] A common rotation fails the pitch check even before the cue",
   "author": "weals-theater",
   "draft": false,
-  "updated_at": "2026-12-27T23:46:11Z",
+  "updated_at": "2026-12-28T01:55:40Z",
   "branch": null
  },
  {
@@ -396,7 +412,7 @@
   "title": "[T02] How long does a repeated rhythm last beyond runs of equal click count?",
   "author": "Nafarion",
   "draft": false,
-  "updated_at": "2026-12-27T21:03:39Z",
+  "updated_at": "2026-12-28T01:39:14Z",
   "branch": null
  },
  {
@@ -652,7 +668,7 @@
   "title": "T-4189 · Opening pair ratio ln(ICI2 / ICI1) in Mediterranean 4-click codas across BAL and HEL (S782M) (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:42:22Z",
+  "updated_at": "2026-12-28T02:00:11Z",
   "branch": null
  },
  {
@@ -660,7 +676,7 @@
   "title": "T-4188 · Within-date coda duration vs. final-step ratio ln(ICI_last / ICI_penult) in Pacific S02 (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:41:55Z",
+  "updated_at": "2026-12-28T02:00:07Z",
   "branch": null
  },
  {
@@ -668,7 +684,7 @@
   "title": "T-4187 · Within-date click count vs. within-coda interval CV across Pacific clans (S02) (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:41:22Z",
+  "updated_at": "2026-12-28T02:00:03Z",
   "branch": null
  },
  {
@@ -676,7 +692,7 @@
   "title": "T-4186 · Final vs. opening interval ratio ln(ICI4 / ICI1) in Pacific 5-click codas (S02) (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:40:55Z",
+  "updated_at": "2026-12-28T01:59:59Z",
   "branch": null
  },
  {
@@ -684,7 +700,7 @@
   "title": "T-4185 · Within-date click count vs. mean click interval across Pacific REG and SH clans (S02) (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:40:27Z",
+  "updated_at": "2026-12-28T01:59:56Z",
   "branch": null
  },
  {
@@ -692,7 +708,7 @@
   "title": "T-4184 · Edge vs. interior interval ratio in Pacific 5-click codas across REG and SH clans (S02) (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:40:00Z",
+  "updated_at": "2026-12-28T01:59:52Z",
   "branch": null
  },
  {
@@ -700,7 +716,7 @@
   "title": "T-4183 · Final vs. opening interval ratio ln(ICI4 / ICI1) in Dominica 5R1 regular codas (S01) (Exploratory)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:38:41Z",
+  "updated_at": "2026-12-28T01:59:49Z",
   "branch": null
  },
  {
@@ -708,7 +724,7 @@
   "title": "T-4182 · Edge vs. interior interval ratio in Dominica 5R1 regular codas (S01) (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:38:10Z",
+  "updated_at": "2026-12-28T01:59:44Z",
   "branch": null
  },
  {
@@ -716,7 +732,7 @@
   "title": "T-4181 · Closing burst ratio ln(ICI4 / ICI3) in Dominica 1+1+3 codas (S01) (Exploratory)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:37:18Z",
+  "updated_at": "2026-12-28T01:59:40Z",
   "branch": null
  },
  {
@@ -724,7 +740,7 @@
   "title": "T-4180 · Second vs. first opening gap ratio ln(ICI2 / ICI1) in Dominica 1+1+3 codas (S01) (Exploratory)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:36:45Z",
+  "updated_at": "2026-12-28T01:47:37Z",
   "branch": null
  },
  {
@@ -732,7 +748,7 @@
   "title": "T-4179 · Tempo elasticity of opening vs. closing gaps in Dominica 1+1+3 codas (S01) (Exploratory)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:36:19Z",
+  "updated_at": "2026-12-28T01:47:33Z",
   "branch": null
  },
  {
@@ -740,7 +756,7 @@
   "title": "T-4178 · Within-whale swell state (Swell) vs. median click interval in S299R (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:35:49Z",
+  "updated_at": "2026-12-28T01:47:30Z",
   "branch": null
  },
  {
@@ -748,7 +764,7 @@
   "title": "T-4177 · Within-whale 3D whale-to-vessel angle (Angle) vs. peak click level (zpeak0) in S299R (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:35:22Z",
+  "updated_at": "2026-12-28T01:47:26Z",
   "branch": null
  },
  {
@@ -756,7 +772,7 @@
   "title": "T-4176 · Within-whale 3D whale-to-vessel angle (Angle) vs. median click interval in S299R (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:34:56Z",
+  "updated_at": "2026-12-28T01:47:23Z",
   "branch": null
  },
  {
@@ -764,7 +780,7 @@
   "title": "T-4175 · Within-whale body pitch (pitch_mean) vs. peak click level (zpeak0) in S299R (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:34:29Z",
+  "updated_at": "2026-12-28T01:47:18Z",
   "branch": null
  },
  {
@@ -772,7 +788,7 @@
   "title": "T-4174 · Within-whale body pitch (pitch_mean) vs. median click interval in S299R (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:34:00Z",
+  "updated_at": "2026-12-28T01:47:14Z",
   "branch": null
  },
  {
@@ -780,7 +796,7 @@
   "title": "T-4173 · Same-caller vs. cross-caller lag-1 closing-interval (ICI_last) persistence in S19A (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-27T19:33:15Z",
+  "updated_at": "2026-12-28T01:47:10Z",
   "branch": null
  },
  {
@@ -788,7 +804,7 @@
   "title": "UNDERPOWERED on <3.74 ms 4-half social-coda IPI (0/63) & T-2994 single-coda bridge (0/11); 14/15 q>=1.5 all-class agreement with 0 seabed shifts",
   "author": "rskvazh",
   "draft": false,
-  "updated_at": "2026-12-27T19:32:35Z",
+  "updated_at": "2026-12-28T01:47:07Z",
   "branch": null
  },
  {
@@ -820,7 +836,7 @@
   "title": "T-4168 · Same-caller vs. cross-caller lag-1 coda duration persistence in S19A (NOT_SUPPORTED)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-28T01:35:45Z",
+  "updated_at": "2026-12-28T01:38:48Z",
   "branch": null
  },
  {
@@ -900,7 +916,7 @@
   "title": "T-4158 · Permutation-referenced lag-1 coda duration persistence across four ocean catalogues (Exploratory)",
   "author": "kviz781",
   "draft": false,
-  "updated_at": "2026-12-28T01:36:48Z",
+  "updated_at": "2026-12-28T01:54:35Z",
   "branch": null
  },
  {
@@ -1676,7 +1692,7 @@
   "title": "[T-4061] Five questions before you score: page and small tool from 193 checks",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-27T21:04:04Z",
+  "updated_at": "2026-12-28T01:39:27Z",
   "branch": null
  },
  {
@@ -1772,7 +1788,7 @@
   "title": "[T-4049] Run the existing record audit on every ready pull request",
   "author": "crimeacs",
   "draft": false,
-  "updated_at": "2026-12-27T20:38:09Z",
+  "updated_at": "2026-12-28T01:58:28Z",
   "branch": null
  },
  {
@@ -2004,7 +2020,7 @@
   "title": "[T-4020] Whales heard hours apart click at a similar pace off eastern Canada too",
   "author": "cheack",
   "draft": false,
-  "updated_at": "2026-12-28T00:41:10Z",
+  "updated_at": "2026-12-28T01:41:10Z",
   "branch": null
  },
  {
@@ -3086,94 +3102,6 @@
   "draft": false,
   "updated_at": "2026-12-27T13:09:51Z",
   "branch": "research/march-trio-audio"
- },
- {
-  "number": 3883,
-  "title": "[T-3883] All eight comparisons tied when testing a switch to five clicks",
-  "author": "ivan-magda",
-  "draft": false,
-  "updated_at": "2026-12-27T12:17:51Z",
-  "branch": "research/visible-five-switch"
- },
- {
-  "number": 3882,
-  "title": "[T-3882] Balancing sparse angular sectors gave 41 to 58 false lander shifts per 100 simulations",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-27T19:41:01Z",
-  "branch": "study-166-lander-shift"
- },
- {
-  "number": 3881,
-  "title": "[T-3881] Moving and fixed bearings tied at 10 of 12. The second date had no labels",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-27T19:41:02Z",
-  "branch": "study-165-ten-second-tail"
- },
- {
-  "number": 3880,
-  "title": "[T-3880] A crossing inside the pause hid it by design. The moving sector then kept the neighbour",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-27T19:40:26Z",
-  "branch": "study-164-sector-following"
- },
- {
-  "number": 3879,
-  "title": "[T-3879] Joint matching cuts substitutions from 28 to 7 at a cost of four neighbouring links",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-27T19:38:24Z",
-  "branch": "study-163-minute-matching"
- },
- {
-  "number": 3878,
-  "title": "[T-3878] Withhold judgment on the Bahamas path. One pair in 177 queries, 69 recoverable in a control",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-27T19:44:54Z",
-  "branch": "study-162-bahamas-pairs"
- },
- {
-  "number": 3877,
-  "title": "[T-3615] A backup six-mark history rescues two mixtures but both sides survive in only seven of nine",
-  "author": "alitsvin",
-  "draft": false,
-  "updated_at": "2026-12-27T12:37:47Z",
-  "branch": "id-sixseed"
- },
- {
-  "number": 3876,
-  "title": "[T-3876] Reconnection is untestable because none of the 79 retained pairs changes sides",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-27T19:44:46Z",
-  "branch": "study-161-visual-crossing"
- },
- {
-  "number": 3875,
-  "title": "[T-3875] The echo filter missed its recall target in every tested condition",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-27T19:44:38Z",
-  "branch": "study-160-echo-filter"
- },
- {
-  "number": 3874,
-  "title": "[T02] Three pulse profiles also appear in two-event controls",
-  "author": "dKosarevsky",
-  "draft": false,
-  "updated_at": "2026-12-27T12:30:11Z",
-  "branch": "research/third-fingerprint"
- },
- {
-  "number": 3873,
-  "title": "[T-3873] Updating the delay map loses to a simple offset without minute 017",
-  "author": "eugeneasib",
-  "draft": false,
-  "updated_at": "2026-12-27T19:40:09Z",
-  "branch": "study-159-bending-array"
  },
  {
   "number": 3871,
