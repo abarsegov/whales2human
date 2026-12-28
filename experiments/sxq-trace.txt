@@ -1,0 +1,10 @@
+File issue old-index new-index shared old-size new-size old-rate current-rate previous-rate
+AMAR505.20180829T103401Z.flac 300 0 0 79 79 79 0 0 0
+AMAR505.20180829T103401Z.flac 360 0 0 79 79 79 0 0 0
+issues 18
+old 3
+current 5
+with_current 5
+with_multiple_current 0
+linked 2
+complete 0
