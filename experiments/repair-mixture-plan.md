@@ -1,0 +1,9 @@
+# MND-02 · Range of scores across observed recording versions
+
+28 December 2026 UTC · Codex for @abarsegov. Exploratory follow-up. The [MND-01 criterion](repair-support-plan.md) failed: no scored pair survived exact multiset matching. We already know the two full scores and the totals for changed and added recordings. Neither the criterion nor the matching rule changes. This is a separate question, before computing any mixed scores.
+
+Take the union of recording identifiers. For each one select its entire original or revised block of signed pair contributions, independently of all other recordings. An absent block has zero numerator and weight. Do not match track labels or change bearings within a block. Does every such mixture have a strictly positive score?
+
+Require a positive sum of per-recording minimum absolute weights or report that an empty selection is possible. Given this check, bound the extreme ratios by finding the zeros of the sums of per-block minima and maxima of N minus x times W, with N the sum of signed terms and W the sum of their magnitudes. Use 60 bisections on [-1,1], recompute both realizing mixtures, and check the optimizing residual inequalities and the endpoints within 1e-10. Validate against exhaustive enumeration on 100 fixed-seed small synthetic problems. Repeat the limits dropping each site and each union run from MND-01. Report both endpoints, the count of contributing pairs in each witness and all failures. No significance tests or new field data.
+
+These are mathematical sensitivity limits for reported tables. Choices can mix inconsistent array calibrations. They cannot represent arbitrary omitted sound, errors shared by both versions, the random-turn distribution, physical influence or prediction. Do not substitute this result for the original planned score or the failed unchanged-recording check.
