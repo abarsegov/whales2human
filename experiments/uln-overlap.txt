@@ -1,0 +1,14 @@
+paired six-window shared units min max / unpaired rows touching min max
+name 43 43 62 62
+recording 9 9 11 11
+hour 22 22 46 46
+date 21 21 93 93
+run 16 16 142 142
+unpaired rows outside both linked names and date runs 91 91
+all original paired shared units min max / unpaired rows touching min max
+name 43 43 62 62
+recording 9 9 11 11
+hour 22 22 46 46
+date 21 21 93 93
+run 16 16 142 142
+unpaired rows outside both linked names and date runs 91 91

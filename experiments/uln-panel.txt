@@ -1,0 +1,5 @@
+both panel implementations agree on names and pair membership
+rows before current coverage / names / dates / median abs drift / excess rows
+all 380 168 68 0.10863212 0
+unpaired 233 139 66 0.10505263 0
+paired 147 72 23 0.11860065 0
