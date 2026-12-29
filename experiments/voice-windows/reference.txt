@@ -1,0 +1,4 @@
+S19A rows dates links unique opposite matched 3933 14 461 445 213 159
+S08 rows reliable after echo mask 507 233 232
+width 30 S19A included/cross/repeated (144, 7, {'2015-03-31': 2, '2015-04-01': 3}) S08 (198, 12, {})
+width 60 S19A included/cross/repeated (149, 9, {'2015-03-31': 2, '2015-04-01': 3}) S08 (200, 9, {'2017-07-19': 2})
