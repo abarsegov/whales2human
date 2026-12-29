@@ -1,0 +1,6 @@
+Verified FLAC files 35 without probes 1
+Matched centres, peaks and detection stages 1116
+Matched direction stages 372
+Maximum absolute discrepancy (RMS, correlation, norm, kHz, angle) 5e-09 5e-09 5e-09 5e-09 5e-09
+visible probes, hits, hits passing direction 307 297 285
+gap probes, hits, hits passing direction 65 56 4
