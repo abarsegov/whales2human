@@ -131,4 +131,4 @@ if __name__=='__main__':
     if not __debug__ or sys.argv[1:] not in ([],['--check']):
         raise ValueError('Assertions required')
     with threadpool_limits(limits=1):
-        main()
+        main(bool(sys.argv[1:]))
