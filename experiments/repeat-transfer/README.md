@@ -49,6 +49,21 @@ The observed counts were 14, 7, 11 and 6. Their means under eligible offsets wer
 
 Each run has at most one return because a new B start excludes the next three decisions. Use the fraction of eligible rotations aligning that return with a repeat to compute its two possible count weights. [Integer convolution](counts.py) gives the full reference distribution. For independent offset choices within runs and across the two directional comparisons, 11.36% of the reference mass reached or exceeded the recorded equal-pair count score, including 0.97% in ties. [Exact counts and deletion results](counts.txt) give 7.88–26.29% after dropping one pair. This is a description of the specified rotations. Run boundaries use later events, the two directions have separate conditional controls and no physical randomization justifies a p-value.
 
+## Can one assignment work for both tags?
+
+**Yes on these lists.** In a further [post-score check](https://github.com/abarsegov/whales2human/blob/599e9650a7389ba75525c19aa077928f151ff4b7/experiments/repeat-transfer/joint-plan.md), we began with exactly the rotations retained in the separate directions. A change by a sender could in principle alter its own future history or eligibility as a recipient. We required one simultaneous assignment of binary flags to both records, preserving every scored key and every outcome. Both histories were recomputed for each affected forecast.
+
+|Pair|Runs still variable|Distinct placements before and after the joint check|Movable returns|Scored B histories changed|
+|---|---:|---:|---:|---:|
+|241|22|1,348,730,880,000|13|0|
+|245|7|3,240|5|0|
+|255|11|367,416,000|5|0|
+|259|1|3|1|0|
+
+Every combination remained admissible. No two varying runs entered the same eligibility or outcome constraint. This allowed exact enumeration in 41 separate components, with at most ten patterns per component. Repeated strings under cyclic rotation have equal multiplicity within each run. We also rebuilt eleven complete assignments through the original T-368 screen. They included simultaneous changes on both tags in each of 241, 245 and 255. On 259 only one side varied.
+
+Both D values and all deletion contrasts were unchanged to nine decimal places. This resolves a possible inconsistency of the directional controls **for the scored keys, outcomes and features in these data**. It does not prove natural exchangeability, physical plausibility relative to the motion data or compatibility of arbitrary rotations. Offsets rejected in the separate-direction test were never reinstated. [Full results](joint.txt) · [joint.py](joint.py).
+
 ## Reproduction and limits
 
 From this directory, with assertions enabled, run the commands below. DIR contains the two input files named in [plan.md](plan.md). Tested on Python 3.12.14, NumPy 2.3.5, pandas 3.0.1, rdata 1.0.0 and xarray 2025.12.0. No R code or source scripts from downloadable archives are used.
@@ -59,9 +74,10 @@ python -B analysis.py DIR --reference
 python -B analysis.py DIR
 python -B independent.py DIR
 python -B counts.py DIR
+python -B joint.py DIR
 ```
 
-Compare with [controls](controls.txt), [reference](reference.txt), [analysis](analysis.txt), [independent check](independent.txt) and [counts](counts.txt). [inputs.py](inputs.py) verifies both source hashes, the original reader, repair index and digest of sorted row keys. [controls.py](controls.py) rechecks the screen for each changed flag sequence. [analysis.py](analysis.py) uses the original scorer. [independent.py](independent.py) uses augmented least squares and constructs the distribution of five-bit histories by accumulating pattern counts under right rotations. Both computations share the input decoder, repaired table, original trial extraction and definitions. Their observed and moved gains agree on all 392 primary targets to within 10⁻⁹.
+Compare with [controls](controls.txt), [reference](reference.txt), [analysis](analysis.txt), [independent check](independent.txt) [counts](counts.txt) and [joint replay](joint.txt). [inputs.py](inputs.py) verifies both source hashes, the original reader, repair index and digest of sorted row keys. [controls.py](controls.py) rechecks the screen for each changed flag sequence. [analysis.py](analysis.py) uses the original scorer. [independent.py](independent.py) uses augmented least squares and constructs the distribution of five-bit histories by accumulating pattern counts under right rotations. Both computations share the input decoder, repaired table, original trial extraction and definitions. Their observed and moved gains agree on all 392 primary targets to within 10⁻⁹.
 
 Credit Isojunno et al. and the field teams for [S148M](../../SOURCES.md#s148m-norwegian-minute-records), Wensveen et al. and 3S-2019-OPS for [S160W](../../SOURCES.md#s160w-norway-2019-paired-tags), Kvadsheim et al. for [S300F](../../SOURCES.md#s300f-norwegian-depth-plots), @sergey-nechaev for [the repairs](../buzz-marks/README.md) and @Waland2 for [the index](../buzz-key/reference.csv). Inputs remain external. We used existing decisions on the 257 filled minutes. We did not recheck the charts or raw sound.
 
