@@ -1,0 +1,12 @@
+all added before/after 1971.321429 1808.375000
+  missing difference -0.081609 SE 0.141382 interval -0.358712 0.195494
+  diagnostic SE if covariance ignored 0.151608
+  midpoint percent -4.980234 linear interval -16.265422 6.304954
+2023 added before/after 1206.154762 1164.375000
+  missing difference -0.040250 SE 0.206037 interval -0.444076 0.363575
+  diagnostic SE if covariance ignored 0.221730
+  midpoint percent -2.991794 linear interval -15.763145 9.779556
+2024 added before/after 765.166667 644.000000
+  missing difference -0.122113 SE 0.193455 interval -0.501278 0.257052
+  diagnostic SE if covariance ignored 0.206590
+  midpoint percent -8.650633 linear interval -30.479348 13.178082
