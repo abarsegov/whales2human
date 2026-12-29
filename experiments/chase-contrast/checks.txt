@@ -1,0 +1,1 @@
+398 nominal cases verified. Equal-group losses (shared, fixed, fixed-old) 0.41136421 0.41069394 0.41134357
