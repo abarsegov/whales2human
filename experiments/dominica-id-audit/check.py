@@ -72,8 +72,16 @@ def historical(cat, old, length):
                       ("59871?","0"):1, ("5981/5978","0"):1, ("0","6070/6068"):146}
     pure = sum(len({r[4] for r in left[k]+right[k]}) == 1 for k in multi)
     print("nonunique groups with one common label on both sides", pure)
-    if length:
-        assert len(multi) == pure
+    # Different labels may have the same timing signature. Count matches
+    # under every admissible ordering without selecting a preferred pairing.
+    from itertools import permutations
+    for k in sorted(multi):
+        x, y = [sorted(r[4] for r in source[k]) for source in (left,right)]
+        assert len(x) <= 7
+        matches = [sum(a == b for a,b in zip(x,p)) for p in permutations(y)]
+        print("  group size", len(x), "distinct labels", len(set(x)), len(set(y)),
+              "same multiset", x == y, "agreements", min(matches), max(matches),
+              "all labelled", "0" not in x+y)
 
 
 def check_figure(old):
