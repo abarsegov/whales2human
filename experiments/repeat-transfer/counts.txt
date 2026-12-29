@@ -1,0 +1,32 @@
+early training {'199': 361, '182': 49, '186': 84} total 494
+filled minutes [('244a', 140), ('255b', 117)]
+test minutes 392 starts 60 keys cab85a0f1ffbef5c60f4f590ec3af4a5283105777df430b2f1badd8386cba58f
+controls {'runs': 113, 'mixed': 52, 'changed': 204, 'rejected': 46, 'movable starts': 24}
+pair 241
+  n 169 returns 29 movable 13 fixed ones 6 fixed zeros 10
+  observed 14 all E 16.47857143 eligible E 823/56 eligible E 14.69642857 D0 -0.001670873
+  D early -0.001326794 late -0.001292919 residuals 0.000344079 0.000377954
+pair 245
+  n 71 returns 13 movable 5 fixed ones 3 fixed zeros 5
+  observed 7 all E 6.68333333 eligible E 89/15 eligible E 5.93333333 D0 0.006091495
+  D early 0.006098214 late 0.005531461 residuals 0.000006719 -0.000560034
+pair 255
+  n 128 returns 12 movable 5 fixed ones 6 fixed zeros 1
+  observed 11 all E 10.46825397 eligible E 628/63 eligible E 9.96825397 D0 0.003268258
+  D early 0.003782397 late 0.003719013 residuals 0.000514139 0.000450755
+pair 259
+  n 24 returns 6 movable 1 fixed ones 5 fixed zeros 0
+  observed 6 all E 5.66666667 eligible E 17/3 eligible E 5.66666667 D0 0.005631460
+  D early 0.004325127 late 0.004972232 residuals -0.001306333 -0.000659228
+241 245 255 259 D0 0.003330085 unrestricted 0.000794422 D early 0.003219736 D 2019 0.003232447
+  early residual -0.000110349 late residual -0.000097638 reference at or above 0.11360544 with ties 0.00973658
+relative error to observed D 3.427272% 3.020567% within both True
+245 255 259 D0 0.004997071 unrestricted 0.003041427 D early 0.004735246 D 2019 0.004740902
+  early residual -0.000261825 late residual -0.000256169 reference at or above 0.07880332 with ties 0.04598602
+241 255 259 D0 0.002409615 unrestricted 0.000456426 D early 0.002260243 D 2019 0.002466109
+  early residual -0.000149372 late residual 0.000056494 reference at or above 0.26294937 with ties 0.03983145
+241 245 259 D0 0.003350694 unrestricted 0.000497760 D early 0.003032182 D 2019 0.003070258
+  early residual -0.000318512 late residual -0.000280436 reference at or above 0.20086886 with ties 0.03450399
+241 245 255 D0 0.002562960 unrestricted -0.000817924 D early 0.002851272 D 2019 0.002652518
+  early residual 0.000288312 late residual 0.000089558 reference at or above 0.17036717 with ties 0.01460487
+Reference masses only. No statistical exchangeability assumed.
