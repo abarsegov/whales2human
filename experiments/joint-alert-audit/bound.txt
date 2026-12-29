@@ -1,0 +1,53 @@
+Overlap endpoints, free hits and 243 toy optimizations passed.
+N
+addition: background old / extra / total of 5000 2640 4 2644
+  targets recovered / initial misses / weak recovered 587 2117 51
+strict O M, targets 00/01/10/11 948 73 898 81
+  backgrounds old 2146 M 13 overlap 0 to 13 distinct 14
+  intersection, optimal deterministic hits, expected hits, minimum expected cost for 1000
+  0 154 309110/1841 261635/158
+  1 154 51544/307 130888/79
+  2 154 309418/1843 261917/158
+  3 154 77393/461 131029/79
+  4 154 34414/205 262199/158
+  5 154 154940/923 131170/79
+  6 154 310034/1847 262481/158
+  7 154 25849/154 131311/79
+  8 154 310342/1849 262763/158
+  9 154 155248/925 131452/79
+  10 154 103550/617 263045/158
+  11 154 77701/463 131593/79
+  12 154 310958/1853 263327/158
+  13 154 17284/103 131734/79
+  deterministic range 154 154
+  expected hits range 167.805825 to 167.903313
+  min cost range 1655.917722 to 1667.518987
+  optimistic witness backgrounds 1841 13 2146 0 p 27/1841 1 0 1
+  cost and hits 40 309110/1841
+  two-bit possible False
+  possible split, S or M: weak hits 1052 false 13 passes True
+V
+addition: background old / extra / total of 5000 3975 3 3978
+  targets recovered / initial misses / weak recovered 157 960 12
+strict O M, targets 00/01/10/11 409 8 1522 61
+  backgrounds old 3177 M 11 overlap 0 to 11 distinct 12
+  intersection, optimal deterministic hits, expected hits, minimum expected cost for 1000
+  0 69 2341/28 1455500/761
+  1 69 67958/813 1456000/761
+  2 69 68027/814 1456500/761
+  3 69 68096/815 1457000/761
+  4 69 68165/816 1457500/761
+  5 69 68234/817 1458000/761
+  6 69 167/2 1458500/761
+  7 69 68372/819 1459000/761
+  8 69 68441/820 1459500/761
+  9 69 68510/821 1460000/761
+  10 69 68579/822 1460500/761
+  11 69 68648/823 1461000/761
+  deterministic range 69 69
+  expected hits range 83.411908 to 83.607143
+  min cost range 1912.614980 to 1919.842313
+  optimistic witness backgrounds 812 11 3177 0 p 1/28 1 0 1
+  cost and hits 40 2341/28
+  two-bit possible False
+  possible split, S or M: weak hits 1591 false 11 passes True
