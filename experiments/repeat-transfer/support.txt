@@ -1,0 +1,22 @@
+early training {'199': 361, '182': 49, '186': 84} total 494
+filled minutes [('244a', 140), ('255b', 117)]
+test minutes 392 starts 60 keys cab85a0f1ffbef5c60f4f590ec3af4a5283105777df430b2f1badd8386cba58f
+241 screen {'runs': 54, 'mixed': 26, 'circular alternatives': 66, 'all alternatives': 103, 'nested alternatives': 50}
+  circular runs 22 joint 1348730880000 max component 8 full replays 3 changed tags 2 movable 100 returns 13 of 29
+  all runs 18 joint 1646023680000 max component 21 full replays 3 changed tags 2 movable 80 returns 9 of 29
+  nested runs 17 joint 2257920000 max component 7 full replays 3 changed tags 2 movable 77 returns 9 of 29
+245 screen {'runs': 25, 'mixed': 11, 'circular alternatives': 19, 'all alternatives': 46, 'nested alternatives': 17}
+  circular runs 7 joint 3240 max component 9 full replays 3 changed tags 2 movable 26 returns 5 of 13
+  all runs 7 joint 15120 max component 35 full replays 3 changed tags 2 movable 27 returns 5 of 13
+  nested runs 6 joint 1080 max component 9 full replays 3 changed tags 2 movable 23 returns 4 of 13
+255 screen {'runs': 23, 'mixed': 12, 'circular alternatives': 66, 'all alternatives': 117, 'nested alternatives': 65}
+  circular runs 11 joint 367416000 max component 10 full replays 3 changed tags 2 movable 77 returns 5 of 12
+  all runs 10 joint 2380855680 max component 36 full replays 3 changed tags 2 movable 75 returns 5 of 12
+  nested runs 10 joint 183708000 max component 10 full replays 3 changed tags 2 movable 75 returns 5 of 12
+259 screen {'runs': 11, 'mixed': 3, 'circular alternatives': 2, 'all alternatives': 1, 'nested alternatives': 1}
+  circular runs 1 joint 3 max component 3 full replays 2 changed tags 1 movable 3 returns 1 of 6
+  all runs 1 joint 2 max component 2 full replays 2 changed tags 1 movable 2 returns 0 of 6
+  nested runs 1 joint 2 max component 2 full replays 2 changed tags 1 movable 2 returns 0 of 6
+circular movable returns 24 support True
+all movable returns 19 support True
+nested movable returns 18 support True
