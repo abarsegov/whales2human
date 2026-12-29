@@ -105,8 +105,8 @@ def analyze(name,streams,primary=False,bearing=1.5):
             # Each S08 event plus tail already lies in the same file and leg.
             if minwidth is not None:
                 assert any(support(s,h,minwidth,bearing) for s,h in entries if s.day==day)
-            print("  shortest",day, str(minwidth)+" s" if minwidth is not None else "none through 60 s",
-                  "" if minwidth is None else "%.6f"%float(minwidth))
+            text = "none through 60 s" if minwidth is None else f"{minwidth} s {float(minwidth):.6f}"
+            print("  shortest",day,text)
     results = {}
     for width in ([30,60] if primary else [30]):
         w = F(width)
