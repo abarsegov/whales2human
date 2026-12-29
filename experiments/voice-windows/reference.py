@@ -18,8 +18,9 @@ S19A = "17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856"
 REPAIRS = "cc8a588baa38900467b28ee3a0ca0a633abcd31f4bc0b908f520e7aeaf8e0494"
 Call = namedtuple("Call", "uid start tail role x y")
 Stream = namedtuple("Stream", "day origin bounds calls")
-LEGS = {"1": (2256,2652), "2": (2760,3060), "3": (3120,3360), "4": (3540,4080),
-        "5a": (5160,6000), "5b": (6000,6360), "5c": (6360,7020)}
+# T-1475 limits in minutes after midnight, converted exactly once.
+MINUTES = {"1": (37.6, 44.2), "2": (46, 51), "3": (52, 56), "4": (59, 68), "5a": (86, 96), "5b": (96, 106), "5c": (106, 117)}
+LEGS = {k:tuple(F(str(v))*60 for v in pair) for k,pair in MINUTES.items()}
 LAND = "2017-07-19"
 
 
