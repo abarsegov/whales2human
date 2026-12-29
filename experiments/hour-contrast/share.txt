@@ -1,0 +1,35 @@
+Feb forecasts, recordings, targets, C sets, E sets 4 1 2 2 2
+past track-minute uses 6 distinct 4 used more than once 2 depth min/max 212.10 816.70
+outcome track-minute uses 6 distinct 4 used more than once 2 depth min/max 144.10 871.90
+concurrent track-minute uses 6 distinct 4 used more than once 2 depth min/max 212.10 816.70
+After June removal: lost target dates and counts [('bleAMAR38420190617', 4)]
+Shared February and June lost keys 0
+  lost pool earlier reference prior tracks 13 to 1 source uses 12
+  lost pool earlier reference prior tracks 16 to 4 source uses 2
+  lost bleAMAR38420190617 target-index 488 minute 3
+  lost bleAMAR38420190617 target-index 488 minute 4
+  lost bleAMAR38420190617 target-index 489 minute 3
+  lost bleAMAR38420190617 target-index 489 minute 4
+A shares original R 1/96, original D 1/18
+  rest R original beta +0.0613027 score R +6.671505 D +8.016461
+  rest R changed  beta +0.0258389 score R +3.605742 D +3.995047
+  rest D original beta +0.0029350 score R +0.450333 D +0.495265
+  rest D changed  beta +0.0331371 score R +4.451273 D +5.160525
+  both directions reverse at both scoring weights False
+  D beta without +0.04210085, with +0.00293501, change -0.03916585
+  target-index 295 m 1 mean C -21.94 m target mean +550.91 m residual +92.37 m beta contribution -0.00408917
+  target-index 295 m 2 mean C -54.69 m target mean +572.36 m residual +112.89 m beta contribution -0.00621709
+  target-index 296 m 1 mean C +515.96 m target mean -134.89 m residual -137.47 m beta contribution -0.02348516
+  target-index 296 m 2 mean C +516.56 m target mean -155.44 m residual -32.21 m beta contribution -0.00537443
+B shares original R 1/96, original D 1/18
+  rest R original beta +0.0495109 score R +5.571060 D +5.987634
+  rest R changed  beta +0.0069426 score R +0.939728 D +0.972486
+  rest D original beta -0.0124852 score R -1.756975 D -1.833796
+  rest D changed  beta +0.0247899 score R +3.201753 D +3.442370
+  both directions reverse at both scoring weights False
+  D beta without +0.03721099, with -0.01248523, change -0.04969622
+  target-index 295 m 1 mean C -173.40 m target mean +540.10 m residual +100.81 m beta contribution -0.00733480
+  target-index 295 m 2 mean C -205.02 m target mean +558.05 m residual +109.37 m beta contribution -0.00897944
+  target-index 296 m 1 mean C +505.10 m target mean -285.11 m residual -153.51 m beta contribution -0.02517545
+  target-index 296 m 2 mean C +507.85 m target mean -305.54 m residual -52.53 m beta contribution -0.00820653
+All reweighted refits and both coefficient sum identities verified.
