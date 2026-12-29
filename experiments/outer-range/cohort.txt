@@ -1,0 +1,4 @@
+early issued complete runs inward both vertical-only spatial-only neither 56 43 11 9 2 7 10 24
+late issued complete runs inward both vertical-only spatial-only neither 38 31 6 13 7 6 4 14
+13 input hashes and manifest verified
+13 strict episode keys, depth moves and both distance changes verified at 0.001 m
