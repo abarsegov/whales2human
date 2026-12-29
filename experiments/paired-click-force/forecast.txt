@@ -1,0 +1,35 @@
+0 list sizes sw14_119a 34648 sw14_119b 23139
+  paired times 301 both active 147
+1 list sizes sw15_078a 33511 sw15_078c 29918
+  paired times 113 both active 92
+2 list sizes sw15_090a 28071 sw15_090b 25531
+  paired times 266 both active 227
+3 list sizes sw15_091a 25788 sw15_091b 24453
+  paired times 243 both active 194
+Forecasts 1846 nonzero A changes 1440 active forecasts 1320
+MSE order: history, recent, delayed. Gains in percent against history.
+primary MSE 0.30174419 0.30215577 0.30179400 gain % -0.13640 -0.01651
+  date 0 MSE 0.34548081 0.34535673 0.34532521 gain % 0.03592 0.04504
+  date 1 MSE 0.26927630 0.26927542 0.26925224 gain % 0.00032 0.00893
+  date 2 MSE 0.30532355 0.30618549 0.30528634 gain % -0.28230 0.01219
+  date 3 MSE 0.28689608 0.28780544 0.28731219 gain % -0.31697 -0.14504
+  better / worse than history 933 913
+omit 0 MSE 0.29007727 0.29059452 0.29043320 gain % -0.17831 -0.12270
+omit 1 MSE 0.31742055 0.31831219 0.31751830 gain % -0.28090 -0.03079
+omit 2 MSE 0.30518161 0.30525472 0.30529921 gain % -0.02396 -0.03853
+omit 3 MSE 0.30991973 0.30988488 0.30973770 gain % 0.01124 0.05873
+linked group count 3
+linked dates MSE 0.30501478 0.30501473 0.30499518 gain % 0.00002 0.00643
+A cutoff shift -2 MSE 0.30180145 0.30232110 0.30207085 gain % -0.17218 -0.08926
+A cutoff shift 2 MSE 0.30174462 0.30210471 0.30172372 gain % -0.11934 0.00693
+both active MSE 0.31430442 0.31508235 0.31465737 gain % -0.24751 -0.11229
+raw log RMS diagnostic MSE 0.20370832 0.20412203 0.20377502 gain % -0.20309 -0.03274
+  date 0 MSE 0.23754315 0.23793153 0.23743822 gain % -0.16350 0.04417
+  date 1 MSE 0.17242964 0.17245778 0.17250365 gain % -0.01632 -0.04292
+  date 2 MSE 0.19293018 0.19364497 0.19291542 gain % -0.37049 0.00765
+  date 3 MSE 0.21193031 0.21245383 0.21224277 gain % -0.24703 -0.14744
+  better / worse than history 903 943
+gates {'primary': False, 'omit 0': False, 'omit 1': False, 'omit 2': False, 'omit 3': False, 'joint': False, 'A cutoff shift -2': False, 'A cutoff shift 2': False, 'active': False} success False
+sim effect 0.0 size + delayed 0 /199 median gain -0.0906
+sim effect 0.5 size + delayed 199 /199 median gain 19.1425
+Source pins, clock boundaries, parent panel and held fits checked.

@@ -149,7 +149,7 @@ def report(rows,cache):
         key = "omit "+str(d)
         flags[key] = both(score(mask=days!=d,label=key))
     ng = len(set(fit.bins(days,True)))
-    print("linked group count",ng, "weak support" if ng<3 else "")
+    print("linked group count",ng,*(["weak support"] if ng<3 else []))
     if ng>=2:
         flags["joint"] = both(score(joint=True,label="linked dates"))
     else:
