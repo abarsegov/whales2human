@@ -1,0 +1,15 @@
+Selected S2648R minutes 23422 tags 28
+Each count is matches/dates/blocks. Roster -> unique minute -> audit tag -> flag 1.
+UTC + elapsed
+  unique requested minutes 174 grades [(0, 10), (3, 164)] alternate row differences 0
+  60 start 18/7/7 -> 16/7/7 -> 16/7/7 -> 16/7/7
+  60 end 21/7/7 -> 17/7/7 -> 17/7/7 -> 17/7/7
+  70 start 22/7/7 -> 20/7/7 -> 20/7/7 -> 20/7/7
+  70 end 24/7/7 -> 20/7/7 -> 20/7/7 -> 20/7/7
+  full seven dates at both edges yes
+UTC alone (diagnostic)
+  unique requested minutes 174 grades [(0, 10), (3, 164)] alternate row differences 0
+  60 start 18/7/7 -> 16/7/7 -> 16/7/7 -> 16/7/7
+  60 end 21/7/7 -> 17/7/7 -> 17/7/7 -> 17/7/7
+  70 start 22/7/7 -> 20/7/7 -> 20/7/7 -> 20/7/7
+  70 end 24/7/7 -> 20/7/7 -> 20/7/7 -> 20/7/7
