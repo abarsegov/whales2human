@@ -1,0 +1,2 @@
+Exhaustive small cases 1644 passed
+Closed endpoints checked just above 10 s, at 15 s and at 20 s
