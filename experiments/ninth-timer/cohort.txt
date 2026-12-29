@@ -1,0 +1,12 @@
+Mutual links 2354 shifted links 0; exclusions [('unknown', 2), ('withheld-19', 12), ('withheld-other', 1)]
+Two reconstructions match both histories, targets and clocks on 25 trials and 10 links
+all available 20 unknown 5 nine 13 slow 8 late/tied 4 no trigger 1 new hits 0 reachable at any same-role mark through 8 s 16
+  day n nine slow 2014-04-16 2 2 0 2015-03-02 11 5 4 2015-03-19 1 1 1 2015-03-26 3 3 2 2015-03-31 3 2 1
+pair19 available 10 unknown 0 nine 6 slow 3 late/tied 3 no trigger 0 new hits 0 reachable at any same-role mark through 8 s 7
+  day n nine slow 2015-03-02 5 1 0 2015-03-26 3 3 2 2015-03-31 2 2 1
+pair01 available 10 unknown 0 nine 6 slow 3 late/tied 3 no trigger 0 new hits 0 reachable at any same-role mark through 8 s 7
+  day n nine slow 2015-03-02 5 1 0 2015-03-26 3 3 2 2015-03-31 2 2 1
+strict19 available 7 unknown 0 nine 3 slow 2 late/tied 1 no trigger 0 new hits 0 reachable at any same-role mark through 8 s 4
+  day n nine slow 2015-03-02 5 1 0 2015-03-26 1 1 1 2015-03-31 1 1 1
+strict01 available 7 unknown 0 nine 3 slow 2 late/tied 1 no trigger 0 new hits 0 reachable at any same-role mark through 8 s 4
+  day n nine slow 2015-03-02 5 1 0 2015-03-26 1 1 1 2015-03-31 1 1 1
