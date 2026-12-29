@@ -1,0 +1,5 @@
+{"split": "train", "parent": 2034, "parent_observed": 1115, "current": 1348, "scored_current": 1007, "current_missing_outcome": 341, "lag_scored": 152, "parent_keys_sha256": "19f5c32894d1ef61afa3788e6c475f5313c748b2f793b172d8779e709d680434", "scored_current_keys_sha256": "870e424edc44f0f66dab77bf199a7c9aa94ab33f08f8f24f6ea2d67958d6b03a"}
+{"split": "later", "parent": 3583, "parent_observed": 2085, "current": 2423, "scored_current": 1898, "current_missing_outcome": 525, "lag_scored": 308, "parent_keys_sha256": "aaea088ca71ab2b83d6fd831637f2126b1f7829f84d61dffa46deb514b38fe0d", "scored_current_keys_sha256": "c56cb00af17ed47fc9be2f7cc729bed9e351d93d4bb1ac90ff87a3f7b35caaf5"}
+{"A_coefficient": 0.011796162640477335}
+{"primary_S": 0.008609081961419296, "RMSE": {"O": 42.74137494598602, "F": 42.556995253194735, "repeat": 43.03027201109737}}
+{"lag_n": 308, "lag_advantage": -0.0005150879547208831, "lag_RMSE": {"O": 59.055600956151686, "F": 58.67343200942844, "repeat": 56.60981510699563, "earlier": 58.65832685549506}}
