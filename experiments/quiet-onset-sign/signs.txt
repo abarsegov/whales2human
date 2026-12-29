@@ -1,0 +1,17 @@
+observed, lower and upper pp -0.086451 -0.935721 0.824291 weeks 54 M- strength -0.5958159615
+Original scorer matched on eight fixed arm checks
+original null n 2000 drop 6 rise 245 zero 0 no flag 1749 any 251
+paired 0.0 n 5000 drop 11 rise 601 zero 0 no flag 4388 any 612
+paired 0.05 n 5000 drop 415 rise 20 zero 0 no flag 4565 any 435
+paired 0.1 n 5000 drop 2691 rise 0 zero 0 no flag 2309 any 2691
+paired null to 0.05 columns drop / none / rise / flagged zero
+D 11 0 0 0
+- 404 3984 0 0
+R 0 581 20 0
+Z 0 0 0 0
+paired null to 0.1 columns drop / none / rise / flagged zero
+D 11 0 0 0
+- 2672 1716 0 0
+R 8 593 0 0
+Z 0 0 0 0
+any flag falls, rises decline and drops do not decline at 5% True
