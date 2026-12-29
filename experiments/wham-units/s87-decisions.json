@@ -1,0 +1,134 @@
+{
+  "calibration": true,
+  "arms": {
+    "H": {
+      "pairedControls": true,
+      "Pair": true,
+      "Cross": false,
+      "overlap": 0,
+      "robust": false,
+      "singleControls": true,
+      "Single": false,
+      "incrementalDraws": 0,
+      "incremental": false,
+      "edgeMedians": {
+        "changed": 0.053199319999999994,
+        "between": 0.0389034025,
+        "anchor": 0.0008710725
+      }
+    },
+    "D": {
+      "pairedControls": true,
+      "Pair": true,
+      "Cross": false,
+      "overlap": 0,
+      "robust": false,
+      "singleControls": true,
+      "Single": false,
+      "incrementalDraws": 0,
+      "incremental": false,
+      "edgeMedians": {
+        "changed": 0.06586017,
+        "between": 0.04815026,
+        "anchor": 0.000148895
+      }
+    },
+    "J": {
+      "pairedControls": true,
+      "Pair": true,
+      "Cross": false,
+      "overlap": 0,
+      "robust": false,
+      "singleControls": true,
+      "Single": false,
+      "incrementalDraws": 0,
+      "incremental": false,
+      "edgeMedians": {
+        "changed": 0.0532061375,
+        "between": 0.0397859025,
+        "anchor": 0.0007366650000000001
+      }
+    },
+    "K": {
+      "pairedControls": true,
+      "Pair": true,
+      "Cross": false,
+      "overlap": 0,
+      "robust": false,
+      "singleControls": true,
+      "Single": false,
+      "incrementalDraws": 0,
+      "incremental": false,
+      "edgeMedians": {
+        "changed": 0.06640792000000001,
+        "between": 0.04964048,
+        "anchor": 0.0
+      }
+    },
+    "U": {
+      "pairedControls": true,
+      "Pair": true,
+      "Cross": true,
+      "overlap": 24,
+      "robust": true,
+      "singleControls": true,
+      "Single": true,
+      "incrementalDraws": 0,
+      "incremental": false,
+      "edgeMedians": {
+        "changed": 0.33550101499999996,
+        "between": 0.167877435,
+        "anchor": 0.0
+      }
+    },
+    "B": {
+      "pairedControls": true,
+      "Pair": true,
+      "Cross": true,
+      "overlap": 24,
+      "robust": true,
+      "singleControls": true,
+      "Single": false,
+      "incrementalDraws": 0,
+      "incremental": false,
+      "edgeMedians": {
+        "changed": 0.097494025,
+        "between": 0.072520495,
+        "anchor": 0.0
+      }
+    },
+    "T": {
+      "pairedControls": true,
+      "Pair": false,
+      "Cross": false,
+      "overlap": 0,
+      "robust": false,
+      "singleControls": true,
+      "Single": false,
+      "incrementalDraws": 0,
+      "incremental": false,
+      "edgeMedians": {
+        "changed": 0.000661375,
+        "between": 0.0,
+        "anchor": 0.0
+      }
+    },
+    "W": {
+      "pairedControls": true,
+      "Pair": true,
+      "Cross": false,
+      "overlap": 0,
+      "robust": false
+    },
+    "A": {
+      "pairedControls": true,
+      "Pair": false,
+      "Cross": false,
+      "overlap": 0,
+      "robust": false
+    }
+  },
+  "primary": true,
+  "sharedDraws": 24,
+  "shared": true
+}
