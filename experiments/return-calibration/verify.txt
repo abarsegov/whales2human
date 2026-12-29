@@ -1,0 +1,6 @@
+Synthetic contrasts passed, including dominance and reversal.
+fixed maximum -49/4400 low,high by cell 00=9/10,1 01=0,1/5 10=0,1/10 11=0,1/10
+free maximum 12/1925 low,high by cell 00=1,1 01=0,12/35 10=1,1 11=1,1
+144 cell bounds match the width derivation
+72 admissible endpoints match direct and reversed scores
+108 fitted scores inside their bounds
