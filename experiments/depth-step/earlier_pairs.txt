@@ -1,0 +1,12 @@
+locked pairs c13a421760827b35162fb864f421ad7d974565289db61045779e7a5c71464cb4
+echo measured rows linkedRows edges unique mixed reciprocal files dates blocks distinctTrackPairs
+0 1 171 65 84 52 20 52 28 7 2 46
+block counts {'20191028': 43, '20191104': 9}
+0 0 48 18 28 4 0 4 2 2 1 4
+block counts {'20191028': 4}
+1 1 171 18 20 13 6 13 11 5 2 13
+block counts {'20191028': 12, '20191104': 1}
+1 0 48 8 10 2 0 2 2 2 1 2
+block counts {'20191028': 2}
+measured 1 shared 10 compatible 10
+measured 0 shared 2 compatible 2
