@@ -1,0 +1,6 @@
+18800 1847 recent and older % -0.1489391 -0.2277666
+18801 1847 recent and older % +0.1094984 -0.2173157
+exits 11 entries 11 common 1836 changed 58
+A 182b to B 182a. All others identical on both input sets.
+age 18.8 training min/max 24.0 67.0 outside True
+age 78.8 training min/max 24.0 67.0 outside True
