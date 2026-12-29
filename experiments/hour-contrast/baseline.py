@@ -1,4 +1,8 @@
 """Verify both published one-source models, without fitting the extension."""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from cases import np, roster, groups, counts, gain, index
 
 expected = {
