@@ -1,0 +1,57 @@
+2014-04-16 points intervals 2123 2122
+n 1 1
+closed 1 1
+miss_pp 0 0
+miss_op 0 0
+miss_prior 0 0
+size 1 1
+lo 1 1
+hi 1 1
+low_share -6.109238 -5.599967
+high_share -6.109238 -5.599967
+size_closed 1 1
+low_closed -6.109238 -5.599967
+high_closed -6.109238 -5.599967
+rational and graph checks at 5 offsets
+2014-04-24 points intervals 1123 1122
+n 17 18
+closed 8 9
+miss_pp 0 0
+miss_op 0 0
+miss_prior 0 0
+size 5 5
+lo 2 2
+hi 2 2
+low_share +28.117769 +29.301785
+high_share +34.902050 +37.432869
+size_closed 2 2
+low_closed +24.843178 +29.350457
+high_closed +36.184425 +39.058263
+rational and graph checks at 10 offsets
+2015-04-10 points intervals 8003 8002
+n 39 40
+closed 31 32
+miss_pp 0 0
+miss_op 0 1
+witness miss_op -8180907/5000000 point
+miss_prior 0 0
+size 3 3
+lo 2 2
+hi 2 3
+low_share -2.683456 +0.277377
+high_share +18.463608 +19.317950
+size_closed 2 3
+low_closed -2.262487 +1.014616
+high_closed +18.463608 +28.915320
+rational and graph checks at 9 offsets
+independent offsets by date
+n 57 59
+closed 40 42
+miss_pp 0 0
+miss_op 0 1
+miss_prior 0 0
+size 9 9
+size_closed 5 6
+selected closures 5 6
+equal-date share +6.441692 +17.050284 uniform positive True
+equal-date closed +5.490484 +20.791205 uniform positive True
