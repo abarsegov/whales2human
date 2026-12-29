@@ -1,0 +1,12 @@
+pair-difference reproduction 208 0.7019605 0.5828186 0.1161564
+date cells movable rows date contribution to excess squared log loss
+2014-04-29 2 38 38 +0.000101264
+2015-03-19 2 10 10 +0.047901016
+2015-03-31 2 99 99 +0.000202360
+2015-04-01 2 61 61 +0.000120354
+single-deletion full gap range 0.0011641 0.1394457 at most .10 1 of 208
+minimizing deletion date, counts agree 2015-03-19 False
+4-10 206 cross-view 0.5743845
+discrepancy False rows 185 equal counts 182 adjacent agreement 17
+discrepancy True rows 23 equal counts 21 adjacent agreement 2
+deletion cross-view R2 -0.2546391 0.8755568 positive 1 of 23
