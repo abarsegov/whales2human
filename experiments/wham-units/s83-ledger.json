@@ -1,0 +1,9 @@
+{
+  "lock": "1edf08455df78ad232dfb15523dc61c7607940212afbbd83e8afe5b347da9fbd",
+  "results": {
+    "s83-rows.csv": "606f1c75d35c3e2d5b16b2e59e02cabb80b841053fa7ebd74c87bbb4fa529010",
+    "s83-close.csv": "42a15303df6654ec4c13111655cf857c8a188ac10722cac2669c94793580d8eb",
+    "s83-summary.json": "c520a1e0e2a557119a39ded08c6d740de2d445712367909fa2e7b41ef6ad2f88",
+    "s83-shuffles.npz": "7d68e427a09ffefee12dce4e19dbe43d757168de21721b980acd24815959144e"
+  }
+}
