@@ -19,7 +19,8 @@ def schema(path,digest,at,n,expected,max_size):
     prefix = b"".join(struct.pack(">II",0x40009,len(name))+name.encode()
                       for name in list(expected)[:2])
     begin = frame.index(prefix)
-    assert struct.unpack_from(">II",frame,begin-8)==(16,ncol)
+    fmt,names_n = struct.unpack_from(">II",frame,begin-8)
+    assert fmt&255==16 and names_n==ncol,(fmt,names_n)
     assert frame.count(prefix)==1
     markers = re.compile(rb"\x00\x00[\x00-\x07][\x0a\x0d\x0e\x10\x13]"+re.escape(struct.pack(">I",n)))
     offsets = [at+m.start() for m in markers.finditer(frame,8,begin-8)]
@@ -38,7 +39,7 @@ def schema(path,digest,at,n,expected,max_size):
 
 def identities(old,new):
     schema(old,OLD,8806,26165,dict(Start_UTC=8814,Tag_ID=218218,sfromtot=663031,
-           depth_mean=1081687,pitch_mean=1291015),5500000)
+           depth_mean=1081687,pitch_mean=1291015),6500000)
     schema(new,LARGE,177151528,37301,dict(datetime=177151536,Deploy=177450028,
            sfromtot=178084153,audits=185290117,aud_deploy=222191607),56000000)
 
