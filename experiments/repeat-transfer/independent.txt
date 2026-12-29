@@ -1,0 +1,13 @@
+early training {'199': 361, '182': 49, '186': 84} total 494
+filled minutes [('244a', 140), ('255b', 117)]
+test minutes 392 starts 60 keys cab85a0f1ffbef5c60f4f590ec3af4a5283105777df430b2f1badd8386cba58f
+test minutes 392 starts 60 keys cab85a0f1ffbef5c60f4f590ec3af4a5283105777df430b2f1badd8386cba58f
+controls {'runs': 113, 'mixed': 52, 'changed': 204, 'rejected': 46, 'movable starts': 24}
+2019 fit, three other pairs 0.387437941 0.379849488 0.374691860 0.005157629 0.003921630 0.001871323 0.001925182 0.003232447
+historical fit G and all offsets, fixed 0.013335231 0.012200287
+Eight columns by pair in #5063 and both gains by pair in #3383 match.
+241 169 G and rebuilt -0.000282398 0.001044396
+245 71 G and rebuilt 0.005058486 -0.001039728
+255 128 G and rebuilt 0.004197481 0.000415084
+259 24 G and rebuilt 0.044367354 0.040042228
+All primary row gains and rebuilt averages agree within 1e-9.
