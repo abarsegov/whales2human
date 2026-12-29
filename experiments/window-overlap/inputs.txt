@@ -1,0 +1,4 @@
+S19A 17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856 1266 retained starts 32 gaps
+Width signature 55114c0b77516426a6649e11e5cf1e23b4e7301d5a0b55caaaddb3016fd20dce
+Required 16 seconds 99.8415 shortest rank 9 seconds 1.4731
+Request 46887e1800fd6233a613af8b96b793c1d9c9d0a7efbb923aa18d308b79cce9c8 68 excerpts 48 B91 28 pair465
