@@ -7,7 +7,8 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from prefix import build, stamp_key, subset, frozen_hash, HERE, fingerprint
+from prefix import build, stamp_key, subset, frozen_hash, fingerprint
+HERE = Path(__file__).resolve().parent
 from follow import observe
 
 
