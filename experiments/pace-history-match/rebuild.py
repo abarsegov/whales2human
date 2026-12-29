@@ -212,7 +212,7 @@ def check_live(found, reference):
     print("150 directions verified. Earlier later overlap common", *counts, flush=True)
 
 
-def check_controls(path, reference):
+def check_controls(path, reference, actual_support):
     bouts = defaultdict(lambda:defaultdict(list))
     with path.open(newline="") as fh:
         for r in csv.DictReader(fh):
@@ -226,7 +226,10 @@ def check_controls(path, reference):
     for r in reference:
         line = int(r["row_line"])
         sub = bouts[line]
-        assert len(sub)-1 == int(r["start_n"]) and len(sub[0])==int(r["actual_n"]), line
+        # controls.csv counts one vote per bout, even with multiple directions.
+        assert len(sub)-1 == int(r["start_n"]) and int(r["actual_n"])==1, line
+        assert len(sub[0]) == sum(1 for q in actual_support if int(q["row_line"])==line
+                                  and q["earlier"]==q["later"]=="ok"), line
         for i,key in enumerate("XY"):
             actual = mean(pair[i] for pair in sub[0])
             ctrl = mean(mean(pair[i] for pair in records) for j,records in sub.items() if j)
@@ -265,7 +268,7 @@ def main(folder,refs,cache,processes):
                 if n%32==0:
                     print("replayed",n,"of 129 files",flush=True)
     print("boundary deletion and exact-cut insertion checks",nchecks)
-    check_controls(path,read(refs/"controls.csv"))
+    check_controls(path,read(refs/"controls.csv"),read(refs/"support.csv"))
     (cache/"verified.sha256").write_text(digest(path)+"\n",encoding="ascii")
 
 
