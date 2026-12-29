@@ -1,0 +1,3 @@
+fl36-filecheck: exhaustive synthetic subset checks passed
+all 329 file margins match at 1e-8, sum -8155.404514
+deletion decisions verified 23 reach 0
