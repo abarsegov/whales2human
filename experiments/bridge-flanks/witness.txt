@@ -1,0 +1,31 @@
+raw starts 2829 blocks 216 joins 54 March 32 by date 46 1 95 1266 182 427 329 119 44 47 134 45 52 42
+gap starts 2851 blocks 216 joins 54 March 32 by date 48 1 95 1278 185 432 329 119 44 47 134 45 52 42
+lookup starts 2851 blocks 216 joins 54 March 32 by date 48 1 95 1278 185 432 329 119 44 47 134 45 52 42
+Two repaired signatures agree. All 32 endpoint pairs agree across lists.
+panel 0 fixed minima d=0,1,2 340 339 338
+  d 1 fixed H before / at 0.4006460 -0.1707826
+  d 2 fixed H before / at 0.2703652 -0.3026507
+  32 checks, d 1 cost 305 of 305 H 5.079357832 doubled 20 min clearance s 0.12140000 no witness in restricted search
+  32 checks, d 2 cost 304 of 304 H -6.318021380 doubled 8,9 min clearance s 1.94662500 witness
+  5 checks, d 1 cost 305 of 305 H -18.697591189 doubled 8 min clearance s 1.94662500 witness
+  5 checks, d 2 cost 304 of 304 H -31.320703324 doubled 8,20 min clearance s 0.12140000 witness
+  10 checks, d 1 cost 305 of 305 H 1.467060811 doubled 20 min clearance s 0.12140000 no witness in restricted search
+  10 checks, d 2 cost 304 of 304 H -9.517379414 doubled 8,9 min clearance s 1.94662500 witness
+panel 1 fixed minima d=0,1,2 337 336 334
+  d 1 fixed H before / at 0.0388255 -0.5341904
+  d 2 fixed H before / at 0.4917944 -0.0840914
+  32 checks, d 1 cost 302 of 302 H 5.031815794 doubled 20 min clearance s 0.12140000 no witness in restricted search
+  32 checks, d 2 cost 300 of 300 H -6.012704474 doubled 8,9 min clearance s 1.94662500 witness
+  5 checks, d 1 cost 302 of 302 H -19.067616866 doubled 8 min clearance s 1.94662500 witness
+  5 checks, d 2 cost 300 of 300 H -30.791219352 doubled 8,20 min clearance s 0.12140000 witness
+  10 checks, d 1 cost 302 of 302 H 1.367914957 doubled 20 min clearance s 0.12140000 no witness in restricted search
+  10 checks, d 2 cost 300 of 300 H -9.286381023 doubled 8,9 min clearance s 1.94662500 witness
+panel 2 fixed minima d=0,1,2 337 336 334
+  d 1 fixed H before / at 0.0388255 -0.5341904
+  d 2 fixed H before / at 0.4917944 -0.0840914
+  32 checks, d 1 cost 302 of 302 H 5.031815794 doubled 20 min clearance s 0.12140000 no witness in restricted search
+  32 checks, d 2 cost 300 of 300 H -6.012704474 doubled 8,9 min clearance s 1.94662500 witness
+  5 checks, d 1 cost 302 of 302 H -19.067616866 doubled 8 min clearance s 1.94662500 witness
+  5 checks, d 2 cost 300 of 300 H -30.791219352 doubled 8,20 min clearance s 0.12140000 witness
+  10 checks, d 1 cost 302 of 302 H 1.367914957 doubled 20 min clearance s 0.12140000 no witness in restricted search
+  10 checks, d 2 cost 300 of 300 H -9.286381023 doubled 8,9 min clearance s 1.94662500 witness
