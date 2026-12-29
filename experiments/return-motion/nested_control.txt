@@ -1,0 +1,2 @@
+contrast 0 draws 20 five successes 0 abstaining runs 0
+contrast 2 draws 20 five successes 20 abstaining runs 0
