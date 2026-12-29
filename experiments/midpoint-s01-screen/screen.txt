@@ -1,0 +1,22 @@
+S01 3840 short positive rows 11 REC 8 short gaps 18
+declared nonpositive or blank rows 0 also flagged 0 positive outside declared 0
+original eligible 192 missing 48 late 0 few controls 4 scored 140 dates 7 pool 1330
+  MAE ms history, midpoint, reverse 20.810451 24.714044 23.313279 midpoint gain -3.903594
+  support True beats both False
+  flagged calls on included dates 9 touching A or B among eligible 1
+drop gap eligible 192 missing 48 late 0 few controls 4 scored 140 dates 7 pool 1330
+  MAE ms history, midpoint, reverse 20.810451 24.714048 23.313282 midpoint gain -3.903597
+  support True beats both False
+  identities lost/added: eligible 1 1 missing 0 0 scored 1 1
+  common scored with changed outcome 0 changed predictions 0 pool lost/added 0 0
+drop mark eligible 192 missing 48 late 0 few controls 4 scored 140 dates 7 pool 1330
+  MAE ms history, midpoint, reverse 20.810451 24.714044 23.313279 midpoint gain -3.903594
+  support True beats both False
+  identities lost/added: eligible 0 0 missing 0 0 scored 0 0
+  common scored with changed outcome 0 changed predictions 0 pool lost/added 0 0
+drop row eligible 191 missing 48 late 0 few controls 4 scored 139 dates 7 pool 1331
+  MAE ms history, midpoint, reverse 20.833798 24.749556 23.339877 midpoint gain -3.915758
+  support True beats both False
+  identities lost/added: eligible 1 0 missing 0 0 scored 1 0
+  common scored with changed outcome 0 changed predictions 1 pool lost/added 2 3
+Published scorer and rational verification agree on all arms.
