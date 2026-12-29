@@ -1,0 +1,5 @@
+version recordings-with-choice retained observed low median high draws-at-or-above / 999
+loud 18 114 +0.03450279 -0.00246652 +0.02610777 +0.05687513 300
+first 33 292 +0.01418125 +0.00555323 +0.01625075 +0.02914407 653
+second 34 296 +0.01634871 +0.00981452 +0.02065139 +0.03210898 761
+same direction beyond all three envelopes False
