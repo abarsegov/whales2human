@@ -1,0 +1,2 @@
+Both algorithms match direct enumeration on 2040 inputs.
+The limit guard fired.
