@@ -1,0 +1,7 @@
+Absent: sw05_196a sw05_199a sw05_199b sw05_199c sw08_152a sw09_153a sw16_130a sw16_134a sw16_135a sw17_182b
+Anchors 2663 exclusions [('anchor duration', 1), ('buzz collision', 12), ('event duration', 1732), ('minute coverage', 111)]
+strict eligible groups 13 covered 676 nominal table [34, 256, 32, 354]
+  definite FN FP 245 32 uncertain 19 range 277 296 35.05% 38.20% omit sw09_160a 34.45%
+relaxed eligible groups 13 covered 807 nominal table [103, 287, 43, 374]
+  definite FN FP 276 43 uncertain 23 range 319 342 34.36% 37.93% omit sw09_160a 33.82%
+Reference totals reproduced.
