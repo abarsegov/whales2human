@@ -1,0 +1,20 @@
+all candidates before isolation candidates=2319 depth_pass=241 marked=56 across=0 range_changed=3 near_repair=7
+prefix ID agreement 176 latest-first maximum agreement 88
+screen prior order | eligible_before_spacing consumed issued dates | busiest count remaining dates
+base yes spacing | 5 78 5 4 | 2015-03-26 2 3 3
+  dates 2014-04-29=1 2015-03-02=1 2015-03-19=1 2015-03-26=2
+base yes depth | 5 5 5 4 | 2015-03-26 2 3 3
+  dates 2014-04-29=1 2015-03-02=1 2015-03-19=1 2015-03-26=2
+base no spacing | 241 238 22 6 | 2015-03-26 12 10 5
+  dates 2014-04-29=1 2015-03-02=3 2015-03-19=2 2015-03-26=12 2015-03-31=3 2015-04-10=1
+base no depth | 241 38 38 6 | 2015-03-26 15 23 5
+  dates 2014-04-29=2 2015-03-02=7 2015-03-19=5 2015-03-26=15 2015-03-31=6 2015-04-10=3
+strict yes spacing | 5 77 5 4 | 2015-03-26 2 3 3
+  dates 2014-04-29=1 2015-03-02=1 2015-03-19=1 2015-03-26=2
+strict yes depth | 5 5 5 4 | 2015-03-26 2 3 3
+  dates 2014-04-29=1 2015-03-02=1 2015-03-19=1 2015-03-26=2
+strict no spacing | 235 237 22 6 | 2015-03-26 12 10 5
+  dates 2014-04-29=1 2015-03-02=3 2015-03-19=2 2015-03-26=12 2015-03-31=3 2015-04-10=1
+strict no depth | 235 38 38 6 | 2015-03-26 15 23 5
+  dates 2014-04-29=2 2015-03-02=7 2015-03-19=5 2015-03-26=15 2015-03-31=6 2015-04-10=3
+primary meets 20 cues on 4 dates False
