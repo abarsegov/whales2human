@@ -1,0 +1,7 @@
+predictions ecbc457f1e577ce27bf59e1f589ebc96b85e365455e2f94f50e2d544437b746b
+all 2423 files 329 blocks 23 weight 1.0000000000
+observed 1898 files 316 blocks 23 weight 0.7315361519
+missing 525 files 256 blocks 20 weight 0.2684638481
+records with no observed depth at next minute 13
+changed all missing labels, predictions and slope identical
+measured-only scoring +15.72728729 +0.860908%
