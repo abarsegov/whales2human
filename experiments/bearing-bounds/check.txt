@@ -1,0 +1,2 @@
+32 toy graphs through seven edges: every edge permutation agrees.
+15 dates x 4 families: DP agrees on 60 set counts and 120 exact bounds.
