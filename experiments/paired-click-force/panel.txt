@@ -1,0 +1,19 @@
+0 sw14_119a sw14_119b scheduled 690 paired 301 median tolerance g 0.0347464
+  sw14_119a depth=173 extent=2 ok=369 wear/stay=146
+  sw14_119b depth=128 extent=33 fault=4 ok=379 wear/stay=146
+1 sw15_078a sw15_078c scheduled 727 paired 113 median tolerance g 0.0370030
+  sw15_078a depth=244 extent=2 fault=2 ok=343 wear/stay=136
+  sw15_078c depth=146 extent=456 ok=124 wear/stay=1
+2 sw15_090a sw15_090b scheduled 627 paired 266 median tolerance g 0.0347880
+  sw15_090a depth=220 extent=2 ok=335 wear/stay=70
+  sw15_090b depth=216 extent=27 ok=294 wear/stay=90
+3 sw15_091a sw15_091b scheduled 628 paired 243 median tolerance g 0.0400928
+  sw15_091a depth=182 extent=2 ok=320 skip=3 wear/stay=121
+  sw15_091b depth=79 extent=36 ok=307 wear/stay=206
+raw L, MSE order: history, recent, delayed. Gains relative to history
+0 MSE 0.22569301 0.22494287 0.22605847 gain % 0.33237 -0.16193
+1 MSE 0.17989575 0.17914964 0.18019718 gain % 0.41475 -0.16756
+2 MSE 0.19456111 0.19403592 0.19432861 gain % 0.26994 0.11950
+3 MSE 0.21246213 0.21320587 0.21221096 gain % -0.35006 0.11822
+overall MSE 0.20315300 0.20283357 0.20319881 gain % 0.15723 -0.02255
+All 8 inputs and 923 paired times checked. Both prediction solvers agree.
