@@ -1,0 +1,24 @@
+S19A to S01 by number absent:159 unique:3774
+S01 to S19A by number absent:4945 unique:3774
+9999 n 47 date-diff 0 count-diff 0 id-diff 0
+  focal/role1/name ('1.0', 1, 'UNID'):47
+  distinct tag/date/name 1 1 1
+  tags sw103a:47
+9999 date+count n 47 date-diff 0 count-diff 0 id-diff 0
+  focal/role1/name ('1.0', 1, 'UNID'):47
+  distinct tag/date/name 1 1 1
+  tags sw103a:47
+0 n 2405 date-diff 0 count-diff 23 id-diff 0
+  focal/role1/name ('0.0', 0, 'UNID'):87 ('0.0', 0, 'named'):2165 ('missing', 0, 'named'):153
+  distinct tag/date/name 22 14 16
+0 date+count n 2382 date-diff 0 count-diff 0 id-diff 0
+  focal/role1/name ('0.0', 0, 'UNID'):86 ('0.0', 0, 'named'):2143 ('missing', 0, 'named'):153
+  distinct tag/date/name 22 14 16
+other n 1322 date-diff 0 count-diff 4 id-diff 0
+  focal/role1/name ('1.0', 1, 'named'):1322
+  distinct tag/date/name 21 13 14
+other date+count n 1318 date-diff 0 count-diff 0 id-diff 0
+  focal/role1/name ('1.0', 1, 'named'):1318
+  distinct tag/date/name 21 13 14
+S01 zeros by unique release match ('S19A', 'absent'):2405 ('absent', 'S24G-nonzero'):146 ('absent', 'S24G-zero'):2331 ('absent', 'absent'):823
+S01 zeros by year 2005:64 2008:803 2009:114 2010:1768 2011:116 2012:426 2014:172 2015:1918 2016:324
