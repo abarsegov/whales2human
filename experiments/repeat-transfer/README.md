@@ -82,3 +82,7 @@ Compare with [controls](controls.txt), [reference](reference.txt), [analysis](an
 Credit Isojunno et al. and the field teams for [S148M](../../SOURCES.md#s148m-norwegian-minute-records), Wensveen et al. and 3S-2019-OPS for [S160W](../../SOURCES.md#s160w-norway-2019-paired-tags), Kvadsheim et al. for [S300F](../../SOURCES.md#s300f-norwegian-depth-plots), @sergey-nechaev for [the repairs](../buzz-marks/README.md) and @Waland2 for [the index](../buzz-key/reference.csv). Inputs remain external. We used existing decisions on the 257 filled minutes. We did not recheck the charts or raw sound.
 
 Only [pair 241](../../theories/failed/norway-pair-separation.md) has strong evidence of proximity. Wearer labels and minute clocks cannot establish sound emission, reception, exact arrival or attention. The animals might be responding independently to prey, dive phase or detection conditions. This comparison cannot establish a response to another whale or generalize to new pairs.
+
+## Follow-up on one-minute persistence
+
+[Matching all adjacent transitions, including both edges of each run](persistence.md), leaves 37% and 44% of the timing contrast in the two fits. Only two pairs remain positive. The recorded forecast gains are unchanged. The number of starts with a movable cue drops from 24 to 19.
