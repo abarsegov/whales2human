@@ -55,7 +55,7 @@ def panel(src):
         assert r["rec"]==R[i]
         gap = int((stamp(a)-stamp(b)).total_seconds())
         t = (r["m"]+1)*60
-        duration = length[R[1-i],(b,a)[1-i]]
+        duration = length[R[1-i],(a,b)[1-i]]
         if overlap(t,gap,i,duration,0)[1]:
             assert i == 1
             u = t-gap+51
