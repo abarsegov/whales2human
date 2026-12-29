@@ -52,7 +52,14 @@ def challenge(data, name=None):
             other, l, h = selection(altered, k)
             assert lo == l and hi == h and np.array_equal(v, other)
             fit2 = forecast(altered)
-            for original, modified in zip(outer, fit2):
+            # The fourth forecast takes C itself as input. Changing test C
+            # must leave the chosen axis, the baseline and p unchanged.
+            np.testing.assert_array_equal(outer[0][mask, :3], fit2[0][mask, :3])
+            np.testing.assert_array_equal(outer[1][mask], fit2[1][mask])
+            np.testing.assert_array_equal(outer[2][mask], fit2[2][mask])
+            # Overwriting outcomes alone must leave every forecast unchanged.
+            only_y = forecast((x, alt_y, c, *data[3:]))
+            for original, modified in zip(outer, only_y):
                 np.testing.assert_array_equal(original[mask], modified[mask])
         if v is None:
             if name:
