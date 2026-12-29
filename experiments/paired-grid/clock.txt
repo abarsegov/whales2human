@@ -1,0 +1,12 @@
+pair 2015-03-26 1784/1785 truth 1 definite fraction 0 point error fraction 38871/125000
+pair 2015-03-26 1917/1918 truth 1 definite fraction 11229/125000 point error fraction 113771/125000
+pair 2018-05-20 A6/b6 truth 1 definite fraction 54/125 point error fraction 71/125
+matched point and interval outcomes on 57 pair-phase cells
+omit n definite_every definite_some joint_every joint_some mean_definite mean_errors
+all 19 16 18 0 2 2065229/125000 111821/62500
+2015-03-19 17 14 16 0 2 1815229/125000 111821/62500
+2015-03-26 9 8 9 0 1 1054/125 71/125
+2015-03-31 18 15 17 0 2 1940229/125000 111821/62500
+2018-05-20 13 11 12 0 1 1386229/125000 76321/62500
+wrong definite on some phase event 0
+wrong definite on some phase lag-margin 0
