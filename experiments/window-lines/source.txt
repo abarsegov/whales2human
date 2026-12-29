@@ -1,0 +1,17 @@
+line 3228 workbook onsets [3255] key [3255]
+workbook count 23 S19A count 23
+max absolute mark mismatch (ms) 0.0
+catalog matches []
+dialogue 3132 start later ms 0.0 centered max ms 0.0 workbook (starts,whole parts) [(1, 0), (1, 0)]
+dialogue 3134 start later ms 647.9761 centered max ms 0.0 workbook (starts,whole parts) [(0, 0), (0, 0)]
+dialogue 3135 start later ms 647.938 centered max ms 0.0 workbook (starts,whole parts) [(0, 0), (0, 0)]
+line 3229 workbook onsets [3242] key [3242]
+workbook count 9 S19A count 9
+max absolute mark mismatch (ms) 0.0
+catalog matches [(8035, 9, 0.0)]
+dialogue 3133 start later ms -0.0 centered max ms 0.0 workbook (starts,whole parts) [(1, 1), (1, 1)]
+line 3230 workbook onsets [3243] key [3243]
+workbook count 10 S19A count 10
+max absolute mark mismatch (ms) 0.0
+catalog matches [(8036, 10, 0.0)]
+dialogue 3136 start later ms 0.0 centered max ms 0.0 workbook (starts,whole parts) [(1, 1), (1, 1)]
