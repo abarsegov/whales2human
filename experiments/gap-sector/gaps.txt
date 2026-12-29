@@ -1,0 +1,15 @@
+coda 617 broad / directional / strict gap remains 1 1 1
+coda 637 broad / directional / strict gap remains 0 1 1
+case 18: raw left 3.747507 s, right 1.261618 s, threshold 4.000000 s
+  placements erasing flag 481 of 481
+  minimum distance from 120 ms repeat boundary (s) 1.126618
+case 26: raw left 2.024695 s, right 3.428888 s, threshold 4.000000 s
+  placements erasing flag 481 of 481
+  minimum distance from 120 ms repeat boundary (s) 1.889695
+Reproduced all 40 gaps, 372 listing and proximity checks and all insert.csv decisions.
+Case-specific insertion subsets including empty: 333
+All hits remove: [2, 3, 8, 10, 12, 18, 19, 25, 26, 29, 30, 32, 33, 34]
+Directional only remove: [18, 26, 33]
+Strict remove: [18, 26]
+Minimum insertion count -> affected cases [(1, 14)]
+Cases where one more insertion could restore a gap []
