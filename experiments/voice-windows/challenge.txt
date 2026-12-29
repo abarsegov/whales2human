@@ -1,0 +1,16 @@
+Exact phase, endpoint and scheduling checks pass.
+other receiver streams 26 calls 159
+  width 30 fixed {'2015-04-01': 2} free pack {'2015-03-31': 2, '2015-04-01': 4}
+  % of phases by window count [(1, 6.048639), (2, 18.29872), (3, 56.02399), (4, 19.628651)]
+  endpoint offsets by count [(2, 5), (3, 4), (4, 4)]
+  % phases with date [('2015-03-31', 44.351695), ('2015-04-01', 100.0)]
+excluded suspect views streams 21 calls 113
+  width 30 fixed {'2015-03-31': 2} free pack {'2015-03-31': 2}
+  % of phases by window count [(0, 55.657417), (1, 18.125051), (2, 26.217533)]
+  endpoint offsets by count [(1, 2), (2, 3)]
+  % phases with date [('2015-03-31', 44.342583)]
+S08 at least four degrees streams 55 calls 222
+  width 30 fixed {} free pack {}
+  % of phases by window count [(0, 100.0)]
+  endpoint offsets by count [(0, 1)]
+  % phases with date []
