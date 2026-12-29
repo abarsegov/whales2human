@@ -1,0 +1,2 @@
+hidden 0 7166 probabilities and gain agree within 1e-7
+hidden 1 7166 probabilities and gain agree within 1e-7
