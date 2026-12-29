@@ -1,0 +1,10 @@
+schema rows 26165 columns 29 verified Start_UTC Tag_ID sfromtot depth_mean pitch_mean
+schema rows 37301 columns 182 verified datetime Deploy sfromtot audits aud_deploy
+unmatched [('after', 6), ('interior', 4)] roles [('control', 10)] elapsed hits [(0, 10)]
+mask SHA-256 c6409ed8e5415d0339bbb6dd19aecbb869164c3fe3263590e89adb11c3fb465b
+60 start complete 16 date/block (7, 7) losses [('control', 2)]
+60 end complete 17 date/block (7, 7) losses [('control', 4)]
+70 start complete 20 date/block (7, 7) losses [('control', 2)]
+70 end complete 20 date/block (7, 7) losses [('control', 4)]
+60 dates in both 7 in either 7
+70 dates in both 7 in either 7
