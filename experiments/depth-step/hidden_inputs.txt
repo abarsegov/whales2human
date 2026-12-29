@@ -1,0 +1,4 @@
+issued 3583 (470 files, 27 blocks), measured 2085 (334 files, 23 blocks)
+cold 748 measured 43
+H P saving absolute-low absolute-high 178.27046353 155.76724501 0.23652734 -41122.03567959 29412.60793528
+forecast hash f9557d315003e6393912002bc7160cb39bb55701bfde49fdb57c9b68bcaf38b0
