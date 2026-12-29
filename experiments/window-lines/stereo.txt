@@ -1,0 +1,9 @@
+original search replay matched
+control crops 150 forward reverse rotated 150 43 24
+496 gaps XZ stereo 8.011 6.56 6.073 shuffles >= 11 of 199 retained False
+697 S01 BY stereo 6.89 4.744 3.732 shuffles >= 1 of 199 retained False
+697 duration alternative 3899 near crop 2.293 3.077 2.548
+1305 gaps BY stereo 11.01 8.482 12.448 shuffles >= 77 of 199 retained False
+1305 duration alternative 119 near crop 4642.381 2.058 3.977
+1330 gaps BY stereo 8.621 6.95 9.663 shuffles >= 84 of 199 retained False
+1330 duration alternative 118 near crop None None None

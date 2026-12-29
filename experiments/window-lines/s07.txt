@@ -1,0 +1,20 @@
+verified 1501 files [((44100, 1), 368), ((44100, 2), 26), ((48000, 2), 846), ((96000, 2), 42), ((120000, 2), 219)]
+calibration durations within two samples 218 of 218
+near expected crop: eligible forward reversed rotated 150 150 30 18
+gaps XY long enough 1153 hits 38 39 39 candidate clips []
+gaps XZ long enough 157 hits 14 12 15 candidate clips [496]
+gaps BY long enough 1501 hits 56 58 62 candidate clips [1305, 1330]
+gaps BZ long enough 1138 hits 38 38 38 candidate clips []
+gaps CY long enough 2 hits 0 0 0 candidate clips []
+gaps CZ long enough 3 hits 0 0 0 candidate clips []
+single X long enough 1501 hits 111 112 109
+single Y long enough 1501 hits 191 198 194
+single Z long enough 1501 hits 174 170 178
+single B long enough 1501 hits 101 99 100
+single C long enough 1501 hits 85 88 87
+S01 XY long enough 425 hits 27 27 27 candidate clips []
+S01 XZ long enough 5 hits 0 0 0 candidate clips []
+S01 BY long enough 1395 hits 40 40 39 candidate clips [697]
+S01 BZ long enough 345 hits 26 26 26 candidate clips []
+S01 CY long enough 3 hits 0 0 0 candidate clips []
+S01 CZ long enough 28 hits 1 1 1 candidate clips []
