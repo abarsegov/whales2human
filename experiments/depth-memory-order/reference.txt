@@ -1,0 +1,5 @@
+strict 0 history 0 test 3439 current 21.2766774 worst 20.4075593 later gain 15.5349494 later n 1533
+strict 0 history 1 test 3439 current 0.0614979 worst 0.0447016 later gain 0.0024919 later n 1533
+strict 1 history 0 test 1096 current 30.8672435 worst 30.1545857 later gain 17.5496520 later n 435
+strict 1 history 1 test 1096 current 0.1926539 worst 0.1592353 later gain 0.0043928 later n 435
+All four source digests, season splits and 12 reference comparisons match.
