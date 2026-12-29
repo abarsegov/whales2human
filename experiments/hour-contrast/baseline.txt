@@ -1,0 +1,11 @@
+A development, test (targets, recordings, days) (698, 96, 18) (1551, 138, 26)
+coefficients C E 0.493159 0.275140
+C gain, 95%, leave-day extremes +19.4726 +4.3154 +34.7656 +14.2690 +22.8156
+E gain, 95%, leave-day extremes +12.4664 +5.4461 +19.0560 +10.7835 +13.7713
+C minus E gain, 95%, leave-day extremes +7.0062 -2.4985 +16.8316 +3.4855 +9.0443
+B development, test (targets, recordings, days) (698, 96, 18) (1551, 138, 26)
+coefficients C E 0.446831 0.249344
+C gain, 95%, leave-day extremes +15.4935 +1.5980 +28.5619 +11.3178 +18.0579
+E gain, 95%, leave-day extremes +11.0455 +4.1082 +17.9532 +9.5792 +11.9776
+C minus E gain, 95%, leave-day extremes +4.4480 -4.7312 +13.0422 +1.6867 +6.0934
+Published counts, coefficients, gains and day intervals match.
