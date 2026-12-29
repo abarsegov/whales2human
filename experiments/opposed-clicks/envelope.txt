@@ -1,0 +1,10 @@
+All counts directed, except column starting unique. 'fixed' uses one shift value applied to A in each direction.
+date B grid quality both nominal union intersection same_anchor unique(nom/union/inter/same) fixed_min_max
+2005-07-18 594 461 84 84 24 26 21 11 20/22/17/9 23 25
+  signature 93dc5aa3273f08bee23c0272fea15e044c83c04ed0a5abae57166c39e4c5d8d5
+2019-09-12 81 81 1 1 1 1 1 1 1/1/1/1 1 1
+  signature a0c86ea10d3d67828140bd14e27469e294512a607ba9203296508cf9751b6bd1
+  A B sw19_255b sw19_255c 34 34 1 1 1 1 1 1
+  A B sw19_255c sw19_255b 47 47 0 0 0 0 0 0
+2019-09-16 322 164 117 117 34 58 5 0 34/58/5/0 21 34
+  signature 4c33b316df5db5e084a8ecb939e1900689c1814d0f4edf15650d729431f38775
