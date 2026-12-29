@@ -27,6 +27,8 @@ We evaluated **all 16 distinct choices of history boundaries** for deadlines bet
 
 At 75 s no donor movement summary overlaps the recent mark window. The saving is +0.0581% on the eligible panel but **−0.3241%** when all three deadlines use the same 1,759 rows. The corresponding common-row savings at 0 and 15 s are −0.3032% and −0.3350%. Keeping only B history features and learning both rates from those features also gives −0.3231%. These rows still require two tags. A small timing difference cannot be read as evidence of a response.
 
+[Post hoc follow-up](transition.md) separates the roster change from the age and measurement columns at 18.8 s. The comparison on common rows stays negative.
+
 ## Limitations and replay
 
 This is a sensitivity test of a retrospective forecast. Availability of a completed label is assumed. Actual recording delay, signal propagation, shared prey, possible sonar during baseline, overlapping minutes, unavailable follow-up and the all-zero stroke column limit inference. There is no independent evidence that B received a particular buzz. Better data would include synchronized source and recipient tracks, annotation availability times and genuinely new encounters.
