@@ -11,8 +11,12 @@ def by_number(r):
     return int(r["codaNUM2018"])
 
 
+def tagdate(b):
+    return day(b["Date"].replace("מרץ", "03").replace("מאי", "05"))
+
+
 def same_date(a, b):
-    return day(a["Date"]) == day(b["Date"])
+    return day(a["Date"]) == tagdate(b)
 
 
 def same_count(a, b):
@@ -29,10 +33,10 @@ def show(label, rows):
           "count-diff", sum(not same_count(a,b) for a,b in rows),
           "id-diff", sum(a["IDN"] != b["IDN"] for a,b in rows))
     print("  focal/role1/name", census(Counter(
-        (str(int(float(b["Focal"]))), int(b["Whale"] == "1"),
+        (b["Focal"] or "missing", int(b["Whale"] == "1"),
          b["Name"] if b["Name"] in ("", "UNID") else "named")
         for _, b in rows)))
-    print("  distinct tag/date/name", *(len({b[k] for _, b in rows})
+    print("  distinct tag/date/name", *(len({tagdate(b) if k == "Date" else b[k] for _, b in rows})
                                         for k in ("Tag", "Date", "Name")))
     if "9999" in label:
         print("  tags", census(Counter(b["Tag"] for _, b in rows)))
