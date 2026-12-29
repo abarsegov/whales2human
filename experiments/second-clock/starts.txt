@@ -1,0 +1,13 @@
+tags | k anchors runner | later starts A B | links 0 -13 -7 -3 3 7 13
+sw078a sw078b abstain
+sw078a sw078c abstain
+sw078b sw078c 8 5 3 6 0 0 0 0 0 0 0 0
+sw090a sw090b abstain
+sw091a sw091b 64 21 10 6 6 6 0 0 0 0 0 0
+sw100a sw100b abstain
+sw106a sw106b abstain
+sw114a sw114b abstain
+sw119a sw119b 8 8 4 87 86 86 4 6 4 4 8 5
+sw133a sw133b abstain
+counts 92 4 6 4 4 8 5
+assignment sha256 0448078b74beae45d2234366a2e6ad5f9d0a1e86a5a6daa6b39826a81e5f90fd
