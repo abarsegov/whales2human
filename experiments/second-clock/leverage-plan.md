@@ -1,0 +1,9 @@
+# Concentration and clock checks after paired.txt
+
+29 December 2026 UTC. The first result missed its closeness threshold. These diagnostics cannot rescue it. March 19 had just ten pairs, and the other recorder forecast on April 1 did no better than the conditional shuffle.
+
+Recompute the same paired rows independently of paired.py using the checked raw reader, reference rows and register. Rebuild the training slope by pair differences within date (sum over i<j divided by date size) and compare all three R² values to paired.txt, within 1e−6. Check the permutation control by summing over ordered pairs. Tabulate on each date how many directed tag cells occur, how many rows have at least two distinct donor openings in their cell and how much of the equal-date cross-view minus same-view squared-error cost in log units each date contributes.
+
+With training fixed, omit one test link in turn, reweight each remaining date equally and give the full range of the same-view minus cross-view R² gap. Count how often that gap no longer exceeds .10 without recomputing the other gates. Repeat the range calculation for cross-view R² in the >2 ms subgroup alone, dropping an empty date if necessary. Give the test date and count-agreement class of the single deletion reducing the full gap most, with ties in table order. Recompute cross-view R² for the 4–10 subset under the original training. No new threshold or outcome.
+
+For the >2 ms discrepancies, check nClicks agreement and how often the first interval on one tag is within 2 ms inclusive of the second interval on the other, either direction. Compare with the same diagnostic for the remaining links. Identify neither a missing click nor the correct annotation from this coincidence. Record no source rows. Report if removing any one link changes the direction of the discrepancy-subset result.
