@@ -1,0 +1,73 @@
+Hits in order: immediate, reset 100 ms, learned offset, learned reset. Times in s.
+all
+  hindsight reset equal-date % 82.4242 max hits 13 chosen d,h and count 8 0 13
+  hindsight offset equal-date % 82.4242 max hits 13 chosen d,h and count 8 0 13
+  hold 2014-04-16 n 2 offset 0 reset d,h 8 0 hits 2 1 2 2
+  hold 2015-03-02 n 11 offset 0 reset d,h 8 0 hits 5 4 5 5
+  hold 2015-03-19 n 1 offset 0 reset d,h 8 0 hits 1 1 1 1
+  hold 2015-03-26 n 3 offset 0 reset d,h 8 0 hits 3 2 3 3
+  hold 2015-03-31 n 3 offset 0 reset d,h 8 0 hits 2 1 2 2
+  totals 13 9 13 13 equal-date % 82.4242 57.2727 82.4242 82.4242
+  vs immediate and offset: gained/lost [[0, 0], [0, 0]] winning dates [0, 0] pp 0.0000 0.0000 size False three dates False
+  missing-only +/- [0, 0] total delta bounds [(0, 0), (0, 0)]
+  omit 2014-04-16 refit pp 0.0000 0.0000
+  omit 2015-03-02 refit pp 0.0000 0.0000
+  omit 2015-03-19 refit pp 0.0000 0.0000
+  omit 2015-03-26 refit pp 0.0000 0.0000
+  omit 2015-03-31 refit pp 0.0000 0.0000
+pair19
+  hindsight reset equal-date % 73.3333 max hits 6 chosen d,h and count 8 0 6
+  hindsight offset equal-date % 73.3333 max hits 6 chosen d,h and count 8 0 6
+  hold 2015-03-02 n 5 offset 0 reset d,h 8 0 hits 1 0 1 1
+  hold 2015-03-26 n 3 offset 0 reset d,h 8 0 hits 3 2 3 3
+  hold 2015-03-31 n 2 offset 0 reset d,h 8 0 hits 2 1 2 2
+  totals 6 3 6 6 equal-date % 73.3333 38.8889 73.3333 73.3333
+  vs immediate and offset: gained/lost [[0, 0], [0, 0]] winning dates [0, 0] pp 0.0000 0.0000 size False three dates False
+  missing-only +/- [0, 0] total delta bounds [(0, 0), (0, 0)]
+  omission abstention, fewer than three dates left
+pair19 -> pair01 same held parameters
+  hold 2015-03-02 n 5 offset 0 reset d,h 8 0 hits 1 0 1 1
+  hold 2015-03-26 n 3 offset 0 reset d,h 8 0 hits 3 2 3 3
+  hold 2015-03-31 n 2 offset 0 reset d,h 8 0 hits 2 1 2 2
+  totals 6 3 6 6 equal-date % 73.3333 38.8889 73.3333 73.3333
+  vs immediate and offset: gained/lost [[0, 0], [0, 0]] winning dates [0, 0] pp 0.0000 0.0000 size False three dates False
+  missing-only +/- [0, 0] total delta bounds [(0, 0), (0, 0)]
+pair01
+  hindsight reset equal-date % 73.3333 max hits 6 chosen d,h and count 8 0 6
+  hindsight offset equal-date % 73.3333 max hits 6 chosen d,h and count 8 0 6
+  hold 2015-03-02 n 5 offset 0 reset d,h 8 0 hits 1 0 1 1
+  hold 2015-03-26 n 3 offset 0 reset d,h 8 0 hits 3 2 3 3
+  hold 2015-03-31 n 2 offset 0 reset d,h 8 0 hits 2 1 2 2
+  totals 6 3 6 6 equal-date % 73.3333 38.8889 73.3333 73.3333
+  vs immediate and offset: gained/lost [[0, 0], [0, 0]] winning dates [0, 0] pp 0.0000 0.0000 size False three dates False
+  missing-only +/- [0, 0] total delta bounds [(0, 0), (0, 0)]
+  omission abstention, fewer than three dates left
+strict19
+  hindsight reset equal-date % 73.3333 max hits 3 chosen d,h and count 8 0 3
+  hindsight offset equal-date % 73.3333 max hits 3 chosen d,h and count 8 0 3
+  hold 2015-03-02 n 5 offset 0 reset d,h 8 0 hits 1 0 1 1
+  hold 2015-03-26 n 1 offset 0 reset d,h 8 0 hits 1 1 1 1
+  hold 2015-03-31 n 1 offset 0 reset d,h 8 0 hits 1 1 1 1
+  totals 3 2 3 3 equal-date % 73.3333 66.6667 73.3333 73.3333
+  vs immediate and offset: gained/lost [[0, 0], [0, 0]] winning dates [0, 0] pp 0.0000 0.0000 size False three dates False
+  missing-only +/- [0, 0] total delta bounds [(0, 0), (0, 0)]
+  omission abstention, fewer than three dates left
+strict19 -> strict01 same held parameters
+  hold 2015-03-02 n 5 offset 0 reset d,h 8 0 hits 1 0 1 1
+  hold 2015-03-26 n 1 offset 0 reset d,h 8 0 hits 1 1 1 1
+  hold 2015-03-31 n 1 offset 0 reset d,h 8 0 hits 1 1 1 1
+  totals 3 2 3 3 equal-date % 73.3333 66.6667 73.3333 73.3333
+  vs immediate and offset: gained/lost [[0, 0], [0, 0]] winning dates [0, 0] pp 0.0000 0.0000 size False three dates False
+  missing-only +/- [0, 0] total delta bounds [(0, 0), (0, 0)]
+strict01
+  hindsight reset equal-date % 73.3333 max hits 3 chosen d,h and count 8 0 3
+  hindsight offset equal-date % 73.3333 max hits 3 chosen d,h and count 8 0 3
+  hold 2015-03-02 n 5 offset 0 reset d,h 8 0 hits 1 0 1 1
+  hold 2015-03-26 n 1 offset 0 reset d,h 8 0 hits 1 1 1 1
+  hold 2015-03-31 n 1 offset 0 reset d,h 8 0 hits 1 1 1 1
+  totals 3 2 3 3 equal-date % 73.3333 66.6667 73.3333 73.3333
+  vs immediate and offset: gained/lost [[0, 0], [0, 0]] winning dates [0, 0] pp 0.0000 0.0000 size False three dates False
+  missing-only +/- [0, 0] total delta bounds [(0, 0), (0, 0)]
+  omission abstention, fewer than three dates left
+Size, dates, deletions, common, strict: False False False False True pass False
+All observed grid comparisons, tie and prefix tests passed.
