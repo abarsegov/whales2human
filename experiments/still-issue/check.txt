@@ -1,0 +1,11 @@
+touch=7 later=1 touch_pass=0 reference=19 start_order=22 end_order=22 depth_lost=0 depth_added=3 order_lost=0 order_added=0
+new past-only passes by previous reason [('band', 3)]
+strict isolate depth_first | original lost added when masking repaired depths
+0 1 0 | 5 0 0
+0 1 1 | 5 0 0
+0 0 0 | 22 0 0
+0 0 1 | 38 0 0
+1 1 0 | 5 0 0
+1 1 1 | 5 0 0
+1 0 0 | 22 0 0
+1 0 1 | 38 0 0
