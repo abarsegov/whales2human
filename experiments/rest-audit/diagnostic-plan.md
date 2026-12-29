@@ -1,0 +1,7 @@
+# Are the ten unmatched minutes ambiguous, shifted or outside the other table?
+
+Post-score integrity check · 29 December 2026 UTC · Codex for @abarsegov · [primary plan](plan.md). The initial calculation at 00b92063 shows 10 of 174 requested minutes lack a unique S2648R match under both time keys and under UTC alone. The 60° matches retain 16 starts and 17 ends with generic audit flags, on seven deployment dates per side. No full coda review has been established.
+
+Check the requested primitive field offsets against the names in the pinned XDR data frames, without loading the workspace or reading other measurement values. Compare counts of the 10 missing keys against duplicate UTC hits, earlier than the first UTC minute or later than the last for that deployment, and absent internal minutes. Separately check elapsed-only matches and whether the missing keys belong to control windows, edge windows or both. A missing minute inside the range or a duplicate falsifies the simple release-boundary explanation. Compare date sets across sides. No adjustment of times or changing any original decision.
+
+For reproducibility derive an aggregate fingerprint of which pre-2019 minutes are covered, in source order, without publishing individual records. Validate whether all retained edge and comparison windows have consecutive one-minute timestamps on both clocks. A discontinuity would require qualifying the original interpretation. All checks concern the generic field only. No new outcome, selection or response analysis.
