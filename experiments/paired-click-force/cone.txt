@@ -1,0 +1,7 @@
+RMS brackets 0.031410759 0.220557979 g/s
+requested 0.038275324 0.190886564 g/s
+bins 1568 b from 0.49946198 to 4.29924255
+max A difference g, raw and radial log error, closure m/s and m 0 8.88e-16 0 2.42e-15 1.04e-13
+world 2 offset -0.001250782228 g, minimum difference with zero offset 0.001250782228 g
+speed <= 2.4516625 m/s, displacement <= 24.516625 m
+All checks passed.
