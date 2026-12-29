@@ -1,0 +1,18 @@
+historical length True distinct keys 4114 nonunique groups/rows 2 4
+unique special and zero to labelled [(('0', '6070/6068'), 146), (('5981/5978', '0'), 1), (('59871', '59871'), 4), (('59871?', '0'), 1), (('6070/6068', '6070/6068'), 14)]
+nonunique groups with one common label on both sides 1
+  group size 2 distinct labels 1 1 same multiset True agreements 2 2 all labelled True
+  group size 2 distinct labels 2 2 same multiset True agreements 0 2 all labelled True
+historical length False distinct keys 4114 nonunique groups/rows 2 4
+unique special and zero to labelled [(('0', '6070/6068'), 146), (('5981/5978', '0'), 1), (('59871', '59871'), 4), (('59871?', '0'), 1), (('6070/6068', '6070/6068'), 14)]
+nonunique groups with one common label on both sides 1
+  group size 2 distinct labels 1 1 same multiset True agreements 2 2 all labelled True
+  group size 2 distinct labels 2 2 same multiset True agreements 0 2 all labelled True
+S4 typed profile Antigone ['59871']
+S4 typed profile Jocasta ['5987']
+S4 typed profile Laius ['5981']
+S4 typed profile Sophocles ['5979']
+S4 typed profile Oedipus ['5978']
+without number 2014-16 9999 [('agree', 47)]
+without number 2014-16 0 [('absent', 34), ('agree', 2296), ('ambiguous', 84)]
+without number 2014-16 other [('absent', 10), ('agree', 1244), ('ambiguous', 74)]
