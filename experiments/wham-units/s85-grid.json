@@ -1,0 +1,34 @@
+{
+  "files": {
+    "s80_source.py": "51ef75e806556eea926d500ff01d1562ee13e3fe3bcaf7c8501e556f8784e5da",
+    "s59_source.py": "dccb3bfafc10e0ba274e14d71f7258a2d82c3e1fe33ca09815dc4112d90d0c95",
+    "s85-plan.md": "d0bf02c8045d297ead079995f2e826f331e788316b53e9f6482861d94adcc7d0",
+    "s85_grid.py": "b3cd9f58f205a054da2223115b632b47b550efafd1aadeebb0f5fbff793dcc30"
+  },
+  "counts": {
+    "recordings": 48,
+    "events": 1440,
+    "directEqual": 48,
+    "rmsEqual": 48,
+    "sharpDistinct": 48
+  },
+  "distinct": [
+    [
+      2,
+      24
+    ]
+  ],
+  "grid": {
+    "amplitude": 0.5770294298932793,
+    "upperRelative": 1.0367488367804668e-23,
+    "halfSpacingBelowOne": 5.551115123125783e-17,
+    "minimumExactSlope": 17.31088289679838
+  },
+  "probe": {
+    "radius": 0.0009765625,
+    "witnessGap": 0.19861687502083064,
+    "slopeCap": 464.0746029716052,
+    "guaranteedMaxGap": 0.12383157542882112
+  },
+  "numpy": "2.2.6"
+}
