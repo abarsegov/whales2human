@@ -1,0 +1,16 @@
+tag pair | assigned listed reference in window
+sw078b sw078c 0 0 0
+sw091a sw091b 6 6 6
+sw119a sw119b 86 86 86
+dates 2 max shifted 8
+placed=92 matched=92 reference=92 roles=48 invalid=0 timely=44
+sample n dates | R2 F O shuffled-O | MAE s constant F O | O within .100s
+all 44 2 0.862026 0.860675 0.598258 0.307978 0.072680 0.074090 0.855263
+2014-04-29 38 1 0.752391 0.751178 -0.210359 0.248977 0.067119 0.069118 0.710526
+omit-2014-04-29 6 1 0.903207 0.901805 0.901990 0.366979 0.078240 0.079062 1.000000
+2015-04-01 6 1 0.903207 0.901805 0.901990 0.366979 0.078240 0.079062 1.000000
+omit-2015-04-01 38 1 0.752391 0.751178 -0.210359 0.248977 0.067119 0.069118 0.710526
+held groups 1 directed cells 4 support False
+unflagged 44 2 0.862026 0.860675 0.598258 0.307978 0.072680 0.074090 0.855263
+outside-list no rows
+match gate False transfer gate False
