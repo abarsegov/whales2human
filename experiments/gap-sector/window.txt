@@ -1,0 +1,27 @@
+Time-domain check: 34 stages and metric vectors agree within 1e-5
+offset samples -8 -7 -6 -5 -4 -3 -2 -1 0 1 2 3 4 5 6 7 8
+visible passes 267 272 273 276 278 278 279 283 285 284 278 272 267 255 246 235 224
+  fails at one or both adjacent samples 3
+  offset -8 first failures and pass residual=0 correlation=0 length=0 frequency=4 angle=14 pass=267
+  offset 8 first failures and pass residual=19 correlation=6 length=3 frequency=2 angle=31 pass=224
+  passes only at -8 / only at +8 / both / neither 58 15 209 3
+  day N failures at -8 and +8, full-sample excess loss at +8 omitting this date (pp)
+  20191028 17 0 1 +15.6716
+  20191029 7 0 2 +14.7482
+  20191030 40 1 5 +15.9184
+  20191031 11 6 2 +17.1533
+  20191101 33 7 10 +15.8730
+  20191102 85 2 18 +13.5000
+  20191104 6 0 2 +14.6953
+  20191105 43 2 8 +15.2893
+  20191106 26 0 8 +13.5135
+  20191111 17 0 5 +14.1791
+  overall excess loss at +8 (pp) +15.0877
+gap passes 3 3 3 3 3 4 4 4 4 2 2 0 0 0 0 0 0
+  fails at one or both adjacent samples 2
+  offset -8 first failures and pass residual=0 correlation=0 length=0 frequency=0 angle=1 pass=3
+  offset 8 first failures and pass residual=4 correlation=0 length=0 frequency=0 angle=0 pass=0
+  case 18 closest failing offsets -4 angle / +1 residual
+  case 24 closest failing offsets none / +3 angle
+  case 26 closest failing offsets none / +1 correlation
+  case 33 closest failing offsets none / +3 residual
