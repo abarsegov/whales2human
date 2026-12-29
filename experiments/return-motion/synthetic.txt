@@ -1,0 +1,7 @@
+opposed noiseless direct gain% -46.695512
+certificate parallel 1.00000000 1.00000000
+certificate opposed 0.00000000 0.00000000
+strength gain_pct_05_50_95 >=1% also_four also_baselines oracle_can oracle_cannot unresolved max_steps
+0 -1.04751 -0.48296 0.43992 0 0 0 28 72 0 1486
+1 12.26893 17.46852 22.64060 100 100 75 100 0 0 63
+2 40.79940 46.08494 50.33413 100 100 100 100 0 0 58
