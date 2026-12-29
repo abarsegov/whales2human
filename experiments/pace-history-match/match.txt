@@ -1,0 +1,18 @@
+source directions starts files encounters 68 53 40 13 support ok
+source Y contrast +0.04081181
+matched B and X directions starts files encounters 28 22 18 9 support limited
+  B actual control gap mean-absolute-imbalance -0.62623152 -0.62861908 +0.00238756 +0.00817174
+  X actual control gap mean-absolute-imbalance -0.02966265 -0.03160666 +0.00194400 +0.00968956
+  Y actual control gap mean-absolute-imbalance +0.02195006 +0.00321764 +0.01873241 +0.09633169
+  outer actual control gap mean-absolute-imbalance -0.00771259 -0.02838901 +0.02067642 +0.09615290
+chosen controls/unique inventory moves 84 84
+B only on common roster directions starts files encounters 28 22 18 9 support limited
+  B actual control gap mean-absolute-imbalance -0.62623152 -0.62694514 +0.00071362 +0.00275246
+  X actual control gap mean-absolute-imbalance -0.02966265 -0.02284355 -0.00681910 +0.07590738
+  Y actual control gap mean-absolute-imbalance +0.02195006 -0.02918844 +0.05113849 +0.10430455
+  outer actual control gap mean-absolute-imbalance -0.00771259 -0.05203199 +0.04431939 +0.08789639
+B and X on common roster +0.01873241
+primary starts Y gaps: published clean BX +0.03037308 +0.02912366 +0.01873241
+at least half attenuation vs positive clean gap False
+B only available directions starts files encounters 48 37 28 11 support ok
+B only available Y gap +0.05008628
