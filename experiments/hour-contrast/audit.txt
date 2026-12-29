@@ -1,0 +1,7 @@
+intact A 698 all four gains and the day coefficient match within 1e-7
+intact B 698 all four gains and the day coefficient match within 1e-7
+bleAMAR38420190208 A 694 all four gains and the day coefficient match within 1e-7
+bleAMAR38420190208 B 694 all four gains and the day coefficient match within 1e-7
+bleAMAR38420190616 A 694 all four gains and the day coefficient match within 1e-7
+bleAMAR38420190616 B 694 all four gains and the day coefficient match within 1e-7
+All three original inputs are unchanged.
