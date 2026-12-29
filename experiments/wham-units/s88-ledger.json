@@ -1,0 +1,10 @@
+{
+  "lock": "3268d6f095c9cd5329ff8886a70b217bebdc84178d85c73c37f6b41ce4ef9051",
+  "truth": "1d4442bdf70182e8e6b001cf144a458023f07746e9d8ce31507587676b1372e6",
+  "files": {
+    "s88-draws.csv": "221ad8af3a03fed48cf88d01f154e2d5075ecf010eaa39d5f0d8fc6d94e72946",
+    "s88-components.csv": "a80a041ef5de555ba3bb401dab9f18b44b3acabddb3b3dcab5a13f81b070f62c",
+    "s88-summary.csv": "8284b22ca810fe83488d0511193bdaa020a16404e089ca3fbd322e6b5987114f",
+    "s88-decisions.json": "1bbd38d99afed0d42ecde00f9274568d738f672cb9a3c9551784d049a10e8219"
+  }
+}

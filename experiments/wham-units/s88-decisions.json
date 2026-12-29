@@ -1,0 +1,512 @@
+{
+  "calibration": true,
+  "primary": true,
+  "overlap": 24,
+  "shared": true,
+  "arms": {
+    "H": {
+      "controls": true,
+      "singleControls": true,
+      "complete": 24,
+      "noise": 0,
+      "cases": {
+        "Total": {
+          "n": 24,
+          "lower": 0.8826538438450512,
+          "passed": true
+        },
+        "FixedB": {
+          "n": 24,
+          "lower": 0.8826538438450512,
+          "passed": true
+        },
+        "FixedP": {
+          "n": 24,
+          "lower": 0.8826538438450512,
+          "passed": true
+        },
+        "TimeB": {
+          "n": 24,
+          "lower": 0.8826538438450512,
+          "passed": true
+        },
+        "TimeP": {
+          "n": 24,
+          "lower": 0.8826538438450512,
+          "passed": true
+        },
+        "Cross": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        },
+        "CrossFixed": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        },
+        "NullTotal": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        },
+        "NullFixed": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        },
+        "NullTime": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        }
+      },
+      "single": false,
+      "donors": 24,
+      "consistent": true,
+      "cross": 0,
+      "robust": false,
+      "medians": {
+        "edited": {
+          "F": 50.578759523864676,
+          "T": 6.049412323127626,
+          "ratio": 0.9858165636230909,
+          "interaction": 0.06356133331249868,
+          "cross": -0.011309362780964533,
+          "total": 50.71493155272542
+        },
+        "anchor": {
+          "F": 2.829352714385947,
+          "T": 0.19327492599386625,
+          "ratio": 0.9954593308577468,
+          "interaction": 0.002091201855758084,
+          "cross": -0.0029161959022057688,
+          "total": 2.8366531977889937
+        }
+      },
+      "ratiosDefined": 24,
+      "minRatioMedian": 0.9732780931077911,
+      "magnitude": 24
+    },
+    "D": {
+      "controls": true,
+      "singleControls": true,
+      "complete": 24,
+      "noise": 0,
+      "cases": {
+        "Total": {
+          "n": 24,
+          "lower": 0.8826538438450512,
+          "passed": true
+        },
+        "FixedB": {
+          "n": 24,
+          "lower": 0.8826538438450512,
+          "passed": true
+        },
+        "FixedP": {
+          "n": 24,
+          "lower": 0.8826538438450512,
+          "passed": true
+        },
+        "TimeB": {
+          "n": 24,
+          "lower": 0.8826538438450512,
+          "passed": true
+        },
+        "TimeP": {
+          "n": 23,
+          "lower": 0.8171075302443537,
+          "passed": true
+        },
+        "Cross": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        },
+        "CrossFixed": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        },
+        "NullTotal": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        },
+        "NullFixed": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        },
+        "NullTime": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        }
+      },
+      "single": false,
+      "donors": 24,
+      "consistent": true,
+      "cross": 0,
+      "robust": false,
+      "medians": {
+        "edited": {
+          "F": 8.581654465558298,
+          "T": 0.8758850495938308,
+          "ratio": 0.9892481274093077,
+          "interaction": 0.0648208361801895,
+          "cross": -0.007204551084327375,
+          "total": 8.588089796991781
+        },
+        "anchor": {
+          "F": 0.0,
+          "T": 0.0280213937784251,
+          "ratio": 0.0,
+          "interaction": 0.0,
+          "cross": 0.0,
+          "total": 0.029204010718629426
+        }
+      },
+      "ratiosDefined": 24,
+      "minRatioMedian": 0.9814126751159193,
+      "magnitude": 24
+    },
+    "J": {
+      "controls": true,
+      "singleControls": true,
+      "complete": 24,
+      "noise": 0,
+      "cases": {
+        "Total": {
+          "n": 24,
+          "lower": 0.8826538438450512,
+          "passed": true
+        },
+        "FixedB": {
+          "n": 24,
+          "lower": 0.8826538438450512,
+          "passed": true
+        },
+        "FixedP": {
+          "n": 24,
+          "lower": 0.8826538438450512,
+          "passed": true
+        },
+        "TimeB": {
+          "n": 1,
+          "lower": 0.0021349383697015444,
+          "passed": false
+        },
+        "TimeP": {
+          "n": 1,
+          "lower": 0.0021349383697015444,
+          "passed": false
+        },
+        "Cross": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        },
+        "CrossFixed": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        },
+        "NullTotal": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        },
+        "NullFixed": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        },
+        "NullTime": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        }
+      },
+      "single": false,
+      "donors": 24,
+      "consistent": true,
+      "cross": 0,
+      "robust": false,
+      "medians": {
+        "edited": {
+          "F": 52.66608594349566,
+          "T": 0.32897653607651034,
+          "ratio": 0.9999602780536322,
+          "interaction": 0.0032872136752510684,
+          "cross": -1.3630132774411637e-05,
+          "total": 52.666040974634285
+        },
+        "anchor": {
+          "F": 2.851283084939052,
+          "T": 0.0,
+          "ratio": 1.0,
+          "interaction": 0.0,
+          "cross": 0.0,
+          "total": 2.851283084939052
+        }
+      },
+      "ratiosDefined": 24,
+      "minRatioMedian": 0.9999386910006461,
+      "magnitude": 24
+    },
+    "K": {
+      "controls": true,
+      "singleControls": true,
+      "complete": 24,
+      "noise": 0,
+      "cases": {
+        "Total": {
+          "n": 24,
+          "lower": 0.8826538438450512,
+          "passed": true
+        },
+        "FixedB": {
+          "n": 24,
+          "lower": 0.8826538438450512,
+          "passed": true
+        },
+        "FixedP": {
+          "n": 24,
+          "lower": 0.8826538438450512,
+          "passed": true
+        },
+        "TimeB": {
+          "n": 1,
+          "lower": 0.0021349383697015444,
+          "passed": false
+        },
+        "TimeP": {
+          "n": 1,
+          "lower": 0.0021349383697015444,
+          "passed": false
+        },
+        "Cross": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        },
+        "CrossFixed": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        },
+        "NullTotal": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        },
+        "NullFixed": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        },
+        "NullTime": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        }
+      },
+      "single": false,
+      "donors": 24,
+      "consistent": true,
+      "cross": 0,
+      "robust": false,
+      "medians": {
+        "edited": {
+          "F": 8.881120506675444,
+          "T": 0.04850164942389761,
+          "ratio": 0.9999712770939363,
+          "interaction": 0.0032987890817172414,
+          "cross": -1.976932288758193e-05,
+          "total": 8.881659355340162
+        },
+        "anchor": {
+          "F": 0.0,
+          "T": 0.0,
+          "ratio": 1.0,
+          "interaction": 0.0,
+          "cross": 0.0,
+          "total": 0.0
+        }
+      },
+      "ratiosDefined": 24,
+      "minRatioMedian": 0.9999561706588551,
+      "magnitude": 24
+    },
+    "U": {
+      "controls": true,
+      "singleControls": true,
+      "complete": 24,
+      "noise": 0,
+      "cases": {
+        "Total": {
+          "n": 24,
+          "lower": 0.8826538438450512,
+          "passed": true
+        },
+        "FixedB": {
+          "n": 24,
+          "lower": 0.8826538438450512,
+          "passed": true
+        },
+        "FixedP": {
+          "n": 24,
+          "lower": 0.8826538438450512,
+          "passed": true
+        },
+        "TimeB": {
+          "n": 1,
+          "lower": 0.0021349383697015444,
+          "passed": false
+        },
+        "TimeP": {
+          "n": 1,
+          "lower": 0.0021349383697015444,
+          "passed": false
+        },
+        "Cross": {
+          "n": 24,
+          "lower": 0.8826538438450512,
+          "passed": true
+        },
+        "CrossFixed": {
+          "n": 24,
+          "lower": 0.8826538438450512,
+          "passed": true
+        },
+        "NullTotal": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        },
+        "NullFixed": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        },
+        "NullTime": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        }
+      },
+      "single": true,
+      "donors": 24,
+      "consistent": true,
+      "cross": 24,
+      "robust": true,
+      "medians": {
+        "edited": {
+          "F": 31.16143900358285,
+          "T": 0.016072198374746348,
+          "ratio": 0.9999997327344576,
+          "interaction": 1.331845511986145e-05,
+          "cross": 1.192933340849032e-08,
+          "total": 31.16771998333615
+        },
+        "anchor": {
+          "F": 0.0,
+          "T": 0.0,
+          "ratio": null,
+          "interaction": null,
+          "cross": null,
+          "total": 0.0
+        }
+      },
+      "ratiosDefined": 24,
+      "minRatioMedian": 0.9999994691520283,
+      "magnitude": 24
+    },
+    "L": {
+      "controls": true,
+      "singleControls": true,
+      "complete": 24,
+      "noise": 0,
+      "cases": {
+        "Total": {
+          "n": 24,
+          "lower": 0.8826538438450512,
+          "passed": true
+        },
+        "FixedB": {
+          "n": 24,
+          "lower": 0.8826538438450512,
+          "passed": true
+        },
+        "FixedP": {
+          "n": 24,
+          "lower": 0.8826538438450512,
+          "passed": true
+        },
+        "TimeB": {
+          "n": 1,
+          "lower": 0.0021349383697015444,
+          "passed": false
+        },
+        "TimeP": {
+          "n": 1,
+          "lower": 0.0021349383697015444,
+          "passed": false
+        },
+        "Cross": {
+          "n": 24,
+          "lower": 0.8826538438450512,
+          "passed": true
+        },
+        "CrossFixed": {
+          "n": 24,
+          "lower": 0.8826538438450512,
+          "passed": true
+        },
+        "NullTotal": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        },
+        "NullFixed": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        },
+        "NullTime": {
+          "n": 0,
+          "lower": 0.0,
+          "passed": false
+        }
+      },
+      "single": false,
+      "donors": 24,
+      "consistent": true,
+      "cross": 24,
+      "robust": true,
+      "medians": {
+        "edited": {
+          "F": 0.606469451359911,
+          "T": 0.011858209922714042,
+          "ratio": 0.9995608547700003,
+          "interaction": 0.00020016351253607684,
+          "cross": 0.0009405292239551527,
+          "total": 0.6079119306518879
+        },
+        "anchor": {
+          "F": 0.0,
+          "T": 0.0,
+          "ratio": null,
+          "interaction": null,
+          "cross": null,
+          "total": 0.0
+        }
+      },
+      "ratiosDefined": 24,
+      "minRatioMedian": 0.9991548895162339,
+      "magnitude": 24
+    }
+  }
+}
