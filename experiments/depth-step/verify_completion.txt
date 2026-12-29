@@ -1,0 +1,7 @@
+fl36-recount: synthetic root, constraint, grouping and fit checks passed
+free -0.0240873286 +0.0353864841 verified
+file -0.0191139613 +0.0304131168 verified
+global -0.0030392790 +0.0143384346 verified
+nonnegative -0.0240312508 +0.0353827784 verified
+equal -0.0181049647 +0.0278575743 verified
+verified 2423 forecast pairs and 23 omissions at 1e-8
