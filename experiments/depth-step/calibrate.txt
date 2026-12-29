@@ -1,0 +1,6 @@
+split 0 1007 402 133 19 13 870e424edc44f0f66dab77bf199a7c9aa94ab33f08f8f24f6ea2d67958d6b03a
+split 1 1898 834 316 35 23 c56cb00af17ed47fc9be2f7cc729bed9e351d93d4bb1ac90ff87a3f7b35caaf5
+A residual SD train and RMS test 174.611120 168.001534
+noiseless coefficient 0.1000000000
+coefficient 0.0 S median 2.5 97.5 -0.075090% -1.937617% +0.562255% above gate with positive slope 0 / 500
+coefficient 0.1 S median 2.5 97.5 +12.306249% +7.040632% +16.725775% above gate with positive slope 498 / 500
