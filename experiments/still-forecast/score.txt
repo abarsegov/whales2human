@@ -1,0 +1,21 @@
+date n | zero base full MAE in m
+2014-04-29 5 | 1.936653 1.284350 1.394427
+2015-03-02 8 | 3.939262 4.246999 3.296428
+2015-03-19 7 | 3.283554 2.638589 2.593833
+2015-03-26 23 | 2.505127 2.169786 2.140863
+2015-03-31 9 | 1.804296 1.184960 1.130399
+2015-04-10 5 | 1.841049 1.679019 1.636528
+equal-date 57 | 2.551657 2.200617 2.032080
+gain 0.07658638
+omit block 2014-04-24 n left 52 gain 0.04090142
+omit block 2014-04-29 n left 52 gain 0.05259950
+omit block 2015-03-02 n left 49 gain 0.00784182
+omit block 2015-03-19 n left 18 gain -0.05380016
+clean histories 54 gain 0.03653747
+rotation median, maximum, rank fraction -0.031428 0.049862 0.005000
+out-of-component predictions matched augmented least squares
+observed inconclusive
+simulations conditional on observations. Wilson 95% Monte Carlo intervals
+null pass 0/100 [0.000,0.037] fail 44/100 [0.347,0.538] inconclusive 56/100 [0.462,0.653]
+added 3 m pass 5/100 [0.022,0.112] fail 27/100 [0.193,0.364] inconclusive 68/100 [0.583,0.763]
+gain >= .05 before other gates, out of 100 21 63
