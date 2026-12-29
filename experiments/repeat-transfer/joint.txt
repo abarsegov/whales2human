@@ -1,0 +1,23 @@
+early training {'199': 361, '182': 49, '186': 84} total 494
+filled minutes [('244a', 140), ('255b', 117)]
+test minutes 392 starts 60 keys cab85a0f1ffbef5c60f4f590ec3af4a5283105777df430b2f1badd8386cba58f
+controls {'runs': 113, 'mixed': 52, 'changed': 204, 'rejected': 46, 'movable starts': 24}
+241 distinct independent / joint 1348730880000 1348730880000 fraction 1.000000000
+  varying runs 22 components 22 largest 8 max row choices 8 movable returns 13 B histories 0 full replays 3 max altered sides 2
+  early G, moved, D, separate D -0.000282398 0.001044396 -0.001326794 -0.001326794
+  2019 G, moved, D, separate D -0.004719075 -0.003426156 -0.001292919 -0.001292919
+245 distinct independent / joint 3240 3240 fraction 1.000000000
+  varying runs 7 components 7 largest 9 max row choices 9 movable returns 5 B histories 0 full replays 3 max altered sides 2
+  early G, moved, D, separate D 0.005058486 -0.001039728 0.006098214 0.006098214
+  2019 G, moved, D, separate D 0.003255968 -0.002275492 0.005531461 0.005531461
+255 distinct independent / joint 367416000 367416000 fraction 1.000000000
+  varying runs 11 components 11 largest 10 max row choices 10 movable returns 5 B histories 0 full replays 3 max altered sides 2
+  early G, moved, D, separate D 0.004197481 0.000415084 0.003782397 0.003782397
+  2019 G, moved, D, separate D 0.000338355 -0.003380658 0.003719013 0.003719013
+259 distinct independent / joint 3 3 fraction 1.000000000
+  varying runs 1 components 1 largest 3 max row choices 3 movable returns 1 B histories 0 full replays 2 max altered sides 1
+  early G, moved, D, separate D 0.044367354 0.040042228 0.004325127 0.004325127
+  2019 G, moved, D, separate D 0.021755266 0.016783034 0.004972232 0.004972232
+total independent 4816700364659097600000000 joint 4816700364659097600000000 retained 1.000000000 movable returns 24
+early mean 0.003219736 D omitting each 0.004735246 0.002260243 0.003032182 0.002851272 passes True
+2019 mean 0.003232447 D omitting each 0.004740902 0.002466109 0.003070258 0.002652518 passes True
