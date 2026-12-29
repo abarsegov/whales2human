@@ -1,0 +1,13 @@
+verified 72b11eed24a749b91aa6f5bf2cf1fbfd6a1a18118c57215a18b3b3ea4113f6a4 exact decisions 19
+abstain 1784/1785 1917/1918 A6/b6 errors 1917/1918 A6/b6
+events omit all n 19 definite 16 point errors 2
+events omit 2015-03-19 n 17 definite 14 point errors 2
+events omit 2015-03-26 n 9 definite 8 point errors 1
+events omit 2015-03-31 n 18 definite 15 point errors 2
+events omit 2018-05-20 n 13 definite 11 point errors 1
+abstain 1784/1785 1917/1918 errors 1917/1918
+lag-margin omit all n 19 definite 17 point errors 1
+lag-margin omit 2015-03-19 n 17 definite 15 point errors 1
+lag-margin omit 2015-03-26 n 9 definite 9 point errors 0
+lag-margin omit 2015-03-31 n 18 definite 16 point errors 1
+lag-margin omit 2018-05-20 n 13 definite 11 point errors 1
