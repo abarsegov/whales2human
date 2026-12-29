@@ -1,0 +1,6 @@
+# Follow-up after issue.txt, before inspecting the seven windows
+
+Two implementation checks. Neither changes the primary rule, threshold or verdict.
+
+1. Seven of the 2,319 candidates after the tag-off cutoff have a past interval near a listed pressure fault. The loader bridges faults using a point on each side. Identify actual index overlap for every depth sample requested at issuance, using the exact rounded one-second padding of tools/s06.py. Count candidates where any such repair would need a source index later than t0. As a deliberately stronger check, make any candidate touching any repaired past sample fail the depth screen. Keep these rows for prior isolation and for spacing where spacing precedes depth. Compare selected row sets in all eight cells to the original, with counts for any additions or losses. This cannot validate upstream signal processing.
+2. The no-isolation diagnostic changed from 19 to 22 under two changes together. On the same candidates, space in reference start order with the past-only depth screen, then compare with completion order. Report both changes as set differences. For the first contrast only, identify which reference exclusion category applied to added rows. Use the existing reference coverage and band categories, never a depth outcome. No choice between rules based on this check.
