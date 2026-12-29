@@ -1,0 +1,3 @@
+T3063 verified two Parquets, six shared tables and 26 day rows across versions
+files 318 346 windows candidates384 candidates705 pairs confirmed +20 -20
+570 228 240 145 143 0 0
