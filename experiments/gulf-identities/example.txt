@@ -1,0 +1,8 @@
+parent matched: 540/137/22 then 257/64/5, nearest 30.41%, worst 7.11%, cycled 10.50%
+26 sets 192 separate worst removes [15, 16, 17, 21, 23]
+30 sets 148 separate worst removes [20, 21, 23, 24, 27, 28]
+shared [21, 23] forbidden in union [(20, 26), (26, 28)]
+pair 20 26 300 0.065 0.00 0.188
+pair 26 28 840 0.071 0.00 0.139
+18224 of 28416 tuples feasible
+separate 0.0040688034 joint 0.0038857002
