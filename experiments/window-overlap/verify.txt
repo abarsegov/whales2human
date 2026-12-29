@@ -1,0 +1,3 @@
+Synthetic overlaps, equality and 121 small examples passed
+No endpoint contact. All tag matches pass the date check.
+Exact slope integral and inclusive coverage sweep agree in 9 comparisons
