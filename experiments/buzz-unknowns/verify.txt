@@ -1,0 +1,7 @@
+Matched rows including exclusions and RC milliseconds 2663
+Matched connected components 16 deployments 18
+all strict 16 components checked with omissions
+all relaxed 16 components checked with omissions
+paired-tag list strict 2 components checked with omissions
+paired-tag list relaxed 2 components checked with omissions
+Exact summaries and dynamic programs matched 40
