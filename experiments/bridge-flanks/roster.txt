@@ -1,0 +1,4 @@
+raw starts 2829 blocks 216 joins 54 March 32 by date 46 1 95 1266 182 427 329 119 44 47 134 45 52 42
+gap starts 2851 blocks 216 joins 54 March 32 by date 48 1 95 1278 185 432 329 119 44 47 134 45 52 42
+lookup starts 2851 blocks 216 joins 54 March 32 by date 48 1 95 1278 185 432 329 119 44 47 134 45 52 42
+Two repaired signatures agree. All 32 endpoint pairs agree across lists.
