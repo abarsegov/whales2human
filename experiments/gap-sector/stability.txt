@@ -1,0 +1,70 @@
+Verified FLAC files 35 without probes 1
+Matched centres, peaks and detection stages 1116
+Matched direction stages 372
+Maximum absolute discrepancy (RMS, correlation, norm, kHz, angle) 5e-09 5e-09 5e-09 5e-09 5e-09
+visible probes, hits, hits passing direction 307 297 285
+gap probes, hits, hits passing direction 65 56 4
+Counts refer to probes unless specified. Visible = earlier positive check.
+visible searched / original hits / hits passing nominal fit 307 297 285
+  among nominal: close / all steered-centre windows / all free-centre windows / joint 267 209 200 186
+  joint without hit screen / with screen / unique original peaks / cases 186 186 186 32
+  20191028 14/17 retention without date 0.6418
+  20191029 5/7 retention without date 0.6511
+  20191030 31/40 retention without date 0.6327
+  20191031 3/11 retention without date 0.6679
+  20191101 18/33 retention without date 0.6667
+  20191102 58/85 retention without date 0.6400
+  20191104 2/6 retention without date 0.6595
+  20191105 31/43 retention without date 0.6405
+  20191106 14/26 retention without date 0.6641
+  20191111 10/17 retention without date 0.6567
+  visible retention 0.6526 passes 80% False
+gap searched / original hits / hits passing nominal fit 65 56 4
+  among nominal: close / all steered-centre windows / all free-centre windows / joint 3 0 0 0
+  joint without hit screen / with screen / unique original peaks / cases 0 0 0 0
+  20191028 0/0 retention without date 0.0000
+  20191030 0/0 retention without date 0.0000
+  20191031 0/0 retention without date 0.0000
+  20191101 0/1 retention without date 0.0000
+  20191102 0/2 retention without date 0.0000
+  20191104 0/0 retention without date 0.0000
+  20191105 0/1 retention without date 0.0000
+  20191106 0/0 retention without date 0.0000
+early searched / original hits / hits passing nominal fit 65 4 0
+  among nominal: close / all steered-centre windows / all free-centre windows / joint 0 0 0 0
+  joint without hit screen / with screen / unique original peaks / cases 0 0 0 0
+  20191028 0/0 retention without date NA
+  20191030 0/0 retention without date NA
+  20191031 0/0 retention without date NA
+  20191101 0/0 retention without date NA
+  20191102 0/0 retention without date NA
+  20191104 0/0 retention without date NA
+  20191105 0/0 retention without date NA
+  20191106 0/0 retention without date NA
+late searched / original hits / hits passing nominal fit 65 2 0
+  among nominal: close / all steered-centre windows / all free-centre windows / joint 0 0 0 0
+  joint without hit screen / with screen / unique original peaks / cases 0 0 0 0
+  20191028 0/0 retention without date NA
+  20191030 0/0 retention without date NA
+  20191031 0/0 retention without date NA
+  20191101 0/0 retention without date NA
+  20191102 0/0 retention without date NA
+  20191104 0/0 retention without date NA
+  20191105 0/0 retention without date NA
+  20191106 0/0 retention without date NA
+case 18 prediction 168 free minus original samples -3 joint False
+  original shift +0  rms corr norm kHz deg 0.029776 0.671197 0.968380 2.682513 2.792672 stage 5
+  original shift -8  rms corr norm kHz deg 0.025903 0.679240 0.968939 2.703414 3.548890 stage 4
+  original shift +8  rms corr norm kHz deg 2.061120 0.652318 0.657329 2.685687 26.775627 stage 0
+  free     shift +0  rms corr norm kHz deg 0.026607 0.673363 0.969629 2.688453 2.916472 stage 5
+  free     shift -8  rms corr norm kHz deg 0.027424 0.686764 0.967439 2.714141 4.108444 stage 4
+  free     shift +8  rms corr norm kHz deg 2.073965 0.663294 0.663984 2.680654 27.023251 stage 0
+case 26 prediction 220 free minus original samples 1 joint False
+  original shift +0  rms corr norm kHz deg 0.056129 0.422766 1.017567 4.303331 0.635223 stage 5
+  original shift -8  rms corr norm kHz deg 0.023845 0.630943 1.013558 4.463640 0.680996 stage 5
+  original shift +8  rms corr norm kHz deg 1.693355 0.254795 0.812385 4.045323 72.442970 stage 0
+  free     shift +0  rms corr norm kHz deg 0.064371 0.387154 1.018697 4.275885 0.682311 stage 1
+  free     shift -8  rms corr norm kHz deg 0.026078 0.611602 1.013840 4.448671 0.662547 stage 5
+  free     shift +8  rms corr norm kHz deg 1.689487 0.248045 0.808703 4.011086 71.892689 stage 0
+Cases that would lose gap flag if only surviving strict peaks were inserted: []
+Both candidates plus positive check pass: False
