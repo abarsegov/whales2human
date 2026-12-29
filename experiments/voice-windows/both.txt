@@ -1,0 +1,8 @@
+remove flagged calls left 159 free pack [('2015-03-31', 2), ('2015-04-01', 4)]
+remove off calls left 159 free pack [('2015-03-31', 2), ('2015-04-01', 4)]
+remove late calls left 113 free pack [('2015-03-31', 2)]
+remove combined calls left 113 free pack [('2015-03-31', 2)]
+same quartet closed ['2015-03-31', '2015-04-01']
+same quartet positive ['2015-03-31', '2015-04-01']
+same quartet grid ['2015-04-01']
+two-date prediction holds
