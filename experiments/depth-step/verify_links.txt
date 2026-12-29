@@ -1,0 +1,8 @@
+echo measured case_agreements prefix_agreements both_agreements
+0 1 171 97 88
+0 0 48 21 7
+overlap 0 408 files 16 same 705 ID 407 elapsed seconds {60: 408} within issue 0
+1 1 171 46 42
+1 0 48 11 5
+overlap 1 106 files 5 same 705 ID 106 elapsed seconds {60: 106} within issue 0
+All 438 case comparisons and 16 paired key-hash checks passed.
