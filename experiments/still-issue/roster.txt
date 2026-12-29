@@ -1,0 +1,3 @@
+verified S19A, 22 S06, #4592. Tag views 22 dates 14
+isolated raw=2353 off=34 near=2316 spacing=0 kept=3 band=3 moved=0 uncovered=0 pass=0
+unrestricted raw=2353 off=34 near=0 spacing=2081 kept=238 band=98 moved=120 uncovered=1 pass=19
