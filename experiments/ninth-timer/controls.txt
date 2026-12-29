@@ -1,0 +1,4 @@
+Seed 4891, 199 null draws then 199 planted draws, 20 known opportunities each
+null size vs both 7 also three dates 3 best beats best offset 113 held beats offset 49
+planted size vs both 12 also three dates 3 best beats best offset 83 held beats offset 49
+First draw in each condition cross-checked on every fold. Planted rule always hit 20/20.
