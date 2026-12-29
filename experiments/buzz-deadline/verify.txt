@@ -1,0 +1,13 @@
+FL42 independent synthetic reconstruction and prefix checks passed
+Guard ties, completion-window edges, unfinished observations and no fallback passed
+synthetic strength 0.0 recent / older % -1.01446 -0.99387
+synthetic strength 1.0 recent / older % +73.70251 -1.04264
+0 1847 exact rows/labels, feature error <1e-12, forecast error <1e-8
+15000 1847 exact rows/labels, feature error <1e-12, forecast error <1e-8
+75000 1842 exact rows/labels, feature error <1e-12, forecast error <1e-8
+common2-0 1838 exact rows/labels, feature error <1e-12, forecast error <1e-8
+common2-1 1838 exact rows/labels, feature error <1e-12, forecast error <1e-8
+common3-0 1759 exact rows/labels, feature error <1e-12, forecast error <1e-8
+common3-1 1759 exact rows/labels, feature error <1e-12, forecast error <1e-8
+common3-2 1759 exact rows/labels, feature error <1e-12, forecast error <1e-8
+common3-B 1759 exact rows/labels, feature error <1e-12, forecast error <1e-8
