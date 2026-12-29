@@ -24,7 +24,11 @@ def authenticate():
     for line in DIGESTS.splitlines():
         digest, name = line.split()
         path = ROOT.parent / name
-        assert hashlib.sha256(path.read_bytes()).hexdigest() == digest
+        raw = path.read_bytes()
+        # The single text input may be checked out with Windows line endings.
+        if path.name == "kinds.csv":
+            raw = raw.replace(b"\r\n", b"\n")
+        assert hashlib.sha256(raw).hexdigest() == digest, name
     with (ROOT/"which-animal/kinds.csv").open() as f:
         return {(t["recorder"][:3].lower(), "AMAR" + t["recorder"].split("-")[-1], t["day"])
                 for t in csv.DictReader(f) if t["kind"] == "other"}
