@@ -1,0 +1,20 @@
+late 12 V angle only
+  angle cap bracket (deg) 0.18843 0.18844, lower best -0.0007919 m
+  upper witness signed approach (m) +78.3026088 +0.0001719
+  U bearing changes (deg) -0.00000 +0.00000 range changes (%) +0.00000000 +0.00000000
+  V bearing changes (deg) +0.18844 -0.18844 range changes (%) +0.00000000 +0.00000000
+late 12 V angle and range
+  angle cap bracket (deg) 0.03978 0.03979, lower best -0.0008105 m
+  upper witness signed approach (m) +267.5814059 +0.0001596
+  U bearing changes (deg) -0.00000 +0.00000 range changes (%) +5.00000000 -5.00000000
+  V bearing changes (deg) +0.03979 -0.03979 range changes (%) +5.00000000 -3.09803547
+late 26 U angle only
+  angle cap bracket (deg) 0.23529 0.23530, lower best -0.0006388 m
+  upper witness signed approach (m) +0.0000943 +221.9146179
+  U bearing changes (deg) +0.23530 -0.23530 range changes (%) +0.00000000 +0.00000000
+  V bearing changes (deg) +0.00000 -0.00000 range changes (%) +0.00000000 +0.00000000
+late 26 U angle and range
+  angle cap bracket (deg) 0.07283 0.07284, lower best -0.0005510 m
+  upper witness signed approach (m) +0.0001759 +510.1145932
+  U bearing changes (deg) +0.07284 -0.07284 range changes (%) -5.00000000 +3.71665808
+  V bearing changes (deg) +0.00000 -0.00000 range changes (%) +5.00000000 -5.00000000
