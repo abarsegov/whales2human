@@ -1,0 +1,9 @@
+7 digests verified, 802 inventory rows, 445 retained, 129 files
+150 directions verified. Earlier later overlap common 69 69 56 53
+replayed 32 of 129 files
+replayed 64 of 129 files
+replayed 96 of 129 files
+replayed 128 of 129 files
+boundary deletion and exact-cut insertion checks 178
+68 directions in 53 starts and 13 encounters, all 53 same-start counts and means verified
+Y minus same-start control +0.04081181
