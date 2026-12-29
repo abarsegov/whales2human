@@ -1,0 +1,10 @@
+All 17 reported lines reproduced.
+observed, lower and upper pp -0.086451 -0.935721 0.824291 weeks 54 M- strength -0.5958159615
+Direct triple 10000 - - D
+Direct triple 10002 - - -
+Direct triple 10007 R - -
+Direct triple 10014 - D D
+Direct triple 10034 D D D
+Direct triple 10262 R R -
+Direct triple 10470 R - D
+All ten nonempty paired cells covered by 7 direct triples.
