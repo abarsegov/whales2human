@@ -1,0 +1,8 @@
+delay 15000 independently matched cases 263
+Unchanged after removing later observations: 263
+next all features, copy flags and four movements agree
+past all features, copy flags and four movements agree
+delay 30000 independently matched cases 257
+next all features, copy flags and four movements agree
+past all features, copy flags and four movements agree
+30s vs 15s common issue times 213 left 50 entered 45 changed cue records 33
