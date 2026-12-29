@@ -1,0 +1,6 @@
+rng29-cross: synthetic tests passed
+late 12 best joint signed change -3.859551
+late 26 best joint signed change -5.292626
+All 22 cases checked with a single fixed center in each case
+13 strict under shared scale, 11 brackets verified at both ends
+9 converse witnesses checked
