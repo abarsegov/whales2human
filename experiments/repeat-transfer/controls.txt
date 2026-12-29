@@ -1,0 +1,4 @@
+early training {'199': 361, '182': 49, '186': 84} total 494
+filled minutes [('244a', 140), ('255b', 117)]
+test minutes 392 starts 60 keys cab85a0f1ffbef5c60f4f590ec3af4a5283105777df430b2f1badd8386cba58f
+controls {'runs': 113, 'mixed': 52, 'changed': 204, 'rejected': 46, 'movable starts': 24}
