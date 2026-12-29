@@ -1,0 +1,35 @@
+{
+  "calibration": true,
+  "H": {
+    "nullOK": true,
+    "raw": false,
+    "specific": false
+  },
+  "D": {
+    "nullOK": true,
+    "raw": false,
+    "specific": false
+  },
+  "overlap": {
+    "76": [
+      0,
+      0
+    ],
+    "78": [
+      0,
+      0
+    ],
+    "79": [
+      0,
+      0
+    ],
+    "80": [
+      0,
+      0
+    ]
+  },
+  "shared": {
+    "raw": false,
+    "specific": false
+  }
+}
