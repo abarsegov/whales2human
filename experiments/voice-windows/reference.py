@@ -15,7 +15,7 @@ INPUTS = """61ef598949fd2ba1bf3dacbc674aa67f7cd0dfe9d4046959bfd87bea0fb45c8b too
 409be613487d068e3df89e9aa156f5d630ae8c0ab3b3c8f34e5eeec9b285d553 experiments/hawaii-within-group-ipis.csv
 4aed2b4d6570f1e2328151f8f8ffb25e5e4bc0dec31cf6278c756431cd355820 experiments/hawaii-within-group-join.sha256"""
 S19A = "17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856"
-REPAIRS = "cc8a588baa38900467b28ee3a0ca0a633abdc31f4bc0b908f520e7aeaf8e0494"
+REPAIRS = "cc8a588baa38900467b28ee3a0ca0a633abcd31f4bc0b908f520e7aeaf8e0494"
 Call = namedtuple("Call", "uid start tail role x y")
 Stream = namedtuple("Stream", "day origin bounds calls")
 LEGS = {"1": (2256,2652), "2": (2760,3060), "3": (3120,3360), "4": (3540,4080),
