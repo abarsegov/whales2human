@@ -1,0 +1,11 @@
+prefix checks 13296 deleted targets 5617
+signature 0 a5900a250cae228430b431f7227a87a4dd6e7b4b91b9b0e9470763e53700a4f0
+rows measured files blocks past mean 2034 1115 199 16 350
+current 1348 1007
+earlier-only 293 76
+never 393 32
+signature 1 cd2829eb8c86f66054dc906d6dc1d1f6bf5daa95b08d59c4b4e596ad9ad131b8
+rows measured files blocks past mean 3583 2085 470 27 570
+current 2423 1898
+earlier-only 412 144
+never 748 43
