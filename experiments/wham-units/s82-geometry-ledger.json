@@ -1,0 +1,10 @@
+{
+  "bound": "c30e4dd6f1ad9fecd64764617d97b7d53a36945d7ca8c24ee06150605bcfa81e",
+  "axis": "f3a03a3ea13970d9f8ab18c3e7613938d1557593b0b082f8126c30f67a1db28f",
+  "files": {
+    "s82-individual.csv": "e244b54954d22419403ca957075f0aa48e46fa1a57019d1031ae5d1496586d82",
+    "s82-comparison.csv": "d20a1e0a6e6c1f327977ffec8b3fea4146a2fb5e7736c375e2efbc55690616ea",
+    "s82-contrasts.csv": "fbc6945dfea6aa5d6e3af781b04c87f18f227db93ef646db6bdeb5b3aec0cec7",
+    "s82-geometry.json": "0fc737e266ba11a48508f75455d3552fc2fc5d45f4743ce59442b8d29db72995"
+  }
+}

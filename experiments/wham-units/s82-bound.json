@@ -1,0 +1,48 @@
+{
+  "panel": {
+    "76": {
+      "archive": "bcda26175916c59a3a0c4645515ee7d9304f3c4049c647dc82ba97262aa612ff",
+      "ledger": "eaaf2c06ef7bc105aa9109b4b889d01705c5fe54f527239b1d14f9e19f322227",
+      "groups": 288,
+      "slots": 4032,
+      "answers": "e97f9d45801ab4177a06e0b372adb7363b60e479e6ea516ca172ee78d18be098"
+    },
+    "78": {
+      "archive": "99b033b0cfb478b9ec8bc396a51366717871c43a6d2031b7c9679a66f20090cb",
+      "ledger": "2e10177e5a5e1052044fe692054ec77f4c8816cd4e9c4f56b84f28e1e4c590da",
+      "groups": 432,
+      "slots": 6048,
+      "answers": "3dbccdf92f1c729024790d81663a68ab9469a7579d793a3b6b15dc6d1a6e2d14"
+    },
+    "79": {
+      "archive": "a14d428d1d4af643f14a1849b2844adf89d5cf1adff5d35100676153e85646e1",
+      "ledger": "25c175269eba06309584f9142ed62673f6222c7868cebea4ee46a06fe850d6f9",
+      "groups": 576,
+      "slots": 8064,
+      "answers": "d593d5ed522bc47e0c96cdf36af6ac079ecffebafe0cca1c5af4dcd7f4ed1967"
+    },
+    "80": {
+      "archive": "16c4901ae091f535af4119ee79c2db7b115cdff7779db2072093886193baba33",
+      "ledger": "f3a03a3ea13970d9f8ab18c3e7613938d1557593b0b082f8126c30f67a1db28f",
+      "groups": 576,
+      "slots": 8064,
+      "answers": "915a20d39bfb074229934f084fe07153057e71e50e0373eb405d89cf6affabf2"
+    }
+  },
+  "projection": "16c4901ae091f535af4119ee79c2db7b115cdff7779db2072093886193baba33",
+  "scripts": {
+    "s81_predict.py": "7d7d0be54ce335e7700e30b9c4d6b3a902fc7b78d7cda3a23db1098479a82a67",
+    "s81_distance.py": "9d90fc7b5a20c8ae4f262975f9358fc8cae1e7c3beb607daad33cf07d7747310",
+    "s81_score.py": "21ef9fe7cb064d3646e606f61f3d46a7fec0a8030c67e598b69997574b99541f",
+    "s81_reference.py": "5c100deaccca621719cddbd6ce499d454456e38ac52eecee1ef0ef826781aefb",
+    "s81_reference_middle.py": "9dc2521a3d791e1c04a6f366f081e8d3193052a3a1cbbd93a794b4320f48e9fc",
+    "s80_source.py": "51ef75e806556eea926d500ff01d1562ee13e3fe3bcaf7c8501e556f8784e5da",
+    "s82_lock.py": "9210cdb4281d5fb11f661f10e4b39001d6885065a139c35c205c1e42823d8d96",
+    "s82_intervention.py": "0089813ea108108db1e78bdf3195754bc8fa36ea504eb6f5e91a5bf8362aa582",
+    "s82_reference.py": "30afd82e392f0229b9b9f89a2815589b9b5d4957b8d5f437a3d7453d17e35afc",
+    "s82_panelcheck.py": "7dd412a39a25dfd745be6c19600d92bede2c6c771088d405b913242ea6a0a0b9",
+    "s82_panels.py": "88ec915b77a5e38780e4b64f3e63dac0e079ea2ea00d27e76c64ee746c350fd0",
+    "s82_verify.py": "86c89a6cdbf5e2666164285aa4c86b5acbbcb795d0c0408b4092f1314502130e",
+    "s82_examples.py": "65d0b6b756fb3e7c035949a62e32b4b5973ed820b5bfbebd73710c2ae0ad7ceb"
+  }
+}

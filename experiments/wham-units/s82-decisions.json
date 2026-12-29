@@ -1,0 +1,18 @@
+{
+  "control": true,
+  "H": {
+    "full": false,
+    "axis": false,
+    "loss": false
+  },
+  "D": {
+    "full": false,
+    "axis": false,
+    "loss": false
+  },
+  "shared": {
+    "full": false,
+    "axis": false,
+    "loss": false
+  }
+}
