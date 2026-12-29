@@ -1,0 +1,12 @@
+nominal forecasts, marked cases, distinct source rows 398 74 74
+gains against shared, published and fixed +0.000002682 +0.000670269
+case set changes 36 n range 397 398
+test nonpositive min max
+frozen-published 14 -0.001176805 +0.000239719
+frozen-fixed 1 -0.000157245 +0.000898840
+rebuilt-published 27 -0.001346076 +0.000460994
+minimum locator 11933 182b lost added 1 0
+rebuilt-fixed 1 -0.000180244 +0.000906836
+minimum locator 2389 199c lost added 0 0
+CSV and independent prefix check passed 2389 398 0.413517363 0.414217234 0.413697607
+CSV and independent prefix check passed 11933 397 0.412537204 0.413883280 0.412480519
