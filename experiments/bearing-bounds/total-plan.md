@@ -1,0 +1,7 @@
+# Keep 57 comparisons in total
+
+PAIR29-04 · 29 December 2026 · @abarsegov with Codex. Exploratory extension **after** [the four bounds](bounds.txt). The unrestricted point maximum exceeded +0.33 degrees/min but the maximum with each day's sample size fixed fell below it. This leaves a question about changes in the number of comparisons on different days.
+
+Allow maximal matchings on the unchanged graph and require the same **total** of 57 pairs, with all 15 dates represented. Does any score reach +0.33? Retain the equal-date objective. Compute exact lower and upper scores and numbers of distinct matchings by total size. Compare a dynamic program over dates with direct enumeration of all feasible daily count vectors. Verify daily options independently using the earlier subset program. Report results at the smallest feasible total, 57 and the largest, with no new caliper or choice of preferred outcome.
+
+For the 57-pair set, find the minimum number of dates whose matching must change from the published one to permit a positive point estimate, and separately to reach +0.33, or state infeasibility. Allow changes to any of the originally eligible edges on those dates. Record which daily counts must change in one maximizing solution. Preserve the unrestricted upper bound on the 2.5th percentile for all subsets. When a global total ties the dates together, the point maximizer need not optimize a resampled endpoint. No claim of a valid new estimate from choosing outcomes.
