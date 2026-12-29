@@ -1,0 +1,1 @@
+fl69_logit: synthetic checks passed

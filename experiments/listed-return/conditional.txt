@@ -1,0 +1,4 @@
+issued 486 known 349 with prior 370 known with prior 263 B 122
+reference history current earlier both 0.140160284 0.136392306 0.137882271 0.131017675
+duplicated solves 1052 agreement within 2e-8
+unresolved with prior [('next mark ambiguous', 2), ('next mark tied', 1), ('no next mark in episode and horizon', 104)]
