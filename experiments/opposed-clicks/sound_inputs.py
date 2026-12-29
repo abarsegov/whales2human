@@ -63,7 +63,7 @@ def events(path, rows, show=False):
     catalog = {}
     if show:
         print("input", RAW, len(dep), len(sec), "44 levels")
-        print("tag minutes max_abs_rounding_ms origin_range_ms class all FC1 missingFC otherFC bad_duration kept max_start_diff_ms max_end_diff_ms")
+        print("tag minutes max_abs_rounding_ms origin_range_ms class all FC1 missingFC otherFC nonfinite_duration nonpositive_duration kept max_start_diff_ms max_end_diff_ms")
     for tag in voters:
         ix = sorted((i for i, k in enumerate(dep) if k == tag), key=tm.__getitem__)
         assert ix and len(ix) == len(rows[tag]), (tag,len(ix),len(rows[tag]))
@@ -91,7 +91,9 @@ def events(path, rows, show=False):
                         for q in (0,1)]
                 print(tag, len(ix), f"{err:.5f}", f"{spread:.6f}", kind, len(pool),
                       len(chosen), missing, len(pool)-missing-len(chosen),
-                      len(chosen)-len(kept), len(kept), *gaps)
+                      sum(not math.isfinite(duration[j]) for j in chosen),
+                      sum(math.isfinite(duration[j]) and duration[j] <= 0 for j in chosen),
+                      len(kept), *gaps)
     return catalog
 
 
