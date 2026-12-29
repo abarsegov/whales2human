@@ -69,7 +69,7 @@ def tags(data,mode="original",verbose=False):
         a,b = rows[i],rows[j]
         assert a["Tag"]<b["Tag"] and day[i]==day[j]
         full += 1
-        if {a["Focal"],b["Focal"]}!={"0","1"}:
+        if {v["Focal"] for v in (a,b)}!={"0.0","1.0"}:
             continue
         credited += 1
         x,y = pulse(a),pulse(b)
