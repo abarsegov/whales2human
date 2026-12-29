@@ -1,0 +1,4 @@
+2023 distinct missing hours 490 {'after': 2055, 'before': 2111, 'focals': 230, 'missing_after': 346, 'missing_before': 346, 'weeks': 29}
+2024 distinct missing hours 515 {'after': 1050, 'before': 1082, 'focals': 198, 'missing_after': 343, 'missing_before': 341, 'weeks': 27}
+dates 74 focals 117 weeks 38 uses 69 73
+pilot input 75 eligible of 96 sampled from 1005
