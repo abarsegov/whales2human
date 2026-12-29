@@ -1,0 +1,15 @@
+coverage check, intervals and hits sw05_199c 241 77
+coverage check, intervals and hits sw17_182b 75 73
+hashes, coverage and two-way run reconstruction passed
+source locator 2389 sw05_199c
+S101B nearby, within 1 ms, exact 1 1 0
+S101B-deep nearby, within 1 ms, exact 1 1 0
+S299R tag not represented
+S429C runs, original and padded 1 1
+S429C shifted hits and trials 4 20
+source locator 11933 sw17_182b
+S101B nearby, within 1 ms, exact 1 1 0
+S101B-deep nearby, within 1 ms, exact 1 1 0
+S299R nearby, within 1 ms, exact 1 1 1
+S429C runs, original and padded 1 1
+S429C shifted hits and trials 0 20
