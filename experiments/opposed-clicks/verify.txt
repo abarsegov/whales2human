@@ -1,0 +1,9 @@
+Synthetic matching tests passed. Both matchers share the checked XDR decoding.
+date class comparisons across_two_clocks_changed_sets changed_orientation guarded_outcomes mixed_orientation same_anchor_outcomes
+2005-07-18 RC 48 0 0 3 1 1
+2005-07-18 BUZZ 48 0 0 6 0 5
+2019-09-12 RC 2 0 0 0 0 0
+2019-09-12 BUZZ 2 0 0 0 0 0
+2019-09-16 RC 68 0 0 1 0 0
+2019-09-16 BUZZ 68 4 0 0 0 0
+Exact matches on all event and potential duplicate sets: 236
