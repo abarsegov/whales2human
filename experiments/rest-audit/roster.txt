@@ -1,0 +1,3 @@
+60 drifts/dates starts/dates ends/dates 67 9 18 7 21 7
+70 drifts/dates starts/dates ends/dates 65 9 22 7 24 7
+Independent drift and control indices agree. No archive flags used.
