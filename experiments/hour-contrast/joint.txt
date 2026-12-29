@@ -1,0 +1,16 @@
+Gain %, paired day 95%, leave-one-day range. Decision applies only to C|OE.
+A recording dev/test (targets, recordings, days) (698, 96, 18) (1551, 138, 26) product rows 16794 57945
+O +0.90760 +1.73039 MSE 3855.57348
+OE +0.89983 +1.69457 +0.03406 MSE 3814.49588
+OC +0.87818 +1.70569 +0.06544 MSE 3560.85440
+OEC +0.87426 +1.68061 +0.02534 +0.06130 MSE 3560.01159
+C|OE +6.67151 +2.60516 +10.12524 +5.57948 +7.23951 pass
+E|OC +0.02367 -1.16075 +1.07943 -0.29030 +0.25371 below rule
+B recording dev/test (targets, recordings, days) (698, 96, 18) (1551, 138, 26) product rows 16794 57945
+O +0.90265 +1.71624 MSE 3879.45971
+OE +0.89633 +1.68637 +0.03025 MSE 3850.03919
+OC +0.88174 +1.70587 +0.05347 MSE 3635.31628
+OEC +0.87850 +1.68400 +0.02293 +0.04951 MSE 3635.55120
+C|OE +5.57106 +2.47230 +8.26837 +4.60382 +5.99995 pass
+E|OC -0.00646 -0.96629 +0.88591 -0.23810 +0.18793 below rule
+Full rank, product weights, moment checks and planted coefficients verified.
