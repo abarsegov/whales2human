@@ -1,0 +1,21 @@
+independent features, responses, groups and both predictions matched 57
+date | reduction in MAE (m) after own, after non-wearer
+2014-04-29 -0.316871 0.200112
+2015-03-02 0.092262 1.465556
+2015-03-19 -0.009513 0.066464
+2015-03-26 0.004244 0.042085
+2015-03-31 0.067166 0.044476
+2015-04-10 NA 0.042491
+label | equal-date MAE zero base full, signed prediction shift, contribution to overall reduction
+0 2.445539 1.949702 1.982244 -0.188962 -0.021152
+1 2.650219 2.516250 2.206052 -0.242373 0.189690
+overall reduction 0.168537
+block | added coefficient m | without this block fixed and refitted gain
+2014-04-24 0.595426 0.08405720 0.04090142
+2014-04-29 0.623198 0.09407402 0.05259950
+2015-03-02 0.728903 0.00677180 0.00784182
+2015-03-19 0.172039 0.12246034 -0.05380016
+one-decision refits min max nonpositive below .05 -0.15748740 0.12777727 2 7
+largest contribution m, deletion gain fixed and refit 0.087470 0.04485489 0.04153750
+assignments 34594560 movable 40 dates 4 March 2 8
+at least observed, including original 33 1000 0.033000
