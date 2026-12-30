@@ -1,0 +1,12 @@
+focal missing selected dates before after 428 1005 96 74 69 73
+eligible paths distinct blobs gz 42982 42835 606
+source files hours common-with-calendar
+experiments/aeon-season/files.csv 7 7 7
+experiments/aeon-season/planting.csv 2 2 2
+experiments/missed-alternates/plan.md 5 3 0
+experiments/quiet-midpoints/cuts.txt 3 2 0
+experiments/quiet-midpoints/result.txt 1 1 0
+experiments/slow-groups-aeon.csv 5 3 0
+hours by capacity 0-3 86 8 2 0
+independent limits 0 7
+five covered hours able to hold all seven 56 of 252
