@@ -1,0 +1,7 @@
+fixture marks angle-in angle-out lag-out plant-ok pairs-ok measured-bin
+angle all 3.800097 3.800097 0.910 1 1 early
+angle drop-7 3.800097 4.200000 0.910 1 0 out
+time all 3.600000 3.600000 0.910 1 1 early
+time drop-1 3.600000 3.600000 1.080 1 1 later
+plant success but outside field gate True
+plant success but outside planted second True
