@@ -1,0 +1,27 @@
+reference 1200 13 0.75829740
+F ledger [('different', 130), ('first-group', 82), ('inside', 327), ('no-second', 37), ('paired', 610), ('suppressed', 14)]
+F matched original log R2 610 13 0.76490086
+F unequal row-own own-pool row-pool 2 172 174
+target stage n dates blocks uncapped mixed H-MSE G-MSE gain omission-low high
+row 1 610 13 6 610 0 +0.04471681 +0.03134233 +0.29909286 +0.25896623 +0.34580385
+own-stop 1 610 13 6 610 0 +0.04568142 +0.03247295 +0.28914310 +0.25957064 +0.33194881
+pool 1 610 13 6 589 6 +0.14528722 +0.12851148 +0.11546604 +0.07482902 +0.14079212
+row-scored-on-pool 1 610 13 6 589 6 +0.17372204 +0.15563272 +0.10412795 +0.07288824 +0.11366080
+group n contribution-to-gain-change-seconds-squared
+equal-2ms 436 +0.000000000
+longer 172 +0.004913808
+shorter 2 -0.000198968
+net +0.004714839
+A ledger [('different', 186), ('first-group', 83), ('inside', 552), ('no-second', 20), ('paired', 982), ('suppressed', 21)]
+A matched original log R2 982 14 0.70785317
+A unequal row-own own-pool row-pool 5 276 277
+target stage n dates blocks uncapped mixed H-MSE G-MSE gain omission-low high
+row 1 982 14 7 979 3 +0.03421213 +0.02450791 +0.28364862 +0.24424382 +0.30675809
+own-stop 1 982 14 7 981 1 +0.02798468 +0.02040609 +0.27081215 +0.21754723 +0.32435574
+pool 1 982 14 7 941 7 +0.10079927 +0.09687330 +0.03894833 +0.02359932 +0.07265625
+row-scored-on-pool 1 982 14 7 941 7 +0.12467515 +0.11902661 +0.04530609 +0.01507076 +0.06576603
+group n contribution-to-gain-change-seconds-squared
+equal-2ms 706 -0.000000005
+longer 273 -0.002601472
+shorter 3 -0.001454202
+net -0.004055679
