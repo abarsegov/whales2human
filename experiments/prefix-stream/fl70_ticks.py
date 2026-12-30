@@ -23,8 +23,8 @@ def oracle(records, threshold=500000, merge=2000):
         for index, tick in enumerate(ticks):
             if not isinstance(tick, int) or isinstance(tick, bool):
                 raise ValueError("ticks must contain integers")
-            if previous is not None and tick <= previous:
-                raise ValueError("ticks must be strictly increasing")
+            if previous is not None and tick < previous:
+                raise ValueError("ticks must be nondecreasing")
             previous = tick
             flat.append((tick, row, index, role))
         if role == 1:
@@ -106,4 +106,6 @@ if __name__ == "__main__":
     _check("ineligible wait", oracle(records),
            [(500500, 700000, 100000, False, 2000000)])
 
+    _check("rounded tie within a row", oracle([(1,0,[0]),(2,2,[1000000,1000000,1100000])]),
+           [(1000000,1100000,0,True,2000000)])
     print("fl70_ticks: all tests passed")

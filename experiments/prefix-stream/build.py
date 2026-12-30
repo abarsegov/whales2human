@@ -41,7 +41,8 @@ def read_tracks(paths):
             audit["removed_marks"] += len(ticks)-len(kept)
             ticks = kept
         if ticks:
-            assert all(i < j for i,j in zip(ticks, ticks[1:]))
+            audit["rounded_ties"] += sum(i == j for i,j in zip(ticks,ticks[1:]))
+            assert all(i <= j for i,j in zip(ticks, ticks[1:]))
             tracks[a.tag, a.rec].append((a.row, a.role, ticks))
     return tracks, dates, group, audit
 
