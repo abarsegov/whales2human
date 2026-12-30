@@ -1,0 +1,10 @@
+paired records, later rows, encounters, J W, contributing, boundary hits 108 81 17 8 12 11 0
+by encounter 1/0 0/1 1/0 0/0 0/0 0/0 0/2 2/2 0/1 1/1 0/0 2/3 0/1 0/0 1/0 0/0 0/1
+plants.csv.gz rows groups denominators hits 7500 20 2514 4986 519 1518
+r ratio 0.678082579 1.966328842
+excluded at 3, r ratio 1 0.677946582 1.966723291
+plants-near.csv.gz rows groups denominators hits 5000 12 1704 3296 181 838
+r ratio 0.417784351 3.191439146
+excluded at 3, r ratio 1 0.418156590 3.188598161
+near 95 percent interval and averaged tail 1.352013838 6.750932334 0.015871245
+uncorrected ratio and tail 1.333333333 0.338528517
