@@ -1,0 +1,14 @@
+focal missing selected dates before after 428 1005 96 74 69 73
+registry files hours complete with-sha256
+aeon-season/files 7 7 0 0
+slow-audience/from-sound/sound 0 0 0 0
+slow-audience/from-sound/sample 0 0 0 0
+slow-audience/from-sound/beats 0 0 0 0
+slow-audience/in-sound-sha256 0 0 0 0
+slow-listeners/sha256 0 0 0 0
+union 7 7 0 0
+two joins agree and no conflicting sizes or digests
+set min-of-seven max-of-seven
+union 0 5
+with-sha256 0 0
+beats 0 0
