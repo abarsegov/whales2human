@@ -1,0 +1,30 @@
+group total seen both positive zero negative mean-pp without-group-pp
+2 2 2 2 1 1 0 +15.00000 +7.33986
+3 8 8 8 5 3 0 +22.40004 +6.68260
+5 4 4 4 2 1 1 -10.31650 +7.86392
+6 2 2 2 0 2 0 +0.00000 +7.52058
+8 62 49 47 10 34 3 +9.59473 +6.59061
+15 26 25 24 7 16 1 +6.13348 +7.64731
+16 20 20 19 6 12 1 +9.16643 +7.20976
+18 44 37 32 8 19 5 +0.56567 +9.04643
+19 20 20 20 6 13 1 +11.89583 +6.82770
+20 2 2 2 1 0 1 -5.35963 +7.58515
+28 4 4 4 3 1 0 +8.16414 +7.41317
+31 4 4 4 3 0 1 +7.55211 +7.42810
+summary of feasible rosters
+visited 177 177
+supported 168 168
+one_side 9 9
+unseen 21 21
+positive 52 52
+tied 102 102
+negative 14 14
+mean pp +7.43105 +7.43105
+delete_slot_low pp +6.87674 +6.87674
+delete_slot_high pp +8.07435 +8.07435
+delete_group_low pp +6.59061 +6.59061
+delete_group_high pp +9.04643 +9.04643
+roster_low pp -8.84638 -8.84638
+roster_high pp +21.45665 +21.45665
+two-dimensional DP, fractional optimizer and enumeration agree True
+margin, delete-slot, delete-encounter, full roster True True True False
