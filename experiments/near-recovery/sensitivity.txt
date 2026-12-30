@@ -1,0 +1,10 @@
+file J W early late hits-E hits-L minimum late losses to <=2.98 and early losses to >=2.98
+plants.csv.gz 8 12 2514 4986 519 1518 0 177
+plants-near.csv.gz 8 12 1704 3296 181 838 56 0
+near to 2.98 losses 56 of 838 adjacent ratios 2.9819771 2.9781687
+near to 1.0 losses 576 of 838 adjacent ratios 1.0016092 0.9978008
+proportional later losses only, tail=.05 0.23185613 lower=1 0.26036260
+equal proportional losses cancel
+f 0.4 latent early at ratio 1 0.17279637
+later to early alone for ratio 1 0.27466469 early to later alone -1.31486349 infeasible
+early to later at 10 percent gives 3.82972698
