@@ -1,0 +1,4 @@
+plants-near.csv.gz blocks, groups, verified lags 1000 12 5000
+changed side at 1,2,3 after printing 0 0 1
+plants.csv.gz blocks, groups, verified lags 1500 20 7500
+changed side at 1,2,3 after printing 0 0 1
