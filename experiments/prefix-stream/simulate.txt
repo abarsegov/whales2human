@@ -1,0 +1,4 @@
+fixed n dates REC 1253 14 142
+Wilson 95% for gain >= .02 and positive linked omissions
+null 0/200 [0.0000,0.0188] median gain -0.00124604
+positive 54/200 [0.2132,0.3354] median gain +0.01177414
