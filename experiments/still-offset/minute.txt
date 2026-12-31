@@ -1,0 +1,53 @@
+S19A, six S06 records, deployments, source and manifest checks passed
+sw061b clock training rows 3
+sw078a clock training rows 52
+sw085a clock training rows 62
+FL106 120 s stopped at coverage as specified
+FL107 60 s comparison
+S19A, six S06 records, deployments, source and manifest checks passed
+sw061b clock training rows 3
+sw078a clock training rows 53
+sw085a clock training rows 62
+sw090a clock training rows 84
+sw119a clock training rows 17
+sw119b clock training rows 16
+held 0 inner residuals +1.601743 +1.964934 correction +1.783338 label +1.690371
+held 1 inner residuals +9.157569 +5.045200 correction +7.101385 label +5.624889
+held 2 inner residuals +10.189018 +2.299492 correction +6.244255 label +4.876345
+original R +2.67679546 D +2.81505176
+sw061b 444/458 D +6.785847 P -0.219723 M -0.038149 L +1.690371 C +1.745189
+sw061b 664/691 D +10.835881 P -0.759682 M -1.126157 L +1.690371 C +0.657182
+sw078a 1290/1416 D +0.647712 P -3.948124 M -4.303728 L +5.624889 C +2.797657
+sw085a 1537/1901 D -1.395244 P -0.698651 M +0.143531 L +5.624889 C +7.244916
+sw085a 1561/1575 D +1.034286 P -1.961979 M -2.155043 L +5.624889 C +4.946342
+sw085a 1585/1805 D +9.309151 P +2.757384 M +2.464859 L +5.624889 C +9.566244
+sw085a 1586/1695 D +0.460025 P +2.638895 M +0.141195 L +5.624889 C +7.242579
+sw085a 1598/1919 D +0.140613 P +0.250300 M +0.623562 L +5.624889 C +7.724946
+sw085a 1631/1719 D +1.997758 P -0.496378 M -0.289156 L +5.624889 C +6.812228
+sw085a 1642/1550 D +0.847969 P -5.316678 M -5.539039 L +5.624889 C +1.562346
+sw085a 1779/1824 D +3.180483 P +2.712942 M +2.207170 L +5.624889 C +9.308555
+sw090a 1991/2022 D +0.561999 P -0.234185 M +1.675338 L +5.624889 C +8.776722
+sw090a 2006/2122 D -0.100223 P +7.083430 M +7.319870 L +5.624889 C +14.421255
+sw119a 3557/3533 D +4.399385 P -2.374099 M -2.565293 L +4.876345 C +3.678962
+sw119b 3655/3628 D +0.478444 P -0.384526 M +0.787495 L +4.876345 C +7.031750
+order Z P M L C
+MAE day 061 8.8108641 9.3005668 9.3930171 7.1204934 7.6096787
+MAE day 078 0.6477117 4.5958353 4.9514395 4.9771777 2.1499451
+MAE day 085 2.2956910 2.7074381 2.7526761 4.5990748 4.8541393
+MAE day 090 0.3311112 3.9899188 4.2667158 5.3940013 11.3681003
+MAE day 119 2.4389147 3.8182275 3.6368643 2.4374307 3.6368643
+MAE held 0 8.8108641 9.3005668 9.3930171 7.1204934 7.6096787
+MAE held 1 1.0915047 3.7643974 3.9902771 4.9900846 6.1240616
+MAE held 2 2.4389147 3.8182275 3.6368643 2.4374307 3.6368643
+MAE equal block 4.1137612 5.6277306 5.6733861 4.8493362 5.7902015
+MAE equal date 2.9048586 4.8823973 5.0001425 4.9056356 5.9237455
+MAE equal date omit March 2 1.4283572 3.7778549 3.9019239 4.3519211 5.5022622
+MAE equal block omit March 2 1.7652097 3.7913125 3.8135707 3.7137576 4.8804629
+Z strict direction 0 of 15 remaining R equal date +2.6767955
+P strict direction 5 of 15 remaining R equal date +3.1581529
+M strict direction 6 of 15 remaining R equal date +2.9923036
+L strict direction 13 of 15 remaining R equal date -2.0114814
+C strict direction 13 of 15 remaining R equal date -2.8740458
+prior movement passes False
+label correction passes False
+prefix, reflection, augmented least squares and component checks passed
