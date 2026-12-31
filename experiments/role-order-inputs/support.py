@@ -49,7 +49,41 @@ def tag_data(path,choices):
     return {k:sorted(v) for k,v in by_tag.items()}
 
 
-def scan(rows,cast):
+def excluded():
+    # Only for reproducing the published initial candidate denominator.
+    def table(rev,path):
+        s = subprocess.check_output(["git","show",rev+":"+path])
+        return csv.DictReader(io.StringIO(s.decode("utf-8-sig")))
+    echoes = {899,900,901,902,3783,3784,3785,3786,3798,3799}
+    bad = set(echoes)  # zero-based data indices
+    for row in table("39df4cc25ff3271bc66df2bb73a8aa34e459c36d","tools/shared-clicks.csv"):
+        if row["table"]=="S19A":
+            bad.update(int(row[k])-2 for k in ("line","other_line"))
+    for row in table("9a17c9e08387038e559216913ad1c80fe01b9b38","experiments/s19a-rows/rows.csv"):
+        bad.add(int(row["line"])-2)
+    return bad
+
+
+def duplicated(rows,cast):
+    def vector(r):
+        n = integer(r["nClicks"])
+        x = tuple(cast(F(r[f"ICI{i}"])) for i in range(1,min(n or 0,41)))
+        return n,x,cast(F(r["Duration"]))
+    vectors = [vector(r[-1]) for r in rows]
+    lost = set()
+    for j,(nj,y,dj) in enumerate(vectors):
+        for i in range(j-1,-1,-1):
+            dt = cast(rows[j][0])-cast(rows[i][0])
+            if dt>cast(F(".15")):
+                break
+            ni,x,di = vectors[i]
+            if ni==nj and ((dt==0 and di==dj) or
+                           (x and max(abs(a-b) for a,b in zip(x,y))<=cast(F(".005")))):
+                lost.update((i,j))
+    return lost
+
+
+def scan(rows,cast,bad):
     def end(start,row):
         n = integer(row["nClicks"])
         if n is None or not 2<=n<=41 or start<0:
@@ -65,6 +99,7 @@ def scan(rows,cast):
         return start+sum(gaps)
     ts = [cast(r[0]) for r in rows]
     last = [end(t,r[-1]) for t,r in zip(ts,rows)]
+    duplicate = duplicated(rows,cast)
     raw,loose,fixed = {},{},{}
     for i in range(3,len(rows)):
         four = rows[i-3:i+1]
@@ -77,7 +112,7 @@ def scan(rows,cast):
         next_t = ts[i+1] if i+1<len(rows) else anchor+60
         native = anchor+1<=next_t and ts[i-3]>=anchor+1-30
         if native:
-            raw[key] = True
+            raw[key] = last[i] is not None and rows[i][1] not in bad and i not in duplicate
         if len({r[4] for r in four})!=1 or not all(four[0][4]):
             continue
         if len({(r[2],r[3]) for r in four})!=2:
@@ -144,12 +179,18 @@ def main(path):
     data = tag_data(path,choices)
     raw = [Counter(),Counter()]
     windows = {}
+    bad = excluded()
+    initial = Counter()
+    expected = {"119a":(2,4),"078a":(14,6),"090a":(25,6),"091a":(13,2),"133a":(1,2)}
     disagreements = Counter()
     for tag,rows in sorted(data.items()):
-        exact,flt = [scan(rows,kind) for kind in (F,float)]
+        exact,flt = [scan(rows,kind,bad) for kind in (F,float)]
         if tag.endswith("a"):
-            for k,(_,model) in enumerate(zip(raw,(exact,flt))):
-                raw[k].update(label for i,label in model[0])
+            initial.update(label for i,label in exact[0])
+            for k,model in enumerate((exact,flt)):
+                ok = Counter(label for (i,label),good in model[0].items() if good)
+                assert (ok[0],ok[1])==expected[tag],(tag,k,ok)
+                raw[k].update(ok)
         for k in range(3):
             disagreements[k] += len(set(exact[k])^set(flt[k]))
         cases = set(exact[1])|set(flt[1])
@@ -157,7 +198,8 @@ def main(path):
         for j,v in enumerate((exact,flt)):
             implied = {z for z,(lo,hi) in v[1].items() if lo<1<=hi}
             assert implied==set(v[2])
-    print("primary before screens BABA ABBA exact and float",*(h[k] for h in raw for k in range(2)))
+    print("primary unfiltered",initial[0],initial[1])
+    print("primary clean anchor BABA ABBA exact and float",*(h[k] for h in raw for k in range(2)))
     assert all(h==Counter({0:55,1:20}) for h in raw)
     print("raw free fixed eligibility disagreements",*(disagreements[k] for k in range(3)))
     for d,tags in choices.items():
