@@ -1,0 +1,18 @@
+{
+ "controls": true,
+ "transfer": false,
+ "contrasts": [
+  {
+   "against": "B",
+   "median": -0.041395102637426545,
+   "wins": 4,
+   "advantage": false
+  },
+  {
+   "against": "D",
+   "median": 0.12149755718830693,
+   "wins": 24,
+   "advantage": false
+  }
+ ]
+}
