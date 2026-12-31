@@ -1,0 +1,15 @@
+{
+ "archive_rejected": true,
+ "blind_zero": true,
+ "controls": true,
+ "adequate": {
+  "E": true,
+  "M": false,
+  "F": false,
+  "B": false,
+  "A": false,
+  "U": true
+ },
+ "wham_power_claim": false,
+ "unit_claim": false
+}
