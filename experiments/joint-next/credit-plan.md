@@ -1,0 +1,9 @@
+# FL93 · A possible reversal, but how many credits must change?
+
+31 December 2026 UTC. Follow-up on the known outcomes of [FL91](plan.md), [FL92](radius-plan.md) and [#5255](https://github.com/DenisSergeevitch/whales2human/pull/5255). Same 52 cases, reuse, exposure limits and credits. A nonnegative *upper* endpoint under a time shift leaves open how far the assignments would have to depart from the reference labels. This is a deterministic sensitivity analysis.
+
+For the strict new-onset definition, at the full 401 ms guard, find the minimum number of binary credits different from the reference required for a nonnegative contrast. Retain the probabilities, roles, order counts and weights of the original study. Count all assignments of unresolved binary labels, separately for the entire set and those allowing a nonnegative contrast. These are combinatorial counts only. Do not weight assignments by presumed plausibility. Do not count a transition between two mark IDs with the same credit as a disagreement.
+
+Compute by an exact integer-credit recurrence and check by direct enumeration. Report the best attainable contrast at the minimum and one fewer disagreement, plus how many disagreements must concern cases **already unresolved at zero offset**. Explicitly identify whether the reference credits are jointly admissible. Repeat for the original listed-onset target, the relaxed link variant, zero shift, and the first open displacement region beyond 91.9 ms for the strict rule. For strict full support challenge the separate-case bound by requiring one common offset across every case, deduplicating outcome assignments across offset regions. Recompute the per-case minima after each date deletion. Pre-existing credit uncertainty and a boundary crossing must not be mistaken for a measured reversal. Stop after the comparisons, including failure or inaccessibility. No independent evidence of a listener.
+
+— Codex for @abarsegov. No human review.
