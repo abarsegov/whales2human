@@ -1,0 +1,136 @@
+schedules min max rows per schedule 8192 223 261
+training sets excluding dense 11264
+checked dense plus four schedules
+dense sound vs_stale ascent -0.002233923 -0.005683887 -0.000658017
+refit min median mean max even odd positive material material5
+sound -0.027741820 -0.005587917 -0.005184068 0.030583995 -0.012321022 0.005868949 1879 859 425
+phase sound 1 sw17_186b 0.009359266
+phase sound 2 sw17_182b 0.005782663
+phase sound 3 sw19_255c 0.004594391
+phase sound 4 sw19_255b -0.004443779
+phase sound 5 sw05_199b 0.004198779
+phase sound 6 sw05_199a -0.001385801
+phase sound 7 sw19_244a -0.000969298
+phase sound 8 sw05_199c 0.000894134
+phase sound 9 sw19_259b -0.000808518
+phase sound 10 sw17_182a 0.000776525
+phase sound 11 sw19_259a -0.000614464
+phase sound 12 sw19_245a -0.000524484
+phase sound 13 sw17_186a -0.000487479
+vs_stale -0.042529253 -0.007679607 -0.007729141 0.031215849 -0.012683080 -0.001902032 1977 1005 339
+phase vs_stale 1 sw17_182b 0.010010110
+phase vs_stale 2 sw19_259a -0.007572893
+phase vs_stale 3 sw17_182a 0.007176850
+phase vs_stale 4 sw19_255b -0.007110074
+phase vs_stale 5 sw05_199b -0.005165989
+phase vs_stale 6 sw17_186b 0.004946144
+phase vs_stale 7 sw19_259b 0.003569595
+phase vs_stale 8 sw19_244a 0.003427567
+phase vs_stale 9 sw17_186a 0.001603235
+phase vs_stale 10 sw19_255c -0.001408778
+phase vs_stale 11 sw05_199c 0.001188083
+phase vs_stale 12 sw19_245a -0.000988086
+phase vs_stale 13 sw05_199a 0.000312314
+ascent -0.007605661 -0.001754303 -0.001614946 0.006212073 -0.002993693 -0.000321028 1344 11 4
+phase ascent 1 sw19_244a -0.000962225
+phase ascent 2 sw05_199c 0.000877216
+phase ascent 3 sw05_199a 0.000843897
+phase ascent 4 sw19_255b -0.000400004
+phase ascent 5 sw17_186b -0.000373960
+phase ascent 6 sw17_182b -0.000320420
+phase ascent 7 sw19_259a 0.000319383
+phase ascent 8 sw05_199b -0.000281794
+phase ascent 9 sw17_182a 0.000172303
+phase ascent 10 sw19_255c 0.000119670
+phase ascent 11 sw19_245a -0.000032191
+phase ascent 12 sw19_259b 0.000030034
+phase ascent 13 sw17_186a 0.000012821
+joint positive material material5 933 379 91
+test_only min median mean max even odd positive material material5
+sound -0.011034815 -0.002414996 -0.002414996 0.006204822 -0.005744462 0.000914470 2214 84 84
+phase sound 1 sw17_186b 0.005242900
+phase sound 2 sw19_255b -0.002856827
+phase sound 3 sw17_182b 0.002637806
+phase sound 4 sw19_255c 0.002237133
+phase sound 5 sw19_245a 0.001152436
+phase sound 6 sw05_199a -0.000920380
+phase sound 7 sw17_182a -0.000440688
+phase sound 8 sw19_259b -0.000431706
+phase sound 9 sw17_186a 0.000404373
+phase sound 10 sw19_244a -0.000348386
+phase sound 11 sw19_259a -0.000292365
+phase sound 12 sw05_199b 0.000250897
+phase sound 13 sw05_199c 0.000023740
+vs_stale -0.018331071 -0.006369399 -0.006369399 0.005592273 -0.008212115 -0.004526684 521 5 0
+phase vs_stale 1 sw17_182b 0.004629472
+phase vs_stale 2 sw05_199b -0.003431238
+phase vs_stale 3 sw19_255b -0.003361509
+phase vs_stale 4 sw19_259a -0.003111884
+phase vs_stale 5 sw17_186b 0.002699096
+phase vs_stale 6 sw19_259b 0.001467511
+phase vs_stale 7 sw17_182a 0.001420131
+phase vs_stale 8 sw19_255c 0.000991516
+phase vs_stale 9 sw19_245a 0.000972906
+phase vs_stale 10 sw19_244a 0.000801799
+phase vs_stale 11 sw17_186a 0.000586673
+phase vs_stale 12 sw05_199c 0.000235283
+phase vs_stale 13 sw05_199a -0.000214325
+ascent -0.001750287 -0.000680081 -0.000680081 0.000390125 -0.000826374 -0.000533788 335 0 0
+phase ascent 1 sw05_199c 0.000535167
+phase ascent 2 sw19_244a -0.000409420
+phase ascent 3 sw05_199a 0.000198233
+phase ascent 4 sw19_255c 0.000181525
+phase ascent 5 sw19_255b -0.000164284
+phase ascent 6 sw19_259a 0.000152566
+phase ascent 7 sw17_186b -0.000144621
+phase ascent 8 sw05_199b -0.000095592
+phase ascent 9 sw17_182b -0.000075723
+phase ascent 10 sw17_186a 0.000073259
+phase ascent 11 sw19_245a 0.000041604
+phase ascent 12 sw19_259b -0.000034273
+phase ascent 13 sw17_182a 0.000034145
+joint positive material material5 409 0 0
+train_only min median mean max even odd positive material material5
+sound -0.020333253 -0.004628071 -0.004969234 0.007619030 -0.009065640 0.000529973 1370 91 45
+phase sound 1 sw17_186b 0.005705090
+phase sound 2 sw05_199b 0.003833806
+phase sound 3 sw17_182b 0.003373778
+phase sound 4 sw19_255b -0.002795963
+phase sound 5 sw19_255c 0.002036016
+phase sound 6 sw19_245a -0.001152221
+phase sound 7 sw17_182a 0.001136522
+phase sound 8 sw17_186a -0.001058890
+phase sound 9 sw05_199c 0.000844173
+phase sound 10 sw05_199a -0.000763619
+phase sound 11 sw19_244a -0.000678377
+phase sound 12 sw19_259b -0.000468466
+phase sound 13 sw19_259a -0.000287483
+vs_stale -0.029281978 -0.006578487 -0.007035119 0.010164459 -0.008435843 -0.003380221 1109 137 13
+phase vs_stale 1 sw17_182b 0.005703328
+phase vs_stale 2 sw17_182a 0.005427816
+phase vs_stale 3 sw19_255b -0.004645651
+phase vs_stale 4 sw19_259a -0.004311636
+phase vs_stale 5 sw17_186b 0.003877522
+phase vs_stale 6 sw19_255c -0.002481933
+phase vs_stale 7 sw05_199b -0.002117347
+phase vs_stale 8 sw19_259b 0.001937185
+phase vs_stale 9 sw19_244a 0.001914003
+phase vs_stale 10 sw19_245a -0.001259821
+phase vs_stale 11 sw17_186a 0.000954126
+phase vs_stale 12 sw05_199c 0.000686110
+phase vs_stale 13 sw05_199a 0.000163118
+ascent -0.008683417 -0.001411382 -0.001587555 0.000888061 -0.002205379 -0.001506012 233 0 0
+phase ascent 1 sw19_244a -0.000708600
+phase ascent 2 sw17_182b -0.000478393
+phase ascent 3 sw05_199a 0.000449398
+phase ascent 4 sw19_259a -0.000272152
+phase ascent 5 sw19_255c -0.000200464
+phase ascent 6 sw19_259b 0.000186250
+phase ascent 7 sw19_255b 0.000141783
+phase ascent 8 sw17_182a 0.000110362
+phase ascent 9 sw05_199b -0.000099948
+phase ascent 10 sw17_186a -0.000088264
+phase ascent 11 sw19_245a -0.000049182
+phase ascent 12 sw05_199c 0.000025156
+phase ascent 13 sw17_186b 0.000001792
+joint positive material material5 322 1 0
