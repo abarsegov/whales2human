@@ -1,0 +1,20 @@
+histories V F common 174 86 41 41
+2018-05-20 series marks role2 171 980 79
+flow [('V cue: cue available', 43), ('V cue: prefix conflict', 1), ('V endpoint: mark by decision', 14), ('V endpoint: no mark by cap', 5), ('V endpoint: scored endpoint', 25), ('ambiguous or active prefix', 8), ('base prefix eligible', 44), ('earlier active or unresolved', 19), ('insufficient prefix', 8)]
+2018-05-23 series marks role2 140 794 43
+flow [('V cue: cue available', 29), ('V endpoint: mark by decision', 7), ('V endpoint: no mark by cap', 3), ('V endpoint: scored endpoint', 19), ('ambiguous or active prefix', 4), ('base prefix eligible', 29), ('earlier active or unresolved', 2), ('insufficient prefix', 8)]
+two selectors agree 43
+FL195 T-TR 0.007739863 training prevalence 0.626446470
+max train/test probability discrepancy below 1e-7, direct donors within 1e-12
+primary n sheets y1 match mismatch half prior G GR T TR T-TR
+2018-05-20 16 3 10 11 5 0.250000000 0.234377092 0.289186794 0.302431965 0.298981465 0.312188800 -0.013207335
+2018-05-23 18 3 13 15 3 0.250000000 0.209790279 0.166414298 0.173102845 0.160740718 0.167027159 -0.006286441
+represented 34 6 23 26 8 0.250000000 0.222083685 0.227800546 0.237767405 0.229861092 0.239607979 -0.009746888
+sheet omissions retaining two dates, min max 6 -0.010717107 -0.001569011
+support True all gates False
+relaxed n sheets y1 match mismatch half prior G GR T TR T-TR
+2018-05-20 24 3 17 17 7 0.250000000 0.213302681 0.237168091 0.241803723 0.245762119 0.250572584 -0.004810464
+2018-05-23 19 4 14 16 3 0.250000000 0.206093013 0.159868240 0.166024797 0.153967368 0.159797093 -0.005829725
+represented 43 7 31 33 10 0.250000000 0.209697847 0.198518166 0.203914260 0.199864743 0.205184838 -0.005320095
+sheet omissions retaining two dates, min max 7 -0.009001262 0.002418323
+support True all gates False
