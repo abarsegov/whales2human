@@ -1,0 +1,8 @@
+{
+ "pair": true,
+ "high_noise": false,
+ "screen": false,
+ "shared_proxy_veto": true,
+ "unit_claim": false,
+ "earlier_stops": true
+}
