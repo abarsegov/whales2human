@@ -1,0 +1,36 @@
+{
+  "plan": "a7eb89e41a27760c3e438358cd2c35a2ca29f489",
+  "implementation": "32068164f0f7e3ec34b3d3573b2e6cf631d09e2a",
+  "feature_lock": "3434508dac76a1dad3a6030157176671870f82267a9b430b6c996deae21929f5",
+  "prediction_lock": "66113f24a85466fee14e70ca88807a4de9cc937a9e7c1e6e6573cc01e0d9741c",
+  "ledger": "83c939f02c507dd6ce49f6d3f1291bebb60109c905acc16f4d94c43037e03199",
+  "sources": [
+    131,
+    135
+  ],
+  "held_draws": [
+    12,
+    23
+  ],
+  "physical_events": 1440,
+  "stored_renderings_per_event": 2,
+  "frame_placements": 2,
+  "anchor_choices_per_method": 3,
+  "methods": [
+    "H",
+    "D",
+    "U",
+    "W"
+  ],
+  "predictions": 69120,
+  "common_units_per_ms": 1411200,
+  "resolution": 1e-7,
+  "results": [
+    "PASS S140 pure grid and peak, cancellation, interaction, copied inputs, support, gaps and dominance",
+    "PASS S140 crossed cells 3434508dac76a1dad3a6030157176671870f82267a9b430b6c996deae21929f5 diagonal 1.2079226507921703e-13 CPU 36.891",
+    "PASS S140 raw clocks, masks, native support and 69120 vectors, max error 1.9895196601282805e-13 CPU 47.891",
+    "PASS S140 sealed predictions 66113f24a85466fee14e70ca88807a4de9cc937a9e7c1e6e6573cc01e0d9741c diagonal 4.192202140984591e-13 CPU 31.078",
+    "PASS S140 score 83c939f02c507dd6ce49f6d3f1291bebb60109c905acc16f4d94c43037e03199 CPU 7.047",
+    "PASS S140 direct refit, 69120 predictions, every draw, gap and decision, max difference 1.4779288903810084e-12 CPU 158.719"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+ "H_vector": "grid",
+ "H_ms": "unresolved",
+ "D_vector": "grid",
+ "D_ms": "unresolved",
+ "U_vector": "unresolved",
+ "U_ms": "unresolved",
+ "W_vector": "peak",
+ "W_ms": "peak"
+}

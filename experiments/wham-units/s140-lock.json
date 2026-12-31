@@ -1,0 +1,17 @@
+{
+ "cells": "3434508dac76a1dad3a6030157176671870f82267a9b430b6c996deae21929f5",
+ "predictions": "50db37cf3e0a3746a8143862541b903e372e265fea1d81f926a5c3f47a73b301",
+ "scales": "7c32b2831362f3c3010156fc7cf410c3bb3450f677de788ba4056a9cd7d49d0f",
+ "methods": "HDUW",
+ "shape": [
+  4,
+  2,
+  12,
+  2,
+  2,
+  30,
+  2,
+  3
+ ],
+ "diagonal_error": 4.192202140984591e-13
+}
