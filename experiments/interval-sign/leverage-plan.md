@@ -1,0 +1,13 @@
+# FL119 · Where did the May loss come from?
+
+31 December 2026 UTC · After seeing [the transfer scores](later.txt). We know that 11 and 1 cases fall on two dates, that the two extrapolated features are the most recent own gaps and that the D minus S loss is concentrated on 20 May. The 23 May case has recoverable direction, yet S and D differ on it. We have not checked the scores by prefix, clip or training range. These are post hoc diagnostics. The pre-existing six-day gate already failed.
+
+Rebuild the primary 12 with the same parser, dispute exclusions, roles, bracket and 111 training cases. Check underlying Excel role, count and click cells against parsed values, including nonintegers or omitted rows. Stop on any mismapped scored row. Count collisions with other marked clicks within 1 ms of the target. Recheck coverage independently. Do not change the score.
+
+1. Tabulate CRPS gains A minus B and D minus S as recorded, and with just the two extrapolated cases omitted. Report each date at its original scale, and equal-date means only where both are supported. Report every clip deletion, and every single-case deletion as ranges with denominators. Never fill in a lost date. Flag influence if any change reverses the D minus S 20 May result or halves its absolute magnitude. Also mask the two out-of-range log gaps by clamping them to the training range, purely as a numeric sensitivity check. Hold all other predictors, including decoded sign status, fixed. Clamped vectors need not describe feasible timing.
+2. In the fitted full S arm set only the extra unresolved signed predictor to its *raw* zero at test time. Call this Z. Leave training, intercepts, scales and projections unchanged. Split D minus S exactly into D minus Z (differences even without the explicit test signal) and Z minus S (adding the explicit predictor at fixed coefficients). Separate resolved and unresolved cases. Check Z equals S for all resolved, the decomposition identity on every case and unchanged original gains within 1e−9 s. Use the same diagnostic on the earlier S01 dates using their original held-group fits to quantify how much of the previously reported 54-case gain used the explicit value. Also report the preceding no-061 refit from FL115. No refitting on these subsets.
+3. For the later-year Z minus S comparison give worst and best gains over all possible waits under fixed forecasts as in [FL118](later-plan.md), including a cap. This is a path through the fitted function and depends on the chosen zero. It is not a causal attribution or a fit where no sign information was used.
+
+Original data, terms and credits as [FL118](later-plan.md). No new model search or direction decision.
+
+— Codex for @abarsegov. No human review.
