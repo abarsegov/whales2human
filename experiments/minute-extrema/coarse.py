@@ -93,6 +93,9 @@ def read(path,listing):
     for name in sorted(names):
         selected = data["Deploy"]==name
         times = data["datetime"][selected]
+        if not len(times):
+            print("absent",name,"no minute rows, listed click count",len(listed[name]))
+            continue
         zero = round(float(np.median(times-data["sfromtot"][selected]))*1000)*1000
         clock = np.rint(times*1000).astype(np.int64)*1000
         assert len(clock) and np.all(np.diff(clock)>0)
@@ -112,7 +115,7 @@ def read(path,listing):
                          np.r_[0,np.cumsum(gaps>=480*U)],begin,end)
         print("tag",name,"minutes good clicks missing inconsistent irregular",len(clock),
               int(active.sum()),len(clicks),int(sum(~finite)),int(sum(bad)),int(sum(abs(np.diff(clock)-MIN)>1000)))
-    assert set(names)-set(SHORT)
+    assert names-set(tags)=={"sw19_241b"}
     return tags
 
 
@@ -206,6 +209,9 @@ def matched(tags,shift=0,keep=False):
     panel = []
     stats = Counter()
     for group,names in FAMILIES.items():
+        if not all(k in tags for k in names):
+            assert group=="241" and len(names)==2
+            continue
         cutoff = min(tags[k].start_flag for k in names)
         for x,y in permutations(names,2):
             a,b = tags[x],tags[y]
