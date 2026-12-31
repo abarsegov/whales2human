@@ -1,0 +1,9 @@
+verified S19A=17b37605e56a S01=1856c8bf915c project=9d359f3acc23
+records 151 local states 300 ambiguous 21 dates 14 worlds 3145728
+nontrivial dimensions 3 16 4 2 4 2 2 2 joint table representations 12288
+panel 1 min 230 356 numerator 12357 shift-only 12.369369 pooled 12.357000
+panel 1 max 228 354 numerator 13555 shift-only 13.568569 pooled 13.555000
+panel 2 min 229 355 numerator 12206 shift-only 12.218218 pooled 12.206000
+panel 2 max 227 353 numerator 13507 shift-only 13.520521 pooled 13.507000
+panel digest d4bb4b2ff777ae142d333f33f759db8bba6cc5e984eedac8d986206d04f30447
+timings finite, no failures
