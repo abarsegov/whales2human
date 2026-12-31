@@ -41,7 +41,9 @@ def archive(path, libs=None):
     tag = np.asarray(table["ind"], str)
     idx = np.arange(1,len(t)+1)
     assert len(idx) == len(keep) == 17710
-    np.testing.assert_array_equal(idx, table.index.to_numpy(dtype=int))
+    # S300F locators are 1-based positions. #553 uses the distinct R row names.
+    rnames = table.index.to_numpy(dtype=int)
+    assert len(set(rnames)) == len(idx)
     add = np.zeros(len(t), bool)
     for item in csv.DictReader(io.StringIO(blob(TABLE))):
         if int(item["add_starts_per_row"]) > 0:
@@ -74,7 +76,7 @@ def archive(path, libs=None):
                 ii = ii[np.argsort(t[ii])]
                 assert len(ii) and (np.diff(t[ii]) == 60).all()
                 assert np.isin(flag[ii][np.isfinite(flag[ii])], [0.,1.]).all()
-                tags[code] = m.Tag(idx[ii], t[ii], d[ii], f[ii], flag[ii],
+                tags[code] = m.Tag(rnames[ii], t[ii], d[ii], f[ii], flag[ii],
                                    mask[ii] & np.isfinite(d[ii]), mask[ii])
         rows = m.select(tags,m.TEST)
         for rec in rows:
