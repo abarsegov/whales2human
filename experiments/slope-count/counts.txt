@@ -1,0 +1,23 @@
+sample subset N groups positive baseline-SSE saving contribution-pp share-% subset-gain-%
+original all 1415 13 11 295.5979571 +9.8617700 +3.33621 +100.000 +3.33621
+original same 1151 13 10 82.2609826 +2.1475758 +0.72652 +21.777 +2.61069
+original changed 264 11 7 213.3369744 +7.7141942 +2.60969 +78.223 +3.61597
+original to-O 74 11 8 34.2622753 +4.9186595 +1.66397 +49.876 +14.35590
+original other 190 10 5 179.0746991 +2.7955347 +0.94572 +28.347 +1.56110
+original same refit percent 1.082844
+original omit-group net share range +25.299 +92.935
+screen all 1077 11 9 238.8108796 +5.7042513 +2.38861 +100.000 +2.38861
+screen same 867 11 8 55.1889739 +0.7066896 +0.29592 +12.389 +1.28049
+screen changed 210 10 6 183.6219056 +4.9975616 +2.09269 +87.611 +2.72166
+screen to-O 61 10 8 24.7713505 +2.6514448 +1.11027 +46.482 +10.70367
+screen other 149 9 4 158.8505551 +2.3461168 +0.98242 +41.129 +1.47693
+screen same refit percent 0.089914
+screen omit-group net share range +22.457 +96.771
+strict all 682 10 7 177.9647004 +3.3200950 +1.86559 +100.000 +1.86559
+strict same 545 10 7 36.4085936 +0.6503704 +0.36545 +19.589 +1.78631
+strict changed 137 9 5 141.5561068 +2.6697246 +1.50014 +80.411 +1.88598
+strict to-O 31 8 5 10.3091017 +0.9236962 +0.51903 +27.821 +8.96001
+strict other 106 8 3 131.2470051 +1.7460284 +0.98111 +52.590 +1.33034
+strict same refit percent 2.202218
+strict omit-group net share range +48.479 +90.861
+parent gains, MSE, normal equations and partitions verified
