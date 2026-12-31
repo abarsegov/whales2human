@@ -1,0 +1,17 @@
+issues 93 unknown 39
+agree own stale -0.007729004 +0.009143170
+disagree own stale -0.085661477 -0.063421599
+ties own stale -0.046695240 -0.027139214
+root upper, splits, exact -0.001775137 4 True
+best lower upper stale-at-witness -0.006984072 -0.006984072 +0.015950374
+agreeing with recent, ties 38 0
+own sign blocked True 0.01 blocked True
+issues 86 unknown 32
+agree own stale -0.029565848 +0.007829958
+disagree own stale -0.075306601 -0.060622729
+ties own stale -0.052436224 -0.026396386
+root upper, splits, exact -0.024964385 9 True
+best lower upper stale-at-witness -0.029468142 -0.029468142 +0.008552222
+agreeing with recent, ties 31 0
+own sign blocked True 0.01 blocked True
+small boxes, exhaustive optimum, direct held-block refits checked
