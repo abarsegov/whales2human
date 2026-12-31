@@ -1,0 +1,68 @@
+{
+ "coordinates": {
+  "H": [
+   false,
+   true
+  ],
+  "B": [
+   false,
+   false
+  ],
+  "D": [
+   false,
+   false
+  ],
+  "U": [
+   true,
+   false
+  ],
+  "T": [
+   false,
+   false
+  ],
+  "Y": [
+   true,
+   false
+  ],
+  "M": [
+   false,
+   true
+  ]
+ },
+ "temporal": {
+  "H": [
+   false,
+   true
+  ],
+  "B": [
+   false,
+   false
+  ],
+  "D": [
+   false,
+   false
+  ],
+  "U": [
+   false,
+   true
+  ],
+  "T": [
+   false,
+   false
+  ],
+  "Y": [
+   false,
+   true
+  ],
+  "M": [
+   false,
+   true
+  ]
+ },
+ "controls": true,
+ "time_controls": false,
+ "signed": false,
+ "folded": true,
+ "mechanism": false,
+ "unit_claim": false
+}
