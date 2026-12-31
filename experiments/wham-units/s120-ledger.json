@@ -1,0 +1,16 @@
+{
+ "prior": "3d0705de4d887c5480fcefcfff7e3f7d0ce20a74cac212c4a55a72f70b045eb7",
+ "code": {
+  "s120-plan.md": "c769550b54b070e40ccbb836eeb6c0a3b6bbab658ee2c1004bb60f61d08b1e95",
+  "s120_core.py": "7e77ebe6d9e379742d0d2ca9b563031279d03f3611151a466738eb036bdee3ef",
+  "s120_score.py": "9d10b6728d0c97e3d6e3d63529da8422cb2e823df7d5bb9ff310bd781f55d7f6",
+  "s120_examples.py": "5a2e61a910a583a68073ff5eeb2847d333be96c9421494593a81587c86b6563e"
+ },
+ "outputs": {
+  "s120-diffs.npy": "d9a2f1559bc320cbadc024f0b6ce5c8c29d2b643ad15db652eb15b15ae55230c",
+  "s120-counts.npy": "c9c7d984c4105aad51dac6b7f8aa41b5883ae8ffbcd0f10257cbb2801f271ef7",
+  "s120-power.csv": "d327fd53a3e5b821bbe310c8c19e0ba3c617e023ad0671fa02745956a0ff6f63",
+  "s120-pilot.csv": "7185878131fbfdf87a9aaae48507eb1f701d4acaf88e0b1a3b0d63db025a5506",
+  "s120-gates.json": "640acb33f0b0075e133fcfe1f63c13ae34d57d7b783401f87bee2ee21d921776"
+ }
+}
