@@ -48,9 +48,9 @@ def margin(s,h,e,u):
     return length*length-x*x-y*y
 
 
-def bracket(value):
+def bracket(value,radius=ERR):
     x = F(round(value*10**7),10**7)
-    return x-ERR,x+ERR
+    return x-radius,x+radius
 
 
 def inverse(s,y):
@@ -94,7 +94,7 @@ def certify(t,power,targets,s,emit,brackets,images):
         assert abs(y-j)<=60+M
         lo,hi = brackets[i]
         u = root(s,h,emit[i],1)
-        left,right = bracket(u)
+        left,right = bracket(u,2*ERR)  # Cover the full emission bracket.
         # For every emission in the bracket, the travel-time residual
         # increases in reception time and decreases in emission time.
         assert margin(s,h,lo,left)<0<margin(s,h,hi,right)
