@@ -64,11 +64,12 @@ def locate(url,meta,folders):
     return next((Path(d)/name(url) for d in folders if verified(Path(d)/name(url),meta)),None)
 
 
-def main(*folders):
+def main(*folders, files=None):
     assert __debug__
     dst = Path(folders[0])
     dst.mkdir(parents=True,exist_ok=True)
-    files = sources()
+    if files is None:
+        files = sources()
     def acquire(url):
         meta = files[url]
         if locate(url,meta,folders):
