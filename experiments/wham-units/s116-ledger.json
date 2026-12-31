@@ -1,0 +1,16 @@
+{
+ "prior": "7ead4bcb87151a107eccc9d9cdd739c928b8ece2046aff148764d731ec4ca34a",
+ "code": {
+  "s116-plan.md": "cae2b5edbeec88fba9e0d281711da13895aed49c8a5a0236284dcfadd022846c",
+  "s116_score.py": "bc0617af670d67b40e5d341f84d3d8291a4c0aa5eb7db36328d8081ce03eb097",
+  "s116_examples.py": "491af72275c4a55307b648efc85e1fc38445056836f2effefdfd08b3fcdecbd5"
+ },
+ "outputs": {
+  "s116-gates.json": "6b9c5fd5bbabaa913ba5b69cf615219de709777767fed59db40ae38581fba5ae",
+  "s116-benchmark.csv": "9e3dcecf296ab1831d0b02bfe897c1adef77b215520a34e5eb3062181e8eadc3",
+  "s116-summary.csv": "e3624c270ad38a371c36d24bf50edca35072d89e66044dc5dff5e0add4817597",
+  "s116-draws.csv": "f7bf5b3323979a4f9b38c8630ccc617499e8b9d304c40bcfa328c9cfaf62aff6",
+  "s116-bands.csv": "57954d9c3e2813e49fa5546b64eae34b3428712c33e8d968dcafc4b4b4eb5cbf",
+  "s116-paths.csv": "bc712ca1a1c3be520ea5054f89ea64525f63651e9823a1b80cbf3ba7f738dd81"
+ }
+}

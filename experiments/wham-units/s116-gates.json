@@ -1,0 +1,52 @@
+{
+ "arms": {
+  "H": {
+   "max_p": 0.3897705078125,
+   "common": true,
+   "coverage": true,
+   "passes": false
+  },
+  "B": {
+   "max_p": 0.4620361328125,
+   "common": false,
+   "coverage": true,
+   "passes": false
+  },
+  "D": {
+   "max_p": 0.2303466796875,
+   "common": false,
+   "coverage": true,
+   "passes": false
+  },
+  "T": {
+   "max_p": 0.6251220703125,
+   "common": true,
+   "coverage": true,
+   "passes": false
+  },
+  "M": {
+   "max_p": 0.0001220703125,
+   "common": true,
+   "coverage": true,
+   "passes": true
+  },
+  "K": {
+   "max_p": 1.0,
+   "common": false,
+   "coverage": true,
+   "passes": false
+  },
+  "V": {
+   "max_p": 0.0001220703125,
+   "common": true,
+   "coverage": true,
+   "passes": true
+  }
+ },
+ "controls": true,
+ "all_covered": true,
+ "reject_two_cuts": false,
+ "sign_certified": true,
+ "agree_all_draws": true,
+ "unit_claim": false
+}
