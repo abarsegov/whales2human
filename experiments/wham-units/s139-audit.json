@@ -1,0 +1,33 @@
+{
+  "plan": "99ad03f145096252836b830420bbebc71185c402",
+  "implementation": "c01e13e914c6419a280b941cac490bce06b26ccf",
+  "lock": "9a5a0472d7c20a566e9b50bd17c426b8be86a68e77cda62991a119ead6e4ac0c",
+  "ledger": "2e28c699c786b43f071f0aa85e6f657f3bc9f289c35de206a98d8160ac7e31a5",
+  "training": {
+    "source": "A",
+    "draws": [
+      0,
+      11
+    ],
+    "physical_events": 1440,
+    "rows": 2880
+  },
+  "held": {
+    "draws": [
+      12,
+      23
+    ],
+    "physical_events": 1440,
+    "views_per_event": 4,
+    "paths": 48,
+    "predictions": 46080
+  },
+  "tolerance_ms_exclusive": 0.25,
+  "absolute_prediction_check_ms": 1e-7,
+  "results": [
+    "PASS S139 strict tolerance, signs, views, paths, gates, constants, cycle and independent kernel fixtures",
+    "PASS S139 sealed predictions 9a5a0472d7c20a566e9b50bd17c426b8be86a68e77cda62991a119ead6e4ac0c CPU 16.766",
+    "PASS S139 score 2e28c699c786b43f071f0aa85e6f657f3bc9f289c35de206a98d8160ac7e31a5 CPU 2.781",
+    "PASS S139 direct refit, 46080 predictions, all events, guard and table decisions, max difference 4.092726504922872e-11 CPU 78.234"
+  ]
+}
