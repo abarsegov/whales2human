@@ -1,0 +1,14 @@
+{
+ "eligible": true,
+ "primary": {
+  "I": "no",
+  "B": "no"
+ },
+ "secondary": {
+  "I": "yes",
+  "B": "yes",
+  "M": "no"
+ },
+ "unit_claim": false,
+ "field_claim": false
+}

@@ -1,0 +1,170 @@
+{
+  "protocol": "88b5e749e4c8aa6cdc659b7f7b82a982b17fd80c",
+  "implementation": "b811f426112a9623b101f5902474ee4f077cf0ee",
+  "old_ledger": "5fbd56fc30decd9528f92a6227bf1b70505c84e160993766e736de91b36cbddb",
+  "sha256_seal": "da33e8bed04094678deefc8f5d17dcaf9d475929ab30b838b8a2244f9fa12153",
+  "sha256_lock": "f107281bc04dc15392e23f0c7409a9d98777630d1afee4d9d228eebad9048228",
+  "sha256_ledger": "e4f54cfa6c3da1f65dcd2f66a4bc6f684f2408292ff9ca79e5299ba7f3f2c85e",
+  "preflight": {
+    "native_and_converted": 288,
+    "placement_pairs": 144,
+    "differing_samples": 2,
+    "maximum_aligned_error": 4.336808689942018e-19,
+    "wall_seconds": 80.21899999992456,
+    "spectrum_error": 2.220446049250313e-15,
+    "sha256": "81bb0f940126397038f70c1f70ff0a635d9ffdf5b95f93653a1746abb56e953a"
+  },
+  "collection": {
+    "wall_seconds": 344,
+    "error": 6.084022174945858e-14,
+    "chunks": 24
+  },
+  "detectors": [
+    {
+      "panel": "B",
+      "detector": "ac",
+      "ms": 0,
+      "recordings": 48,
+      "peaks": 1440,
+      "low": 30,
+      "high": 30,
+      "max_error_ticks": 264600,
+      "eligible": 48,
+      "nonempty": 48
+    },
+    {
+      "panel": "B",
+      "detector": "ac",
+      "ms": 30,
+      "recordings": 48,
+      "peaks": 1440,
+      "low": 30,
+      "high": 30,
+      "max_error_ticks": 264600,
+      "eligible": 48,
+      "nonempty": 48
+    },
+    {
+      "panel": "B",
+      "detector": "wh",
+      "ms": 0,
+      "recordings": 48,
+      "peaks": 1440,
+      "low": 30,
+      "high": 30,
+      "max_error_ticks": 11658438,
+      "eligible": 48,
+      "nonempty": 48
+    },
+    {
+      "panel": "B",
+      "detector": "wh",
+      "ms": 30,
+      "recordings": 48,
+      "peaks": 1440,
+      "low": 30,
+      "high": 30,
+      "max_error_ticks": 11856436,
+      "eligible": 48,
+      "nonempty": 48
+    },
+    {
+      "panel": "I",
+      "detector": "ac",
+      "ms": 0,
+      "recordings": 48,
+      "peaks": 1440,
+      "low": 30,
+      "high": 30,
+      "max_error_ticks": 264600,
+      "eligible": 48,
+      "nonempty": 48
+    },
+    {
+      "panel": "I",
+      "detector": "ac",
+      "ms": 30,
+      "recordings": 48,
+      "peaks": 1440,
+      "low": 30,
+      "high": 30,
+      "max_error_ticks": 264600,
+      "eligible": 48,
+      "nonempty": 48
+    },
+    {
+      "panel": "I",
+      "detector": "wh",
+      "ms": 0,
+      "recordings": 48,
+      "peaks": 1440,
+      "low": 30,
+      "high": 30,
+      "max_error_ticks": 11459884,
+      "eligible": 48,
+      "nonempty": 48
+    },
+    {
+      "panel": "I",
+      "detector": "wh",
+      "ms": 30,
+      "recordings": 48,
+      "peaks": 1440,
+      "low": 30,
+      "high": 30,
+      "max_error_ticks": 11640278,
+      "eligible": 48,
+      "nonempty": 48
+    },
+    {
+      "panel": "N",
+      "detector": "ac",
+      "ms": 0,
+      "recordings": 48,
+      "peaks": 0,
+      "low": 0,
+      "high": 0,
+      "max_error_ticks": 0,
+      "eligible": 0,
+      "nonempty": 0
+    },
+    {
+      "panel": "N",
+      "detector": "ac",
+      "ms": 30,
+      "recordings": 48,
+      "peaks": 0,
+      "low": 0,
+      "high": 0,
+      "max_error_ticks": 0,
+      "eligible": 0,
+      "nonempty": 0
+    },
+    {
+      "panel": "N",
+      "detector": "wh",
+      "ms": 0,
+      "recordings": 48,
+      "peaks": 17,
+      "low": 0,
+      "high": 2,
+      "max_error_ticks": 0,
+      "eligible": 0,
+      "nonempty": 16
+    },
+    {
+      "panel": "N",
+      "detector": "wh",
+      "ms": 30,
+      "recordings": 48,
+      "peaks": 7,
+      "low": 0,
+      "high": 1,
+      "max_error_ticks": 0,
+      "eligible": 0,
+      "nonempty": 7
+    }
+  ],
+  "raw_audit": "288 unique 5784 WhAM events {'wave': 6.328271240363392e-15, 'projection': 3.9968028886505635e-15, 'difference': 5.240252676230739e-14, 'sum': 5.684341886080802e-14, 'acoustic': 9.947598300641403e-14} CPU 82.12",
+  "score_audit": "events, decisions and permutations, projections 5.551115123125783e-16 eligible True\nCPU 10.38"
+}
