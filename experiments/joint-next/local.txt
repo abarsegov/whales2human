@@ -1,0 +1,25 @@
+FL148 calibrated baseline, order and recency scores verified 454
+FL148 calibrated baseline, order and recency scores verified 449
+parts are same voice, same class different voice, opposite classes
+scored 454 groups 6 cases with >1 active C 123
+same voice n 436 days [('061', 199), ('078', 21), ('085', 87), ('090', 42), ('091', 24), ('097', 8), ('100', 24), ('106', 7), ('114', 5), ('115', 3), ('119', 7), ('134', 9)] W C join 212 224
+same class only n 6 days [('061', 5), ('078', 1)] W C join 0 6
+opposite classes n 12 days [('061', 8), ('078', 4)] W C join 12 0
+V vs A changed 454 6 bits Brier 0.0953988959 0.0321997908 delete 0.0262232168 0.1274119842 parts 0.0943062146 0.0002981454 0.0007945360
+V vs J changed 230 6 bits Brier -0.0013300662 -0.0004359043 delete -0.0024769943 0.0016228207 parts -0.0010751643 -0.0002549019 0.0000000000
+V vs R changed 18 2 bits Brier 0.0012979245 0.0002761733 delete -0.0004058695 0.0019633789 parts 0.0000000000 0.0001423678 0.0011555567
+V vs U changed 55 3 bits Brier -0.0000159525 0.0000239743 delete -0.0002454758 0.0001456836 parts -0.0000911303 0.0000751779 0.0000000000
+V vs L changed 242 6 bits Brier 0.0023061164 0.0005455250 delete -0.0018279178 0.0059862398 parts -0.0010751643 -0.0002549019 0.0036361826
+R vs L bits 0.0010081919
+scored 449 groups 6 cases with >1 active C 120
+same voice n 432 days [('061', 198), ('078', 20), ('085', 87), ('090', 42), ('091', 24), ('097', 8), ('100', 23), ('106', 6), ('114', 5), ('115', 3), ('119', 7), ('134', 9)] W C join 209 223
+same class only n 6 days [('061', 5), ('078', 1)] W C join 0 6
+opposite classes n 11 days [('061', 7), ('078', 4)] W C join 11 0
+V vs A changed 449 6 bits Brier 0.1148129446 0.0386832171 delete 0.0495200752 0.1496322517 parts 0.1139380229 0.0002925590 0.0005823626
+V vs J changed 229 6 bits Brier -0.0014721655 -0.0004786507 delete -0.0026475135 0.0014523015 parts -0.0012335938 -0.0002385717 0.0000000000
+V vs R changed 17 2 bits Brier 0.0010291428 0.0001969593 delete -0.0004221043 0.0016570757 parts 0.0000000000 0.0001390916 0.0008900512
+V vs U changed 55 3 bits Brier -0.0000251160 0.0000211774 delete -0.0002470456 0.0001362572 parts -0.0000985116 0.0000733956 0.0000000000
+V vs L changed 240 6 bits Brier 0.0016723889 0.0003448200 delete -0.0018697953 0.0052257669 parts -0.0012335938 -0.0002385717 0.0031445545
+R vs L bits 0.0006432462
+full criteria, strict positive, overall False False False
+local race, class aggregation, score arithmetic and synthetic checks passed
