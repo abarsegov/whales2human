@@ -1,0 +1,51 @@
+prefix vs independent baseline-before-first-positive row differences 0
+prefix 2019 tag bins 4449
+joint 2019 tag bins 4414
+baseline 2019 tag bins 7105
+other session and sonar labels [(('Baseline', 'no'), 4170), (('Baseline', 'yes'), 6), (('Post HPASS-C', 'no'), 94), (('Post HPASS-D', 'no'), 445), (('Post MPASS-C', 'no'), 236), (('Post NSF', 'no'), 385), (('Post NSF', 'yes'), 8), (('Post TSF', 'no'), 167), (('Post TSF', 'yes'), 3), (('Post TSS', 'no'), 8), (('Post XHPAS-C', 'no'), 507), (('Post XHPAS-C', 'yes'), 1), (('Post XHPAS-D', 'no'), 458), (('TSF', 'yes'), 8), (('TSS', 'yes'), 5)]
+tag native calendar missing ambiguous max_ms prefix prefix_missing prefix_ambiguous first_scheduled first_broad
+sw19_241a 1406 1257 1406 0 None 346 346 0 ('HPASS-C', 'yes') ('HPASS-C', 'yes')
+sw19_241b 1254 0 1254 0 None 346 346 0 None None
+sw19_244a 2075 1890 185 0 0 1637 0 0 ('XHPAS-D', 'yes') ('Baseline', 'yes')
+sw19_245a 773 748 25 0 0 196 0 0 ('XHPAS-D', 'yes') ('TSF', 'yes')
+sw19_255b 1059 1036 23 0 0 476 0 0 ('XHPAS-D', 'yes') ('Baseline', 'yes')
+sw19_255c 492 491 492 0 None 473 473 0 ('XHPAS-D', 'yes') ('Baseline', 'yes')
+sw19_259a 363 346 17 0 0 241 0 0 None None
+sw19_259b 1352 1298 54 0 0 734 0 0 ('NSF', 'no') ('NSF', 'no')
+scheduled no documented cutoff in pair / too late / lost 0 0 269
+date lost n marked zero history cue and gain
+2005-07-18 0 236 84 23.0089297 23.7141257 23.7141257 0.0000000
+2017-07-01 0 33 9 18.7658260 18.6634091 18.6634091 0.0000000
+2017-07-05 0 117 31 15.9282814 21.4000932 21.4000932 0.0000000
+2019-08-29/30 84 0
+2019-09-02 0 70 29 23.5829113 25.8255154 25.8255154 0.0000000
+2019-09-12 185 0
+2019-09-16 0 126 73 26.4171123 25.9864639 25.9864639 0.0000000
+primary 582 5 0 21.5406122 23.1179215 23.1179215 0.0000000
+common 524 5 0 21.7664397 23.2161111 23.2161111 0.0000000
+future 524 5 2 21.7664397 23.2161111 23.1819904 0.0341207
+any no documented cutoff in pair / too late / lost 0 255 339
+date lost n marked zero history cue and gain
+2005-07-18 0 236 84 23.0089297 22.9426741 22.9426741 0.0000000
+2017-07-01 0 33 9 18.7658260 18.6915656 18.6915656 0.0000000
+2017-07-05 0 117 31 15.9282814 23.4886539 23.4886539 0.0000000
+2019-08-29/30 84 0
+2019-09-02 70 0
+2019-09-12 185 0
+2019-09-16 0 126 73 26.4171123 25.5442133 25.5442133 0.0000000
+primary 512 4 0 21.0300374 22.6667767 22.6667767 0.0000000
+common 458 4 0 21.4275323 22.6999902 22.6999902 0.0000000
+future 458 4 2 21.4275323 22.6999902 22.5923267 0.1076635
+extra no documented cutoff in pair / too late / lost 0 255 339
+date lost n marked zero history cue and gain
+2005-07-18 0 236 84 23.0089297 22.9426741 22.9426741 0.0000000
+2017-07-01 0 33 9 18.7658260 18.6915656 18.6915656 0.0000000
+2017-07-05 0 117 31 15.9282814 23.4886539 23.4886539 0.0000000
+2019-08-29/30 84 0
+2019-09-02 70 0
+2019-09-12 185 0
+2019-09-16 0 126 73 26.4171123 25.5442133 25.5442133 0.0000000
+primary 512 4 0 21.0300374 22.6667767 22.6667767 0.0000000
+common 458 4 0 21.4275323 22.6999902 22.6999902 0.0000000
+future 458 4 2 21.4275323 22.6999902 22.5923267 0.1076635
+separate joins and solvers agree within 1e-8 m
