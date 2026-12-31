@@ -1,0 +1,14 @@
+S07 1387, 13 marks, all frames, energies, stereo lags and correlations match
+m12 required K m/s^2 128155972547824495000/9088565725146143691 14.100791745
+first open 66 (Fraction(1194284, 1198881), Fraction(2101381, 2109576), Fraction(-13804134961902500, 101858040033165423)) ok
+first attempt verified
+clock inverse direct slope, forward return vs direct slopes 1679579539415/1686087056304 3281/3321 75673/75342
+mark branch emission direct return energy_center 3 1 -92902583063661895/562029018768 34061 73272 33935
+mark branch emission direct return energy_center 6 2 -213089935745120465/1686087056304 73129 105524 73255
+mark branch emission direct return energy_center 9 1 -42699320788220264375/461004302644452 351128500/3281 145351 106893
+mark branch emission direct return energy_center 11 1 -40842335659954555/562029018768 127049 165140 127175
+mark branch emission direct return energy_center 12 2 -86547054086515535/1686087056304 148471 181197 148345
+mark branch emission direct return energy_center 13 2 -4396654263994361615825/127591265811692592 12516888745/75673 198208 165282
+last excluded / first open / first construction 65 66 66
+boundary 65 early max and late min inverse slopes 16719612/16784695 5463735/5484752 required excess 0.0000456244
+boundary 66 early max and late min inverse slopes 1194284/1198881 2101381/2109576 required excess -0.0000502580
