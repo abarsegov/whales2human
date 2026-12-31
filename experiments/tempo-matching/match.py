@@ -162,7 +162,7 @@ def weights(strata, matched=False):
 
 
 def score(pairs, values, weight):
-    return tuple(sum(weight[k]*mean(values[e][j] for e in group)
+    return tuple(sum(weight[k]*mean(F(values[e][j]) for e in group)
                      for k,group in pairs.items()) for j in (0,1))
 
 
