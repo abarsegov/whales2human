@@ -1,0 +1,19 @@
+{
+ "controls": true,
+ "eligible": false,
+ "increment": false,
+ "comparisons": [
+  {
+   "band": "near",
+   "median": 0.0,
+   "wins": 10,
+   "passed": false
+  },
+  {
+   "band": "broad",
+   "median": 0.20547289504036903,
+   "wins": 24,
+   "passed": true
+  }
+ ]
+}

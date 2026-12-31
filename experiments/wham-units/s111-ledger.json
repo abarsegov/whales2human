@@ -1,0 +1,12 @@
+{
+ "lock": "abf6ce5cf6db4e48aead8bd7da2938379afab7618a75770f8cf1fc4b289aeeb2",
+ "outputs": {
+  "s111-contrasts.csv": "26cafaacfbb71e87473234a7374379cdc67e12a044d1a4fe51b8f3206661ee74",
+  "s111-draws.csv": "7d7bd5cf05a0a53c0efe0524f619ede0d5eb16e60fb68dfb96a91c8ec4b7aac0",
+  "s111-parts.csv": "b1909a8099bb164742a759b9bfaabae460934693b657b22fe5a063c284277c74",
+  "s111-paths.csv": "ee0604f7d24c9271cde8063cae4f747f3acf3e090ae678653f7dd66017747b49",
+  "s111-summary.csv": "457160331a813a9f1324daf13224be397f3942a2e088065e72e8da0aca6583a8",
+  "s111-shifts.csv": "94318c840f6896000f47ddef21dbac91a69c0d5fd323da2fd62747e873dcd8bf",
+  "s111-gates.json": "a738c1caa27c8e7362cf8201c2a981790c3c43effe6edb881bfa548e93cc44c6"
+ }
+}
