@@ -65,8 +65,13 @@ def best(chain, rate, e=E):
             # First do the update from unrestricted count 0. For nonzero
             # histories restrict it by every incoming reachable component.
             t0, d0 = trip[0]
+            # Skip components that cannot reach even the first match.
             for count, prior in [(0, [(d0-e, d0+e)]), *states.items()]:
-                for l, h in prior:
+                radius = e+rate*(t0-prev)
+                j = bisect_left(prior, d0-radius, key=lambda p: p[1])
+                while j < len(prior) and prior[j][0] <= d0+radius:
+                    l, h = prior[j]
+                    j += 1
                     now = prev
                     for t, delta in trip:
                         stretch = (t-now)*rate
