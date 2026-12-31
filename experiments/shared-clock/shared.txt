@@ -1,0 +1,18 @@
+Local options in 150 lists: 1 31 1 75
+Common list from separate first motifs: sw15_061a
+1378 alone, free placements of H and L: 233 1153
+replay 124 [(42, 32, 21, 13, 31, 42), (32, 24, 15, 11, 26, 32)]
+124 full
+breaks rates maps fixed min max 14 73 355 32 32 42
+124 strict
+breaks rates maps fixed min max 12 65 303 24 24 32
+first strict minimizer vs attainable shifted 24 24
+replay 7071 [(29, 28, 16, 9, 27, 29), (19, 18, 12, 8, 18, 19)]
+7071 full
+breaks rates maps fixed min max 0 7 17 28 28 28
+7071 strict
+breaks rates maps fixed min max 0 7 17 18 18 18
+first strict minimizer vs attainable shifted 18 18
+full minimum vs original cap 60 58
+strict minimum vs original cap and witness 42 44 42
+strict tie or worse feasible
