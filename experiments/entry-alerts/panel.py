@@ -79,8 +79,8 @@ def blocks(table):
     return ids
 
 
-def roster(path):
-    tab,sounds = raw(path)
+def roster(path,tables=None):
+    tab,sounds = raw(path) if tables is None else tables
     days = blocks(tab)
     events = defaultdict(list)
     for tag,t,length,label,old in zip(*(sounds[k] for k in ('ind','sfromtot','duration','label','label_orig'))):
