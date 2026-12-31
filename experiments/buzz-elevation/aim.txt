@@ -1,0 +1,25 @@
+shift ms issued graded recent 0 205 204 116 [('graded', 204), ('session', 1)]
+historical pitch/depth agreement, nonzero, positive groups 170 204 6
+MAE hold toward old always reverse level imitate context plus
+19.44583382 19.74912164 19.92477802 20.22806584 19.89942494 19.60299234 19.99372181 20.36982440 20.43976749
+182 n recent gain 44 24 -0.96982717
+186 n recent gain 20 10 0.19636027
+199 n recent gain 26 16 0.17903502
+244 n recent gain 43 23 -0.74109365
+255 n recent gain 9 6 0.00000000
+259 n recent gain 62 37 -0.48420141
+gain, boot 2.5 and 97.5, omission min max -0.30328782 -0.66398338 0.04443153 -0.40321744 -0.16997995
+recent count toward shallower deeper tied 62 54 0
+both rivals disagree, n groups gain 46 6 -1.23717073
+increment over context -0.06994309
+right slope, best step, ceiling, grid 0.03175077 0.80179946 0.01472089 0.01471681
+step gain on graded recent and old -0.54854191 -1.04611718
+same events n groups recent old difference 27 5 -0.61853903 0.23328227 -0.85182130
+primary, discordance, context, same-event gates False False False False
+no-B n recent groups gain 91 50 6 -0.24814301
+no-199 n recent groups gain 178 100 5 -0.39975239
+shift ms issued graded recent -15000 205 205 120 [('graded', 205)]
+shift n recent groups gain 205 120 6 -0.17007739
+shift ms issued graded recent 15000 209 208 115 [('graded', 208), ('session', 1)]
+shift n recent groups gain 208 115 6 0.10300791
+all gates False
