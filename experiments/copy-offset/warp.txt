@@ -1,0 +1,12 @@
+side subset rows chains shared/free at 0 2 20 per thousand
+own all 41 3 1/10 2/10 8/22
+own robust 25 2 0/0 0/0 2/9
+own a2872 10 1 1/10 2/10 5/10
+own a2899 13 1 0/0 0/0 2/11
+own b2930 18 1 0/0 0/0 1/1
+other all 41 3 1/10 2/10 8/22
+other robust 25 2 0/0 0/0 3/8
+other a2872 10 1 1/10 2/10 5/10
+other a2899 13 1 0/0 0/0 2/5
+other b2930 18 1 0/0 0/0 1/7
+passed exact zero-rate ceilings, planted and brute-force checks
