@@ -1,0 +1,7 @@
+{
+ "controls": true,
+ "broad": false,
+ "directional": true,
+ "within_intervals": true,
+ "prior_stops_retained": true
+}
