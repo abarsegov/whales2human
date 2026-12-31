@@ -1,0 +1,10 @@
+{
+  "lock": "7dc8da6eaa39644c04cd9ad39425f50aa0525fa55e17472d2ec0cc9022083ef3",
+  "truth": "09f44eba8d8bff4f25d7a10abec1aab5865f2d8406e14088583052a6756b5f7b",
+  "files": {
+    "s91-query.csv": "87afad005047d3395ac8f7a1d2ee8c5723e2e5fd773af75cb60f8b3905eaa180",
+    "s91-assignment.csv": "59bd784ee36b582e9c3a017d6b062cadfece47c512d4a70716830d96d37ff177",
+    "s91-summary.csv": "fc4c727bbba1ac4e06dc74fcb90b9ca26624bb5c19291bce267cee80d625b43d",
+    "s91-decisions.json": "093a8aa63ef813cc4404e25f6f2382bf8865953a1df8645c912271dffe69400c"
+  }
+}

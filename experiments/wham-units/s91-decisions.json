@@ -1,0 +1,483 @@
+{
+  "calibration": true,
+  "primary": false,
+  "robust": false,
+  "specific": false,
+  "carrier": false,
+  "shared": false,
+  "overlap": 0,
+  "arms": {
+    "H": {
+      "clean": true,
+      "noise": 0,
+      "complete": 24,
+      "counts": {
+        "FreeSame": 0,
+        "FreeShift": 0,
+        "HeldSame": 0,
+        "HeldShift": 0,
+        "BurstSame": 0,
+        "BurstShift": 0
+      },
+      "every": 0,
+      "gain": [],
+      "freeLower": 0.0,
+      "robust": 0,
+      "unique": 0,
+      "specific": false,
+      "validated": false,
+      "transfer": false,
+      "qualified": [],
+      "gainLower": 0.0,
+      "carrier": false,
+      "prefixSuffix": {
+        "FreeSame": [
+          0,
+          0
+        ],
+        "FreeShift": [
+          0,
+          0
+        ],
+        "HeldSame": [
+          0,
+          0
+        ],
+        "HeldShift": [
+          0,
+          0
+        ],
+        "BurstSame": [
+          0,
+          0
+        ],
+        "BurstShift": [
+          0,
+          0
+        ],
+        "Every": [
+          0,
+          0
+        ],
+        "Gain": [
+          0,
+          0
+        ],
+        "Qualified": [
+          0,
+          0
+        ]
+      }
+    },
+    "D": {
+      "clean": true,
+      "noise": 0,
+      "complete": 24,
+      "counts": {
+        "FreeSame": 0,
+        "FreeShift": 0,
+        "HeldSame": 0,
+        "HeldShift": 0,
+        "BurstSame": 0,
+        "BurstShift": 0
+      },
+      "every": 0,
+      "gain": [],
+      "freeLower": 0.0,
+      "robust": 0,
+      "unique": 0,
+      "specific": false,
+      "validated": false,
+      "transfer": false,
+      "qualified": [],
+      "gainLower": 0.0,
+      "carrier": false,
+      "prefixSuffix": {
+        "FreeSame": [
+          0,
+          0
+        ],
+        "FreeShift": [
+          0,
+          0
+        ],
+        "HeldSame": [
+          0,
+          0
+        ],
+        "HeldShift": [
+          0,
+          0
+        ],
+        "BurstSame": [
+          0,
+          0
+        ],
+        "BurstShift": [
+          0,
+          0
+        ],
+        "Every": [
+          0,
+          0
+        ],
+        "Gain": [
+          0,
+          0
+        ],
+        "Qualified": [
+          0,
+          0
+        ]
+      }
+    },
+    "J": {
+      "clean": true,
+      "noise": 0,
+      "complete": 24,
+      "counts": {
+        "FreeSame": 0,
+        "FreeShift": 0,
+        "HeldSame": 0,
+        "HeldShift": 0,
+        "BurstSame": 0,
+        "BurstShift": 0
+      },
+      "every": 0,
+      "gain": [],
+      "freeLower": 0.0,
+      "robust": 0,
+      "unique": 0,
+      "specific": false,
+      "validated": false,
+      "transfer": false,
+      "qualified": [],
+      "gainLower": 0.0,
+      "carrier": false,
+      "prefixSuffix": {
+        "FreeSame": [
+          0,
+          0
+        ],
+        "FreeShift": [
+          0,
+          0
+        ],
+        "HeldSame": [
+          0,
+          0
+        ],
+        "HeldShift": [
+          0,
+          0
+        ],
+        "BurstSame": [
+          0,
+          0
+        ],
+        "BurstShift": [
+          0,
+          0
+        ],
+        "Every": [
+          0,
+          0
+        ],
+        "Gain": [
+          0,
+          0
+        ],
+        "Qualified": [
+          0,
+          0
+        ]
+      }
+    },
+    "K": {
+      "clean": true,
+      "noise": 0,
+      "complete": 24,
+      "counts": {
+        "FreeSame": 0,
+        "FreeShift": 0,
+        "HeldSame": 0,
+        "HeldShift": 0,
+        "BurstSame": 0,
+        "BurstShift": 0
+      },
+      "every": 0,
+      "gain": [],
+      "freeLower": 0.0,
+      "robust": 0,
+      "unique": 0,
+      "specific": false,
+      "validated": false,
+      "transfer": false,
+      "qualified": [],
+      "gainLower": 0.0,
+      "carrier": false,
+      "prefixSuffix": {
+        "FreeSame": [
+          0,
+          0
+        ],
+        "FreeShift": [
+          0,
+          0
+        ],
+        "HeldSame": [
+          0,
+          0
+        ],
+        "HeldShift": [
+          0,
+          0
+        ],
+        "BurstSame": [
+          0,
+          0
+        ],
+        "BurstShift": [
+          0,
+          0
+        ],
+        "Every": [
+          0,
+          0
+        ],
+        "Gain": [
+          0,
+          0
+        ],
+        "Qualified": [
+          0,
+          0
+        ]
+      }
+    },
+    "U": {
+      "clean": true,
+      "noise": 0,
+      "complete": 24,
+      "counts": {
+        "FreeSame": 24,
+        "FreeShift": 24,
+        "HeldSame": 24,
+        "HeldShift": 24,
+        "BurstSame": 0,
+        "BurstShift": 0
+      },
+      "every": 24,
+      "gain": [],
+      "freeLower": 0.8826538438450512,
+      "robust": 24,
+      "unique": 24,
+      "specific": true,
+      "validated": true,
+      "transfer": true,
+      "qualified": [],
+      "gainLower": 0.0,
+      "carrier": false,
+      "prefixSuffix": {
+        "FreeSame": [
+          20,
+          4
+        ],
+        "FreeShift": [
+          20,
+          4
+        ],
+        "HeldSame": [
+          20,
+          4
+        ],
+        "HeldShift": [
+          20,
+          4
+        ],
+        "BurstSame": [
+          0,
+          0
+        ],
+        "BurstShift": [
+          0,
+          0
+        ],
+        "Every": [
+          20,
+          4
+        ],
+        "Gain": [
+          0,
+          0
+        ],
+        "Qualified": [
+          0,
+          0
+        ]
+      }
+    },
+    "L": {
+      "clean": true,
+      "noise": 0,
+      "complete": 24,
+      "counts": {
+        "FreeSame": 0,
+        "FreeShift": 0,
+        "HeldSame": 0,
+        "HeldShift": 0,
+        "BurstSame": 0,
+        "BurstShift": 0
+      },
+      "every": 0,
+      "gain": [],
+      "freeLower": 0.0,
+      "robust": 0,
+      "unique": 0,
+      "specific": false,
+      "validated": false,
+      "transfer": false,
+      "qualified": [],
+      "gainLower": 0.0,
+      "carrier": false,
+      "prefixSuffix": {
+        "FreeSame": [
+          0,
+          0
+        ],
+        "FreeShift": [
+          0,
+          0
+        ],
+        "HeldSame": [
+          0,
+          0
+        ],
+        "HeldShift": [
+          0,
+          0
+        ],
+        "BurstSame": [
+          0,
+          0
+        ],
+        "BurstShift": [
+          0,
+          0
+        ],
+        "Every": [
+          0,
+          0
+        ],
+        "Gain": [
+          0,
+          0
+        ],
+        "Qualified": [
+          0,
+          0
+        ]
+      }
+    },
+    "W": {
+      "clean": true,
+      "noise": 0,
+      "complete": 24,
+      "counts": {
+        "FreeSame": 0,
+        "FreeShift": 0,
+        "HeldSame": 0,
+        "HeldShift": 0,
+        "BurstSame": 0,
+        "BurstShift": 0
+      },
+      "every": 0,
+      "gain": [],
+      "freeLower": 0.0,
+      "prefixSuffix": {
+        "FreeSame": [
+          0,
+          0
+        ],
+        "FreeShift": [
+          0,
+          0
+        ],
+        "HeldSame": [
+          0,
+          0
+        ],
+        "HeldShift": [
+          0,
+          0
+        ],
+        "BurstSame": [
+          0,
+          0
+        ],
+        "BurstShift": [
+          0,
+          0
+        ],
+        "Every": [
+          0,
+          0
+        ],
+        "Gain": [
+          0,
+          0
+        ]
+      }
+    },
+    "A": {
+      "clean": true,
+      "noise": 0,
+      "complete": 24,
+      "counts": {
+        "FreeSame": 0,
+        "FreeShift": 0,
+        "HeldSame": 0,
+        "HeldShift": 0,
+        "BurstSame": 0,
+        "BurstShift": 0
+      },
+      "every": 0,
+      "gain": [],
+      "freeLower": 0.0,
+      "prefixSuffix": {
+        "FreeSame": [
+          0,
+          0
+        ],
+        "FreeShift": [
+          0,
+          0
+        ],
+        "HeldSame": [
+          0,
+          0
+        ],
+        "HeldShift": [
+          0,
+          0
+        ],
+        "BurstSame": [
+          0,
+          0
+        ],
+        "BurstShift": [
+          0,
+          0
+        ],
+        "Every": [
+          0,
+          0
+        ],
+        "Gain": [
+          0,
+          0
+        ]
+      }
+    }
+  }
+}
