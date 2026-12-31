@@ -1,0 +1,74 @@
+all origins yield only the selected Dominica gain False
+all origins with all three positive 5 of 60
+253a>b cases 63 63 hunts 7 7 scored / positive 60 0 min max m -3.6438106 -0.8680696
+253a>c cases 32 32 hunts 6 6 scored / positive 60 0 min max m -7.4424696 -4.9086315
+253b>a cases 51 51 hunts 7 7 scored / positive 60 45 min max m -1.7822123 3.2039598
+253b>c cases 27 27 hunts 6 6 scored / positive 60 0 min max m -5.4807253 -2.0944458
+253c>a cases 40 40 hunts 5 5 scored / positive 60 5 min max m -4.9509575 1.5439771
+253c>b cases 41 41 hunts 5 5 scored / positive 60 0 min max m -7.2418490 -2.4973247
+140a>b cases 93 93 hunts 8 8 scored / positive 60 0 min max m -2.4399957 -0.4289469
+140b>a cases 93 93 hunts 8 8 scored / positive 60 60 min max m 1.2868407 3.4369048
+same origins with all three positive 15 of 60
+253a>b cases 58 62 hunts 7 7 scored / positive 60 0 min max m -3.7601435 -0.7447827
+253a>c cases 25 31 hunts 6 6 scored / positive 60 0 min max m -7.7108665 -4.5817000
+253b>a cases 47 51 hunts 7 7 scored / positive 60 45 min max m -1.7541809 3.5760343
+253b>c cases 21 27 hunts 6 6 scored / positive 60 0 min max m -6.4968379 -1.7404585
+253c>a cases 33 39 hunts 5 5 scored / positive 60 15 min max m -4.1066627 2.8237114
+253c>b cases 34 38 hunts 5 5 scored / positive 60 0 min max m -6.9285860 -2.6595421
+140a>b cases 85 89 hunts 8 8 scored / positive 60 0 min max m -2.8317293 -0.3264016
+140b>a cases 81 87 hunts 8 8 scored / positive 60 60 min max m 0.9792047 3.6286538
+apart origins with all three positive 27 of 60
+253a>b cases 58 62 hunts 7 7 scored / positive 60 4 min max m -4.7655254 0.3446642
+253a>c cases 25 31 hunts 6 6 scored / positive 60 0 min max m -7.7909179 -1.7217051
+253b>a cases 47 51 hunts 7 7 scored / positive 60 55 min max m -2.3800024 5.3637532
+253b>c cases 21 27 hunts 6 6 scored / positive 60 0 min max m -8.2429981 -0.3754651
+253c>a cases 33 39 hunts 5 5 scored / positive 60 27 min max m -4.1687431 6.2384812
+253c>b cases 34 38 hunts 5 5 scored / positive 60 0 min max m -8.8445941 -0.5950474
+140a>b cases 85 89 hunts 8 8 scored / positive 60 0 min max m -6.3049833 -1.5109841
+140b>a cases 81 87 hunts 8 8 scored / positive 60 60 min max m 1.1997834 4.7435680
+pooled self origins with all three positive 0 of 1
+253a>b cases 63 63 hunts 7 7 scored / positive 1 0 min max m -1.7886469 -1.7886469
+253a>c cases 31 31 hunts 6 6 scored / positive 1 0 min max m -6.5959038 -6.5959038
+253b>a cases 51 51 hunts 7 7 scored / positive 1 1 min max m 2.8103923 2.8103923
+253b>c cases 27 27 hunts 6 6 scored / positive 1 0 min max m -2.6961528 -2.6961528
+253c>a cases 40 40 hunts 5 5 scored / positive 1 0 min max m -1.7080731 -1.7080731
+253c>b cases 39 39 hunts 5 5 scored / positive 1 0 min max m -4.1794549 -4.1794549
+140a>b cases 92 92 hunts 8 8 scored / positive 1 0 min max m -1.0963980 -1.0963980
+140b>a cases 89 89 hunts 8 8 scored / positive 1 1 min max m 2.7819087 2.7819087
+pooled apart origins with all three positive 1 of 1
+253a>b cases 63 63 hunts 7 7 scored / positive 1 0 min max m -1.8056495 -1.8056495
+253a>c cases 31 31 hunts 6 6 scored / positive 1 0 min max m -5.1855980 -5.1855980
+253b>a cases 51 51 hunts 7 7 scored / positive 1 1 min max m 4.2138834 4.2138834
+253b>c cases 27 27 hunts 6 6 scored / positive 1 0 min max m -2.7726270 -2.7726270
+253c>a cases 40 40 hunts 5 5 scored / positive 1 1 min max m 0.3029712 0.3029712
+253c>b cases 39 39 hunts 5 5 scored / positive 1 0 min max m -4.2043944 -4.2043944
+140a>b cases 92 92 hunts 8 8 scored / positive 1 0 min max m -3.7533584 -3.7533584
+140b>a cases 89 89 hunts 8 8 scored / positive 1 1 min max m 3.8508661 3.8508661
+pooled self-clean origins with all three positive 0 of 1
+253a>b cases 59 59 hunts 7 7 scored / positive 1 0 min max m -3.3066582 -3.3066582
+253a>c cases 28 28 hunts 6 6 scored / positive 1 0 min max m -8.4700635 -8.4700635
+253b>a cases 51 51 hunts 7 7 scored / positive 1 1 min max m 2.1734423 2.1734423
+253b>c cases 27 27 hunts 6 6 scored / positive 1 0 min max m -3.4893154 -3.4893154
+253c>a cases 26 26 hunts 5 5 scored / positive 1 0 min max m -1.9719435 -1.9719435
+253c>b cases 32 32 hunts 5 5 scored / positive 1 0 min max m -8.4212922 -8.4212922
+140a>b cases 84 84 hunts 8 8 scored / positive 1 0 min max m -3.1109925 -3.1109925
+140b>a cases 72 72 hunts 8 8 scored / positive 1 1 min max m 4.3798814 4.3798814
+pooled apart-clean origins with all three positive 0 of 1
+253a>b cases 59 59 hunts 7 7 scored / positive 1 0 min max m -5.2326784 -5.2326784
+253a>c cases 28 28 hunts 6 6 scored / positive 1 0 min max m -9.6475635 -9.6475635
+253b>a cases 51 51 hunts 7 7 scored / positive 1 1 min max m 5.5317523 5.5317523
+253b>c cases 27 27 hunts 6 6 scored / positive 1 0 min max m -4.4328624 -4.4328624
+253c>a cases 26 26 hunts 5 5 scored / positive 1 0 min max m -0.7764683 -0.7764683
+253c>b cases 32 32 hunts 5 5 scored / positive 1 0 min max m -11.2973454 -11.2973454
+140a>b cases 84 84 hunts 8 8 scored / positive 1 0 min max m -7.3630711 -7.3630711
+140b>a cases 72 72 hunts 8 8 scored / positive 1 1 min max m 4.9729593 4.9729593
+pooled clean origins with all three positive 0 of 1
+253a>b cases 59 59 hunts 7 7 scored / positive 1 0 min max m -11.8495573 -11.8495573
+253a>c cases 28 28 hunts 6 6 scored / positive 1 0 min max m -15.5823440 -15.5823440
+253b>a cases 51 51 hunts 7 7 scored / positive 1 1 min max m 5.8131158 5.8131158
+253b>c cases 27 27 hunts 6 6 scored / positive 1 0 min max m -6.9312200 -6.9312200
+253c>a cases 26 26 hunts 5 5 scored / positive 1 0 min max m -3.4376225 -3.4376225
+253c>b cases 32 32 hunts 5 5 scored / positive 1 0 min max m -9.9191213 -9.9191213
+140a>b cases 84 84 hunts 8 8 scored / positive 1 0 min max m -8.8896549 -8.8896549
+140b>a cases 72 72 hunts 8 8 scored / positive 1 1 min max m 2.4570585 2.4570585
+every control count, phase mean, kernel and original direction verified
