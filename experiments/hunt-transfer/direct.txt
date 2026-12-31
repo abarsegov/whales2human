@@ -1,0 +1,35 @@
+display D 253a>b raw 6.7114315634 training means 6.7114000000 printed 6.7114 absolute difference 0.0000315634 first rule failed False
+D 253a>b 63 7 zero, added, equal gain, weighted gain, leave range +8.6553116 +10.0390211 -1.3837095 -2.2413716 -2.7328996 -0.4957558
+display D 253a>c raw 6.7114315634 training means 6.7114000000 printed 6.7114 absolute difference 0.0000315634 first rule failed False
+D 253a>c 32 6 zero, added, equal gain, weighted gain, leave range +5.0334705 +9.4308421 -4.3973716 -4.2817256 -5.6003182 -3.9345597
+display D 253b>a raw 6.7114315634 training means 6.7114000000 printed 6.7114 absolute difference 0.0000315634 first rule failed False
+D 253b>a 51 7 zero, added, equal gain, weighted gain, leave range +10.9739803 +8.0976525 +2.8763278 +1.1843703 +2.2371439 +4.4742877
+display D 253b>c raw 6.7114315634 training means 6.7114000000 printed 6.7114 absolute difference 0.0000315634 first rule failed False
+D 253b>c 27 6 zero, added, equal gain, weighted gain, leave range +18.3888834 +20.6260272 -2.2371439 -0.2485715 -4.0268589 -1.3422863
+display D 253c>a raw 6.7114315634 training means 6.7114000000 printed 6.7114 absolute difference 0.0000315634 first rule failed False
+D 253c>a 40 5 zero, added, equal gain, weighted gain, leave range +6.9751565 +7.0674029 -0.0922463 +2.0774382 -1.7931658 +1.5625500
+display D 253c>b raw 6.7114315634 training means 6.7114000000 printed 6.7114 absolute difference 0.0000315634 first rule failed False
+D 253c>b 41 5 zero, added, equal gain, weighted gain, leave range +6.3092208 +8.9073629 -2.5981421 -3.9617084 -4.2348281 -1.5698197
+display D 140a>b raw 4.7364668657 training means 4.7364500000 printed 4.7364 absolute difference 0.0000668657 first rule failed True
+D 140a>b 93 8 zero, added, equal gain, weighted gain, leave range +6.6471862 +9.0154197 -2.3682334 -2.0881198 -3.3831906 -2.0299144
+display D 140b>a raw 4.7364668657 training means 4.7364500000 printed 4.7364 absolute difference 0.0000668657 first rule failed True
+D 140b>a 93 8 zero, added, equal gain, weighted gain, leave range +9.5707057 +7.0391326 +2.5315730 +1.4524440 +2.2165882 +3.4251468
+D all selected win False direction-hunt cells 52 max abs discrepancy to printed hunt contrast m 0.00106853
+display S 253a>b raw 6.3809479117 training means 6.3809000000 printed 6.3809 absolute difference 0.0000479117 first rule failed False
+S 253a>b 63 7 zero, added, equal gain, weighted gain, leave range +7.9099135 +9.2345412 -1.3246277 -2.1337887 -2.6088903 -0.4819076
+display S 253a>c raw 6.3809479117 training means 6.3809000000 printed 6.3809 absolute difference 0.0000479117 first rule failed False
+S 253a>c 32 6 zero, added, equal gain, weighted gain, leave range +4.5756655 +9.2161147 -4.6404492 -4.5832047 -5.3549137 -4.2923494
+display S 253b>a raw 6.3809479117 training means 6.3809000000 printed 6.3809 absolute difference 0.0000479117 first rule failed False
+S 253b>a 51 7 zero, added, equal gain, weighted gain, leave range +12.2787896 +9.5440977 +2.7346920 +1.1260496 +2.1269826 +4.2539653
+display S 253b>c raw 6.3809479117 training means 6.3809000000 printed 6.3809 absolute difference 0.0000479117 first rule failed False
+S 253b>c 27 6 zero, added, equal gain, weighted gain, leave range +15.9635739 +18.0905565 -2.1269826 -0.2363314 -3.8285687 -1.2761896
+display S 253c>a raw 6.3809479117 training means 6.3809000000 printed 6.3809 absolute difference 0.0000479117 first rule failed False
+S 253c>a 40 5 zero, added, equal gain, weighted gain, leave range +6.7413955 +6.8324355 -0.0910400 +1.9713881 -1.7090370 +1.4814370
+display S 253c>b raw 6.3809479117 training means 6.3809000000 printed 6.3809 absolute difference 0.0000479117 first rule failed False
+S 253c>b 41 5 zero, added, equal gain, weighted gain, leave range +6.0953418 +10.4950069 -4.3996651 -4.9312288 -6.3809479 -3.9043444
+display S 140a>b raw 5.4246729611 training means 5.4246500000 printed 5.4246 absolute difference 0.0000729611 first rule failed True
+S 140a>b 93 8 zero, added, equal gain, weighted gain, leave range +5.1598650 +8.2276601 -3.0677950 -2.7890245 -4.1269777 -2.7310982
+display S 140b>a raw 5.4246729611 training means 5.4246500000 printed 5.4246 absolute difference 0.0000729611 first rule failed True
+S 140b>a 93 8 zero, added, equal gain, weighted gain, leave range +9.2161261 +6.7780918 +2.4380343 +1.0494026 +2.0113716 +3.4165606
+S all selected win False direction-hunt cells 52 max abs discrepancy to printed hunt contrast m 0.00156853
+verified 440 cases, grids, anchors, strata, hunt labels and forecast signs
