@@ -1,0 +1,17 @@
+all 2014-04-24 distinct clocks / nonempty / half / audits 881 71 65 7
+nominal empty
+possible (0.0000000000,1.0000000000] all clocks empty
+triple 2014-04-24 distinct clocks / nonempty / half / audits 721 0 0 5
+nominal empty
+possible empty all clocks empty
+all 2015-04-10 distinct clocks / nonempty / half / audits 6101 1943 1332 5
+nominal empty
+possible (0.0000000000,1.0000000000] all clocks empty
+triple 2015-04-10 distinct clocks / nonempty / half / audits 5601 753 496 5
+nominal empty
+possible (0.0000000000,1.0000000000] all clocks empty
+all both possible (0.0000000000,1.0000000000] both robust empty
+interior share 1/2 0.50000000000
+offset seconds 1.6483000000 gains vs prior own always 0.0003507047 0.0015296021 0.0005255582
+offset seconds -5.0000000000 gains vs prior own always 0.0024239323 0.0010126503 0.0042582722
+triple both possible empty both robust empty
