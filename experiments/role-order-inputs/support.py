@@ -52,7 +52,13 @@ def tag_data(path,choices):
 def excluded():
     # Only for reproducing the published initial candidate denominator.
     def table(rev,path):
-        s = subprocess.check_output(["git","show",rev+":"+path])
+        key = {"tools/shared-clicks.csv":"ba595c1890613f6619598b8293ba375d1e04f14f",
+               "experiments/s19a-rows/rows.csv":"7138223b62b4a8869ad4e5764afc3c8036bdc17a"}[path]
+        # The cited revision can be on a separate branch. Pin the
+        # verified blob itself, present in this branch's history.
+        assert len(rev)==40
+        s = subprocess.check_output(["git","cat-file","blob",key])
+        assert sha1(b"blob "+str(len(s)).encode()+b"\0"+s).hexdigest()==key
         return csv.DictReader(io.StringIO(s.decode("utf-8-sig")))
     echoes = {899,900,901,902,3783,3784,3785,3786,3798,3799}
     bad = set(echoes)  # zero-based data indices
