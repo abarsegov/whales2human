@@ -1,0 +1,18 @@
+independent enumeration and T-5358 ceiling checks passed
+primary pairs total, only X, only Z, both 111 22 2 0
+primary fixed Z cells, slots, dates, linked 2 4 1 1 laws 3 best 0.128000 whole 0.000000
+size and fixed positives, multiplicity [((2, 1), 2)]
+exact power 16/125 0
+primary fixed X cells, slots, dates, linked 8 26 7 6 laws 720 best 0.644905 whole 0.612596
+size and fixed positives, multiplicity [((2, 1), 3), ((3, 1), 1), ((4, 2), 2), ((4, 3), 1), ((5, 3), 1)]
+exact power 2097152/3251875 25100288/40973625
+timing pairs total, only X, only Z, both 76 10 2 0
+timing fixed Z cells, slots, dates, linked 2 4 1 1 laws 3 best 0.128000 whole 0.000000
+size and fixed positives, multiplicity [((2, 1), 2)]
+timing fixed X cells, slots, dates, linked 6 16 4 4 laws 34 best 0.483161 whole 0.468114
+size and fixed positives, multiplicity [((2, 1), 4), ((4, 3), 2)]
+liberal pairs total, only X, only Z, both 533 54 6 0
+liberal fixed Z cells, slots, dates, linked 4 10 2 2 laws 13 best 0.336457 whole 0.292571
+size and fixed positives, multiplicity [((2, 1), 3), ((4, 3), 1)]
+liberal fixed X cells, slots, dates, linked 12 53 8 7 laws lower best 0.813235 whole 0.650067
+size and fixed positives, multiplicity [((2, 1), 2), ((4, 2), 1), ((4, 3), 4), ((5, 1), 1), ((5, 3), 1), ((6, 2), 2), ((7, 2), 1)]
