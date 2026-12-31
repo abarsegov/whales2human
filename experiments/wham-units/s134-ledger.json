@@ -1,0 +1,22 @@
+{
+ "inputs": {
+  "s125-lock.json": "f98e71069b5b22893f81eaf93fea5f050040afc39d8c16df52deb1f1245d83e8",
+  "s131-ledger.json": "5fbd56fc30decd9528f92a6227bf1b70505c84e160993766e736de91b36cbddb",
+  "s133-ledger.json": "1c1545479c5bae8369b9ee1fa7ab59233e7bcef292ca5b0efa8cefdbadc085c7"
+ },
+ "code": {
+  "s134-plan.md": "1dfcd9e949254b9a911ffe1928d63e70b7c4e9eddd17e795a4df183f3afedd97",
+  "s134_proxy.py": "4ba973b160bd7a83b27e0380573336955ec51bb183b675d95f9620f9135b2e05",
+  "s134_score.py": "b54f05a1f026c65b17655e6beeee78dca7eeea16cbe3a308b53052ce3836a17f",
+  "s134_verify.py": "27543dc1cb64c27a89f46e355ad426d587abd9c90c20611a37cba97b160bd575",
+  "s134_examples.py": "14fc357d2232c8c91d4793333808f54c1fef79ae9e9d6c885549e83596c97903"
+ },
+ "outputs": {
+  "s134-events.csv": "1b573bb917dfd202b98483f1500b18c30949ea2d7bac9eb03f72ba5c4139ab33",
+  "s134-tests.csv": "50451dbc61f724e2aabf0400c94996ec1a58b4862b8adc4a1c8ea83e73f30efa",
+  "s134-draws.csv": "1311e6346f73b6b147b1226d3ab620c00c7589759cebfefa275d74f9ddb649ce",
+  "s134-bounds.csv": "e2e2aebc6a6a4a72ea41841ea881fd10bef4219ebb0a5cda3f74462cdc74801e",
+  "s134-scores.npy": "040fd38862ca2b462d36fd17fd4063c10d3d198c52b940a869862b75da9b5393",
+  "s134-gates.json": "5b57ce669bc3946f5a2b060b1d390f1266fe3c6787b5ea123e8a1f0e7e355cbb"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "rejected": {
+  "I": true,
+  "B": true
+ },
+ "calibration_applied": false,
+ "units": false,
+ "field": false
+}
