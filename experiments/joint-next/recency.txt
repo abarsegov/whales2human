@@ -1,0 +1,62 @@
+published A-B checks 454 and 74 passed
+S19A eligible scored, disagree all scored
+061 218 212 8 8
+078 26 26 4 4
+085 93 87 0 0
+090 42 42 0 0
+091 26 24 0 0
+097 9 8 0 0
+100 25 24 0 0
+106 7 7 0 0
+114 5 5 0 0
+115 3 3 0 0
+119 7 7 0 0
+134 9 9 0 0
+gains in order, J vs L bits, J vs A bits, L vs A bits, J vs L Brier
+primary 454 different W C 12 0 next joiner 2 gains 0.003636183 0.096728962 0.093092780 0.000981429
+061 212 different W C 8 0 next joiner 1 gains 0.018794800 0.011829869 -0.006964930 0.005722005
+078 26 different W C 4 0 next joiner 1 gains 0.009066887 -0.072943505 -0.082010392 0.000499712
+085 87 different W C 0 0 next joiner 0 gains 0.000000000 -0.026892977 -0.026892977 0.000000000
+090 42 different W C 0 0 next joiner 0 gains 0.000000000 0.067346336 0.067346336 0.000000000
+091 24 different W C 0 0 next joiner 0 gains 0.000000000 -0.004349536 -0.004349536 0.000000000
+097 8 different W C 0 0 next joiner 0 gains 0.000000000 0.222972223 0.222972223 0.000000000
+100 24 different W C 0 0 next joiner 0 gains 0.000000000 -0.068744959 -0.068744959 0.000000000
+106 7 different W C 0 0 next joiner 0 gains 0.000000000 0.076000839 0.076000839 0.000000000
+114 5 different W C 0 0 next joiner 0 gains 0.000000000 0.069107335 0.069107335 0.000000000
+115 3 different W C 0 0 next joiner 0 gains 0.000000000 0.457371792 0.457371792 0.000000000
+119 7 different W C 0 0 next joiner 0 gains 0.000000000 0.119274498 0.119274498 0.000000000
+134 9 different W C 0 0 next joiner 0 gains 0.000000000 -0.200255596 -0.200255596 0.000000000
+groups total contributing 6 2 directions 1 support False group deletion 0.000604459 0.004363419 passes False
+drop 078 428 different W C 8 0 next joiner 1 gains 0.003132467 0.101905084 0.098772617 0.000953668
+single removals 12 0.002207430 0.006408288 nonpositive 0 remaining discordances 11
+strict 449 different W C 11 0 next joiner 2 gains 0.003144554 0.116285110 0.113140556 0.000823471
+061 210 different W C 7 0 next joiner 1 gains 0.015724139 0.014479332 -0.001244808 0.004767591
+078 25 different W C 4 0 next joiner 1 gains 0.009429562 -0.078135983 -0.087565545 0.000519700
+085 87 different W C 0 0 next joiner 0 gains 0.000000000 -0.026892977 -0.026892977 0.000000000
+090 42 different W C 0 0 next joiner 0 gains 0.000000000 0.067346336 0.067346336 0.000000000
+091 24 different W C 0 0 next joiner 0 gains 0.000000000 -0.004349536 -0.004349536 0.000000000
+097 8 different W C 0 0 next joiner 0 gains 0.000000000 0.222972223 0.222972223 0.000000000
+100 23 different W C 0 0 next joiner 0 gains 0.000000000 -0.052759416 -0.052759416 0.000000000
+106 6 different W C 0 0 next joiner 0 gains 0.000000000 0.187090576 0.187090576 0.000000000
+114 5 different W C 0 0 next joiner 0 gains 0.000000000 0.069107335 0.069107335 0.000000000
+115 3 different W C 0 0 next joiner 0 gains 0.000000000 0.457371792 0.457371792 0.000000000
+119 7 different W C 0 0 next joiner 0 gains 0.000000000 0.119274498 0.119274498 0.000000000
+134 9 different W C 0 0 next joiner 0 gains 0.000000000 -0.200255596 -0.200255596 0.000000000
+groups total contributing 6 2 directions 1 support False group deletion 0.000628637 0.003773465 passes False
+drop 078 424 different W C 7 0 next joiner 1 gains 0.002620690 0.121749702 0.119129013 0.000794598
+single removals 11 0.001657110 0.006033004 nonpositive 0 remaining discordances 10
+S04 eligible scored, disagree all scored
+140 61 60 3 3
+143 15 14 0 0
+gains in order, J vs L bits, J vs A bits, L vs A bits, J vs L Brier
+primary 74 different W C 2 1 next joiner 2 gains -0.013496444 0.061156379 0.074652823 -0.004021388
+140 60 different W C 2 1 next joiner 2 gains -0.026992888 -0.059256322 -0.032263434 -0.008042776
+143 14 different W C 0 0 next joiner 0 gains 0.000000000 0.181569080 0.181569080 0.000000000
+groups total contributing 2 1 directions 2 support False group deletion -0.026992888 0.000000000 passes False
+single removals 3 -0.020108191 -0.002139228 nonpositive 3 remaining discordances 2
+strict 74 different W C 2 1 next joiner 2 gains -0.013496444 0.061156379 0.074652823 -0.004021388
+140 60 different W C 2 1 next joiner 2 gains -0.026992888 -0.059256322 -0.032263434 -0.008042776
+143 14 different W C 0 0 next joiner 0 gains 0.000000000 0.181569080 0.181569080 0.000000000
+groups total contributing 2 1 directions 2 support False group deletion -0.026992888 0.000000000 passes False
+single removals 3 -0.020108191 -0.002139228 nonpositive 3 remaining discordances 2
+prefix, direct and algebraic comparisons passed
