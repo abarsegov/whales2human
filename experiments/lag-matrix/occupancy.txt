@@ -1,0 +1,20 @@
+later rows 19 multiplicities [((1, 1), 15), ((2, 1), 3), ((3, 2), 1)]
+distinct earlier, later 24 19 reused within each role 0 4 in both roles 0
+uniform cells ignoring shared later
+nontrivial groups 4 Bernstein 0.01692528 0.04945202 0.07232306 0.08946123 0.10306763
+tails by w 0.01692528 0.04606958 0.06934902 0.08799252 0.10306763
+first crossing 0.288460126
+uniform preserving shared later
+row probabilities (1, 1)=0.1786065 (2, 1)=0.0836766 (3, 2)=0.3986884
+nontrivial groups 3 Bernstein 0.00970057 0.03754312 0.05713570 0.07277445
+tails by w 0.00970057 0.02910274 0.04581393 0.06023692 0.07277445
+first crossing 0.568896178
+primary cells ignoring shared later
+nontrivial groups 4 Bernstein 0.04326879 0.08662691 0.11603222 0.13684170 0.15247005
+tails by w 0.04326879 0.08172183 0.11161291 0.13467777 0.15247005
+first crossing 0.039559498
+primary preserving shared later
+row probabilities (1, 1)=0.2112406 (2, 1)=0.1217525 (3, 2)=0.4656456
+nontrivial groups 3 Bernstein 0.02914646 0.07343247 0.10094024 0.11977211
+tails by w 0.02914646 0.05934165 0.08400459 0.10389488 0.11977211
+first crossing 0.167276745
