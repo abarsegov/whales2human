@@ -13,10 +13,10 @@ def audit():
     status = Counter()
     for lineno,(a,b) in enumerate(zip(old,new,strict=True),2):
         assert (a["encounter"],a["lag"]) == (b["encounter"],b["lag"])
-        assert {a["told_apart"],b["pair"]} <= {"0","1"}
+        assert a["told_apart"] in ("0","1") and b["pair"] in ("","0","1")
         start = min(2,int(float(a["lag"])))
         denominator[start]+=1
-        p,q = int(a["told_apart"]),int(b["pair"])
+        p,q = int(a["told_apart"]),int(b["pair"] == "1")
         oldrates[start]+=p
         newrates[start]+=q
         i,j = (None if b[name]=="" else int(b[name]) for name in ("row_first","row_planted"))
@@ -25,6 +25,7 @@ def audit():
         after = (int(i is not None),int(j is not None),q)
         assert p<=min(flags[:2]) and q<=min(after[:2])
         distinct = i is not None and j is not None and i!=j
+        assert bool(b["pair"]) == distinct
         assert bool(b["lag_found"]) == bool(b["degrees"]) == distinct
         if not distinct:
             reason = ("neither matched" if i is None and j is None else
