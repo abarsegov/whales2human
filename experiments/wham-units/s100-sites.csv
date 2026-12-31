@@ -1,0 +1,17 @@
+location,mean,gain,cap,value,steps_from_first,word
+first_step,0,0,0,-4.7221605694713203e-14,0,0xa954aace
+first_step,0,0,1,-4.7221605694713203e-14,0,0xa954aace
+first_step,0,1,0,-4.7221605694713203e-14,0,0xa954aace
+first_step,0,1,1,-4.7221605694713203e-14,0,0xa954aace
+first_step,1,0,0,-4.722159214218605e-14,4,0xa954aaca
+first_step,1,0,1,-4.722159214218605e-14,4,0xa954aaca
+first_step,1,1,0,-4.722159214218605e-14,4,0xa954aaca
+first_step,1,1,1,-4.722159214218605e-14,4,0xa954aaca
+peak_absolute,0,0,0,-1.9426047142417913e-12,0,0xac08b2db
+peak_absolute,0,0,1,-1.9426047142417913e-12,0,0xac08b2db
+peak_absolute,0,1,0,-1.9426047142417913e-12,0,0xac08b2db
+peak_absolute,0,1,1,-1.9426047142417913e-12,0,0xac08b2db
+peak_absolute,1,0,0,-1.9426044974013568e-12,1,0xac08b2da
+peak_absolute,1,0,1,-1.9426044974013568e-12,1,0xac08b2da
+peak_absolute,1,1,0,-1.9426044974013568e-12,1,0xac08b2da
+peak_absolute,1,1,1,-1.9426044974013568e-12,1,0xac08b2da

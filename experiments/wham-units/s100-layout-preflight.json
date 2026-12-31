@@ -1,0 +1,73 @@
+{
+  "status": "original checker rejected layout",
+  "comparisons": [
+    {
+      "placements": [
+        0,
+        3
+      ],
+      "absolute_failures": 0,
+      "step_failures": 2,
+      "first_absolute": null,
+      "first_step": {
+        "aligned": 285929,
+        "original": [
+          298718,
+          300041
+        ],
+        "float32": [
+          -4.7221605694713203e-14,
+          -4.722159214218605e-14
+        ],
+        "step_distance": 4,
+        "absolute_gate_value": 1.3552527156068805e-20,
+        "absolute_failed": false,
+        "step_failed": true,
+        "resampled": [
+          6.554837453403221e-13,
+          6.554837453403221e-13
+        ]
+      },
+      "peak_absolute": {
+        "aligned": 294588,
+        "original": [
+          7497,
+          7497
+        ],
+        "float32": [
+          -1.9426047142417913e-12,
+          -1.9426044974013568e-12
+        ],
+        "step_distance": 1,
+        "absolute_gate_value": 2.168404344971009e-19,
+        "absolute_failed": false,
+        "step_failed": false,
+        "resampled": [
+          -1.9954946573471022e-19,
+          -1.9954946573471022e-19
+        ]
+      },
+      "resampled_equal": true
+    }
+  ],
+  "coefficients": [
+    {
+      "mean": 6.718144840135925e-13,
+      "rms": 0.011528528213784835,
+      "gain": 4.337067062924325,
+      "cap": 0.6667127872208763
+    },
+    {
+      "mean": 6.718144795764766e-13,
+      "rms": 0.011528528213784833,
+      "gain": 4.3370670629243255,
+      "cap": 0.6667127872208762
+    }
+  ],
+  "staged_matches": [
+    true,
+    true
+  ],
+  "exception": "AssertionError",
+  "ordinal": 228
+}

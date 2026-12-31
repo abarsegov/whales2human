@@ -1,0 +1,16 @@
+{
+ "counterfactuals": 16,
+ "clock_design": {
+  "lower_A": 0.4443606882272808,
+  "upper_R": -0.7480689647290124,
+  "lower_difference": 1.1924296529562932
+ },
+ "logged_rejected_sites": 1,
+ "rejected_sites": 2,
+ "absolute_failures": 0,
+ "step_distance_first": 4,
+ "abs_mean_delta": 4.437115854311369e-21,
+ "peak": 2.168404344971009e-19,
+ "rows": 0,
+ "scores": null
+}
