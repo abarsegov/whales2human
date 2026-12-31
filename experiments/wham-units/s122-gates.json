@@ -1,0 +1,16 @@
+{
+ "stability": {
+  "isolated": true,
+  "r0": 0.9833157076438414,
+  "r30": 0.9829897326295266,
+  "stable": true
+ },
+ "sign_controls": true,
+ "coordinate_controls": true,
+ "sign": true,
+ "signed": true,
+ "consistent": true,
+ "shared": true,
+ "temporal_claim": false,
+ "unit_claim": false
+}

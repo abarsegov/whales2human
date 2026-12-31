@@ -1,0 +1,28 @@
+{
+ "previous": "595b32390543dc69175b8128d75dc92ccb5643cba2ca0c25533e231d422f885d",
+ "code": {
+  "s122-plan.md": "52464ef9cba4dd11cb18ec4dbef2a68965e88b6d282a4a7db09c2916a69fb54a",
+  "s122_lock.py": "310e213949e007ae97d631101862b8e2c4a3e9ce588f1ebd68c82f20bdb3c20b",
+  "s122_score.py": "6ebab0a7cb4cdb4d90ae33cf16bc658e9a839f6305f89976928ac7c888070cf0",
+  "s122_examples.py": "80d8a64a194cc961ce36429a9b7cec5ddfa798e4fc74e386e2604cdf13bb073b"
+ },
+ "training": [
+  23040,
+  23040,
+  11520,
+  11520,
+  23040,
+  23040
+ ],
+ "cosines": {
+  "early": 0.9789962789902198,
+  "late": 0.9801730193362296,
+  "halves": 0.9206263498596862
+ },
+ "files": {
+  "s122-raw.npy": "a21701ada0d675e9bf0df0ecb5816ca9ac95b2d2c484eef3cea81cfab4a1df43",
+  "s122-axes.npy": "45847e9b6cfb569a3f6214bc53cc88a7f4a4a23736660933ba68befc4b1d676d",
+  "s122-fit.json": "47d9245d7b1cce3f61c092c4efad84553464dcb1492f469a2f2d42125edc1f3f",
+  "s122-ranks.npy": "7faa2a33dc780b5c6233b042706efda68fad5406f15b654efcd09e0bd75d0729"
+ }
+}
