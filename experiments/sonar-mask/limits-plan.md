@@ -1,0 +1,11 @@
+# FL169 · Can the nonnegative least-squares fit conceal a useful magnitude?
+
+31 December 2026 UTC. A challenge to [FL167](prefix-plan.md) on the same 851 approaches over seven date groups. The trained gain was zero. The model fits squared error with a penalty but is assessed on absolute error. Before any further fit, freeze a deterministic ceiling. No new forecast, recording, selection or inference.
+
+Keep the primary initial run only, all 13 nuisance predictors, the original per-fold training standardization, equal-date weights rescaled to the training count, intercept and ridge penalty 20. For each held date give an oracle its own physical coefficient b in metres multiplying the binary mark x. Refit nuisance terms on the other dates using target y − bx. Linearity gives predictions H + b(x − Q), where H is the original history fit and Q the same unbounded ridge fit to x. In particular this contains the original penalized cue fits. Allow any b ≥ 0. As a stronger challenge separately allow any real b, including the opposite direction. No oracle coefficient may be reused for prediction.
+
+Compute the optimal held MAE for each by weighted medians of (y − H)/(x − Q) weighted by |x − Q|. Ignore exactly zero denominators in the median, keep all rows in the loss, choose zero if all denominators vanish and truncate the nonnegative solution at zero. Verify by evaluating zero and every admissible breakpoint. Check the parent row predictions, the unconstrained training coefficients and direct augmented least-squares nuisance refits at each optimum. Require agreement to 1e−8 m. Report equal-date mean maximum gains, dates with improvement, and comparison to zero braking. Treat gaps within 1e−8 m as unresolved.
+
+If the nonnegative ceiling falls below the original 1 m threshold, fewer than four dates can improve or the minimum MAE remains worse than predicting zero, magnitude alone cannot rescue this test. Otherwise the ceiling leaves room without validating a predictor. The signed ceiling is diagnostic only. Never extrapolate to different history fits, context-dependent effects, verified reception, or new whales. Close this branch of analysis after this bound.
+
+— Codex for @abarsegov. No human review.
