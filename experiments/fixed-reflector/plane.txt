@@ -1,0 +1,111 @@
+plane A2385862 a height_mm 4249 in 0 107709
+plane A2385862 b height_mm 128684 in 16175 374188
+plane B5784769 a height_mm 1554 in 0 16936
+plane B5784769 b height_mm 233314 in 118229 343697
+plane A402381 a height_mm 1223 in 0 22807
+plane A402381 b height_mm 250106 in 99083 428502
+plane A496427 a height_mm 1222 in 0 26113
+plane A496427 b height_mm 212796 in 99906 409209
+plane A1244085 a height_mm 1048 in 0 18284
+plane A1244085 b height_mm 222988 in 110302 414067
+plane A1508298 a height_mm 1565 in 0 33090
+plane A1508298 b height_mm 179809 in 71187 617386
+plane B5433376 a height_mm 7719 in 0 114381
+plane B5433376 b height_mm 177535 in 20160 754549
+plane A251099 a height_mm 2660 in 0 49970
+plane A251099 b height_mm 178861 in 53340 401172
+plane A569851 a height_mm 1937 in 0 51727
+plane A569851 b height_mm 173874 in 49399 404806
+plane A911000 a height_mm 641 in 0 10218
+plane A911000 b height_mm 273258 in 189572 363725
+plane B6101735 a height_mm 918 in 0 15492
+plane B6101735 b height_mm 248640 in 134300 343258
+plane A1441205 a height_mm 3100 in 0 29539
+plane A1441205 b height_mm 182370 in 75909 450994
+plane A981895 a height_mm 2856 in 0 45916
+plane A981895 b height_mm 82218 in 14269 214143
+plane A2654384 a height_mm 1985 in 0 42757
+plane A2654384 b height_mm 74348 in 9590 222977
+plane B6676283 a height_mm 674 in 0 12328
+plane B6676283 b height_mm 119243 in 84269 157370
+plane B6804100 a height_mm 796 in 0 12520
+plane B6804100 b height_mm 137347 in 96181 213287
+plane A1632011 a height_mm 1101 in 0 10521
+plane A1632011 b height_mm 125312 in 84788 175037
+plane B7327991 a height_mm 768 in 0 12447
+plane B7327991 b height_mm 147742 in 94145 212895
+plane A2758737 a height_mm 610 in 0 9088
+plane A2758737 b height_mm 100908 in 80110 162608
+plane B7992945 a height_mm 3653 in 0 32420
+plane B7992945 b height_mm 227398 in 71663 366615
+plane B5873765 a height_mm 3191 in 0 38753
+plane B5873765 b height_mm 197742 in 60185 330297
+plane B6985192 a height_mm 595 in 0 9290
+plane B6985192 b height_mm 263833 in 207548 335163
+all 22 fitted scenes inside their separate rectangles at both receivers
+interval 5 A2385862 A 0 107709 B 16175 374188
+interval 131 B5784769 A 118229 343697 B 0 16936
+interval 134 A402381 A 0 22807 B 99083 428502
+interval 134 A496427 A 0 26113 B 99906 409209
+interval 134 A1244085 A 0 18284 B 110302 414067
+interval 134 A1508298 A 0 33090 B 71187 617386
+interval 137 B5433376 A 20160 754549 B 0 114381
+interval 230 A251099 A 0 49970 B 53340 401172
+interval 230 A569851 A 0 51727 B 49399 404806
+interval 230 A911000 A 0 10218 B 189572 363725
+interval 230 B6101735 A 134300 343258 B 0 15492
+interval 287 A1441205 A 0 29539 B 75909 450994
+interval 293 A981895 A 0 45916 B 14269 214143
+interval 293 A2654384 A 0 42757 B 9590 222977
+interval 446 B6676283 A 84269 157370 B 0 12328
+interval 446 B6804100 A 96181 213287 B 0 12520
+interval 446 A1632011 A 0 10521 B 84788 175037
+interval 446 B7327991 A 94145 212895 B 0 12447
+interval 446 A2758737 A 0 9088 B 80110 162608
+interval 446 B7992945 A 71663 366615 B 0 32420
+interval 452 B5873765 A 60185 330297 B 0 38753
+interval 452 B6985192 A 207548 335163 B 0 9290
+interval 137 B8476823 A 16305 481725 B 0 73095
+interval 173 B8377740 A 88774 267185 B 0 13728
+interval 173 B8507902 A 36187 926743 B 0 136389
+interval 173 B8518050 A 34844 888990 B 0 134534
+interval 227 A3180409 A 0 7938 B 238260 339769
+interval 230 A3084564 A 0 11585 B 177183 376329
+interval 446 A3106914 A 0 9558 B 79201 159956
+file 134 rows 4 at most 4 conflicts 0
+file 137 rows 2 at most 2 conflicts 0
+file 173 rows 3 at most 3 conflicts 0
+edge 230 84330 A A251099 B6101735
+edge 230 82573 A A569851 B6101735
+edge 230 174080 B A911000 B6101735
+edge 230 161691 B B6101735 A3084564
+file 230 rows 5 at most 4 conflicts 4
+file 293 rows 2 at most 2 conflicts 0
+edge 446 73748 A B6676283 A1632011
+edge 446 75181 A B6676283 A2758737
+edge 446 74711 A B6676283 A3106914
+edge 446 85660 A B6804100 A1632011
+edge 446 87093 A B6804100 A2758737
+edge 446 86623 A B6804100 A3106914
+edge 446 83624 A A1632011 B7327991
+edge 446 61142 A A1632011 B7992945
+edge 446 85057 A B7327991 A2758737
+edge 446 84587 A B7327991 A3106914
+edge 446 62575 A A2758737 B7992945
+edge 446 62105 A B7992945 A3106914
+file 446 rows 7 at most 4 conflicts 12
+file 452 rows 2 at most 2 conflicts 0
+main deg ms 6 4 max retained 25 of 29 conflicts 16 files 2 dates 20191101,20191105 largest conflict mm 174080 B A911000 B6101735
+parent deg ms 6 4 max retained 19 of 22 conflicts 11 files 2 dates 20191101,20191105 largest conflict mm 174080 B A911000 B6101735
+forward deg ms 6 4 max retained 7 of 7 conflicts 0 files 0 dates - largest conflict mm -
+donor passed deg ms 6 4 max retained 17 of 19 conflicts 8 files 1 dates 20191105 largest conflict mm 87093 A B6804100 A2758737
+omit 20191028 deg ms 6 4 max retained 24 of 28 conflicts 16 files 2 dates 20191101,20191105 largest conflict mm 174080 B A911000 B6101735
+omit 20191030 deg ms 6 4 max retained 18 of 22 conflicts 16 files 2 dates 20191101,20191105 largest conflict mm 174080 B A911000 B6101735
+omit 20191031 deg ms 6 4 max retained 22 of 26 conflicts 16 files 2 dates 20191101,20191105 largest conflict mm 174080 B A911000 B6101735
+omit 20191101 deg ms 6 4 max retained 20 of 23 conflicts 12 files 1 dates 20191105 largest conflict mm 87093 A B6804100 A2758737
+omit 20191102 deg ms 6 4 max retained 22 of 26 conflicts 16 files 2 dates 20191101,20191105 largest conflict mm 174080 B A911000 B6101735
+omit 20191105 deg ms 6 4 max retained 19 of 20 conflicts 4 files 1 dates 20191101 largest conflict mm 174080 B A911000 B6101735
+stress deg ms 6 8 max retained 25 of 29 conflicts 16 files 2 dates 20191101,20191105 largest conflict mm 153626 B A911000 B6101735
+stress deg ms 9 4 max retained 25 of 29 conflicts 16 files 2 dates 20191101,20191105 largest conflict mm 171971 B A911000 B6101735
+stress deg ms 9 8 max retained 25 of 29 conflicts 16 files 2 dates 20191101,20191105 largest conflict mm 149501 B A911000 B6101735
+all subset and lower-corner maxima agree
