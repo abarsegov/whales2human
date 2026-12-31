@@ -13,7 +13,7 @@ import panel
 import uniform
 
 
-def prepare(path):
+def prepare(path,check_singles=False):
     tab,sounds = panel.raw(path)
     coda = sounds['label']=='CODA'
     orig = sounds['label_orig']
@@ -72,6 +72,12 @@ def prepare(path):
     assert alternate((0,0,0,1,1,1))==base
     assert alternate((1,)*6)==direct((1,)*6)
     assert alternate((0,)*6)==none
+    if check_singles:
+        for i in range(6):
+            mask = tuple(int((j>=3) != (i==j)) for j in range(6))
+            assert alternate(mask)==direct(mask)
+        print('initial classes in order',*(str(orig[i]) for i in indices))
+        print('all six direct single changes agree')
     grids = {}
     for mask in product((0,1),repeat=6):
         rows = alternate(mask)
