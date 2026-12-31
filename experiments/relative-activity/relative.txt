@@ -1,0 +1,39 @@
+flow 0 sw17_182a 499 A_invalid=5 anchor=347 features=45 kept=61 predecessor=4 short_history=1 successor=3 type=33
+flow 0 sw17_182b 343 A_invalid=2 anchor=169 features=24 kept=51 no_A=58 predecessor=6 short_history=1 type=32
+flow 0 sw17_186a 773 A_invalid=33 anchor=402 features=95 kept=114 no_A=102 outcome=1 predecessor=7 successor=2 type=17
+flow 0 sw17_186b 621 A_invalid=11 anchor=245 features=108 kept=63 no_A=80 outcome=1 predecessor=8 successor=6 type=99
+parent 0 114 86 0.1959402 0.2012927 0.2009827 0.2820786
+parent 1 177 122 0.5453494 0.5050830 0.5059456 0.2576725
+MAE order B both cue copy center blind
+main 0 112 A per B 42 42 MAE 0.2545559 0.2184909 0.2181342 0.2854463 0.2340605 0.2206845 slope 0.0588558
+gain per B, equal A, worst deletion 0.0015096 -0.0010221 0.0020666 -0.0009516
+raw on matched cases and B centering gain 0.1967413 0.2022524 0.2019438 -0.0578146
+negative slope, 3%, directions, equal A, omit, beat blind 0 0 0 1 0 1
+main 1 177 A per B 74 48 MAE 0.2322087 0.2279287 0.2231488 0.2576725 0.2355136 0.2326022 slope 0.0259765
+gain per B, equal A, worst deletion 0.0003544 0.0127880 0.0030044 0.0032374
+raw on matched cases and B centering gain 0.5465003 0.4994691 0.5003067 0.3142916
+negative slope, 3%, directions, equal A, omit, beat blind 0 0 1 1 1 1
+tag-scale invariance and augmented solves checked to numerical precision
+older 0 85 A per B 35 29 MAE 0.2627910 0.2334539 0.2302802 0.2886918 0.2228099 0.2335711 slope 0.0502834
+gain per B, equal A, worst deletion 0.0026641 0.0039016 0.0051178 0.0014939
+stale MAE and slope 0.2281618 0.0500528
+older 1 140 A per B 62 38 MAE 0.2452513 0.2612682 0.2860014 0.2686378 0.2382709 0.3041447 slope 0.0336219
+gain per B, equal A, worst deletion -0.0347099 -0.0062050 -0.0297898 -0.0268154
+stale MAE and slope 0.2639416 0.0254426
+flow -10 sw17_182a 499 A_invalid=4 anchor=347 features=46 kept=61 predecessor=4 short_history=1 successor=3 type=33
+flow -10 sw17_182b 343 A_invalid=2 anchor=169 features=24 kept=51 no_A=59 predecessor=6 short_history=1 type=31
+flow -10 sw17_186a 773 A_invalid=32 anchor=402 features=103 kept=109 no_A=102 outcome=1 predecessor=7 successor=2 type=15
+flow -10 sw17_186b 621 A_invalid=12 anchor=245 features=108 kept=64 no_A=79 outcome=1 predecessor=8 successor=6 type=98
+shift-10 0 112 A per B 43 42 MAE 0.2528464 0.2199408 0.2211050 0.2843783 0.2316485 0.2218831 slope 0.0573445
+gain per B, equal A, worst deletion 0.0022932 -0.0052997 -0.0000320 -0.0021286
+shift-10 1 173 A per B 64 49 MAE 0.2381778 0.2418978 0.2469026 0.2611214 0.2379391 0.2517370 slope 0.0252590
+gain per B, equal A, worst deletion -0.0062018 -0.0029661 -0.0071077 -0.0059729
+flow 10 sw17_182a 499 A_invalid=5 anchor=347 features=43 kept=61 predecessor=4 short_history=1 successor=3 type=35
+flow 10 sw17_182b 343 A_invalid=2 anchor=170 features=25 kept=48 no_A=58 predecessor=6 short_history=2 type=32
+flow 10 sw17_186a 773 A_invalid=33 anchor=402 features=97 kept=115 no_A=100 outcome=1 predecessor=7 successor=1 type=17
+flow 10 sw17_186b 621 A_invalid=11 anchor=245 features=105 kept=62 no_A=82 outcome=2 predecessor=8 successor=6 type=100
+shift+10 0 109 A per B 41 38 MAE 0.2584625 0.2183279 0.2183725 0.2919958 0.2359727 0.2204641 slope 0.0561241
+gain per B, equal A, worst deletion 0.0016958 -0.0022563 0.0017550 -0.0011960
+shift+10 1 177 A per B 75 46 MAE 0.2356618 0.2419130 0.2424231 0.2586147 0.2361979 0.2442187 slope 0.0036007
+gain per B, equal A, worst deletion -0.0007869 0.0000034 -0.0007385 -0.0006286
+pass main older shifts robust False False False False False
