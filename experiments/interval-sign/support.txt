@@ -1,0 +1,23 @@
+both signs, flat, valid gaps, endpoints, clipped ranks/ages, entry bounds passed
+input pins, 128 decisions, 111 rows, 61 marked and original errors passed
+original n 111 dates 10 gap, +age, +entry 1 57 57 shorter, longer, flat, unresolved 48 9 0 54
+equal day 0.305612 deletion 0.265494 to 0.339569 dates certified 6 whole-day patterns at most 16 of 1024
+2014-04-16 0 / 2
+2014-04-24 2 / 3
+2014-04-29 0 / 1
+2015-03-02 33 / 59
+2015-03-19 2 / 6
+2015-03-26 14 / 26
+2015-03-31 5 / 8
+2015-04-01 0 / 1
+2015-04-10 1 / 3
+2016-05-13 0 / 2
+without March 2 n 52 dates 9 gap, +age, +entry 1 24 24 shorter, longer, flat, unresolved 22 2 0 28
+equal day 0.277422 deletion 0.228766 to 0.312099 dates certified 5 whole-day patterns at most 16 of 512
+continuations n 61 dates 9 gap, +age, +entry 0 28 28 shorter, longer, flat, unresolved 25 3 0 33
+equal day 0.296970 deletion 0.209091 to 0.334091 dates certified 5 whole-day patterns at most 16 of 512
+without links n 102 dates 8 gap, +age, +entry 1 51 51 shorter, longer, flat, unresolved 42 9 0 51
+equal day 0.287223 deletion 0.233017 to 0.328255 dates certified 5 whole-day patterns at most 8 of 256
+lead 50 ms n 85 dates 9 gap, +age, +entry 1 40 40 shorter, longer, flat, unresolved 34 6 0 45
+equal day 0.266759 deletion 0.214167 to 0.300104 dates certified 5 whole-day patterns at most 16 of 512
+All certificates agree with observed signs and decimal reflection.
