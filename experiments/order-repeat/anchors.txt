@@ -1,0 +1,10 @@
+synthetic original edited ties missing passed
+histories V F common 174 86 41 41
+distinct detections 22859
+max us / reference current shifted five-anchors six-listed six-shifted
+500 components 0 0 0 0 0 0
+500 at zero 0 0 0 0 0 0
+1000 components 0 0 0 0 0 0
+1000 at zero 0 0 0 0 0 0
+2000 components 0 0 0 0 0 0
+2000 at zero 0 0 0 0 0 0
