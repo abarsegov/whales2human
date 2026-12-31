@@ -1,0 +1,28 @@
+{
+ "ordinary": {
+  "pairs": 96,
+  "isolated": 0,
+  "same_placement": {
+   "placements": 192,
+   "different": 5,
+   "failed": 0,
+   "samples": 5,
+   "max_abs": 8.881784197001252e-16,
+   "max_steps": 1
+  }
+ },
+ "stress": {
+  "pairs": 24,
+  "isolated": 24,
+  "same_placement": {
+   "placements": 48,
+   "different": 48,
+   "failed": 48,
+   "samples": 48,
+   "max_abs": 1.8646042330390113e-20,
+   "max_steps": 989025494
+  }
+ },
+ "stress_criterion": true,
+ "bitwise_criterion": true
+}

@@ -1,0 +1,9 @@
+group,mode,pairs,mean_changed,bitwise,failed,repaired,degraded,over_abs,over_step,max_abs,max_steps
+ordinary,P,96,96,93,0,0,0,0,0,8.881784197001252e-16,1
+ordinary,M,96,0,96,0,0,0,0,0,0.0,0
+ordinary,E,96,96,93,0,0,0,0,0,8.881784197001252e-16,1
+ordinary,B,96,0,96,0,0,0,0,0,0.0,0
+stress,P,24,24,0,24,0,0,0,24,1.847400057696e-20,1012725449
+stress,M,24,0,24,0,24,0,0,0,0.0,0
+stress,E,24,24,0,24,0,0,0,24,1.847400057696e-20,1012725449
+stress,B,24,0,24,0,24,0,0,0,0.0,0
