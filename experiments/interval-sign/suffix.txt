@@ -1,0 +1,5 @@
+opposite sign constructed after 1 trials
+witnessed 16 upper 16
+maximum refitted prediction error 9.437e-16 s
+at least observed 9 of 16
+range -1.469772325 to 2.958392735 ms
