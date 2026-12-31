@@ -1,0 +1,49 @@
+parent issued 128 scored 111 dates 10 within-row <600 ms 61 unresolved 54
+cross-row changes 0 from cap 0 earlier open row 0 new linked 0 new disputed 0
+across <600 ms 61 tied role-1 rows 0 within 1 ms of other or unknown 4 linked 7 disputed 0
+20 pinned sheets, scoring clips, calls, disputed, truncated, removed marks 17 399 9 0 0
+earlier core / matched / distinct clip count 13 12 5
+earlier guard, free pairs and cells 0 0 [(('listed', 'listed'), 11), (('listed', 'rival'), 1)]
+earlier guard, free pairs and cells 9 7 [(('listed', 'listed'), 5), (('missing', 'missing'), 7)]
+earlier guard, free pairs and cells 12 7 [(('listed', 'listed'), 5), (('missing', 'missing'), 7)]
+distinct predictions 53 baseline day/equal D-S Z-S A-B [(-15.596831, -16.998631, 0.001206), (-7.136228, -8.499315, 0.022303)]
+B25 source row / rank / rival row / support 12 6 11 rival same keys False [(-17.156514, -18.698494, 0.001326), (-7.91607, -9.349247, 0.022363)]
+B25 source row / rank / rival row / support 13 5 14 listed same keys False [(-5.180586, -7.512819, -0.205079), (-1.928106, -3.75641, -0.080839)]
+B25 source row / rank / rival row / support 14 3 13 other same keys False [(-0.134871, 0.377866, 0.346851), (0.594752, 0.188933, 0.195126)]
+B25 source row / rank / rival row / support 14 4 13 other same keys False [(0.357387, 0.377866, -0.056386), (0.840881, 0.188933, -0.006493)]
+B25 source row / rank / rival row / support 14 5 13 other same keys False [(-6.964556, -7.632172, -0.327762), (-2.820091, -3.816086, -0.142181)]
+B25 source row / rank / rival row / support 13 6 14 listed same keys True [(5.017354, 4.873659, 0.278597), (3.170864, 2.436829, 0.160999)]
+single eligible changes 54 of 54
+deleted/added/shifted/exact, counts [((0, 0, 0, 12), 6), ((0, 0, 1, 11), 25), ((1, 0, 0, 11), 23)]
+140 supported 54 D-S >=0 2 min max D-S Z-S A-B -33.901003 5.017354 -34.210046 4.873659 -0.342131 0.545802
+equal supported 50 D-S >=0 3 min max D-S Z-S A-B -16.288314 3.170864 -17.105023 2.436829 -0.149365 0.294601
+single listed eligible changes 7 of 7
+deleted/added/shifted/exact, counts [((0, 0, 0, 12), 1), ((0, 0, 1, 11), 4), ((1, 0, 0, 11), 2)]
+140 supported 7 D-S >=0 1 min max D-S Z-S A-B -17.156514 5.017354 -18.698494 4.873659 -0.205079 0.278597
+equal supported 7 D-S >=0 1 min max D-S Z-S A-B -7.916070 3.170864 -9.349247 2.436829 -0.080839 0.160999
+single rival eligible changes 1 of 1
+deleted/added/shifted/exact, counts [((1, 0, 0, 11), 1)]
+140 supported 1 D-S >=0 0 min max D-S Z-S A-B -17.156514 -17.156514 -18.698494 -18.698494 0.001326 0.001326
+equal supported 1 D-S >=0 0 min max D-S Z-S A-B -7.916070 -7.916070 -9.349247 -9.349247 0.022363 0.022363
+single other eligible changes 46 of 46
+deleted/added/shifted/exact, counts [((0, 0, 0, 12), 5), ((0, 0, 1, 11), 21), ((1, 0, 0, 11), 20)]
+140 supported 46 D-S >=0 1 min max D-S Z-S A-B -33.901003 0.357387 -34.210046 0.377866 -0.342131 0.545802
+equal supported 42 D-S >=0 2 min max D-S Z-S A-B -16.288314 0.840881 -17.105023 0.188933 -0.149365 0.294601
+single exact keys eligible changes 6 of 6
+deleted/added/shifted/exact, counts [((0, 0, 0, 12), 6)]
+140 supported 6 D-S >=0 1 min max D-S Z-S A-B -20.087964 5.017354 -19.911277 4.873659 -0.342131 0.278597
+equal supported 6 D-S >=0 1 min max D-S Z-S A-B -9.381795 3.170864 -9.955639 2.436829 -0.149365 0.160999
+joint eligible changes 64 of 64
+deleted/added/shifted/exact, counts [((0, 0, 0, 12), 2), ((0, 0, 1, 11), 21), ((1, 0, 0, 11), 11), ((1, 0, 1, 10), 21), ((2, 0, 0, 10), 9)]
+140 supported 64 D-S >=0 54 min max D-S Z-S A-B -17.156514 9.032183 -18.698494 8.324584 -0.470171 0.381537
+equal supported 64 D-S >=0 56 min max D-S Z-S A-B -7.916070 5.178279 -9.349247 4.162292 -0.213385 0.212469
+joint exact keys eligible changes 2 of 2
+deleted/added/shifted/exact, counts [((0, 0, 0, 12), 2)]
+140 supported 2 D-S >=0 1 min max D-S Z-S A-B -15.596831 5.017354 -16.998631 4.873659 0.001206 0.278597
+equal supported 2 D-S >=0 1 min max D-S Z-S A-B -7.136228 3.170864 -8.499315 2.436829 0.022303 0.160999
+honor stable eligible changes 8 of 8
+deleted/added/shifted/exact, counts [((1, 0, 0, 11), 1), ((1, 0, 1, 10), 7)]
+140 supported 8 D-S >=0 4 min max D-S Z-S A-B -17.156514 1.174574 -18.698494 0.415653 -0.470171 0.381537
+equal supported 8 D-S >=0 5 min max D-S Z-S A-B -7.916070 1.249474 -9.349247 0.207826 -0.213385 0.212469
+honor stable exact keys eligible changes 0 of 0
+event multisets, issue clocks, single/joint identities and scores verified
