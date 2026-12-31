@@ -1,0 +1,48 @@
+sw19_241a samples pre positive_fields_at_first 1406 489 1
+sw19_241b samples pre positive_fields_at_first 1254 420 1
+separate
+rows merged points merged_points gaps20to120 1522 1514 61 59 67
+sw19_241a A max_live_future 5 5
+sw19_241a pair20 max_live_future 2 2
+sw19_241a pair0 max_live_future 2 2
+sw19_241a A_relaxed max_live_future 5 5
+rows merged points merged_points gaps20to120 1200 1198 9 9 40
+sw19_241b A max_live_future 3 3
+sw19_241b pair20 max_live_future 3 3
+sw19_241b pair0 max_live_future 3 3
+sw19_241b A_relaxed max_live_future 3 3
+combined A best_floor 7 frontier [(7, 8), (8, 7)]
+combined pair20 best_floor 4 frontier [(4, 5), (5, 4)]
+combined pair0 best_floor 4 frontier [(4, 5), (5, 4)]
+combined A_relaxed best_floor 7 frontier [(7, 8), (8, 7)]
+sum
+rows merged points merged_points gaps20to120 1522 1514 61 59 67
+sw19_241a A max_live_future 5 5
+sw19_241a pair20 max_live_future 2 2
+sw19_241a pair0 max_live_future 2 2
+sw19_241a A_relaxed max_live_future 5 5
+rows merged points merged_points gaps20to120 1200 1198 9 9 40
+sw19_241b A max_live_future 3 3
+sw19_241b pair20 max_live_future 3 3
+sw19_241b pair0 max_live_future 3 3
+sw19_241b A_relaxed max_live_future 3 3
+combined A best_floor 7 frontier [(7, 8), (8, 7)]
+combined pair20 best_floor 4 frontier [(4, 5), (5, 4)]
+combined pair0 best_floor 4 frontier [(4, 5), (5, 4)]
+combined A_relaxed best_floor 7 frontier [(7, 8), (8, 7)]
+outer
+rows merged points merged_points gaps20to120 1522 1514 61 59 67
+sw19_241a A max_live_future 5 5
+sw19_241a pair20 max_live_future 2 2
+sw19_241a pair0 max_live_future 2 2
+sw19_241a A_relaxed max_live_future 5 5
+rows merged points merged_points gaps20to120 1200 1198 9 9 40
+sw19_241b A max_live_future 3 3
+sw19_241b pair20 max_live_future 3 3
+sw19_241b pair0 max_live_future 3 3
+sw19_241b A_relaxed max_live_future 3 3
+combined A best_floor 7 frontier [(7, 8), (8, 7)]
+combined pair20 best_floor 4 frontier [(4, 5), (5, 4)]
+combined pair0 best_floor 4 frontier [(4, 5), (5, 4)]
+combined A_relaxed best_floor 7 frontier [(7, 8), (8, 7)]
+All 24 phase panels agree for both counts in every millisecond.
