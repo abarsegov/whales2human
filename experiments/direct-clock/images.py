@@ -81,6 +81,8 @@ def slab(s,h,start,stop):
     projections += [h[0]*(s[0]-at(t))+h[1]*s[1] for t in (start,stop)]
     norm = h[0]**2+h[1]**2
     clearance = norm/2-(max(projections)-min(projections))
+    if clearance<=0:  # Sign on exact fractions before any display rounding.
+        return None
     return sqrt(float(norm))/2,float(clearance)/sqrt(float(norm))
 
 
@@ -106,7 +108,7 @@ def certify(t,power,targets,s,emit,brackets,images):
     start = min(z[0] for z in brackets.values())
     stop = F(207752)
     checks = [slab(s,h,start,stop) for h in images]
-    if any(c<=0 for w,c in checks):
+    if any(pair is None for pair in checks):
         return None,'slab'
     return (answers,checks),'verified'
 
