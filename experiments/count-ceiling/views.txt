@@ -1,0 +1,15 @@
+parent 795 issued 38 flow [('B_equal', 14), ('anchor_conflict_or_incomplete', 403), ('censored_first_start', 11), ('history_conflict_or_incomplete', 114), ('no_listed_start', 7), ('other_role', 6), ('short_history', 240)]
+parent scores groups excerpts nonzero movable losses 27 7 12 0 0 0 0
+layouts 192 views per date 2 2 3 1 2 2 1 2 1 2 1
+strict rows groups nonzero movable mixed-groups min:max 17:38 5:7 0:2 0:0 0:0 support 0
+also anchor rows groups nonzero movable mixed-groups min:max 89:175 6:10 0:5 0:0 0:0 support 0
+ignore quality rows groups nonzero movable mixed-groups min:max 241:441 7:10 9:23 0:3 0:1 support 0
+A only unlimited rows groups nonzero movable mixed-groups min:max 571:971 9:10 - 4:9 2:4 support 0
+unlimited mixed maximum per date 0 0 0 2 0 0 0 3 2 2 0
+all views including copies, computation check only 9
+30s earlier B counts 0 1 2+ 2 1 1
+unlimited earlier B counts 0 1 2+ 2 1 1
+B minimum 0 A rows 678 mixed cells, rows, groups 2 4 2
+B minimum 1 A rows 440 mixed cells, rows, groups 1 2 1
+B minimum 2 A rows 407 mixed cells, rows, groups 0 0 0
+all unlimited A changes and their mixed sets agree with raw predecessor counts
