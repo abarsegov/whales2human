@@ -1,0 +1,14 @@
+{
+  "sources": {
+    "s91-ledger.json": "6e21ebdda7e7cf87bc3e0e5203e1b61be78af49f159856e3f7bebd445b57a6e8",
+    "s91-lock.json": "7dc8da6eaa39644c04cd9ad39425f50aa0525fa55e17472d2ec0cc9022083ef3"
+  },
+  "code": {
+    "s92-plan.md": "55d354c8f257d30dcaebc665137c72e0bcaf32e4763abf82fcff97b0dc7a30a8",
+    "s92_lock.py": "516c203356d34a40297f458fb19a9f06b5698a6a8c11aca7a063b9898f602878",
+    "s92_score.py": "6db50ece7a4c0e8e71708791ee66b8f9a30665b302b907b2210d12d092ffb2d4",
+    "s92_verify.py": "40cbcb062bf404dba0e5c9bc5db7d73f97ef13cc50bd16c139d5e71d56266aa7",
+    "s92_examples.py": "2fd481774aa8ca99fdcf74f38ca01d43e0cdbbe1c452ee19615683726e88f9aa"
+  },
+  "arrays": "8fa7a733ca72fdc3f645ded1fcb1b05096bf94d769a02a9bd138a3c43668c93f"
+}

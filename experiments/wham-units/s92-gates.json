@@ -1,0 +1,517 @@
+{
+  "calibration": 24,
+  "correctedCalibration": 24,
+  "clean": {
+    "H": true,
+    "D": true,
+    "J": true,
+    "K": true,
+    "U": true,
+    "L": true,
+    "W": true,
+    "A": true
+  },
+  "details": {
+    "H": {
+      "FreeSame": {
+        "passA": 0,
+        "fewQ": 24,
+        "gain": 6,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "FreeShift": {
+        "passA": 0,
+        "fewQ": 24,
+        "gain": 1,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "FreeBoth": {
+        "count": 0,
+        "robust": false
+      },
+      "HeldSame": {
+        "passA": 22,
+        "fewQ": 18,
+        "gain": 23,
+        "joint": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          9,
+          10,
+          11,
+          12,
+          13,
+          16,
+          18,
+          19,
+          20,
+          21
+        ],
+        "lower": 0.478577105192993,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "HeldShift": {
+        "passA": 0,
+        "fewQ": 24,
+        "gain": 0,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "HeldBoth": {
+        "count": 0,
+        "robust": false
+      }
+    },
+    "D": {
+      "FreeSame": {
+        "passA": 0,
+        "fewQ": 24,
+        "gain": 5,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "FreeShift": {
+        "passA": 0,
+        "fewQ": 24,
+        "gain": 1,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "FreeBoth": {
+        "count": 0,
+        "robust": false
+      },
+      "HeldSame": {
+        "passA": 18,
+        "fewQ": 22,
+        "gain": 19,
+        "joint": [
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          19,
+          20,
+          21
+        ],
+        "lower": 0.437107071219199,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "HeldShift": {
+        "passA": 0,
+        "fewQ": 24,
+        "gain": 0,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "HeldBoth": {
+        "count": 0,
+        "robust": false
+      }
+    },
+    "J": {
+      "FreeSame": {
+        "passA": 0,
+        "fewQ": 24,
+        "gain": 10,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "FreeShift": {
+        "passA": 0,
+        "fewQ": 24,
+        "gain": 2,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "FreeBoth": {
+        "count": 0,
+        "robust": false
+      },
+      "HeldSame": {
+        "passA": 23,
+        "fewQ": 20,
+        "gain": 21,
+        "joint": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          14,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "lower": 0.5212720941280304,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "HeldShift": {
+        "passA": 0,
+        "fewQ": 24,
+        "gain": 1,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "HeldBoth": {
+        "count": 0,
+        "robust": false
+      }
+    },
+    "K": {
+      "FreeSame": {
+        "passA": 0,
+        "fewQ": 24,
+        "gain": 8,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "FreeShift": {
+        "passA": 0,
+        "fewQ": 24,
+        "gain": 4,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "FreeBoth": {
+        "count": 0,
+        "robust": false
+      },
+      "HeldSame": {
+        "passA": 17,
+        "fewQ": 24,
+        "gain": 20,
+        "joint": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7,
+          9,
+          10,
+          11,
+          12,
+          14,
+          15,
+          18,
+          20,
+          21,
+          22
+        ],
+        "lower": 0.478577105192993,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "HeldShift": {
+        "passA": 0,
+        "fewQ": 24,
+        "gain": 2,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "HeldBoth": {
+        "count": 0,
+        "robust": false
+      }
+    },
+    "U": {
+      "FreeSame": {
+        "passA": 24,
+        "fewQ": 0,
+        "gain": 0,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "FreeShift": {
+        "passA": 24,
+        "fewQ": 0,
+        "gain": 0,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "FreeBoth": {
+        "count": 0,
+        "robust": false
+      },
+      "HeldSame": {
+        "passA": 24,
+        "fewQ": 0,
+        "gain": 0,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "HeldShift": {
+        "passA": 24,
+        "fewQ": 0,
+        "gain": 0,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "HeldBoth": {
+        "count": 0,
+        "robust": false
+      }
+    },
+    "L": {
+      "FreeSame": {
+        "passA": 0,
+        "fewQ": 24,
+        "gain": 6,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "FreeShift": {
+        "passA": 0,
+        "fewQ": 24,
+        "gain": 6,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "FreeBoth": {
+        "count": 0,
+        "robust": false
+      },
+      "HeldSame": {
+        "passA": 0,
+        "fewQ": 24,
+        "gain": 5,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "HeldShift": {
+        "passA": 0,
+        "fewQ": 24,
+        "gain": 5,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "HeldBoth": {
+        "count": 0,
+        "robust": false
+      }
+    },
+    "W": {
+      "FreeSame": {
+        "passA": 0,
+        "fewQ": 24,
+        "gain": 2,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "FreeShift": {
+        "passA": 0,
+        "fewQ": 24,
+        "gain": 3,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "FreeBoth": {
+        "count": 0,
+        "robust": false
+      },
+      "HeldSame": {
+        "passA": 0,
+        "fewQ": 24,
+        "gain": 4,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "HeldShift": {
+        "passA": 0,
+        "fewQ": 24,
+        "gain": 7,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "HeldBoth": {
+        "count": 0,
+        "robust": false
+      }
+    },
+    "A": {
+      "FreeSame": {
+        "passA": 0,
+        "fewQ": 24,
+        "gain": 0,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "FreeShift": {
+        "passA": 0,
+        "fewQ": 24,
+        "gain": 0,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "FreeBoth": {
+        "count": 0,
+        "robust": false
+      },
+      "HeldSame": {
+        "passA": 0,
+        "fewQ": 24,
+        "gain": 1,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "HeldShift": {
+        "passA": 0,
+        "fewQ": 24,
+        "gain": 1,
+        "joint": [],
+        "lower": 0.0,
+        "advantage": false,
+        "rescueDraws": [],
+        "rescueLower": 0.0,
+        "rescue": false
+      },
+      "HeldBoth": {
+        "count": 0,
+        "robust": false
+      }
+    }
+  },
+  "diagnostic": false
+}

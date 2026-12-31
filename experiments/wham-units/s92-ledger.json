@@ -1,0 +1,9 @@
+{
+  "lock": "439b7a3de1108d80d6eba362103110193cfe09c93d5a5672132fe05e95147e14",
+  "files": {
+    "s92-own.csv": "4ba4f49916f386156291d4cb960f7ae6f8611624f67fffa30beada231d77a7db",
+    "s92-common.csv": "8493ad471c4bd3c5fbfc902bc960c18a86a0850983611b1f5b30cc852900fcff",
+    "s92-summary.csv": "5fd3f1f37ddf90ff4be5b70b67f9f9af72d3352111bd139e15572542b31fffad",
+    "s92-gates.json": "2f530b55fbbcde80aad0e749992ee3ac8ea6a10d7c3d9a8a8f4d216e0a421baa"
+  }
+}
