@@ -1,0 +1,10 @@
+A factors 38 KL forward/reverse 0.02874861 0.02844909 size .05 power <= 0.11009643 copies >= 67
+A named mean +0.000692962 P(gain>=.02) 0.00568370203 0.00640277145
+A common mean -0.000683144 P(gain>=.02) 0.00291197856 0.00331332701
+B factors 81 KL forward/reverse 0.07356134 0.07399038 size .05 power <= 0.15271322 copies >= 26
+B named mean +0.000692962 P(gain>=.02) 0.000652585478 0.00097012831
+B common mean -0.000683144 P(gain>=.02) 0.000235709343 0.000362678668
+C factors 38 KL forward/reverse 0.06304392 0.06232239 size .05 power <= 0.14392264 copies >= 31
+C named mean +0.000467407 P(gain>=.02) 0.000605239676 0.000735822695
+C common mean -0.000966502 P(gain>=.02) 0.000226270078 0.000279242269
+binary, exact set normalization, mass and first-moment checks passed
