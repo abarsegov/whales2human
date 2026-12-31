@@ -1,0 +1,27 @@
+synthetic 6 worlds, ties, frozen gaps, variable counts and strict cutoff verified
+parent dimensions 3 16 4 2 4 2 2 2 representations 12288
+panel 1 tail numerators out of 1000 14 70 passing 2824192 of 3145728
+kept options 0 0 0 0 0 0 0 0 D 13201 reference 13201 tail numerator 23
+split options 1 15 3 1 3 1 1 1 D 12707 reference 12707 tail numerator 47
+alternate options 2 15 3 1 3 1 1 1 D 13021 reference 13021 tail numerator 40
+min-deficit options 1 9 2 0 0 0 0 0 D 12357 reference 12357 tail numerator 62
+max-deficit options 0 3 0 0 1 0 0 0 D 13555 reference 13555 tail numerator 14
+min-tail options 0 3 0 0 1 0 0 0 D 13555 reference 13555 tail numerator 14
+max-tail options 1 9 2 0 0 1 0 1 D 12357 reference 12357 tail numerator 70
+direct bisect agreement for 10 distinct settings
+panel 2 tail numerators out of 1000 12 73 passing 2765824 of 3145728
+kept options 0 0 0 0 0 0 0 0 D 13017 reference 13017 tail numerator 39
+split options 1 15 3 1 3 1 1 1 D 12611 reference 12611 tail numerator 56
+alternate options 2 15 3 1 3 1 1 1 D 12918 reference 12918 tail numerator 44
+min-deficit options 1 8 2 0 0 0 0 0 D 12206 reference 12206 tail numerator 65
+max-deficit options 0 2 0 0 1 0 0 0 D 13507 reference 13507 tail numerator 15
+min-tail options 0 2 1 0 1 0 0 0 D 13507 reference 13507 tail numerator 12
+max-tail options 1 8 2 1 0 1 0 1 D 12206 reference 12206 tail numerator 73
+direct bisect agreement for 11 distinct settings
+first count digest 8c4a7c0318aef1afed27ce6ec8db1e054a1ddb1ebdc59923c5151312551a2730
+second count digest e83c88f5749a1af3b0fbe20bd084ab639e1e9452eb8ddb7bfe9c27f838862c57
+pass 1 1 2533376
+pass 1 0 290816
+pass 0 1 232448
+pass 0 0 89088
+verified multiplicities and endpoint witnesses
