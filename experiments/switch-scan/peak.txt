@@ -1,0 +1,16 @@
+panel 1 absolute departure numerator 13744 14909
+surplus reaches peak 0 sign ties 0 2.5 deficit reaches peak 0
+smallest peak minus 2.5 numerator 1279
+below locations 2 worlds with multiple locations 98304
+range 2.549116700 to 2.588296000
+at 2.549116700 753664
+at 2.588296000 2490368
+through locations 0 worlds with multiple locations 0
+panel 2 absolute departure numerator 13732 14961
+surplus reaches peak 0 sign ties 0 2.5 deficit reaches peak 0
+smallest peak minus 2.5 numerator 1401
+below locations 1 worlds with multiple locations 0
+range 2.588296000 to 2.588296000
+at 2.588296000 3145728
+through locations 0 worlds with multiple locations 0
+all unpruned observed histograms match scan maxima
