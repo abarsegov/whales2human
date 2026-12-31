@@ -1,0 +1,5 @@
+contrast needed us 7.537639000
+coarse branches cap us 7.370884055
+rectangles 47 certified joint cap us 7.537513727
+margin us 0.000125274
+strict exclusion in rigid-spacing submodel
