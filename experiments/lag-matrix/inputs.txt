@@ -1,0 +1,5 @@
+inputs [1704, 1625, 1671] outputs including outside [186, 328, 493, 12]
+different second, reversed, printed vs category mismatch 59 29 0
+field rows, distinct later, encounters, boundaries 108 81 17 []
+output cells (8, 6, 6) raw (9, 8, 7) multiplicities [(1, 16), (2, 4)]
+recovered relative rate and ratio 0.438215162 3.042645370
