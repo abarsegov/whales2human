@@ -1,0 +1,32 @@
+parent issued 128 scored 111 dates 10 within-row <600 ms 61 unresolved 54
+cross-row changes 0 from cap 0 earlier open row 0 new linked 0 new disputed 0
+across <600 ms 61 tied role-1 rows 0 within 1 ms of other or unknown 4 linked 7 disputed 0
+20 pinned sheets, scoring clips, calls, disputed, truncated, removed marks 17 399 9 0 0
+screen True 140 represented clips 4 states [('capped', 5), ('crossing_change', 0), ('endpoint_disputed', 0), ('issue_disputed', 0), ('issued', 12), ('marked', 6), ('prefix_copy', 0), ('scored', 11), ('unbracketed', 1), ('unresolved', 8)]
+screen True 143 represented clips 1 states [('capped', 1), ('crossing_change', 0), ('endpoint_disputed', 0), ('issue_disputed', 0), ('issued', 1), ('prefix_copy', 0), ('scored', 1), ('unresolved', 0)]
+original state marked capped wait ms 123.73333
+verified S04 waveform frames 9613260
+local warning A rank 2 rail False other row False stronger than displaced 1 1 0 1
+local warning A rank 3 rail False other row False stronger than displaced 1 1 1 0
+local warning A rank 5 rail False other row False stronger than displaced 0 1 1 1
+prefix ranks B A, next marks 5 5 1
+marks, all shifts beaten, rail hits, reused peak, near another row, max unsigned frames 11 8 0 0 0 114
+controls beaten separately 10 11 10 10
+local pass False
+sheet gap change and lead ms 20.20753 65.35
+robust under +/-2 ms sign, lead, latest A after prior B True True True
+maxima gap change and lead ms 16.18333 65.48333
+changed scored keys, issued states, bins 0 0 0
+selected peak-clock states [('marked', True, 5, 5)]
+observed predicted probabilities D Z S 0.49446819 0.51309273 0.19060800
+D-S other ten mean ms 1.12325197
+day mean at observed, min, max ms -15.59683114 -17.84911773 10.38647143
+nonnegative ms all [(412.00041, 600.0)]
+nonnegative ms +/-2 []
+nonnegative ms +/-4 []
+Z-S other ten mean ms 0.41565298
+day mean at observed, min, max ms -16.99863058 -19.34739552 10.57186630
+nonnegative ms all [(419.69607, 600.0)]
+nonnegative ms +/-2 []
+nonnegative ms +/-4 []
+original forecasts, direct peaks and all affine segments verified
