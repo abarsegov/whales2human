@@ -1,0 +1,25 @@
+group graph counts [('199', 30), ('182', 53), ('255', 13)]
+distinct common, independent 91 20670
+fixed ends full=17/213 outside=14/781 no-pivot=2/71 vs-earlier=1/71 -500=1/71 500=1/71
+fixed common full=17/213 outside=14/781 no-pivot=2/71 vs-earlier=1/71 clock=0
+fixed independent full=17/213 outside=14/781 no-pivot=2/71 vs-earlier=1/71 clock=-70/923
+unrestricted
+ends adj 0 value 1/71 rounds 5 pure 81 opt [(14, '14/71'), (80, '57/71')]
+rates full=17/213 outside=14/781 no-pivot=2/71 vs-earlier=1/71 -500=1/71 500=1/71
+dual [('-500', '15/142'), ('vs-earlier', '15/142'), ('500', '56/71')]
+common adj 0 value 0 rounds 6 pure 81 opt [(28, '1/3'), (80, '2/3')]
+rates full=7/45 outside=2/33 no-pivot=2/21 vs-earlier=1/15 clock=0
+dual [('clock', '1')]
+independent adj 0 value 0 rounds 3 pure 81 opt [(80, '1')]
+rates full=1/15 outside=0 no-pivot=0 vs-earlier=1/15 clock=0
+dual [('outside', '11/24'), ('clock', '13/24')]
+capped
+ends adj 0 value 1/71 rounds 5 pure 81 opt [(14, '14/71'), (80, '57/71')]
+rates full=17/213 outside=14/781 no-pivot=2/71 vs-earlier=1/71 -500=1/71 500=1/71
+dual [('-500', '15/142'), ('vs-earlier', '15/142'), ('500', '56/71')]
+common adj 0 value 0 rounds 6 pure 81 opt [(28, '1/3'), (80, '2/3')]
+rates full=7/45 outside=2/33 no-pivot=2/21 vs-earlier=1/15 clock=0
+dual [('clock', '1')]
+independent adj 0 value 0 rounds 3 pure 81 opt [(80, '1')]
+rates full=1/15 outside=0 no-pivot=0 vs-earlier=1/15 clock=0
+dual [('outside', '11/24'), ('clock', '13/24')]
