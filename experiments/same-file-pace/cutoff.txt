@@ -1,0 +1,28 @@
+fit n, test issued, measured, unique B, H-P and R-Q percent 2003 8424 4139 2801 5.724331 4.206155
+four independent regressions agree within 1e-10 log seconds
+all original target IDs checked, all C choices agree
+test issued with C, measured with C, absent B with C, A end above 64 226 178 48 1472
+printed late A and C among matched 60 28
+fit issued before at after 3594 294 937
+fit measured before at after 1460 122 421
+test issued before at after 6390 562 1472
+test measured before at after 3085 283 771
+all trains end +0.05 <65 True
+minimum seconds to B from 65, train and test 2335 2335
+panel n unique_B H-P R-Q percent, MAE ms H P R Q
+measured fit strict 1460
+strict frozen 3085 2327 4.672117 3.570979 78.825414 76.350180 77.483638 75.584134
+strict excluded frozen 1054 846 8.829485 6.149917 76.572023 71.817827 73.706235 70.413540
+strict refit 3085 2327 4.830280 3.626280 79.053154 76.623300 77.636124 75.743864
+intervals days and blocks 7 51 3.455854 6.178928 2.546967 4.695588
+intervals days and blocks 28 13 3.893386 5.765374 2.942649 4.292202
+strict first 2327 2327 4.391470 3.373268 79.778452 77.612437 78.684694 76.954276
+omit one station minima 3.896863 2.951029
+strict decision survives True
+measured fit inclusive 1582
+inclusive frozen 3368 2465 4.963353 3.735988 78.703841 76.062851 77.199565 75.219772
+inclusive excluded frozen 771 655 9.104213 6.364307 76.275976 71.409357 73.560648 70.107304
+inclusive refit 3368 2465 5.147569 3.834402 78.864977 76.193171 77.241715 75.223452
+same-file strict as in compare.txt
+both_before_64 82 81 8 37 -4.475277 -0.779509 -0.883715 -3.695768 73.192735 74.514273 73.997815 73.871720
+extractor pins and both refits verified
