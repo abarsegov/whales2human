@@ -1,0 +1,52 @@
+deadline and collision fixtures passed
+decisions exact near within-track-sides 140 4 15 0
+columns: panel deadline_ms radius_ticks count exact_vector max_min_change_ms
+ordered 0 None 140 122 1.25
+ordered 0 0 140 122 1.25
+ordered 0 6 140 115 1.25
+ordered 2000 None 140 140 0.0
+ordered 2000 0 140 139 0.25
+ordered 2000 6 140 133 0.25
+ordered 4000 None 140 140 0.0
+ordered 4000 0 140 139 0.25
+ordered 4000 6 140 133 0.25
+ordered unlimited None 140 140 0.0
+ordered unlimited 0 140 139 0.25
+ordered unlimited 6 140 133 0.25
+ordered preserve False no_wait never delayed min median max_ms 140 0 0
+ordered preserve True no_wait never delayed min median max_ms 122 1 17 57.0 191.0 482.5
+ordered 2023-12-24 23 count preserve max_min_change_ms 23 23 0.0
+ordered 2023-12-29 96 count preserve max_min_change_ms 96 78 1.25
+ordered 2024-01-04 17 count preserve max_min_change_ms 17 17 0.0
+ordered 2024-01-11 4 count preserve max_min_change_ms 4 4 0.0
+ordered affected partitions: n count preserve max_min_change_ms
+late False reuse False 107 107 107 0.0
+late False reuse True 3 3 3 0.0
+late True reuse False 29 29 12 1.25
+late True reuse True 1 1 0 1.25
+ordered minimum change in ms: histogram [(0.0, 122), (0.25, 14), (0.5, 2), (1.25, 2)]
+unordered 0 None 118 104 1.25
+unordered 0 0 118 104 1.25
+unordered 0 6 118 100 1.25
+unordered 2000 None 118 118 0.0
+unordered 2000 0 118 117 0.25
+unordered 2000 6 118 114 0.25
+unordered 4000 None 118 118 0.0
+unordered 4000 0 118 117 0.25
+unordered 4000 6 118 114 0.25
+unordered unlimited None 118 118 0.0
+unordered unlimited 0 118 117 0.25
+unordered unlimited 6 118 114 0.25
+unordered preserve False no_wait never delayed min median max_ms 118 0 0
+unordered preserve True no_wait never delayed min median max_ms 104 1 13 57.0 234.5 482.5
+unordered 2023-12-24 21 count preserve max_min_change_ms 21 21 0.0
+unordered 2023-12-29 79 count preserve max_min_change_ms 79 65 1.25
+unordered 2024-01-04 15 count preserve max_min_change_ms 15 15 0.0
+unordered 2024-01-11 3 count preserve max_min_change_ms 3 3 0.0
+unordered affected partitions: n count preserve max_min_change_ms
+late False reuse False 93 93 93 0.0
+late False reuse True 2 2 2 0.0
+late True reuse False 22 22 9 1.25
+late True reuse True 1 1 0 1.25
+unordered minimum change in ms: histogram [(0.0, 104), (0.25, 11), (0.5, 1), (1.25, 2)]
+max original sample offset including guard ms 703.0
