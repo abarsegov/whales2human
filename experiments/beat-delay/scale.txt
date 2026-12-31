@@ -1,0 +1,19 @@
+fixture, hard and graded checks passed
+stage 1 nominal offset 0
+exact maximin 2/11 rounds 3 rows 6
+step ranks (zero is abstain), weights [(26, '1')]
+rates full=1/3 outside=2/11 no-pivot=2/7
+dual [('outside', '1')]
+checked 79 pure scores, tight 13
+stage 2 nominal offset 0
+exact maximin 1/15 rounds 3 rows 8
+step ranks (zero is abstain), weights [(26, '1')]
+rates full=1/3 outside=2/11 no-pivot=2/7 vs-earlier=1/15
+dual [('vs-earlier', '1')]
+checked 79 pure scores, tight 13
+stage 3 nominal offset 0
+exact maximin 1/71 rounds 5 rows 19
+step ranks (zero is abstain), weights [(14, '14/71'), (78, '57/71')]
+rates full=17/213 outside=14/781 no-pivot=2/71 vs-earlier=1/71 -500=1/71 500=1/71
+dual [('-500', '15/142'), ('vs-earlier', '15/142'), ('500', '56/71')]
+checked 79 pure scores, tight 5
