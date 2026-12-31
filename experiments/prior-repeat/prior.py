@@ -225,8 +225,8 @@ def analyze(day, rows, depths, radius, cases):
                               (base, err(current), err(True), err(~current),
                                err(rotated), abs(y), slope*current)])
     contrast = np.column_stack((parent[:, 1:2]-parent[:, [0, 2, 3, 4, 5]], parent[:, 6]))
-    assert np.max(abs(np.array([parent[j], contrast.min(0), contrast.max(0)])-
-                      np.array([nom, low, high]))) < .00000000051
+    assert np.max(abs(np.r_[parent[j], contrast.min(0), contrast.max(0)]-
+                      np.r_[nom, low, high])) < .00000000051
     for i, r in enumerate(rows):
         cases.append(f"case {r.tag} {r.previous.line} {r.current.line} {int(current[i])} "+
                      fmt([base[j, i], err(current)[j, i]]))
