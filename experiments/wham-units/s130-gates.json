@@ -1,0 +1,36 @@
+{
+ "ranges": [
+  {
+   "upper_us": 125,
+   "eligible": false,
+   "nuisance_alarm": false,
+   "primary": "unsupported"
+  },
+  {
+   "upper_us": 250,
+   "eligible": false,
+   "nuisance_alarm": false,
+   "primary": "unsupported"
+  },
+  {
+   "upper_us": 1000,
+   "eligible": true,
+   "nuisance_alarm": false,
+   "primary": "failed"
+  },
+  {
+   "upper_us": 3000,
+   "eligible": true,
+   "nuisance_alarm": false,
+   "primary": "failed"
+  },
+  {
+   "upper_us": 5000,
+   "eligible": true,
+   "nuisance_alarm": false,
+   "primary": "passed"
+  }
+ ],
+ "units": false,
+ "external": false
+}
