@@ -1,0 +1,45 @@
+block 124 marks 32 components 11
+fraction central shift_frames shift_ms upper_central lower_shift
+1 32 24 24 32 24
+1/2 30 24 24 30 24
+1/4 30 24 24 30 24
+1/8 26 24 24 26 24
+1/16 26 24 24 26 24
+1/32 25 24 24 25 24
+1/64 25 24 24 25 24
+1/128 25 24 24 25 24
+1/256 25 24 24 25 24
+1/512 24 24 24 25 24
+1/1024 24 24 24 25 24
+0 24 24 24 25 24
+block 7071 marks 19 components 8
+fraction central shift_frames shift_ms upper_central lower_shift
+1 18 18 18 18 18
+1/2 18 18 18 18 18
+1/4 18 18 18 18 18
+1/8 18 18 18 18 18
+1/16 18 18 18 18 18
+1/32 18 18 18 18 18
+1/64 18 18 18 18 18
+1/128 18 18 18 18 18
+1/256 18 18 18 18 18
+1/512 18 18 18 18 18
+1/1024 18 18 18 18 18
+0 18 18 18 18 18
+total central shift_frames shift_ms upper_central lower_shift
+1 50 42 42 50 42
+1/2 48 42 42 48 42
+1/4 48 42 42 48 42
+1/8 44 42 42 44 42
+1/16 44 42 42 44 42
+1/32 43 42 42 43 42
+1/64 43 42 42 43 42
+1/128 43 42 42 43 42
+1/256 43 42 42 43 42
+1/512 42 42 42 43 42
+1/1024 42 42 42 43 42
+0 42 42 42 43 42
+minimum maps 42 42 42 43 42
+interior displaced >= central 0 1 2 of 11
+interior displaced >= central 0 2 2 of 11
+interior displaced >= central 3 4 0 of 11
