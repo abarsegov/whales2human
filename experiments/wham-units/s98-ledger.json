@@ -1,0 +1,24 @@
+{
+ "inputs": {
+  "s96-ledger.json": "64017948be56da538bc4662ab3fe390d9d0ffaf13aff4dda62c934cb12f1cd06",
+  "s96-lock.json": "2198db38376edaa5e7bb4f5c9922ff878d9a2f43e547851c2ecf55e43db44501",
+  "s96-seal.json": "71b05092de3376583c193909aec1d1e6fddafd1dc8c7dd835dcda25badf8f6bc",
+  "s96-truth.json": "6ecef258716221259e72d81e3f22011c5743fe63cc83f42288db13729e8a4d99",
+  "s96-events.npz": "feef1cf7aeeb56de8c0ccf05a952504072801d6f69e7c3c9380b24c20a7a3fa5",
+  "s97-ledger.json": "d8ced7aac94ec0af578613b9959e9e182405469f60dd343026a1427f430bb4a8",
+  "s97-lock.json": "6bebee8c95c4b9aacfbe6bf08dc6cb91dccee2d724341c6bd74704bc5523a6e1",
+  "s97-seal.json": "f163d24675fc37ca82bd230e825861fcb922ead104e1ab0e395761b0a3ef4336",
+  "s97-truth.json": "d1ac7f7839a3ac92b7995b6731435dd9cc3f154c0521641aae47b625ca3e7839",
+  "s97-events.npz": "e384c44b8737de88450e543910608dc0743229076fed3f246f2c2693b323bf42",
+  "s98-plan.md": "14bc0b4be768eaa987c4f6b0b01b2f263ce3d6f0bf718a7c5e9de870aafe1c93",
+  "s98_oracle.py": "cf75126879735b17020089dcd2bb279bfca18a933a9efca36dd29d0cf90fbd71",
+  "s98_examples.py": "81a85e0f4974460229f522cc41bb723cb7cb73076489326eed883ecc6a4fb40f"
+ },
+ "outputs": {
+  "s98-certs.npz": "bf3cc2ac209317db8a2ca9967058a642de9be79d2283b9b5eacbf1674d9b3bcf",
+  "s98-bounds.csv": "0b3df01cfdfe915c790d9ca9586b6bfb63937055260690215ebec244ae177ad6",
+  "s98-draws.csv": "60d5fd914e9dfa5adc72a1ee6595c66e13de229bd04320619841ac69e74b394f",
+  "s98-summary.csv": "f3b146d536853ed3d11ce1648f615bd88b9111dd5ed241eabd9c487f3c411455",
+  "s98-gates.json": "7aa4570feabea8be5b0de216a13bf5e510227c2476741fce5e813f7344592b99"
+ }
+}

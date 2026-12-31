@@ -1,0 +1,20 @@
+{
+ "complete": true,
+ "ambiguous": 0,
+ "counts": {
+  "H": 1,
+  "H4": 0,
+  "D": 0,
+  "D4": 0,
+  "U": 24,
+  "T": 0
+ },
+ "cross": {
+  "00": 23,
+  "01": 0,
+  "10": 1,
+  "11": 0
+ },
+ "shuffled": 0,
+ "feasible": false
+}
