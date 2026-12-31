@@ -1,0 +1,25 @@
+14 registered days, 27 deployments, 7 blocks, traversal agrees
+clicks rows 3933 sha256 58f7b080d641f9a0a306d9b752661a390af46ddd032c0a27537c158d257a0071
+both rows 3960 sha256 8351d107d0d365ebe27d778b8a428c37c540effe7d870628b4e52e71407d9de4
+row repairs multi-bout rows 845 bouts 37
+valid late marks removed 59
+hold  omit 103 train days 12 scored 454 order coefficient -0.61730328
+verified 20 worksheets, 17 scoring clips, rows 399 disputed wearer credits 9
+independent prefix census, histories and next keys agree
+b19 12 best A row 14 matches 7 of shorter 7 first A/B indices 1-based (2, 1) max ms 0.066667
+max matches at 0 -50 -25 +25 +50 ms 7 0 1 0 1
+b21 2 best A row 7 matches 1 of shorter 4 first A/B indices 1-based (7, 1) max ms 0.700000
+max matches at 0 -50 -25 +25 +50 ms 1 0 0 0 0
+b21 3 best A row 2 matches 0 of shorter 4 first A/B indices 1-based None max ms 0.000000
+max matches at 0 -50 -25 +25 +50 ms 0 0 0 0 0
+b21 5 best A row 2 matches 0 of shorter 4 first A/B indices 1-based None max ms 0.000000
+max matches at 0 -50 -25 +25 +50 ms 0 0 0 1 0
+reversing states 6 of 81 fewest additions 2
+roles -1 absent 0 wearer 1 other
+b19 12 reversing roles [1] max without -0.00080562 alone by role -0.00142468 -0.00054331
+b21 2 reversing roles [1] max without -0.00054331 alone by role -0.00172983 -0.00080562
+b21 3 reversing roles [-1, 0] max without +0.00005598 alone by role -0.00140491 -0.00378785
+b21 5 reversing roles [-1, 0, 1] max without +0.00005598 alone by role -0.00140491 -0.00140491
+at least 2 matching pulses, disallow addition 27 -0.00378785 to -0.00080562 require same role if added 54 -0.00380762 to -0.00080562
+at least 3 matching pulses, disallow addition 27 -0.00378785 to -0.00080562 require same role if added 54 -0.00380762 to -0.00080562
+one-to-one matches and all 81 assignments checked
