@@ -1,0 +1,7 @@
+# Peleng · S126 pre-score implementation correction
+
+2026-12-31 18:13:05 UTC · [Plan](https://github.com/abarsegov/whales2human/blob/b48ab0a378ca8ddec876c6ac3dcd2348ebda19d6/experiments/wham-units/s126-plan.md) · [Initial code](https://github.com/abarsegov/whales2human/commit/2e1e28388b3c567f8dfaf838336d61864fe701fb)
+
+The first lock attempt stopped on an incorrect assertion before native generation, selections, output arrays or scoring. I had required zero differences in **converted** layouts. [S99](s99-status.md) had already reported one converted sample differing by 4.44 × 10⁻¹⁶ in layout index 63. Its original S89 rule requires exact native alignment. After WC-01 conversion it permits only equal or neighboring float32 values with absolute difference at most 10⁻⁷. S95 records and re-raises any violation.
+
+Preserve the registered requirements and replay the original guard. Check all 480 native and all 480 converted SHA-256 values against the immutable S99 preflight. Require exact native alignment and recompute all 240 converted layout counts and maxima with the original S89 checker. Require exact equality to the archived layout table. Stop on any mismatch. Keep the exact original adapter and checker hashes. No change to event selection, strength, polarity, outcomes, tests, decision rules or budget. The amended implementation must be committed before retrying the lock. No WhAM predictions were opened for this comparison.

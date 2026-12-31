@@ -9,12 +9,14 @@ from s125_lock import pins as previous,grouped,vote,array
 from s99_source import panel,order,SHIFTS
 
 PRIOR='5fef19e0425f348b45bdad253abbd815a805f8e842e5ba5998c537573f734450'
-SOURCES={'s99-preflight.json':'96870c678f0f30425282fb05f38ae6127a6782ce7f673a439f216218ceed0d7c',
+SOURCES={'s89_checks.py':'1183889d2d4ca9dd4e4c5ab17b0a8f967ef7ba0ff6852fb91b3d7ae80a8fc9db',
+         'reference/wham_clock.py':'e8f6c8257c93cb5aef06f763e23f6f363bc493111acd40d109a36d51047be69e',
+         's99-preflight.json':'96870c678f0f30425282fb05f38ae6127a6782ce7f673a439f216218ceed0d7c',
          's99_source.py':'1cd4ca30e831de6cdcfeb9c2a48b011a63d0d4bfe392ce0d8f200d32350a5e57',
          's80_source.py':'51ef75e806556eea926d500ff01d1562ee13e3fe3bcaf7c8501e556f8784e5da',
          's59_source.py':'dccb3bfafc10e0ba274e14d71f7258a2d82c3e1fe33ca09815dc4112d90d0c95',
          's99-truth.json':'abca5873a65208ec51c44b4a26be45f0329520602efcf5ea5eb32e32f19bc28c'}
-CODE=['s126-plan.md','s126_lock.py','s126_score.py','s126_examples.py']
+CODE=['s126-correction.md','s126-plan.md','s126_lock.py','s126_score.py','s126_examples.py']
 FILES=['s126-strength.npy','s126-choices.npy','s126-status.npy']
 METHODS='HABRTU'
 
@@ -41,7 +43,12 @@ def inputs():
     manifest=read('s99-preflight.json')
     truth=read('s99-truth.json')
     assert manifest['scripts']['s99_source.py']==SOURCES['s99_source.py']
-    assert manifest['layouts']==[dict(different=0,worst=0.)]*240
+    from s89_checks import verify_layout
+    from reference.wham_clock import codec_input
+    assert manifest['pins']['s89_checks.py']==SOURCES['s89_checks.py']
+    assert len(manifest['layouts'])==240
+    converted=set()
+    layout=[]
     table=order()
     assert np.array_equal(table,index(99)) and np.array_equal(table.ravel(),np.ravel(truth['index']))
     assert SHIFTS==(0,3) and len(manifest['pairs'])==480
@@ -53,14 +60,22 @@ def inputs():
             for r in range(2):
                 a,b=data[law,:,r]
                 assert aligned(a,b)
+                assert verify_layout(data[law,:,r],SHIFTS)==dict(different=0,worst=0.)
+                buffers=np.stack([codec_input(a),codec_input(b)])
+                layout.append(verify_layout(buffers,SHIFTS,converted=True))
+                assert layout[-1]==manifest['layouts'][10*d+2*law+r]
                 for j,x in enumerate((a,b)):
                     n=table[d,law,j,r]
                     h=hashlib.sha256(x.tobytes()).hexdigest()
                     assert manifest['pairs'][n][0]==h and h not in seen
                     seen.add(h)
-    assert len(seen)==480
+                    g=hashlib.sha256(buffers[j].tobytes()).hexdigest()
+                    assert g==manifest['pairs'][n][1] and g not in converted
+                    converted.add(g)
+    assert len(seen)==len(converted)==480 and layout==manifest['layouts']
     return dict(native=len(seen),central=240,noise_pairs=48,aligned_samples=104000,
-                shift_samples=480,rate=16000,archived_layouts=240)
+                shift_samples=480,rate=16000,archived_layouts=240,converted=len(converted),
+                changed=sum(r['different'] for r in layout),maximum=max(r['worst'] for r in layout))
 
 
 def choose(signs,strength,timing,acoustic):
