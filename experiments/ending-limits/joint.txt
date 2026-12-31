@@ -1,0 +1,10 @@
+observed B - A +2.34569 naive endpoints -2.33278 +7.02416
+unresolved shared / full only 26 25
+same answers, relaxed endpoints +1.30318 +3.38819
+assignment n A B B-minus-A
+absent 0 -0.61587 +1.72982 +2.34569
+smallest 39 -1.78458 -0.05961 +1.72496
+largest 39 +0.55284 +3.51925 +2.96641
+reverse_full 3 +0.06424 +2.57995 +2.51571
+reverse_screen 15 -2.01098 -0.01407 +1.99691
+strict order under relaxed model True
