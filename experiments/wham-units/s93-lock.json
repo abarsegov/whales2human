@@ -1,0 +1,17 @@
+{
+  "sources": {
+    "s89-ledger.json": "47e5b862490105ec328d28f3bd5ba1eeb16e679b8274f554ad4d71af33d0919b",
+    "s89-lock.json": "93b2f8cd75226b0ea6c3f72c7409567ef746dbeb6ea479edd6a61a87b4c0408a",
+    "s89-seal.json": "011d6a9bf674d445f92c9c18873664ca94f27b74b665a68c83bc8d121d18a032",
+    "s89-preflight.json": "1413eb75a19cac1750a9a873e46c681bf5403036ae11651ec41ff8a29c786269"
+  },
+  "code": {
+    "s93-plan.md": "a04c397146549e32f6c0adfbf4dffc2a7e70c69300f1055a7be83f4128f8165e",
+    "s93_lock.py": "7aced97a2cf0ed2737cc5fd3d392d9ddd0b9cc75510eebcd4f657a5853738151",
+    "s93_raw.py": "33bfe9deecf2dcda0a3336b5e8dd93a1afdda2ff1916f7b0915d3d2c6c7c6f18",
+    "s93_score.py": "ee1660a2c502f178e707bbc516c4d6d5d3665db88a292f85e1adcc0359050496",
+    "s93_verify.py": "fa7c07b5a9f169e58ae241a966a19d2578e06df93a834643a51c1ab2e59ccb6a",
+    "s93_examples.py": "b99df24bdbd77a909c967dbe977ca8069fddc86953815f1e452fd0aadd69bdd4"
+  },
+  "moments": "3f11882255f67eba406c409df5403570235f9767515e043360bc002f789d94ad"
+}

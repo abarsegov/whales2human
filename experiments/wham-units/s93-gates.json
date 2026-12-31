@@ -1,0 +1,87 @@
+{
+  "noise": {
+    "wh": {
+      "minimum": 0,
+      "maximum": 1,
+      "total": 26,
+      "views30": 0,
+      "draws": 0
+    },
+    "ac": {
+      "minimum": 0,
+      "maximum": 0,
+      "total": 0,
+      "views30": 0,
+      "draws": 0
+    }
+  },
+  "arms": {
+    "H": {
+      "P": 0,
+      "B": 0,
+      "S": 0,
+      "N": 0,
+      "lower95": 0.0,
+      "numerical": false
+    },
+    "D": {
+      "P": 0,
+      "B": 0,
+      "S": 0,
+      "N": 0,
+      "lower95": 0.0,
+      "numerical": false
+    },
+    "J": {
+      "P": 0,
+      "B": 0,
+      "S": 0,
+      "N": 0,
+      "lower95": 0.0,
+      "numerical": false
+    },
+    "K": {
+      "P": 0,
+      "B": 0,
+      "S": 0,
+      "N": 0,
+      "lower95": 0.0,
+      "numerical": false
+    },
+    "U": {
+      "P": 24,
+      "B": 0,
+      "S": 0,
+      "N": 0,
+      "lower95": 0.882653844,
+      "numerical": true
+    },
+    "E": {
+      "P": 10,
+      "B": 0,
+      "S": 0,
+      "N": 0,
+      "lower95": 0.246388629,
+      "numerical": false
+    },
+    "W": {
+      "P": 0,
+      "B": 0,
+      "S": 0,
+      "N": 0,
+      "lower95": 0.0,
+      "numerical": false
+    },
+    "A": {
+      "P": 0,
+      "B": 0,
+      "S": 0,
+      "N": 0,
+      "lower95": 0.0,
+      "numerical": false
+    }
+  },
+  "calibration": true,
+  "phase_safeguard": true,
+  "supported": false
+}

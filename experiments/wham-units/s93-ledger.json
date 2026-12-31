@@ -1,0 +1,9 @@
+{
+  "lock": "1b63132b3ae33adefaa1c380fd7c29ab5cf041bbaede086bb146e25008a3d015",
+  "truth": "df25e5891e869b7347adc014e3574d587db24179b6550dbab1399c998db4215f",
+  "files": {
+    "s93-draws.csv": "5bdd286c1eaf0ac08c2f98a9fb9865c93919bd43529e6655d1034e93dc91cd35",
+    "s93-summary.csv": "48e41e329aa2abbfcf78e9ca1d7dc3246b07fd46529968a9e010788d69a3202c",
+    "s93-gates.json": "88af62268ab1db8c49ef3a19f58eb44163beac5a2ae8edc9abcf9a51d3d2c4ff"
+  }
+}
