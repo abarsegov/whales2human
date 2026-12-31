@@ -1,0 +1,18 @@
+local schedule counts 1 1 4 32 16 1 2 16 18 3 48 24 50 2 1
+side schedule pairs 407686348800
+eps, zero-based indices Med and Dom, forecasts for Med and Dom, gains 0.0 0 4 9.486319194 3.759815058 0.258281039 0.045207452 2.691172387
+eps, zero-based indices Med and Dom, forecasts for Med and Dom, gains 1e-07 0 4 9.486319194 3.759815058 0.258281039 0.045207452 2.691172387
+eps 0.0 pairs both, all, Med schedules with both, all 290810736 286968683 178848 174539
+eps 1e-07 pairs both, all, Med schedules with both, all 290810736 286968683 178848 174539
+253b>a independent gain extrema -8.5259958 2.6443937
+253c>a independent gain extrema -11.7747995 0.6207953
+140b>a independent gain extrema -4.8964492 5.0910075
+same classification counts at both tolerances True
+phase schedule pairs 407686348800
+eps 0.0 pairs both, all, Med schedules with both, all 0 0 0 0
+eps 1e-07 pairs both, all, Med schedules with both, all 0 0 0 0
+253b>a independent gain extrema -11.4336474 -0.2199023
+253c>a independent gain extrema -10.5511672 2.6138814
+140b>a independent gain extrema -5.1443847 3.4744442
+same classification counts at both tolerances True
+joint counts, Cartesian fixtures, sampled checks and individual extrema verified
