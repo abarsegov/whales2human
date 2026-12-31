@@ -1,0 +1,10 @@
+A independent size .05 power bracket and KL bound 0.081535136 0.082157164 0.110096427
+A named aligned ranks and any-dependence upper 0.10240835 0.42005010
+A common aligned ranks and any-dependence upper 0.09403065 0.37734282
+B independent size .05 power bracket and KL bound 0.103303454 0.104990599 0.152713220
+B named aligned ranks and any-dependence upper 0.10240835 0.42005010
+B common aligned ranks and any-dependence upper 0.09403065 0.37734282
+C independent size .05 power bracket and KL bound 0.099722129 0.100482905 0.143922644
+C named aligned ranks and any-dependence upper 0.12319694 0.40391709
+C common aligned ranks and any-dependence upper 0.11069591 0.36034713
+rank integration, bisection, small exact tests and grid checks passed
