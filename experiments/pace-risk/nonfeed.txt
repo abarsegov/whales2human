@@ -1,0 +1,25 @@
+columns n total-cost-us unrestricted min/max closest min/max
+all pooled 22 0 0 4 0 4
+adjacent pooled 22 0 -2 -1 -2 -1
+remaining pooled 22 0 1 5 1 5
+history-all pooled 15 19042826 1 4 4 4
+history-adjacent pooled 15 19042826 -1 0 0 0
+history-remaining 182 9 11169354 -1 1 1 1
+history-remaining 199 4 5458499 1 2 2 2
+history-remaining 255 2 2414973 1 1 1 1
+history-remaining pooled 15 19042826 1 4 4 4
+history-remaining without 182 6 7873472 2 3 3 3
+history-remaining without 199 11 13584327 0 2 2 2
+history-remaining without 255 13 16627853 0 3 3 3
+history-remaining without pivot 14 15824847 0 3 3 3
+cap-all pooled 14 14488918 0 3 3 3
+cap-adjacent pooled 14 14488918 -1 0 0 0
+cap-remaining 182 8 6615446 -2 0 0 0
+cap-remaining 199 4 5458499 1 2 2 2
+cap-remaining 255 2 2414973 1 1 1 1
+cap-remaining pooled 14 14488918 0 3 3 3
+cap-remaining without 182 6 7873472 2 3 3 3
+cap-remaining without 199 10 9030419 -1 1 1 1
+cap-remaining without 255 12 12073945 -1 2 2 2
+cap-remaining without pivot 13 11270939 -1 2 2 2
+two time joins, both DP orientations and assignment checks passed
