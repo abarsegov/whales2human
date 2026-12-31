@@ -1,0 +1,34 @@
+issues, measured, missing, speed 93 54 32 7
+loss own recent stale 0.28726286 0.37078060 0.31919024
+panel digest b0d37f878b6f2f20b83cf0526355d17f798d883bb3823c300a3c49cc818e2c3b
+panel issues files blocks 93 43 7
+measured mass 0.513823 weighted contribution -0.03841511 -0.02238871
+observed renormalized -0.07476334 -0.04357282 strict agreements 24 of 54
+block 1 0 1 0 +0.00000000 +0.00000000
+block 2 19 12 4 -0.00162802 -0.00109899
+block 3 2 3 0 -0.00428820 -0.00751251
+block 4 25 14 1 -0.00200268 +0.00261355
+block 5 2 2 1 -0.01420428 -0.00919309
+block 6 3 0 0 -0.00069427 -0.01146655
+block 7 3 0 1 -0.01559764 +0.00426889
+own marginal -0.08523226 -0.00845140
+stale marginal -0.08617000 +0.02620887
+joint maximum and witness gains -0.00845140 -0.00845140 +0.00399774
+fewest strict agreements out of 39 for >0 and >=0.01 None None
+witness strict, ties, disagree 39 0 0
+panel issues files blocks 86 42 7
+measured mass 0.571164 weighted contribution -0.04625578 -0.02028902
+observed renormalized -0.08098511 -0.03552222 strict agreements 24 of 54
+block 1 0 1 0 +0.00000000 +0.00000000
+block 2 19 12 0 -0.00161976 -0.00090973
+block 3 2 3 0 -0.00428820 -0.00751251
+block 4 25 14 0 -0.00205280 +0.00238953
+block 5 2 2 0 -0.01420428 -0.00919309
+block 6 3 0 0 -0.00069427 -0.01146655
+block 7 3 0 0 -0.02339646 +0.00640334
+own marginal -0.07824707 -0.02871822
+stale marginal -0.08526930 +0.02887507
+joint maximum and witness gains -0.02871822 -0.02871822 +0.00329040
+fewest strict agreements out of 32 for >0 and >=0.01 None None
+witness strict, ties, disagree 32 0 0
+exhaustive toy, reverse frontier, marginal bounds and witness rescoring checked
