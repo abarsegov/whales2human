@@ -1,0 +1,57 @@
+sw14_119b vertices, edges, incomplete edges 52 5 0
+sw14_119a vertices, edges, incomplete edges 52 3 0
+sw15_061c vertices, edges, incomplete edges 54 7 0
+sw15_061b vertices, edges, incomplete edges 54 14 0
+sw15_078b vertices, edges, incomplete edges 25 2 0
+sw15_078a vertices, edges, incomplete edges 25 5 0
+sw15_090b vertices, edges, incomplete edges 80 15 0
+sw15_090a vertices, edges, incomplete edges 80 11 0
+sw15_091b vertices, edges, incomplete edges 69 10 1
+sw15_091a vertices, edges, incomplete edges 69 11 1
+mode near
+061 max edges and grade range 13 13 13 assignments 1
+day bounds 20 5 hidden 1.749385 1.226058 -0.523326 to 1.749385 1.226058 -0.523326
+078 max edges and grade range 7 7 7 assignments 1
+day bounds 20 5 hidden -2.648207 -2.040279 0.607928 to -2.648207 -2.040279 0.607928
+090 max edges and grade range 16 16 16 assignments 1
+day bounds 20 5 hidden -0.467955 -0.144826 0.323129 to -0.467955 -0.144826 0.323129
+091 max edges and grade range 12 11 11 assignments 1
+day bounds 20 5 hidden 2.092294 1.802818 -0.289476 to 2.092294 1.802818 -0.289476
+119 max edges and grade range 7 7 7 assignments 1
+day bounds 20 5 hidden 0.842935 0.866688 0.023752 to 0.842935 0.866688 0.023752
+total max edges, max grades, max by block, blocks with ten 55 54 [('061', 13), ('078', 7), ('090', 27), ('119', 7)] 2
+equal-day bounds 20 5 hidden 0.313690 0.342092 0.028402 to 0.313690 0.342092 0.028402 assignments 1
+mode old
+061 max edges and grade range 13 13 13 assignments 1
+day bounds 20 5 hidden 1.078534 0.637432 -0.441101 to 1.078534 0.637432 -0.441101
+078 max edges and grade range 7 7 7 assignments 1
+day bounds 20 5 hidden -2.648207 -2.040279 0.607928 to -2.648207 -2.040279 0.607928
+090 max edges and grade range 16 16 16 assignments 1
+day bounds 20 5 hidden -0.272894 0.075229 0.348123 to -0.272894 0.075229 0.348123
+091 max edges and grade range 11 11 11 assignments 1
+day bounds 20 5 hidden 0.562101 -0.023672 -0.585773 to 0.562101 -0.023672 -0.585773
+119 max edges and grade range 7 7 7 assignments 1
+day bounds 20 5 hidden 0.842935 0.866688 0.023752 to 0.842935 0.866688 0.023752
+total max edges, max grades, max by block, blocks with ten 54 54 [('061', 13), ('078', 7), ('090', 27), ('119', 7)] 2
+equal-day bounds 20 5 hidden -0.087506 -0.096920 -0.009414 to -0.087506 -0.096920 -0.009414 assignments 1
+mode immediate
+061 max edges and grade range 13 13 13 assignments 2
+day bounds 20 5 hidden 1.078534 0.637432 -0.523326 to 1.749385 1.226058 -0.441101
+078 max edges and grade range 7 7 7 assignments 1
+day bounds 20 5 hidden -2.648207 -2.040279 0.607928 to -2.648207 -2.040279 0.607928
+090 max edges and grade range 16 16 16 assignments 2
+day bounds 20 5 hidden -0.467955 -0.144826 0.323129 to -0.272894 0.075229 0.348123
+091 max edges and grade range 12 11 11 assignments 4
+day bounds 20 5 hidden 0.562101 -0.023672 -0.744141 to 2.092294 1.802818 -0.131108
+119 max edges and grade range 7 7 7 assignments 1
+day bounds 20 5 hidden 0.842935 0.866688 0.023752 to 0.842935 0.866688 0.023752
+total max edges, max grades, max by block, blocks with ten 55 54 [('061', 13), ('078', 7), ('090', 27), ('119', 7)] 2
+equal-day bounds 20 5 hidden -0.126518 -0.140931 -0.062531 to 0.352703 0.386103 0.081519 assignments 16
+mode wait
+061 max edges and grade range 13 0 13 assignments 61440
+078 max edges and grade range 7 0 7 assignments 128
+090 max edges and grade range 16 0 16 assignments 1400832
+091 max edges and grade range 13 0 12 assignments 108864
+119 max edges and grade range 7 0 7 assignments 192
+total max edges, max grades, max by block, blocks with ten 56 55 [('061', 13), ('078', 7), ('090', 28), ('119', 7)] 2
+all 20 edge-capacity checks match
