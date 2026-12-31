@@ -1,0 +1,12 @@
+triple sets, quadruples and three predictions verified 1077 841
+screen positive negative tied 428 413 0
+gross saves, costs, net, largest save, erasure count 3.81243799 3.80522409 0.00721389 0.28326776 1
+full vs P, vs H (%) +2.113808 +0.003841
+refit omit vs-P min, max, positive +1.675479 +2.544477 11
+refit omit vs-H min, max, positive -0.595852 +0.461270 5
+triple sets, quadruples and three predictions verified 682 552
+strict positive negative tied 282 270 0
+gross saves, costs, net, largest save, erasure count 2.68270434 2.51715854 0.16554580 0.32665538 1
+full vs P, vs H (%) +1.583476 +0.108439
+refit omit vs-P min, max, positive +1.102020 +2.442167 10
+refit omit vs-H min, max, positive -0.897978 +0.806827 8
