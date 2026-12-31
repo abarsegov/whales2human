@@ -34,7 +34,7 @@ def roster():
             continue
         if float(r["second_in_recording"])<65 or not r["lasts_s"] or not r["db_over_noise"]:
             continue
-        assert re.fullmatch(r"https://storage.googleapis.com/noaa-passive-bioacoustic/(aeon|adeon)/audio/[a-z0-9._/-]+/AMAR[0-9]+\.[0-9]+T[0-9]+Z\.flac",r["recording"])
+        assert re.fullmatch(r"https://storage\.googleapis\.com/noaa-passive-bioacoustic/(aeon|adeon)/audio/[a-z0-9._/-]+/AMAR[0-9]+\.[0-9]+T[0-9]+Z\.(?:flac|wav)",r["recording"])
         out.append(r)
     assert Counter("J" if "Jordan" in r["place"] else "S" for r in out)=={"J":87,"S":39}
     assert len({r["buzz"] for r in out})==126
@@ -76,7 +76,7 @@ def main(*folders):
         path = dst/name(url)
         if path.exists():
             return "invalid"
-        tmp = path.with_suffix(".flac.partial")
+        tmp = path.with_suffix(path.suffix+".partial")
         cmd = ["curl","--silent","--fail","--connect-timeout","20","--max-time","210",
                "--retry","2","--max-filesize",meta["bytes"],"--output",str(tmp),url]
         done = subprocess.run(cmd,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
