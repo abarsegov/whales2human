@@ -1,0 +1,5 @@
+file	day	station	name	sha256	url
+230	20191101	A	AMAR384.20191101T210618Z.flac	632fe0de1b36a5bcb11a9815bf02e1a3ca11b3c27857e8eea69d1f24ee963e2e	https://storage.googleapis.com/noaa-passive-bioacoustic/adeon/audio/ble/adeon_ble_amar384.1-2-3-4.16/audio/AMAR384.20191101T210618Z.flac
+230	20191101	B	AMAR705.20191101T205956Z.flac	55102b97023f8722c585818992748796139018643c31a89a48e6498c04e347db	https://storage.googleapis.com/noaa-passive-bioacoustic/adeon/audio/ble/adeon_ble_amar705.1-2-3-4.16/audio/AMAR705.20191101T205956Z.flac
+446	20191105	A	AMAR384.20191105T174618Z.flac	e42f952b7d74aa4045e167372cafe4cc17a94d75f46036f1e95d7187ad67179e	https://storage.googleapis.com/noaa-passive-bioacoustic/adeon/audio/ble/adeon_ble_amar384.1-2-3-4.16/audio/AMAR384.20191105T174618Z.flac
+446	20191105	B	AMAR705.20191105T173958Z.flac	6f977377187d05536e833f765ccca35d45381deca3cec03b48b125c0229634e5	https://storage.googleapis.com/noaa-passive-bioacoustic/adeon/audio/ble/adeon_ble_amar705.1-2-3-4.16/audio/AMAR705.20191105T173958Z.flac
