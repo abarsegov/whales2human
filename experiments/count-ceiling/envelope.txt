@@ -1,0 +1,18 @@
+parent 795 issued 38 flow [('B_equal', 14), ('anchor_conflict_or_incomplete', 403), ('censored_first_start', 11), ('history_conflict_or_incomplete', 114), ('no_listed_start', 7), ('other_role', 6), ('short_history', 240)]
+parent scores groups excerpts nonzero movable losses 27 7 12 0 0 0 0
+scores groups nonzero mixed-cells movable movable-groups movable-with-nonzero
+strict 27 7 0 0 0 0 0
+  targets [('B_equal', 14), ('no_listed_start', 7), ('other_role', 6)]
+allow target contact 38 9 1 0 0 0 0
+  targets [('B_equal', 23), ('B_up', 1), ('no_listed_start', 7), ('other_role', 7)]
+also history 150 10 3 0 0 0 0
+  targets [('B_equal', 58), ('B_up', 3), ('no_listed_start', 26), ('other_role', 63)]
+also anchor 159 10 3 0 0 0 0
+  targets [('B_equal', 59), ('B_up', 3), ('no_listed_start', 26), ('other_role', 71)]
+also other starts 266 10 9 0 0 0 0
+  targets [('B_down', 4), ('B_equal', 89), ('B_up', 5), ('no_listed_start', 38), ('other_role', 130)]
+ignore quality 407 10 16 0 0 0 0
+  targets [('B_down', 8), ('B_equal', 178), ('B_up', 8), ('no_listed_start', 48), ('other_role', 165)]
+A only 30s 678 10 - 2 4 2 -
+A only unlimited 681 10 - 2 4 2 -
+all 795 statuses and strict keys match, nested signs and opposite-sign witnesses verified
