@@ -1,0 +1,50 @@
+{
+ "partitions": 258841,
+ "arms": {
+  "H": {
+   "both": 258841,
+   "same_sign": true,
+   "max_p": 3.2219730711137727e-06,
+   "passes": true
+  },
+  "B": {
+   "both": 2575,
+   "same_sign": false,
+   "max_p": 1.0,
+   "passes": false
+  },
+  "D": {
+   "both": 227068,
+   "same_sign": true,
+   "max_p": 0.760236282711331,
+   "passes": false
+  },
+  "T": {
+   "both": 8,
+   "same_sign": false,
+   "max_p": 1.0,
+   "passes": false
+  },
+  "M": {
+   "both": 258841,
+   "same_sign": true,
+   "max_p": 4.043174611952195e-174,
+   "passes": true
+  },
+  "K": {
+   "both": 247576,
+   "same_sign": false,
+   "max_p": 1.0,
+   "passes": false
+  },
+  "V": {
+   "both": 258801,
+   "same_sign": true,
+   "max_p": 0.021482975682227092,
+   "passes": false
+  }
+ },
+ "controls": true,
+ "reject_two_common_cuts": true,
+ "unit_claim": false
+}
