@@ -1,0 +1,25 @@
+three exhaustive assignment fixtures passed
+group repeats singles leads sizes 0 52 12 52 4 4 9 8 14 13
+group repeats singles leads sizes 1 41 21 41 9 32
+group repeats singles leads sizes 2 8 1 8 8
+group repeats singles leads sizes 5 13 7 13 4 9
+rows groups repeats persistence neighbors 9691 4 114 15.72213852 17.21524650
+all and observed candidate weights 859 55
+panel all
+observed weight common group direction 0.000422463 0.000894027 0.225974923 0.295745711 goal False False False
+exact 742930453250998/1758569860933929599 966133149520390427412833777497817163/1080653774342898472134202160570372718592
+permuted weight common group direction 0.028644465 0.361451754 1.854015440 2.206117302 goal False True True
+exact 11698514446148/408404005933325 45356264904153231479563323966156927/125483593308662039535608534977740800
+panel without 0
+observed weight common group direction 0.006924857 0.011505407 0.301005026 0.373146130 goal False False False
+permuted weight common group direction 0.022013136 0.304834115 2.277968743 2.573201284 goal False True True
+panel without 1
+observed weight common group direction 0.000000000 0.000000000 0.037855576 0.114736002 goal False False False
+permuted weight common group direction 0.018211641 0.230420407 0.342946864 0.606479146 goal False False False
+panel without 2
+observed weight common group direction 0.006924857 0.042662513 0.301299898 0.394327614 goal False False False
+permuted weight common group direction 0.032766453 0.442506860 2.430900074 2.900369223 goal False True True
+panel without 5
+observed weight common group direction 0.000000000 0.000000000 0.263739194 0.300773096 goal False False False
+permuted weight common group direction 0.064301087 0.697180690 2.364246079 2.744419555 goal False True True
+every reported optimum certified
