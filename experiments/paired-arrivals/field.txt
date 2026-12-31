@@ -1,0 +1,21 @@
+days  n shift short dual same-peak centered dual same-peak
+far 40 0 12 12 11 25 20 19
+short vs center [((0, 0), 14), ((0, 1), 14), ((1, 0), 1), ((1, 1), 11)]
+blank 189 2 55 0 0 146 0 0
+short vs center [((0, 0), 39), ((0, 1), 95), ((1, 0), 4), ((1, 1), 51)]
+raw excess minimum maximum omission, points 4.45354 -5.62453 9.85166
+kept excess minimum maximum omission, points 4.45354 -5.62453 9.85166
+center excess minimum maximum omission, points 2.62690 -7.71211 10.14503
+paired excess minimum maximum omission, points -14.97727 -27.83116 -2.83116
+20191028 1 0 1 1 1 1 1 1
+20191030 5 0 2 2 2 3 3 3
+20191031 6 0 2 2 1 4 4 3
+20191101 3 0 0 0 0 3 1 1
+20191102 16 0 5 5 5 9 8 8
+20191104 2 0 0 0 0 1 0 0
+20191105 6 0 2 2 2 3 2 2
+20191106 1 0 0 0 0 1 1 1
+far minus near at coexisting peaks, samples delta [(-67,), (-57,), (-52,), (-46,), (52,), (58,), (58,), (59,), (61,), (71,), (83,), (84,)]
+far minus near at coexisting peaks, samples centered_delta [(-67,), (-62,), (-57,), (-52,), (-50,), (35, 83), (36,), (39,), (41,), (50,), (51,), (52,), (54,), (58,), (58,), (59,), (59,), (61,), (71,), (84,)]
+retained fraction 1 dates 5 worst defined omission 1
+coexistence gate True
