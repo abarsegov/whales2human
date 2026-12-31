@@ -1,0 +1,7 @@
+lambda <= .6 upper us 7.471199014
+other easy signs or projections upper us 7.370884055
+effective speed below 10.05 m/s
+slice 0, bin 2469/4096 upper us 7.352142607
+slice 1, bin 2469/4096 upper us 7.454810253
+slice 2, bin 2470/4096 upper us 7.515643093
+strict exclusion True required us 7.537639
