@@ -1,0 +1,15 @@
+{
+ "folded_zero": true,
+ "null_p": 0.8470453741371953,
+ "controls": true,
+ "adequate": {
+  "Q": true,
+  "D": true,
+  "W": false,
+  "F": false,
+  "Z": false,
+  "E": true
+ },
+ "wham_claim": false,
+ "unit_claim": false
+}
