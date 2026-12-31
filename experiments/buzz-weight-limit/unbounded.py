@@ -67,7 +67,7 @@ def patterns(flags, raw, y, w):
 
 def run(m, policy, rows):
     p = b.fit(m,rows)
-    raw, y, own = (b.column(p,k) for k in ("raw","y","own_pred"))
+    raw, y, own = (m.column(p,k) for k in ("raw","y","own_pred"))
     group = np.array([r["group"] for r in p])
     flags = np.stack([r["bits"] for r in p])
     C = b.design(flags)
