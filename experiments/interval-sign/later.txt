@@ -1,0 +1,57 @@
+parent issued 128 scored 111 dates 10 within-row <600 ms 61 unresolved 54
+cross-row changes 0 from cap 0 earlier open row 0 new linked 0 new disputed 0
+across <600 ms 61 tied role-1 rows 0 within 1 ms of other or unknown 4 linked 7 disputed 0
+20 pinned sheets, scoring clips, calls, disputed, truncated, removed marks 17 399 9 0 0
+screen True 140 represented clips 4 states [('capped', 5), ('crossing_change', 0), ('endpoint_disputed', 0), ('issue_disputed', 0), ('issued', 12), ('marked', 6), ('prefix_copy', 0), ('scored', 11), ('unbracketed', 1), ('unresolved', 8)]
+screen True 143 represented clips 1 states [('capped', 1), ('crossing_change', 0), ('endpoint_disputed', 0), ('issue_disputed', 0), ('issued', 1), ('prefix_copy', 0), ('scored', 1), ('unresolved', 0)]
+screen False 140 represented clips 4 states [('capped', 5), ('crossing_change', 0), ('endpoint_disputed', 0), ('issue_disputed', 0), ('issued', 12), ('marked', 6), ('prefix_copy', 0), ('scored', 11), ('unbracketed', 1), ('unresolved', 8)]
+screen False 143 represented clips 1 states [('capped', 1), ('crossing_change', 0), ('endpoint_disputed', 0), ('issue_disputed', 0), ('issued', 1), ('prefix_copy', 0), ('scored', 1), ('unresolved', 0)]
+primary training size 111 test size 12
+extrapolated cases 2 per feature 1 1 0 0 0 0 0 0 0 0 0
+A-B 140 11 CRPS gain ms, Brier gain, attainable ms interval 0.00120569 0.00008192 -0.56099131 0.47323498
+A-B 143 1 CRPS gain ms, Brier gain, attainable ms interval 0.04340063 0.00021073 -0.60607375 0.04340063
+A-B equal 12 CRPS gain ms, Brier gain, attainable ms interval 0.02230316 0.00014632 -0.58353253 0.25831781
+D-S 140 11 CRPS gain ms, Brier gain, attainable ms interval -15.59683114 -0.03676999 -32.06973711 16.96304156
+D-S 143 1 CRPS gain ms, Brier gain, attainable ms interval 1.32437468 0.00307401 -10.86971999 1.32437468
+D-S equal 12 CRPS gain ms, Brier gain, attainable ms interval -7.13622823 -0.01684799 -21.46972855 9.14370812
+primary training size 52 test size 12
+extrapolated cases 3 per feature 1 1 0 1 0 0 0 0 0 0 0
+A-B 140 11 CRPS gain ms, Brier gain, attainable ms interval 0.49390015 0.00059212 -0.62372951 1.35724699
+A-B 143 1 CRPS gain ms, Brier gain, attainable ms interval -0.05585650 -0.00011357 -0.05585650 1.58406215
+A-B equal 12 CRPS gain ms, Brier gain, attainable ms interval 0.21902183 0.00023927 -0.33979300 1.47065457
+D-S 140 11 CRPS gain ms, Brier gain, attainable ms interval -13.65547002 -0.03191906 -21.14232323 11.22887609
+D-S 143 1 CRPS gain ms, Brier gain, attainable ms interval 0.12896121 0.00026221 -3.28902733 0.12896121
+D-S equal 12 CRPS gain ms, Brier gain, attainable ms interval -6.76325440 -0.01582842 -12.21567528 5.67891865
+no dispute exclusion training size 111 test size 12
+extrapolated cases 2 per feature 1 1 0 0 0 0 0 0 0 0 0
+A-B 140 11 CRPS gain ms, Brier gain, attainable ms interval 0.00120569 0.00008192 -0.56099131 0.47323498
+A-B 143 1 CRPS gain ms, Brier gain, attainable ms interval 0.04340063 0.00021073 -0.60607375 0.04340063
+A-B equal 12 CRPS gain ms, Brier gain, attainable ms interval 0.02230316 0.00014632 -0.58353253 0.25831781
+D-S 140 11 CRPS gain ms, Brier gain, attainable ms interval -15.59683114 -0.03676999 -32.06973711 16.96304156
+D-S 143 1 CRPS gain ms, Brier gain, attainable ms interval 1.32437468 0.00307401 -10.86971999 1.32437468
+D-S equal 12 CRPS gain ms, Brier gain, attainable ms interval -7.13622823 -0.01684799 -21.46972855 9.14370812
+no dispute exclusion training size 52 test size 12
+extrapolated cases 3 per feature 1 1 0 1 0 0 0 0 0 0 0
+A-B 140 11 CRPS gain ms, Brier gain, attainable ms interval 0.49390015 0.00059212 -0.62372951 1.35724699
+A-B 143 1 CRPS gain ms, Brier gain, attainable ms interval -0.05585650 -0.00011357 -0.05585650 1.58406215
+A-B equal 12 CRPS gain ms, Brier gain, attainable ms interval 0.21902183 0.00023927 -0.33979300 1.47065457
+D-S 140 11 CRPS gain ms, Brier gain, attainable ms interval -13.65547002 -0.03191906 -21.14232323 11.22887609
+D-S 143 1 CRPS gain ms, Brier gain, attainable ms interval 0.12896121 0.00026221 -3.28902733 0.12896121
+D-S equal 12 CRPS gain ms, Brier gain, attainable ms interval -6.76325440 -0.01582842 -12.21567528 5.67891865
+prefix screened training size 111 test size 12
+extrapolated cases 2 per feature 1 1 0 0 0 0 0 0 0 0 0
+A-B 140 11 CRPS gain ms, Brier gain, attainable ms interval 0.00120569 0.00008192 -0.56099131 0.47323498
+A-B 143 1 CRPS gain ms, Brier gain, attainable ms interval 0.04340063 0.00021073 -0.60607375 0.04340063
+A-B equal 12 CRPS gain ms, Brier gain, attainable ms interval 0.02230316 0.00014632 -0.58353253 0.25831781
+D-S 140 11 CRPS gain ms, Brier gain, attainable ms interval -15.59683114 -0.03676999 -32.06973711 16.96304156
+D-S 143 1 CRPS gain ms, Brier gain, attainable ms interval 1.32437468 0.00307401 -10.86971999 1.32437468
+D-S equal 12 CRPS gain ms, Brier gain, attainable ms interval -7.13622823 -0.01684799 -21.46972855 9.14370812
+prefix screened training size 52 test size 12
+extrapolated cases 3 per feature 1 1 0 1 0 0 0 0 0 0 0
+A-B 140 11 CRPS gain ms, Brier gain, attainable ms interval 0.49390015 0.00059212 -0.62372951 1.35724699
+A-B 143 1 CRPS gain ms, Brier gain, attainable ms interval -0.05585650 -0.00011357 -0.05585650 1.58406215
+A-B equal 12 CRPS gain ms, Brier gain, attainable ms interval 0.21902183 0.00023927 -0.33979300 1.47065457
+D-S 140 11 CRPS gain ms, Brier gain, attainable ms interval -13.65547002 -0.03191906 -21.14232323 11.22887609
+D-S 143 1 CRPS gain ms, Brier gain, attainable ms interval 0.12896121 0.00026221 -3.28902733 0.12896121
+D-S equal 12 CRPS gain ms, Brier gain, attainable ms interval -6.76325440 -0.01582842 -12.21567528 5.67891865
+paired transfer checks passed
