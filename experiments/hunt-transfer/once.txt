@@ -1,0 +1,28 @@
+date and receiver hunt 140 2 cases unconstrained covered schedules 3 3 3 1
+date and receiver hunt 140 3 cases unconstrained covered schedules 5 5 5 1
+date and receiver hunt 140 4 cases unconstrained covered schedules 12 9 9 4
+date and receiver hunt 140 5 cases unconstrained covered schedules 17 11 11 32
+date and receiver hunt 140 6 cases unconstrained covered schedules 18 13 13 16
+date and receiver hunt 140 7 cases unconstrained covered schedules 7 7 7 1
+date and receiver hunt 140 8 cases unconstrained covered schedules 16 13 13 2
+date and receiver hunt 140 9 cases unconstrained covered schedules 15 11 11 16
+total 140 93 72 72 65536
+date and receiver hunt 253 1 cases unconstrained covered schedules 16 11 11 18
+date and receiver hunt 253 2 cases unconstrained covered schedules 9 6 6 3
+date and receiver hunt 253 3 cases unconstrained covered schedules 16 9 9 48
+date and receiver hunt 253 4 cases unconstrained covered schedules 14 8 8 24
+date and receiver hunt 253 5 cases unconstrained covered schedules 18 10 10 50
+date and receiver hunt 253 6 cases unconstrained covered schedules 13 10 10 2
+date and receiver hunt 253 7 cases unconstrained covered schedules 5 5 5 1
+total 253 91 59 59 6220800
+original side
+253b>a calibration range 8.2655309 13.0995684 attained gain limits and corresponding predictions -8.5259958 13.0995684 2.6443937 9.7817486
+253c>a calibration range 8.2655309 13.0995684 attained gain limits and corresponding predictions -11.7747995 13.0995684 0.6207953 8.2655309
+140b>a calibration range -4.8964492 5.0910075 attained gain limits and corresponding predictions -4.8964492 -4.8964492 5.0910075 5.0910075
+every selected direction wins throughout False
+phase at origin zero
+253b>a calibration range 6.3219083 11.5142168 attained gain limits and corresponding predictions -11.4336474 11.5142168 -0.2199023 6.3219083
+253c>a calibration range 6.3219083 11.5142168 attained gain limits and corresponding predictions -10.5511672 11.5142168 2.6138814 6.3219083
+140b>a calibration range -5.1443847 3.5993886 attained gain limits and corresponding predictions -5.1443847 -5.1443847 3.4744442 3.5993886
+every selected direction wins throughout False
+exhaustive signed fixtures, count recursions, schedule coverage and gain witnesses verified
