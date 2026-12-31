@@ -1,0 +1,31 @@
+182 panels common stable recent flips 2 30 25 13 0
+186 panels common stable recent flips 2 16 13 7 0
+199 panels common stable recent flips 9 13 12 7 0
+244 panels common stable recent flips 4 25 22 15 0
+255 panels common stable recent flips 5 6 5 2 0
+259 panels common stable recent flips 18 32 28 15 0
+common B groups and gain bounds 6 -0.30140780 0.21541905
+stable class groups and gain bounds 6 -0.02139103 -0.02139103
+always recent groups and gain bounds 6 -0.05118118 -0.05118118
+all choices gain bounds 12960 -0.48898623 0.29809871
+size groups deletions rivals discord same-event no-B no-199
+count at size 32 32 32 29 0 32 32 32
+cumulative 32 32 32 29 0 0 0 0
+max signs within 1e-9 checked as ties
+all n min max 6 39 49 min groups 6
+all n min max 8 24 28 min groups 5
+all discord -1.84344057 -0.31020527
+all recent -1.11133565 1.03849966
+all old -3.47239827 0.23328227
+all recent-old -0.85182130 3.63035215
+all no-B -0.37952368 0.10641468
+all no-199 -0.58402276 0.26434986
+size n min max 6 43 46 min groups 6
+size n min max 8 25 27 min groups 5
+size discord -0.76340448 -0.31020527
+size recent 0.15795389 1.03849966
+size old -3.47239827 -1.67239827
+size recent-old 2.32314877 3.63035215
+size no-B 0.00292113 0.10279978
+size no-199 0.20681787 0.26434986
+joint necessary pass 0
