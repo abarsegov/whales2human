@@ -1,0 +1,23 @@
+boundary rows and bits [(3402, 1), (3430, 1), (3441, 1), (3448, 1)]
+full prior minus current per share -0.012424457325 0.002646252548
+fixed prior minus current per share -0.017988345271 -0.001261147252
+rebuilt prior minus current per share -0.017976542651 -0.001181805412
+first prior minus current per share -0.011385835083 0.008412219201
+added 0 [] possible states 0
+added 1 [3402] possible states 0
+added 1 [3430] possible states 0
+added 1 [3441] possible states 104
+added 1 [3448] possible states 0
+added 2 [3402, 3430] possible states 0
+added 2 [3402, 3441] possible states 105
+added 2 [3402, 3448] possible states 0
+added 2 [3430, 3441] possible states 105
+added 2 [3430, 3448] possible states 0
+added 2 [3441, 3448] possible states 68
+added 3 [3402, 3430, 3441] possible states 105
+added 3 [3402, 3430, 3448] possible states 0
+added 3 [3402, 3441, 3448] possible states 69
+added 3 [3430, 3441, 3448] possible states 70
+added 4 [3402, 3430, 3441, 3448] possible states 71
+minimum 1 necessary [3441]
+verified regrouped and full decisions, independent feasible examples
