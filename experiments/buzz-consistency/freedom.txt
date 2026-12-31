@@ -1,0 +1,9 @@
+observed 2139 rows 931 positive 22 directions 7 groups P R J C G 0.2488467321 0.1583425174 0.1588447865 0.1588689282 0.1584290594
+otherwise eligible, selected, unique constrained or cue keys 3799 2139 4744
+free physical cues, free entries 32 34
+residual components, largest 45 2
+key maximum solution changes keys and entries 32 34
+entry maximum solution changes keys and entries 32 34
+cells varied, blocked nonzero in nonsingletons, variable, Cartesian product 206 201 0 1
+joint distinct rotating cue columns incl observed, max changed entries 1 0
+chronological and component results agree, full design replayed
