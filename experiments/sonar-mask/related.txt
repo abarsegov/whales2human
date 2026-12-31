@@ -1,0 +1,10 @@
+nine 2019 tags, prior qualifying bins, initial bins, discrepancies vs first positive 0 4701 0
+gating R J C G n groups supported 2139 7 5 0.158342517 0.158844786 0.158868928 0.158429059 relative 0.002768753 status not supported
+gating R J C G n groups supported 895 3 1 0.145159314 0.154495458 0.154422942 0.154652590 relative -0.001487136 status under-supported
+added 540 including 254a 0 by group 592 103 200 122 125 159 134
+gating R J C G n groups supported 1435 7 5 0.151569704 0.152282643 0.152064645 0.151222316 relative 0.005539284 status not supported
+joint R J D n groups supported 585 4 3 0.961531945 0.960041470 0.960674147 relative -0.000659010 status secondary
+joint original pre 293 on two dates, score withheld
+added 102 including 254a 0 by group 149 0 144 0 102 0 0
+joint R J D n groups supported 395 3 2 0.942053760 0.957379988 0.959139128 relative -0.001837453 status secondary
+both original primary panels unchanged, earlier pre keys identical
