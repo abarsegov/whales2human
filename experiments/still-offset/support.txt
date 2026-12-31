@@ -1,0 +1,21 @@
+S19A, six S06 records, deployments, source and manifest checks passed
+Hz 10.0 grid 1169 nominal 67 min +8.97935834
+paired 86 sets 86 distinct indexed selections 4724 max row-disjoint 2
+R +8.56155737 to +12.97286236
+role 0 ever 11 mandatory lines []
+role 1 ever 5 mandatory lines []
+nonwearer common central 0 common final 0
+nonwearer full runs 2 seconds 94.500000 by slot 50.100000 44.400000
+nonwearer future runs 2 seconds 34.500000 by slot 20.100000 14.400000
+nonwearer future intervals in index units [(146244, 146445), (158583, 158727)] contribution +2.43931105
+wearer common central 0 common final 0
+wearer full runs 2 seconds 104.000000 by slot 54.400000 49.600000
+wearer future runs 2 seconds 44.000000 by slot 24.400000 19.600000
+wearer future intervals in index units [(147437, 147681), (159613, 159809)] contribution +4.88840022
+both common central 0 common final 0
+both full runs 4 seconds 198.500000 by slot 50.100000 54.400000 44.400000 49.600000
+both future runs 4 seconds 78.500000 by slot 20.100000 24.400000 14.400000 19.600000
+two disjoint futures False
+signed mandatory future +7.32771128 residual +1.23384609 to +5.64515108
+five-date minimum after subtraction -1.26079070 to -1.08547566
+nominal, full grid, intersection and telescoping checks passed
