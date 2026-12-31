@@ -1,0 +1,83 @@
+cleanup {'removed marks': 15, 'rows kept': 2391, 'clicks kept': 13393, 'after tag cutoff': 59, 'known faults': 3}
+forward keys ff448825d7f8a1becfbc53b8f15a1e0e86cfb145fd70f72e6dc5366585770bbb
+decisions scored targets unresolved losses 1256 598 397 658 0.5312650282 0.5328599368
+drop April 29 False n 596 dates [('20140416', 9), ('20140424', 7), ('20140429', 1), ('20150302', 435), ('20150319', 49), ('20150326', 67), ('20150331', 28)]
+policy omit omit []
+cell 0 0 0 0.0031470149 by date -0.009263224 -0.007649116 0.052956130 0.000168623 -0.006861906 0.002216035 -0.009537436
+cell 0 0 1 0.0031470149 by date -0.009263224 -0.007649116 0.052956130 0.000168623 -0.006861906 0.002216035 -0.009537436
+cell 0 1 0 0.0031470149 by date -0.009263224 -0.007649116 0.052956130 0.000168623 -0.006861906 0.002216035 -0.009537436
+cell 0 1 1 0.0031470149 by date -0.009263224 -0.007649116 0.052956130 0.000168623 -0.006861906 0.002216035 -0.009537436
+cell 1 0 0 0.0031470149 by date -0.009263224 -0.007649116 0.052956130 0.000168623 -0.006861906 0.002216035 -0.009537436
+cell 1 0 1 0.0031470149 by date -0.009263224 -0.007649116 0.052956130 0.000168623 -0.006861906 0.002216035 -0.009537436
+cell 1 1 0 0.0031470149 by date -0.009263224 -0.007649116 0.052956130 0.000168623 -0.006861906 0.002216035 -0.009537436
+cell 1 1 1 0.0031470149 by date -0.009263224 -0.007649116 0.052956130 0.000168623 -0.006861906 0.002216035 -0.009537436
+original direct refit predictors final 0.0031470149 0.0000000000 0.0000000000 0.0000000000 0.0031470149
+sign flip direct and final False False
+policy omit six [(('20140429', 'outcome'), 1)]
+cell 0 0 0 0.0031470149 by date -0.009263224 -0.007649116 0.052956130 0.000168623 -0.006861906 0.002216035 -0.009537436
+cell 0 0 1 -0.0033401481 by date -0.009263224 -0.007649116 0.007545989 0.000168623 -0.006861906 0.002216035 -0.009537436
+cell 0 1 0 0.0034410874 by date -0.008752571 -0.007251734 0.052956130 0.000634487 -0.006613167 0.002107157 -0.008992690
+cell 0 1 1 -0.0030460755 by date -0.008752571 -0.007251734 0.007545989 0.000634487 -0.006613167 0.002107157 -0.008992690
+cell 1 0 0 0.0031470149 by date -0.009263224 -0.007649116 0.052956130 0.000168623 -0.006861906 0.002216035 -0.009537436
+cell 1 0 1 -0.0033401481 by date -0.009263224 -0.007649116 0.007545989 0.000168623 -0.006861906 0.002216035 -0.009537436
+cell 1 1 0 0.0034410874 by date -0.008752571 -0.007251734 0.052956130 0.000634487 -0.006613167 0.002107157 -0.008992690
+cell 1 1 1 -0.0030460755 by date -0.008752571 -0.007251734 0.007545989 0.000634487 -0.006613167 0.002107157 -0.008992690
+original direct refit predictors final 0.0031470149 -0.0064871630 0.0002940725 0.0000000000 -0.0030460755
+sign flip direct and final True True
+policy omit five [(('20140429', 'outcome'), 1)]
+equal model inputs and outcomes to omit six
+sign flip direct and final True True
+policy listed omit []
+equal model inputs and outcomes to omit omit
+sign flip direct and final False False
+policy listed six [(('20140429', 'outcome'), 1)]
+equal model inputs and outcomes to omit six
+sign flip direct and final True True
+policy listed five [(('20140429', 'outcome'), 1)]
+equal model inputs and outcomes to omit six
+sign flip direct and final True True
+policy add omit []
+equal model inputs and outcomes to omit omit
+sign flip direct and final False False
+policy add six [(('20140429', 'outcome'), 1)]
+equal model inputs and outcomes to omit six
+sign flip direct and final True True
+policy add five [(('20140429', 'outcome'), 1)]
+equal model inputs and outcomes to omit six
+sign flip direct and final True True
+drop April 29 True n 595 dates [('20140416', 9), ('20140424', 7), ('20150302', 435), ('20150319', 49), ('20150326', 67), ('20150331', 28)]
+policy omit omit []
+cell 0 0 0 -0.0047446475 by date -0.008640916 -0.007360022 0.000823683 -0.006580620 0.002088322 -0.008798331
+cell 0 0 1 -0.0047446475 by date -0.008640916 -0.007360022 0.000823683 -0.006580620 0.002088322 -0.008798331
+cell 0 1 0 -0.0047446475 by date -0.008640916 -0.007360022 0.000823683 -0.006580620 0.002088322 -0.008798331
+cell 0 1 1 -0.0047446475 by date -0.008640916 -0.007360022 0.000823683 -0.006580620 0.002088322 -0.008798331
+cell 1 0 0 -0.0047446475 by date -0.008640916 -0.007360022 0.000823683 -0.006580620 0.002088322 -0.008798331
+cell 1 0 1 -0.0047446475 by date -0.008640916 -0.007360022 0.000823683 -0.006580620 0.002088322 -0.008798331
+cell 1 1 0 -0.0047446475 by date -0.008640916 -0.007360022 0.000823683 -0.006580620 0.002088322 -0.008798331
+cell 1 1 1 -0.0047446475 by date -0.008640916 -0.007360022 0.000823683 -0.006580620 0.002088322 -0.008798331
+original direct refit predictors final -0.0047446475 0.0000000000 0.0000000000 0.0000000000 -0.0047446475
+sign flip direct and final False False
+policy omit six []
+equal model inputs and outcomes to omit omit
+sign flip direct and final False False
+policy omit five []
+equal model inputs and outcomes to omit omit
+sign flip direct and final False False
+policy listed omit []
+equal model inputs and outcomes to omit omit
+sign flip direct and final False False
+policy listed six []
+equal model inputs and outcomes to omit omit
+sign flip direct and final False False
+policy listed five []
+equal model inputs and outcomes to omit omit
+sign flip direct and final False False
+policy add omit []
+equal model inputs and outcomes to omit omit
+sign flip direct and final False False
+policy add six []
+equal model inputs and outcomes to omit omit
+sign flip direct and final False False
+policy add five []
+equal model inputs and outcomes to omit omit
+sign flip direct and final False False
