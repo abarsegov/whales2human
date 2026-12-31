@@ -1,0 +1,52 @@
+{
+ "eligible": true,
+ "panels": {
+  "B": [
+   {
+    "upper_us": 125,
+    "primary": "failed"
+   },
+   {
+    "upper_us": 250,
+    "primary": "failed"
+   },
+   {
+    "upper_us": 1000,
+    "primary": "failed"
+   },
+   {
+    "upper_us": 3000,
+    "primary": "failed"
+   },
+   {
+    "upper_us": 5000,
+    "primary": "failed"
+   }
+  ],
+  "I": [
+   {
+    "upper_us": 125,
+    "primary": "unsupported"
+   },
+   {
+    "upper_us": 250,
+    "primary": "unsupported"
+   },
+   {
+    "upper_us": 1000,
+    "primary": "failed"
+   },
+   {
+    "upper_us": 3000,
+    "primary": "failed"
+   },
+   {
+    "upper_us": 5000,
+    "primary": "passed"
+   }
+  ]
+ },
+ "outer_replication": true,
+ "unit_claim": false,
+ "field_claim": false
+}

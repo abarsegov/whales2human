@@ -1,0 +1,168 @@
+{
+  "protocol": "4afe8a6a61248050d06c0419b47816f9292c46c4",
+  "implementation": "8b86550a019a89ef2528cbfca487b93b39c1798a",
+  "sha256_seal": "3206b896b187d259db6ac96049cc72956778687e9506bf3cc7073551496e4b58",
+  "sha256_ledger": "5fbd56fc30decd9528f92a6227bf1b70505c84e160993766e736de91b36cbddb",
+  "preflight": {
+    "native_and_converted": 288,
+    "placement_pairs": 144,
+    "differing_samples": 1,
+    "maximum_aligned_error": 1.0842021724855e-19,
+    "wall_seconds": 85.19,
+    "spectrum_error": 2.22044604925031e-15,
+    "sha256": "2516fc1cc174941dff3792e6fdaeb7e7566027de76045bc2a0ab7f864ccd2f8a"
+  },
+  "collection": {
+    "wall_seconds": 373.5929999999935,
+    "chunks": 24,
+    "error": 7.549516567451064e-14
+  },
+  "detectors": [
+    {
+      "panel": "B",
+      "detector": "ac",
+      "ms": 0,
+      "recordings": 48,
+      "peaks": 1440,
+      "low": 30,
+      "high": 30,
+      "max_error_ticks": 264600,
+      "eligible": 48,
+      "nonempty": 48
+    },
+    {
+      "panel": "B",
+      "detector": "ac",
+      "ms": 30,
+      "recordings": 48,
+      "peaks": 1440,
+      "low": 30,
+      "high": 30,
+      "max_error_ticks": 264600,
+      "eligible": 48,
+      "nonempty": 48
+    },
+    {
+      "panel": "B",
+      "detector": "wh",
+      "ms": 0,
+      "recordings": 48,
+      "peaks": 1440,
+      "low": 30,
+      "high": 30,
+      "max_error_ticks": 11862850,
+      "eligible": 48,
+      "nonempty": 48
+    },
+    {
+      "panel": "B",
+      "detector": "wh",
+      "ms": 30,
+      "recordings": 48,
+      "peaks": 1440,
+      "low": 30,
+      "high": 30,
+      "max_error_ticks": 12021876,
+      "eligible": 48,
+      "nonempty": 48
+    },
+    {
+      "panel": "I",
+      "detector": "ac",
+      "ms": 0,
+      "recordings": 48,
+      "peaks": 1440,
+      "low": 30,
+      "high": 30,
+      "max_error_ticks": 264600,
+      "eligible": 48,
+      "nonempty": 48
+    },
+    {
+      "panel": "I",
+      "detector": "ac",
+      "ms": 30,
+      "recordings": 48,
+      "peaks": 1440,
+      "low": 30,
+      "high": 30,
+      "max_error_ticks": 264600,
+      "eligible": 48,
+      "nonempty": 48
+    },
+    {
+      "panel": "I",
+      "detector": "wh",
+      "ms": 0,
+      "recordings": 48,
+      "peaks": 1440,
+      "low": 30,
+      "high": 30,
+      "max_error_ticks": 12116624,
+      "eligible": 48,
+      "nonempty": 48
+    },
+    {
+      "panel": "I",
+      "detector": "wh",
+      "ms": 30,
+      "recordings": 48,
+      "peaks": 1440,
+      "low": 30,
+      "high": 30,
+      "max_error_ticks": 12657831,
+      "eligible": 48,
+      "nonempty": 48
+    },
+    {
+      "panel": "N",
+      "detector": "ac",
+      "ms": 0,
+      "recordings": 48,
+      "peaks": 0,
+      "low": 0,
+      "high": 0,
+      "max_error_ticks": 0,
+      "eligible": 0,
+      "nonempty": 0
+    },
+    {
+      "panel": "N",
+      "detector": "ac",
+      "ms": 30,
+      "recordings": 48,
+      "peaks": 0,
+      "low": 0,
+      "high": 0,
+      "max_error_ticks": 0,
+      "eligible": 0,
+      "nonempty": 0
+    },
+    {
+      "panel": "N",
+      "detector": "wh",
+      "ms": 0,
+      "recordings": 48,
+      "peaks": 6,
+      "low": 0,
+      "high": 2,
+      "max_error_ticks": 0,
+      "eligible": 0,
+      "nonempty": 5
+    },
+    {
+      "panel": "N",
+      "detector": "wh",
+      "ms": 30,
+      "recordings": 48,
+      "peaks": 6,
+      "low": 0,
+      "high": 1,
+      "max_error_ticks": 0,
+      "eligible": 0,
+      "nonempty": 6
+    }
+  ],
+  "raw_audit": "288 unique 5772 WhAM events {'wave': 6.054184931159057e-15, 'projection': 4.218847493575595e-15, 'difference': 5.3290705182007514e-14, 'sum': 4.263256414560601e-14, 'acoustic': 9.947598300641403e-14} CPU 84.66",
+  "score_audit": "projections 7.771561172376096e-16 summary 0.0\nCPU 6.12"
+}
