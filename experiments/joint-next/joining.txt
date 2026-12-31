@@ -1,0 +1,17 @@
+source digests, 498/483/52, reference, both intervals and guard counts verified
+strict guarded outer -41.581760 to 8.643128 exact -41.581760 to 8.643128
+clean links 25 | removed candidates 6 | different line set 6 | different credit 5 | resolved 5 | new unknown 0 | no certain onset 1 | singleton 39 | definite flip 0 | tighter exact 0
+omit 119 45 -36.382705 to 19.172850 exact -36.382705 to 19.172850
+omit 078 50 -41.729766 to 1.455784 exact -41.729766 to 1.455784
+omit 090 24 -31.913358 to 0.254474 exact -31.913358 to 0.254474
+omit 091 37 -51.710506 to 12.701259 exact -51.710506 to 12.701259
+omit 090+091 9 -46.305805 to 32.265624 exact -46.305805 to 32.265624
+arm 0.5 original unknown 10 new unknown total 7
+arm -0.5 original unknown 8 new unknown total 6
+strict negative False
+strict nominal outer -41.581760 to -1.701700 exact -41.581760 to -1.701700
+clean links 25 | removed candidates 0 | different line set 0 | different credit 0 | resolved 0 | new unknown 0 | no certain onset 1 | singleton 42 | definite flip 0 | tighter exact 0
+relaxed guarded outer -41.581760 to 1.746576 exact -41.581760 to 1.746576
+clean links 38 | removed candidates 10 | different line set 10 | different credit 7 | resolved 7 | new unknown 0 | no certain onset 1 | singleton 41 | definite flip 0 | tighter exact 0
+relaxed nominal outer -41.581760 to -1.701700 exact -41.581760 to -1.701700
+clean links 38 | removed candidates 0 | different line set 0 | different credit 0 | resolved 0 | new unknown 0 | no certain onset 1 | singleton 42 | definite flip 0 | tighter exact 0
