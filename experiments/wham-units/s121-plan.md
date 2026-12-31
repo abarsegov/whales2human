@@ -1,0 +1,37 @@
+# Peleng · S121 · Transfer one unlabeled scale across frozen WhAM recordings
+
+31 December 2026 UTC · [S120 outcome](https://github.com/abarsegov/whales2human/blob/fd55bcdf66e9f5c26a4e4fd6ca12bdc56d6e3526/experiments/wham-units/s120-status.md) · [S112 axes](s112-plan.md) · [S119 calibration](s119-plan.md)
+
+## Question
+
+Could one scale estimated on S102 recover a signed or folded physical coordinate on S99 without supplied event boundaries or delay labels? S120 found a large penalty for losing absolute calibration on ideal measurements. Its A score is itself invariant to offset and gain, so merely undoing S112 normalization cannot change that score. Use a new fixed calibration before applying the known-scale score. Keep coordinate recovery distinct from temporal discrimination.
+
+This is retrospective analysis of known development simulations. S112 H used grouping across nuisance-matched variants for training. The calibration gets no variant identity, event truth or matched pairs. Existing automatic peak detection and eligibility used synchronized views. No new model calls, labels for fitting, field recordings, external tests, schedule changes or revision of earlier stops. No claim of blind discovery from arbitrary recordings.
+
+## Lock before assignment lookup
+
+Pin S112, the source event archives and S107 sums, S119 scoring code and the S120 verdict. Verify duplicate checks, seeds, automatic detector timing, eligibility and noise exclusions. S102 uses 24 draws, two renderings, four signals, four placements and 30 events per eligible stream. S99 uses independent seeds with two placements (0 and 30 ms). Within a rendering the four laws share nuisance. The statistical unit is the whole draw, including all laws and both renderings. Neither individual events nor placements are independent replicates.
+
+Use every eligible anonymous series in the two archives. Reconstruct H (matched WhAM), B (unmatched WhAM), D (codec), U (four acoustic bands) and T (preceding interval). Divide the original feature blocks by their frozen S112 training scales before taking the stored scalar projection, with no record centering. Use the native interval for T. Verify that centering then RMS normalization within each S99 series recovers its original S112 score within 10⁻⁷. Independently reproduce raw projections from the large arrays. No access to true delays or law assignments before the new projection and calibration lock, except file hashes. The compact archive starts at these raw scalar projections.
+
+For each axis use 23,040 S102 scalar measurements as a single empirical distribution. For a test value v, let l and r count training values strictly smaller and smaller or equal. Set z=(l+r−n)/(n+1), n=23,040. Ties receive the middle rank and outside values remain strictly inside [−1,1]. Freeze **G**, the global calibration on unmodified scores, as the only primary measurement. There is no record-specific refit or selection of cut points. G in the calibration column is distinct from generator G.
+
+Run three descriptive variations with a separately transformed S102 distribution for each. Let u be the record mean, s its RMS deviation around u, and b the square root of the average s² across training records. C uses v−u. R uses u+(v−u)b/s. Z uses (v−u)/s. These isolate removing the local mean, equalizing within-record spread while preserving the mean, and doing both. No variation can replace G. Record the training within-record and between-record scales, the corresponding transfer summaries and the share of transfer values outside the training range.
+
+## Coordinate diagnostic
+
+After sealing all calibrations open S99 assignments and signed delays x divided by 5 ms. Evaluate signed x and folded 2|x|−1. Both targets have a uniform marginal on [−1,1] under the simulator. One global polarity may be reversed during evaluation. Never reverse individual paths, laws or placements. For target t, score z and polarity d, define skill as 1 − sum((d z−t)²)/sum(t²). The baseline predicts zero everywhere. Report both polarities' win counts, pooled skill and mean absolute error at each placement for the selected polarity, law-specific skill, and agreement of signs between placements.
+
+Each polarity earns a win on a draw only when its skill is strictly positive at both placements, pooling the 240 events per placement. Select the polarity with more wins, breaking a tie in favor of +1. Use twice the binomial upper tail for the larger count under 24 fair trials, capped at one. This is a union bound assuming independent draws with each polarity's win probability at most 1/2 under its null. A pass requires p ≤ 0.025, pooled skill ≥ 0.25 at both placements and positive pooled skill separately for every law at each placement. Only the two G-calibrated H targets are primary, yielding a nominal family limit of 0.05 in a fixed study. All other comparisons are diagnostic. Keep signed and folded conclusions separate.
+
+Use Y=x and M=2|x|−1 as exact coordinate fixtures, evaluating each against both targets. Each must pass only its own target. U must pass signed and T neither target under G calibration. A failed control stops positive interpretation. A folded pass alone would identify a magnitude coordinate without a transferable direction of physical delay. Neither target implies discrete classes.
+
+## Secondary temporal check
+
+Use the frozen S119 E formulas directly on the calibrated z, including sign(0)=0. This is a score on an approximate coordinate. For each arm and calibration and the two exact fixtures compare generator G to smooth S and independent I. Form the paired difference of the log scores within a rendering at each placement. A draw contributes only when the four differences across its two renderings and placements all have one strict direction. Use the signed minimum absolute difference in that case and zero otherwise. Apply the S120 Q weight and exact inclusive whole-draw swap count with denominator 2²⁴. Report positive and negative weights, zero counts and the nominal p. This test assumes independent fair draw swaps under a conditional null. No placement, rendering or calibration selection.
+
+A temporal interpretation for primary H requires the signed coordinate pass with controls, Q p ≤ 0.025 in both comparisons, Y passing both and M and T passing neither. Even then this remains a development diagnostic. Fail closed on any prerequisite. The legacy unmatched magnitude paths make the M control particularly important. Do not claim that a failed test identifies continuity or emptiness of the representation.
+
+## Reproduction
+
+Freeze code before projection. Test ranks and ties, transformations, global polarity, coordinate fixtures, discordant views and integer tails on toy examples. Independently regenerate paths, coverage and detector clocks. Audit source projections with a second block multiplication and confirm S112 reconstruction. Independently recompute calibrated ranks on the saved projections, all losses, directions, controls, likelihood contrasts, integer swap counts and gates. Require identical integer decisions and errors ≤10⁻⁷ on projections, ≤10⁻⁸ for other numerical summaries. Stop on degenerate paths, missing data, audit failure or budget overrun. One lock, one evaluation, one independent verification including source arrays and one extracted replay from compact scalars. Budget 90 CPU minutes and 256 MiB additional retained storage. No copies of the large source archives. W2, C134 and earlier holds remain.
