@@ -1,0 +1,25 @@
+20 pinned sheets, scoring clips, calls, disputed, truncated, removed marks 17 399 9 0 0
+earlier core / matched / distinct clip count 13 12 5
+earlier guard, free pairs and cells 0 0 [(('listed', 'listed'), 11), (('listed', 'rival'), 1)]
+earlier guard, free pairs and cells 9 7 [(('listed', 'listed'), 5), (('missing', 'missing'), 7)]
+earlier guard, free pairs and cells 12 7 [(('listed', 'listed'), 5), (('missing', 'missing'), 7)]
+parent cells 78 status counts [((0, 'ok'), 26), ((9, 'ok'), 10), ((9, 'target'), 16), ((12, 'ok'), 10), ((12, 'target'), 16)]
+component and margin comparisons 276 max error 4.98e-09
+historical replay passed
+withhold set True guards (9, 12)
+votes [(('issue', 'few'), 3), (('issue', 'listed'), 2), (('issue', 'rival'), 2), (('issue', 'stable listed'), 2), (('issue', 'stable rival'), 1), (('issue', 'target'), 5), (('sign', 'few'), 23), (('sign', 'listed'), 10), (('sign', 'mixed'), 1), (('sign', 'stable listed'), 4), (('sign', 'target'), 2), (('target', 'few'), 3), (('target', 'listed'), 1), (('target', 'mixed'), 1), (('target', 'stable listed'), 1), (('target', 'target'), 1)]
+cases [('all listed', 1), ('all stable listed', 0), ('all voted', 2), ('any vote', 4)]
+B25 13/14 [('issue', 5, 'listed', True), ('sign', 3, 'listed', False), ('sign', 4, 'target', False), ('sign', 5, 'listed', False), ('target', 6, 'listed', True)]
+withhold set False guards (9, 12)
+votes [(('issue', 'few'), 1), (('issue', 'listed'), 4), (('issue', 'mixed'), 1), (('issue', 'rival'), 1), (('issue', 'target'), 5), (('sign', 'few'), 17), (('sign', 'listed'), 16), (('sign', 'rival'), 1), (('sign', 'target'), 2), (('target', 'few'), 3), (('target', 'listed'), 2), (('target', 'target'), 1)]
+cases [('all listed', 2), ('all voted', 4), ('any vote', 6)]
+B25 13/14 [('issue', 5, 'listed', None), ('sign', 3, 'listed', None), ('sign', 4, 'target', None), ('sign', 5, 'listed', None), ('target', 6, 'listed', None)]
+withhold set True guards (0,)
+votes [(('issue', 'few'), 8), (('issue', 'listed'), 2), (('issue', 'rival'), 2), (('sign', 'few'), 24), (('sign', 'listed'), 9), (('sign', 'mixed'), 3), (('target', 'few'), 4), (('target', 'listed'), 1), (('target', 'mixed'), 1)]
+cases [('all listed', 0), ('all voted', 1), ('any vote', 4)]
+B25 13/14 [('issue', 5, 'listed', None), ('sign', 3, 'listed', None), ('sign', 4, 'mixed', None), ('sign', 5, 'listed', None), ('target', 6, 'listed', None)]
+withhold set False guards (0,)
+votes [(('issue', 'listed'), 10), (('issue', 'mixed'), 1), (('issue', 'rival'), 1), (('sign', 'listed'), 30), (('sign', 'mixed'), 4), (('sign', 'rival'), 2), (('target', 'listed'), 6)]
+cases [('all listed', 7), ('all voted', 8), ('any vote', 12)]
+B25 13/14 [('issue', 5, 'listed', None), ('sign', 3, 'listed', None), ('sign', 4, 'listed', None), ('sign', 5, 'listed', None), ('target', 6, 'listed', None)]
+new checks finished
