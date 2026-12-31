@@ -77,7 +77,7 @@ def frontier(g):
     # list stays better under every common extension by unused controls.
     columns = defaultdict(list)
     for case, row in g.items():
-        assert len({v[0] for v in row.values()}) == 1
+        assert len({v[0] for v in row.values()}) <= 1  # fixtures include isolated cases
         for ctrl, (_, y) in row.items():
             columns[ctrl].append((case, severity(y)))
     states = {frozenset(): {(): ()}}
