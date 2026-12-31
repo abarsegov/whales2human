@@ -1,0 +1,10 @@
+edges 15 middle choices 16
+edges and max disjoint by day 2015-04-01 2015-04-07
+all 15 8 by_day 13 2 maxima 7 1
+sole 14 8 by_day 12 2 maxima 7 1
+other_view_day 13 7 by_day 13 0 maxima 7 0
+middle_link 10 5 by_day 10 0 maxima 5 0
+middle_focal 10 5 by_day 10 0 maxima 5 0
+middle_focal_clean 10 5 by_day 10 0 maxima 5 0
+all_linked 10 5 by_day 10 0 maxima 5 0
+reciprocal 10 5 by_day 10 0 maxima 5 0
