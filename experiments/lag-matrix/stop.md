@@ -1,0 +1,7 @@
+# Stop and discrepancy audit
+
+31 December 2026 UTC · FL75 · The [frozen plan](https://github.com/abarsegov/whales2human/blob/044571c1acfcb3bb4248de691cb4434deed97195/experiments/lag-matrix/plan.md) stopped as specified. The unmodified inputs.py at 3bd78a9f85 failed on literal equality of told_apart and pair. No matrix was fitted. This could reflect a serialization difference, a gate change or a different detection.
+
+Before retrying, compare the two pinned files on every line. Require identical encounter and printed lag order. Check all flag spellings, first and second match status, valid row ranges, same versus distinct index, and the reason assigned to each trial. Tabulate each mismatch direction by planted second, including totals in both files. Check 3.0000 and any differences between the categorical output second and the rounded recovered lag. Summarize changed row counts and row numbers for reproduction. Read the pinned code to determine what can and cannot be inferred about changes. No new assumptions about voices.
+
+If the only difference is representation, normalize binary values and resume the original plan, retaining the failed version. If decisions actually differ, the unchanged-trial claim is dropped. Keep the replay as its own measurement, report the discrepancy separately and freeze any new sensitivity calculation before fitting. If trial order, file identity or field totals fail, keep the original stop and investigate provenance. No field inference.
