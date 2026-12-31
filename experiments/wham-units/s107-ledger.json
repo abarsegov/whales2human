@@ -1,0 +1,11 @@
+{
+ "lock": "94105a1bb15b996f62aab88b714ae24ce74b72290c811e091aa6bc3c1fe4e4af",
+ "outputs": {
+  "s107-summary.csv": "358ccf41d9d1ad70a220d632ac03fef4e476d0b5deeb8fde5ec67b9a2797d524",
+  "s107-stability.csv": "85709dca1aac2f6f5c0d2d7cfefb57c3ea251fcb1c29213e0fe3777e505ed695",
+  "s107-tests.csv": "a45c0777531294b27daa8f86e33138130830246d401266a29dfa6d2c1230154b",
+  "s107-contrasts.csv": "86956d61ff54d53afcd1aa764c0fb9a86ca6cc95be9d588f95b5e64135dc0025",
+  "s107-noise.csv": "9263d4cbee57bfb25f827d0e6ac671038c39a9d15a6f6f63b005e7b0d92fc1d0",
+  "s107-gates.json": "b3d16a97b5ac3eab5f2b79d91b62a177aa876350eaca360b168edc768574170f"
+ }
+}

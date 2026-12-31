@@ -1,0 +1,65 @@
+{
+ "coverage": true,
+ "noise_abstention": true,
+ "arms": {
+  "H": {
+   "coarse": true,
+   "fine": false,
+   "stable": false,
+   "assignment": false
+  },
+  "B": {
+   "coarse": true,
+   "fine": false,
+   "stable": false,
+   "assignment": false
+  },
+  "M": {
+   "coarse": false,
+   "fine": false,
+   "stable": false,
+   "assignment": false
+  },
+  "P": {
+   "coarse": true,
+   "fine": false,
+   "stable": false,
+   "assignment": false
+  },
+  "V": {
+   "coarse": false,
+   "fine": false,
+   "stable": false,
+   "assignment": false
+  },
+  "D": {
+   "coarse": false,
+   "fine": false,
+   "stable": false,
+   "assignment": false
+  },
+  "E": {
+   "coarse": false,
+   "fine": false,
+   "stable": false,
+   "assignment": false
+  },
+  "U": {
+   "coarse": true,
+   "fine": true,
+   "stable": true,
+   "assignment": true
+  },
+  "T": {
+   "coarse": false,
+   "fine": false,
+   "stable": true,
+   "assignment": false
+  }
+ },
+ "central_transfer": false,
+ "broad_gain": false,
+ "central_gain": false,
+ "fine_increment": false,
+ "codec_advantage": false
+}
