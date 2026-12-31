@@ -1,0 +1,17 @@
+{
+ "prior": "b2b630c88ad38e8cb71c2e709c8ef1cb896415aa7b43a3ca8be328aaba18aa0d",
+ "code": {
+  "s123-plan.md": "97c28c33e2b48ef9699c81db3abec44f0018ad69abec7eadd62cc460f47b4fbd",
+  "s123_info.py": "90a9effea7bf76386fb35422609940ea02a2844e2a53f9654967cfba72a3d635",
+  "s123_score.py": "7108a03aa573add10b538251a6d016f77dc8816aaa653bc35b5f0039c0e0690a",
+  "s123_examples.py": "986844ff602973f4c9b26eed3178b2e594ea81609fdb5b7e5487a3d9cb7dcdcf"
+ },
+ "outputs": {
+  "s123-ranges.csv": "4c77afb4bc4e2513e31aa59e720ba691d47d9a5a979fb5b9550004cbc1f4dff8",
+  "s123-contrast.csv": "b8e40a3877145c657e059cdd8a2ba1de30b5dea1bc3973ebd398690e3ceb52c1",
+  "s123-draws.csv": "e61d4b73a77f706b197d6b571b9218df87600dac9efdb3735bce0536aa59f57d",
+  "s123-edges.csv": "ac6fe009206e1833a4eacea448bb34683f8c33f3dad5834c7b3fe41f010174f7",
+  "s123-information.csv": "05d5c0a4fa12df83a12c49d0217bd456c19ac0d6c88369dde881f53ac347a65b",
+  "s123-gates.json": "a84f1e3f70ea818bd20e8c4a8599fd7d947f88218cd3c73adfe061e4fac2ce6d"
+ }
+}

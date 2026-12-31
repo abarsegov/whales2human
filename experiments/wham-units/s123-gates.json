@@ -1,0 +1,73 @@
+{
+ "controls": true,
+ "prefixes": {
+  "H1": [
+   false,
+   false,
+   false
+  ],
+  "H2": [
+   false,
+   false,
+   false
+  ],
+  "E2": [
+   false,
+   false,
+   false
+  ],
+  "L2": [
+   false,
+   false,
+   false
+  ],
+  "B2": [
+   false,
+   false,
+   false
+  ],
+  "D2": [
+   false,
+   false,
+   false
+  ],
+  "U": [
+   true,
+   true,
+   true
+  ],
+  "T": [
+   false,
+   false,
+   false
+  ],
+  "Y": [
+   true,
+   true,
+   true
+  ],
+  "M": [
+   false,
+   false,
+   false
+  ],
+  "P": [
+   false,
+   false,
+   false
+  ],
+  "all": [
+   false,
+   false,
+   false
+  ]
+ },
+ "near": [
+  false,
+  false,
+  false
+ ],
+ "outer_gain": true,
+ "temporal_claim": false,
+ "unit_claim": false
+}
