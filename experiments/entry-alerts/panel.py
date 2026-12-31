@@ -79,7 +79,7 @@ def blocks(table):
     return ids
 
 
-def roster(path,tables=None):
+def roster(path,tables=None,reference=True):
     tab,sounds = raw(path) if tables is None else tables
     days = blocks(tab)
     events = defaultdict(list)
@@ -131,7 +131,8 @@ def roster(path,tables=None):
             state = (any(ship[max(0,t-60):t]),int(np.sign(drift)),min(20,t-returned))
             out.append(Minute(days[tag[:8]],str(tag),t,cycle,state,i<j,
                               any(e<t for s,e in alarms[i:j]),int(max(z[t+1:t+16])>=200)))
-    assert (len(out),sum(r.mark for r in out))==(9083,19)
+    if reference:
+        assert (len(out),sum(r.mark for r in out))==(9083,19)
     return out
 
 

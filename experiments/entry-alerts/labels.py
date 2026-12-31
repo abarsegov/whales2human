@@ -33,7 +33,7 @@ def prepare(path):
                 updated['label_orig'][j] = 'coda'
             else:
                 updated['label'][j] = '-'
-        return panel.roster(path,(tab,updated))
+        return panel.roster(path,(tab,updated),reference=False)
 
     special = []
     for j in indices:
@@ -45,7 +45,7 @@ def prepare(path):
         e = s+u if isfinite(u) else s
         special.append((name,(s-origin)/60,(e-origin)/60))
     none = panel.roster(path,(tab,dict(sounds,label=np.where(
-        np.isin(np.arange(len(coda)),indices),'-',sounds['label']))))
+        np.isin(np.arange(len(coda)),indices),'-',sounds['label']))),reference=False)
     assert direct((0,)*6)==none
     assert direct((0,0,0,1,1,1))==base
     # Only minutes on affected tags need reconsideration. Dropping extra
@@ -112,6 +112,7 @@ def collect(base,grids,table):
             v = {(r.slot.tag,r.slot.t):r for r in rows}
             assert len(v)==len(rows)
             n,a,b = gains(rows)
+            assert n==num
             common = sorted(ref.keys()&v.keys())
             _,c,d = gains([v[i] for i in common])
             _,e,f = gains([ref[i] for i in common])
