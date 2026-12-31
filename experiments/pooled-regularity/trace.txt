@@ -1,0 +1,13 @@
+clicks modified plus new 54 appended 0 58f7b080d641f9a0a306d9b752661a390af46ddd032c0a27537c158d257a0071
+both modified plus new 104 appended 27 8351d107d0d365ebe27d778b8a428c37c540effe7d870628b4e52e71407d9de4
+extra signed X Y carry -1 -1 1
+common scores changed partial/full 0 0
+same exact law original vs both True
+same law with added contrast masked in partial True
+stage row positions intervention n extra X-carry*2 matches-from matches-to
+stage 1 directly affected source lines 1
+1 396 a.Y alone 64 True -1 False True
+1 396 a.Y revert 63 False 1 True False
+stage 2 directly affected source lines 1
+2 396 a.Y alone 63 False 1 False True
+2 396 a.Y revert 64 True -1 True False
