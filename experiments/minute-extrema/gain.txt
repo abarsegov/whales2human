@@ -1,0 +1,54 @@
+metrics absolute median p90 maximum m, share within 3 m
+199c all 229 10.615614 14.867402 24.838353 0.122271
+training 145 min max m 40.007655 1833.252218
+calibration raw 1.0000000000 0.0000000000
+calibration bias 1.0000000000 4.8835601068
+calibration origin 0.9978353312 0.0000000000
+calibration affine 0.9817459338 21.5180827686
+calibration omit1 0.9828599379 19.7242516072
+calibration omit2 0.9832869277 19.9171892298
+calibration omit3 0.9776807442 27.0870691901
+focus n need 9 5
+depth span 1567.765891 1743.451733 extrapolated 0 abs mismatch s median max 0.088875 0.208500
+raw 15.060306 16.984897 19.484294 0.000000
+bias 19.943866 21.868457 24.367854 0.000000
+origin 11.391628 13.246711 15.710298 0.000000
+affine 5.641417 6.979869 9.177293 0.222222
+omit1 5.735598 7.109822 9.325674 0.222222
+omit2 6.652198 8.040132 10.263048 0.111111
+omit3 4.320724 5.568186 7.658818 0.444444
+displaced n and median errors 9 64.148639 5.641417 56.456209 passes False
+later n need 56 25
+depth span 54.547026 1719.388017 extrapolated 0 abs mismatch s median max 0.181046 0.996750
+raw 9.617720 14.101606 17.513691 0.214286
+bias 7.497142 15.051802 22.397251 0.125000
+origin 9.517550 15.191928 16.513895 0.178571
+affine 4.695621 7.928288 19.039098 0.285714
+omit1 5.063186 8.627576 17.306032 0.267857
+omit2 4.525095 8.177233 17.522261 0.321429
+omit3 4.425368 8.028211 24.386340 0.357143
+displaced n and median errors 56 93.595655 4.695621 90.184442 passes False
+wrong tag 199b n 190
+wrong tag raw 0.486229 1.283636 2.844137 1.000000
+wrong tag affine 8.894682 14.278105 21.160265 0.205263
+ranges 301 all times complete times depth rows 1454 1454 1454
+range raw outside 0 1 3 m max m 520 493 447 19.543173
+range bias outside 0 1 3 m max m 577 560 544 24.426733
+range origin outside 0 1 3 m max m 443 431 387 15.747117
+range affine outside 0 1 3 m max m 332 279 196 9.050144
+ranges 320 all times complete times depth rows 6699 6699 6699
+range raw outside 0 1 3 m max m 1053 943 760 19.859909
+range bias outside 0 1 3 m max m 1352 1224 956 24.743469
+range origin outside 0 1 3 m max m 994 876 651 16.055778
+range affine outside 0 1 3 m max m 702 599 399 18.167478
+orders raw 1 neither short long both 9 0 0 0
+orders raw 3 neither short long both 9 0 0 0
+period raw 301 grid bound m 71.237664 79.727921 context -
+period raw 304 grid bound m 94.808082 54.402604 middle half test True
+period raw 307 grid bound m 0.000000 10.951479 context -
+orders affine 1 neither short long both 9 0 0 0
+orders affine 3 neither short long both 7 0 0 2
+period affine 301 grid bound m 71.237664 78.163038 context -
+period affine 304 grid bound m 94.808082 53.300010 middle half test True
+period affine 307 grid bound m 0.000000 10.642046 context -
+tick focus later, range focus later, all False False False False False
