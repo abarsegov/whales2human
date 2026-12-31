@@ -1,0 +1,22 @@
+original brackets, disjoint, distinct flank samples, lost short and centered 277 201 797 2 37
+fixed results matched
+all four, cone, original link, single middle, by q, by mirror
+short counts 199 199 132 28 24 2
+short percent 99.2560 99.2560 71.9748 24.2571 12.1528 0.7155
+centered counts 178 174 102 66 64 0
+centered percent 91.0096 88.2571 48.3603 32.0846 31.2248 0.0000
+of 76 additions still complete, original weighted share % 45 45.2215
+changes in percentage points q, mirror, q minus mirror
+all 19.0720 -0.7155 19.7875
+384 18.2981 -1.6098 19.9079
+705 21.8791 0.0000 21.8791
+without 20191028 18.5915 -0.8049 19.3964
+without 20191030 17.1211 -0.2841 17.4052
+without 20191031 19.6450 -0.5208 20.1658
+without 20191101 18.4699 -0.8049 19.2748
+without 20191102 20.3152 -0.8049 21.1201
+without 20191103 21.4560 -0.8049 22.2610
+without 20191104 17.5498 -0.8049 18.3547
+without 20191105 19.7596 -0.8049 20.5645
+without 20191106 18.7403 -0.8049 19.5452
+joint gate True
