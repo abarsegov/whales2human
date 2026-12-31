@@ -150,7 +150,13 @@ def verify(panel,published):
             m,pred,zero,added,gain,bound,weighted,lo,hi,largest,omit = numbers
             expected = forecast(summary,k)
             assert abs(direction(hunts_k)-m)<=EPS+1e-9
-            assert abs(expected-pred)<=EPS+1e-9
+            assert float(f'{direction(hunts_k):.4f}')==m
+            reported = mean(published[label,k2][0][0] for k2 in SELECT if k2[:3]!=k[:3])
+            failure = abs(expected-pred)>EPS+1e-9
+            print('display',label,k,'raw %.10f training means %.10f printed %.4f'%(expected,reported,pred),
+                  'absolute difference %.10f'%abs(expected-pred),'first rule failed',failure)
+            assert abs(expected-reported)<=EPS+1e-9 and abs(reported-pred)<=EPS+1e-9
+            assert float(f'{reported:.4f}')==pred
             diffs = {}
             total = sum(n for n,_ in hunts_k.values())
             for h,(n,value) in hunts_k.items():
