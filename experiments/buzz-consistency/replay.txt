@@ -1,0 +1,2 @@
+observed 2139 rows 931 positive 22 directions 7 groups P R J C G 0.2488467321 0.1583425174 0.1588447865 0.1588689282 0.1584290594
+199 gains, 596 cells, 376 rotatable, none reach observed, changed fraction 0.2585860579
