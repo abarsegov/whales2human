@@ -1,0 +1,21 @@
+S19A scored 454 different 12 total 0.0036361826
+day 061 prefix sizes [(3, 7), (4, 1)] overlap observed full with-next 7 7 8
+labels [(('more', 'joiner'), 1), (('more', 'opener'), 7)] opener same as latest 0
+day 078 prefix sizes [(3, 3), (4, 1)] overlap observed full with-next 2 2 3
+labels [(('more', 'joiner'), 1), (('more', 'new'), 1), (('more', 'opener'), 2)] opener same as latest 0
+exclusive nonpair 12 0.0036361826
+exclusive other outcome 0 0.0000000000
+exclusive class overlap 0 0.0000000000
+exclusive other strict exclusion 0 0.0000000000
+exclusive survive 0 0.0000000000
+two prefix, then also pair outcome 0.0000000000 0.0000000000
+retained group and direction counts 0 0
+S04 scored 74 different 3 total -0.0134964440
+day 140 prefix sizes [(3, 3)] overlap observed full with-next 3 3 3
+exclusive nonpair 0 0.0000000000
+exclusive other outcome 0 0.0000000000
+exclusive class overlap 3 -0.0134964440
+exclusive other strict exclusion 0 0.0000000000
+exclusive survive 0 0.0000000000
+retained group and direction counts 0 0
+FL148 replay, overlap and fixed weight checks passed
