@@ -1,0 +1,25 @@
+a15 verified mono 60 kHz PCM16 frames 10143647 marks 8
+b19 verified mono 60 kHz PCM16 frames 13445304 marks 7
+a15 1 native within own 3 projected within own search 1 native within projected search 1 projected within native search 3 native strictly stronger False edge explains False
+a15 2 native within own 3 projected within own search 0 native within projected search 0 projected within native search 3 native strictly stronger False edge explains False
+a15 3 native within own 3 projected within own search 0 native within projected search 0 projected within native search 3 native strictly stronger False edge explains False
+a15 4 native within own 3 projected within own search 0 native within projected search 0 projected within native search 3 native strictly stronger False edge explains False
+a15 5 native within own 3 projected within own search 0 native within projected search 0 projected within native search 3 native strictly stronger False edge explains False
+a15 6 native within own 3 projected within own search -1 native within projected search -1 projected within native search 3 native strictly stronger False edge explains False
+a15 7 native within own 3 projected within own search -1 native within projected search -1 projected within native search 3 native strictly stronger False edge explains False
+a15 boundary explanations 0 of 0
+a15 common translation -119 119 nearest 0
+b19 1 native within own 5 projected within own search 120 native within projected search 132 projected within native search -7 native strictly stronger True edge explains True
+b19 2 native within own 5 projected within own search 120 native within projected search 133 projected within native search -8 native strictly stronger True edge explains True
+b19 3 native within own 6 projected within own search 120 native within projected search 134 projected within native search -8 native strictly stronger True edge explains True
+b19 4 native within own 6 projected within own search 120 native within projected search 134 projected within native search -8 native strictly stronger True edge explains True
+b19 5 native within own 6 projected within own search 120 native within projected search 134 projected within native search -8 native strictly stronger True edge explains True
+b19 6 native within own 6 projected within own search 120 native within projected search 135 projected within native search -9 native strictly stronger True edge explains True
+b19 7 native within own 6 projected within own search 120 native within projected search 135 projected within native search -9 native strictly stronger True edge explains True
+b19 boundary explanations 7 of 7
+b19 common translation 15 252 nearest 15
+bidirectional lag 71330 71559 inclusive, count 230
+fixed lag from a15 71425 compatible True
+fixed lag from b19 71449 compatible True
+native peak lags 71444 71445 71446 71446 71446 71447 71447 span 3 fits 31 positions True
+FL112 offsets, exhaustive maximizers, inequalities and edge checks agree
