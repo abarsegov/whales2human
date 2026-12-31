@@ -1,0 +1,33 @@
+histories V F common 174 86 41 41
+max_abs_probability_difference 1.17e-09
+original gain 0.007739863
+unique marks 138 mismatches 13
+1 current changeable, old mismatch, dates 0 0 0
+1 previous changeable, old mismatch, dates 0 0 0
+1 both changeable, old mismatch, dates 0 0 0
+2 current changeable, old mismatch, dates 1 0 1
+2 previous changeable, old mismatch, dates 0 0 0
+2 both changeable, old mismatch, dates 2 0 2
+single -2 [('any-flip', 0), ('flips', 0), ('retained', 138)]
+gain min max, linked min max 0.007703320 0.007756782 0.007467416 0.007520867
+single -1 [('any-flip', 0), ('flips', 0), ('retained', 138)]
+gain min max, linked min max 0.007692784 0.007756301 0.007457659 0.007520801
+single 1 [('any-flip', 0), ('flips', 0), ('retained', 138)]
+gain min max, linked min max 0.007691460 0.007779906 0.007456319 0.007526769
+single 2 [('any-flip', 1), ('flips', 1), ('retained', 138)]
+gain min max, linked min max -0.008984636 0.007809444 -0.008989613 0.007547283
+joint -2 [('any-flip', 0), ('flips', 0), ('retained', 1)]
+gain min max, linked min max 0.007749012 0.007749012 0.007511755 0.007511755
+joint -1 [('any-flip', 0), ('flips', 0), ('retained', 1)]
+gain min max, linked min max 0.007750927 0.007750927 0.007512396 0.007512396
+joint 1 [('any-flip', 0), ('flips', 0), ('retained', 1)]
+gain min max, linked min max 0.007742444 0.007742444 0.007500722 0.007500722
+joint 2 [('any-flip', 0), ('flips', 0), ('retained', 1)]
+gain min max, linked min max 0.007748082 0.007748082 0.007505981 0.007505981
+extreme single 2 bits 0 primary linked 0.007809444 0.007547283
+max_abs_probability_difference 1.17e-09
+replayed gain 0.007809444
+extreme single 2 bits 1 primary linked -0.008984636 -0.008989613
+max_abs_probability_difference 1.14e-09
+replayed gain -0.008984636
+interval, min and max deletion, linked dropped -0.025223896 0.000186489 -0.012467511 0.006783678 -0.011941338
