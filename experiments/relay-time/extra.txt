@@ -1,0 +1,24 @@
+issues resolved representatives witnessed raw and representative 937 718 631 599 530
+nominal emission, two, three, transit 185 312 370 428 pass order 160 extra 58 pass previous 102
+stress emission, two, three, transit 77 312 370 271 pass order 160 extra 12 pass previous 148
+six-pick fits verified, 31 raw forecast hits
+newest A hits 4
+both [('no pair', 4)]
+individual A 1 [('incompatible', 1)]
+individual B 3 [('no pair', 3)]
+individual C 2 [('no pair', 2)]
+individual E 1 [('no pair', 1)]
+individual F 1 [('no pair', 1)]
+control eligible 4 observed 0
+displaced counts including unresolved 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 max 0
+all insertion checks pass, primary False
+all nominal representatives 100
+both [('incompatible', 4), ('no pair', 95), ('witness', 1)]
+individual A 32 [('incompatible', 5), ('no pair', 21), ('witness', 6)]
+individual B 60 [('no pair', 53), ('witness', 7)]
+individual C 31 [('no pair', 31)]
+individual E 20 [('incompatible', 1), ('no pair', 17), ('witness', 2)]
+individual F 57 [('incompatible', 4), ('no pair', 36), ('witness', 17)]
+control eligible 100 observed 1
+displaced counts including unresolved 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 max 0
+forward witnesses checked and four candidate lists independently scanned
