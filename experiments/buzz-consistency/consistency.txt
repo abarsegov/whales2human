@@ -1,0 +1,23 @@
+observed 2139 rows 931 positive 22 directions 7 groups P R J C G 0.2488467321 0.1583425174 0.1588447865 0.1588689282 0.1584290594
+199 gains, 596 cells, 376 rotatable, none reach observed, changed fraction 0.2585860579
+physical keys, repeated, their entries 1956 183 366
+fixed predecessor 1275 1412
+fixed older 1139 1260
+fixed target 922 1029
+fixed recent 1029 1158
+fixed inactive 604 701
+fixed union 1812 1990
+unforced keys, entries 144 149
+metric min mean max, number of zero rows across draws
+changed 524 553.11558 578 0
+conflicting keys 31 40.49749 50 0
+entries on conflicting keys 62 80.99497 100 0
+predecessor same direction 236 249.53769 265 0
+predecessor 238 252.03518 266 0
+older 258 278.82412 304 0
+target 236 257.95980 278 0
+recent 259 284.43216 304 0
+inactive 81 96.80905 114 0
+forced mismatch 468 492.60302 515 0
+minimum edits 469 493.83920 516 0
+actual tags consistent, all edit minima agree with direct enumeration
