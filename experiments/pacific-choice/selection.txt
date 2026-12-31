@@ -1,0 +1,19 @@
+test panel n dates order-v-P order-v-blind
+train all
+full 559 34 +0.018714479 +0.019109431
+retained 481 21 +0.009434918 +0.009981848
+earliest 312 21 -0.001222506 -0.000973598
+P min uniform max first last -0.029522019 +0.001300935 +0.034779339 -0.001222506 +0.001045941 robust False
+flexible dates 19 joint sets 42152636897984288377649982351605760
+blind min uniform max first last -0.028824365 +0.001702611 +0.034908645 -0.000973598 +0.001596958 robust False
+train disjoint
+full 559 34 +0.014079648 +0.015050713
+retained 481 21 +0.007046869 +0.008629663
+earliest 312 21 +0.001001077 +0.001040840
+P min uniform max first last -0.008725291 +0.002825896 +0.015419579 +0.001001077 +0.003760141 robust False
+flexible dates 19 joint sets 42152636897984288377649982351605760
+blind min uniform max first last -0.006921562 +0.003654799 +0.015209064 +0.001040840 +0.005327053 robust False
+dates loss forward +0.009279561 +0.009127583 other order +0.007032779 +0.006421050 dominant True
+triples loss forward +0.010657424 +0.010955446 other order +0.006045792 +0.007588823 dominant True
+fit loss forward -0.002223583 -0.002014438 other order +0.004634831 +0.004058719 dominant False
+endpoints, greedy counts, exact forward and reverse recursions, small subsets checked
