@@ -1,0 +1,22 @@
+S19A, six S06 records, deployments, source and manifest checks passed
+sw061b core 53 probes 1169 nominal 35 9
+feasible schedules 86 nominal +8.97935834 best +8.56155737
+witness -1.0 source lines 444/458 665/691
+sw078a core 37 probes 817 nominal 19 15
+feasible schedules 7 nominal -2.43721640 best -2.81783235
+witness -0.9281417000011061 source lines 1301/1416
+sw085a core 166 probes 3781 nominal 99 56
+relaxed lower -3.36846104 feasible upper -2.49188585
+witness -0.04542499999998029 source lines 1537/1901 1586/1778 1599/1551 1639/1580 1642/1703 1806/1724 1833/1562 1946/1923
+sw090a core 33 probes 737 nominal 14 13
+feasible schedules 304 nominal -1.75979512 best -4.36090317
+witness 0.9956750000000057 source lines 2012/1993 2124/2046
+sw119a core 8 probes 179 nominal 3 2
+feasible schedules 1 nominal +4.21636504 best +4.19734412
+witness 0.17360000000030595 source lines 3557/3533
+sw119b core 10 probes 223 nominal 7 1
+feasible schedules 1 nominal +1.82144982 best +1.82144982
+witness -0.0635915999999952 source lines 3655/3628
+tags 6 minimum bracket +0.20475156 to +0.38006660 positive
+tags 5 minimum bracket -1.88444990 to -1.66530610 reversal
+nominal pools, smaller nominal minima, forward recursion and feasible witnesses verified
