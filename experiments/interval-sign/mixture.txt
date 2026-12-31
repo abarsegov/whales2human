@@ -1,0 +1,41 @@
+parent issued 128 scored 111 dates 10 within-row <600 ms 61 unresolved 54
+cross-row changes 0 from cap 0 earlier open row 0 new linked 0 new disputed 0
+across <600 ms 61 tied role-1 rows 0 within 1 ms of other or unknown 4 linked 7 disputed 0
+resolved, witness, not witnessed 57 52 2
+20 pinned sheets, scoring clips, calls, disputed, truncated, removed marks 17 399 9 0 0
+screen True 140 represented clips 4 states [('capped', 5), ('crossing_change', 0), ('endpoint_disputed', 0), ('issue_disputed', 0), ('issued', 12), ('marked', 6), ('prefix_copy', 0), ('scored', 11), ('unbracketed', 1), ('unresolved', 8)]
+screen True 143 represented clips 1 states [('capped', 1), ('crossing_change', 0), ('endpoint_disputed', 0), ('issue_disputed', 0), ('issued', 1), ('prefix_copy', 0), ('scored', 1), ('unresolved', 0)]
+resolved, witness, not witnessed 4 7 1
+columns ms equal, prior, reversed, zero, D-S, min and max common weight
+training roster 111
+S01 witnessed/of/dates 52 54 10 gains -1.23429414 -1.29755072 +1.25605854 -1.29532784 +1.75838038 -1.32317126 +1.44170719
+full bounds equal then prior -5.87378713 +3.35698210 -5.93538007 +3.29538916
+May 20 witnessed/of/dates 7 8 1 gains -26.76528773 -30.28698068 -37.01105020 -26.71213377 -24.79595958 -39.70196321 +2.69091301
+full bounds equal then prior -98.41962676 +51.58037324 -101.50110809 +48.49889191
+omit sw140a_Coda_15 witnessed/of/dates 7 7 1 gains -26.76528773 -30.28698068 -37.01105020 -26.71213377 -24.79595958 -39.70196321 +2.69091301
+full bounds equal then prior -26.76528773 -26.76528773 -30.28698068 -30.28698068
+omit sw140b_Coda_11 witnessed/of/dates 6 7 1 gains -33.46864767 -37.07405174 -49.06610454 -33.02281311 -32.10958579 -46.31895708 -2.74714746
+full bounds equal then prior -114.40169800 +57.02687342 -117.49204435 +53.93652708
+omit sw140b_Coda_13 witnessed/of/dates 7 8 1 gains -26.76528773 -30.28698068 -37.01105020 -26.71213377 -24.79595958 -39.70196321 +2.69091301
+full bounds equal then prior -98.41962676 +51.58037324 -101.50110809 +48.49889191
+omit sw140b_Coda_25 witnessed/of/dates 1 2 1 gains +13.45487191 +10.43544569 +35.31927583 +11.15194228 +19.08579770 +0.00000000 +35.31927583
+full bounds equal then prior -293.27256405 +306.72743595 -294.78227716 +305.21772284
+omit sw143a_Coda_7 witnessed/of/dates 7 8 1 gains -26.76528773 -30.28698068 -37.01105020 -26.71213377 -24.79595958 -39.70196321 +2.69091301
+full bounds equal then prior -98.41962676 +51.58037324 -101.50110809 +48.49889191
+May 20 reversal clip, incumbent and entrant Excel rows ('sw140b_Coda_25', 13, 14) witness True D-S individual and after deletion ms -182.79766224 1.12325197
+training roster 52
+S01 witnessed/of/dates 28 28 9 gains -3.46876502 -3.70425867 -4.07189634 -3.51555537 -1.11495710 -4.00479251 -0.28320266
+full bounds equal then prior -3.46876502 -3.46876502 -3.70425867 -3.70425867
+May 20 witnessed/of/dates 7 8 1 gains -22.89771731 -24.15950034 -36.24892824 -22.25884939 -21.52437564 -37.36942643 +1.12049820
+full bounds equal then prior -95.03550265 +54.96449735 -96.13956280 +53.86043720
+omit sw140a_Coda_15 witnessed/of/dates 7 7 1 gains -22.89771731 -24.15950034 -36.24892824 -22.25884939 -21.52437564 -37.36942643 +1.12049820
+full bounds equal then prior -22.89771731 -22.89771731 -24.15950034 -24.15950034
+omit sw140b_Coda_11 witnessed/of/dates 6 7 1 gains -27.89835174 -29.28070550 -45.00528792 -27.05026326 -26.73884372 -43.59766417 -1.40762375
+full bounds equal then prior -109.62715864 +61.80141279 -110.81203329 +60.61653814
+omit sw140b_Coda_13 witnessed/of/dates 7 8 1 gains -22.89771731 -24.15950034 -36.24892824 -22.25884939 -21.52437564 -37.36942643 +1.12049820
+full bounds equal then prior -95.03550265 +54.96449735 -96.13956280 +53.86043720
+omit sw140b_Coda_25 witnessed/of/dates 1 2 1 gains +7.10608928 +6.56773062 +16.28922989 +6.48963383 +9.76243285 +0.00000000 +16.28922989
+full bounds equal then prior -296.44695536 +303.55304464 -296.71613469 +303.28386531
+omit sw143a_Coda_7 witnessed/of/dates 7 8 1 gains -22.89771731 -24.15950034 -36.24892824 -22.25884939 -21.52437564 -37.36942643 +1.12049820
+full bounds equal then prior -95.03550265 +54.96449735 -96.13956280 +53.86043720
+individual replays and mixture identities passed
