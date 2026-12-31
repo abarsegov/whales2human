@@ -1,0 +1,9 @@
+packet 1 physical us [27.066988349, 27.066988350] with bias [21.716988349, 21.716988350] slack us > 0.033567
+packet 2 physical us [19.464074986, 19.464074987] with bias [14.114074986, 14.114074987] slack us > 0.031707
+206869 signed time residual ms [-3.9999900377, -3.9999900376]
+212190 signed time residual ms [3.9999900376, 3.9999900377]
+contrast us [7.602913363, 7.602913364] common clock s [1.474217236330, 1.474217236331]
+mean-to-mean vector change mm [0.999950000, 0.999950001]
+max upper length m / tilt / phone / midpoint speeds 0.049974840 0.181051296 14.999000001 9.999000001
+minimum depth m lower 240.005456016
+all six knots and five segments pass
