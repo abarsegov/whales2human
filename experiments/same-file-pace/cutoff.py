@@ -14,7 +14,7 @@ from compare import report
 
 def integrity():
     detect = git('experiments/pace-hours-canada/rock250.py','2b24e6049099bf7e1b123fcc4e7d3a74410ec46e')
-    export = git('experiments/pace-hours-canada/score.py','f5b473c032705d0298e1c0e4404f7141b755866a4')
+    export = git('experiments/pace-hours-canada/score.py','f5b473c032705d0298e1c0e440f7141b755866a4')
     assert b'FS=250000' in detect and b't[c[0]],t[c[-1]]' in detect and b'q*125/FS' in detect
     assert b'f"{r[1]:.1f}"' in export
 
