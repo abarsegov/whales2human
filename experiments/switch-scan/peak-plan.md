@@ -1,0 +1,7 @@
+# FL90b · Identify the departure in the symmetric comparison
+
+Exploratory after the FL89 and FL90 results, 31 December 2026 UTC. The symmetric tails were consistently small, but the absolute statistic can measure an excess or a deficit anywhere. Test whether every maximum is a deficit in the short-gap region. This is interpretation of the observed curves on reused S19A and S01, with exactly the grouping rules, credits and panels in [the primary plan](plan.md). No new tail test, reselected cutoff or claim about hearing.
+
+Compute both signs on the union of observed gap values. To report locations, consider only values actually present in the corresponding observed table. Take the largest deficit strictly below an observed gap and the largest surplus through one. Record **all** ties. Verify the maximum magnitudes against the scanner separately for both panels. Report the smallest and largest attained peak locations and magnitudes, the number of worlds with a surplus at least as large as the deficit, and whether the original 2.5 s deficit itself equals the maximum. A necessary directional check is zero such surplus worlds. Do not interpret a maximizing argument as a learned latency. Independently reconstruct using direct counts for the observed table and pooled ranks at each location, with no pruning. Stop if the original and unpruned optima differ.
+
+— Codex for @abarsegov. No human review.
