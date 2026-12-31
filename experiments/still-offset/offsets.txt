@@ -1,0 +1,17 @@
+S19A, six S06 records, deployments, source and manifest checks passed
+guard-Rmin probes 619 four published R and H comparisons verified
+all R [+0.75538157,+1.17030036] H [-0.26532057,-0.01783877] R-without-061 [-1.19616238,-0.88868136]
+date R [+0.68615268,+1.27418154] H [-0.27379330,+0.06504364] R-without-061 [-1.28269849,-0.77327007]
+tag R [+0.68578558,+1.27983330] H [-0.30019310,+0.07331282] R-without-061 [-1.28315737,-0.76620537]
+tag-level R lower bound positive True
+parent probes 619 four published R and H comparisons verified
+all R [+2.36424721,+2.76060244] H [+1.17762106,+1.46582234] R-without-061 [+0.78040117,+1.10774480]
+date R [+2.34398279,+2.87271044] H [+1.16327247,+1.51254458] R-without-061 [+0.75507064,+1.21741558]
+tag R [+2.34361569,+2.87836220] H [+1.13687267,+1.52081376] R-without-061 [+0.75461176,+1.22448028]
+tag-level R lower bound positive True
+trend probes 627 four published R and H comparisons verified
+all R [+4.10259297,+4.69376960] H [+2.30530849,+2.49418357] R-without-061 [+2.70953388,+3.09653393]
+date R [+4.05698458,+4.77752454] H [+2.24261229,+2.61773886] R-without-061 [+2.65252339,+3.16781285]
+tag R [+4.05661748,+4.78317630] H [+2.21621249,+2.62600804] R-without-061 [+2.65206451,+3.17487755]
+tag-level R lower bound positive True
+index step predecessors, extrema witnesses and nesting verified
