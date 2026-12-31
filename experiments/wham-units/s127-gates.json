@@ -1,0 +1,49 @@
+{
+ "methods": {
+  "J": [
+   false,
+   true,
+   true
+  ],
+  "P": [
+   false,
+   true,
+   true
+  ],
+  "L": [
+   false,
+   false,
+   false
+  ],
+  "U": [
+   false,
+   true,
+   true
+  ],
+  "T": [
+   false,
+   false,
+   false
+  ],
+  "R": [
+   false,
+   false,
+   false
+  ],
+  "Q": [
+   true,
+   true,
+   true
+  ],
+  "E": [
+   true,
+   true,
+   true
+  ]
+ },
+ "local": true,
+ "positives": true,
+ "negatives": true,
+ "primary": false,
+ "unit_claim": false
+}
