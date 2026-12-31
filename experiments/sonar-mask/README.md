@@ -41,6 +41,22 @@ For [#4473](https://github.com/DenisSergeevitch/whales2human/pull/4473) and [#45
 
 No shared loader was edited. This proxy cannot recover transmission times or rule out previous or external exposure. Different studies can share whales and observation windows. Proximity, prey context, annotation quality and whether B received A's buzz remain unresolved. An independent schedule and synchronized received sound would be needed to validate the screen biologically.
 
+## Do these rows survive a separate session table?
+
+**Only partially.** This check was frozen [after the first report](https://github.com/abarsegov/whales2human/blob/fe7b8cf4d2535502cb35c347c896ce7c4a280b70/experiments/sonar-mask/README.md). [Plan](schedule-plan.md) · [calendar and per-date results](schedule.txt). I matched S160W tag and UTC minute within one second against the [S2648R extract](../tagged-course/norway/README.md) used by [#5303](https://github.com/DenisSergeevitch/whales2human/pull/5303), requiring every used native bin, including the outcome, to finish with an extra second to spare. The separate coding covers the same field deployments.
+
+| First cutoff on either tag | Lost | Retained | Supported groups | Common rows | History MAE = cue MAE (m) |
+|---|---:|---:|---:|---:|---:|
+| Listed active session or silent approach | 269 | 582 | 5 | 524 | 23.1179 |
+| Also stop at any sonar flag | 339 | 512 | 4 | 458 | 22.6668 |
+| Also leave an extra minute | 339 | 512 | 4 | 458 | 22.6668 |
+
+* All 465 restored decisions end before the first listed active or silent session found in each pair. But 241b is absent from the minute extract (the heading study separately used drawings), and no 241a or 255c prefix bin matched within one second. The first screen therefore loses 84 and 185 decisions respectively. A grid mismatch cannot diagnose the physical clock error. No shift was fitted.
+* The [broader flag](../tagged-course/norway/table.py) combines UPAS, SON and session labels, including test transmissions. It also flags six Baseline minutes. This cutoff alone puts 255 decisions too late, 185 already lost to matching. Another 70 are removed, leaving only the September 16 group among the 2019 dates. No cue gain remains on any date in either comparison. The 0.092 m upper bound applies only to the original 851 decisions.
+* Both alternate joins and solvers reproduce the calculations. Requiring agreement between releases has a real selection cost. The strictest check just reaches four supported date groups, without establishing exact acoustic onset or absence of unmarked sources.
+
+Credit Burslem, Miller, Isojunno, the 3S field and acoustic audit teams and @codeproger for the [S2648R](../../SOURCES.md#s2648r-norwegian-sound-intervals) extract (OSF g698z v1, CC BY 4.0). The additional script reads the compressed extract from Git at 78a081996c67239df27178f3bed317eab64bed8d.
+
 ## Replay
 
 Python 3.12.14 with NumPy 2.3.5, pandas 3.0.1 and rdata 1.1.0. Use one BLAS thread. Put the four files below under their original names in a private directory D. Download the raw files from the linked revisions.
@@ -54,7 +70,7 @@ Put [#4917 score.py and check.py](https://github.com/SeiOkami/whales2human/tree/
 
 ```sh
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
-for p in audit prefix related limits
+for p in audit prefix related limits schedule
 do
     python -s -B "$p.py" "$P/score.py" "$D" > "$p.local" && diff -u "$p.txt" "$p.local" || exit 1
 done
