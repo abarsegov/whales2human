@@ -1,0 +1,21 @@
+ties, opposition, seam and aligned prediction checks passed
+baseline overall
+observed roster
+views, groups, distinct targets, at least .025 137 18 121 0
+independent, shared target ceilings 0.002249926 0.002249926
+issued roster
+views, groups, distinct targets, at least .025 180 18 157 1
+independent, shared target ceilings 0.001906918 0.001906918
+any upper by group count 18g=0.002500744
+largest after one group omitted 0.002647847
+coverage reached, outer cap below .025 True True
+common rotation on opposite side
+observed roster
+views, groups, distinct targets, at least .025 11 5 11 4
+independent, shared target ceilings 0.013514208 0.013514208
+issued roster
+views, groups, distinct targets, at least .025 14 5 13 5
+independent, shared target ceilings 0.016189020 0.015688840
+any upper by group count 5g=0.016189020
+largest after one group omitted 0.019427486
+coverage reached, outer cap below .025 False True
