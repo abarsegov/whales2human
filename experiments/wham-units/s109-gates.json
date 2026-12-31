@@ -1,0 +1,41 @@
+{
+ "cells": [
+  {
+   "bank": 102,
+   "support": "all",
+   "controls": true,
+   "primary": false,
+   "contrast": false,
+   "steep": true
+  },
+  {
+   "bank": 102,
+   "support": "five",
+   "controls": true,
+   "primary": false,
+   "contrast": false,
+   "steep": true
+  },
+  {
+   "bank": 99,
+   "support": "all",
+   "controls": true,
+   "primary": false,
+   "contrast": false,
+   "steep": true
+  },
+  {
+   "bank": 99,
+   "support": "five",
+   "controls": true,
+   "primary": false,
+   "contrast": false,
+   "steep": true
+  }
+ ],
+ "controls": true,
+ "qualifies": false,
+ "increment": false,
+ "continuous_counterexample": true,
+ "population_cosine": 0.990402999082771
+}
