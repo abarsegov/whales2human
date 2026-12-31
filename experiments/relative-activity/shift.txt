@@ -1,0 +1,22 @@
+date 0 B issues 107 A per direction 40 39
+seconds -10 switched 7 full 0.0003568 -0.0011643
+common base test fit both cue-only -0.0005668 -0.0017675 -0.0007236 -0.0015800 -0.0018447
+change inputs fit panel sum -0.0010285 0.0000153 -0.0005078 -0.0015210
+test-only contributions changed unchanged -0.0010614 -0.0001393
+flip at fixed fit, cue flip, largest absolute fit component False False False
+seconds 10 switched 4 full 0.0003568 -0.0000446
+common base test fit both cue-only -0.0005668 -0.0012136 0.0008662 0.0003087 -0.0016456
+change inputs fit panel sum -0.0006022 0.0014776 -0.0012768 -0.0004013
+test-only contributions changed unchanged -0.0008303 0.0001834
+flip at fixed fit, cue flip, largest absolute fit component False False True
+date 1 B issues 165 A per direction 63 47
+seconds -10 switched 22 full 0.0047799 -0.0050048
+common base test fit both cue-only 0.0031102 0.0009244 -0.0063650 -0.0059623 0.0023046
+change inputs fit panel sum -0.0008915 -0.0081809 -0.0007122 -0.0097847
+test-only contributions changed unchanged -0.0024367 0.0002510
+flip at fixed fit, cue flip, largest absolute fit component False False True
+seconds 10 switched 16 full 0.0047799 -0.0005101
+common base test fit both cue-only 0.0031102 0.0030199 -0.0008181 -0.0006302 0.0033330
+change inputs fit panel sum 0.0000489 -0.0037892 -0.0015497 -0.0052900
+test-only contributions changed unchanged 0.0001271 -0.0002173
+flip at fixed fit, cue flip, largest absolute fit component False False True
