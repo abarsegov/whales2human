@@ -1,0 +1,21 @@
+full dates 5 tags 6 calls 32 prior pairs 102 matched 14 published 15811/23700 15479/23700
+designs 54729675 positive 21587715 zero 7507080 negative 25634880 gain min mean max -21/79 -83/5925 63/158
+nearest starts n 1 prior 0.665823..0.665823 tempo 0.665823..0.665823 gain 0.000000..0.000000 fixes 1.000000..1.000000 losses 1.000000..1.000000 mean sep s 3107.027307..3107.027307 max sep s 24070.363000..24070.363000
+equal selected pairs per tag gain 0 0
+omit 2015-03-02 0.000000 to 0.000000
+omit 2015-03-19 0.000000 to 0.000000
+omit 2015-03-26 0.000000 to 0.000000
+omit 2015-03-31 0.000000 to 0.000000
+omit 2015-04-10 0.000000 to 0.000000
+nearest ends n 1 prior 0.665823..0.665823 tempo 0.665823..0.665823 gain 0.000000..0.000000 fixes 1.000000..1.000000 losses 1.000000..1.000000 mean sep s 3107.035554..3107.035554 max sep s 24070.364637..24070.364637
+verified all credits, histogram, double factorial, expectation and nearest sets
+restricted dates 4 tags 4 calls 20 prior pairs 46 matched 8 published 91/148 239/444
+designs 25515 positive 5355 zero 7560 negative 12600 gain min mean max -23/74 -17/222 23/74
+nearest starts n 1 prior 0.560811..0.560811 tempo 0.500000..0.500000 gain -0.060811..-0.060811 fixes 0.000000..0.000000 losses 1.000000..1.000000 mean sep s 350.789913..350.789913 max sep s 1012.362500..1012.362500
+equal selected pairs per tag gain -1/20 -1/20
+omit 2015-03-02 -0.081081 to -0.081081
+omit 2015-03-19 -0.081081 to -0.081081
+omit 2015-03-26 0.000000 to 0.000000
+omit 2015-04-10 -0.081081 to -0.081081
+nearest ends n 1 prior 0.560811..0.560811 tempo 0.500000..0.500000 gain -0.060811..-0.060811 fixes 0.000000..0.000000 losses 1.000000..1.000000 mean sep s 350.886587..350.886587 max sep s 1012.215622..1012.215622
+verified all credits, histogram, double factorial, expectation and nearest sets
