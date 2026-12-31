@@ -1,0 +1,26 @@
+all 498 prefixes and all 52 reference keys and outcomes agree
+held dates 4 eligible 101 scored 99 unknown 2
+training dates 9 eligible 397 scored 384 A intercept -0.54637840 B intercept -0.55471226 join coefficient -0.45724747
+training rate 0.47916667 wearer joined 0.61375661 companion joined 0.34871795
+direct enumeration and three sets of analytic bounds agree for 8192 outcomes
+all held scored n 99 dates 4
+rate reference loss 0.25536096
+order reference loss 0.22515408
+A reference loss 0.22381844
+B reference loss 0.21481404
+ref A-B +0.00900440 to +0.00900440 pooled +0.00824662 to +0.00824662 order-B +0.01034004 to +0.01034004 rate-A +0.03154252 to +0.03154252
+paired n 52 dates 4
+rate reference loss 0.26013145
+order reference loss 0.20527115
+A reference loss 0.20820705
+B reference loss 0.19232457
+ref A-B +0.01588248 to +0.01588248 pooled +0.01128353 to +0.01128353 order-B +0.01294658 to +0.01294658 rate-A +0.05192440 to +0.05192440
+nominal A-B -0.01321944 to +0.02207409 pooled -0.00312831 to +0.01779424 order-B -0.05158508 to +0.02598605 rate-A -0.05015663 to +0.05822718
+listed A-B -0.02293849 to +0.02207409 pooled -0.01743538 to +0.01779424 order-B -0.06741166 to +0.03077388 rate-A -0.08025988 to +0.06002373
+strict A-B -0.01559487 to +0.02207409 pooled -0.00824462 to +0.01779424 order-B -0.05722335 to +0.02622771 rate-A -0.06016613 to +0.05822718
+date 078 2 ref +0.02824644 strict -0.06465680 to +0.02824644 without +0.00075910 to +0.02001663
+date 090 28 ref +0.01084698 strict -0.01488877 to +0.01871328 without -0.01583024 to +0.02319436
+date 091 15 ref +0.00693495 strict -0.00033545 to +0.00693495 without -0.02068135 to +0.02712047
+date 119 7 ref +0.01750153 strict +0.01750153 to +0.03440168 without -0.02662701 to +0.01796489
+primary gain threshold False negative correction True each deletion positive False
+stable transfer False gain impossible False extra clock over order False
