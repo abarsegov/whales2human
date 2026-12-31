@@ -1,0 +1,4 @@
+run count, min/max sizes of compatible sets 11 1 1
+full score and 11 omitted-run summaries jointly feasible
+pairs, issues, rises, B tags 61 53 14 3
+unsupported clock comparison
