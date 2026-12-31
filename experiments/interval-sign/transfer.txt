@@ -1,0 +1,24 @@
+S01 shift -30 mutual 0 case rows 0 of 222
+S01 shift 30 mutual 0 case rows 0 of 222
+S01 shift 0 mutual 3735 case rows 219 of 222
+all roster 111 both rows/block/roles/prefix/scored 108 108 108 108 108
+outcome of lookup [('missing link', 3), ('scored', 108)]
+any links S01 9 S19A among mapped pairs 9
+of transported sign/status/endpoint/within-row/sign and endpoint 108 108 108 108 108
+screened prefixes, transported, both agree 105 105 105
+original days 10 blocks 5
+transport days 10 blocks 5
+complete days 10 blocks 5
+screened_complete days 10 blocks 5
+full transport False
+unresolved roster 54 both rows/block/roles/prefix/scored 52 52 52 52 52
+outcome of lookup [('missing link', 2), ('scored', 52)]
+any links S01 3 S19A among mapped pairs 3
+of transported sign/status/endpoint/within-row/sign and endpoint 52 52 52 52 52
+screened prefixes, transported, both agree 50 50 50
+original days 10 blocks 5
+transport days 10 blocks 5
+complete days 10 blocks 5
+screened_complete days 10 blocks 5
+full transport False
+both linkage traversals, displaced checks and independent endpoints passed
