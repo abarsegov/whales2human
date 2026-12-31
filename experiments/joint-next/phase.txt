@@ -1,0 +1,36 @@
+14 registered days, 27 deployments, 7 blocks, traversal agrees
+clicks rows 3933 sha256 58f7b080d641f9a0a306d9b752661a390af46ddd032c0a27537c158d257a0071
+both rows 3960 sha256 8351d107d0d365ebe27d778b8a428c37c540effe7d870628b4e52e71407d9de4
+row repairs multi-bout rows 845 bouts 37
+valid late marks removed 59
+hold  omit 103 train days 12 scored 454 order coefficient -0.61730328
+verified 20 worksheets, 17 scoring clips, rows 399 disputed wearer credits 9
+independent prefix census, histories and next keys agree
+verified 20 worksheets, 17 scoring clips, rows 399 disputed wearer credits 9
+difference rate order
+140 60 clips 8 informative 6 observed +0.01252760 mixture +0.00791624 within +0.00461136
+phase range -0.02973948 to +0.07592822 reaching actual 1810350 of 3665200
+omit one clip within -0.00611608 to +0.01077102
+143 14 clips 3 informative 1 observed +0.08933194 mixture +0.09499271 within -0.00566077
+phase range +0.08933194 to +0.13461810 reaching actual 64 of 64
+one deletion can leave no informative clips
+equal dates observed +0.05092977 mixture +0.05145448 within -0.00052471
+within-clip consistency False
+difference A B
+140 60 clips 8 informative 8 observed -0.00140491 mixture -0.00159434 within +0.00018943
+143 14 clips 3 informative 1 observed +0.03220123 mixture +0.03326419 within -0.00106297
+equal dates observed +0.01539816 mixture +0.01583493 within -0.00043677
+difference order B
+140 60 clips 8 informative 8 observed -0.00490990 mixture -0.02240178 within +0.01749188
+143 14 clips 3 informative 1 observed +0.02985830 mixture +0.03475373 within -0.00489543
+equal dates observed +0.01247420 mixture +0.00617597 within +0.00629822
+disjoint windows 32 scored 31
+difference rate order
+140 24 clips 8 informative 3 observed +0.00168153 mixture -0.02033257 within +0.02201410
+phase range -0.05115232 to +0.02809846 reaching actual 1152 of 3456
+omit one clip within +0.00587043 to +0.03522257
+143 7 clips 3 informative 1 observed +0.04344240 mixture +0.06608548 within -0.02264308
+phase range +0.04344240 to +0.13401472 reaching actual 8 of 8
+one deletion can leave no informative clips
+equal dates observed +0.02256197 mixture +0.02287645 within -0.00031449
+within-clip consistency False
