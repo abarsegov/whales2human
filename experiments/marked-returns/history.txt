@@ -1,0 +1,84 @@
+cleanup {'removed marks': 15, 'rows kept': 2391, 'clicks kept': 13393, 'after tag cutoff': 59, 'known faults': 3}
+forward keys ff448825d7f8a1becfbc53b8f15a1e0e86cfb145fd70f72e6dc5366585770bbb
+decisions scored targets unresolved losses 1256 598 397 658 0.5312650282 0.5328599368
+common scored keys 596
+policy cutoffs issued scored unresolved distinct gains all first common
+history omit omit 2290 1256 598 658 397 -0.0015949086 -0.0009843249 0.0031470149
+delta lost gained features moved-target new-score lost-score 0 0 0 0 0 0
+history omit six 2290 1254 596 658 397 -0.0030460755 -0.0017294607 -0.0030460755
+delta lost gained features moved-target new-score lost-score 2 0 7 1 0 0
+detail omit six lost 3513 2 3516 -
+detail omit six lost 3515 2 3516 -
+detail omit six target 3512 2 3516 3514
+history omit five 2291 1256 598 658 399 -0.0022502886 -0.0018456160 -0.0030460755
+delta lost gained features moved-target new-score lost-score 1 1 8 1 0 0
+detail omit five lost 3513 2 3516 -
+detail omit five new 3514 1 - 3515
+detail omit five target 3512 2 3516 3514
+history listed omit 2290 1250 599 651 398 -0.0016020928 -0.0010530399 0.0031470149
+delta lost gained features moved-target new-score lost-score 6 0 0 0 1 0
+detail listed omit lost 54 2 0 -
+detail listed omit lost 55 2 0 -
+detail listed omit lost 130 2 0 -
+detail listed omit lost 131 2 0 -
+detail listed omit lost 132 2 0 -
+detail listed omit lost 133 2 0 -
+detail listed omit target 128 2 0 129
+history listed six 2290 1248 597 651 398 -0.0030216714 -0.0016594008 -0.0030460755
+delta lost gained features moved-target new-score lost-score 8 0 7 1 1 0
+detail listed six lost 54 2 0 -
+detail listed six lost 55 2 0 -
+detail listed six lost 130 2 0 -
+detail listed six lost 131 2 0 -
+detail listed six lost 132 2 0 -
+detail listed six lost 133 2 0 -
+detail listed six lost 3513 2 3516 -
+detail listed six lost 3515 2 3516 -
+detail listed six target 128 2 0 129
+detail listed six target 3512 2 3516 3514
+history listed five 2291 1250 599 651 400 -0.0022457454 -0.0018314441 -0.0030460755
+delta lost gained features moved-target new-score lost-score 7 1 8 1 1 0
+detail listed five lost 54 2 0 -
+detail listed five lost 55 2 0 -
+detail listed five lost 130 2 0 -
+detail listed five lost 131 2 0 -
+detail listed five lost 132 2 0 -
+detail listed five lost 133 2 0 -
+detail listed five lost 3513 2 3516 -
+detail listed five new 3514 1 - 3515
+detail listed five target 128 2 0 129
+detail listed five target 3512 2 3516 3514
+history add omit 2290 1250 599 651 398 -0.0016020928 -0.0010530399 0.0031470149
+delta lost gained features moved-target new-score lost-score 6 0 0 0 1 0
+detail add omit lost 54 2 0 -
+detail add omit lost 55 2 0 -
+detail add omit lost 130 2 0 -
+detail add omit lost 131 2 0 -
+detail add omit lost 132 2 0 -
+detail add omit lost 133 2 0 -
+detail add omit target 128 2 0 129
+history add six 2290 1248 597 651 398 -0.0030216714 -0.0016594008 -0.0030460755
+delta lost gained features moved-target new-score lost-score 8 0 7 1 1 0
+detail add six lost 54 2 0 -
+detail add six lost 55 2 0 -
+detail add six lost 130 2 0 -
+detail add six lost 131 2 0 -
+detail add six lost 132 2 0 -
+detail add six lost 133 2 0 -
+detail add six lost 3513 2 3516 -
+detail add six lost 3515 2 3516 -
+detail add six target 128 2 0 129
+detail add six target 3512 2 3516 3514
+history add five 2291 1250 599 651 400 -0.0022457454 -0.0018314441 -0.0030460755
+delta lost gained features moved-target new-score lost-score 7 1 8 1 1 0
+detail add five lost 54 2 0 -
+detail add five lost 55 2 0 -
+detail add five lost 130 2 0 -
+detail add five lost 131 2 0 -
+detail add five lost 132 2 0 -
+detail add five lost 133 2 0 -
+detail add five lost 3513 2 3516 -
+detail add five new 3514 1 - 3515
+detail add five target 128 2 0 129
+detail add five target 3512 2 3516 3514
+all cutoff, earliest-target, independent fold and source checks passed
