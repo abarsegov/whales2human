@@ -34,7 +34,7 @@ def inputs(path):
         sys.modules[name] = m
         exec(compile(src, name+".py", "exec"), vars(m))
         return m
-    reader = load("read_tags", read.split("def traces(")[0].replace("import pymupdf", ""))
+    reader = load("read_tags", read.replace("import pymupdf", ""))
     parent = load("forecast", fore)
     assert tuple(k[:3] for k in reader.MAIN) == GROUPS
     with redirect_stdout(io.StringIO()):
