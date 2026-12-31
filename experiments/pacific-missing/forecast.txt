@@ -1,0 +1,7 @@
+verified input tables 31, pairs 430 attempts 1720
+attrition [('history', 1514), ('scored', 137), ('separation', 26), ('target', 43)]
+directed, pair-cut, group counts scored 137 88 18 issued 180 90 18
+observed MAE own projected rotation older 0.245313437 0.246714956 0.246429379 0.246523332
+opposite gain over rotation 0.001739735
+independent ridge maximum wrapped difference below 1e-7 True
+unsupported views and distinct targets 43 36
