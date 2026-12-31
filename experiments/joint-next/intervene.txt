@@ -1,0 +1,48 @@
+14 registered days, 27 deployments, 7 blocks, traversal agrees
+clicks rows 3933 sha256 58f7b080d641f9a0a306d9b752661a390af46ddd032c0a27537c158d257a0071
+both rows 3960 sha256 8351d107d0d365ebe27d778b8a428c37c540effe7d870628b4e52e71407d9de4
+row repairs multi-bout rows 845 bouts 37
+valid late marks removed 59
+hold  omit 103 train days 12 scored 454 order coefficient -0.61730328
+verified 20 worksheets, 17 scoring clips, rows 399 disputed wearer credits 9
+independent prefix census, histories and next keys agree
+verified 20 worksheets, 17 scoring clips, rows 399 disputed wearer credits 9
+May 20 issued and scored on A15 and A16 (4, 4) (4, 4)
+reference A-B -0.00140491 0.03220123
+reference rate-order 0.01252760 0.08933194
+main parent (34, 3, 46) inside A span 6
+link candidates 1 early/relevant/issues/expanded 0 0 0 0
+A-B May20 -0.00140491 -0.00140491 both +0.01539816 +0.01539816 May20 expanded -0.00140491 -0.00140491
+rate-order May20 +0.01252760 +0.01252760 both +0.05092977 +0.05092977 May20 expanded +0.01252760 +0.01252760
+wide candidates 1 early/relevant/issues/expanded 0 0 0 0
+A-B May20 -0.00140491 -0.00140491 both +0.01539816 +0.01539816 May20 expanded -0.00140491 -0.00140491
+rate-order May20 +0.01252760 +0.01252760 both +0.05092977 +0.05092977 May20 expanded +0.01252760 +0.01252760
+separate parent (35, 5, 45) inside A span 6
+link candidates 3 early/relevant/issues/expanded 2 0 0 0
+A-B May20 -0.00140491 -0.00140491 both +0.01539816 +0.01539816 May20 expanded -0.00140491 -0.00140491
+rate-order May20 +0.01252760 +0.01252760 both +0.05092977 +0.05092977 May20 expanded +0.01252760 +0.01252760
+wide candidates 3 early/relevant/issues/expanded 2 0 0 0
+A-B May20 -0.00140491 -0.00140491 both +0.01539816 +0.01539816 May20 expanded -0.00140491 -0.00140491
+rate-order May20 +0.01252760 +0.01252760 both +0.05092977 +0.05092977 May20 expanded +0.01252760 +0.01252760
+envelope parent (8, 0, 5) inside A span 5
+link candidates 0 early/relevant/issues/expanded 0 0 0 0
+A-B May20 -0.00140491 -0.00140491 both +0.01539816 +0.01539816 May20 expanded -0.00140491 -0.00140491
+rate-order May20 +0.01252760 +0.01252760 both +0.05092977 +0.05092977 May20 expanded +0.01252760 +0.01252760
+wide candidates 1 early/relevant/issues/expanded 0 0 0 0
+A-B May20 -0.00140491 -0.00140491 both +0.01539816 +0.01539816 May20 expanded -0.00140491 -0.00140491
+rate-order May20 +0.01252760 +0.01252760 both +0.05092977 +0.05092977 May20 expanded +0.01252760 +0.01252760
+rail-free parent (17, 0, 14) inside A span 5
+link candidates 0 early/relevant/issues/expanded 0 0 0 0
+A-B May20 -0.00140491 -0.00140491 both +0.01539816 +0.01539816 May20 expanded -0.00140491 -0.00140491
+rate-order May20 +0.01252760 +0.01252760 both +0.05092977 +0.05092977 May20 expanded +0.01252760 +0.01252760
+wide candidates 0 early/relevant/issues/expanded 0 0 0 0
+A-B May20 -0.00140491 -0.00140491 both +0.01539816 +0.01539816 May20 expanded -0.00140491 -0.00140491
+rate-order May20 +0.01252760 +0.01252760 both +0.05092977 +0.05092977 May20 expanded +0.01252760 +0.01252760
+rivals parent (36, 5, 48) inside A span 6
+link candidates 2 early/relevant/issues/expanded 0 1 1 1
+A-B May20 -0.00378785 -0.00140491 both +0.01420669 +0.01539816 May20 expanded -0.00378785 -0.00140491
+rate-order May20 +0.00731404 +0.01252760 both +0.04832299 +0.05092977 May20 expanded +0.00731404 +0.01252760
+wide candidates 2 early/relevant/issues/expanded 0 1 1 1
+A-B May20 -0.00378785 -0.00140491 both +0.01420669 +0.01539816 May20 expanded -0.00378785 -0.00140491
+rate-order May20 +0.00731404 +0.01252760 both +0.04832299 +0.05092977 May20 expanded +0.00731404 +0.01252760
+four sheets, five link reconstructions, forecast keys and outcome bounds verified
