@@ -1,0 +1,36 @@
+S19A, six S06 records, deployments, source and manifest checks passed
+sw061b parent 2 of 2 permutations 1 (2, 2) shift (2, 2)
+min 2 optimal pairs 446/458 665/693
+max 2 optimal pairs 445/459 666/691
+sw078a parent 1 of 1 permutations 1 (1, 1) shift (1, 1)
+min 0 optimal pairs 1301/1416
+max 1 optimal pairs 1411/1303
+sw085a parent 7 of 8 permutations 6 (5, 7) shift (7, 7)
+min 0 optimal pairs 1586/1538 1601/1579 1634/1562 1642/1722 1779/1901 1806/1551 1830/1695 1946/1919
+max 8 optimal pairs 1563/1923 1585/1723 1586/1695 1598/1551 1631/1575 1642/1805 1779/1538 1831/1934
+sw090a parent 1 of 2 permutations 2 (1, 1) shift (1, 2)
+min 1 optimal pairs 2009/1993 2124/2025
+max 2 optimal pairs 2006/1992 2125/2023
+sw119a parent 1 of 1 permutations 1 (1, 1) shift (1, 1)
+min 1 optimal pairs 3557/3533
+max 1 optimal pairs 3557/3533
+sw119b parent 1 of 1 permutations 1 (1, 1) shift (1, 1)
+min 1 optimal pairs 3655/3628
+max 1 optimal pairs 3655/3628
+parent all low count 13/15 dates 0.87500000 groups 0.93055556
+parent all high count 13/15 dates 0.87500000 groups 0.93055556
+parent omit061 low count 11/13 dates 0.84375000 groups 0.89583333
+parent omit061 high count 11/13 dates 0.84375000 groups 0.89583333
+permute all low count 11/15 dates 0.82500000 groups 0.90277778
+permute all high count 13/15 dates 0.87500000 groups 0.93055556
+permute omit061 low count 9/13 dates 0.78125000 groups 0.85416667
+permute omit061 high count 11/13 dates 0.84375000 groups 0.89583333
+shift all low count 13/15 dates 0.87500000 groups 0.93055556
+shift all high count 14/15 dates 0.97500000 groups 0.98611111
+shift omit061 low count 11/13 dates 0.84375000 groups 0.89583333
+shift omit061 high count 12/13 dates 0.96875000 groups 0.97916667
+fresh all low count 5/15 dates 0.50000000 groups 0.72222222
+fresh all high count 15/15 dates 1.00000000 groups 1.00000000
+fresh omit061 low count 3/13 dates 0.37500000 groups 0.58333333
+fresh omit061 high count 13/13 dates 1.00000000 groups 1.00000000
+original count, permutation sums, scalar witnesses, five exhaustive cross-checks passed
