@@ -1,0 +1,55 @@
+wrapped, equal, opposed, missing and optional-group controls passed
+all vs own known, missing, distinct missing 137 43 36
+missing prediction distances min mean max 0.000000000 0.003212549 0.026896939
+observed 18g[-0.001401519,-0.001401519]
+full 18g[-0.001294175,-0.000225405]
+any 18g[-0.001831334,-0.000197632]
+independent outer 18g[-0.001850559,-0.000195687]
+required groups 12 range -0.001831334 -0.000197632
+omit sorted group 1 upper -0.000210620
+omit sorted group 2 upper -0.000209258
+omit sorted group 3 upper -0.000209918
+omit sorted group 4 upper -0.000348845
+omit sorted group 5 upper -0.000216669
+omit sorted group 6 upper -0.000225605
+omit sorted group 7 upper -0.000161245
+omit sorted group 8 upper -0.000209258
+omit sorted group 9 upper -0.000209258
+omit sorted group 10 upper -0.000209258
+omit sorted group 11 upper -0.000209258
+omit sorted group 12 upper -0.000182753
+omit sorted group 13 upper -0.000203021
+omit sorted group 14 upper -0.000211350
+omit sorted group 15 upper -0.000349084
+omit sorted group 16 upper -0.000209258
+omit sorted group 17 upper -0.000211401
+omit sorted group 18 upper +0.000228675
+eligible omissions, below .025, largest 18 18 +0.000228675
+opposite vs yaw known, missing, distinct missing 11 3 2
+missing prediction distances min mean max 0.017040398 0.021237315 0.028840945
+observed 5g[+0.001739735,+0.001739735]
+full 5g[-0.000936779,+0.004687737]
+any 5g[-0.000936779,+0.004687737]
+independent outer 5g[-0.001436959,+0.005187918]
+required groups 6 range no subset
+all vs yaw known, missing, distinct missing 137 43 36
+missing prediction distances min mean max 0.000095294 0.016580618 0.073715449
+observed 18g[-0.000285577,-0.000285577]
+full 18g[-0.004985261,+0.001764096]
+any 18g[-0.005507299,+0.003792614]
+independent outer 18g[-0.005603076,+0.003977288]
+required groups 12 range -0.005507299 +0.003792614
+all vs older known, missing, distinct missing 137 43 36
+missing prediction distances min mean max 0.000205695 0.014711422 0.102354220
+observed 18g[-0.000191624,-0.000191624]
+full 18g[-0.003029081,+0.002670455]
+any 18g[-0.003898008,+0.003506022]
+independent outer 18g[-0.004119792,+0.003951722]
+required groups 12 range -0.003898008 +0.003506022
+near vs own known, missing, distinct missing 113 33 29
+missing prediction distances min mean max 0.000000000 0.002533974 0.017489133
+observed 17g[-0.001488224,-0.001488224]
+full 17g[-0.001278618,-0.000274302]
+any 17g[-0.001871113,-0.000227225]
+independent outer 17g[-0.001883932,-0.000225164]
+required groups 8 range -0.001871113 -0.000227225
