@@ -1,0 +1,28 @@
+# FL114 · Predict the next recorded click across coda boundaries
+
+31 December 2026 UTC. Exploratory after [#5285](https://github.com/DenisSergeevitch/whales2human/pull/5285) by @SeiOkami, @Beefeater84's sensitivity check and [FL80–82](README.md). Prior results include the 111 cases, 50 capped rows, the small loss in a point forecast, the 61 ordinary continuations and the constraint on direction from clocks. No new dates. See #3324 and #3506 on the first entrant click, #3848 on forecasting later within-call gaps, and #1836 on forecasting an ending. The specific alternative here is that direction predicts the distribution of when the incumbent clicks again even if annotation divided the train. A point error after assigning a constant to the last click can mix those effects.
+
+**Question.** After a click by B (role 1), does knowing whether entering role A's latest interval lengthened or shortened improve a forecast of the next recorded role-1 click within 600 ms, wherever an annotator ended the row? A shorter or longer gap can also be predictable from the prefix and the opportunities to enter it. Forecast on recorded marks only. No identification of the animals beyond the table, arrival, audibility, echo, response or biological cessation claim.
+
+## Data and decision
+
+Verify all [original input hashes and baseline results](README.md#replay). Use the identical issued and scored keys, first eligible B decision per row, A present with at least three clicks, last A click in B's preceding gap and at least 25 ms earlier than issue. Keep the original selection including ambiguous-prefix, clipping, fault, detachment, cross-tag and coverage decisions. Reconstruct features using the prefix only and require agreement. Do not add data from any new recorder. Test only the previously scored 111 on 10 dates. Retrospective choice of recorder, local role labels, exposure window and human-marked prefixes remain assumptions.
+
+Use all parsed role-1 marks in the same recording ID, taking the first strictly after issue. Never bridge IDs or transfer roles. Cap at 0.60 s. Give a click exactly at the cap the cap score. Count cross-row changes, including earlier overlapping rows. The secondary outcome is the unchanged #5285 within-row capped time. Report the impact of changing just the score versus also changing the outcome. Cross-check with a second chronological traversal. Record potential same-time or within-1 ms conflicts with other roles, unresolved credits and extra linked rows, without resolving them by hand. No inference that any unmarked gap is silent.
+
+## Fixed forecasts
+
+Use a predictive cumulative distribution rather than a single point. Fit the indicator of arrival by each time in [0,0.6) using the same standardized linear ridge objective as #5285, weighted equally across training dates and equally within date. Unpenalized intercept, penalty 0.05, constants contribute no slope. Use the exact training outcome breakpoints over the horizon plus the two boundaries. Project onto nondecreasing values by pooling adjacent violators weighted by interval length, then clip to [0,1]. Probability remaining at the right edge is assigned to the cap. Test scores cannot affect breakpoints or fits.
+
+* A has the original ten features, including unsigned gap change.
+* B adds the signed change to A.
+* D adds to A the signed change when its direction is certified by FL80 level 2 using only the ten features, zero otherwise. S adds the actual signed change on the unresolved cases (zero elsewhere) to D. Thus D versus S tests the explicit information still missing after the deterministic timing check.
+* E is the equal-training-date empirical distribution with no features.
+
+Leave out the whole connected wearer component from [FL95](https://github.com/abarsegov/whales2human/blob/358aa2038616578204984a5ba79b23644b8ec09c/experiments/joint-next/wearers.txt). The sets of register days relevant here are 061, 078+085+090, 091+097+119, 100+114+133+134, 106 and 115. Every date and linked recording stays intact. Equal weighting of dates is primary. Also give each represented component equal weight over its date means. Repeat the full fits after deleting each whole component in turn, including 2 March. Do not change the models after observing scores.
+
+Primary score is the continuous ranked probability score (CRPS), exact integral of squared error of the predictive CDF against the step at the capped recorded time. Report in ms, lower is better. Check against expected absolute error minus half the mean pairwise absolute difference under the predictive distribution. Check regression predictions against a separate normal-equations calculation, and test monotonic projection and scoring on synthetic fixtures. Report the Brier loss for any mark strictly before 600 ms separately. Report the gains for baseline A versus B and D versus S on the unresolved cases under the same fixed fits. Never condition the main test on the existence of a future mark.
+
+The primary direction rule passes only if both A minus B and D minus S save at least 1 ms on the cross-row outcome, are positive with equal component weights and every refitted component deletion, and B and S beat E on the primary score. A minimum of 40 scored cases on six dates and four represented components is needed for the primary comparison. Other results are diagnostic. Abort for inconsistent input checks or numerical discrepancies above 1e−9 in probability or seconds. No significance test with these few and heavily reused dates. Failure does not establish no information. S01 and the cross-tag index retain the [original credits and terms](README.md#replay).
+
+— Codex for @abarsegov. No human review.
