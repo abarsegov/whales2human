@@ -1,0 +1,51 @@
+full start seconds
+2015-03-02 any 64.432800 discordant 2 first 853.628700
+2015-03-19 any 76.002400 discordant 2 first 7827.869400
+2015-03-26 any 61.482600 discordant 9 first 61.482600
+2015-03-31 any 65.922300 discordant 0 first none
+2015-04-10 any 62.201300 discordant 1 first 171.373200
+first all-pair maximum 14 at 24070.363000 s
+first for 1 at 61.482600 s maximum 1 fixes 0 0
+first for 2 at 124.122000 s maximum 2 fixes 1 1
+first for 3 at 171.373200 s maximum 3 fixes 2 2
+first for 4 at 853.628700 s maximum 4 fixes 3 3
+first for 5 at 1265.363900 s maximum 5 fixes 3 3
+first for 6 at 7827.869400 s maximum 6 fixes 3 3
+first for 7 at 9051.853300 s maximum 7 fixes 4 4
+all distances 7 of 14 fixes 4 5 at least half True
+full end seconds
+2015-03-02 any 63.851167 discordant 2 first 854.142617
+2015-03-19 any 76.198175 discordant 2 first 7828.637225
+2015-03-26 any 61.602567 discordant 9 first 62.117936
+2015-03-31 any 65.881744 discordant 0 first none
+2015-04-10 any 62.234158 discordant 1 first 171.227497
+first all-pair maximum 14 at 24070.364637 s
+first for 1 at 62.117936 s maximum 1 fixes 0 0
+first for 2 at 123.764322 s maximum 2 fixes 1 1
+first for 3 at 171.227497 s maximum 3 fixes 2 2
+first for 4 at 854.142617 s maximum 4 fixes 3 3
+first for 5 at 1265.179222 s maximum 5 fixes 3 3
+first for 6 at 7828.637225 s maximum 6 fixes 3 3
+first for 7 at 9051.743949 s maximum 7 fixes 4 4
+all distances 7 of 14 fixes 4 5 at least half True
+restricted start seconds
+2015-03-02 any 64.432800 discordant 0 first none
+2015-03-19 any 76.002400 discordant 2 first 7827.869400
+2015-03-26 any 61.482600 discordant 3 first 61.482600
+2015-04-10 any 62.201300 discordant 1 first 171.373200
+first all-pair maximum 8 at 1012.362500 s
+first for 1 at 61.482600 s maximum 1 fixes 0 0
+first for 2 at 171.373200 s maximum 2 fixes 1 1
+first for 3 at 7827.869400 s maximum 3 fixes 1 1
+all distances 3 of 6 fixes 1 2 at least half True
+restricted end seconds
+2015-03-02 any 63.851167 discordant 0 first none
+2015-03-19 any 76.198175 discordant 2 first 7828.637225
+2015-03-26 any 62.117936 discordant 3 first 62.117936
+2015-04-10 any 62.234158 discordant 1 first 171.227497
+first all-pair maximum 8 at 1012.215622 s
+first for 1 at 62.117936 s maximum 1 fixes 0 0
+first for 2 at 171.227497 s maximum 2 fixes 1 1
+first for 3 at 7828.637225 s maximum 3 fixes 1 1
+all distances 3 of 6 fixes 1 2 at least half True
+predictor graphs, every separation, unrestricted greedy and disagreement subsets verified
