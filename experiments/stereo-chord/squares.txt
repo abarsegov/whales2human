@@ -1,0 +1,1 @@
+bins 4096 boxes 12288 upper us 7.516458557 strict_below_target True bin 2469
