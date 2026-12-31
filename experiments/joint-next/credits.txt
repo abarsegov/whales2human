@@ -1,0 +1,21 @@
+strict assignments 8192 nonnegative 77 reference feasible True range upper 8.643128
+minimum changes 8 of which nominally uncertain at least 5 at minimum 5 best at k 1.746576 one fewer -1.701700
+one shared shift assignments 4096 nonnegative 53 reference feasible True range upper 8.643128
+minimum changes 8 of which nominally uncertain at least 5 at minimum 5 best at k 1.746576 one fewer -1.701700
+nominal assignments 1024 nonnegative 0 reference feasible True range upper -1.701700
+nonnegative unattainable
+just above 91.9 ms assignments 2048 nonnegative 1 reference feasible True range upper 1.746576
+minimum changes 8 of which nominally uncertain at least 7 at minimum 7 best at k 1.746576 one fewer -1.701700
+omit 078 assignments 2048 nonnegative 1 reference feasible True range upper 1.455784
+minimum changes 8 of which nominally uncertain at least 5 at minimum 5 best at k 1.455784 one fewer -1.992492
+omit 090 assignments 16 nonnegative 1 reference feasible True range upper 0.254474
+minimum changes 3 of which nominally uncertain at least 3 at minimum 3 best at k 0.254474 one fewer -7.437834
+omit 091 assignments 4096 nonnegative 79 reference feasible True range upper 12.701259
+minimum changes 7 of which nominally uncertain at least 4 at minimum 4 best at k 2.701259 one fewer -2.298741
+omit 119 assignments 4096 nonnegative 665 reference feasible True range upper 19.172850
+minimum changes 5 of which nominally uncertain at least 3 at minimum 5 best at k 0.654332 one fewer -4.901224
+listed assignments 262144 nonnegative 51841 reference feasible True range upper 27.683608
+minimum changes 7 of which nominally uncertain at least 1 at minimum 5 best at k 0.097401 one fewer -4.250425
+relaxed assignments 2048 nonnegative 1 reference feasible True range upper 1.746576
+minimum changes 8 of which nominally uncertain at least 7 at minimum 7 best at k 1.746576 one fewer -1.701700
+integer-credit counts and independent assignment enumeration agree
