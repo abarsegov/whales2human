@@ -18,8 +18,6 @@ PINS = {
     "quartets.py": "defafd3a9d0d9ac1e21ae2b28515bb7049159a32",
     "check.py": "b7071c00ab1cafd89e74985dcb315997ca849822"
 }
-W, R = 500000, 600
-SHIFTS = np.array([s*120*j for s in (-1, 1) for j in range(20, 201)])
 
 
 def reader(folder, temp):
