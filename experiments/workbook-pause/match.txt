@@ -1,0 +1,7 @@
+S01 / S19A / role1 / workbook / paired 3840 3933 1394 1083 1077
+eligible direct inputs 1360 1390
+strict edges, reciprocal, agree, old absent, conflicts, outside 311, among six 1078 1078 1077 0 0 1 0
+strict extra 2015-03-02 sw061b 1
+sensitivity edges, reciprocal, agree, old absent, conflicts, outside 311, among six 1078 1078 1077 0 0 1 0
+sensitivity extra 2015-03-02 sw061b 1
+two matching algorithms and tolerance fixtures agree
