@@ -1,0 +1,17 @@
+{
+ "lock": "8240be44b83b135cbcd9df44ec4b4a7b24a2fc5a1993af4371e1b4e82f30d5e2",
+ "outputs": {
+  "s110-splits.csv": "cab0526b75d361996a29e538c42479c14bb5a0c4ff672d15704b400ac7bb10dc",
+  "s110-costs.csv": "a28dd1fc2d61408e8b238a9ee3c38972cc2e3830a620d9fcb5775b07f640b100",
+  "s110-grid.csv": "65ba121cdf349b15a4a1c14fb2a578473813d9f85aada17b306b007a511e1a50",
+  "s110-summary.csv": "a6022118b38942e64307bc9cc78ef5acdbae7e6a51bfbaeb85d39715bb05600b",
+  "s110-archives.csv": "44aeffbb1aace0773706d38f95184c91542d4a5c1da6502d51386ce120f9f00d"
+ },
+ "rows": {
+  "splits": 45312,
+  "costs": 1284,
+  "grid": 108,
+  "summary": 12,
+  "archives": 24
+ }
+}
