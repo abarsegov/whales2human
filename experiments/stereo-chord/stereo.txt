@@ -1,0 +1,5 @@
+8 stereo intervals match, 24 of 28 pairs excluded on time
+48386 51617 contrast cap margin_at_2.5_us 13.9498010 5.8173436 3.1324574
+103106 104455 contrast cap margin_at_2.5_us 14.3205130 3.8700657 5.4504473
+155869 158344 contrast cap margin_at_2.5_us 12.9277260 5.0351214 2.8926046
+206869 212190 contrast cap margin_at_2.5_us 12.5376390 7.9798361 -0.4421971
