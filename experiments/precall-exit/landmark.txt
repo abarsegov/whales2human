@@ -1,0 +1,14 @@
+delay seconds 3
+short by one sample 0
+end crossed ranked dates disjoint 20 70 5 12
+end V-E full omit_min omit_max disjoint_min disjoint_max 0.250980 0.188725 0.313725 0.000000 0.633333
+end VR-V full omit_min omit_max disjoint_min disjoint_max -0.007843 -0.009804 0.000000 -0.066667 -0.033333
+short crossed ranked dates disjoint 17 51 4 9
+short V-E full omit_min omit_max disjoint_min disjoint_max 0.323529 0.264706 0.364706 0.000000 0.812500
+short VR-V full omit_min omit_max disjoint_min disjoint_max -0.007353 -0.009804 0.000000 -0.062500 -0.062500
+fixed crossed ranked dates disjoint 16 51 5 9
+fixed V-E full omit_min omit_max disjoint_min disjoint_max 0.152157 0.065196 0.273529 -0.300000 0.550000
+fixed VR-V full omit_min omit_max disjoint_min disjoint_max -0.005882 -0.007353 0.000000 -0.050000 -0.050000
+end-short shared new dropped reversed 51 0 19 0
+short-fixed shared new dropped reversed 49 2 2 0
+end-fixed shared new dropped reversed 51 0 19 0
