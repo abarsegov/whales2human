@@ -1,0 +1,13 @@
+a15 verified mono 60 kHz PCM16 frames 10143647 marks 8
+b19 verified mono 60 kHz PCM16 frames 13445304 marks 7
+a15 projected minus native peak frames 0 0 0 0 0 0 0
+a15 stronger than shifted -50 -25 +25 +50 ms 7 7 7 7 all four 7 rail positions [1, 2, 3, 4]
+b19 projected minus native peak frames -12 -13 -14 -14 -14 -15 -15
+b19 stronger than shifted -50 -25 +25 +50 ms 7 7 7 7 all four 7 rail positions [3]
+same peak and energy criterion False
+positions [1, 2, 3, 4, 5, 6, 7] mean 0.71490170 best 0.72737924
+equal or better 322 of 5040 mutual 1 of 7
+positions [5, 6, 7] mean 0.74467481 best 0.74467481
+equal or better 1 of 6 mutual 1 of 3
+waveform criterion False
+independent centres and integer energy checks passed
