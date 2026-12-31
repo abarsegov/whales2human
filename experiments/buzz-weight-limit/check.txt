@@ -1,0 +1,5 @@
+86 primary lines reproduced
+filled second solver agrees on 9 maxima
+original second solver agrees on 9 maxima
+dropped second solver agrees on 9 maxima
+empty-only second solver agrees on 9 maxima
