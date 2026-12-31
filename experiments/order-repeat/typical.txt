@@ -1,0 +1,35 @@
+histories V F common 174 86 41 41
+clock V
+Brier prior 0.253039401 G 0.230675495 R 0.222770741 now 0.232224668 T 0.224210927 TR 0.216471064 bare 0.249949854 bareR 0.243938148
+increment lo hi matches mismatches now-R bare_increment 0.007739863 0.001683769 0.015381286 0.001885479 0.005854385 0.009453927 0.006011705
+date 2014-04-16 increment and refit without 0.017114871 0.006783678
+date 2014-04-29 increment and refit without -0.003288120 0.008932581
+date 2015-03-02 increment and refit without 0.008295968 0.010594233
+date 2015-03-19 increment and refit without 0.005965657 0.007008463
+date 2015-03-26 increment and refit without 0.008314795 0.008381978
+date 2015-03-31 increment and refit without 0.009024542 0.006401505
+date 2015-04-01 increment and refit without 0.003060349 0.008561458
+date 2015-04-07 increment and refit without 0.043716476 0.002256889
+date 2015-04-10 increment and refit without -0.001289866 0.008921016
+date 2016-04-12 increment and refit without 0.007575074 0.007043670
+date 2016-04-24 increment and refit without 0.002919692 0.008587178
+date 2016-05-12 increment and refit without -0.011562985 0.009287017
+date 2016-05-13 increment and refit without 0.010771767 0.007379931
+delete min max drop_linked linked_fold 0.002256889 0.010594233 0.007704790 0.007505669
+passes True
+clock F
+Brier prior 0.288217330 G 0.326435413 R 0.320897981 now 0.333504671 T 0.333215195 TR 0.328050643 bare 0.290955368 bareR 0.288322697
+increment lo hi matches mismatches now-R bare_increment 0.005164552 -0.003813546 0.014278065 0.000566521 0.004598032 0.012606691 0.002632671
+date 2014-04-16 increment and refit without 0.016193626 0.003907619
+date 2014-04-29 increment and refit without -0.007709374 0.007616970
+date 2015-03-02 increment and refit without 0.013196157 0.000710134
+date 2015-03-26 increment and refit without 0.010615700 0.003379830
+date 2015-03-31 increment and refit without -0.023979601 0.010451279
+date 2015-04-01 increment and refit without 0.005358815 0.004854755
+date 2015-04-07 increment and refit without 0.038147830 -0.000452354
+date 2015-04-10 increment and refit without -0.007260034 0.007483792
+date 2016-04-12 increment and refit without 0.006366650 0.003306673
+date 2016-04-24 increment and refit without 0.005698998 0.004315327
+date 2016-05-12 increment and refit without 0.000181306 0.004944081
+delete min max drop_linked linked_fold -0.000452354 0.010451279 0.008701264 0.006300942
+descriptive_only False
