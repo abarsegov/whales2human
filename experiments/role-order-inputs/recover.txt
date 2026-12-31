@@ -1,0 +1,5 @@
+valid timing triples, smallest BABA margin 1693 0.000533476
+both outside-scope threshold failures reproduced
+lost-column exception verified
+four synthetic folds identical standardized designs and probabilities
+tags, quartets, artificial orders, smallest BABA margin 5 621 1242 0.001915313
