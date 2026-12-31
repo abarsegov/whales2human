@@ -1,0 +1,27 @@
+Jordan 50 files 87 rows [('edge', 5), ('graded', 23), ('post0', 5), ('post1', 2), ('pre0', 28), ('pre1', 7), ('pre2', 13), ('pre3', 4)]
+parent change and excess 0.063171 2.337093
+Jordan broad cases, dates, vetoed, expected 12 5 10 10.895933
+overlap observed phase, veto observed phase 0.631920 0.659168 0.700000 0.872206
+excess overlap and veto, min and max omissions -0.027248 -0.172206 -0.038556 -0.215257 -0.018308 -0.008726
+date 20220425 -0.029914 0.000000
+date 20220426 -0.045696 -0.034904
+date 20220603 -0.063007 -0.826125
+date 20230623 -0.015607 0.000000
+date 20230722 0.017984 0.000000
+Jordan narrow cases, dates, vetoed, expected 12 5 0 0.000000
+overlap observed phase, veto observed phase 0.079560 0.115563 0.000000 0.000000
+excess overlap and veto, min and max omissions -0.036003 0.000000 -0.043417 0.000000 -0.026520 0.000000
+Savannah 17 files 39 rows [('graded', 31), ('post1', 1), ('pre0', 4), ('pre1', 2), ('pre2', 1)]
+parent change and excess 0.776173 -0.119334
+Savannah broad cases, dates, vetoed, expected 17 5 15 13.778800
+overlap observed phase, veto observed phase 0.657525 0.645803 0.750000 0.635904
+excess overlap and veto, min and max omissions 0.011722 0.114096 0.008733 0.018599 0.018358 0.153836
+date 20181130 0.023316 0.097648
+date 20190424 -0.014825 -0.044863
+date 20190523 0.023674 0.496083
+date 20190731 0.005843 0.000000
+date 20190801 0.020599 0.021611
+Savannah narrow cases, dates, vetoed, expected 17 5 0 0.005300
+overlap observed phase, veto observed phase 0.068222 0.099762 0.000000 0.000265
+excess overlap and veto, min and max omissions -0.031540 -0.000265 -0.037723 -0.000331 -0.020790 0.000000
+broad narrow by site, passes all False False False False False
