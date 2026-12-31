@@ -1,0 +1,45 @@
+{
+ "study": "stopped in preflight",
+ "encoder_inputs": 0,
+ "study_scores": 0,
+ "pins": {
+  "s138-layout-preflight.json": "0a4354bc4e24ec5bd9759426d62cf7c2624f5b4b0455959c5e1441d269a662d0",
+  "s138-stop.md": "4b73c05bfad1e2c1a174d0dbf3e2a3a8bc06cb2de90a2172a2850efafa90a231",
+  "s138_blind.py": "fe7e8b1e24533de11a473e9b5497cac02de1386151b7ecf3f4a03670969592a6",
+  "s138_common.py": "f50f39da8e13921c1ce59aa7a28004b82d6b7d6a2d320853f3ede2712d8e9534",
+  "s136_fit.py": "fb667a76162e5479a6b0341de2ff996dab808b261117b57996a57aa74947941a"
+ },
+ "checks": {
+  "s138_diagnose.py": "79f1622b9346d87fc97cc98e6812eb54bbc9175665549a6e010f75957185ecc7",
+  "s138_witness.py": "400c9c061e440f956b2d6dfbb29dc4bdfd231e55dbf8450c9847ec756c4a3d79"
+ },
+ "rejection": {
+  "batch": 1,
+  "sweep": "J",
+  "level": -1,
+  "slot": 1,
+  "input_index": 439826,
+  "aligned": 302234,
+  "steps": 31,
+  "absolute": 1.3129010682441655e-20,
+  "mean_change": 4.008310453278834e-21,
+  "mean_exchange_reverses": true
+ },
+ "scalar_tables": {
+  "s138-points.csv": "a8e42c8204cf9a85126ab7b720bd0d9c7ffb092988998671724381489a013616",
+  "s138-scalar.csv": "d59aebc24e4550ab664a0801741426c6c13556063dfab04d6e299d0fa6d7a354"
+ },
+ "physical_ms": {
+  "closest_gap": 0.5,
+  "shared_radius": 0.25,
+  "midpoint": [
+   -1.3125,
+   -0.890625,
+   -0.5625,
+   0.5625,
+   0.890625,
+   1.3125
+  ],
+  "central_threshold": 1.125
+ }
+}
