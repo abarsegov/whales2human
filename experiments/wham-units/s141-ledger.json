@@ -1,0 +1,9 @@
+{
+ "lock": "2d113ce6c7fe4b3ba5c341bdd349c673bc065f8a16bb1d1c80f6ec839dff2488",
+ "outputs": {
+  "s141-summary.csv": "c5bdf2f15874010d8e23e89cb6448c905562ec69a6a986b4146c0abc9f7bb3a8",
+  "s141-draws.csv": "db7dc6de881ab768f01d74ea8de5d3884b8bff962110084572f64f4b19b1ce91",
+  "s141-gaps.csv": "2fb8be5429bfbb2afcb33b7cd4512d12bd0e72e7a52dcc1f4b7721d936044315",
+  "s141-gates.json": "ca3e6c6dddc5446575fac176e604ddf2a756ecae31d6064ac480e6ed8e164e2e"
+ }
+}

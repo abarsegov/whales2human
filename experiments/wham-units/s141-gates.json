@@ -1,0 +1,34 @@
+{
+ "H_vector_wh": {
+  "dominant": "values",
+  "pattern": "unresolved"
+ },
+ "H_vector_ac": {
+  "dominant": "values",
+  "pattern": "unresolved"
+ },
+ "H_ms_wh": {
+  "dominant": "unresolved",
+  "pattern": "unresolved"
+ },
+ "H_ms_ac": {
+  "dominant": "unresolved",
+  "pattern": "unresolved"
+ },
+ "D_vector_wh": {
+  "dominant": "values",
+  "pattern": "unresolved"
+ },
+ "D_vector_ac": {
+  "dominant": "values",
+  "pattern": "unresolved"
+ },
+ "D_ms_wh": {
+  "dominant": "unresolved",
+  "pattern": "cancel"
+ },
+ "D_ms_ac": {
+  "dominant": "unresolved",
+  "pattern": "cancel"
+ }
+}

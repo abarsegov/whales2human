@@ -1,0 +1,44 @@
+{
+  "plan": "e9435888a27e15d1b8385916d22bde74d8c0c444",
+  "implementation": "d8caf4930032adafdf52be18ce160dfb77f27c12",
+  "feature_lock": "43038d603380c538d4cca7171d9847f908090d6b3021467a99257922f5488d1f",
+  "prediction_lock": "2d113ce6c7fe4b3ba5c341bdd349c673bc065f8a16bb1d1c80f6ec839dff2488",
+  "ledger": "62e9bab2ea16d87cf8eb84cd166f95fa09548b019008ee75f6bbcb4759fbe998",
+  "sources": [
+    131,
+    135
+  ],
+  "held_draws": [
+    12,
+    23
+  ],
+  "physical_events": 1440,
+  "stored_renderings_per_event": 2,
+  "frame_placements": 2,
+  "anchor_choices_per_method": 3,
+  "methods": [
+    "H",
+    "D"
+  ],
+  "predictions": 103680,
+  "common_units_per_ms": 1411200,
+  "stride_ticks": 24576000,
+  "offset_ticks": 6816000,
+  "columns": [
+    "z00",
+    "z01",
+    "z10",
+    "z11",
+    "X1_to_0",
+    "X0_to_1"
+  ],
+  "resolution": 1e-7,
+  "results": [
+    "PASS S141 pure factors, cancellation, reinforcement, interaction, ties, clocks, masks, affine interpolation and edges",
+    "PASS S141 crossed and interpolated 43038d603380c538d4cca7171d9847f908090d6b3021467a99257922f5488d1f diagonal 0.0 CPU 40.422",
+    "PASS S141 raw clocks, masks, native support and 103680 vectors, max difference 7.105427357601002e-14 CPU 68.547",
+    "PASS S141 sealed predictions 2d113ce6c7fe4b3ba5c341bdd349c673bc065f8a16bb1d1c80f6ec839dff2488 diagonal 0.0 CPU 64.25",
+    "PASS S141 score 62e9bab2ea16d87cf8eb84cd166f95fa09548b019008ee75f6bbcb4759fbe998 CPU 26.625",
+    "PASS S141 direct refit, 103680 predictions, every draw, gap, S140 contrast and decision, max difference 1.8474111129762605e-12 CPU 386.141"
+  ]
+}

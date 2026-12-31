@@ -1,0 +1,16 @@
+{
+ "cells": "43038d603380c538d4cca7171d9847f908090d6b3021467a99257922f5488d1f",
+ "methods": "HD",
+ "predictions": "97c031c7cb8583996ae646aed94f5cfe6f522c05bece70f60f563f545a59bf83",
+ "shape": [
+  2,
+  2,
+  12,
+  2,
+  2,
+  30,
+  3,
+  6
+ ],
+ "diagonal_error": 0.0
+}
