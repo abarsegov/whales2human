@@ -1,0 +1,81 @@
+14 registered days, 27 deployments, 7 blocks, traversal agrees
+clicks rows 3933 sha256 58f7b080d641f9a0a306d9b752661a390af46ddd032c0a27537c158d257a0071
+both rows 3960 sha256 8351d107d0d365ebe27d778b8a428c37c540effe7d870628b4e52e71407d9de4
+source multi-bout rows 838 bouts 37
+row repairs multi-bout rows 845 bouts 37
+training roster both
+boundaries base
+base A-B 465 mean +0.01560758 pooled +0.00484986 positive 4 of 6 deletion +0.00355133 to +0.02072213 pass False
+base order-B 465 mean -0.00359324 pooled +0.03772752 positive 4 of 6 deletion -0.01362698 to +0.01662301 comparison only
+061 count 214 gain +0.00557933
+boundaries numbers
+numbers A-B 465 mean +0.01526540 pooled +0.00473437 positive 4 of 6 deletion +0.00344062 to +0.02040121 pass False
+numbers order-B 465 mean -0.00465619 pooled +0.03833189 positive 3 of 6 deletion -0.01500690 to +0.01717269 comparison only
+061 count 214 gain +0.00541667
+boundaries both
+both A-B 463 mean +0.01520113 pooled +0.00467779 positive 4 of 6 deletion +0.00331543 to +0.02017908 pass False
+both order-B 463 mean -0.00363360 pooled +0.03837841 positive 4 of 6 deletion -0.01375806 to +0.01688485 comparison only
+061 count 212 gain +0.00573282
+boundaries split
+recording-only separation identical to full separation
+training roster attached
+boundaries base
+valid late marks removed 59
+base A-B 456 mean +0.02171507 pooled +0.00593945 positive 5 of 6 deletion +0.00975350 to +0.02751219 pass True
+base order-B 456 mean -0.00535069 pooled +0.03942893 positive 4 of 6 deletion -0.01606150 to +0.01449131 comparison only
+061 count 214 gain +0.00598162
+boundaries numbers
+valid late marks removed 59
+numbers A-B 456 mean +0.02117523 pooled +0.00567049 positive 5 of 6 deletion +0.00933268 to +0.02681942 pass True
+numbers order-B 456 mean -0.00555714 pooled +0.03965691 positive 4 of 6 deletion -0.01640843 to +0.01555545 comparison only
+061 count 214 gain +0.00580128
+eligible lost/added 0 0 scored lost/added 0 0 061 changed histories 24 of 214
+boundaries both
+valid late marks removed 59
+both A-B 454 mean +0.02099181 pooled +0.00558052 positive 5 of 6 deletion +0.00907133 to +0.02670463 pass True
+both order-B 454 mean -0.00455387 pooled +0.03980265 positive 4 of 6 deletion -0.01519083 to +0.01526993 comparison only
+061 count 212 gain +0.00615490
+eligible lost/added 0 0 scored lost/added 2 0 061 changed histories 22 of 212
+boundaries split
+valid late marks removed 59
+recording-only separation identical to full separation
+May base
+valid late marks removed 59
+hold  omit 103 train days 12 scored 456 order coefficient -0.63252539
+verified 20 worksheets, 17 scoring clips, rows 399 disputed wearer credits 9
+independent prefix census, histories and next keys agree
+May numbers
+valid late marks removed 59
+hold  omit 103 train days 12 scored 456 order coefficient -0.63252539
+verified 20 worksheets, 17 scoring clips, rows 399 disputed wearer credits 9
+independent prefix census, histories and next keys agree
+renaming has no effect on pooled histories
+May both
+valid late marks removed 59
+hold  omit 103 train days 12 scored 454 order coefficient -0.61730328
+verified 20 worksheets, 17 scoring clips, rows 399 disputed wearer credits 9
+independent prefix census, histories and next keys agree
+eligible 76 scored 74 unscored 2
+date 140 abstentions 1
+140 n 60 clips 8 wearer joined 35 companion joined 25
+loss rate 0.25125237 order 0.23872477 A 0.24222976 B 0.24363467 A-B -0.00140491 order-B -0.00490990
+cue -0.5 nonwearer next 23 of 35 A-B +0.00292912
+cue 0.5 nonwearer next 11 of 25 A-B -0.00747254
+date 143 abstentions 1
+143 n 14 clips 3 wearer joined 9 companion joined 5
+loss rate 0.25259493 order 0.16326299 A 0.16560592 B 0.13340469 A-B +0.03220123 order-B +0.02985830
+cue -0.5 nonwearer next 8 of 9 A-B +0.03123161
+cue 0.5 nonwearer next 1 of 5 A-B +0.03394653
+unknown labels stress n 76 A-B +0.01067753 to +0.01606272 order-B +0.00607246 to +0.01453414
+equal dates n 74 clips 11 wearer joined 44 companion joined 30
+loss rate 0.25192365 order 0.20099388 A 0.20391784 B 0.18851968 A-B +0.01539816 order-B +0.01247420
+cue -0.5 nonwearer next 31 of 44 A-B +0.01708036
+cue 0.5 nonwearer next 12 of 30 A-B +0.01323700
+pooled A-B +0.00495301
+tie assignments n 74 A-B +0.01539816 to +0.01539816 order-B +0.01247420 to +0.01247420
+no disputed rows n 74 A-B +0.01539816 to +0.01539816 order-B +0.01247420 to +0.01247420
+no opposite ties n 74 A-B +0.01539816 to +0.01539816 order-B +0.01247420 to +0.01247420
+both filters n 74 A-B +0.01539816 to +0.01539816 order-B +0.01247420 to +0.01247420
+clip deletions 11 +0.01178850 to +0.02244866
+coverage True training correction negative True gain threshold True positive both False all deletions positive True beats order on both False
+transfer criterion False
