@@ -1,0 +1,35 @@
+issues resolved representatives witnessed raw and representative 937 718 631 599 530
+nominal emission, two, three, transit 185 312 370 428 pass order 160 extra 58 pass previous 102
+stress emission, two, three, transit 77 312 370 271 pass order 160 extra 12 pass previous 148
+six-pick fits verified, 31 raw forecast hits
+boundary, sign, common and separate receiver fixtures, 4000 perturbations pass
+representatives nominal all old_pass separate joint_extra final_pass 530 102 2 0 100
+common receiver separate and joint total 2 2 nine total 2
+separate blocks [1, 1, 0, 0] ordered tracks 1
+block omissions [1, 1, 2, 2]
+recorder omissions [('A', 0), ('B', 2), ('C', 0), ('E', 2), ('F', 0)]
+negative upper margin magnitude ms 1.979299 4.540606
+extra blocks [0, 0, 0, 0] ordered tracks 0
+block omissions [0, 0, 0, 0]
+recorder omissions [('A', 0), ('B', 0), ('C', 0), ('E', 0), ('F', 0)]
+primary stress passes not primary
+raw nominal all old_pass separate joint_extra final_pass 599 112 2 0 110
+common receiver separate and joint total 2 2 nine total 2
+raw hits nominal all old_pass separate joint_extra final_pass 31 4 0 0 4
+common receiver separate and joint total 0 0 nine total 0
+representatives stress all old_pass separate joint_extra final_pass 530 148 2 4 142
+common receiver separate and joint total 2 6 nine total 6
+separate blocks [0, 2, 0, 0] ordered tracks 1
+block omissions [2, 0, 2, 2]
+recorder omissions [('A', 2), ('B', 2), ('C', 0), ('E', 0), ('F', 0)]
+negative upper margin magnitude ms 45.719254 61.286674
+extra blocks [3, 1, 0, 0] ordered tracks 1
+block omissions [1, 3, 4, 4]
+recorder omissions [('A', 4), ('B', 4), ('C', 0), ('E', 0), ('F', 0)]
+negative upper margin magnitude ms 69.965781 158.071675
+primary stress passes True
+raw stress all old_pass separate joint_extra final_pass 599 162 2 4 156
+common receiver separate and joint total 2 6 nine total 6
+raw hits stress all old_pass separate joint_extra final_pass 31 4 0 0 4
+common receiver separate and joint total 0 0 nine total 0
+all pair bounds agree with 80-digit check, all nominal witnesses respected
