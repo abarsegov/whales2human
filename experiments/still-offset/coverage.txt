@@ -1,0 +1,4 @@
+S19A, six S06 records, deployments, source and manifest checks passed
+sw085a row 1537 before deployment True after False intersects fault False 60 s covered True
+sw119b row 3628 before deployment False after False intersects fault True 60 s covered True
+earlier than onset 30 120 s histories blocked 2
