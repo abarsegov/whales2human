@@ -1,0 +1,3 @@
+full grid, history gated always 9004 0.210673178438 0.210657557105 0.228825425273
+raw and scored annotated 19 18
+all 27 block rows, losses, margins and deletion refits agree
