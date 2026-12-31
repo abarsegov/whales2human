@@ -1,0 +1,39 @@
+{
+  "plan": "96e6e4a18b0c146aaa55be0f3cb942cfbdce860d",
+  "implementation": "bce1b1e4bc3d92fc9212b45ce6387d0378d1ca68",
+  "graph_lock": "2be9e64007ade28dec8b7ec03470e6a83890edc15b6fc267ed3104dc84ee370f",
+  "ledger": "adb3d43feca2290ea95ce024154205c020e726c02f5ec40fe0c898ff4dbcc418",
+  "sources": [
+    131,
+    135
+  ],
+  "scale_draws": [
+    0,
+    11
+  ],
+  "held_draws": [
+    12,
+    23
+  ],
+  "physical_events": 1440,
+  "methods": [
+    "H",
+    "D",
+    "U",
+    "T",
+    "C",
+    "Q"
+  ],
+  "directed_neighbors": 3,
+  "graph_count": 1152,
+  "reference_assignments": 65536,
+  "common_units_per_ms": 1411200,
+  "stride_ticks": 24576000,
+  "results": [
+    "PASS S142 copies, unrelated, order, ties, phase, additive popularity, alternate projection and threshold edges",
+    "PASS S142 locked 1152 graphs 2be9e64007ade28dec8b7ec03470e6a83890edc15b6fc267ed3104dc84ee370f CPU 7.047",
+    "PASS S142 detector summaries, distances, ties and 34560 edge rows, max difference 0.0 CPU 8.188",
+    "PASS S142 score adb3d43feca2290ea95ce024154205c020e726c02f5ec40fe0c898ff4dbcc418 CPU 2.938",
+    "PASS S142 alternate projection, 41472 scores, 24 permutation counts, every row and decision CPU 4.781"
+  ]
+}
