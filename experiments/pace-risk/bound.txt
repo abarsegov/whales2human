@@ -1,0 +1,15 @@
+cap False windows 33 knots 210
+all group-sizes [9, 2] assignments 96 two-period total-us -850994
+floor 1 max-mean-us 4182489/11 s 0.380226 first-max 1 last-positive-bound 3631333/2799952 1.296927 reaches-1s False
+floor 2 max-mean-us 0 s 0.000000 first-max 6227867/334008 last-positive-bound None - reaches-1s False
+closest group-sizes [9, 2] assignments 1 two-period total-us -850994
+floor 1 max-mean-us 2192265/11 s 0.199297 first-max 1 last-positive-bound 10659889/9723273 1.096327 reaches-1s False
+floor 2 max-mean-us 0 s 0.000000 first-max 6227867/334008 last-positive-bound None - reaches-1s False
+cap True windows 31 knots 202
+all group-sizes [8, 2] assignments 192 two-period total-us -850994
+floor 1 max-mean-us 3282789/10 s 0.328279 first-max 1 last-positive-bound 4566908/3919411 1.165203 reaches-1s False
+floor 2 max-mean-us 0 s 0.000000 first-max 6227867/334008 last-positive-bound None - reaches-1s False
+closest group-sizes [8, 2] assignments 1 two-period total-us -850994
+floor 1 max-mean-us 258513/2 s 0.129256 first-max 1 last-positive-bound 4019167/3782592 1.062543 reaches-1s False
+floor 2 max-mean-us 0 s 0.000000 first-max 6227867/334008 last-positive-bound None - reaches-1s False
+exact knot optima, reverse matching, interval unions and roots checked
