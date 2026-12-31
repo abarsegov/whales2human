@@ -1,0 +1,50 @@
+panel checks [('flagged baseline', 715), ('minutes', 37301)]
+tag sw05_199a minutes good clicks missing inconsistent irregular 1055 799 7252 0 0 0
+tag sw05_199b minutes good clicks missing inconsistent irregular 799 586 22212 0 0 0
+tag sw05_199c minutes good clicks missing inconsistent irregular 772 544 28882 0 0 0
+tag sw17_182a minutes good clicks missing inconsistent irregular 1208 428 143245 0 0 0
+tag sw17_182b minutes good clicks missing inconsistent irregular 752 281 71430 0 0 0
+tag sw17_186a minutes good clicks missing inconsistent irregular 1004 811 78438 0 0 0
+tag sw17_186b minutes good clicks missing inconsistent irregular 828 269 80149 0 0 0
+tag sw19_241a minutes good clicks missing inconsistent irregular 1257 346 168025 0 0 0
+absent sw19_241b no minute rows, listed click count 91942
+tag sw19_255b minutes good clicks missing inconsistent irregular 1036 473 130500 0 0 0
+tag sw19_255c minutes good clicks missing inconsistent irregular 491 439 105481 0 0 0
+tag sw19_259a minutes good clicks missing inconsistent irregular 346 346 54580 0 0 0
+tag sw19_259b minutes good clicks missing inconsistent irregular 1298 734 155863 0 0 0
+counts 0 False [('complete', 30), ('copy', 47), ('eligible', 573), ('matched', 30)]
+sample main 30 [('182', 8), ('186', 10), ('199', 3), ('259', 9)] support False
+change main grid minimum extra 7.673131 9.528777 1.855647
+earlier concurrent following grid -5.428905 -1.598880 6.074250
+earlier concurrent following minimum -5.135551 -1.324065 8.204712
+earlier concurrent following extra 0.293355 0.274815 2.130462
+group 182 8 grid minimum extra -0.168692 -1.182580 -1.013888
+group 186 10 grid minimum extra -2.180153 -1.869750 0.310403
+group 199 3 grid minimum extra 39.459500 43.228281 3.768781
+group 259 9 grid minimum extra -6.418133 -2.060841 4.357292
+omit group in sorted order 2.812159 2.370728 1.217936 1.021765
+high following grid zero 8 minimum at least 1m 6
+low following grid zero 7 minimum at least 1m 4
+large change A B high low minute indices sw17_186a sw17_186b 169 158 19.929100 -15.668498 -35.597598
+large change A B high low minute indices sw19_259a sw19_259b 33 37 -14.024250 20.140401 34.164651
+large change A B high low minute indices sw17_186a sw17_186b 156 160 -6.536973 22.233030 28.770003
+sample pre 27 [('182', 8), ('186', 10), ('259', 9)] support False
+change pre grid minimum extra -2.922326 -1.704390 1.217936
+sample without-short 8 [('182', 8)] support False
+change without-short grid minimum extra -0.168692 -1.182580 -1.013888
+counts 0 True [('complete', 29), ('copy', 47), ('eligible', 573), ('matched', 29)]
+sample all-marks 29 [('182', 8), ('186', 9), ('199', 3), ('259', 9)] support False
+change all-marks grid minimum extra -1.796732 -0.502537 1.294195
+counts -300 False [('complete', 27), ('copy', 67), ('eligible', 556), ('matched', 27)]
+sample -300 27 [('182', 8), ('186', 9), ('199', 1), ('259', 9)] support False
+change -300 grid minimum extra 0.648049 4.138270 3.490221
+counts -60 False [('complete', 28), ('copy', 48), ('eligible', 584), ('matched', 28)]
+sample -60 28 [('182', 8), ('186', 12), ('199', 1), ('259', 7)] support False
+change -60 grid minimum extra -2.734895 -1.707780 1.027116
+counts 60 False [('complete', 31), ('copy', 42), ('eligible', 574), ('matched', 31)]
+sample 60 31 [('182', 10), ('186', 9), ('199', 4), ('259', 8)] support False
+change 60 grid minimum extra 9.150972 10.335662 1.184690
+counts 300 False [('complete', 28), ('copy', 56), ('eligible', 564), ('matched', 28)]
+sample 300 28 [('182', 7), ('186', 9), ('199', 2), ('255', 1), ('259', 9)] support False
+change 300 grid minimum extra -41.492304 -36.216140 5.276164
+main criteria, pre-exposure, shifts, all False False False False
