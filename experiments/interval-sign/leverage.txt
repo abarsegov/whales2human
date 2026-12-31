@@ -1,0 +1,50 @@
+parent issued 128 scored 111 dates 10 within-row <600 ms 61 unresolved 54
+cross-row changes 0 from cap 0 earlier open row 0 new linked 0 new disputed 0
+across <600 ms 61 tied role-1 rows 0 within 1 ms of other or unknown 4 linked 7 disputed 0
+20 pinned sheets, scoring clips, calls, disputed, truncated, removed marks 17 399 9 0 0
+cell audit [('body lines', 399), ('checked', 399), ('near all other marks', 0), ('scored', 12)]
+screen True 140 represented clips 4 states [('capped', 5), ('crossing_change', 0), ('endpoint_disputed', 0), ('issue_disputed', 0), ('issued', 12), ('marked', 6), ('prefix_copy', 0), ('scored', 11), ('unbracketed', 1), ('unresolved', 8)]
+screen True 143 represented clips 1 states [('capped', 1), ('crossing_change', 0), ('endpoint_disputed', 0), ('issue_disputed', 0), ('issued', 1), ('prefix_copy', 0), ('scored', 1), ('unresolved', 0)]
+columns ms A-B D-S D-Z Z-S and for May min max of Z-S
+original 140 11 cases 1 days +0.00120569 -15.59683114 +1.40179944 -16.99863058 -28.01019362 +15.11476760
+original 143 1 cases 1 days +0.04340063 +1.32437468 +1.32437468 +0.00000000 +0.00000000 +0.00000000
+original equal 12 cases 2 days +0.02230316 -7.13622823 +1.36308706 -8.49931529 -14.00509681 +7.55738380
+within 140 9 cases 1 days +0.02257363 -21.18343780 +0.83177094 -22.01520874 -29.83230315 +17.05259932
+within 143 1 cases 1 days +0.04340063 +1.32437468 +1.32437468 +0.00000000 +0.00000000 +0.00000000
+within equal 10 cases 2 days +0.03298713 -9.92953156 +1.07807281 -11.00760437 -14.91615158 +8.52629966
+outside 140 2 cases 1 days -0.09495006 +9.54289885 +3.96692771 +5.57597114 -19.81070071 +6.39452486
+outside 143 empty
+clamped 140 11 cases 1 days +0.00311380 -15.48537485 +1.44307479 -16.92844964 -28.69082539 +15.17302072
+clamped 143 1 cases 1 days +0.04340063 +1.32437468 +1.32437468 +0.00000000 +0.00000000 +0.00000000
+clamped equal 12 cases 2 days +0.02325722 -7.08050008 +1.38372474 -8.46422482 -14.34541269 +7.58651036
+resolved 140 3 cases 1 days +0.61356505 +0.66885819 +0.66885819 +0.00000000 +0.00000000 +0.00000000
+resolved 143 1 cases 1 days +0.04340063 +1.32437468 +1.32437468 +0.00000000 +0.00000000 +0.00000000
+resolved equal 4 cases 2 days +0.32848284 +0.99661643 +0.99661643 +0.00000000 +0.00000000 +0.00000000
+unresolved 140 8 cases 1 days -0.22842907 -21.69646463 +1.67665241 -23.37311705 -38.51401622 +20.78280545
+unresolved 143 empty
+omit sw140a_Coda_15 140 9 cases 1 days -0.20304807 -19.28574634 +1.49035770 -20.77610404 -34.23468109 +18.47360484
+omit sw140a_Coda_15 143 1 cases 1 days +0.04340063 +1.32437468 +1.32437468 +0.00000000 +0.00000000 +0.00000000
+omit sw140a_Coda_15 equal 10 cases 2 days -0.07982372 -8.98068583 +1.40736619 -10.38805202 -17.11734054 +9.23680242
+omit sw140b_Coda_11 140 10 cases 1 days +0.02031627 -19.06509402 +0.74859384 -19.81368787 -26.84907284 +15.34733938
+omit sw140b_Coda_11 143 1 cases 1 days +0.04340063 +1.32437468 +1.32437468 +0.00000000 +0.00000000 +0.00000000
+omit sw140b_Coda_11 equal 11 cases 2 days +0.03185845 -8.87035967 +1.03648426 -9.90684393 -13.42453642 +7.67366969
+omit sw140b_Coda_13 140 10 cases 1 days +0.00132626 -17.15651425 +1.54197939 -18.69849364 -30.81121298 +16.62624436
+omit sw140b_Coda_13 143 1 cases 1 days +0.04340063 +1.32437468 +1.32437468 +0.00000000 +0.00000000 +0.00000000
+omit sw140b_Coda_13 equal 11 cases 2 days +0.02236344 -7.91606979 +1.43317703 -9.34924682 -15.40560649 +8.31312218
+omit sw140b_Coda_25 140 4 cases 1 days +0.41269876 +5.27309306 +2.48510749 +2.78798557 -9.90535036 +3.19726243
+omit sw140b_Coda_25 143 1 cases 1 days +0.04340063 +1.32437468 +1.32437468 +0.00000000 +0.00000000 +0.00000000
+omit sw140b_Coda_25 equal 5 cases 2 days +0.22804970 +3.29873387 +1.90474109 +1.39399279 -4.95267518 +1.59863122
+omit sw143a_Coda_7 140 11 cases 1 days +0.00120569 -15.59683114 +1.40179944 -16.99863058 -28.01019362 +15.11476760
+omit sw143a_Coda_7 143 empty
+delete one 140 12 supported out of 12 min max A-B then D-S -0.18274326 0.16366837 -19.06509402 1.12325197
+delete one 143 11 supported out of 12 min max A-B then D-S 0.04340063 0.04340063 1.32437468 1.32437468
+delete one equal 11 supported out of 12 min max A-B then D-S -0.06967131 0.10353450 -8.87035967 1.22381333
+earlier held groups
+all 111 cases 10 days -0.22419535 -0.38260302 +0.30131356 -0.68391657
+resolved 57 cases 6 days -1.87796329 -6.14104309 -6.14104309 +0.00000000
+unresolved 54 cases 10 days +0.18727788 +1.52189308 +2.99037609 -1.46848301
+earlier excluding 061
+all 52 cases 9 days -0.27254878 -2.12050352 +0.20539543 -2.32589895
+resolved 24 cases 5 days -1.84425976 -5.52646075 -5.52646075 +0.00000000
+unresolved 28 cases 9 days +0.02716235 -1.11495710 +2.40059828 -3.51555537
+original scores, cells and fixed-coefficient decompositions verified
