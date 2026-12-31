@@ -47,7 +47,8 @@ def verify():
     L=fw@(deficit**2)
     edges=[0,width]+[j/12 for j in range(1,12,2)]+[1.]
     intervals=np.array(list(zip(edges,edges[1:])))
-    length=intervals[:,1:]-intervals[:,0]
+    length=intervals[:,1]-intervals[:,0]
+    assert length.shape==(8,) and np.all(length>0)
     t=intervals[:,0,None]+length[:,None]*z
     weights=(length[:,None]*w/2).ravel()
     s=np.ones_like(t)
