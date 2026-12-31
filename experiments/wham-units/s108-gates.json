@@ -1,0 +1,48 @@
+{
+ "coverage": true,
+ "quiet": true,
+ "cells": [
+  {
+   "bank": 102,
+   "support": "all",
+   "geometry": false,
+   "positive": true,
+   "negative": true,
+   "sign": false,
+   "positive_sign": true,
+   "gain": false
+  },
+  {
+   "bank": 102,
+   "support": "five",
+   "geometry": false,
+   "positive": true,
+   "negative": true,
+   "sign": false,
+   "positive_sign": true,
+   "gain": false
+  },
+  {
+   "bank": 99,
+   "support": "all",
+   "geometry": false,
+   "positive": true,
+   "negative": true,
+   "sign": false,
+   "positive_sign": true,
+   "gain": false
+  },
+  {
+   "bank": 99,
+   "support": "five",
+   "geometry": false,
+   "positive": true,
+   "negative": true,
+   "sign": false,
+   "positive_sign": true,
+   "gain": false
+  }
+ ],
+ "residual_geometry": false,
+ "codec_increment": false
+}
