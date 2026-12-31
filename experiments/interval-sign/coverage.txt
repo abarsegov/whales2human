@@ -1,0 +1,38 @@
+20 pinned sheets, scoring clips, calls, disputed, truncated, removed marks 17 399 9 0 0
+earlier core / matched / distinct clip count 13 12 5
+earlier guard, free pairs and cells 0 0 [(('listed', 'listed'), 11), (('listed', 'rival'), 1)]
+earlier guard, free pairs and cells 9 7 [(('listed', 'listed'), 5), (('missing', 'missing'), 7)]
+earlier guard, free pairs and cells 12 7 [(('listed', 'listed'), 5), (('missing', 'missing'), 7)]
+matched clips in common, cases on clips, same pairs, reversed pairs 3 9 3 0
+issue exact, distinct requested, cases any / complete / requested 0 12 0 0 12
+sign exact, distinct requested, cases any / complete / requested 2 36 2 0 12
+guard 0 width votes [('listed', 2)]
+guard 9 width votes [('listed', 1), ('missing', 1)]
+guard 12 width votes [('listed', 1), ('missing', 1)]
+target exact, distinct requested, cases any / complete / requested 0 6 0 0 6
+needed exact, distinct requested, cases any / complete / requested 2 54 2 0 12
+guard 0 width votes [('listed', 2)]
+guard 9 width votes [('listed', 1), ('missing', 1)]
+guard 12 width votes [('listed', 1), ('missing', 1)]
+all exact, distinct requested, cases any / complete / requested 6 115 3 0 12
+guard 0 width votes [('listed', 6)]
+guard 9 width votes [('listed', 4), ('missing', 2)]
+guard 12 width votes [('listed', 4), ('missing', 2)]
+B25 13/14 matched same pair True compared Excel row / rank / votes [(13, 3, ['listed', 'listed', 'listed']), (14, 1, ['listed', 'listed', 'listed'])]
+all core clips in common, cases on clips, same pairs, reversed pairs 4 11 4 0
+issue exact, distinct requested, cases any / complete / requested 0 12 0 0 12
+sign exact, distinct requested, cases any / complete / requested 2 36 2 0 12
+guard 0 width votes [('listed', 2)]
+guard 9 width votes [('listed', 1), ('missing', 1)]
+guard 12 width votes [('listed', 1), ('missing', 1)]
+target exact, distinct requested, cases any / complete / requested 0 6 0 0 6
+needed exact, distinct requested, cases any / complete / requested 2 54 2 0 12
+guard 0 width votes [('listed', 2)]
+guard 9 width votes [('listed', 1), ('missing', 1)]
+guard 12 width votes [('listed', 1), ('missing', 1)]
+all exact, distinct requested, cases any / complete / requested 8 115 4 0 12
+guard 0 width votes [('listed', 8)]
+guard 9 width votes [('listed', 4), ('missing', 4)]
+guard 12 width votes [('listed', 4), ('missing', 4)]
+B25 13/14 all core same pair True compared Excel row / rank / votes [(13, 3, ['listed', 'listed', 'listed']), (14, 1, ['listed', 'listed', 'listed'])]
+prior count and mark crosswalk verified
