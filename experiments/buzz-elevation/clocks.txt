@@ -1,0 +1,29 @@
+directional 0 - + n and gains 204 205 208 -0.30328782 -0.17007739 0.10300791
+B shared lost new both-recent class-switch direction-switch tuple-switch 158 46 50 80 13 0 8
+common change, common reweight, lost, new 0.12728117 -0.00203634 0.19293110 0.08811980
+by group + minus nominal 1.26463151 0.00000000 0.26985243 0.00000000 0.41666667 0.48662376
+182 cells panels min/max n 11 2 43 44
+186 cells panels min/max n 25 2 19 20
+199 cells panels min/max n 559 9 23 26
+244 cells panels min/max n 17 4 40 43
+255 cells panels min/max n 75 5 8 12
+259 cells panels min/max n 119 18 61 64
+five min max -0.48898623 0.29809871
+common step knots best-step upper grid 56 3.72900466 0.30834996 0.30834943
+at five positive groups, omissions min/max 6 0.23271845 0.35723398
+at five group gains 0.29480435 0.19636027 0.46684295 0.20316233 0.62500000 0.00242235
+example group 0 relative ms -15000.0 0.0
+example group 1 relative ms -7200.0 0.0
+example group 2 relative ms 0.0 -15000.0 -11500.0
+example group 3 relative ms 8800.0 0.0
+example group 4 relative ms -830.0 0.0
+example group 5 relative ms 10350.0 0.0
+best step positive groups, omissions min/max 6 0.27501208 0.35891838
+best step group gains 0.28750736 0.34893415 0.47503938 0.21698543 0.46612558 0.05550789
+example group 0 relative ms -15000.0 0.0
+example group 1 relative ms -7200.0 0.0
+example group 2 relative ms 0.0 -600.0 2900.0
+example group 3 relative ms 8800.0 0.0
+example group 4 relative ms -830.0 0.0
+example group 5 relative ms 10350.0 0.0
+any rescue of .25 True
