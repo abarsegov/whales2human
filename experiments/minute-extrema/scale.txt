@@ -1,0 +1,17 @@
+all-pairs states 567 ties and planted translation passed
+missing depth rows 0 width_us 0 500000 1000000 30000000
+199c-focus kept/all minutes states 1454 1454 9 1454 error_m 0.000000 0.000000 0.000000 0.000000 at_most_3m YYYY
+199c-before kept/all minutes states 15476 17819 178 15462 error_m 0.035300 0.035300 0.035300 0.035300 at_most_3m YYYY
+199c-after kept/all minutes states 6699 6699 71 6698 error_m 0.000000 0.000000 0.000000 0.000000 at_most_3m YYYY
+199c-pooled kept/all minutes states 23629 25972 258 23591 error_m 0.035300 0.035300 0.035300 0.035300 at_most_3m YYYY
+199b kept/all minutes states 20126 22212 235 20097 error_m 0.054899 0.000000 0.000000 0.000000 at_most_3m YYYY
+omit-301 kept/all minutes states 1235 1235 8 1236 error_m 0.000000 0.000000 0.000000 0.000000 at_most_3m YYYY
+omit-302 kept/all minutes states 1311 1311 8 1311 error_m 0.000000 0.000000 0.000000 0.000000 at_most_3m YYYY
+omit-303 kept/all minutes states 1348 1348 8 1348 error_m 0.000000 0.000000 0.000000 0.000000 at_most_3m YYYY
+omit-304 kept/all minutes states 1320 1320 8 1320 error_m 0.000000 0.000000 0.000000 0.000000 at_most_3m YYYY
+omit-305 kept/all minutes states 1324 1324 8 1325 error_m 0.000000 0.000000 0.000000 0.000000 at_most_3m YYYY
+omit-306 kept/all minutes states 1221 1221 8 1221 error_m 0.000000 0.000000 0.000000 0.000000 at_most_3m YYYY
+omit-307 kept/all minutes states 1312 1312 8 1312 error_m 0.000000 0.000000 0.000000 0.000000 at_most_3m YYYY
+omit-308 kept/all minutes states 1227 1227 8 1227 error_m 0.000000 0.000000 0.000000 0.000000 at_most_3m YYYY
+omit-309 kept/all minutes states 1334 1334 8 1334 error_m 0.000000 0.000000 0.000000 0.000000 at_most_3m YYYY
+all sorted-prefix constructions passed
