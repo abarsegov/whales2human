@@ -1,0 +1,71 @@
+parent issued 128 scored 111 dates 10 within-row <600 ms 61 unresolved 54
+cross-row changes 0 from cap 0 earlier open row 0 new linked 0 new disputed 0
+across <600 ms 61 tied role-1 rows 0 within 1 ms of other or unknown 4 linked 7 disputed 0
+version original rows 3933 inventory incl children 76
+shift, mutual links, case links -30 0 0
+shift, mutual links, case links 30 0 0
+shift, mutual links, case links 0 3735 219
+missing lines [177, 297, 1250] restored (S01,S19A,inventory) []
+lost decisions 0 added 0
+all mapped block roles prefix transport sign status endpoint within complete screened_prefix screened screened_complete S01_link S19A_link 108 108 108 108 108 108 108 108 108 108 105 105 105 9 9
+states [('missing link', 3), ('scored', 108)]
+unresolved mapped block roles prefix transport sign status endpoint within complete screened_prefix screened screened_complete S01_link S19A_link 52 52 52 52 52 52 52 52 52 52 50 50 50 3 3
+states [('missing link', 2), ('scored', 52)]
+exact issue clock changes 0 exact category changes 0 0 0 0
+feature changes >1e-9 0 0 0 0 0 0 0 0 0 0 0
+changed direction, inference, unresolved, exact outcome 0 0 0 0
+max abs probability change A 0
+max abs probability change B 0
+max abs probability change D 0
+max abs probability change S 0
+original CRPS ms A B D S, A-B D-S 53.627593607 53.845362435 53.158835433 53.709331790 -0.217768828 -0.550496357
+features CRPS ms A B D S, A-B D-S 53.627593607 53.845362435 53.158835433 53.709331790 -0.217768828 -0.550496357
+features+target CRPS ms A B D S, A-B D-S 53.627593607 53.845362435 53.158835433 53.709331790 -0.217768828 -0.550496357
+sensitivity flag False
+version clicks rows 3933 inventory incl children 76
+shift, mutual links, case links -30 0 0
+shift, mutual links, case links 30 0 0
+shift, mutual links, case links 0 3745 220
+missing lines [177, 297] restored (S01,S19A,inventory) [(1250, 1237, True)]
+lost decisions 0 added 1
+new S01 incumbent 1249 screened False
+all mapped block roles prefix transport sign status endpoint within complete screened_prefix screened screened_complete S01_link S19A_link 109 109 109 109 109 109 109 109 109 109 105 105 105 9 9
+states [('missing link', 2), ('scored', 109)]
+unresolved mapped block roles prefix transport sign status endpoint within complete screened_prefix screened screened_complete S01_link S19A_link 53 53 53 53 53 53 53 53 53 53 50 50 50 3 3
+states [('missing link', 1), ('scored', 53)]
+exact issue clock changes 0 exact category changes 0 0 0 0
+feature changes >1e-9 0 0 0 0 0 0 0 0 0 0 0
+changed direction, inference, unresolved, exact outcome 0 0 0 0
+max abs probability change A 0
+max abs probability change B 0
+max abs probability change D 0
+max abs probability change S 0
+original CRPS ms A B D S, A-B D-S 53.963620955 54.188207801 53.519815976 53.905290563 -0.224586846 -0.385474587
+features CRPS ms A B D S, A-B D-S 53.963620955 54.188207801 53.519815976 53.905290563 -0.224586846 -0.385474587
+features+target CRPS ms A B D S, A-B D-S 53.963620955 54.188207801 53.519815976 53.905290563 -0.224586846 -0.385474587
+sensitivity flag False
+version both rows 3960 inventory incl children 103
+shift, mutual links, case links -30 0 0
+shift, mutual links, case links 30 0 0
+shift, mutual links, case links 0 3770 222
+missing lines [] restored (S01,S19A,inventory) [(177, 3935, True), (297, 3937, True), (1250, 1237, True)]
+lost decisions 0 added 3
+new S01 incumbent 176 screened False
+new S01 incumbent 297 screened False
+new S01 incumbent 1249 screened False
+all mapped block roles prefix transport sign status endpoint within complete screened_prefix screened screened_complete S01_link S19A_link 111 111 111 111 111 111 111 111 111 111 105 105 105 9 9
+states [('scored', 111)]
+unresolved mapped block roles prefix transport sign status endpoint within complete screened_prefix screened screened_complete S01_link S19A_link 54 54 54 54 54 54 54 54 54 54 50 50 50 3 3
+states [('scored', 54)]
+exact issue clock changes 1 exact category changes 0 0 0 0
+feature changes >1e-9 0 0 0 0 0 0 0 2 0 0 0
+changed direction, inference, unresolved, exact outcome 0 0 0 0
+max abs probability change A 5.92717042637e-05
+max abs probability change B 5.6218523476e-05
+max abs probability change D 3.31781531324e-05
+max abs probability change S 7.0958559712e-05
+original CRPS ms A B D S, A-B D-S 54.519664071 54.743859419 54.075133534 54.457736549 -0.224195348 -0.382603015
+features CRPS ms A B D S, A-B D-S 54.519660190 54.743855363 54.075135479 54.457735350 -0.224195174 -0.382599871
+features+target CRPS ms A B D S, A-B D-S 54.519660190 54.743855363 54.075135479 54.457735350 -0.224195174 -0.382599871
+sensitivity flag False
+paired checks passed
