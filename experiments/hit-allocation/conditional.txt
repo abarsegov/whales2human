@@ -1,0 +1,25 @@
+toy 54 complete schedules, all strata and return identities verified
+early training {'199': 361, '182': 49, '186': 84} total 494
+filled minutes [('244a', 140), ('255b', 117)]
+test minutes 392 starts 60 keys cab85a0f1ffbef5c60f4f590ec3af4a5283105777df430b2f1badd8386cba58f
+controls {'runs': 113, 'mixed': 52, 'changed': 204, 'rejected': 46, 'movable starts': 24}
+draw counts 129775 36754 9719 133125 19587 real -0.0047190747 0.0032559685 0.0003383551 0.0217552661
+all 113 run schedules and every history checked against the independent screening
+pair hits observed unconditional same-count same-return, residual, fraction retained in same-count and same-return
+241 14 -0.0047190747 -0.0034261558 -0.0048287159 -0.0050541013 0.0001096412 0.211729054 0.000215242347
+245 7 0.0032559685 -0.0022754924 0.0032278427 0.0035117220 0.0000281258 0.244444444 0.0666666667
+255 11 0.0003383551 -0.0033806582 -0.0005835742 -0.0005835742 0.0009219293 0.282186949 0.282186949
+259 6 0.0217552661 0.0167830344 0.0222621112 0.0222621112 -0.0005068451 0.666666667 0.666666667
+mean observed unconditional same-count same-return 0.0051576287 0.0019251820 0.0050194159 0.0050340394
+observed minus control: total, y0, y1
+all 0.0032324467 0.0018022519 0.0014301948
+same-count 0.0001382128 0.0003508207 -0.0002126079
+same-return 0.0001235893 0.0002857686 -0.0001621793
+same-count fraction 0.042757946 pairs positive 3 pass False
+exact overall and pair-weighted hit fractions 0.2922624483 0.1136054443
+exact crossed pooled then pair 00,01,10,11 0.7041730744 0.0035644774 0.1822214814 0.1100409669
+draw order pooled, pair-weighted hits, full gain >= observed, 000 through 111 140879 249 367 333 35071 1280 4096 17725
+pooled above 58172 count-only 39167 model-only 582 disagreements 39749 0.19874500
+weighted above 22521 count-only 4463 model-only 1529 disagreements 5992 0.02996000
+at least halved True
+stratum masses and integrated gains agree for every pair
