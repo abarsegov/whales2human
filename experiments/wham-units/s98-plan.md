@@ -1,0 +1,36 @@
+# Peleng · S98 · Can any direction in the old source span preserve a clean gap?
+
+31 December 2026 UTC · Retrospective mathematical audit of two sealed synthetic banks · [S96](https://github.com/abarsegov/whales2human/blob/e1f226c5b807a517a3ea25c78158f2b2d643d58a/experiments/wham-units/s96-status.md) · [S97](https://github.com/abarsegov/whales2human/blob/839cd818a51a23662d3568cc05da4fb7f78c2fd4/experiments/wham-units/s97-status.md)
+
+**Question.** S96's leading component did not recover the separated delays from WhAM. S97's guided centroid could often predict the side of an acoustic boundary but missed the reliability gate. Distinguish choosing the wrong direction from the stronger obstruction that even the best direction in a specified linear space cannot keep every event on the right side of a wide empty interval. Give the optimizer all true signs, including those of the evaluation events. This is a feasibility diagnostic on already inspected data. It cannot validate any discovery procedure.
+
+## Scope locked before solving
+
+Use the exact S96 and S97 event banks, clocks, truth and ledgers. S96 ledger SHA-256 64017948be56da538bc4662ab3fe390d9d0ffaf13aff4dda62c934cb12f1cd06 and S97 ledger SHA-256 d8ced7aac94ec0af578613b9959e9e182405469f60dd343026a1427f430bb4a8. No new measurements or training. Do not change or score the stopped discovery rules. The S97 recordings were new relative to S96. Both banks have known outcomes now. No unused recordings are being claimed.
+
+Use each of the two S96 G recordings separately as the source in each of 24 draws. A source has 30 independent events. Append the two corresponding S97 recordings, 30 events each. No matches across recordings. Check the two chronological placements per recording, both detection clocks, the expected counts and the 35 ms coverage and 70 ms correspondence rules. Stop on any missing coverage. G has separated delays. R has a 5% chance per event of a uniform intermediate value and shares all other draws with G. F is uniform over the full range. All three use S96 G as the source. Y uses the exact G vectors with physical signs independently permuted within each of the three recordings by PCG64 [26123198, draw, 10 × source + recording] for recording 0, 1 and 2. A diagnostic in each panel sees its own signs and solves afresh. Never compare a G-trained predictor against R or F as part of this calculation. No noise signs exist and the eligibility result of S97 stands.
+
+As in S97, compute both placement scaling factors separately from each S96 source. Subtract its placement means, divide by its centered Frobenius norms, average and repeat centering and scaling on the source only. Apply these fixed maps to both later recordings. H is frozen WhAM block 10 at WhAM peaks, D is the codec at those same peaks. U is the matched four-band centroid control at native peaks, T the previous-interval control. No other layers, times or detectors. Primary H uses the entire numerically resolved span of the centered 30 old event vectors, at most 29 directions. Compare D, U and T with the same definition. In H and D separately also restrict to the first four principal directions, the fixed diagnostic dimension of S74. Use relative singular cutoff 10⁻⁹, require no singular values in [0.5,2] times the cutoff and require a relative fourth/fifth separation above 10⁻⁸. No dimension search.
+
+## Optimization
+
+Let X be the centered source matrix, V its retained right singular vectors, Σ the corresponding diagonal of positive singular values. Evaluate all 90 rows in these coordinates with columns V Σ⁻¹ and append a constant column 1/√30. Write E for the resulting matrix and W for its first 30 rows. W has orthonormal columns to tolerance. This is a change of coordinates within the given space. Let y be the true sign (or permuted sign for Y), and let d be 1/2 on the source and 1/4 on the later events.
+
+Maximize g over coefficients b and a single cut c subject to
+
+```
+−1/2 ≤ W b ≤ 1/2
+y_i ((E b)_i − c) ≥ d_i g   for every event i.
+```
+
+The intercept allows any projection with source range ≤1. For a positive solution both signs occur in the source, hence g ≤1. The cut is free. A gap of g = .40 gives at least .20 clearance per side on the source and .10 on the later data, in units of source range. It need not be the midpoint of a selected spacing. This is an exact-sign requirement. Prior rules allowed sign errors and used other gates. Infeasibility here does not rule out approximate prediction. The span includes data-dependent combinations of the old centered vectors, including any principal direction in that span and the old difference of class means, up to numerical resolution. It excludes ambient directions outside the span, learned metrics, new detectors and nonlinear maps.
+
+For each optimum save both a witness and an upper bound. Nonnegative weights m with dᵀm = 1 and yᵀm = 0 eliminate the cut. If Wᵀu = Eᵀ(y ⊙ m), every feasible g is at most ||u||₁ / 2 by multiplication of the inequalities. Repair floating dual weights by balancing the two signs and normalizing their d-weight. Correct the residual of the last equality in the column space of W. Normalize the primal score range with its cut. Use the feasible zero solution as a lower bound if necessary. Require a bound interval no wider than 10⁻⁶ with residuals below 10⁻⁷ and stable thresholds in an independent implementation. A threshold inside a nontrivial uncertainty interval is unresolved. Report numerical bounds, not exact rational proofs.
+
+## Reports and stop
+
+For each arm and panel report source rank, median of the worse of two source optima and paired counts reaching .40 for both sources. Also report positive separation above 10⁻⁶ as a numerical diagnostic, with no inference of mathematical zero below that resolution. Expose interpolation by reporting how many sources have rank 29 and hence can fit arbitrary signs perfectly on the source alone. Report the G cross-tabulation of H and D and the cases of G feasibility also feasible on R, F or Y. Counts use 24 draws, never 48 independent draws. Do not interpret comparisons between coupled panels as independent.
+
+For a conclusion of widespread feasibility require both source optima at least .40 in ≥20/24 H G draws, U G in ≥20/24, and at most one H Y and T G success each. A shortage of G support is a constraint on this exact linear target. R and F successes expose lack of specificity of the oracle. Passing cannot authorize a field trial or resurrect a stopped readout. No model-only discovery result is possible here.
+
+Freeze plan, computation and examples before using either bank for optimization. One CPU run, 24 × 2 × 6 × 4 = 1,152 problems, no alternative seeds, tuning or selected exclusions. Verify independently on all problems with separate feature construction, subspace reconstruction and primal/dual arithmetic. Require agreement on threshold classifications and upper minus lower ≤10⁻⁶. Stop on integrity, rank, coverage, solver, audit or resource failure. Budget 90 CPU minutes, 2 GiB additional retained storage and no GPU. Include toy cases, archive replay and a reproducible status. No field recordings, no new synthesis, no external assessment or schedule change. Existing W2, W v1.0, C134 and S97 holds remain in force.
