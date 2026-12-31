@@ -1,0 +1,16 @@
+{
+ "prior": "d38c87a6f18b20ad321fe51ba50b316098768ba37d188e8f83db6267740fe64f",
+ "inputs": "1e5344ff0edbebf98228d1acca691b117099a914007e9f251d5899d967c2addf",
+ "source": {
+  "s99_common.py": "1db5cafe8b6c73bc0fabb8a6f3b460d8b64aa3f606b97b8635079a3003df31eb",
+  "s99_source.py": "1cd4ca30e831de6cdcfeb9c2a48b011a63d0d4bfe392ce0d8f200d32350a5e57"
+ },
+ "code": {
+  "s118-plan.md": "af9aa3d557e0cec5f911802f0746f88a1d5ed607fa2c0477db83621fff1d0878",
+  "s118_lock.py": "3a3032cc5e182baf31ffe76fbe71411d9796332413cfa7ff4722392e0b2e315d",
+  "s118_score.py": "75880f11a0744949a68ae7fc2e2754028f29931f360b4c7bb00469352f2ebb6d",
+  "s118_examples.py": "f65177ffc591261be38f762e107ead8b0d7ff190d792713a0793ef5bb3004ae4"
+ },
+ "lag": "d0290a31760a071fcf03bfb5854cf815ffab2a9b3fc7396db4ccd6a2c8fc0290",
+ "eligible": 384
+}

@@ -1,0 +1,12 @@
+{
+ "lock": "524e22bdc3784fc85d5b48fd8215915b8df0a223efc2e6e6f40eb1e770f0fa8c",
+ "outputs": {
+  "s118-scan.csv": "d8b9106da6ebad5100db5fb5ad64f5934567339a14900d9dddbfa09f00b3cfce",
+  "s118-transfer.csv": "51a27a27a5c2b776e4a8ac4042c47ba098700c034c779a20899d77faef85bcce",
+  "s118-votes.npy": "a2cbd89fe72a7b482343d7be94fa72f243a08a8964e6ec3db387e70a9529cea2",
+  "s118-means.csv": "95805530f1df01bcc016fb495b303fc6b191d73e34ab7eb53c2bdafbce4d9b28",
+  "s118-draws.csv": "7c2853ba70d2442bd558122542f9806c2e5656cddbcf6e0c3ea363be8fb22d44",
+  "s118-contrasts.csv": "d0d16d26464cee8c08da5f3b308e8cca3b333035b78682145cbeb342eca89bbd",
+  "s118-gates.json": "57eae89eca00f00cc6a2b53d7785184114003cef0629d78083608990a51c2108"
+ }
+}

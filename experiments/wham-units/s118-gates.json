@@ -1,0 +1,196 @@
+{
+ "partitions": 258841,
+ "panels": {
+  "G12": {
+   "H": {
+    "both": 258841,
+    "same_sign": true,
+    "max_p": 8.594554099932675e-05,
+    "passes": true
+   },
+   "B": {
+    "both": 1058,
+    "same_sign": false,
+    "max_p": 1.0,
+    "passes": false
+   },
+   "D": {
+    "both": 178123,
+    "same_sign": false,
+    "max_p": 1.0,
+    "passes": false
+   },
+   "T": {
+    "both": 0,
+    "same_sign": false,
+    "max_p": 1.0,
+    "passes": false
+   },
+   "M": {
+    "both": 258841,
+    "same_sign": true,
+    "max_p": 4.043174611952195e-174,
+    "passes": true
+   },
+   "K": {
+    "both": 256657,
+    "same_sign": true,
+    "max_p": 0.47910648418975926,
+    "passes": false
+   },
+   "V": {
+    "both": 258841,
+    "same_sign": true,
+    "max_p": 3.3689058205575903e-06,
+    "passes": true
+   }
+  },
+  "I00": {
+   "H": {
+    "both": 258841,
+    "same_sign": true,
+    "max_p": 2.410471763532287e-08,
+    "passes": true
+   },
+   "B": {
+    "both": 0,
+    "same_sign": false,
+    "max_p": 1.0,
+    "passes": false
+   },
+   "D": {
+    "both": 255985,
+    "same_sign": true,
+    "max_p": 0.16167039222616322,
+    "passes": false
+   },
+   "T": {
+    "both": 0,
+    "same_sign": false,
+    "max_p": 1.0,
+    "passes": false
+   },
+   "M": {
+    "both": 258841,
+    "same_sign": true,
+    "max_p": 4.043174611952195e-174,
+    "passes": true
+   },
+   "K": {
+    "both": 253036,
+    "same_sign": false,
+    "max_p": 1.0,
+    "passes": false
+   },
+   "V": {
+    "both": 258841,
+    "same_sign": true,
+    "max_p": 9.748184344284333e-06,
+    "passes": true
+   }
+  },
+  "G00": {
+   "H": {
+    "both": 258841,
+    "same_sign": true,
+    "max_p": 1.0720698653979277e-06,
+    "passes": true
+   },
+   "B": {
+    "both": 109,
+    "same_sign": false,
+    "max_p": 1.0,
+    "passes": false
+   },
+   "D": {
+    "both": 178229,
+    "same_sign": true,
+    "max_p": 1.0,
+    "passes": false
+   },
+   "T": {
+    "both": 6,
+    "same_sign": false,
+    "max_p": 1.0,
+    "passes": false
+   },
+   "M": {
+    "both": 258841,
+    "same_sign": true,
+    "max_p": 8.08634922390439e-174,
+    "passes": true
+   },
+   "K": {
+    "both": 255723,
+    "same_sign": false,
+    "max_p": 1.0,
+    "passes": false
+   },
+   "V": {
+    "both": 258841,
+    "same_sign": true,
+    "max_p": 3.1776871286502155e-07,
+    "passes": true
+   }
+  }
+ },
+ "controls": true,
+ "transfer": true,
+ "temporal": {
+  "flags": {
+   "H": {
+    "GI": 0,
+    "CI": 0,
+    "SI": 0,
+    "GC": -1,
+    "GS": 0
+   },
+   "B": {
+    "GI": 0,
+    "CI": 0,
+    "SI": 0,
+    "GC": 0,
+    "GS": 0
+   },
+   "D": {
+    "GI": 0,
+    "CI": 0,
+    "SI": 0,
+    "GC": 0,
+    "GS": 0
+   },
+   "U": {
+    "GI": -1,
+    "CI": -1,
+    "SI": -1,
+    "GC": 0,
+    "GS": 0
+   },
+   "T": {
+    "GI": 0,
+    "CI": 0,
+    "SI": 0,
+    "GC": 0,
+    "GS": 0
+   },
+   "Y": {
+    "GI": -1,
+    "CI": -1,
+    "SI": -1,
+    "GC": 0,
+    "GS": 0
+   },
+   "M": {
+    "GI": -1,
+    "CI": 1,
+    "SI": 0,
+    "GC": -1,
+    "GS": 0
+   }
+  },
+  "controls": true,
+  "alternation": false,
+  "separation": false
+ },
+ "unit_claim": false
+}
