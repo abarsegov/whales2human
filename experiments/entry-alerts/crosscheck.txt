@@ -1,0 +1,11 @@
+group1_rows=3 group2_rows=3; class policy keep flags
+keep1 keep2 population roster marks scored blocks scored_marks changed_marks H_minus_G
+0 1 full 9083 19 9004 27 18 6 0.000015621332
+0 1 drop_sw16_130 9083 19 8793 26 17 5 0.000000058499
+1 1 full 9069 20 8990 27 19 7 -0.000025584841
+1 1 drop_sw16_130 9069 20 8779 26 18 6 -0.000032769866
+0 0 full 9094 17 9015 27 17 5 0.000001475819
+0 0 drop_sw16_130 9094 17 8796 26 17 5 0.000000058901
+1 0 full 9080 18 9001 27 18 6 -0.000031220468
+1 0 drop_sw16_130 9080 18 8782 26 18 6 -0.000032764345
+Limitation: raw parsing, direct roster and Grid profile/prior construction shared with panel; fitting and marked-minute gain accumulation independent. Same reused data; no independent inference.
