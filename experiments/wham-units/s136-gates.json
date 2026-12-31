@@ -1,0 +1,30 @@
+{
+ "panels": {
+  "B": {
+   "checks": {
+    "acoustic": true,
+    "tail": true,
+    "rank": true,
+    "contrast": true,
+    "directions": true,
+    "timing": true,
+    "shuffle": true
+   },
+   "result": "pass"
+  },
+  "I": {
+   "checks": {
+    "acoustic": true,
+    "tail": true,
+    "rank": true,
+    "contrast": true,
+    "directions": true,
+    "timing": true,
+    "shuffle": true
+   },
+   "result": "pass"
+  }
+ },
+ "discrete": false,
+ "field": false
+}

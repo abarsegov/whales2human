@@ -1,0 +1,40 @@
+{
+ "code": {
+  "s136-plan.md": "8401e0d0cfdb05d0570ef66d72799011dba813b9be8f2d47ef867e46e5efc249",
+  "s136_fit.py": "fb667a76162e5479a6b0341de2ff996dab808b261117b57996a57aa74947941a",
+  "s136_score.py": "917c5852c46edd911e567183f1fe718fcd74e1b04080d73d4fe8190c0b3b3a66",
+  "s136_verify.py": "b4b4b03eda4f9a3d2ee921211269701e7c7aba629c55379b038a7b52ca7ad303",
+  "s136_examples.py": "7d7ff003d79bb926bfecb08d27b33048c01e104ff300cbd476070d63e26a06ad"
+ },
+ "inputs": {
+  "s131-ledger.json": "5fbd56fc30decd9528f92a6227bf1b70505c84e160993766e736de91b36cbddb",
+  "s131-lock.json": "aa28cf2a8daf37d3d55e068923f94fc85ff697d232e46c5b500bc533597008ba",
+  "s131-events.npz": "41f485967f4697cecf3aa6ca3a96cab080fbde7112d548fab003b0a1616f8ad9",
+  "s131-detectors.csv": "05fb52e27fe446b7c4be8a5d7c55d648d839f1d1d3b05a60cf6b2ade46d707ec",
+  "s131-gates.json": "a677855db2079cb9c305eee39bf8c41e54b30a85a649577b50e943821c86170f",
+  "s135-ledger.json": "e4f54cfa6c3da1f65dcd2f66a4bc6f684f2408292ff9ca79e5299ba7f3f2c85e",
+  "s135-lock.json": "f107281bc04dc15392e23f0c7409a9d98777630d1afee4d9d228eebad9048228",
+  "s135-events.npz": "694188bd450f190e9320f7c2067defe931c8d65c3ba1bcdd57ffeb1f46cf4c14",
+  "s135-detectors.csv": "066d4629978be9debe7e0943556fe905dbff628592c54af6455f58553d293f38",
+  "s135-gates.json": "75eb1a4e82e5a6710e54c5f690b0dd5ac088f81c9d6b84f749a8e844a7bd273b"
+ },
+ "matrices": "65c7386396797ffc9a0116ea46f4402043bbe4de76f4beba557792e9768515b5",
+ "support": "63541aad38d0fb9ceb4298d652828c0d1d214eed072bb74c00c97535284191b3",
+ "methods": [
+  "H",
+  "C",
+  "D",
+  "U",
+  "R",
+  "T"
+ ],
+ "shape": [
+  6,
+  2,
+  2,
+  2,
+  360,
+  360
+ ],
+ "scale": 100000
+}

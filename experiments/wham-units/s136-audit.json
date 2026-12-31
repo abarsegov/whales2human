@@ -1,0 +1,47 @@
+{
+  "plan": "881cff855315e96e48dad9e513aa900ce29fc2f9",
+  "code": "f712630bb25592ebda2a1f5ca65c13ccadd4d25a",
+  "lock": "440d4d419b2193b6698fbb9c7ae5a54c7df9d912c875c4642d295c7c62e76e39",
+  "ledger": "3fd327ea1e65a4f9c3b8b6d60a7c3a46b4f7aae3628963c4104979dea9af29d1",
+  "training_draws": [
+    0,
+    11
+  ],
+  "held_draws": [
+    12,
+    23
+  ],
+  "event_widths": {
+    "H": 2560,
+    "D": 64,
+    "U": 4
+  },
+  "train_events": 1440,
+  "scores": 6220800,
+  "resolution": 0.00001,
+  "permutations_including_identity": 65536,
+  "tests": [
+    "H I",
+    "H B"
+  ],
+  "results": [
+    "PASS S136 synthetic ties, position, record, correspondence, scrambling and ridge controls",
+    "PASS S136 sealed shuffled scores 440d4d419b2193b6698fbb9c7ae5a54c7df9d912c875c4642d295c7c62e76e39 CPU 13.547",
+    "PASS S136 comparison 3fd327ea1e65a4f9c3b8b6d60a7c3a46b4f7aae3628963c4104979dea9af29d1 CPU 4.281",
+    "PASS S136 primal refit, all ranks, 786432 totals and decisions, max distance 5.000000000254801e-06 CPU 20.266"
+  ],
+  "inputs": {
+    "s131-ledger.json": "5fbd56fc30decd9528f92a6227bf1b70505c84e160993766e736de91b36cbddb",
+    "s131-lock.json": "aa28cf2a8daf37d3d55e068923f94fc85ff697d232e46c5b500bc533597008ba",
+    "s131-events.npz": "41f485967f4697cecf3aa6ca3a96cab080fbde7112d548fab003b0a1616f8ad9",
+    "s131-detectors.csv": "05fb52e27fe446b7c4be8a5d7c55d648d839f1d1d3b05a60cf6b2ade46d707ec",
+    "s131-gates.json": "a677855db2079cb9c305eee39bf8c41e54b30a85a649577b50e943821c86170f",
+    "s135-ledger.json": "e4f54cfa6c3da1f65dcd2f66a4bc6f684f2408292ff9ca79e5299ba7f3f2c85e",
+    "s135-lock.json": "f107281bc04dc15392e23f0c7409a9d98777630d1afee4d9d228eebad9048228",
+    "s135-events.npz": "694188bd450f190e9320f7c2067defe931c8d65c3ba1bcdd57ffeb1f46cf4c14",
+    "s135-detectors.csv": "066d4629978be9debe7e0943556fe905dbff628592c54af6455f58553d293f38",
+    "s135-gates.json": "75eb1a4e82e5a6710e54c5f690b0dd5ac088f81c9d6b84f749a8e844a7bd273b"
+  },
+  "physical_labels_used": false,
+  "automatic_order_for_training": true
+}
