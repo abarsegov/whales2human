@@ -1,0 +1,28 @@
+pivot first grid ms after detection and first outside 482 500
+nominal cardinalities [4, 9, 2]
+gained group, pivot involvement 182 False
+nominal first timely True success 1
+shifted first timely False success 0
+allow order witness True
+allow hard 15 -0.066667 -0.066667
+allow grade 15 -0.066931 +0.004569
+retain order witness False
+retain hard 15 -0.066667 -0.066667
+retain grade 15 -0.049527 +0.004569
+direct witness on common links []
+scenario 482 shifts 1 patterns 1
+common adj 0 value 1/15 rounds 3 pure 81 opt [(27, '1')]
+rates full=1/3 outside=2/11 no-pivot=2/7 vs-earlier=1/15 clock=1/15
+dual [('vs-earlier', '1')]
+scenario all-links shifts 364 patterns 30
+common adj 0 value 1/15 rounds 3 pure 81 opt [(27, '1')]
+rates full=1/3 outside=2/11 no-pivot=2/7 vs-earlier=1/15 clock=1/15
+dual [('vs-earlier', '1')]
+scenario same-size shifts 457 patterns 40
+common adj 0 value 1/15 rounds 3 pure 81 opt [(27, '1')]
+rates full=1/3 outside=2/11 no-pivot=2/7 vs-earlier=1/15 clock=1/15
+dual [('vs-earlier', '1')]
+scenario whole shifts 1001 patterns 85
+common adj 0 value 1/15 rounds 3 pure 81 opt [(27, '1')]
+rates full=1/3 outside=2/11 no-pivot=2/7 vs-earlier=1/15 clock=1/15
+dual [('vs-earlier', '1')]
