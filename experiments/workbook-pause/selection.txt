@@ -1,0 +1,30 @@
+additional link fails ['outside pause bands or role unknown']
+crosswalk eligible old/direct 430 430 sets identical True
+primary all 600 bands 214 386 dates 11 contrast_pp +34.61872
+primary key 435 bands 118 317 dates 11 contrast_pp +37.08402
+lost dates []
+primary common 11 selected n 117 317 all / key / key minus all pp +34.61872 +37.08402 +2.46531
+2014-04-16 3 27 3 26 change / without date pp +3.41880 +2.36996
+2014-04-24 1 10 1 10 change / without date pp +0.00000 +2.71184
+2015-03-02 125 128 39 76 change / without date pp -10.42552 +3.75439
+2015-03-19 25 30 25 29 change / without date pp -1.60920 +2.87276
+2015-03-26 23 87 19 87 change / without date pp +2.28833 +2.48300
+2015-03-31 10 35 10 35 change / without date pp +0.00000 +2.71184
+2015-04-01 9 13 9 13 change / without date pp +0.00000 +2.71184
+2015-04-07 2 8 2 8 change / without date pp +0.00000 +2.71184
+2015-04-10 8 37 2 22 change / without date pp +33.44595 -0.63276
+2016-04-24 2 3 2 3 change / without date pp +0.00000 +2.71184
+2016-05-13 5 8 5 8 change / without date pp +0.00000 +2.71184
+primary omission range pp -0.63276 +3.75439
+pooled all 600 bands 214 386 dates 10 contrast_pp +35.58897
+pooled key 435 bands 118 317 dates 10 contrast_pp +38.30080
+lost dates []
+pooled common 10 selected n 117 317 all / key / key minus all pp +35.58897 +38.30080 +2.71184
+pooled omission range pp -0.70307 +4.17154
+no061b all 347 bands 89 258 dates 10 contrast_pp +33.67434
+no061b key 320 bands 79 241 dates 10 contrast_pp +37.42873
+lost dates []
+no061b common 10 selected n 78 241 all / key / key minus all pp +33.67434 +37.42873 +3.75439
+no061b omission range pp +0.45533 +4.35034
+stable five-point shift False
+signed-weight and date calculations agree
