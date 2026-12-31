@@ -1,0 +1,36 @@
+file 230 4 LP20 earlier False A251099 A569851 B6101735 A911000 A3084564
+constraint L A569851 B6101735 236766 241267
+constraint U B6101735 A911000 104407 99918
+speed free-rate bounded-rate 20.718 20.718 allow20 False False
+survivors 896 of 1024
+first feasible 1 bits 0000000100 merged later 0 separated later 1
+constraint L A569851 B6101735 236766 241267
+constraint U A911000 A3084564 2173556 2169257
+speed free-rate bounded-rate 6.867 6.867 allow20 True True
+file 230 8 LP20 earlier True A251099 A569851 B6101735 A911000 A3084564
+constraint L A569851 B6101735 236766 241267
+constraint U B6101735 A911000 104407 99918
+speed free-rate bounded-rate 19.466 19.466 allow20 True True
+survivors 1024 of 1024
+first feasible 1 bits 0000000000 merged later 0 separated later 0
+constraint L A569851 B6101735 236766 241267
+constraint U B6101735 A911000 104407 99918
+speed free-rate bounded-rate 19.466 19.466 allow20 True True
+file 446 4 LP20 earlier False B6676283 B6804100 A1632011 B7327991 B7992945 A2758737 A3106914
+constraint L A1632011 B7327991 439961 442264
+constraint U B7992945 A2758737 21346 19586
+speed free-rate bounded-rate 27.353 37.455 allow20 False False
+survivors 8192 of 16384
+first feasible 1 bits 00000000000100 merged later 0 separated later 1
+constraint L A1632011 B7327991 439961 442264
+constraint U B6804100 A1632011 83945 81626
+speed free-rate bounded-rate 10.346 10.346 allow20 True True
+file 446 8 LP20 earlier False B6676283 B6804100 A1632011 B7327991 B7992945 A2758737 A3106914
+constraint L A1632011 B7327991 439961 442264
+constraint U B7992945 A2758737 21346 19586
+speed free-rate bounded-rate 22.768 28.694 allow20 False False
+survivors 8192 of 16384
+first feasible 1 bits 00000000000100 merged later 0 separated later 1
+constraint L A1632011 B7327991 439961 442264
+constraint U B6804100 A1632011 83945 81626
+speed free-rate bounded-rate 9.060 9.060 allow20 True True
