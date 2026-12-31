@@ -1,0 +1,34 @@
+empty, extra partial (length, original, added) 10 [(53, 2, 25), (48, 3, 17)]
+added, added on baseline, omitted dives and baseline minutes 257 220 12 487
+filled 67
+normal directions, intersections, feasible 15 313618 13705
+MAE B, count, bounded, unlimited, pattern 1.46729835 1.64013068 1.60068977 1.58696022 1.24873249
+unlimited gain, gap to B, pattern gap to B 0.05317046 0.11966187 -0.21856585
+invariant n, contribution to count minus B 36 0.11248774
+one winner and span -1.01232381 -0.71309827 0.48152266 0.62194971 0.62194971 1.63427353
+gains by group -0.04826729 0.26081909 -0.17800640 0.17813645
+worse than B, reaches .05 True True
+original 67
+normal directions, intersections, feasible 15 216574 11092
+MAE B, count, bounded, unlimited, pattern 1.46729835 1.68013871 1.63245773 1.60809409 1.27961056
+unlimited gain, gap to B, pattern gap to B 0.07204463 0.14079574 -0.18768779
+invariant n, contribution to count minus B 39 0.13165761
+one winner and span -0.94356281 -0.94356281 0.32767334 0.77972614 0.77972614 1.72328895
+gains by group -0.09660165 0.38295310 -0.21884942 0.22067649
+worse than B, reaches .05 True True
+dropped 55
+normal directions, intersections, feasible 14 160533 8182
+MAE B, count, bounded, unlimited, pattern 1.59661426 1.82679798 1.72077728 1.60453110 1.07057007
+unlimited gain, gap to B, pattern gap to B 0.22226688 0.00791684 -0.52604418
+invariant n, contribution to count minus B 31 0.19542602
+one winner and span -1.34488613 -0.79554594 -0.79554594 0.62916620 2.30681181 3.65169795
+gains by group -0.13006495 0.58719560 0.21589512 0.21604175
+worse than B, reaches .05 True True
+empty-only 59
+normal directions, intersections, feasible 14 174432 9059
+MAE B, count, bounded, unlimited, pattern 1.60253823 1.83571538 1.73185535 1.62704328 1.16049253
+unlimited gain, gap to B, pattern gap to B 0.20867210 0.02450505 -0.44204569
+invariant n, contribution to count minus B 34 0.17016813
+one winner and span -1.00350478 -1.00350478 -1.00350478 0.60434139 2.40617295 3.40967772
+gains by group -0.19663311 0.71678913 0.15585202 0.15868037
+worse than B, reaches .05 True True
