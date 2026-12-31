@@ -1,0 +1,29 @@
+issues exact clear_of_all_issues paired paired_with_case_depth complete histories
+flow 253a>b 36 36 28 21 21 20 7 median/max L1 25.141 234.355
+effect 253a>b 7 0 13 mean median -7.082014 +0.401030 omit -11.802568 +1.250153 pass True robust False
+flow 253a>c 14 14 8 7 7 7 4 median/max L1 119.275 133.347
+effect 253a>c 3 0 4 mean median +24.046968 +17.090492 omit +4.404242 +48.224160 pass False robust False
+flow 253b>a 27 27 21 20 19 19 5 median/max L1 21.661 170.484
+effect 253b>a 10 0 9 mean median -4.076276 -0.402600 omit -7.886679 -0.803236 pass True robust True
+flow 253b>c 11 11 7 6 6 6 4 median/max L1 127.683 257.780
+effect 253b>c 4 0 2 mean median -16.613199 -7.499843 omit -38.809061 +0.863693 pass True robust False
+flow 253c>a 22 22 14 10 10 9 5 median/max L1 128.461 271.474
+effect 253c>a 5 0 4 mean median -24.027748 -25.681483 omit -43.025999 -11.339863 pass True robust True
+flow 253c>b 19 19 10 8 8 7 4 median/max L1 103.151 170.234
+effect 253c>b 4 0 3 mean median +2.396900 -5.585245 omit -16.196816 +21.368476 pass False robust False
+flow 253 129 129 88 72 71 68 19 median/max L1 49.172 271.474
+effect 253 33 0 35 mean median -5.145756 +0.161754 omit -7.890599 -1.809728 pass True robust True
+flow 140a>b 68 68 40 29 29 29 8 median/max L1 121.345 232.167
+effect 140a>b 12 0 17 mean median +14.859770 +6.995594 omit +8.566363 +22.193315 pass False robust False
+flow 140b>a 62 58 24 21 21 21 6 median/max L1 88.623 308.991
+effect 140b>a 13 0 8 mean median -14.350969 -22.873639 omit -19.837571 -8.283940 pass True robust True
+flow 140 130 126 64 50 50 50 14 median/max L1 117.694 308.991
+effect 140 25 0 25 mean median +2.591260 -1.318931 omit -2.013896 +6.306660 pass False robust False
+flow 215a>b 10 10 7 7 6 6 3 median/max L1 98.461 163.825
+effect 215a>b 2 0 4 mean median +25.548700 +29.899666 omit +2.275537 +41.252984 pass False robust False
+flow 215b>a 2 2 0 0 0 0 0 median/max L1 NA
+effect 215b>a unsupported
+flow 215 12 12 7 7 6 6 3 median/max L1 98.461 163.825
+effect 215 2 0 4 mean median +25.548700 +29.899666 omit +2.275537 +41.252984 pass False robust False
+original 14 flows and 42 scores match within display precision
+confirmed schedules and matching constraints, projected and squared contrasts agree
