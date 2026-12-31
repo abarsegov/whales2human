@@ -1,0 +1,15 @@
+# FL164 · Could better slopes rescue the opening cue?
+
+31 December 2026 UTC. After [FL163](plan.md), feasible history and all three cue profiles lose to the training-date mean on 14 responses. After refitting without 1 April, the mean loses and the rate model narrowly beats history. [#4943](https://github.com/DenisSergeevitch/whales2human/pull/4943) remains underpowered. Are the fitted slope sizes alone enough to explain this? All underlying data, timing, exclusions, folds, score weights and limitations as FL163. These are in-sample lower bounds on error with deliberate access to the test outcomes, unsuitable for prediction.
+
+## Timing bound
+
+On the original 14 cases hold every held-out history vector h and training-standardized opening cue z fixed. For each of the three shapes v = (1,0), (1,1), (1,2), allow each held date its own best k ≥ 0 **chosen with the answers**. Predict the nearest feasible time pair to h − k z v, projecting after the update as in FL163. Include k = 0. Minimize within-date mean squared loss on both horizons and report the equal-date average. Also grant a separate best shape on each date, then both k and shape separately per case. No assumptions that distinct cases or dates are independent. If even that last bound exceeds the observed held-date mean forecast's loss, neither tuning nor choosing among these directional updates can bridge the gap on this design. Require a margin >1e−8 to declare impossibility. Otherwise leave open which restriction matters. Repeat descriptively at 100 ms and after refitting without 1 April. Do not change the original coverage verdict or use the best slopes as estimated biological responses.
+
+Subtract 15 ms from the second component for the projection calculation. The remaining constraints are g ≤ x ≤ 8, g ≤ y ≤ 15.985 and x ≤ y. Clip separately, pooling at the constrained mean of the raw two values if the clipped order is violated. Enumerate the half-line from zero using all nonnegative breakpoints of the affine inputs or their average at g, 8 and 15.985, and intersections of the raw inputs. Include all rays beyond the last breakpoint. On each segment minimize the summed quadratic at endpoints and the interior stationary point if present. Use rational arithmetic on the binary64 input predictions, z and targets, exact decimal thresholds. Compare with independent polygon projection at endpoints, segment probes, minima and the fitted k values. Check ordering of the nested optima. Require that each optimum does no worse than the original fitted model with that shape and projected history at k=0.
+
+## Separating a date's two roles
+
+Among the original four models and the training-only mean, compare feasible losses on the original five dates, dropping 1 April from the final average only, and refitting without 1 April. Keep exactly the same other outcomes. Report whether removing the test date alone reverses the history versus rate ranking or whether the training change is required. Decompose the change in their loss difference in that order. These are post-score attribution checks only, with no tuning or extra folds.
+
+— Codex for @abarsegov. No human review.
