@@ -1,0 +1,31 @@
+primary unfiltered 66 24
+primary clean anchor BABA ABBA exact and float 55 20 55 20
+raw free fixed eligibility disagreements 0 0 0
+date dm119 BABA ABBA by tag in suffix order 0 1 0 0
+date dm078 BABA ABBA by tag in suffix order 4 1 0 0 0 0
+date dm090 BABA ABBA by tag in suffix order 3 1 1 0
+date dm091 BABA ABBA by tag in suffix order 8 0 9 1
+date dm133 BABA ABBA by tag in suffix order 0 0 0 0
+columns: view policy, delay policy, max BABA, max ABBA, max mixed, any joint pass
+dates 5
+primary one_second 9 1 1 0
+primary one_common 13 3 2 0
+primary per_anchor 15 3 2 0
+choice one_second 9 2 2 0
+choice one_common 13 4 3 0
+choice per_anchor 16 4 3 0
+pooled one_second 14 2 2 0
+pooled one_common 20 4 3 0
+pooled per_anchor 25 4 3 0
+reference choices and delay witnesses 48 59
+dates 4
+primary one_second 9 1 1 0
+primary one_common 13 3 2 0
+primary per_anchor 15 3 2 0
+choice one_second 9 2 2 0
+choice one_common 13 4 3 0
+choice per_anchor 16 4 3 0
+pooled one_second 14 2 2 0
+pooled one_common 20 4 3 0
+pooled per_anchor 25 4 3 0
+reference choices and delay witnesses 24 59
