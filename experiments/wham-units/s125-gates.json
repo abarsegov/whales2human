@@ -1,0 +1,16 @@
+{
+ "contrasts": {
+  "HK": false,
+  "HT": false,
+  "HD": false,
+  "DK": true,
+  "RK": false,
+  "TK": false
+ },
+ "controls": true,
+ "gap": true,
+ "primary": false,
+ "beats_D": false,
+ "temporal_claim": false,
+ "unit_claim": false
+}
