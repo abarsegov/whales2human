@@ -1,0 +1,22 @@
+directed missing targets ('empty', 84) ('empty_recovers', 3) ('sparse', 34) ('sparse_recovers', 16)
+undirected edges multiplicities [(1, 153), (2, 400)]
+all edges runs changing_runs 553 30 10 paired declines recoveries opposing 17 0 3
+all joint shifted gain omit_min omit_max 0.034216205 0.033919804 0.000296400 -0.002566942 0.008927311
+all change matrix [-1,0,1] row major 0 9 1 8 367 89 2 60 17
+all matched edges runs observed control net 501 19 0.018633986 0.015285930 0.003348056
+BACNH runs gain 20 -0.011387235
+CBCH runs gain 3 0.015151515
+CQSH runs gain 14 0.002976190
+KEMFH runs gain 4 0.000000000
+mutual edges runs changing_runs 400 30 9 paired declines recoveries opposing 11 0 2
+mutual joint shifted gain omit_min omit_max 0.035075151 0.035547833 -0.000472682 -0.004799326 0.008131708
+mutual change matrix [-1,0,1] row major 0 5 1 7 262 65 1 48 11
+mutual matched edges runs observed control net 352 19 0.019382185 0.023717114 -0.004334929
+first edges runs changing_runs 341 30 8 paired declines recoveries opposing 16 0 2
+first joint shifted gain omit_min omit_max 0.032192011 0.027829301 0.004362710 0.000883384 0.013133838
+first change matrix [-1,0,1] row major 0 6 1 5 229 46 1 37 16
+first matched edges runs observed control net 288 19 0.021083470 0.013830449 0.007253021
+empty edges runs changing_runs 553 30 7 paired declines recoveries opposing 14 0 0
+empty joint shifted gain omit_min omit_max 0.027337860 0.021055519 0.006282341 0.004509583 0.006498973
+empty change matrix [-1,0,1] row major 0 1 0 2 404 74 0 58 14
+empty matched edges runs observed control net 501 19 0.010564211 0.012514905 -0.001950694
