@@ -1,0 +1,74 @@
+{
+ "files": {
+  "s102-ledger.json": "77b62db8b1ab045461d180a0d10a5e892617c0b3ae0115346b90a5c4383d58d2",
+  "s102-lock.json": "1da7a7203068d06656e6bf3311e2e484fbc03ada90aec7b07435208c34355f6c",
+  "s102-seal.json": "a71282330065662ade258f695166d202f8b162f1551a58ab1cfcd67cd941e069",
+  "s102-events.npz": "63714f19b8cb6ebfd56c9aa8ca035c3ed24c9d083df6a6b0553a26717e944cef",
+  "s102-truth.json": "dfbc0a9fc3f486c2623118eb4fbaad3d4fd21393ac42d223eac188e221f61edd",
+  "s102-preflight.json": "ff497cee6cc1e352fe9a22fa312b1cbf1a8e84e1e18c8a57565f79c2879cdcf6",
+  "s99-ledger.json": "013cc34c95140f16c8f21ca0d7babe10476faa5e4602033145ba8ed441caec1d",
+  "s99-lock.json": "36c513d567acda1339768618babbadb0282340f2f7f823acc41560db03ae0ebb",
+  "s99-seal.json": "fb0a30c3a80530c92745d1b573a3c50b03887538714d397f28dde80e8b68590a",
+  "s99-events.npz": "df5f36e61e59847185a113fdd396703d5a09781036a509d832a5ab1ee88bee18",
+  "s99-truth.json": "abca5873a65208ec51c44b4a26be45f0329520602efcf5ea5eb32e32f19bc28c",
+  "s99-preflight.json": "96870c678f0f30425282fb05f38ae6127a6782ce7f673a439f216218ceed0d7c",
+  "s102-stop.json": "bba58ea54ae189cbe6545bc123a1e838f41ae35d82f2b314c80d54b5470130e5",
+  "s106-plan.md": "ee2530570e341aae053ec852c7da95a5a1b2506293ef433eb6c45ae711361e69",
+  "s106_common.py": "5c3e7edcf8505f90a5e9e1d3f7e3991c3c2421b609a5663b67fdf7604ff3f3f3",
+  "s106_lock.py": "92f3a35c2b4bd64b3b60ceaeeeddb34c3f514218b10f7af8221bd069e3ac58d3",
+  "s106_score.py": "9bac4bfb5749b5ffdf2739efa9499ab620ad11be3748dd1eac53e7e465033804",
+  "s106_examples.py": "72e5d982630ebf378a5115e45219ce76ca3e4c2f043cbdb85548d150d94c44d3"
+ },
+ "fit": [
+  {
+   "arm": "H",
+   "dim": 1280,
+   "ridge": 658.716797092598,
+   "intercept": -756.9296104288552,
+   "norm": 2633.5109713032225
+  },
+  {
+   "arm": "V",
+   "dim": 1280,
+   "ridge": 658.716797092598,
+   "intercept": 337.8382853996073,
+   "norm": 1588.6919317920117
+  },
+  {
+   "arm": "D",
+   "dim": 32,
+   "ridge": 658.598543662491,
+   "intercept": 888.1589955031288,
+   "norm": 1295.252123884779
+  },
+  {
+   "arm": "J",
+   "dim": 1280,
+   "ridge": 712.6701816797693,
+   "intercept": -297.1968227678771,
+   "norm": 2384.982323643227
+  },
+  {
+   "arm": "K",
+   "dim": 32,
+   "ridge": 732.7366194159835,
+   "intercept": 1518.9310675947431,
+   "norm": 1165.1403347322687
+  },
+  {
+   "arm": "U",
+   "dim": 4,
+   "ridge": 463786.2044156776,
+   "intercept": -0.5156748005229836,
+   "norm": 31.720500353220455
+  },
+  {
+   "arm": "T",
+   "dim": 1,
+   "ridge": 11538.01138791233,
+   "intercept": -1933.198630690731,
+   "norm": 10.24473273573885
+  }
+ ],
+ "predictions": "81601967abdb7f239efaaf88612c9fd7461150d22e71dd870bac217598e592bc"
+}
