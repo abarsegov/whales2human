@@ -1,0 +1,53 @@
+N 392 60 context 0.349431955 updated 0.342934840
+log, Brier, lower, upper 0.006497115 0.001827704 0.002453692 0.000388015
+no lower 0.004043423 no upper 0.006109100 lower mechanism False
+width where update helps 0.473518 hurts 0.298746
+low contribution 0 down 108 0.001794251
+low contribution 0 up 224 -0.001578777
+low contribution 1 down 22 -0.000797402
+low contribution 1 up 38 0.003035620
+omit 241 log 0.009635832 Brier 0.002530582 lower 0.004162255 upper 0.000412413 False
+omit 245 log 0.007204470 Brier 0.002067279 lower 0.002360027 upper 0.000709885 False
+omit 255 log 0.008076125 Brier 0.002178246 lower 0.003197774 upper 0.000521859 False
+omit 259 log 0.001072034 Brier 0.000534708 lower 0.000094714 upper -0.000092096 False
+omit one row log range 0.005160103 0.007696380 Brier 0.001298518 0.002351854 criterion 0 of 392
+R 397 57 context 0.368491580 updated 0.371535967
+log, Brier, lower, upper -0.003044387 0.000614092 -0.004094838 -0.000177733
+no lower 0.001050451 no upper -0.002866654 lower mechanism True
+width where update helps 0.465346 hurts 0.300027
+low contribution 0 down 110 0.001737170
+low contribution 0 up 230 -0.001688325
+low contribution 1 down 21 -0.005560348
+low contribution 1 up 36 0.001416665
+omit 241 log -0.003155299 Brier 0.000963252 lower -0.004889840 upper -0.000191962 True
+omit 245 log -0.008518418 Brier -0.000696593 lower -0.006920796 upper -0.000204436 False
+omit 255 log -0.003710449 Brier 0.000912440 lower -0.005321969 upper -0.000213360 True
+omit 259 log 0.003206618 Brier 0.001277270 lower 0.000753253 upper -0.000101174 False
+omit one row log range -0.004857442 -0.000013053 Brier -0.000176637 0.001398832 criterion 394 of 397
+N shared 372 53 context 0.352552476 updated 0.344818306
+log, Brier, lower, upper 0.007734170 0.002445843 0.002535427 0.000307058
+no lower 0.005198743 no upper 0.007427113 lower mechanism False
+width where update helps 0.441178 hurts 0.306793
+low contribution 0 down 97 0.001720204
+low contribution 0 up 222 -0.001531409
+low contribution 1 down 17 -0.000805508
+low contribution 1 up 36 0.003152140
+omit 241 log 0.010849674 Brier 0.003110122 lower 0.004273704 upper 0.000355726 False
+omit 245 log 0.008136676 Brier 0.002504067 lower 0.002506747 upper 0.000621795 False
+omit 255 log 0.009564297 Brier 0.002978764 lower 0.003192882 upper 0.000413888 False
+omit 259 log 0.002386032 Brier 0.001190418 lower 0.000168376 upper -0.000163180 False
+omit one row log range 0.006072518 0.009166627 Brier 0.001838530 0.003080270 criterion 0 of 372
+R shared 372 53 context 0.356455759 updated 0.358626378
+log, Brier, lower, upper -0.002170618 0.001123020 -0.003980985 -0.000435672
+no lower 0.001810367 no upper -0.001734946 lower mechanism True
+width where update helps 0.438496 hurts 0.292040
+low contribution 0 down 96 0.001776067
+low contribution 0 up 223 -0.001559422
+low contribution 1 down 19 -0.005443805
+low contribution 1 up 34 0.001246175
+omit 241 log -0.001234517 Brier 0.001968600 lower -0.004583681 upper -0.000588036 True
+omit 245 log -0.005741426 Brier 0.000620801 lower -0.006678705 upper -0.000304323 True
+omit 255 log -0.002515260 Brier 0.001595846 lower -0.005147609 upper -0.000559343 True
+omit 259 log 0.000808730 Brier 0.000306832 lower 0.000486054 upper -0.000290987 False
+omit one row log range -0.003929319 0.001606498 Brier 0.000382545 0.002074614 criterion 370 of 372
+pins, panel, independent regressions, score and threshold identities verified
