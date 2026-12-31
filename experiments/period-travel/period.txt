@@ -1,0 +1,34 @@
+exclusions [('release', 59), ('tied', 36), ('unlabelled', 157)]
+inventory [('complete', 17), ('missing', 11), ('other', 7), ('prefix', 35), ('runs', 234), ('switches', 356), ('targets', 848)]
+all per-date counts and minimum absolute departures agree
+pick ms 0.0 n fixed one two convex_screen, nearest absolute ms, flag, two cap, one cap m/s, range spread m, min two cap m/s
+all 17 0 1 4 4 nearest 21.9000 other 2.4113515 4.8226896 15.8775000 minimum cap 2.4113515
+without_March_2 11 0 0 2 2 nearest 53.2000 wearer 4.7451421 9.4901826 38.5700000 minimum cap 4.7451421
+without_clock_gaps 17 0 1 4 4 nearest 21.9000 other 2.4113515 4.8226896 15.8775000 minimum cap 2.4113515
+2014-04-24 1 0 0 0 0 nearest 1186.7000 wearer 94.2368263 187.6809223 860.3575000 minimum cap 94.2368263
+2015-03-02 6 0 1 2 2 nearest 21.9000 other 2.4113515 4.8226896 15.8775000 minimum cap 2.4113515
+2015-03-19 2 0 0 0 0 nearest 408.6000 wearer 25.9606081 51.9045783 296.2350000 minimum cap 25.9606081
+2015-03-26 2 0 0 0 0 nearest 502.5000 wearer 34.4030564 68.7674013 364.3125000 minimum cap 34.4030564
+2015-04-01 2 0 0 2 2 nearest 53.2000 wearer 4.7451421 9.4901826 38.5700000 minimum cap 4.7451421
+2015-04-07 1 0 0 0 0 nearest 135.8000 other 11.3578314 22.7142692 98.4550000 minimum cap 11.3578314
+2015-04-10 2 0 0 0 0 nearest 446.0000 other 38.7549991 77.4546674 323.3500000 minimum cap 38.7549991
+2016-04-24 1 0 0 0 0 nearest 289.6000 wearer 21.8475787 43.6852399 209.9600000 minimum cap 21.8475787
+wearer 9 0 0 2 2 nearest 53.2000 wearer 4.7451421 9.4901826 38.5700000 minimum cap 4.7451421
+other 8 0 1 2 2 nearest 21.9000 other 2.4113515 4.8226896 15.8775000 minimum cap 2.4113515
+mixed 0
+pick ms 0.5 n fixed one two convex_screen, nearest absolute ms, flag, two cap, one cap m/s, range spread m, min two cap m/s
+all 17 0 1 4 4 nearest 21.9000 other 2.1911357 4.3822614 14.4275000 minimum cap 2.1911357
+without_March_2 11 0 0 2 2 nearest 53.2000 wearer 4.5667497 9.1334088 37.1200000 minimum cap 4.5667497
+without_clock_gaps 17 0 1 4 4 nearest 21.9000 other 2.1911357 4.3822614 14.4275000 minimum cap 2.1911357
+2014-04-24 1 0 0 0 0 nearest 1186.7000 wearer 94.0766607 187.3646150 858.9075000 minimum cap 94.0766607
+2015-03-02 6 0 1 2 2 nearest 21.9000 other 2.1911357 4.3822614 14.4275000 minimum cap 2.1911357
+2015-03-19 2 0 0 0 0 nearest 408.6000 wearer 25.8334562 51.6505178 294.7850000 minimum cap 25.8334562
+2015-03-26 2 0 0 0 0 nearest 502.5000 wearer 34.2659755 68.4937002 362.8625000 minimum cap 34.2659755
+2015-04-01 2 0 0 2 2 nearest 53.2000 wearer 4.5667497 9.1334088 37.1200000 minimum cap 4.5667497
+2015-04-07 1 0 0 0 0 nearest 135.8000 other 11.1905384 22.3797439 97.0050000 minimum cap 11.1905384
+2015-04-10 2 0 0 0 0 nearest 446.0000 other 38.5809631 77.1073371 321.9000000 minimum cap 38.5809631
+2016-04-24 1 0 0 0 0 nearest 289.6000 wearer 21.6966299 43.3835463 208.5100000 minimum cap 21.6966299
+wearer 9 0 0 2 2 nearest 53.2000 wearer 4.5667497 9.1334088 37.1200000 minimum cap 4.5667497
+other 8 0 1 2 2 nearest 21.9000 other 2.1911357 4.3822614 14.4275000 minimum cap 2.1911357
+mixed 0
+shared middle mark corners and all admitted speed-only constructions checked
