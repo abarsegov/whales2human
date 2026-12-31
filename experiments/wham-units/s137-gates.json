@@ -1,0 +1,17 @@
+{
+ "B": {
+  "usable": true,
+  "bound": true,
+  "stable": true,
+  "controls": true,
+  "success": true
+ },
+ "I": {
+  "usable": true,
+  "bound": false,
+  "stable": true,
+  "controls": true,
+  "success": false
+ },
+ "joint": false
+}

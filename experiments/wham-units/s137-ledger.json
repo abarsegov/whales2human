@@ -1,0 +1,9 @@
+{
+ "match": "306ba146508fbf4378e497171bb39c573d5eb93eb537d53a6e3137fc1467a4bb",
+ "outputs": {
+  "s137-positions.csv": "3545dcef934ae882eb3d58d6ec7caabd176497e8f6e77ca2e7a4c5b4290f714c",
+  "s137-summary.csv": "a5658255740212e4bd2928fbf86087a9535fad78acafc35462c86af987ac3bc8",
+  "s137-views.csv": "928ef87be18aad98d1961b327b548bd6c16dda52c174a07797d2877334ef925e",
+  "s137-gates.json": "a27ccd5ffb4dc5e813f5eae6424a7aa9388bccba61b51bfae4ebf653ef051919"
+ }
+}

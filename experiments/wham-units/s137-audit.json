@@ -1,0 +1,70 @@
+{
+  "protocol": "d827876975c1907433093e579aeb5c5b18479b59",
+  "implementation": "f540ab0d0e420c7382de72ccc88cdad21e7d35a0",
+  "independent_verifier_stop": "Before first similarity comparison. Two inferred dimensions in reshape at line 81.",
+  "correction": "928af4758eaf018a5ebe28c59cd6263f5058793d",
+  "sha256_recheck": "fb49a74413ef7d9ec341e6973abacca2d9aab2d60df7c55aec76ace89cd4f6b4",
+  "original_ledger": "3fd327ea1e65a4f9c3b8b6d60a7c3a46b4f7aae3628963c4104979dea9af29d1",
+  "preflight": {
+    "native_and_converted": 288,
+    "placement_pairs": 144,
+    "differing_samples": 1,
+    "maximum_aligned_error": 6.938893903907228e-18,
+    "wall_seconds": 89.20299999997951,
+    "spectrum_error": 2.220446049250313e-15,
+    "sha256": "83be9b10f6369d42c44b0ce64bc98b0cbf872c42f4deba056620674ff592a237"
+  },
+  "collection": {
+    "wall_seconds": 371.48399999993853,
+    "error": 5.6621374255882984e-14,
+    "chunks": 36,
+    "sha256": "866fa6288485cff65b73d1c5a3446045ff91de5a7f8f4d008e993bfcc9697dd1"
+  },
+  "sha256_lock": "6cb6e1eaaa0c6f352dfe4667525b39ca21f73d81fec66e6e496e7ae89ea6020a",
+  "sha256_match": "306ba146508fbf4378e497171bb39c573d5eb93eb537d53a6e3137fc1467a4bb",
+  "sha256_ledger": "73a1cd56a20b2e58e73be4a2b77da0c945f32bfeab976d21fa3e13eca5ec2795",
+  "detectors": [
+    {
+      "detector": "wh",
+      "n": 288,
+      "events": 8640,
+      "min_count": 30,
+      "max_count": 30,
+      "max_error_ticks": 11863516,
+      "max_error_ms": 8.406686507936508
+    },
+    {
+      "detector": "ac",
+      "n": 288,
+      "events": 8640,
+      "min_count": 30,
+      "max_count": 30,
+      "max_error_ticks": 264600,
+      "max_error_ms": 0.1875
+    }
+  ],
+  "training_draws": [
+    0,
+    11
+  ],
+  "intervention_draws": [
+    12,
+    23
+  ],
+  "sites": 36,
+  "views_per_site_per_panel": 4,
+  "study_inputs": 288,
+  "engineering_evaluations": 4,
+  "all_position_similarities": 207360,
+  "resolution": 0.00001,
+  "results": [
+    "PASS S137 artificial local, common, negative, tie, reversals, slot symmetry, bounds and support",
+    "PASS 288 paired inputs, 144 layouts 83be9b10f6369d42c44b0ce64bc98b0cbf872c42f4deba056620674ff592a237 seconds 89.203",
+    "PASS 288 anonymous rows 866fa6288485cff65b73d1c5a3446045ff91de5a7f8f4d008e993bfcc9697dd1 seconds 371.48",
+    "PASS S137 lock 6cb6e1eaaa0c6f352dfe4667525b39ca21f73d81fec66e6e496e7ae89ea6020a CPU 66.67",
+    "PASS S137 raw 288 unique 8640 WhAM events {'wave': 5.457440055423035e-15, 'projection': 5.329070518200751e-15, 'difference': 5.1514348342607263e-14, 'sum': 5.684341886080802e-14, 'acoustic': 8.526512829121202e-14} CPU 110.55",
+    "PASS S137 all-position lock 306ba146508fbf4378e497171bb39c573d5eb93eb537d53a6e3137fc1467a4bb CPU 24.312",
+    "PASS S137 score 73a1cd56a20b2e58e73be4a2b77da0c945f32bfeab976d21fa3e13eca5ec2795 CPU 3.188",
+    "PASS S137 primal refit, all 207360 scores, sites and gates, max distance 4.999999999900917e-06 CPU 21.359"
+  ]
+}

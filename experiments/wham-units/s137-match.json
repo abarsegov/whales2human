@@ -1,0 +1,25 @@
+{
+ "lock": "6cb6e1eaaa0c6f352dfe4667525b39ca21f73d81fec66e6e496e7ae89ea6020a",
+ "baseline": "440d4d419b2193b6698fbb9c7ae5a54c7df9d912c875c4642d295c7c62e76e39",
+ "detectors": "1761060307a812bd3e651af19ff72fd3cdb0ccebcaca5dfceaa9193f81894508",
+ "similarity": "caef887b9ec6b28badf11774c827fd3c0261ed7e73ff986837ab429da5680c7c",
+ "methods": [
+  "H",
+  "C",
+  "D",
+  "U",
+  "R",
+  "T"
+ ],
+ "shape": [
+  6,
+  36,
+  2,
+  2,
+  2,
+  30,
+  2,
+  2
+ ],
+ "scale": 100000
+}
