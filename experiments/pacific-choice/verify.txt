@@ -1,0 +1,18 @@
+initial verifier (invalid)
+disjoint False
+cases 559 dates 34 blocks 6 returns 133
+gain vs P 0.01924611 vs blind 0.02031147, P loss 3.11220805
+fold parameters (block, r, position, blind) [(1985, 0.9, 0.6, 0.0), (1987, 1.0, 0.9, 0.1), (1991, 0.8, 0.7, 0.3), (1995, 1.1, 0.7, 0.1), (1999, 1.0, 0.6, 0.2), (2000, 0.8, 0.8, 0.0)]
+disjoint True
+cases 312 dates 21 blocks 6 returns 77
+gain vs P 0.00258318 vs blind -0.00006602, P loss 3.02154860
+fold parameters (block, r, position, blind) [(1985, 1.5, 0.2, 0.3), (1987, 1.5, 0.4, 0.6), (1991, 1.3, 0.3, 0.5), (1995, 1.4, 0.4, 0.7), (1999, 1.4, 0.5, 0.8), (2000, 1.2, 0.3, 0.4)]
+corrected verifier
+disjoint False
+cases 559 dates 34 blocks 6 returns 133
+gain vs P 0.01871448 vs blind 0.01910943, P loss 3.05096307
+fold parameters (block, r, position, blind) [(1985, 0.9, 0.5, 0.0), (1987, 1.0, 0.8, 0.0), (1991, 0.8, 0.6, 0.1), (1995, 1.1, 0.6, 0.0), (1999, 1.0, 0.6, 0.1), (2000, 0.8, 0.7, 0.0)]
+disjoint True
+cases 312 dates 21 blocks 6 returns 77
+gain vs P 0.00100108 vs blind 0.00104084, P loss 2.96472857
+fold parameters (block, r, position, blind) [(1985, 1.5, 0.2, 0.1), (1987, 1.5, 0.3, 0.3), (1991, 1.3, 0.2, 0.3), (1995, 1.4, 0.3, 0.3), (1999, 1.4, 0.4, 0.5), (2000, 1.2, 0.2, 0.2)]
