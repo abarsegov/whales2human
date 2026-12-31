@@ -1,0 +1,17 @@
+nondegenerate synthetic bounds verified 72
+exclusions [('release', 59), ('tied', 36), ('unlabelled', 157)]
+inventory [('complete', 17), ('missing', 11), ('other', 7), ('prefix', 35), ('runs', 234), ('switches', 356), ('targets', 848)]
+all per-date counts and minimum absolute departures agree
+pick_ms 0.0 date role closest, necessary degrees, constructed, one endpoint, excludes 90, simultaneous upper m
+2015-03-02 other True 87.249966 87.579167 155.166723 False 41.55613392
+2015-03-02 wearer False 173.009431 173.486486 - True 3.95632980
+2015-04-01 wearer False 152.891535 153.355804 - True 11.64606463
+2015-04-01 other False 178.919701 179.397767 - True 0.27171989
+right angle or less excluded 3 of 4
+pick_ms 0.5 date role closest, necessary degrees, constructed, one endpoint, excludes 90, simultaneous upper m
+2015-03-02 other True 79.928909 80.246595 144.574116 False 47.28469115
+2015-03-02 wearer False 170.425275 170.911440 - True 5.53167807
+2015-04-01 wearer False 148.629327 149.102644 - True 13.59951831
+2015-04-01 other False 175.580737 176.071874 - True 1.76954174
+right angle or less excluded 3 of 4
+range, direction and exact right-angle checks passed
