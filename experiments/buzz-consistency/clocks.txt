@@ -1,0 +1,15 @@
+observed 2139 rows 931 positive 22 directions 7 groups P R J C G 0.2488467321 0.1583425174 0.1588447865 0.1588689282 0.1584290594
+full extraction and score check 2139 0.158342517375 0.158868928194 0.158429059397
+full extraction and score check 2212 0.161985044976 0.165479505474 0.165369694697
+full extraction and score check 2150 0.162660456284 0.163607475955 0.163909685483
+complete and incomplete 1152 0 missing directions or dates 0 0
+rows min median max 2034 2181.0 2306
+shared original recipient keys min median max 769 820.0 885
+supported dates min median max 5 6.0 7
+complete 1152
+C-G observed 0.000439868797 at least 22 positive 427 min median max -0.000312964425 -0.000061466379 0.000706156283
+R-G observed -0.000086542022 at least 413 positive 393 min median max -0.005491601787 -0.000888345349 0.003557050562
+at least five supported dates 1152
+C-G observed 0.000439868797 at least 22 positive 427 min median max -0.000312964425 -0.000061466379 0.000706156283
+R-G observed -0.000086542022 at least 413 positive 393 min median max -0.005491601787 -0.000888345349 0.003557050562
+all displaced tag clocks distinct within encounter, full product checked
