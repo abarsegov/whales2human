@@ -1,0 +1,91 @@
+14 registered days, 27 deployments, 7 blocks, traversal agrees
+clicks rows 3933 sha256 58f7b080d641f9a0a306d9b752661a390af46ddd032c0a27537c158d257a0071
+both rows 3960 sha256 8351d107d0d365ebe27d778b8a428c37c540effe7d870628b4e52e71407d9de4
+rebuilding original
+eligible 498 known eligible 476 scored 483 known scored 462
+relative to original lost 0 added 0
+  061 212 +0.00482976
+  078+085+090 155 +0.00519671
+  091+097+119 39 +0.02207789
+  100+114+133+134 38 -0.00580265
+  106 15 -0.01352734
+  115 3 +0.07065844
+loss rate 0.26046168 order 0.22188959 A 0.23395935 B 0.22005388
+mean +0.01390547 pooled +0.00432730 positive 4 of 6 worst deletion +0.00255487 pass False
+FL95 original full and paired reference scores verified
+rebuilding clicks
+eligible 500 known eligible 478 scored 485 known scored 464
+relative to original lost 1 added 3
+  061 213 +0.00456254
+  078+085+090 155 +0.00512873
+  091+097+119 39 +0.02272782
+  100+114+133+134 38 -0.00595441
+  106 16 -0.02018533
+  115 3 +0.07103685
+loss rate 0.26015960 order 0.22299527 A 0.23404620 B 0.22116017
+mean +0.01288603 pooled +0.00397739 positive 4 of 6 worst deletion +0.00125587 pass False
+rebuilding both
+eligible 501 known eligible 479 scored 486 known scored 465
+relative to original lost 4 added 7
+  061 214 +0.00557933
+  078+085+090 155 +0.00456499
+  091+097+119 39 +0.02412580
+  100+114+133+134 38 -0.00654826
+  106 16 -0.00996520
+  115 3 +0.07588882
+loss rate 0.25950271 order 0.21945703 A 0.23865785 B 0.22305027
+mean +0.01560758 pooled +0.00484986 positive 4 of 6 worst deletion +0.00355133 pass False
+rebuilding attached
+valid late marks removed 59
+eligible 492 known eligible 470 scored 477 known scored 456
+relative to original lost 12 added 6
+  061 214 +0.00598162
+  078+085+090 155 +0.00491048
+  091+097+119 39 +0.02522643
+  100+114+133+134 38 -0.00727053
+  106 7 +0.01991948
+  115 3 +0.08152292
+loss rate 0.25968218 order 0.21099772 A 0.23806348 B 0.21634841
+mean +0.02171507 pooled +0.00593945 positive 5 of 6 worst deletion +0.00975350 pass True
+exact common scored keys 450
+common original
+  061 210 +0.00469223
+  078+085+090 154 +0.00494593
+  091+097+119 39 +0.02207789
+  100+114+133+134 38 -0.00580265
+  106 6 +0.00702834
+  115 3 +0.07065844
+loss rate 0.25984561 order 0.21473441 A 0.23374095 B 0.21647425
+mean +0.01726670 pooled +0.00485731 positive 5 of 6 worst deletion +0.00658835 pass True
+common clicks
+  061 210 +0.00420770
+  078+085+090 154 +0.00486388
+  091+097+119 39 +0.02272782
+  100+114+133+134 38 -0.00595441
+  106 6 +0.00685315
+  115 3 +0.07103685
+loss rate 0.25950690 order 0.21421429 A 0.23088666 B 0.21359750
+mean +0.01728916 pooled +0.00466852 positive 5 of 6 worst deletion +0.00653963 pass True
+common both
+  061 210 +0.00499589
+  078+085+090 154 +0.00551264
+  091+097+119 39 +0.02412580
+  100+114+133+134 38 -0.00654826
+  106 6 +0.00808098
+  115 3 +0.07588882
+loss rate 0.25920544 order 0.21378286 A 0.23377855 B 0.21510257
+mean +0.01867598 pooled +0.00531591 positive 5 of 6 worst deletion +0.00723341 pass True
+common attached
+  061 210 +0.00531190
+  078+085+090 154 +0.00598889
+  091+097+119 39 +0.02522643
+  100+114+133+134 38 -0.00727053
+  106 6 +0.00808098
+  115 3 +0.08152292
+loss rate 0.25967169 order 0.21348425 A 0.23411617 B 0.21430608
+mean +0.01981010 pooled +0.00563863 positive 5 of 6 worst deletion +0.00746753 pass True
+unchanged paired reference keys 52
+simultaneous common reference original gain +0.01114231 order-B -0.00243156
+simultaneous common reference clicks gain +0.01206494 order-B -0.00301787
+simultaneous common reference both gain +0.01608517 order-B -0.01126133
+simultaneous common reference attached gain +0.01697370 order-B -0.00439911
