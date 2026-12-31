@@ -1,0 +1,32 @@
+MAE order B both cue copy median
+parent to pooled 0 sw17_182a 95 BUZZ=32 BUZZ_short=1 RC=61 RC_short=1
+parent to pooled 0 sw17_182b 84 BUZZ=31 BUZZ_short=1 RC=51 RC_short=1
+parent to pooled 0 sw17_186a 132 BUZZ=17 RC=114 RC_missing=1
+parent to pooled 0 sw17_186b 163 BUZZ=99 RC=63 RC_missing=1
+main 0 175 A counts 47 51 errors 0.3786998 0.3825127 0.3792268 0.4193475 0.4319432 slope and gain 0.0527512 0.0032859
+gains per tag, equal A, omission min max, max abs change 0.0033509 0.0032121 0.0057776 0.0025034 0.0040171 0.0007824
+RC 112 84 gain 0.0039337
+BUZZ 63 42 gain 0.0021342
+RC-only gain, training delta, mix delta, pooled gain 0.0003568 0.0035769 -0.0006478 0.0032859
+main 1 293 A counts 84 82 errors 0.4236586 0.3698486 0.3650756 0.3012430 0.2906335 slope and gain 0.0089088 0.0047729
+gains per tag, equal A, omission min max, max abs change -0.0024018 0.0105747 0.0021638 0.0035105 0.0050949 0.0012624
+RC 177 122 gain 0.0046653
+BUZZ 116 70 gain 0.0049371
+RC-only gain, training delta, mix delta, pooled gain 0.0047799 -0.0001146 0.0001076 0.0047729
+older 0 134 A counts 40 37 errors 0.3760873 0.3783688 0.3757585 0.4228477 0.4192486 slope and gain 0.0457333 0.0026102
+stale error 0.3779747
+older 1 232 A counts 70 65 errors 0.4442526 0.3910158 0.3915400 0.3115234 0.2965919 slope and gain 0.0080888 -0.0005242
+stale error 0.4258715
+parent to pooled -10 sw17_182a 95 BUZZ=32 BUZZ_short=1 RC=61 RC_short=1
+parent to pooled -10 sw17_182b 83 BUZZ=30 BUZZ_short=1 RC=51 RC_short=1
+parent to pooled -10 sw17_186a 125 BUZZ=15 RC=109 RC_missing=1
+parent to pooled -10 sw17_186b 163 BUZZ=98 RC=64 RC_missing=1
+shift-10 0 174 A counts 47 53 errors 0.3766052 0.3794866 0.3783129 0.4168745 0.4283357 slope and gain 0.0544543 0.0011737
+shift-10 1 286 A counts 73 83 errors 0.4475269 0.3680801 0.3682618 0.3041638 0.2906564 slope and gain -0.0003943 -0.0001816
+parent to pooled 10 sw17_182a 97 BUZZ=34 BUZZ_short=1 RC=61 RC_short=1
+parent to pooled 10 sw17_182b 82 BUZZ=31 BUZZ_short=1 RC=48 RC_short=2
+parent to pooled 10 sw17_186a 133 BUZZ=17 RC=115 RC_missing=1
+parent to pooled 10 sw17_186b 164 BUZZ=100 RC=62 RC_missing=2
+shift+10 0 174 A counts 49 51 errors 0.3844507 0.3885581 0.3891467 0.4286094 0.4323595 slope and gain 0.0602509 -0.0005886
+shift+10 1 294 A counts 84 79 errors 0.4315769 0.3759843 0.3867871 0.3025294 0.2920595 slope and gain -0.0214902 -0.0108029
+pass main stale shifts overall False True False False False
