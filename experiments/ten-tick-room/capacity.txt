@@ -1,0 +1,32 @@
+grid equality and strict-boundary tests passed
+119a before and after skip, slow A and B 8 8 5 5
+078c before and after skip, slow A and B 3 3 1 1
+090a before and after skip, slow A and B 64 64 24 24
+119a removed [] kept 8
+078c removed [] kept 3
+090a removed [('collision', 5)] kept 59
+group cue n width_ms primary_possible after_first_tick interval_only extended_possible requires_earlier_start
+119a all 8 0 5 5 3 8 3
+119a all 8 250 5 5 3 8 3
+119a all 8 500 1 0 6 8 7
+119a slow 5 0 2 2 3 5 3
+119a slow 5 250 2 2 3 5 3
+119a slow 5 500 0 0 4 5 5
+078c all 3 0 2 0 1 3 1
+078c all 3 250 0 0 3 3 3
+078c all 3 500 0 0 3 3 3
+078c slow 1 0 1 0 0 1 0
+078c slow 1 250 0 0 1 1 1
+078c slow 1 500 0 0 1 1 1
+090a all 59 0 45 44 14 59 14
+090a all 59 250 41 37 18 59 18
+090a all 59 500 1 0 56 59 58
+090a slow 23 0 11 11 12 23 12
+090a slow 23 250 9 8 14 23 14
+090a slow 23 500 0 0 21 23 23
+pooled all 70 0 52 49 18 70 18
+pooled all 70 250 46 42 24 70 24
+pooled all 70 500 2 0 65 70 68
+pooled slow 29 0 14 13 15 29 15
+pooled slow 29 250 11 10 18 29 18
+pooled slow 29 500 0 0 26 29 29
