@@ -1,0 +1,10 @@
+2014-04-16 rows 2 witness True
+2014-04-29 rows 1 witness True
+2015-04-01 rows 1 witness False
+2016-05-13 rows 2 witness True
+largest complementary prediction difference 0 s
+observed -0.916874910 ms
+all at least observed 398 of 1024 classes 199 of 512 gain range -5.938355121 to 5.646330707 ms
+compatible at least observed 9 of 16 classes 9 of 16 gain range -1.469772325 to 2.958392735 ms
+reconstructed at least observed 6 of 8 classes 6 of 8 gain range -0.986604615 to 2.958392735 ms
+Timing realizations from 8 to 16
