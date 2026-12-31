@@ -1,0 +1,29 @@
+{
+ "stopped": [],
+ "coverage": true,
+ "noise": [
+  0,
+  0
+ ],
+ "order": false,
+ "paired": [
+  {
+   "fold": 0,
+   "median": 0.004040481293782136,
+   "wins": 13,
+   "losses": 11,
+   "p": 0.4194098711013794,
+   "passed": 0
+  },
+  {
+   "fold": 1,
+   "median": 0.02986303181701809,
+   "wins": 13,
+   "losses": 11,
+   "p": 0.4194098711013794,
+   "passed": 0
+  }
+ ],
+ "increment": false,
+ "sample_specificity": false
+}
