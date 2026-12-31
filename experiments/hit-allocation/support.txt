@@ -1,0 +1,17 @@
+early training {'199': 361, '182': 49, '186': 84} total 494
+filled minutes [('244a', 140), ('255b', 117)]
+test minutes 392 starts 60 keys cab85a0f1ffbef5c60f4f590ec3af4a5283105777df430b2f1badd8386cba58f
+controls {'runs': 113, 'mixed': 52, 'changed': 204, 'rejected': 46, 'movable starts': 24}
+241 max layer 26 offsets all fixed 397756921282560000 84216696558059520 distinct all fixed 1348730880000 285565512960
+  variable y0 y1 all then fixed 87 13 87 13 observed all fixed min max -0.0047190747 -0.0034261558 -0.0048287159 -0.0077137987 -0.0023861543
+245 max layer 10 offsets all fixed 13996800 3421440 distinct all fixed 3240 792
+  variable y0 y1 all then fixed 21 5 21 5 observed all fixed min max 0.0032559685 -0.0022754924 0.0032278427 0.0011439254 0.0054809458
+255 max layer 6 offsets all fixed 177770557440000 50164531200000 distinct all fixed 367416000 103680000
+  variable y0 y1 all then fixed 72 5 71 0 observed all fixed min max 0.0003383551 -0.0033806582 -0.0005835742 -0.0032238604 0.0026554882
+259 max layer 2 offsets all fixed 36 24 distinct all fixed 3 2
+  variable y0 y1 all then fixed 2 1 2 0 observed all fixed min max 0.0217552661 0.0167830344 0.0222621112 0.0217552661 0.0227689563
+distinct joint all fixed 4816700364659097600000000 46898172895769395200000
+free y0 y1 182 24 181 18 passes True
+observed all pooled38 four-count min max 0.0051576287 0.0019251820 0.0034660699 0.0050194159 0.0029903831 0.0071298090
+contrast pooled allocation residual 0.0032324467 0.0015408879 0.0015533460 0.0001382128
+nonpositive possible False all eight extrema replayed, FL159 means verified
