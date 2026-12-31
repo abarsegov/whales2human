@@ -1,0 +1,14 @@
+issues 54
+fixed right-derivative, best step, gain, full gain -0.338299761 +0.000000000 +0.000000000 -0.083517733
+fixed target blocked True
+issues 93
+fixed right-derivative, best step, gain, full gain +0.025985411 +0.038078091 +0.000494737 -0.008451402
+fixed target blocked True
+refit best attained, step, grid upper, continuous upper +0.000813531 0.049 +0.000813531 +0.001763531
+exact grid points 201 splits 302 target blocked True
+issues 86
+fixed right-derivative, best step, gain, full gain -0.082815644 +0.000000000 +0.000000000 -0.028718225
+fixed target blocked True
+refit best attained, step, grid upper, continuous upper +0.000000000 0.0 +0.000000000 +0.000950000
+exact grid points 201 splits 253 target blocked True
+quadratic pieces, grid endpoints and direct witness refits verified
