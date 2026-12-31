@@ -1,0 +1,119 @@
+parent H P slope 178.2705 155.7672 0.22459852
+matched train files test files blocks issued missing 1108 137 2050 326 22 3479 1429
+matched H P lag free_lag free_slope 179.2266 156.5214 158.6118 143.9919 0.56453169
+forecast target n any_feature_out below0 above1500 min max
+feature H gap0 4
+feature H count0 34
+feature H count 3
+feature H level0 6
+feature H level 125
+feature H sin 281
+feature H cos 89
+H observed 2050 266 0 0 183.381 776.926
+H missing 1429 261 0 0 191.330 763.587
+feature P gap0 4
+feature P count0 34
+feature P count 3
+feature P level0 6
+feature P level 125
+feature P sin 281
+feature P cos 89
+feature P A 61
+P observed 2050 289 0 0 186.859 833.273
+P missing 1429 285 0 0 175.716 742.542
+hidden
+all
+feature base gap0 4
+feature base count0 34
+feature base count 3
+feature base level0 6
+feature base level 125
+feature base sin 281
+feature base cos 89
+feature base L 80
+base observed 2050 281 1 0 -4.018 847.428
+base missing 1429 309 5 0 -22.956 935.699
+worst base missing -22.956 L -1.114
+feature joint gap0 4
+feature joint count0 34
+feature joint count 3
+feature joint level0 6
+feature joint level 125
+feature joint sin 281
+feature joint cos 89
+feature joint L 80
+feature joint delta 36
+joint observed 2050 296 1 0 -7.965 826.633
+joint missing 1429 324 4 0 -36.820 851.772
+worst joint missing -36.820 within_marginal_ranges -0.000
+sample rows files blocks rmse0 rmse1 gain_pct lo hi omit_min omit_max
+raw 2050 326 22 144.4743 134.3209 13.5618 6.1057 16.7422 10.6926 14.3010
+clipped 2050 326 22 144.4735 134.3118 13.5724 6.1394 16.7432 10.7137 14.3000
+delta_pp 0.010660 sensitive False
+revealed
+now
+feature base gap0 3
+feature base count0 22
+feature base count 21
+feature base level0 14
+feature base level 35
+feature base sin 186
+feature base cos 60
+feature base height0 7
+feature base height 7
+feature base current 19
+feature base diff 7
+feature base L 23
+base observed 1868 277 0 0 41.564 967.306
+base missing 509 91 0 0 41.675 940.194
+feature joint gap0 3
+feature joint count0 22
+feature joint count 21
+feature joint level0 14
+feature joint level 35
+feature joint sin 186
+feature joint cos 60
+feature joint height0 7
+feature joint height 7
+feature joint current 19
+feature joint diff 7
+feature joint L 23
+feature joint delta 30
+joint observed 1868 290 0 0 40.895 969.903
+joint missing 509 97 0 0 41.169 942.802
+absent
+feature base gap0 17
+feature base gap 15
+feature base count0 14
+feature base count 3
+feature base level0 8
+feature base level 93
+feature base sin 109
+feature base cos 59
+feature base height0 82
+feature base height 71
+feature base stale 21
+feature base L 65
+base observed 182 58 1 0 -30.336 961.469
+base missing 920 359 32 0 -689.727 884.151
+worst base missing -689.727 height -1476.627
+feature joint gap0 17
+feature joint gap 15
+feature joint count0 14
+feature joint count 3
+feature joint level0 8
+feature joint level 93
+feature joint sin 109
+feature joint cos 59
+feature joint height0 82
+feature joint height 71
+feature joint stale 21
+feature joint L 65
+feature joint delta 43
+joint observed 182 59 2 0 -13.334 992.077
+joint missing 920 377 34 0 -742.754 911.130
+worst joint missing -742.754 height -1436.086
+sample rows files blocks rmse0 rmse1 gain_pct lo hi omit_min omit_max
+raw 2050 326 22 59.2911 56.6234 8.7965 -1.6148 12.5624 1.8753 9.4488
+clipped 2050 326 22 59.2728 56.6082 8.7887 -1.6179 12.5654 1.8487 9.4408
+delta_pp -0.007729 sensitive False
