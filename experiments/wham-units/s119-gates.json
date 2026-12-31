@@ -1,0 +1,62 @@
+{
+ "simulation": {
+  "null": true,
+  "placebo": true,
+  "stable": true,
+  "joint": [
+   {
+    "n": 48,
+    "low": 0.24762350862568439,
+    "high": 0.3724780313536672
+   },
+   {
+    "n": 192,
+    "low": 0.8199596544492236,
+    "high": 0.9489991066162431
+   },
+   {
+    "n": 768,
+    "low": 0.9999742731752168,
+    "high": 0.9999999803979035
+   }
+  ],
+  "adequate": false
+ },
+ "pilot": {
+  "controls": false,
+  "stable": false,
+  "hits": {
+   "H": [
+    false,
+    false
+   ],
+   "B": [
+    false,
+    false
+   ],
+   "D": [
+    false,
+    false
+   ],
+   "U": [
+    false,
+    true
+   ],
+   "T": [
+    false,
+    false
+   ],
+   "Y": [
+    false,
+    true
+   ],
+   "M": [
+    false,
+    true
+   ]
+  }
+ },
+ "checks": false,
+ "followup": false,
+ "unit_claim": false
+}
