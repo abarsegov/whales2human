@@ -1,0 +1,36 @@
+{
+ "prior": "5fef19e0425f348b45bdad253abbd815a805f8e842e5ba5998c537573f734450",
+ "sources": {
+  "s89_checks.py": "1183889d2d4ca9dd4e4c5ab17b0a8f967ef7ba0ff6852fb91b3d7ae80a8fc9db",
+  "reference/wham_clock.py": "e8f6c8257c93cb5aef06f763e23f6f363bc493111acd40d109a36d51047be69e",
+  "s99-preflight.json": "96870c678f0f30425282fb05f38ae6127a6782ce7f673a439f216218ceed0d7c",
+  "s99_source.py": "1cd4ca30e831de6cdcfeb9c2a48b011a63d0d4bfe392ce0d8f200d32350a5e57",
+  "s80_source.py": "51ef75e806556eea926d500ff01d1562ee13e3fe3bcaf7c8501e556f8784e5da",
+  "s59_source.py": "dccb3bfafc10e0ba274e14d71f7258a2d82c3e1fe33ca09815dc4112d90d0c95",
+  "s99-truth.json": "abca5873a65208ec51c44b4a26be45f0329520602efcf5ea5eb32e32f19bc28c"
+ },
+ "code": {
+  "s126-correction.md": "2db20230695fd3a80b734d098f66a291b5d8c0fd21562503b58115e028eda190",
+  "s126-plan.md": "ddcd91b3a91ad2a742c7561a17a70a3b47ee66a1c14c9051e212197402265fc8",
+  "s126_lock.py": "0c8348c7e4f9f6e0919f7dea768fe85ad85ecfd5d79fd8570206f191e719a1a7",
+  "s126_score.py": "1f8cb2243e70f4e66b7513c53ce02dfbbe5c668b70c25c7e53e35f1494355670",
+  "s126_examples.py": "54acf6a16468f3ff4f9ec9bac4da0f0e5408924aa3cf0141134cece44ba36a98"
+ },
+ "alignment": {
+  "native": 480,
+  "central": 240,
+  "noise_pairs": 48,
+  "aligned_samples": 104000,
+  "shift_samples": 480,
+  "rate": 16000,
+  "archived_layouts": 240,
+  "converted": 480,
+  "changed": 1,
+  "maximum": 4.440892098500626e-16
+ },
+ "files": {
+  "s126-strength.npy": "a3cdb63a852748a8e0fc285215032d7b75b79d805bb2024888891cd089534d9a",
+  "s126-choices.npy": "e1b416e8df7e00910b69e743feb1993a161406e368a275a73c8a4be50616fc35",
+  "s126-status.npy": "9f822027ec2f9de176d80c789091b4ec198bc27108eae795e288dbbe6321f639"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "readouts": {
+  "F": {
+   "choices": {
+    "H": false,
+    "R": false,
+    "T": false,
+    "U": true
+   },
+   "controls": true,
+   "primary": false
+  },
+  "V": {
+   "choices": {
+    "H": false,
+    "R": false,
+    "T": false,
+    "U": true
+   },
+   "controls": true,
+   "primary": false
+  }
+ },
+ "replace_consensus": false,
+ "temporal_claim": false,
+ "unit_claim": false
+}
