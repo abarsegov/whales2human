@@ -1,0 +1,37 @@
+parent issued 128 scored 111 dates 10 within-row <600 ms 61 unresolved 54
+cross-row changes 0 from cap 0 earlier open row 0 new linked 0 new disputed 0
+across <600 ms 61 tied role-1 rows 0 within 1 ms of other or unknown 4 linked 7 disputed 0
+blocks 5 [('061', 59), ('078+085+090', 40), ('091+097+119', 2), ('100+114+133+134', 8), ('106', 2)]
+unresolved dates 10
+across by day ms, by component ms, unresolved by day ms, event Brier
+E 123.0984604 127.7307897 130.2009579 0.23251530
+A 54.5196641 66.8716516 52.0019326 0.06642966
+B 54.7438594 67.2712348 51.8146547 0.06685000
+D 54.0751335 66.4085120 51.8175349 0.06575357
+S 54.4577365 65.5756506 50.2956418 0.06543114
+date A-B -0.22419535 D-S -0.38260302
+block A-B -0.39958319 D-S +0.83286141
+unresolved A-B +0.18727788 D-S +1.52189308
+event A-B -0.00042034 D-S +0.00032242
+omit 061 n 52 A-B -0.27254878 D-S -2.12050352
+omit 078+085+090 n 71 A-B -2.67173002 D-S +6.41122633
+omit 091+097+119 n 109 A-B -0.86011055 D-S +0.68690934
+omit 100+114+133+134 n 103 A-B -1.01520526 D-S -2.81965501
+omit 106 n 109 A-B +0.02596959 D-S +0.21305826
+primary criterion False
+within by day ms, by component ms, unresolved by day ms, event Brier
+E 123.0984604 127.7307897 130.2009579 0.23251530
+A 54.5196641 66.8716516 52.0019326 0.06642966
+B 54.7438594 67.2712348 51.8146547 0.06685000
+D 54.0751335 66.4085120 51.8175349 0.06575357
+S 54.4577365 65.5756506 50.2956418 0.06543114
+date A-B -0.22419535 D-S -0.38260302
+block A-B -0.39958319 D-S +0.83286141
+unresolved A-B +0.18727788 D-S +1.52189308
+event A-B -0.00042034 D-S +0.00032242
+omit 061 n 52 A-B -0.27254878 D-S -2.12050352
+omit 078+085+090 n 71 A-B -2.67173002 D-S +6.41122633
+omit 091+097+119 n 109 A-B -0.86011055 D-S +0.68690934
+omit 100+114+133+134 n 103 A-B -1.01520526 D-S -2.81965501
+omit 106 n 109 A-B +0.02596959 D-S +0.21305826
+prefixes, endpoints, PAVA, independent predictions and scores verified
