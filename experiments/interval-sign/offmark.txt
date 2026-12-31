@@ -1,0 +1,28 @@
+20 pinned sheets, scoring clips, calls, disputed, truncated, removed marks 17 399 9 0 0
+earlier core / matched / distinct clip count 13 12 5
+earlier guard, free pairs and cells 0 0 [(('listed', 'listed'), 11), (('listed', 'rival'), 1)]
+earlier guard, free pairs and cells 9 7 [(('listed', 'listed'), 5), (('missing', 'missing'), 7)]
+earlier guard, free pairs and cells 12 7 [(('listed', 'listed'), 5), (('missing', 'missing'), 7)]
+stable rival at ('sw140b_Coda_25', 12, 6)
+B25 row 14 rank 4, guard causes {'absent': False, 'neighbor': True, 'clip': False, 'few references': False} rail samples 0 max scaled 0.9122314
+defects, may overlap [('absent', 0), ('clip', 6), ('few references', 36), ('neighbor', 4)]
+guard, stable side (-1 rival, 0 unstable, 1 listed), marks [((12, -1), 1), ((12, 0), 9), ((12, 1), 7), ((40, -1), 1), ((40, 0), 1), ((40, 1), 4)]
+complete cases [((12, 'assessed'), 3), ((12, 'stable listed'), 0), ((40, 'assessed'), 1), ((40, 'stable listed'), 0)]
+guarded templates and usable marks 17
+stable ('sw140a_Coda_15', 14, 8) side 1 disjoint n, same stable, original stronger 1 0 True min scores 1.740947 -1.369946
+stable ('sw140a_Coda_15', 15, 6) side 1 disjoint n, same stable, original stronger 0 0 False min scores 0.787979
+stable ('sw140b_Coda_25', 12, 6) side -1 disjoint n, same stable, original stronger 2 0 True min scores 2.889973 -2.416435 -4.784098
+stable ('sw140b_Coda_25', 11, 4) side 1 disjoint n, same stable, original stronger 1 0 True min scores 10.346512 -3.018529
+stable ('sw140b_Coda_25', 11, 5) side 1 disjoint n, same stable, original stronger 2 1 True min scores 10.743620 1.891742 -4.568909
+stable ('sw140b_Coda_25', 11, 6) side 1 disjoint n, same stable, original stronger 2 1 True min scores 9.357190 2.801588 -5.338465
+stable ('sw140b_Coda_25', 13, 5) side 1 disjoint n, same stable, original stronger 1 0 True min scores 8.105689 -0.882636
+stable ('sw140b_Coda_25', 13, 6) side 1 disjoint n, same stable, original stronger 0 0 False min scores 7.839262
+set -50 pairs native stable, off stable, off listed, same stable 11 3 5 3 2
+set -25 pairs native stable, off stable, off listed, same stable 15 6 7 2 1
+set 25 pairs native stable, off stable, off listed, same stable 13 8 4 4 2
+set 50 pairs native stable, off stable, off listed, same stable 13 6 5 2 0
+set relaxed pairs native stable, off stable, off listed, same stable 52 23 21 11 5
+set disjoint pairs native stable, off stable, off listed, same stable 21 9 9 5 2
+overlap flags then exclusions (independent of overlap) [((-50, 'marked'), 6), ((-50, 'overlap'), 3), ((-25, 'marked'), 2), ((-25, 'overlap'), 17), ((25, 'marked'), 4), ((25, 'overlap'), 17), ((50, 'marked'), 4), ((50, 'overlap'), 2)]
+eight stable marks, any controls / matched by a control / greater than all 6 2 6
+unchanged votes and negative-window accounting verified
