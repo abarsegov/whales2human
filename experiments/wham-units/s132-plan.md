@@ -1,0 +1,32 @@
+# Peleng · S132 · Can fewer pairs change the S131 decision on unchanged recordings?
+
+31 December 2026 UTC · [S131 result](https://github.com/abarsegov/whales2human/blob/4838982c72fb51a43c9e25cb4cafd1c082da67db/experiments/wham-units/s131-status.md) · [S131 criteria](s131-plan.md) · [Pair definition](s130-plan.md)
+
+In the outer interval (3,5] ms H1 ordered the same pairs correctly at both placements at similar rates on the uniform and balanced panels, 58.20% and 57.64%. The former won all 24 draws and passed. The latter won 18 and failed the .005 directional count threshold. Can reducing the number of evaluated pairs on the **same uniform recordings** often produce such a low win count?
+
+This is a conditional resampling diagnostic on previously inspected synthetic responses. The hypothesis follows S131. It is neither a new model test nor an estimate of performance on new recordings. There is no change to S131, W2, W v1.0, C134 or other stops.
+
+## Data and designs
+
+Pin S131, reconstruct used rank numerators, verify the independent score audit, and require unchanged decisions, support, timing and noise controls. Use all same-sign pairs from within one recording with both absolute delays strictly above 3 ms and at most 5 ms. Exclude true magnitude ties. Check that none occur. Never split a pair across the two placement measurements. Retain the original H1 score H, four-band acoustic U, preceding interval T, 15-event shift R, and exact and constant controls. Verify original H, U, T and R tables for both I and B. Do not recalibrate, refit, or generate audio.
+
+* I and B are fixed original references. The independent units of random selection below are the individual recordings. Each draw contains two recordings.
+* **P, primary**. On each uniform recording choose a uniform subset of six distinct available pairs without replacement. If fewer than six are present, keep all. Count and report any such recordings. If none are present the recording remains absent. P changes the number of comparisons, retaining the original waveform, responses and pair population. P does not enforce a particular pattern of shared events.
+* **C, secondary cohort**. Retain only uniform recordings with at least three outer events of each sign. Keep a draw if at least one recording qualifies. Report the full-pair baseline C and the capped comparison CP on these exact recordings. CP reuses P selections.
+* **CT, secondary grouping**. On the same restricted cohort independently select a uniform triple of events without replacement from each sign. Compare all three pairs in each triple. This supplies six pairs sharing events as in B. Compared with CP this changes sign weights and dependence jointly. It cannot isolate an effect of event sharing alone.
+
+Always weight recordings equally within a supported draw, then draws equally. Never let a draw enter twice as two independent trials. The same selection is used for both placements and every method. Secondary comparisons require S131 support, ≥16 draws and ≥6 per half.
+
+## Exact primary endpoint
+
+For each selected pair retain the two ternary placement votes, correct +1, wrong −1, tied 0, and the joint vote, both correct +1, both wrong −1, otherwise 0. A draw wins only when all three averaged votes are strictly positive. A tie is a non-win. For fixed scores, count subsets by their joint vote sums within each recording. Use multivariate hypergeometric weights for arbitrary pair subsets. Enumerate triples separately by sign for CT. Combine the two recording distributions within a draw with exact denominators. Calculate the draw-win distribution separately for H and U. Conditional on the archive, random subsets are independent **between draws**. Multiply their probability polynomials to get the exact law of the number of wins K. Never assume independence of comparisons within a recording or between methods.
+
+The primary endpoint is the exact probability of K ≤ 18 for H on P. Call such a count frequent under this thinning procedure if its probability is ≥.05, otherwise uncommon. This is a descriptive frequency convention. It is not a significance test of equality between B and I. Also report the expected win count, the probability of clearing the original doubled fair-coin count threshold and the expected balanced fraction correct twice. For fewer than 24 draws report the probability of K ≤ floor(.75 n) with the actual denominator. Verify that the expectation of joint correctness for P equals the original I value, including any records left intact.
+
+## Complete rule and verification
+
+Independently simulate 16,384 selection panels for P, CP and CT. Use NumPy PCG64 seeds [261231132, draw, recording, stream]. For each recording stream 0 gives independent uniform priorities in row-major order over replicates and all unordered eligible pairs in lexicographic order of time indices. Keep the smallest six priorities, breaking ties by earlier column. For CT streams 1 and 2 give priorities over event indices in ascending time order for negative and positive signs respectively. Take the smallest three per sign and break ties by earlier column. Resample nothing else.
+
+For every panel apply all S131 gates. Use the same directional count bound at .005, concordance ≥.60 at both placements and joint correctness ≥.50. Check positive direction at both placements and positive joint net order in each draw half, and veto on either orientation of T or R meeting the rule. Report H and U count-only and full-pass frequencies, veto counts and two-sided simultaneous 99% Clopper–Pearson intervals for the six full-pass frequencies (.01/12 per tail). These intervals measure Monte Carlo error only.
+
+Require exact positive and constant controls on every available pair. Validate point masses, partial support, a tied placement, overlapping triples and small exhaustive subsets. Independently reconstruct the selection distributions by a second algorithm and regenerate priorities, summary tables and complete decisions. Require exact discrete equality and absolute error ≤10⁻⁹ for deterministic summaries. Stop if the maximum discrepancy between an empirical and its exact count CDF exceeds .025, if integrity fails or if the original tables disagree. Freeze plan and code before calculation. One evaluation, one independent audit and one compact replay, 45 CPU minutes and 128 MiB retained. No field, external or new model inputs.
