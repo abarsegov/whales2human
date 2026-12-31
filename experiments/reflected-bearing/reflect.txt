@@ -1,0 +1,44 @@
+Jordan 50 files 87 rows [('edge', 5), ('graded', 23), ('post0', 5), ('post1', 2), ('pre0', 28), ('pre1', 7), ('pre2', 13), ('pre3', 4)]
+parent change and excess 0.063171 2.337093
+Savannah 17 files 39 rows [('graded', 31), ('post1', 1), ('pre0', 4), ('pre1', 2), ('pre2', 1)]
+parent change and excess 0.776173 -0.119334
+site Jordan
+main graded dates 12 5 excluded [('near_copy', 10), ('small_step', 1)]
+final interim earlier final-earlier -0.194069 -0.238372 -0.269737 0.075669
+day 20220425 1 0.404822 0.347277 -0.420460 0.825282
+day 20220426 2 -1.000228 -0.383747 -0.167906 -0.832323
+day 20220603 1 0.200613 -0.182348 0.096732 0.103881
+day 20230623 3 0.296054 0.203547 -0.183556 0.479609
+day 20230722 5 -0.871603 -1.176586 -0.673497 -0.198105
+minimum AEON4JOB-929_20230722T160100Z_72.24_+83.1 beam gap and half differences 96.87802 -4.18541 -4.11855 -1.19665 -2.98876
+date range -1.000228 0.404822
+omission range -0.343791 0.007471
+longer graded dates 14 5 excluded [('near_copy', 8), ('small_step', 1)]
+final interim earlier final-earlier 0.193051 0.235953 -0.193061 0.386113
+date range -0.738966 1.460897
+omission range -0.123910 0.426056
+sparse graded dates 2 2 excluded [('coincident', 10), ('near_copy', 10), ('small_step', 1)]
+final interim earlier final-earlier 0.287625 0.189173 -0.191619 0.479244
+date range 0.200613 0.374638
+insufficient dates
+pass main longer sparse False True None
+site Savannah
+main graded dates 17 5 excluded [('near_copy', 14)]
+final interim earlier final-earlier 0.154992 0.132438 -0.333811 0.488803
+day 20181130 7 -0.276203 -0.212847 0.033460 -0.309663
+day 20190424 1 0.141522 -0.094583 -1.368363 1.509885
+day 20190523 1 0.404821 0.372580 -0.516197 0.921018
+day 20190731 4 0.227798 0.304654 0.356568 -0.128771
+day 20190801 4 0.277022 0.292385 -0.174523 0.451545
+minimum SAV2018-509_20181130T050141Z_423.26_-49.4 beam gap and half differences 119.99960 -3.40907 -3.49826 0.93922 -4.34830
+date range -0.276203 0.404821
+omission range 0.092535 0.262790
+longer graded dates 22 5 excluded [('near_copy', 8), ('small_step', 1)]
+final interim earlier final-earlier 0.158780 0.258998 0.117030 0.041750
+date range -0.241790 0.665197
+omission range 0.032175 0.258922
+sparse graded dates 2 2 excluded [('coincident', 15), ('near_copy', 14)]
+final interim earlier final-earlier -0.061913 -0.122242 -1.079624 1.017712
+date range -0.265347 0.141522
+insufficient dates
+pass main longer sparse False True None
