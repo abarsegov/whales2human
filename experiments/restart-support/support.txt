@@ -1,0 +1,44 @@
+fixtures passed, original extract verified
+mode separate
+sw19_241a
+rows merged points merged_points gaps20to120 1522 1514 61 59 67
+min panel live future 6 2 2
+max panel live future 12 8 6
+distinct eligible restarts live future 19 12
+sw19_241b
+rows merged points merged_points gaps20to120 1200 1198 9 9 40
+min panel live future 9 3 2
+max panel live future 16 8 7
+distinct eligible restarts live future 13 10
+separate maxima 16 13
+best simultaneous floor 13 five possible in relaxation True
+undominated counts [(14, 13), (16, 12)]
+mode sum
+sw19_241a
+rows merged points merged_points gaps20to120 1522 1514 61 59 67
+min panel live future 6 2 2
+max panel live future 12 8 6
+distinct eligible restarts live future 19 12
+sw19_241b
+rows merged points merged_points gaps20to120 1200 1198 9 9 40
+min panel live future 9 3 2
+max panel live future 16 8 7
+distinct eligible restarts live future 13 10
+separate maxima 16 13
+best simultaneous floor 13 five possible in relaxation True
+undominated counts [(14, 13), (16, 12)]
+mode outer
+sw19_241a
+rows merged points merged_points gaps20to120 1522 1514 61 59 67
+min panel live future 6 2 2
+max panel live future 12 8 6
+distinct eligible restarts live future 19 12
+sw19_241b
+rows merged points merged_points gaps20to120 1200 1198 9 9 40
+min panel live future 9 3 2
+max panel live future 16 8 7
+distinct eligible restarts live future 13 10
+separate maxima 16 13
+best simultaneous floor 13 five possible in relaxation True
+undominated counts [(14, 13), (16, 12)]
+direct phase scans agree on both clocks, outer contains nominal
