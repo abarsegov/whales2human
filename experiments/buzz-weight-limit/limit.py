@@ -52,8 +52,16 @@ def archive(path, libs=None):
             add[span] = True
     assert Counter(tag[add]) == {"sw19_244a":140, "sw19_255b":117}
     skip = np.zeros(len(t),bool)
+    empty = np.zeros_like(skip)
+    counts = Counter()
+    source = blob("cff3391c7042dd83a604b896d2084ec281c23c6c")
+    scope = dict(np=np)
+    for name in ("dives","hit_dives"):
+        piece = source[source.index("def "+name+"("):].split("\n\ndef ",1)[0]
+        exec(compile(piece, "plots.py", "exec"),scope)
+    partial = []
     dives = 0
-    for code in set(tag[add]):
+    for code in sorted(set(tag[add])):
         keys = np.flatnonzero(tag == code)
         assert np.all(np.diff(t[keys]) == 60)
         edge = np.diff(np.r_[False, ~(d[keys] < 15), False].astype(int))
@@ -62,15 +70,28 @@ def archive(path, libs=None):
             if add[dive].sum() >= 5:
                 skip[dive] = True
                 dives += 1
-    assert dives == 10
+                counts[code] += 1
+                positives = int((x[dive] > 0).sum())
+                if positives == 0:
+                    empty[dive] = True
+                    counts["empty"] += 1
+                else:
+                    partial.append((len(dive),positives,int(add[dive].sum())))
+        adapter = types.SimpleNamespace(tab={code:(t[keys],d[keys])}, lost=lambda _:add[keys])
+        np.testing.assert_array_equal(scope["hit_dives"](adapter,code),skip[keys])
+    assert counts == {"sw19_244a":6, "sw19_255b":6, "empty":10}
+    assert partial == [(53,2,25),(48,3,17)]
+    print("empty, extra partial (length, original, added)",counts["empty"],partial)
     print("added, added on baseline, omitted dives and baseline minutes",
           int(add.sum()), int(sum(add & keep)), dives, int(sum(skip & keep)))
     variants = {}
-    for policy in ("filled", "original", "dropped"):
+    for policy in ("filled", "original", "dropped", "empty-only"):
         tags = {}
         for pair in m.TEST.values():
             for code in pair:
                 mask = keep & ~skip if policy == "dropped" else keep
+                if policy == "empty-only":
+                    mask = keep & ~empty
                 flag = np.where(add, 1., x) if policy=="filled" else x
                 ii = np.flatnonzero(tag=="sw19_"+code)
                 ii = ii[np.argsort(t[ii])]
