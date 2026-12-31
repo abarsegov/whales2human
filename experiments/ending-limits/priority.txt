@@ -1,0 +1,13 @@
+S01 invalid wearer rows on available tags []
+all eligible 39 fault list hits on distinct B / A 0 0
+minimum confirmed noncontinuations 8 previous then attained +0.06040 -0.01859
+individually sufficient by group [] historical S19A CSV lines
+tolerance 2 [(('061b', 'equal'), 19), (('085a', 'equal'), 11), (('103a', 'no_view'), 9)] any later mark []
+equal and individually sufficient 0 hypothetical if all equal endings confirmed +0.27363
+tolerance 1 [(('061b', 'equal'), 19), (('085a', 'equal'), 11), (('103a', 'no_view'), 9)] any later mark []
+screened eligible 20 fault list hits on distinct B / A 0 0
+minimum confirmed noncontinuations 1 previous then attained -0.05961 +0.29710
+individually sufficient by group [('085', 2), ('103', 8)] historical S19A CSV lines 1687 1768 3123 3129 3189 3193 3200 3207 3216 3219
+tolerance 2 [(('085a', 'equal'), 11), (('103a', 'no_view'), 9)] any later mark []
+equal and individually sufficient 2 hypothetical if all equal endings confirmed +0.61794
+tolerance 1 [(('085a', 'equal'), 11), (('103a', 'no_view'), 9)] any later mark []
