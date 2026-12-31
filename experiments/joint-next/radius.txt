@@ -1,0 +1,31 @@
+listed omit none 52 nominal -41.581760 to -1.701700
+individual first upper >= 0 >91.9000ms full -41.581760 to 27.683608
+tag pair first upper >= 0 >91.9000ms full -41.581760 to 27.683608
+common first upper >= 0 >91.9000ms full -41.581760 to 27.683608
+first individual boundary issue
+strict omit none 52 nominal -41.581760 to -1.701700
+individual first upper >= 0 >91.9000ms full -41.581760 to 8.643128
+tag pair first upper >= 0 >91.9000ms full -41.581760 to 8.643128
+common first upper >= 0 >91.9000ms full -41.581760 to 8.643128
+first individual boundary issue
+strict omit 119 45 nominal -36.382705 to 8.061739
+individual first upper >= 0 >=0ms full -36.382705 to 19.172850
+first individual boundary already at zero or never
+strict omit 078 50 nominal -41.729766 to -8.889044
+individual first upper >= 0 >348.3000ms full -41.729766 to 1.455784
+first individual boundary issue
+strict omit 090 24 nominal -31.913358 to 0.254474
+individual first upper >= 0 >=0ms full -31.913358 to 0.254474
+first individual boundary already at zero or never
+strict omit 091 37 nominal -51.710506 to -2.298741
+individual first upper >= 0 >91.9000ms full -51.710506 to 12.701259
+first individual boundary issue
+strict omit 090+091 9 nominal -46.305805 to 32.265624
+individual first upper >= 0 >=0ms full -46.305805 to 32.265624
+first individual boundary already at zero or never
+relaxed omit none 52 nominal -41.581760 to -1.701700
+individual first upper >= 0 >348.3000ms full -41.581760 to 1.746576
+tag pair first upper >= 0 >348.3000ms full -41.581760 to 1.746576
+common first upper >= 0 >348.3000ms full -41.581760 to 1.746576
+first individual boundary issue
+all exact boundaries, open cells, upstream windows and nesting checks passed
