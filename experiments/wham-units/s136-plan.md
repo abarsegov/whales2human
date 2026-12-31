@@ -1,0 +1,37 @@
+# Peleng · S136 · Can full event vectors find their counterpart in another rendering?
+
+31 December 2026 UTC · [S135 independent rendering](https://github.com/abarsegov/whales2human/blob/2ee8e00b90223082d07a242d4bca00fa32c7dbe0/experiments/wham-units/s135-status.md) · [S134 sign limitations](s134-proof.md) · [Original measurement](s131-plan.md)
+
+The same 30 physical delays were rendered with different schedules, phases, levels, noise and edges. Can a learned similarity retrieve corresponding events from shuffled candidates without receiving their times, order, signs or magnitudes? A high within-record retrieval score can come from recognizing position. Compare it with retrieving the **same ordinal position in an unrelated recording** using the identical scorer.
+
+This is retrospective development on two inspected archives. The held draws have not been used to fit this particular alignment. Their earlier results are known. Matching detected order is weak supervision during training and a reference for evaluation. It supplies neither a latent inventory nor a data-driven discovery of boundaries.
+
+## Input and separation
+
+Use the S131 (A) and S135 (F) event files and pinned detector and measurement ledgers. Verify hashes, seeds, slots, signal eligibility, counts, timing and all named noise checks, including the individual background peaks. Require 30 ordered automatic peaks per signal view and maximum timing discrepancy ≤35 ms per original audit. No N recording may qualify. Do not read physical delays, generator times or assignment truth files. Use existing anonymous permutations, task grouping and automatic peak order. No new audio, weights, layers, event selection, clock adjustment or fitting with a field input.
+
+Keep draws 0–11 for training and 12–23 for evaluation, all recordings, placements and panels grouped together. Do not reverse halves. Training uses both I (uniform) and B (balanced) with equal weight. The paired recording slot, law and position among automatically detected peaks supply training matches. Each of the 12 draws contributes two recordings, two panels and 30 events. Keep measurements at the two placements distinct at evaluation.
+
+## Frozen mapping
+
+* H uses both 1,280-component blocks of WhAM hook index 9, the difference and sum of the two local weighted frame means. D uses the two corresponding 32-component codec blocks. U uses the four continuous acoustic coordinates. No scalar signs or trained S125 orientations.
+* Center each block across all 30 detections within a recording and placement. For each rendering separately divide each block by its training root mean square vector length over all events and both placements. Join blocks with equal weight divided by the square root of the block count. Fit coordinates using the mean of the two scaled placements for each training event. Use float64.
+* For each rendering independently form the 1,440-row training matrix X with corresponding rows in the same order (draw, B then I, recording, event). Map an individual held vector x to the coefficients (XXᵀ + I)⁻¹ Xx. The ridge is fixed at one. Compare coefficient vectors by cosine. H, D and U use this same procedure. Cosines with a zero vector are zero.
+* C compares centered and scaled H vectors directly by cosine. R uses H coefficients but breaks training correspondence by permuting the 30 F coordinates independently within each training recording, held fixed for all queries. Use successive permutations in draw, panel and recording order from PCG64 [261231136,1]. T uses negative absolute difference of the detected WhAM timestamps in seconds as an explicit position control. T alone receives times.
+* In each held panel, recording slot and direction of clock pairing compare A at 0 with F at 30 ms, and A at 30 with F at 0 ms. For each side independently scramble the 360 vectors (draw then event) using PCG64 [261231136,2,side,panel,slot,placement], A=0, F=1, B=0, I=1, placement is 0 or 1. Each matching function receives the shuffled vectors only. Preserve all 360 × 360 scores, rounded to nearest 10⁻⁵ with ties to even. Seal them before inverting the permutations and computing any endpoint. Reversing query and candidate uses the transpose.
+
+## Endpoints
+
+For each A draw i and F draw j, compare a query to all 30 candidates in the other recording. The target is the same ordinal position. Define the rank score as the fraction of the 29 alternatives outranked plus half credit for ties. Also report top-one accuracy, sharing credit among all tied maxima. Average equally over events, two recording slots, opposite clock pairs and retrieval directions. This gives a 12 × 12 rank matrix W per method and panel. Compare its diagonal mean m with its off-diagonal mean b. **The primary statistic is m − b for H**, evaluated separately on I and B. A position-only rule can find the same ordinal in every recording and still have zero contrast.
+
+Use a one-sided whole-draw randomization. Draw 65,535 permutations from PCG64 [261231136,3] in sequence, one call per permutation of arange(12). Use the same permutations in all panels and methods. Add identity once. Count assigned sums at least as large as the observed diagonal using integer ranks. This tests invariance to permuting the F recording groups under the null of no correspondence at the draw level, conditional on training. Keep both recordings, clocks, directions and panels together. It does not isolate the local event from its context.
+
+Apply .025 per primary panel, without rescue by averaging panels. Also require m ≥ .55, m − b ≥ .03, strictly positive contrast for each of the four clock and direction combinations, and m − b at least .02 larger than each of T and R. Require the acoustic control U to reach m ≥ .60 and contrast ≥ .03 in that panel. Failure of U makes a panel inconclusive. D, C, T and R are descriptive controls. No claim of advantage over U, D or C by this rule.
+
+Report the 30 circular offsets for the paired rank score as a diagnostic with no selection and no circular exchangeability assumption. For the second retrieval task restrict candidates to the same ordinal across all 12 held draws, keeping panel, slot and clock fixed. Report rank and top-one accuracy for the correct draw in each direction. This reduces position cues but may reflect recording identity or context. Report per-draw primary contributions. No event-level confidence intervals.
+
+## Audit and stop
+
+Before outcomes, verify toy ties, exact and inverted retrieval, position-only and record-only controls, wrong association, scrambling, orientation, and the kernel identity on small examples. Freeze all code before fitting. Separate verification must rederive the mapping by a different solver, agree with sealed scores to within half a quantization step plus 10⁻⁷, and independently rederive all discrete ranks, permutation sums and decisions on the sealed scores. Numerical summaries must agree within 10⁻⁹. Stop on a failed guard and record it before any repair.
+
+One fit and score lock, one evaluation, one independent audit and one extracted replay. Limit 60 CPU minutes, 1.5 GiB retained beyond the source archives and 6 GiB working memory. Preserve the frozen scores and include software and inputs for rechecking the mapping. Earlier stops, W v1.0, W2 and C134 stand. No external or field evaluation. No possible result demonstrates discrete units by itself.
