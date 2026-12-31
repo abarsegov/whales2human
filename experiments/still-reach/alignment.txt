@@ -1,0 +1,8 @@
+119a all-calls candidate core nominal clock-probes 95 95 8 5 541
+119a ever per role 0 1 distinct joint, spaced, eligible 0 0 0 min-depth-gap none checks 3
+119b all-calls candidate core nominal clock-probes 94 94 10 8 579
+119b ever per role 9 0 distinct joint, spaced, eligible 0 0 0 min-depth-gap none checks 3
+061b all-calls candidate core nominal clock-probes 1270 1270 53 44 6089
+061b ever per role 16 4 distinct joint, spaced, eligible 64 0 0 min-depth-gap none checks 3
+additional dates possible on six tags 0
+adjacent floats, nominal eligibility and scalar probes verified
