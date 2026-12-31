@@ -1,0 +1,18 @@
+S07 1387, 13 marks, all frames, energies, stereo lags and correlations match
+m 11 boxes 3 6 11 12 [(33841, 34006), (73184, 75029), (127104, 128176), (145196, 148416)] lengths and span 39178 21312 75232
+cycle upper bounds frames scalar, affine -72823/18772 -46863361/131404 -3.879341573 -356.635726462
+12-frame scalar timing witness passes all direct and same-branch pairs
+m 12 boxes 3 6 11 12 [(33840, 34007), (73183, 75030), (127103, 128177), (145195, 148417)] lengths and span 39176 21314 75234
+cycle upper bounds frames scalar, affine 541507/131404 -45816443/131404 4.120932392 -348.668556513
+necessary max endpoint acceleration m/s^2 59708446682030000/3195896558626681 18.6828470780
+primary (True, 'negative affine cycle')
+strongest certified integer slack 55 of 240
+m 55 boxes 3 6 11 12 [(33797, 34050), (73140, 75771), (127060, 128220), (145152, 148460)] lengths and span 39090 21400 75320
+cycle upper bounds frames scalar, affine 45746031/131404 -42051/6916 348.132712855 -6.080248699
+necessary max endpoint acceleration m/s^2 14596603605/45034481401 0.3241206105
+boundary 55 (True, 'negative affine cycle')
+m 56 boxes 3 6 11 12 [(33796, 34051), (73139, 75772), (127059, 128221), (145151, 148461)] lengths and span 39088 21402 75322
+cycle upper bounds frames scalar, affine 46797299/131404 19073/10108 356.132986819 1.886921250
+boundary 56 (False, 'nonnegative affine cycle')
+other success beyond first loss False
+rational interval, motion fixtures and endpoint checks passed
