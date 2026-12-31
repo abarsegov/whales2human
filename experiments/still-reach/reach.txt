@@ -1,0 +1,21 @@
+primary tag original-N singles pairs supported-0/1 edges max certificate cap
+119a 1 0 0 (0, 1) 0 0 0 0
+119b 1 1 0 (7, 0) 0 0 0 0
+061b 2 0 0 (14, 4) 0 0 0 0
+078a 1 2 1 (19, 15) 146 1 1 1
+085a 8 10 4 (69, 30) 1820 6 6 6
+090a 2 3 1 (13, 12) 124 2 2 2
+fixed pairs dates 6 3 maximum dates 3
+edges max upper capped 2090 9 9 9
+8/4 possible uncapped, capped False False
+same-dive tag original-N singles pairs supported-0/1 edges max certificate cap
+119a 1 0 0 (0, 1) 0 0 0 0
+119b 1 1 0 (7, 0) 0 0 0 0
+061b 2 0 0 (0, 0) 0 0 0 0
+078a 1 0 0 (0, 0) 0 0 0 0
+085a 8 3 0 (34, 2) 65 2 2 2
+090a 2 0 0 (0, 0) 0 0 0 0
+fixed pairs dates 0 0 maximum dates 1
+edges max upper capped 65 2 2 2
+8/4 possible uncapped, capped False False
+hashes, pools, fixed pairs, two reference scans, packing witnesses checked
