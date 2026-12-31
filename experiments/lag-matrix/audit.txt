@@ -1,0 +1,12 @@
+flag spellings ['0', '1'] ['', '0', '1']
+aligned trials 5000 unique encounter-lag keys 4967
+inputs, old, replay (1704, 1625, 1671) (181, 337, 501) (181, 337, 501)
+flag mismatches by input second and direction []
+different rows 0 CSV lines, group, lag, old and new flags, angle, end
+summary [('angles-at-least-4-as-printed', 3), ('at-three', 1), ('changed-second', 59), ('different-category', 0), ('different-sign', 0), ('reversed', 29)]
+by planted second, recovered columns at 0,1,2,3 or more
+0 171 10 0 0
+1 15 309 13 0
+2 0 9 480 12
+failures [('both in one row', 765), ('first coda not matched', 386), ('neither matched', 595), ('planted coda not matched', 1370), ('pulses not told apart', 865)]
+field records, later rows, groups, occupied, raw 108 81 17 (8, 6, 6) (9, 8, 7)

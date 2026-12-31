@@ -40,10 +40,11 @@ def checked(verbose=False):
         assert (a["encounter"],a["lag"]) == (b["encounter"],b["lag"])
         assert int(a["earlier_found"]) == bool(b["row_first"])
         assert int(a["later_found"]) == bool(b["row_planted"])
-        assert a["told_apart"] == b["pair"]
+        pair = b["pair"] == "1"  # same rule as replay.read
+        assert int(a["told_apart"]) == pair
         lag = round(float(b["lag"])*10000)
         found = -1
-        if int(b["pair"]):
+        if pair:
             recovered = round(float(b["lag_found"])*10000)
             found = min(3,abs(recovered)//10000)
             order += recovered < 0
