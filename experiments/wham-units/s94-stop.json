@@ -1,0 +1,49 @@
+{
+  "plan": "b6161cc2d213be3dbdc11f5d30161a052d626855",
+  "implementation": "cb58179b963942fefdc2cea40aefc5d6f7acf9f8",
+  "stage": "preflight",
+  "state": "stopped",
+  "start_utc": "2026-12-31T10:20:51.560961+00:00",
+  "notice": "No preflight manifest, collection, lock or empirical evaluation. No restart.",
+  "preflight_log_sha256": "12acd36739a39c808e9fb4696b2e6d2f574edecd7d9bb45609b40ca11ae66134",
+  "progress_markers": [
+    6,
+    12
+  ],
+  "outer": "s94_preflight.py:90",
+  "inner": "s89_checks.py:71",
+  "error": "AssertionError",
+  "predicate": "worst<=1.e-7 and np.all((diff==0)|(np.nextafter(ref,aligned)==aligned))",
+  "diagnostics": "Neither magnitude nor failing sample nor failed conjunct was logged.",
+  "absent": [
+    "s94-preflight.json",
+    "s94-preflight.sha256",
+    "s94-start.json",
+    "s94-collect.log",
+    "s94-chunk-*.npz",
+    "s94-seal.json",
+    "s94-truth.json",
+    "s94-lock.log",
+    "s94-events.npz",
+    "s94-lock.json",
+    "s94-blind.json",
+    "s94-score.log",
+    "s94-ledger.json",
+    "s94-gates.json",
+    "s94-draws.csv",
+    "s94-paired.csv",
+    "s94-summary.csv",
+    "s94-noise.csv"
+  ],
+  "checks_sha256": "1183889d2d4ca9dd4e4c5ab17b0a8f967ef7ba0ff6852fb91b3d7ae80a8fc9db",
+  "files": {
+    "s94-plan.md": "2aaabdd793c4ab791f5e0ea56487a4dc03af1c2e764ddde373033fbb72df5759",
+    "s94_source.py": "9cf87788184fa21ae5b68425959aaa2604b53888fa36b99eecac8af53e601c75",
+    "s94_preflight.py": "268c829b50560d2a079f0ada7bfbf4d397f70979d9d0f5aa1e06ab795ea0e5d1",
+    "s94_collect.py": "dd867308bb80686ca3d00b45ae0ddcde5d24faf934f1fdc2948d0df2cb879c7d",
+    "s94_lock.py": "06a462e87c3561f48f6414eb2ee12325649f017d88d204f44251dfb099e5d884",
+    "s94_gap.py": "0ddcb61b6857c7e48d0c5ceb53ccfab872b9f422319d2f1707ee0bd6bbe09ba4",
+    "s94_score.py": "6fb835cb805405f4fa9d061753bc6e5cefc6ce69fc1093a8fe43ab9ce75bfdd5",
+    "s94_examples.py": "fc5282e3c86c040f2bdfbcea9c46419cf8d616a7ae96af7bf6b11916e26fc7bb"
+  }
+}
