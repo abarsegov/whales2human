@@ -1,0 +1,21 @@
+{
+ "success": {
+  "U": 24,
+  "H": 16,
+  "D": 5,
+  "J": 11,
+  "K": 6,
+  "T": 0,
+  "X": 0
+ },
+ "noise": 0,
+ "control": true,
+ "guided": false,
+ "defined": 24,
+ "wins": 22,
+ "losses": 1,
+ "median_delta": 0.069048379,
+ "sign_p": 2.861e-06,
+ "paired_gate": true,
+ "increment": false
+}

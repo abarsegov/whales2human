@@ -1,0 +1,14 @@
+{
+ "native": "e4c57f596b3c1df0fc43aa02ea1c5daab18eef277ee53cad62b0c9bd8be3b3f0",
+ "fit": "fbca333f3406a80f65c0f5f11b6150669ba0e73dc49eb1b80ddbc3abf672c8f7",
+ "model": "6bebee8c95c4b9aacfbe6bf08dc6cb91dccee2d724341c6bd74704bc5523a6e1",
+ "files": {
+  "s97-occupancy.csv": "a4a8a9d693645d3c84eb30864e2b8e2c2e5d8836bfdee8658da107229ea5cadd",
+  "s97-summary.csv": "dbbb31e35d13b5b330e712351bd2eb711bff894c2ed7178498f793e0505c871a",
+  "s97-native-gates.json": "501d26a1e2aabb1f50473d3d83551eaab796534fa296ba0af79abfd19bc8d863",
+  "s97-transfer.csv": "2972030d319269f5198eed3a3fc821619a0aca5f9ffaddf63f78361b8bcc941d",
+  "s97-probe.csv": "1c5df0eed28d48945904d2fbbeb7ba32ea0fc96f97a8a68044c7da4557313235",
+  "s97-noise.csv": "dfd1f9e48349a9d93ffda246cd4a0477a30ba82349bd0d18c833749278c10818",
+  "s97-probe-gates.json": "8b06723d2a8f6a8a77c25240842b124c6b50915173a058d79e8d1845f5203c70"
+ }
+}
