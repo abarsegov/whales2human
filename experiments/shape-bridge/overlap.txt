@@ -1,0 +1,11 @@
+older exclusions [('exclude_attachment', 4), ('exclude_double_wearer', 6)]
+before after H_matches P_matches 155 145 79 114
+named repeated cells tags dates 75 75 14 10 8
+rows middle5R1 all5R1 dates dates2 useful exact_in_FL238
+parent 145 28 17 3 2 16 11
+named 75 20 17 3 2 16 11
+repeat 75 21 17 3 2 16 11
+intersection 68 19 17 3 2 16 11
+older fixed per date [('01-04-2015', 14), ('07-04-2015', 2), ('10-04-2015', 1)]
+FL238 exact edges 11 missing 4 [('exclude_double_wearer', 1), ('last_half_second', 3)]
+older fixed outside FL238 6 [('block', 1), ('quality', 1), ('view', 4)]
