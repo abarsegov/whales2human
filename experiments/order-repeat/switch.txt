@@ -1,0 +1,25 @@
+histories V F common 174 86 41 41
+positive shift, inclusive limit ms 46043/25000 binding gap 2
+common as anchor / in history 1 0
+V retained 86 86 True
+V changed bits 1 input bit G-GR T-TR
+V 0 0 0.007904754 0.007739863
+V 0 1 -0.009373816 -0.008988580
+V 1 0 0.007906377 0.007741159
+V 1 1 -0.009370206 -0.008984636
+bit-only delta query -0.009530145 -0.009145841
+bit-only delta same-date peers 0.000000000 0.000000000
+bit-only delta other dates -0.007748425 -0.007582602
+F retained 41 41 True
+F changed bits 1 input bit G-GR T-TR
+F 0 0 0.005537433 0.005164552
+F 0 1 -0.012040252 -0.011369407
+F 1 0 0.005542617 0.005169623
+F 1 1 -0.012038771 -0.011367320
+verified S07 hashes 1501
+current same tag+onset S19A S01 1 1
+current same first gaps and role True True
+current duration within 2 samples / 2 ms 0 3
+reference same tag+onset S19A S01 1 1
+reference same first gaps and role True True
+reference duration within 2 samples / 2 ms 0 5
