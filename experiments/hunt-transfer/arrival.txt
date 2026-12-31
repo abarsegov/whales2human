@@ -1,0 +1,23 @@
+case, distinct pair-tick, recipient hunt counts for total and certified ends, fresh, tail, three counts for certified presence, near boundary, e=cut, sufficient
+253a>b 63 61 7 51 50 7 12 0 52 50 7 0 0 35
+253a>c 32 31 6 29 28 6 3 0 29 28 6 0 0 21
+253b>a 51 50 7 39 39 7 11 1 40 39 7 0 0 31
+253b>c 27 27 6 23 23 6 4 0 23 23 6 0 0 19
+253c>a 40 40 5 31 31 5 9 0 31 31 5 0 0 25
+253c>b 41 41 5 34 34 5 7 0 34 34 5 0 0 28
+140a>b 93 93 8 74 74 8 19 0 74 74 8 0 0 58
+140b>a 93 93 8 68 68 8 25 0 68 68 8 0 0 53
+selected 184 183 15 138 138 15 45 1 139 138 15 0 0 109
+all 440 436 36 349 347 36 90 1 351 347 36 0 0 270
+Future neighbor, of which equal depth, for A lagged, A central, B now, B -20 and B -60, then short A, short B
+253a>b 63 0 20 0 63 0 0 0 0 0 14 13
+253a>c 32 0 10 0 32 0 0 0 0 0 3 20
+253b>a 51 0 26 0 51 0 0 0 0 0 8 11
+253b>c 27 0 8 0 27 0 0 0 0 0 5 7
+253c>a 40 0 6 0 40 0 1 0 0 0 10 7
+253c>b 41 0 10 0 41 0 1 0 0 0 6 8
+140a>b 93 0 11 0 93 0 0 0 0 0 11 29
+140b>a 93 0 8 0 93 0 0 0 0 0 22 16
+selected 184 0 40 0 184 0 1 0 0 0 40 34
+all 440 0 99 0 440 0 2 0 0 0 79 111
+all 440 known at source clock g, both suffix checks and fixtures passed
