@@ -1,0 +1,4 @@
+small/opposite upper us 7.370884054
+upper us 7.520618915 bin 1253 of 2048
+upper us 7.684130586 bin 1251 of 2048
+strict exclusion False required us 7.537639
