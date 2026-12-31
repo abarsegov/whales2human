@@ -1,0 +1,19 @@
+54 age opportunities, 22 original motion matches, movement identity checked
+motion parent links added lost later 83 0 0 0
+motion prior links added lost later 84 1 0 1
+motion symmetric links added lost later 84 1 0 1
+motion A-only links added lost later 84 1 0 1
+history parent links added lost later 31 0 0 0
+history prior links added lost later 31 0 0 0
+history symmetric links added lost later 31 0 0 0
+history A-only links added lost later 31 0 0 0
+mode rule N cost-us excess-range best-(case,control,later) deletion-minima gate
+parent all 15 19042826 (1, 4) [(6, 2, 0)] {'199': 2, '182': 3, '255': 3, 'pivot': 3} True
+parent cap 14 14488918 (0, 3) [(5, 2, 0)] {'199': 1, '182': 3, '255': 2, 'pivot': 2} True
+prior all 15 19042826 (1, 4) [(6, 2, 0)] {'199': 2, '182': 3, '255': 3, 'pivot': 3} True
+prior cap 14 14488918 (0, 3) [(5, 2, 0)] {'199': 1, '182': 3, '255': 2, 'pivot': 2} True
+symmetric all 15 19042826 (1, 4) [(6, 2, 0)] {'199': 2, '182': 3, '255': 3, 'pivot': 3} True
+symmetric cap 14 14488918 (0, 3) [(5, 2, 0)] {'199': 1, '182': 3, '255': 2, 'pivot': 2} True
+A-only all 15 19042826 (1, 4) [(6, 2, 0)] {'199': 2, '182': 3, '255': 3, 'pivot': 3} True
+A-only cap 14 14488918 (0, 3) [(5, 2, 0)] {'199': 1, '182': 3, '255': 2, 'pivot': 2} True
+matching orientations, independent cardinalities and prior boundaries checked
