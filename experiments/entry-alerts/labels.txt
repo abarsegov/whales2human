@@ -1,0 +1,43 @@
+CODA, other names, uncertain 324 3 3
+distinct rosters 16 of 64, original assignments 6
+population None reference 9004 0.000015621332407 0.018167868168080
+variant 2 eligible 9094 17 scored marked added removed reclassified predicted_change 9015 17 11 0 1 6729 gains vs history and always, paired gain shifts 0.000001475819 0.016510561082 -0.000014145514 -0.001622396304
+variant 6 eligible 9091 18 scored marked added removed reclassified predicted_change 9012 17 8 0 1 5602 gains vs history and always, paired gain shifts 0.000001475356 0.016553621568 -0.000014145976 -0.001662853959
+variant 2 eligible 9086 18 scored marked added removed reclassified predicted_change 9007 18 3 0 0 6379 gains vs history and always, paired gain shifts 0.000015619921 0.018121843419 -0.000000001411 0.000043924495
+variant 6 eligible 9083 19 scored marked added removed reclassified predicted_change 9004 18 0 0 0 0 gains vs history and always, paired gain shifts 0.000015621332 0.018167868168 0.000000000000 0.000000000000
+variant 2 eligible 9087 18 scored marked added removed reclassified predicted_change 9008 18 11 7 2 7622 gains vs history and always, paired gain shifts -0.000031158511 0.000825449944 -0.000046779844 -0.016982271935
+variant 6 eligible 9084 19 scored marked added removed reclassified predicted_change 9005 18 8 7 2 6640 gains vs history and always, paired gain shifts -0.000031163513 0.000846799769 -0.000046784845 -0.017002986681
+variant 2 eligible 9079 19 scored marked added removed reclassified predicted_change 9000 19 3 7 1 7444 gains vs history and always, paired gain shifts -0.000025504337 0.002559515849 -0.000041125669 -0.015219683117
+variant 6 eligible 9076 20 scored marked added removed reclassified predicted_change 8997 19 0 7 1 6246 gains vs history and always, paired gain shifts -0.000025506671 0.002586254457 -0.000041128003 -0.015245467550
+variant 2 eligible 9087 17 scored marked added removed reclassified predicted_change 9008 17 11 7 1 7199 gains vs history and always, paired gain shifts 0.000001414145 0.016465304433 -0.000014207187 -0.001566700621
+variant 6 eligible 9084 18 scored marked added removed reclassified predicted_change 9005 17 8 7 1 6217 gains vs history and always, paired gain shifts 0.000001413677 0.016508285575 -0.000014207655 -0.001607284853
+variant 2 eligible 9079 18 scored marked added removed reclassified predicted_change 9000 18 3 7 0 6967 gains vs history and always, paired gain shifts 0.000015554797 0.018081215513 -0.000000066536 0.000104166239
+variant 6 eligible 9076 19 scored marked added removed reclassified predicted_change 8997 18 0 7 0 5244 gains vs history and always, paired gain shifts 0.000015556201 0.018127185452 -0.000000065132 0.000060128426
+variant 2 eligible 9080 18 scored marked added removed reclassified predicted_change 9001 18 11 14 2 7623 gains vs history and always, paired gain shifts -0.000031220468 0.000792621092 -0.000046841801 -0.016914245985
+variant 6 eligible 9077 19 scored marked added removed reclassified predicted_change 8998 18 8 14 2 6641 gains vs history and always, paired gain shifts -0.000031225481 0.000813892215 -0.000046846814 -0.016935009655
+variant 2 eligible 9072 19 scored marked added removed reclassified predicted_change 8993 19 3 14 1 7445 gains vs history and always, paired gain shifts -0.000025582498 0.002526544044 -0.000041203830 -0.015151854839
+variant 6 eligible 9069 20 scored marked added removed reclassified predicted_change 8990 19 0 14 1 6463 gains vs history and always, paired gain shifts -0.000025584841 0.002553213614 -0.000041206173 -0.015177697252
+assignments identical scored rows 6 nonpositive 32
+range 0 -0.000031225481358 0.000015621332407
+range 1 0.000792621091663 0.018167868168080
+population sw16_130 reference 8793 0.000000058498668 0.014638095659927
+variant 2 eligible 9094 17 scored marked added removed reclassified predicted_change 8796 17 3 0 0 6320 gains vs history and always, paired gain shifts 0.000000058901 0.014593979417 0.000000000403 0.000039280174
+variant 6 eligible 9091 18 scored marked added removed reclassified predicted_change 8793 17 0 0 0 0 gains vs history and always, paired gain shifts 0.000000058499 0.014638095660 0.000000000000 0.000000000000
+variant 2 eligible 9086 18 scored marked added removed reclassified predicted_change 8796 17 3 0 0 6320 gains vs history and always, paired gain shifts 0.000000058901 0.014593979417 0.000000000403 0.000039280174
+variant 6 eligible 9083 19 scored marked added removed reclassified predicted_change 8793 17 0 0 0 0 gains vs history and always, paired gain shifts 0.000000058499 0.014638095660 0.000000000000 0.000000000000
+variant 2 eligible 9087 18 scored marked added removed reclassified predicted_change 8789 18 3 7 1 7285 gains vs history and always, paired gain shifts -0.000032704011 0.000084924860 -0.000032762509 -0.014217725296
+variant 6 eligible 9084 19 scored marked added removed reclassified predicted_change 8786 18 0 7 1 6101 gains vs history and always, paired gain shifts -0.000032709518 0.000104616733 -0.000032768016 -0.014236236666
+variant 2 eligible 9079 19 scored marked added removed reclassified predicted_change 8789 18 3 7 1 7285 gains vs history and always, paired gain shifts -0.000032704011 0.000084924860 -0.000032762509 -0.014217725296
+variant 6 eligible 9076 20 scored marked added removed reclassified predicted_change 8786 18 0 7 1 6101 gains vs history and always, paired gain shifts -0.000032709518 0.000104616733 -0.000032768016 -0.014236236666
+variant 2 eligible 9087 17 scored marked added removed reclassified predicted_change 8789 17 3 7 0 6901 gains vs history and always, paired gain shifts -0.000000003336 0.014549447693 -0.000000061834 0.000093502823
+variant 6 eligible 9084 18 scored marked added removed reclassified predicted_change 8786 17 0 7 0 5163 gains vs history and always, paired gain shifts -0.000000003744 0.014593497030 -0.000000062243 0.000054112262
+variant 2 eligible 9079 18 scored marked added removed reclassified predicted_change 8789 17 3 7 0 6901 gains vs history and always, paired gain shifts -0.000000003336 0.014549447693 -0.000000061834 0.000093502823
+variant 6 eligible 9076 19 scored marked added removed reclassified predicted_change 8786 17 0 7 0 5163 gains vs history and always, paired gain shifts -0.000000003744 0.014593497030 -0.000000062243 0.000054112262
+variant 2 eligible 9080 18 scored marked added removed reclassified predicted_change 8782 18 3 14 1 7286 gains vs history and always, paired gain shifts -0.000032764345 0.000054159171 -0.000032822844 -0.014149821950
+variant 6 eligible 9077 19 scored marked added removed reclassified predicted_change 8779 18 0 14 1 6322 gains vs history and always, paired gain shifts -0.000032769866 0.000073765454 -0.000032828365 -0.014168377054
+variant 2 eligible 9072 19 scored marked added removed reclassified predicted_change 8782 18 3 14 1 7286 gains vs history and always, paired gain shifts -0.000032764345 0.000054159171 -0.000032822844 -0.014149821950
+variant 6 eligible 9069 20 scored marked added removed reclassified predicted_change 8779 18 0 14 1 6322 gains vs history and always, paired gain shifts -0.000032769866 0.000073765454 -0.000032828365 -0.014168377054
+assignments identical scored rows 12 nonpositive 48
+range 0 -0.000032769865975 0.000000058901498
+range 1 0.000054159170953 0.014638095659927
+source, full and empty inclusion routes and reference scores checked
