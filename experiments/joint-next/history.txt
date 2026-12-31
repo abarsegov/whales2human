@@ -1,0 +1,45 @@
+14 registered days, 27 deployments, 7 blocks, traversal agrees
+clicks rows 3933 sha256 58f7b080d641f9a0a306d9b752661a390af46ddd032c0a27537c158d257a0071
+both rows 3960 sha256 8351d107d0d365ebe27d778b8a428c37c540effe7d870628b4e52e71407d9de4
+row repairs multi-bout rows 845 bouts 37
+valid late marks removed 59
+hold  omit 103 train days 12 scored 454 order coefficient -0.61730328
+verified 20 worksheets, 17 scoring clips, rows 399 disputed wearer credits 9
+independent prefix census, histories and next keys agree
+main worlds 3 retained 60 60 ever lost/input/probability/answer 0 0 0 0
+retained A-B clocks May20 -0.00140491 -0.00140491 both +0.01539816 +0.01539816
+retained A-B joint May20 -0.00140491 -0.00140491 both +0.01539816 +0.01539816
+retained rate-order clocks May20 +0.01252760 +0.01252760 both +0.05092977 +0.05092977
+retained rate-order joint May20 +0.01252760 +0.01252760 both +0.05092977 +0.05092977
+common identical
+separate worlds 27 retained 60 60 ever lost/input/probability/answer 0 3 2 0
+retained A-B clocks May20 -0.00174960 +0.00005598 both +0.01522581 +0.01612860
+retained A-B joint May20 -0.00174960 +0.00005598 both +0.01522581 +0.01612860
+retained rate-order clocks May20 +0.01252760 +0.01252760 both +0.05092977 +0.05092977
+retained rate-order joint May20 +0.01252760 +0.01252760 both +0.05092977 +0.05092977
+common identical
+envelope worlds 3 retained 60 60 ever lost/input/probability/answer 0 0 0 0
+retained A-B clocks May20 -0.00140491 -0.00140491 both +0.01539816 +0.01539816
+retained A-B joint May20 -0.00140491 -0.00140491 both +0.01539816 +0.01539816
+retained rate-order clocks May20 +0.01252760 +0.01252760 both +0.05092977 +0.05092977
+retained rate-order joint May20 +0.01252760 +0.01252760 both +0.05092977 +0.05092977
+common identical
+rail-free worlds 1 retained 60 60 ever lost/input/probability/answer 0 0 0 0
+retained A-B clocks May20 -0.00140491 -0.00140491 both +0.01539816 +0.01539816
+retained A-B joint May20 -0.00140491 -0.00140491 both +0.01539816 +0.01539816
+retained rate-order clocks May20 +0.01252760 +0.01252760 both +0.05092977 +0.05092977
+retained rate-order joint May20 +0.01252760 +0.01252760 both +0.05092977 +0.05092977
+common identical
+rivals worlds 9 retained 60 60 ever lost/input/probability/answer 0 0 0 1
+retained A-B clocks May20 -0.00140491 -0.00140491 both +0.01539816 +0.01539816
+retained A-B joint May20 -0.00378785 -0.00140491 both +0.01420669 +0.01539816
+retained rate-order clocks May20 +0.01252760 +0.01252760 both +0.05092977 +0.05092977
+retained rate-order joint May20 +0.00731404 +0.01252760 both +0.04832299 +0.05092977
+common identical
+union worlds 81 retained 60 60 ever lost/input/probability/answer 0 3 2 1
+retained A-B clocks May20 -0.00174960 +0.00005598 both +0.01522581 +0.01612860
+retained A-B joint May20 -0.00380762 +0.00005598 both +0.01419680 +0.01612860
+retained rate-order clocks May20 +0.01252760 +0.01252760 both +0.05092977 +0.05092977
+retained rate-order joint May20 +0.00731404 +0.01252760 both +0.04832299 +0.05092977
+common identical
+original scores, absent worlds, prefix-only runners and recurring issues verified
