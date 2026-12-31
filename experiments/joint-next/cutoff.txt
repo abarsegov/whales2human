@@ -1,0 +1,29 @@
+14 registered days, 27 deployments, 7 blocks, traversal agrees
+clicks rows 3933 sha256 58f7b080d641f9a0a306d9b752661a390af46ddd032c0a27537c158d257a0071
+both rows 3960 sha256 8351d107d0d365ebe27d778b8a428c37c540effe7d870628b4e52e71407d9de4
+tail wearer 25 other 34
+eligible 501 known eligible 479 scored 486 known scored 465
+valid late marks removed 59
+eligible 492 known eligible 470 scored 477 known scored 456
+eligible 485 known eligible 463 scored 470 known scored 449
+lost 9 added 0 shared 456
+lost 106 9 openers past cutoff 9
+retained 106 7 identical outcomes and four forecasts 7
+before A-B 465 mean +0.01560758 pooled +0.00484986 positive 4 of 6 deletion +0.00355133 to +0.02072213 pass False
+common-before A-B 456 mean +0.02058836 pooled +0.00560102 positive 5 of 6 deletion +0.00952827 to +0.02601568 pass True
+common-after A-B 456 mean +0.02171507 pooled +0.00593945 positive 5 of 6 deletion +0.00975350 to +0.02751219 pass True
+final A-B 456 mean +0.02171507 pooled +0.00593945 positive 5 of 6 deletion +0.00975350 to +0.02751219 pass True
+  061 +0.00598162 078+085+090 +0.00491048 091+097+119 +0.02522643 100+114+133+134 -0.00727053 106 +0.01991948 115 +0.08152292
+exclude106 A-B 449 mean +0.02195138 pooled +0.00560286 positive 4 of 5 deletion +0.00707775 to +0.02924893 pass True
+  061 +0.00556394 078+085+090 +0.00495120 091+097+119 +0.02503465 100+114+133+134 -0.00723880 115 +0.08144591
+loss change by removal, common prediction change, addition +0.0049807808 +0.0011267078 +0.0000000000
+decision changes at removal True
+106 removed mean -0.03320885 retained mean +0.01991948
+106 mixture and removal identities verified
+before order-B 465 mean -0.00359324 pooled +0.03772752 positive 4 of 6 deletion -0.01362698 to +0.01662301 comparison only
+common-before order-B 456 mean -0.00584224 pooled +0.03848074 positive 4 of 6 deletion -0.01632577 to +0.01392422 comparison only
+common-after order-B 456 mean -0.00535069 pooled +0.03942893 positive 4 of 6 deletion -0.01606150 to +0.01449131 comparison only
+final order-B 456 mean -0.00535069 pooled +0.03942893 positive 4 of 6 deletion -0.01606150 to +0.01449131 comparison only
+  061 +0.04820337 078+085+090 +0.03267801 091+097+119 +0.00191735 100+114+133+134 +0.01408260 106 -0.02442479 115 -0.10456069
+exclude106 order-B 449 mean -0.00145824 pooled +0.04063045 positive 4 of 5 deletion -0.01403573 to +0.02438759 comparison only
+  061 +0.04885171 078+085+090 +0.03267600 091+097+119 +0.00134785 100+114+133+134 +0.01467481 115 -0.10484159

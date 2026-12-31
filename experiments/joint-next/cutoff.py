@@ -44,7 +44,7 @@ def assess(name,ledger,keep,bydate,left='A',right='B'):
     print(name,left+'-'+right,len(rows),'mean %+.8f'%overall,'pooled %+.8f'%pooled,
           'positive',positive,'of',len(scores),
           'deletion %+.8f to %+.8f'%(min(deletions),max(deletions)),
-          'pass' if left=='A' else 'comparison only',passed if left=='A' else '')
+          'pass '+str(passed) if left=='A' else 'comparison only')
     if name in ('final','exclude106'):
         print(' ',*(label(g)+' %+.8f'%scores[g] for g in sorted(scores,key=label)))
     return overall,scores,passed
