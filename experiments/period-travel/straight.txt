@@ -1,0 +1,15 @@
+off-axis and collinear nonzero cases bounded 79
+exclusions [('release', 59), ('tied', 36), ('unlabelled', 157)]
+inventory [('complete', 17), ('missing', 11), ('other', 7), ('prefix', 35), ('runs', 234), ('switches', 356), ('targets', 848)]
+all per-date counts and minimum absolute departures agree
+nearest pick_ms 0.0 d upper solo spread in metres 41.21226349 41.38488611 4.34910269 15.87750000
+2015-03-02 other pick_ms 0.0 n 1 witness min max, min max upper, min spread m 41.21226349 41.21226349 41.38488611 41.38488611 15.87750000 solo 1
+2015-03-02 wearer pick_ms 0.0 n 1 witness min max, min max upper, min spread m 3.92136445 3.92136445 3.94002624 3.94002624 65.10500000 solo 0
+2015-04-01 other pick_ms 0.0 n 1 witness min max, min max upper, min spread m 0.26773583 0.26773583 0.27060016 0.27060016 50.67750000 solo 0
+2015-04-01 wearer pick_ms 0.0 n 1 witness min max, min max upper, min spread m 11.54842734 11.54842734 11.59807260 11.59807260 38.57000000 solo 0
+nearest pick_ms 0.5 d upper solo spread in metres 46.87713734 47.08983666 6.30906276 14.42750000
+2015-03-02 other pick_ms 0.5 n 1 witness min max, min max upper, min spread m 46.87713734 46.87713734 47.08983666 47.08983666 14.42750000 solo 1
+2015-03-02 wearer pick_ms 0.5 n 1 witness min max, min max upper, min spread m 5.47723441 5.47723441 5.50888269 5.50888269 63.65500000 solo 0
+2015-04-01 other pick_ms 0.5 n 1 witness min max, min max upper, min spread m 1.74700362 1.74700362 1.76224967 1.76224967 49.22750000 solo 0
+2015-04-01 wearer pick_ms 0.5 n 1 witness min max, min max upper, min spread m 13.47790187 13.47790187 13.54347634 13.54347634 37.12000000 solo 0
+brackets, propagation checks and distance bounds passed
