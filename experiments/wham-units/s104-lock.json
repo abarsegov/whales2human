@@ -1,0 +1,137 @@
+{
+ "files": {
+  "s102-ledger.json": "77b62db8b1ab045461d180a0d10a5e892617c0b3ae0115346b90a5c4383d58d2",
+  "s102-lock.json": "1da7a7203068d06656e6bf3311e2e484fbc03ada90aec7b07435208c34355f6c",
+  "s102-seal.json": "a71282330065662ade258f695166d202f8b162f1551a58ab1cfcd67cd941e069",
+  "s102-events.npz": "63714f19b8cb6ebfd56c9aa8ca035c3ed24c9d083df6a6b0553a26717e944cef",
+  "s102-truth.json": "dfbc0a9fc3f486c2623118eb4fbaad3d4fd21393ac42d223eac188e221f61edd",
+  "s102-preflight.json": "ff497cee6cc1e352fe9a22fa312b1cbf1a8e84e1e18c8a57565f79c2879cdcf6",
+  "s99-ledger.json": "013cc34c95140f16c8f21ca0d7babe10476faa5e4602033145ba8ed441caec1d",
+  "s99-lock.json": "36c513d567acda1339768618babbadb0282340f2f7f823acc41560db03ae0ebb",
+  "s99-seal.json": "fb0a30c3a80530c92745d1b573a3c50b03887538714d397f28dde80e8b68590a",
+  "s99-events.npz": "df5f36e61e59847185a113fdd396703d5a09781036a509d832a5ab1ee88bee18",
+  "s99-truth.json": "abca5873a65208ec51c44b4a26be45f0329520602efcf5ea5eb32e32f19bc28c",
+  "s99-preflight.json": "96870c678f0f30425282fb05f38ae6127a6782ce7f673a439f216218ceed0d7c",
+  "s102-stop.json": "bba58ea54ae189cbe6545bc123a1e838f41ae35d82f2b314c80d54b5470130e5",
+  "s102-blind.npz": "a2e6a7dd04968371de2b1c66d70509884b9d5793e565de4a9b83334d02051e69",
+  "s103-lock.json": "796c07107d8209305153e5b3ce2ce6cbbdf662345df7ba30f3ae3b764bcb4392",
+  "s103-ledger.json": "fd39cacc039710d83f04031f61ce8f81235876a2cf0a2ea5fe1c9d67f106c89b",
+  "s103-blind.npz": "fb4c217858777d18bc4e7d1f123c6f5730095133112efc2603a61a47b5a5b701",
+  "s104-plan.md": "d32f2d9360ea7194287cca6834bd8f68fda6372646b9c01f18b2459e1e940b86",
+  "s104_common.py": "0e6f8f8168fdd4dc8f4207163e941b7b56c73c5aaf332bae7b012f5d05e43a68",
+  "s104_lock.py": "28bd2c3cf957e3223f41a3cdc374e698e08f7de23aa1a8f0212ff96b3ad7ff0b",
+  "s104_score.py": "fba2ff3ecd9981cfe17a8cc03c2628780b591a219fca3c2bacf81505d2b9396f",
+  "s104_examples.py": "de5c5006a0a8668a100b83515b329e31291398b262d7efa66ecb2043d1b0be8d"
+ },
+ "predictions": "bbcc86a82d42b4789e9d1bf75d5effbaf549475ef7afdc3dbe432b455959279f",
+ "fit": [
+  {
+   "arm": "H",
+   "train": 0,
+   "recordings": 96,
+   "ridge": 0.00078125,
+   "leading": 0.8070045457548226,
+   "gap": 0.11704125175408886,
+   "unpenalized": 0.9425379294784733
+  },
+  {
+   "arm": "H",
+   "train": 1,
+   "recordings": 96,
+   "ridge": 0.0007812499999999999,
+   "leading": 0.798661988285696,
+   "gap": 0.09445174034530679,
+   "unpenalized": 0.937227818489985
+  },
+  {
+   "arm": "D",
+   "train": 0,
+   "recordings": 96,
+   "ridge": 0.03125,
+   "leading": 0.19259879354003298,
+   "gap": 0.0779166237518319,
+   "unpenalized": 0.39536480154901393
+  },
+  {
+   "arm": "D",
+   "train": 1,
+   "recordings": 96,
+   "ridge": 0.03125,
+   "leading": 0.18828482579052125,
+   "gap": 0.07419719020977386,
+   "unpenalized": 0.39193736214222175
+  },
+  {
+   "arm": "J",
+   "train": 0,
+   "recordings": 96,
+   "ridge": 0.00078125,
+   "leading": 0.8100316771282317,
+   "gap": 0.14543096779170217,
+   "unpenalized": 0.9539878696297894
+  },
+  {
+   "arm": "J",
+   "train": 1,
+   "recordings": 96,
+   "ridge": 0.00078125,
+   "leading": 0.8041438664066186,
+   "gap": 0.13014877845649087,
+   "unpenalized": 0.9513785274461816
+  },
+  {
+   "arm": "K",
+   "train": 0,
+   "recordings": 96,
+   "ridge": 0.03125,
+   "leading": 0.19444844967122027,
+   "gap": 0.050275137242162204,
+   "unpenalized": 0.4166767754215262
+  },
+  {
+   "arm": "K",
+   "train": 1,
+   "recordings": 96,
+   "ridge": 0.03125,
+   "leading": 0.20060863586582645,
+   "gap": 0.06403338261871375,
+   "unpenalized": 0.42998203546644204
+  },
+  {
+   "arm": "U",
+   "train": 0,
+   "recordings": 96,
+   "ridge": 0.25,
+   "leading": 0.7999751276834972,
+   "gap": 0.7996348822729843,
+   "unpenalized": 0.9999999999999999
+  },
+  {
+   "arm": "U",
+   "train": 1,
+   "recordings": 96,
+   "ridge": 0.25,
+   "leading": 0.7999751735565744,
+   "gap": 0.7996438895300937,
+   "unpenalized": 1.0000000000000002
+  },
+  {
+   "arm": "T",
+   "train": 0,
+   "recordings": 96,
+   "ridge": 1.0000000000000002,
+   "leading": 0.4999999999999999,
+   "gap": null,
+   "unpenalized": 0.9999999999999998
+  },
+  {
+   "arm": "T",
+   "train": 1,
+   "recordings": 96,
+   "ridge": 1.0000000000000002,
+   "leading": 0.4999999999999997,
+   "gap": null,
+   "unpenalized": 0.9999999999999994
+  }
+ ]
+}

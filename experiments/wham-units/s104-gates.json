@@ -1,0 +1,72 @@
+{
+ "coverage": true,
+ "by_bank_and_fold": [
+  {
+   "bank": 102,
+   "fold": 0,
+   "eligible_noise": 0,
+   "stable": true,
+   "gain": true,
+   "retained": true,
+   "physical": false,
+   "matched": false,
+   "robust": false,
+   "extra": false,
+   "order": false,
+   "specificity": false,
+   "resolution": false,
+   "transfer": true
+  },
+  {
+   "bank": 102,
+   "fold": 1,
+   "eligible_noise": 0,
+   "stable": true,
+   "gain": true,
+   "retained": true,
+   "physical": false,
+   "matched": false,
+   "robust": false,
+   "extra": false,
+   "order": false,
+   "specificity": false,
+   "resolution": false,
+   "transfer": false
+  },
+  {
+   "bank": 99,
+   "fold": 0,
+   "eligible_noise": 0,
+   "stable": true,
+   "gain": true,
+   "retained": false,
+   "physical": false,
+   "matched": false,
+   "robust": false,
+   "extra": false,
+   "order": false,
+   "specificity": false,
+   "resolution": false,
+   "transfer": true
+  },
+  {
+   "bank": 99,
+   "fold": 1,
+   "eligible_noise": 0,
+   "stable": true,
+   "gain": true,
+   "retained": false,
+   "physical": false,
+   "matched": false,
+   "robust": false,
+   "extra": false,
+   "order": false,
+   "specificity": false,
+   "resolution": false,
+   "transfer": false
+  }
+ ],
+ "robust": false,
+ "increment": false,
+ "candidate": false
+}
