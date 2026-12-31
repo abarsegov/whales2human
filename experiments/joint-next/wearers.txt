@@ -1,0 +1,31 @@
+14 registered days, 27 deployments, 7 blocks, traversal agrees
+hold 078+090+091+119 omit 078+085+090+091+097+103+119 train days 6 scored 268 order coefficient -0.39863711
+direct enumeration and three sets of analytic bounds agree for 8192 outcomes
+paired n 52 dates 4
+rate reference loss 0.22449725
+order reference loss 0.18138755
+A reference loss 0.19496141
+B reference loss 0.18381911
+ref A-B +0.01114231 to +0.01114231 pooled +0.00890418 to +0.00890418 order-B -0.00243156 to -0.00243156 rate-A +0.02953584 to +0.02953584
+nominal A-B -0.01140325 to +0.01678472 pooled -0.00312950 to +0.01468410 order-B -0.04470001 to +0.01275853 rate-A -0.04540177 to +0.03984708
+listed A-B -0.02044511 to +0.01678472 pooled -0.01669165 to +0.01468410 order-B -0.06658431 to +0.01965561 rate-A -0.08098917 to +0.04288936
+strict A-B -0.01378108 to +0.01678472 pooled -0.00825099 to +0.01468410 order-B -0.05260639 to +0.01275853 rate-A -0.05834636 to +0.03984708
+paired part 078+085+090 n 30 ref +0.01465260 strict -0.03225861 to +0.01804708
+paired part 091+097+119 n 22 ref +0.00763201 strict +0.00469644 to +0.01552237
+paired test blocks 2 pass False
+hold 061 omit 061+103 train days 11 scored 250 order coefficient -0.38889571
+block 061 scored dates 1 n 212 rate 0.29270189 order 0.25911528 A 0.20185651 B 0.19702675 gain +0.00482976
+hold 078+085+090 omit 078+085+090+103 train days 9 scored 307 order coefficient -0.40011774
+block 078+085+090 scored dates 3 n 155 rate 0.26685471 order 0.23305613 A 0.20378886 B 0.19859215 gain +0.00519671
+hold 091+097+119 omit 091+097+103+119 train days 9 scored 423 order coefficient -0.61385940
+block 091+097+119 scored dates 3 n 39 rate 0.25821834 order 0.20963998 A 0.23517373 B 0.21309584 gain +0.02207789
+hold 100+114+133+134 omit 100+103+114+133+134 train days 9 scored 424 order coefficient -0.71272260
+block 100+114+133+134 scored dates 3 n 38 rate 0.25000000 order 0.24602684 A 0.22650811 B 0.23231076 gain -0.00580265
+hold 106 omit 103+106 train days 11 scored 447 order coefficient -0.65064662
+block 106 scored dates 1 n 15 rate 0.24816700 order 0.26241141 A 0.23658934 B 0.25011668 gain -0.01352734
+hold 115 omit 103+115 train days 11 scored 459 order coefficient -0.58603260
+block 115 scored dates 1 n 3 rate 0.24682814 order 0.12108788 A 0.29983953 B 0.22918110 gain +0.07065844
+known scored 462 unknown scored 21
+mean losses rate 0.26046168 order 0.22188959 A 0.23395935 B 0.22005388
+equal block gain +0.01390547 pooled +0.00432730 positive 4 of 6 deletion range +0.00255487 to +0.01939203
+reference descriptive criterion False
