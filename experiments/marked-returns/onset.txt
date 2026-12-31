@@ -1,0 +1,25 @@
+cleanup {'removed marks': 15, 'rows kept': 2391, 'clicks kept': 13393, 'after tag cutoff': 59, 'known faults': 3}
+forward keys ff448825d7f8a1becfbc53b8f15a1e0e86cfb145fd70f72e6dc5366585770bbb
+decisions scored targets unresolved losses 1256 598 397 658 0.5312650282 0.5328599368
+onset 52 candidates [52]
+second 52 reverse [52] role True onset abs ms 0.0 counts 21 21 prefix 21 gap mismatches 0
+other tag ledger 52 []
+onset 129 candidates [129]
+second 129 reverse [129] role True onset abs ms 0.0 counts 20 20 prefix 20 gap mismatches 0
+other tag ledger 129 []
+onset 3514 candidates [3608]
+second 3608 reverse [3514] role True onset abs ms 0.0 counts 6 5 prefix 5 gap mismatches 0
+other tag ledger 3514 [3419]
+relative prefix 3514 3419 5 counts 6 5
+subset [] earlier scored 0 new unresolved 0 gain -0.0015949086 first 0.0034739501
+subset [3514] earlier scored 1 new unresolved 0 gain -0.0037572963 first -0.0030132129
+subset [129] earlier scored 0 new unresolved 1 gain -0.0015949086 first 0.0034739501
+subset [129, 3514] earlier scored 1 new unresolved 1 gain -0.0037572963 first -0.0030132129
+subset [52] earlier scored 0 new unresolved 0 gain -0.0015949086 first 0.0034739501
+subset [52, 3514] earlier scored 1 new unresolved 0 gain -0.0037572963 first -0.0030132129
+subset [52, 129] earlier scored 0 new unresolved 1 gain -0.0015949086 first 0.0034739501
+subset [52, 129, 3514] earlier scored 1 new unresolved 1 gain -0.0037572963 first -0.0030132129
+change 20140429 A P 3512 3511 X 3516 to 3514 old 9.522167 new 3.792967 second listing same block and role True
+change 20150302 A P 128 126 X - to 129 old - new 2.668083 second listing same block and role True
+date old new excluding 20140429 0.0197556928 0.0046189792 -0.0051533422
+all full-list, minimum and absent-role checks passed
