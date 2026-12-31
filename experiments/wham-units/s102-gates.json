@@ -1,0 +1,53 @@
+{
+ "stopped": [],
+ "coverage": true,
+ "noise": [
+  0,
+  0
+ ],
+ "order": false,
+ "paired": [
+  {
+   "fold": 0,
+   "median": -0.05922458732744125,
+   "wins": 8,
+   "losses": 16,
+   "p": 0.9680426716804504,
+   "passed": 0
+  },
+  {
+   "fold": 1,
+   "median": 0.009047935808023135,
+   "wins": 13,
+   "losses": 11,
+   "p": 0.4194098711013794,
+   "passed": 0
+  }
+ ],
+ "increment": false,
+ "sample_specificity": false,
+ "pair_stable": false,
+ "single_stable": false,
+ "physical": false,
+ "physical_paired": [
+  {
+   "fold": 0,
+   "median": 0.021174024699691263,
+   "wins": 20,
+   "losses": 4,
+   "p": 0.000771939754486084,
+   "passed": 0
+  },
+  {
+   "fold": 1,
+   "median": 0.02270061600554585,
+   "wins": 23,
+   "losses": 1,
+   "p": 1.4901161193847656e-06,
+   "passed": 0
+  }
+ ],
+ "physical_increment": false,
+ "stable_order": false,
+ "candidate": false
+}

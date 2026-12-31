@@ -1,0 +1,42 @@
+{
+ "registered_status": "STOPPED at independent noise audit",
+ "ledger": "77b62db8b1ab045461d180a0d10a5e892617c0b3ae0115346b90a5c4383d58d2",
+ "verifier": "dc2ad2c7f8b3837b3a0a47a5b9ad3174f37bc258b376f9250b30fc0b680fe127",
+ "original_noise": "ef509e3503f771da6ab3b24f9c236eac2e8acfcceb39a597e12b46bf8a1ebf93",
+ "corrected_noise": "bfd71b10282402becef212c8d11e40d160ee74644f5aa619310858176f219084",
+ "reported_slot_for_each_real_count": {
+  "wh0": "wh0",
+  "wh64": "ac0",
+  "wh128": "wh64",
+  "wh192": "ac64",
+  "ac0": "wh128",
+  "ac64": "ac128",
+  "ac128": "wh192",
+  "ac192": "ac192"
+ },
+ "cells": 384,
+ "differences": {
+  "wh0": 0,
+  "wh64": 9,
+  "wh128": 4,
+  "wh192": 17,
+  "ac0": 5,
+  "ac64": 17,
+  "ac128": 0,
+  "ac192": 0
+ },
+ "different_rows": 23,
+ "changed_eligibility": 0,
+ "eligible": 0,
+ "peaks": {
+  "wh": 33,
+  "ac": 0
+ },
+ "inputs_with_peaks": {
+  "wh": 31,
+  "ac": 0
+ },
+ "signal_rows_checked": 1344,
+ "max_projection_error": 5.551115123125783e-16,
+ "post_stop_only": true
+}

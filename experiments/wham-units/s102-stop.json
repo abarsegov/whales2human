@@ -1,0 +1,22 @@
+{
+ "stage": "independent verification",
+ "registered_result": "STOP",
+ "recorded_utc": "2026-12-31 13:07:17 UTC",
+ "reason": "Mismatch between detector-major storage and interleaved headers of auxiliary noise counts",
+ "first_row": {
+  "draw": 0,
+  "fold": 0,
+  "field": "wh192",
+  "reported": 0,
+  "expected": 2
+ },
+ "original_exit": 1,
+ "core": "cf4ae36bb871ea136cca53f35a1cfbe56afc15ea",
+ "original_verifier_sha256": "dc2ad2c7f8b3837b3a0a47a5b9ad3174f37bc258b376f9250b30fc0b680fe127",
+ "original_failure_log_sha256": "c26fdacfa786b897b5f0b605dfd81cf2ef9fe87e1ae4b5450340a019f379effa",
+ "ledger_sha256": "77b62db8b1ab045461d180a0d10a5e892617c0b3ae0115346b90a5c4383d58d2",
+ "noise_sha256": "ef509e3503f771da6ab3b24f9c236eac2e8acfcceb39a597e12b46bf8a1ebf93",
+ "inference_passes": 1,
+ "score_passes": 1,
+ "validation_claim": false
+}

@@ -1,0 +1,12 @@
+{
+ "lock": "1da7a7203068d06656e6bf3311e2e484fbc03ada90aec7b07435208c34355f6c",
+ "truth": "dfbc0a9fc3f486c2623118eb4fbaad3d4fd21393ac42d223eac188e221f61edd",
+ "files": {
+  "s102-stability.csv": "e67c01c3457f399c587a930d88c49ac51eed30608c7a9c34f8723bd497b913b1",
+  "s102-records.csv": "2fb704a618783e3e85da561422bbe42ef3094887ec7c2015a8aa0695d4306500",
+  "s102-summary.csv": "59d6e12e84b6e6efc01d7463fab0a8c1b2507948b23ce5883fb96b063366a074",
+  "s102-noise.csv": "ef509e3503f771da6ab3b24f9c236eac2e8acfcceb39a597e12b46bf8a1ebf93",
+  "s102-comparisons.csv": "fad1031743d02ad8dd963bca46e433fe75f2a45a67b74976ef64bf0982774c7f",
+  "s102-gates.json": "cdec5cdad63bc6cb36585baff547e0a7148df57c5ef14ecc28e330774d9bad35"
+ }
+}
