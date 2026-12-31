@@ -1,0 +1,6 @@
+earlier verified forecasts 52 differ 2 J vs L bits 0.111911665
+other verified forecasts 52 differ 2 J vs L bits 0.105376274
+latest vs opener, next label, overlap by issue/full, links opener/latest (reciprocal screened complementary)
+1 distinct opener (1, 1) ((1, 1, 0), (0, 0, 0))
+1 distinct other (0, 0) ((1, 0, 0), (0, 0, 0))
+raw prefixes, classes, odds, dated gains and deduplicated cases verified
