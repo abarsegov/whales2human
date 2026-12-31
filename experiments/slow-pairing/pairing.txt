@@ -1,0 +1,26 @@
+group repeats singles leads sizes 0 52 12 52 4 4 9 8 14 13
+group repeats singles leads sizes 1 41 21 41 9 32
+group repeats singles leads sizes 2 8 1 8 8
+group repeats singles leads sizes 5 13 7 13 4 9
+rows groups repeats persistence neighbors 9691 4 114 15.72213852 17.21524650
+binary scale 288230376151711744
+directions nonsingleton variable GE total 11 11 10 8074442616 17390370816
+aligned one_forward mean excess min max worst_any best_any -9.749771637 -9.488905661 -9.967679458 0.217907821 -14.135284657 -6.198289281 -16.077703108 -4.461835646
+any_permutation_reaches_1m False
+omit 0
+directions nonsingleton variable GE total 5 5 4 49768 82944
+aligned one_forward mean excess min max worst_any best_any -10.130406847 -8.935546851 -9.833639287 -0.296767560 -14.243767778 -6.130262419 -16.555667098 -4.445311676
+any_permutation_reaches_1m False
+omit 1
+directions nonsingleton variable GE total 9 9 8 27514036 60383232
+aligned one_forward mean excess min max worst_any best_any -13.072522261 -12.825771506 -13.407738333 0.335216072 -18.459750833 -9.329612917 -20.489028030 -7.903358771
+any_permutation_reaches_1m False
+omit 2
+directions nonsingleton variable GE total 10 10 9 1303261112 2173796352
+aligned one_forward mean excess min max worst_any best_any -9.987764010 -10.485832409 -9.580921236 -0.406842774 -12.681026566 -6.098343902 -15.270917833 -4.410480287
+any_permutation_reaches_1m False
+omit 5
+directions nonsingleton variable GE total 9 9 9 83784816 483065856
+aligned one_forward mean excess min max worst_any best_any -5.808393428 -5.708471879 -7.048418976 1.240025547 -11.156593453 -3.234937887 -11.995199469 -1.088191850
+any_permutation_reaches_1m False
+timing_rule False
