@@ -1,0 +1,14 @@
+group set n possible on some phase (including first tick / after first) B A B+4
+119a all 8 1 1 1 1 2 1
+119a slow 5 0 0 0 0 1 0
+slow max duration ms, extra ms must exceed, earlier ticks min max 896.86930 3.13070 1 9
+078c all 3 0 0 0 0 0 0
+078c slow 1 0 0 0 0 0 0
+slow max duration ms, extra ms must exceed, earlier ticks min max 486.64220 413.35780 5 5
+090a all 59 6 0 6 0 8 0
+090a slow 23 1 0 1 0 1 0
+slow max duration ms, extra ms must exceed, earlier ticks min max 944.62500 -44.62500 1 9
+pooled all 70 7 1 7 1 10 1
+pooled slow 29 1 0 1 0 2 0
+slow max duration ms, extra ms must exceed, earlier ticks min max 944.62500 -44.62500 1 9
+boundary tests, phase intervals and native indices agree
