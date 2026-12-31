@@ -1,0 +1,19 @@
+{
+ "inputs": {
+  "s99-truth.json": "abca5873a65208ec51c44b4a26be45f0329520602efcf5ea5eb32e32f19bc28c",
+  "s99-blind.npz": "d579f489ecbba83eef9f278aab740d9c9ac3e41c34a467aaa405f6c31dc14197",
+  "s99-events.npz": "df5f36e61e59847185a113fdd396703d5a09781036a509d832a5ab1ee88bee18",
+  "s99-lock.json": "36c513d567acda1339768618babbadb0282340f2f7f823acc41560db03ae0ebb",
+  "s99-seal.json": "fb0a30c3a80530c92745d1b573a3c50b03887538714d397f28dde80e8b68590a",
+  "s99-ledger.json": "013cc34c95140f16c8f21ca0d7babe10476faa5e4602033145ba8ed441caec1d",
+  "s99-summary.csv": "b762f4c535ddcb5903eb058427fecd1b09c01a11b4a9347c58e4f26f2cbc1a6e",
+  "s101-plan.md": "fe60a9e6c73c1689ef96da77f1653d8b053cfe88ea7fb09c3edb8a2fcbf0b844",
+  "s101_probe.py": "aff29fda05bbc8a77ac01490f22dbe7a41b372a13c76642bfc1e6861acd76498",
+  "s101_examples.py": "1d4a2176be0f499272c086c00e1c8b3c5e3a53991ef7f6bdd22025f1b92e951b"
+ },
+ "outputs": {
+  "s101-draws.csv": "2788ad72abda00c4a35920f384030f70367a212b3f21d2fca514f5c4d9fafc14",
+  "s101-summary.csv": "853266dc37347b5fdcd299c201e48e31bc108cc3ec2646d0fb464de8c4eb78b0",
+  "s101-gates.json": "d2e832d3e5af9e29a5d90c00cfaad90386a9447d3044bdc3f837dea3422ac150"
+ }
+}
