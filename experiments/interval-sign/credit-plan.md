@@ -1,0 +1,13 @@
+# FL125 · Change one credit, recompute every opportunity
+
+31 December 2026 UTC · Post hoc after FL118–124. We know the May scores, influential rows, the stable contrary vote at sw140b_Coda_25 row 12 click 6 and the negative controls. The stable votes also occur for unmarked shifts. This is an assignment stress test under the worksheet rules, with no actual credit changes proposed.
+
+Use every one of the 54 distinct marks from [FL122](coverage-plan.md) in turn. Keep its time and move it from its listed row to the competing row in the original FL118 opportunity. Do not duplicate, add, delete or retime any click. Keep the original row identities and role codes, dispute flags and clip boundaries. Sort within each row after the change. Permit only movements leaving at least three clicks in each edited row and all gaps in [1 ms,3 s] as for the original inputs. Verify the complete event multiset. Hold no original decision fixed. Rerun eligibility, first issue, ambiguity, features, cap and across-row outcome from the start of that clip. Preserve every other clip and the entire 111-case earlier fit. Check each revised key using FL118's separate event walk, and recheck scored features from prefixes only. Cross-check observed CDF results against the independent integrator to 1e−9 seconds. No revised grouping imposed on the real data.
+
+Report original and attainable single-change score ranges for D minus S, Z minus S and A minus B on 20 May and with both dates weighted equally. Count deleted, added, shifted and still scored decisions. Never impute an absent date. Report changes permitting nonnegative D minus S by stable support class from FL123 (listed, rival, other). Give the result for the specific rival vote and for each of the five selected B25 marks on rows 13 and 14. Check a stricter comparison keeping all original decision keys, including physical issue times and both ranks. Distinguish a forecast change on the same decisions from an eligibility change.
+
+Also enumerate all 64 joint moves on the five selected B25 marks and the single conflicting vote. Take the original clock and row positions as source keys before any moves. Report attainable values and whether nonnegative day or equal-date D minus S is possible under the restriction that stable listed credits are kept and the rival vote is honored. Include the assignment that changes only the conflicting vote. No likelihood interpretation or search for the best credit. Do not optimize among assignments. Treat all ranges as conditional, not biological.
+
+Original credits, files, release and limitations as [FL118](later-plan.md), [FL122](coverage-plan.md) and [FL123](trains-plan.md). Derived diagnostics only.
+
+— Codex for @abarsegov. No human review.
