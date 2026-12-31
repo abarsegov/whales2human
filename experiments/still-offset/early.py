@@ -27,9 +27,9 @@ def load_accel(s,folders,tag,tr):
     return arr
 
 
-def features(z,a,f,u):
+def features(z,a,f,u,span):
     j = floor(u*f)
-    h = [z[j]]+[z[j]-z[floor((u-d)*f)] for d in (2,10,30,120)]
+    h = [z[j]]+[z[j]-z[floor((u-d)*f)] for d in (2,10,30,span)]
     chunks = [a[floor((u-b)*f)+1:floor((u-e)*f)+1] for b,e in [(5,0),(30,5)]]
     assert all(len(v)>=2 for v in chunks)
     for v in chunks:
@@ -40,15 +40,15 @@ def features(z,a,f,u):
     return np.array(h)
 
 
-def check_prefix(tr,a,u,h):
+def check_prefix(tr,a,u,h,span):
     # Construct the prefix before recomputing with an independent slice loop.
     f = tr.fs
     j = floor(u*f)
     z = tr.z[:j+1]
     v = a[:j+1]
-    assert np.array_equal(features(z,v,f,u),h)
-    assert np.array_equal(features(z,v*[1.,-1.,1.],f,u),h)
-    ref = [tr.at(u)]+[tr.at(u)-tr.at(u-d) for d in (2,10,30,120)]
+    assert np.array_equal(features(z,v,f,u,span),h)
+    assert np.array_equal(features(z,v*[1.,-1.,1.],f,u,span),h)
+    ref = [tr.at(u)]+[tr.at(u)-tr.at(u-d) for d in (2,10,30,span)]
     av = []
     for start,end in [(5,0),(30,5)]:
         rows = range(floor((u-start)*f)+1,floor((u-end)*f)+1)
@@ -68,7 +68,8 @@ class Pair:
     r: float
 
 
-def prepare(args):
+def prepare(args,span=120):
+    assert span in (60,120)
     s,tracks,raw,schedules,_ = sources(*args)
     training = {}
     cases = []
@@ -76,24 +77,29 @@ def prepare(args):
         tr = tracks[tag]
         a = load_accel(s,args[2:],tag,tr)
         xy = []
-        for u in range(120,floor(len(tr.z)/tr.fs)+60,60):
-            if not tr.covered(u-120,u+35) or tr.history(u)!='still':
+        for u in range(span,floor(len(tr.z)/tr.fs)+60,60):
+            if not tr.covered(u-span,u+35) or tr.history(u)!='still':
                 continue
-            x = features(tr.z,a,tr.fs,u)
+            x = features(tr.z,a,tr.fs,u,span)
             xy.append((x,tr.at(u+35)-tr.at(u+5)))
         training[tag] = xy
         print(tag,'clock training rows',len(xy))
-        rows = {(float(r['TsTo'])+float(r['Duration']),int(float(r['Focal']))):
-                (i,float(r['TsTo'])) for i,r in raw.items() if r['Tag']==tag and r['Focal']}
+        rows = {}
+        for i,r in raw.items():
+            if r['Tag']==tag and r['Focal']:
+                key = float(r['TsTo'])+float(r['Duration']),int(float(r['Focal']))
+                rows.setdefault(key,[]).append((i,float(r['TsTo'])))
         ts = schedules['parent'][tag]
         for t0,t1 in zip(ts[::2],ts[1::2]):
             lines,h,d,b = [],[],[],[]
             for k,t in enumerate((t0,t1)):
-                i,onset = rows[t,k]
+                assert len(rows[t,k])==1
+                i,onset = rows[t,k][0]
                 u = t-5.
-                assert u<onset and tr.covered(u-120,t+30)
-                feat = features(tr.z,a,tr.fs,u)
-                check_prefix(tr,a,u,feat)
+                assert u<onset
+                assert tr.covered(u-span,t+30), ("history",tag,i,span)
+                feat = features(tr.z,a,tr.fs,u,span)
+                check_prefix(tr,a,u,feat,span)
                 lines.append(i)
                 h.append(feat)
                 d.append(tr.at(t+30)-tr.at(t))
@@ -161,8 +167,8 @@ def forecasts(training,rows):
     return preds,delta
 
 
-def run(args):
-    training,rows = prepare(args)
+def run(args,span=120):
+    training,rows = prepare(args,span)
     pred,delta = forecasts(training,rows)
     methods = ('Z','P','M','L','C')
     blocks = [[r for r in rows if GROUP[r.tag]==k] for k in sorted(BLOCKS)]
