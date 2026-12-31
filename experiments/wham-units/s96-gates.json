@@ -1,0 +1,105 @@
+{
+ "arms": {
+  "H": {
+   "calls": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "recovery": 0,
+   "basic": false,
+   "full": false
+  },
+  "D": {
+   "calls": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "recovery": 0,
+   "basic": false,
+   "full": false
+  },
+  "J": {
+   "calls": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "recovery": 0,
+   "basic": false,
+   "full": false
+  },
+  "K": {
+   "calls": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "recovery": 0,
+   "basic": false,
+   "full": false
+  },
+  "U": {
+   "calls": [
+    24,
+    9,
+    0,
+    0
+   ],
+   "recovery": 24,
+   "basic": true,
+   "full": false
+  },
+  "T": {
+   "calls": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "recovery": 0,
+   "basic": false,
+   "full": false
+  }
+ },
+ "latent": {
+  "G": {
+   "success": 24,
+   "both": 24,
+   "neither": 0,
+   "only_latent": 0,
+   "only_U": 0,
+   "support_gap": 24,
+   "calls_with_middle": 0
+  },
+  "R": {
+   "success": 9,
+   "both": 9,
+   "neither": 15,
+   "only_latent": 0,
+   "only_U": 0,
+   "support_gap": 1,
+   "calls_with_middle": 8
+  },
+  "F": {
+   "success": 0,
+   "both": 0,
+   "neither": 24,
+   "only_latent": 0,
+   "only_U": 0,
+   "support_gap": 0,
+   "calls_with_middle": 0
+  },
+  "calibrated": false
+ },
+ "calibrated": true,
+ "basic": false,
+ "full": false,
+ "sampling_bound_allows": true,
+ "supported": false
+}
